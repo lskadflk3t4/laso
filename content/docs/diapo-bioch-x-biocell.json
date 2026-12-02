@@ -1,0 +1,1399 @@
+{
+ "id": "diapo-bioch-x-biocell",
+ "file": "Diapo Bioch X BioCell.md",
+ "driveId": "1JAXZoS9KlQP59oBHiwC56V801bymkTFD",
+ "subject": "biochimie",
+ "kind": "diapo",
+ "title": {
+  "fr": "Bioch × BioCell : méthodes d'étude",
+  "en": "Biochem × Cell biology: study methods",
+  "de": "Biochemie × Zellbiologie: Untersuchungsmethoden"
+ },
+ "keypoints": [
+  {
+   "fr": "Anticorps : glycoprotéine à 4 chaînes ; épitope (antigène) ≠ paratope (anticorps) ; monoclonal = 1 épitope.",
+   "en": "Antibody: 4-chain glycoprotein; epitope (antigen) ≠ paratope (antibody); monoclonal = 1 epitope.",
+   "de": "Antikörper: 4-kettiges Glykoprotein; Epitop (Antigen) ≠ Paratop (Antikörper); monoklonal = 1 Epitop."
+  },
+  {
+   "fr": "Lignée cellulaire : immortelle, sans sénescence, mais dérive de souche.",
+   "en": "Cell line: immortal, no senescence, but strain drift.",
+   "de": "Zelllinie: unsterblich, keine Seneszenz, aber Stammdrift."
+  },
+  {
+   "fr": "Résultats qualitatifs, semi-quantitatifs ou quantitatifs (valeur absolue).",
+   "en": "Results: qualitative, semi-quantitative or quantitative (absolute value).",
+   "de": "Ergebnisse: qualitativ, semiquantitativ oder quantitativ (absoluter Wert)."
+  },
+  {
+   "fr": "Centrifugation : culot / surnageant ; gradient de densité (saccharose, CsCl) pour une séparation plus fine.",
+   "en": "Centrifugation: pellet / supernatant; density gradient (sucrose, CsCl) for finer separation.",
+   "de": "Zentrifugation: Pellet / Überstand; Dichtegradient (Saccharose, CsCl) für feinere Trennung."
+  },
+  {
+   "fr": "Exclusion stérique : les plus grosses protéines sortent en premier.",
+   "en": "Size exclusion: largest proteins elute first.",
+   "de": "Größenausschluss: größte Proteine eluieren zuerst."
+  },
+  {
+   "fr": "Échange d'ions et affinité : sortie dans l'ordre inverse de l'affinité ; pH > pHi → protéine négative.",
+   "en": "Ion exchange and affinity: elution in reverse order of affinity; pH > pI → negative protein.",
+   "de": "Ionenaustausch und Affinität: Elution in umgekehrter Affinitätsreihenfolge; pH > pI → negatives Protein."
+  },
+  {
+   "fr": "Spectrométrie de masse : séparation selon m/z.",
+   "en": "Mass spectrometry: separation by m/z.",
+   "de": "Massenspektrometrie: Trennung nach m/z."
+  },
+  {
+   "fr": "Électrophorèse : masse, volume, charge ; plus loin = plus léger.",
+   "en": "Electrophoresis: mass, volume, charge; further = lighter.",
+   "de": "Elektrophorese: Masse, Volumen, Ladung; weiter = leichter."
+  },
+  {
+   "fr": "SDS-PAGE : dénature, charge négativement, sépare selon la masse seule ; ne rompt pas les ponts disulfures.",
+   "en": "SDS-PAGE: denatures, adds negative charge, separates by mass only; does not break disulfides.",
+   "de": "SDS-PAGE: denaturiert, lädt negativ, trennt nur nach Masse; spaltet keine Disulfidbrücken."
+  },
+  {
+   "fr": "Western blot : électrophorèse + transfert sur membrane + révélation par anticorps.",
+   "en": "Western blot: electrophoresis + membrane transfer + antibody detection.",
+   "de": "Western Blot: Elektrophorese + Membrantransfer + Antikörpernachweis."
+  },
+  {
+   "fr": "Co-IP : prouve une interaction (directe ou indirecte) ; colocalisation ≠ interaction.",
+   "en": "Co-IP: proves an interaction (direct or indirect); colocalisation ≠ interaction.",
+   "de": "Ko-IP: beweist eine Interaktion (direkt oder indirekt); Kolokalisation ≠ Interaktion."
+  },
+  {
+   "fr": "Immunofluorescence (indirecte : plus lumineuse, moins chère), immunohistochimie (enzyme), cytométrie en flux (tri, % de cellules).",
+   "en": "Immunofluorescence (indirect: brighter, cheaper), immunohistochemistry (enzyme), flow cytometry (sorting, % cells).",
+   "de": "Immunfluoreszenz (indirekt: heller, billiger), Immunhistochemie (Enzym), Durchflusszytometrie (Sortierung, % Zellen)."
+  }
+ ],
+ "lesson": null,
+ "items": [
+  {
+   "id": "b12-0105",
+   "chapter": {
+    "fr": "I. Notions importantes (anticorps, culture, sonde, types de résultats)",
+    "en": "I. Key notions (antibodies, culture, probes, result types)",
+    "de": "I. Grundbegriffe (Antikörper, Kultur, Sonden, Ergebnisarten)"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Épitope = sur l'antigène ; paratope = sur l'anticorps. Intérêt en méthodes d'étude : marquer spécifiquement une protéine ou une structure.",
+    "en": "Epitope = on the antigen; paratope = on the antibody. In lab methods they label a protein or structure specifically.",
+    "de": "Epitop = am Antigen; Paratop = am Antikörper. In Methoden markieren sie spezifisch ein Protein oder eine Struktur."
+   },
+   "stem": {
+    "fr": "Concernant les anticorps :",
+    "en": "Regarding antibodies:",
+    "de": "Zu Antikörpern:"
+   },
+   "options": [
+    {
+     "fr": "Ce sont des glycoprotéines formées de 4 chaînes",
+     "en": "They are glycoproteins made of 4 chains",
+     "de": "Es sind Glykoproteine aus 4 Ketten"
+    },
+    {
+     "fr": "Ils sont produits par les plasmocytes après stimulation par un antigène",
+     "en": "They are produced by plasma cells after stimulation by an antigen",
+     "de": "Sie werden nach Antigenstimulation von Plasmazellen gebildet"
+    },
+    {
+     "fr": "L'épitope est le site de liaison à l'antigène porté par l'anticorps",
+     "en": "The epitope is the antigen-binding site on the antibody",
+     "de": "Das Epitop ist die Antigenbindungsstelle des Antikörpers"
+    },
+    {
+     "fr": "Des anticorps monoclonaux ont tous le même paratope et reconnaissent un seul épitope",
+     "en": "Monoclonal antibodies all share one paratope and recognise a single epitope",
+     "de": "Monoklonale Antikörper haben alle dasselbe Paratop und erkennen ein einziges Epitop"
+    },
+    {
+     "fr": "Des anticorps polyclonaux sont toujours polyspécifiques",
+     "en": "Polyclonal antibodies are always polyspecific",
+     "de": "Polyklonale Antikörper sind immer polyspezifisch"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai : 2 chaînes lourdes + 2 chaînes légères.",
+     "en": "True: 2 heavy + 2 light chains.",
+     "de": "Richtig: 2 schwere + 2 leichte Ketten."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : c'est le paratope ; l'épitope est la partie de l'antigène reconnue.",
+     "en": "False: that is the paratope; the epitope is the part of the antigen recognised.",
+     "de": "Falsch: Das ist das Paratop; das Epitop ist der erkannte Teil des Antigens."
+    },
+    {
+     "fr": "Vrai : produits par un même clone de plasmocytes.",
+     "en": "True: produced by a single plasma-cell clone.",
+     "de": "Richtig: von einem einzigen Plasmazellklon gebildet."
+    },
+    {
+     "fr": "Faux : ils peuvent être monospécifiques (un seul antigène, plusieurs épitopes) ou polyspécifiques.",
+     "en": "False: they can be monospecific (one antigen, several epitopes) or polyspecific.",
+     "de": "Falsch: Sie können monospezifisch (ein Antigen, mehrere Epitope) oder polyspezifisch sein."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "b12-0106",
+   "chapter": {
+    "fr": "I. Notions importantes (anticorps, culture, sonde, types de résultats)",
+    "en": "I. Key notions (antibodies, culture, probes, result types)",
+    "de": "I. Grundbegriffe (Antikörper, Kultur, Sonden, Ergebnisarten)"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Protocole : prélèvement (+ dissociation si pluricellulaire) puis mise en culture. Lignée : population homogène, stable après mitoses, immortelle, mais dérive de souche.",
+    "en": "Protocol: sampling (+ dissociation if multicellular), then culture. Cell line: homogeneous, stable after mitoses, immortal, but strain drift.",
+    "de": "Protokoll: Entnahme (+ Dissoziation bei Vielzellern), dann Kultur. Zelllinie: homogen, stabil nach Mitosen, unsterblich, aber Stammdrift."
+   },
+   "stem": {
+    "fr": "Concernant la culture cellulaire et les lignées :",
+    "en": "Regarding cell culture and cell lines:",
+    "de": "Zu Zellkultur und Zelllinien:"
+   },
+   "options": [
+    {
+     "fr": "La culture vise une production in vitro / ex vivo de cellules dans un milieu contrôlé proche du milieu d'origine",
+     "en": "Culture aims at in vitro / ex vivo production of cells in a controlled medium close to the original environment",
+     "de": "Ziel ist die In-vitro-/Ex-vivo-Produktion von Zellen in einem kontrollierten, ursprungsnahen Milieu"
+    },
+    {
+     "fr": "Le milieu de culture apporte eau, sels minéraux, acides aminés, glucose, gaz, à pH et température optimaux et stériles",
+     "en": "The medium provides water, salts, amino acids, glucose, gases, at optimal pH and temperature, sterile",
+     "de": "Das Medium liefert Wasser, Salze, Aminosäuren, Glukose, Gase bei optimalem pH, Temperatur und Sterilität"
+    },
+    {
+     "fr": "Une lignée cellulaire a en théorie une capacité de division illimitée",
+     "en": "A cell line theoretically has unlimited division capacity",
+     "de": "Eine Zelllinie hat theoretisch unbegrenzte Teilungsfähigkeit"
+    },
+    {
+     "fr": "Les lignées subissent une sénescence rapide",
+     "en": "Cell lines undergo rapid senescence",
+     "de": "Zelllinien altern schnell (Seneszenz)"
+    },
+    {
+     "fr": "Leur inconvénient est la dérivation de souche",
+     "en": "Their drawback is strain drift",
+     "de": "Ihr Nachteil ist die Stammdrift"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : cellules immortelles (cancéreuses) ou immortalisées (virus, génie génétique).",
+     "en": "True: immortal (cancer) or immortalised (virus, genetic engineering) cells.",
+     "de": "Richtig: unsterbliche (Krebs-) oder immortalisierte (Virus, Gentechnik) Zellen."
+    },
+    {
+     "fr": "Faux : pas de sénescence, d'où une culture « facile ».",
+     "en": "False: no senescence, hence 'easy' culture.",
+     "de": "Falsch: keine Seneszenz, daher „einfache“ Kultur."
+    },
+    {
+     "fr": "Vrai : les cellules dérivent au fil des passages.",
+     "en": "True: cells drift over successive passages.",
+     "de": "Richtig: Die Zellen verändern sich über die Passagen."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ]
+  },
+  {
+   "id": "b12-0107",
+   "chapter": {
+    "fr": "I. Notions importantes (anticorps, culture, sonde, types de résultats)",
+    "en": "I. Key notions (antibodies, culture, probes, result types)",
+    "de": "I. Grundbegriffe (Antikörper, Kultur, Sonden, Ergebnisarten)"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Vrai : elle met en évidence un composé spécifique (ADN, ARN), ex. présence d'une séquence ou d'une mutation.",
+    "en": "True: it reveals a specific compound (DNA, RNA), e.g. a sequence or a mutation.",
+    "de": "Richtig: Sie weist eine spezifische Verbindung (DNA, RNA) nach, z. B. eine Sequenz oder Mutation."
+   },
+   "statement": {
+    "fr": "Une sonde est toujours spécifique ; elle peut être marquée radioactivement, par un tag fluorescent ou par une enzyme.",
+    "en": "A probe is always specific; it can be labelled radioactively, with a fluorescent tag or with an enzyme.",
+    "de": "Eine Sonde ist immer spezifisch; sie kann radioaktiv, mit Fluoreszenz-Tag oder mit einem Enzym markiert sein."
+   },
+   "answer": true
+  },
+  {
+   "id": "b12-0108",
+   "chapter": {
+    "fr": "I. Notions importantes (anticorps, culture, sonde, types de résultats)",
+    "en": "I. Key notions (antibodies, culture, probes, result types)",
+    "de": "I. Grundbegriffe (Antikörper, Kultur, Sonden, Ergebnisarten)"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Qualitatif : nature sans chiffre ; semi-quantitatif : ordre d'importance relatif ; quantitatif : valeur absolue.",
+    "en": "Qualitative: nature, no numbers; semi-quantitative: relative order; quantitative: absolute value.",
+    "de": "Qualitativ: Art ohne Zahl; semiquantitativ: relative Rangfolge; quantitativ: absoluter Wert."
+   },
+   "prompt": {
+    "fr": "Associez chaque type de résultat à son exemple.",
+    "en": "Match each result type with its example.",
+    "de": "Ordnen Sie jede Ergebnisart ihrem Beispiel zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Qualitatif",
+      "en": "Qualitative",
+      "de": "Qualitativ"
+     },
+     "right": {
+      "fr": "« La protéine A est présente »",
+      "en": "'Protein A is present'",
+      "de": "„Protein A ist vorhanden“"
+     }
+    },
+    {
+     "left": {
+      "fr": "Semi-quantitatif",
+      "en": "Semi-quantitative",
+      "de": "Semiquantitativ"
+     },
+     "right": {
+      "fr": "« Il y a plus de protéine dans l'échantillon 1 que dans le 2 »",
+      "en": "'There is more protein in sample 1 than in sample 2'",
+      "de": "„In Probe 1 ist mehr Protein als in Probe 2“"
+     }
+    },
+    {
+     "left": {
+      "fr": "Quantitatif",
+      "en": "Quantitative",
+      "de": "Quantitativ"
+     },
+     "right": {
+      "fr": "« La concentration est de 3 mM »",
+      "en": "'The concentration is 3 mM'",
+      "de": "„Die Konzentration beträgt 3 mM“"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b12-0109",
+   "chapter": {
+    "fr": "II. Centrifugation",
+    "en": "II. Centrifugation",
+    "de": "II. Zentrifugation"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Rotation rapide → sédimentation selon la masse ; le gradient de densité affine la séparation (vitesse liée à la différence de densité particule/solvant).",
+    "en": "Fast rotation → sedimentation by mass; a density gradient refines separation (speed depends on particle/solvent density difference).",
+    "de": "Schnelle Rotation → Sedimentation nach Masse; der Dichtegradient verfeinert die Trennung (Geschwindigkeit hängt vom Dichteunterschied ab)."
+   },
+   "stem": {
+    "fr": "Concernant la centrifugation :",
+    "en": "Regarding centrifugation:",
+    "de": "Zur Zentrifugation:"
+   },
+   "options": [
+    {
+     "fr": "La fraction solide sédimentée est le culot, la fraction liquide le surnageant",
+     "en": "The sedimented solid fraction is the pellet, the liquid one the supernatant",
+     "de": "Die sedimentierte feste Fraktion ist das Pellet, die flüssige der Überstand"
+    },
+    {
+     "fr": "Elle peut séparer les constituants cellulaires",
+     "en": "It can separate cell components",
+     "de": "Sie kann Zellbestandteile trennen"
+    },
+    {
+     "fr": "En gradient de densité, la concentration de saccharose ou de CsCl diminue vers le fond du tube",
+     "en": "In a density gradient, sucrose or CsCl concentration decreases toward the bottom",
+     "de": "Im Dichtegradienten nimmt die Saccharose- oder CsCl-Konzentration zum Boden hin ab"
+    },
+    {
+     "fr": "En gradient de densité, les particules migrent jusqu'à un milieu de densité comparable à la leur",
+     "en": "In a density gradient, particles migrate until they reach a medium of similar density",
+     "de": "Im Dichtegradienten wandern Partikel bis in ein Medium ähnlicher Dichte"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : ex. noyaux, mitochondries, microsomes, cytosol.",
+     "en": "True: e.g. nuclei, mitochondria, microsomes, cytosol.",
+     "de": "Richtig: z. B. Kerne, Mitochondrien, Mikrosomen, Zytosol."
+    },
+    {
+     "fr": "Faux : elle est croissante du haut vers le fond.",
+     "en": "False: it increases from top to bottom.",
+     "de": "Falsch: Sie nimmt von oben nach unten zu."
+    },
+    {
+     "fr": "Vrai : séparation plus fine en fractions.",
+     "en": "True: finer separation into fractions.",
+     "de": "Richtig: feinere Trennung in Fraktionen."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "b12-0110",
+   "chapter": {
+    "fr": "II. Centrifugation",
+    "en": "II. Centrifugation",
+    "de": "II. Zentrifugation"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les éléments les plus gros/lourds sédimentent en premier ; il faut augmenter la force pour faire tomber les plus petits.",
+    "en": "The largest/heaviest elements sediment first; more force is needed for smaller ones.",
+    "de": "Die größten/schwersten Elemente sedimentieren zuerst; für kleinere braucht man mehr Kraft."
+   },
+   "prompt": {
+    "fr": "Centrifugation différentielle d'un homogénat : remettez dans l'ordre les culots obtenus à vitesse croissante.",
+    "en": "Differential centrifugation of a homogenate: order the pellets obtained at increasing speed.",
+    "de": "Differentielle Zentrifugation eines Homogenats: Ordnen Sie die Pellets nach steigender Geschwindigkeit."
+   },
+   "steps": [
+    {
+     "fr": "Culot nucléaire (faible g, ~10 min)",
+     "en": "Nuclear pellet (low g, ~10 min)",
+     "de": "Kernpellet (niedrige g, ~10 min)"
+    },
+    {
+     "fr": "Culot mitochondrial (~10 000 g, 20 min)",
+     "en": "Mitochondrial pellet (~10,000 g, 20 min)",
+     "de": "Mitochondrienpellet (~10.000 g, 20 min)"
+    },
+    {
+     "fr": "Culot microsomal (100 000 g, 1 h)",
+     "en": "Microsomal pellet (100,000 g, 1 h)",
+     "de": "Mikrosomenpellet (100.000 g, 1 h)"
+    },
+    {
+     "fr": "Surnageant final : cytosol (protéines solubles)",
+     "en": "Final supernatant: cytosol (soluble proteins)",
+     "de": "Endüberstand: Zytosol (lösliche Proteine)"
+    }
+   ]
+  },
+  {
+   "id": "b12-0111",
+   "chapter": {
+    "fr": "II. Chromatographie",
+    "en": "II. Chromatography",
+    "de": "II. Chromatographie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La phase stationnaire retient plus ou moins les molécules de la phase mobile, ce qui change leur vitesse de passage dans la colonne.",
+    "en": "The stationary phase retains mobile-phase molecules to varying degrees, changing their speed through the column.",
+    "de": "Die stationäre Phase hält Moleküle der mobilen Phase unterschiedlich stark zurück und ändert so ihre Laufgeschwindigkeit."
+   },
+   "stem": {
+    "fr": "Concernant la chromatographie (principe général) :",
+    "en": "Regarding chromatography (general principle):",
+    "de": "Zur Chromatographie (allgemeines Prinzip):"
+   },
+   "options": [
+    {
+     "fr": "Elle repose sur des phénomènes d'adsorption et de partage",
+     "en": "It relies on adsorption and partition",
+     "de": "Sie beruht auf Adsorption und Verteilung"
+    },
+    {
+     "fr": "La phase stationnaire est la solution contenant les molécules à séparer",
+     "en": "The stationary phase is the solution containing the molecules to separate",
+     "de": "Die stationäre Phase ist die Lösung mit den zu trennenden Molekülen"
+    },
+    {
+     "fr": "Plus le volume d'éluant nécessaire est grand, plus l'interaction avec la phase stationnaire était forte",
+     "en": "The larger the eluent volume needed, the stronger the interaction with the stationary phase",
+     "de": "Je größer das benötigte Elutionsvolumen, desto stärker die Wechselwirkung mit der stationären Phase"
+    },
+    {
+     "fr": "Il existe des chromatographies selon la taille, la charge ou l'affinité",
+     "en": "There are chromatographies based on size, charge or affinity",
+     "de": "Es gibt Chromatographien nach Größe, Ladung oder Affinität"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : c'est la phase mobile ; la phase stationnaire est dans la colonne.",
+     "en": "False: that is the mobile phase; the stationary phase is in the column.",
+     "de": "Falsch: Das ist die mobile Phase; die stationäre Phase ist in der Säule."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : exclusion stérique, échangeuse d'ions, affinité.",
+     "en": "True: size exclusion, ion exchange, affinity.",
+     "de": "Richtig: Größenausschluss, Ionenaustausch, Affinität."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "b12-0112",
+   "chapter": {
+    "fr": "II. Chromatographie",
+    "en": "II. Chromatography",
+    "de": "II. Chromatographie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Exclusion stérique : séparation selon la taille ; première fraction = plus grosses, dernière = plus petites. L'axe important du chromatogramme est le volume d'élution.",
+    "en": "Size exclusion: separation by size; first fraction = largest, last = smallest. The key chromatogram axis is elution volume.",
+    "de": "Größenausschluss: Trennung nach Größe; erste Fraktion = größte, letzte = kleinste. Wichtige Achse: Elutionsvolumen."
+   },
+   "stem": {
+    "fr": "En chromatographie d'exclusion stérique :",
+    "en": "In size-exclusion chromatography:",
+    "de": "Bei der Größenausschlusschromatographie:"
+   },
+   "options": [
+    {
+     "fr": "Les plus grosses protéines sortent en premier",
+     "en": "The largest proteins elute first",
+     "de": "Die größten Proteine eluieren zuerst"
+    },
+    {
+     "fr": "Les petites protéines se perdent dans les canaux des billes et sortent plus tard",
+     "en": "Small proteins get lost in the bead channels and elute later",
+     "de": "Kleine Proteine verirren sich in den Kanälen der Kügelchen und eluieren später"
+    },
+    {
+     "fr": "L'élution se fait par ordre de poids moléculaire croissant",
+     "en": "Elution is in increasing order of molecular weight",
+     "de": "Die Elution erfolgt nach steigendem Molekulargewicht"
+    },
+    {
+     "fr": "Une droite d'étalonnage (protéines de masse connue) permet de déduire la masse d'une protéine inconnue à partir de son volume d'élution",
+     "en": "A calibration line (proteins of known mass) lets you deduce an unknown protein's mass from its elution volume",
+     "de": "Eine Eichgerade (Proteine bekannter Masse) erlaubt es, aus dem Elutionsvolumen die Masse eines unbekannten Proteins abzuleiten"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai : exclues des billes, elles passent vite.",
+     "en": "True: excluded from the beads, they pass quickly.",
+     "de": "Richtig: Von den Kügelchen ausgeschlossen, laufen sie schnell durch."
+    },
+    {
+     "fr": "Vrai : « labyrinthe ».",
+     "en": "True: the 'maze'.",
+     "de": "Richtig: das „Labyrinth“."
+    },
+    {
+     "fr": "Faux : par ordre décroissant.",
+     "en": "False: in decreasing order.",
+     "de": "Falsch: nach abnehmendem Molekulargewicht."
+    },
+    {
+     "fr": "Vrai : ex. PrP native (34 kDa) identifiée au pic 2.",
+     "en": "True: e.g. native PrP (34 kDa) identified as peak 2.",
+     "de": "Richtig: z. B. natives PrP (34 kDa) als Peak 2 identifiziert."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "b12-0113",
+   "chapter": {
+    "fr": "II. Chromatographie",
+    "en": "II. Chromatography",
+    "de": "II. Chromatographie"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "pH < pHi : charge +, pH = pHi : neutre, pH > pHi : charge −. Échangeuse d'anions = support +, retient les molécules −.",
+    "en": "pH < pI: positive, pH = pI: neutral, pH > pI: negative. Anion exchanger = positive support, retains negative molecules.",
+    "de": "pH < pI: positiv, pH = pI: neutral, pH > pI: negativ. Anionenaustauscher = positiver Träger, hält negative Moleküle."
+   },
+   "stem": {
+    "fr": "Une protéine de pHi = 5 est chromatographiée à pH 7. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "A protein with pI = 5 is run at pH 7. Which statement(s) is (are) correct?",
+    "de": "Ein Protein mit pI = 5 wird bei pH 7 chromatographiert. Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "La protéine est chargée négativement",
+     "en": "The protein is negatively charged",
+     "de": "Das Protein ist negativ geladen"
+    },
+    {
+     "fr": "Elle est retenue par une échangeuse d'anions (phase stationnaire +)",
+     "en": "It is retained by an anion exchanger (positive stationary phase)",
+     "de": "Sie wird von einem Anionenaustauscher (positive stationäre Phase) zurückgehalten"
+    },
+    {
+     "fr": "Elle est retenue par une échangeuse de cations (phase stationnaire −)",
+     "en": "It is retained by a cation exchanger (negative stationary phase)",
+     "de": "Sie wird von einem Kationenaustauscher (negative stationäre Phase) zurückgehalten"
+    },
+    {
+     "fr": "On l'élue avec une concentration croissante de sel (ex. NaCl)",
+     "en": "It is eluted with increasing salt concentration (e.g. NaCl)",
+     "de": "Sie wird mit steigender Salzkonzentration (z. B. NaCl) eluiert"
+    },
+    {
+     "fr": "Les protéines qui interagissent le plus fortement sortent en premier",
+     "en": "The most strongly interacting proteins elute first",
+     "de": "Die am stärksten wechselwirkenden Proteine eluieren zuerst"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai : pH > pHi → charge négative.",
+     "en": "True: pH > pI → negative charge.",
+     "de": "Richtig: pH > pI → negative Ladung."
+    },
+    {
+     "fr": "Vrai : les opposés s'attirent.",
+     "en": "True: opposites attract.",
+     "de": "Richtig: Gegensätze ziehen sich an."
+    },
+    {
+     "fr": "Faux : une échangeuse de cations retient les molécules positives.",
+     "en": "False: a cation exchanger retains positive molecules.",
+     "de": "Falsch: Ein Kationenaustauscher hält positive Moleküle zurück."
+    },
+    {
+     "fr": "Vrai : le sel « chasse » les protéines fixées.",
+     "en": "True: the salt displaces the bound proteins.",
+     "de": "Richtig: Das Salz verdrängt die gebundenen Proteine."
+    },
+    {
+     "fr": "Faux : ordre inverse de l'affinité ; elles sortent en dernier.",
+     "en": "False: reverse order of affinity; they elute last.",
+     "de": "Falsch: umgekehrte Reihenfolge der Affinität; sie eluieren zuletzt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ]
+  },
+  {
+   "id": "b12-0114",
+   "chapter": {
+    "fr": "II. Chromatographie",
+    "en": "II. Chromatography",
+    "de": "II. Chromatographie"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Vrai : moins de sel pour éluer = interaction plus faible. Chromatogramme A (bande 1) : un seul pic = protéine virale pure ; B : 3 pics = mélange.",
+    "en": "True: less salt to elute = weaker interaction. Chromatogram A (band 1): single peak = pure viral protein; B: 3 peaks = mixture.",
+    "de": "Richtig: weniger Salz zum Eluieren = schwächere Wechselwirkung. A (Bande 1): ein Peak = reines Virusprotein; B: 3 Peaks = Gemisch."
+   },
+   "statement": {
+    "fr": "Dans l'exemple du virus Rv-A2 (échangeuse d'anions), le pic 1 du chromatogramme B a nécessité moins de NaCl que le pic 3 : ses protéines interagissent moins avec la phase stationnaire.",
+    "en": "In the Rv-A2 virus example (anion exchange), peak 1 of chromatogram B needed less NaCl than peak 3: its proteins interact less with the stationary phase.",
+    "de": "Im Beispiel Virus Rv-A2 (Anionenaustausch) brauchte Peak 1 in Chromatogramm B weniger NaCl als Peak 3: seine Proteine wechselwirken schwächer mit der stationären Phase."
+   },
+   "answer": true
+  },
+  {
+   "id": "b12-0115",
+   "chapter": {
+    "fr": "II. Chromatographie",
+    "en": "II. Chromatography",
+    "de": "II. Chromatographie"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Vrai : ordre inverse de l'affinité ; la dernière fraction contient les protéines les plus liées (ex. ligand = anticorps).",
+    "en": "True: reverse order of affinity; the last fraction holds the most tightly bound proteins (e.g. antibody ligand).",
+    "de": "Richtig: umgekehrte Reihenfolge der Affinität; die letzte Fraktion enthält die am stärksten gebundenen Proteine (z. B. Antikörper als Ligand)."
+   },
+   "statement": {
+    "fr": "En chromatographie d'affinité, la première fraction contient les protéines qui n'interagissent pas avec le ligand.",
+    "en": "In affinity chromatography, the first fraction contains proteins that do not interact with the ligand.",
+    "de": "Bei der Affinitätschromatographie enthält die erste Fraktion die Proteine, die nicht mit dem Liganden wechselwirken."
+   },
+   "answer": true
+  },
+  {
+   "id": "b12-0116",
+   "chapter": {
+    "fr": "II. Chromatographie",
+    "en": "II. Chromatography",
+    "de": "II. Chromatographie"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Bien identifier le critère de chaque technique pour savoir ce qu'on a le droit de conclure.",
+    "en": "Identify each technique's criterion to know what you may conclude.",
+    "de": "Das Kriterium jeder Technik kennen, um zu wissen, was man folgern darf."
+   },
+   "prompt": {
+    "fr": "Associez chaque technique à son critère de séparation.",
+    "en": "Match each technique with its separation criterion.",
+    "de": "Ordnen Sie jeder Technik ihr Trennkriterium zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Chromatographie d'exclusion stérique",
+      "en": "Size-exclusion chromatography",
+      "de": "Größenausschlusschromatographie"
+     },
+     "right": {
+      "fr": "Taille (encombrement stérique)",
+      "en": "Size (steric bulk)",
+      "de": "Größe (sterischer Platzbedarf)"
+     }
+    },
+    {
+     "left": {
+      "fr": "Chromatographie échangeuse d'ions",
+      "en": "Ion-exchange chromatography",
+      "de": "Ionenaustauschchromatographie"
+     },
+     "right": {
+      "fr": "Charge",
+      "en": "Charge",
+      "de": "Ladung"
+     }
+    },
+    {
+     "left": {
+      "fr": "Chromatographie d'affinité",
+      "en": "Affinity chromatography",
+      "de": "Affinitätschromatographie"
+     },
+     "right": {
+      "fr": "Affinité pour un ligand",
+      "en": "Affinity for a ligand",
+      "de": "Affinität zu einem Liganden"
+     }
+    },
+    {
+     "left": {
+      "fr": "Spectrométrie de masse",
+      "en": "Mass spectrometry",
+      "de": "Massenspektrometrie"
+     },
+     "right": {
+      "fr": "Rapport masse/charge (m/z) de molécules ionisées",
+      "en": "Mass-to-charge ratio (m/z) of ionised molecules",
+      "de": "Masse-Ladungs-Verhältnis (m/z) ionisierter Moleküle"
+     }
+    },
+    {
+     "left": {
+      "fr": "SDS-PAGE",
+      "en": "SDS-PAGE",
+      "de": "SDS-PAGE"
+     },
+     "right": {
+      "fr": "Masse moléculaire uniquement",
+      "en": "Molecular mass only",
+      "de": "Nur Molekülmasse"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b12-0117",
+   "chapter": {
+    "fr": "II. Spectrométrie de masse",
+    "en": "II. Mass spectrometry",
+    "de": "II. Massenspektrometrie"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Une même protéine peut donner plusieurs pics (ions +1, +2…), ex. insuline, β-lactoglobuline.",
+    "en": "One protein can give several peaks (+1, +2… ions), e.g. insulin, β-lactoglobulin.",
+    "de": "Ein Protein kann mehrere Peaks geben (+1-, +2-Ionen…), z. B. Insulin, β-Lactoglobulin."
+   },
+   "front": {
+    "fr": "Spectrométrie de masse : principe et type de résultat ?",
+    "en": "Mass spectrometry: principle and result type?",
+    "de": "Massenspektrometrie: Prinzip und Ergebnisart?"
+   },
+   "back": {
+    "fr": "Sépare précisément des molécules ionisées selon leur rapport masse/charge (m/z). Chaque pic = un rapport m/z. Approche qualitative ou semi-quantitative.",
+    "en": "Precisely separates ionised molecules by mass-to-charge ratio (m/z). Each peak = one m/z. Qualitative or semi-quantitative approach.",
+    "de": "Trennt ionisierte Moleküle präzise nach Masse/Ladung (m/z). Jeder Peak = ein m/z-Wert. Qualitativer oder semiquantitativer Ansatz."
+   }
+  },
+  {
+   "id": "b12-0118",
+   "chapter": {
+    "fr": "II. Électrophorèse",
+    "en": "II. Electrophoresis",
+    "de": "II. Elektrophorese"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Étapes : dépôt dans un gel, courant électrique, révélation (colorant, anticorps). Toujours repérer le sens de migration et ce qui est révélé.",
+    "en": "Steps: load gel, apply current, reveal (stain, antibodies). Always check migration direction and what is revealed.",
+    "de": "Schritte: Gel beladen, Strom anlegen, sichtbar machen (Farbstoff, Antikörper). Immer Laufrichtung und Nachweis prüfen."
+   },
+   "stem": {
+    "fr": "Concernant l'électrophorèse :",
+    "en": "Regarding electrophoresis:",
+    "de": "Zur Elektrophorese:"
+   },
+   "options": [
+    {
+     "fr": "Elle sépare les molécules selon leur masse, leur volume et leur charge",
+     "en": "It separates molecules by mass, volume and charge",
+     "de": "Sie trennt Moleküle nach Masse, Volumen und Ladung"
+    },
+    {
+     "fr": "Le gel (agarose, polyacrylamide) forme un maillage qui freine les grosses molécules",
+     "en": "The gel (agarose, polyacrylamide) forms a mesh that slows large molecules",
+     "de": "Das Gel (Agarose, Polyacrylamid) bildet ein Netz, das große Moleküle bremst"
+    },
+    {
+     "fr": "Plus une bande a migré loin, plus la molécule est lourde",
+     "en": "The further a band has migrated, the heavier the molecule",
+     "de": "Je weiter eine Bande gewandert ist, desto schwerer ist das Molekül"
+    },
+    {
+     "fr": "Un marqueur de taille permet une estimation semi-quantitative de la masse",
+     "en": "A size marker allows a semi-quantitative estimate of mass",
+     "de": "Ein Größenmarker erlaubt eine semiquantitative Massenschätzung"
+    },
+    {
+     "fr": "Une protéine plus petite que prévu peut évoquer un clivage ou un problème de transcription/traduction",
+     "en": "A protein smaller than expected may suggest cleavage or a transcription/translation problem",
+     "de": "Ein kleiner als erwartetes Protein kann auf Spaltung oder ein Transkriptions-/Translationsproblem hinweisen"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai : à retenir.",
+     "en": "True: key point.",
+     "de": "Richtig: merken."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : plus c'est loin, plus c'est léger.",
+     "en": "False: further = lighter.",
+     "de": "Falsch: weiter = leichter."
+    },
+    {
+     "fr": "Vrai : on détermine « à peu près » la taille.",
+     "en": "True: size is estimated 'roughly'.",
+     "de": "Richtig: Die Größe wird „ungefähr“ bestimmt."
+    },
+    {
+     "fr": "Vrai : détection d'une grosse anomalie.",
+     "en": "True: detection of a major anomaly.",
+     "de": "Richtig: Erkennung einer groben Anomalie."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "id": "b12-0119",
+   "chapter": {
+    "fr": "II. Électrophorèse",
+    "en": "II. Electrophoresis",
+    "de": "II. Elektrophorese"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Le courant fait migrer les molécules à travers le maillage ; on révèle ensuite les bandes.",
+    "en": "The current drives molecules through the mesh; bands are then revealed.",
+    "de": "Der Strom treibt die Moleküle durch das Netz; danach werden die Banden sichtbar gemacht."
+   },
+   "prompt": {
+    "fr": "Remettez dans l'ordre les étapes d'une électrophorèse.",
+    "en": "Put the steps of electrophoresis in order.",
+    "de": "Bringen Sie die Schritte der Elektrophorese in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Prélèvement de l'échantillon",
+     "en": "Sample collection",
+     "de": "Probenentnahme"
+    },
+    {
+     "fr": "Dépôt dans un gel de polymère (agarose, polyacrylamide)",
+     "en": "Loading into a polymer gel (agarose, polyacrylamide)",
+     "de": "Auftragen auf ein Polymergel (Agarose, Polyacrylamid)"
+    },
+    {
+     "fr": "Application d'un courant électrique",
+     "en": "Applying an electric current",
+     "de": "Anlegen eines elektrischen Stroms"
+    },
+    {
+     "fr": "Révélation des molécules (colorants, anticorps spécifiques)",
+     "en": "Revealing the molecules (stains, specific antibodies)",
+     "de": "Sichtbarmachen der Moleküle (Farbstoffe, spezifische Antikörper)"
+    }
+   ]
+  },
+  {
+   "id": "b12-0120",
+   "chapter": {
+    "fr": "II. SDS-PAGE",
+    "en": "II. SDS-PAGE",
+    "de": "II. SDS-PAGE"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "SDS-PAGE = électrophorèse avec moins de variables : séparation selon la seule masse moléculaire, sauf si des ponts disulfures persistent (sans agent réducteur).",
+    "en": "SDS-PAGE = electrophoresis with fewer variables: separation by molecular mass only, unless disulfide bridges remain (no reducing agent).",
+    "de": "SDS-PAGE = Elektrophorese mit weniger Variablen: Trennung nur nach Molekülmasse, sofern keine Disulfidbrücken bleiben (ohne Reduktionsmittel)."
+   },
+   "stem": {
+    "fr": "Concernant le SDS-PAGE :",
+    "en": "Regarding SDS-PAGE:",
+    "de": "Zu SDS-PAGE:"
+   },
+   "options": [
+    {
+     "fr": "Le SDS est un agent dénaturant qui supprime les liaisons faibles",
+     "en": "SDS is a denaturing agent that breaks weak bonds",
+     "de": "SDS ist ein denaturierendes Mittel, das schwache Bindungen aufbricht"
+    },
+    {
+     "fr": "Le SDS charge négativement les protéines, qui migrent toutes vers le pôle positif",
+     "en": "SDS gives proteins a negative charge, so they all migrate to the positive pole",
+     "de": "SDS lädt Proteine negativ, sodass alle zum Pluspol wandern"
+    },
+    {
+     "fr": "Le SDS rompt les ponts disulfures",
+     "en": "SDS breaks disulfide bridges",
+     "de": "SDS spaltet Disulfidbrücken"
+    },
+    {
+     "fr": "En SDS-PAGE, on peut comparer la charge native des protéines",
+     "en": "In SDS-PAGE, the native charge of proteins can be compared",
+     "de": "Bei SDS-PAGE kann man die native Ladung der Proteine vergleichen"
+    },
+    {
+     "fr": "Il permet de savoir si une protéine a des sous-unités égales (homo-) ou inégales (hétéro-)",
+     "en": "It shows whether a protein has identical (homo-) or different (hetero-) subunits",
+     "de": "Es zeigt, ob ein Protein gleiche (homo-) oder ungleiche (hetero-) Untereinheiten hat"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai : la protéine perd sa structure 3D (linéarisée).",
+     "en": "True: the protein loses its 3D structure (linearised).",
+     "de": "Richtig: Das Protein verliert seine 3D-Struktur (linearisiert)."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : il faut ajouter un agent réducteur pour les rompre.",
+     "en": "False: a reducing agent must be added to break them.",
+     "de": "Falsch: Dazu braucht man ein Reduktionsmittel."
+    },
+    {
+     "fr": "Faux : le SDS masque les charges ; seule la masse compte.",
+     "en": "False: SDS masks charges; only mass matters.",
+     "de": "Falsch: SDS maskiert die Ladungen; nur die Masse zählt."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ]
+  },
+  {
+   "id": "b12-0121",
+   "chapter": {
+    "fr": "II. SDS-PAGE",
+    "en": "II. SDS-PAGE",
+    "de": "II. SDS-PAGE"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Une seule bande à la moitié de la masse native : la protéine est un homodimère. Toujours vérifier SDS, ponts disulfures et pureté.",
+    "en": "A single band at half the native mass: the protein is a homodimer. Always check SDS, disulfides and purity.",
+    "de": "Eine Bande bei der halben nativen Masse: Homodimer. Immer SDS, Disulfidbrücken und Reinheit prüfen."
+   },
+   "prompt": {
+    "fr": "Une protéine X purifiée de 180 kDa, sans pont disulfure, donne en SDS-PAGE une seule bande à 90 kDa. Combien de sous-unités (identiques) possède-t-elle ?",
+    "en": "A purified 180 kDa protein X, with no disulfide bridges, gives a single 90 kDa band on SDS-PAGE. How many (identical) subunits does it have?",
+    "de": "Ein gereinigtes 180-kDa-Protein X ohne Disulfidbrücken ergibt in der SDS-PAGE eine einzige Bande bei 90 kDa. Wie viele (identische) Untereinheiten hat es?"
+   },
+   "answer": 2,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Conditions dénaturantes, pas de ponts S–S, échantillon pur : 180 / 90 = 2 sous-unités identiques → homodimère.",
+    "en": "Denaturing conditions, no S–S bridges, pure sample: 180 / 90 = 2 identical subunits → homodimer.",
+    "de": "Denaturierende Bedingungen, keine S–S-Brücken, reine Probe: 180 / 90 = 2 identische Untereinheiten → Homodimer."
+   }
+  },
+  {
+   "id": "b12-0122",
+   "chapter": {
+    "fr": "III. Western blot",
+    "en": "III. Western blot",
+    "de": "III. Western Blot"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "SDS-PAGE révèle tout l'échantillon ; le Western blot détecte une protéine précise grâce aux anticorps.",
+    "en": "SDS-PAGE reveals the whole sample; the Western blot detects one specific protein with antibodies.",
+    "de": "SDS-PAGE zeigt die gesamte Probe; der Western Blot weist mit Antikörpern ein bestimmtes Protein nach."
+   },
+   "prompt": {
+    "fr": "Remettez dans l'ordre les étapes d'un Western blot.",
+    "en": "Put the steps of a Western blot in order.",
+    "de": "Bringen Sie die Schritte eines Western Blots in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Électrophorèse des protéines sur gel",
+     "en": "Gel electrophoresis of the proteins",
+     "de": "Gelelektrophorese der Proteine"
+    },
+    {
+     "fr": "Transfert des protéines du gel sur une membrane",
+     "en": "Transfer of the proteins from gel to a membrane",
+     "de": "Übertragung der Proteine vom Gel auf eine Membran"
+    },
+    {
+     "fr": "Révélation spécifique par des anticorps",
+     "en": "Specific detection with antibodies",
+     "de": "Spezifischer Nachweis mit Antikörpern"
+    }
+   ]
+  },
+  {
+   "id": "b12-0123",
+   "chapter": {
+    "fr": "III. Western blot",
+    "en": "III. Western blot",
+    "de": "III. Western Blot"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le WB permet de conclure sur la présence/absence d'une protéine, sa masse (semi-quantitatif) et son compartiment (PM, Cyto, PN, lysat total).",
+    "en": "WB tells presence/absence of a protein, its mass (semi-quantitative) and its compartment (mitochondrial, cytosolic, nuclear, total lysate).",
+    "de": "Der WB zeigt An-/Abwesenheit, Masse (semiquantitativ) und Kompartiment (mitochondrial, zytosolisch, nukleär, Gesamtlysat)."
+   },
+   "prompt": {
+    "fr": "Western blot sur fractions cellulaires : associez chaque protéine marqueur à son compartiment.",
+    "en": "Western blot of cell fractions: match each marker protein with its compartment.",
+    "de": "Western Blot von Zellfraktionen: Ordnen Sie jedes Markerprotein seinem Kompartiment zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "COX3",
+      "en": "COX3",
+      "de": "COX3"
+     },
+     "right": {
+      "fr": "Mitochondrie",
+      "en": "Mitochondrion",
+      "de": "Mitochondrium"
+     }
+    },
+    {
+     "left": {
+      "fr": "c-JUN",
+      "en": "c-JUN",
+      "de": "c-JUN"
+     },
+     "right": {
+      "fr": "Noyau",
+      "en": "Nucleus",
+      "de": "Zellkern"
+     }
+    },
+    {
+     "left": {
+      "fr": "GAPDH",
+      "en": "GAPDH",
+      "de": "GAPDH"
+     },
+     "right": {
+      "fr": "Cytosol",
+      "en": "Cytosol",
+      "de": "Zytosol"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b12-0124",
+   "chapter": {
+    "fr": "III. Immunoprécipitation et co-immunoprécipitation",
+    "en": "III. Immunoprecipitation and co-immunoprecipitation",
+    "de": "III. Immunpräzipitation und Ko-Immunpräzipitation"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Co-IP : interaction certaine, mais directe ou indirecte selon le milieu. Toujours vérifier les colonnes contrôle.",
+    "en": "Co-IP: interaction is certain, but direct or indirect depending on the medium. Always check control lanes.",
+    "de": "Ko-IP: Interaktion sicher, aber direkt oder indirekt je nach Milieu. Immer Kontrollspuren prüfen."
+   },
+   "stem": {
+    "fr": "Concernant l'immunoprécipitation (IP) et la co-immunoprécipitation (co-IP) :",
+    "en": "Regarding immunoprecipitation (IP) and co-immunoprecipitation (co-IP):",
+    "de": "Zur Immunpräzipitation (IP) und Ko-Immunpräzipitation (Ko-IP):"
+   },
+   "options": [
+    {
+     "fr": "L'IP utilise des anticorps alourdis spécifiques d'une protéine, qu'on fait couler par centrifugation",
+     "en": "IP uses weighted antibodies specific to one protein, pulled down by centrifugation",
+     "de": "IP nutzt beschwerte, proteinspezifische Antikörper, die durch Zentrifugation absinken"
+    },
+    {
+     "fr": "L'échantillon immunoprécipité est ensuite analysé en Western blot",
+     "en": "The immunoprecipitated sample is then analysed by Western blot",
+     "de": "Die präzipitierte Probe wird anschließend per Western Blot analysiert"
+    },
+    {
+     "fr": "En co-IP, on précipite une protéine et on en révèle une autre",
+     "en": "In co-IP, one protein is precipitated and another is revealed",
+     "de": "Bei der Ko-IP wird ein Protein präzipitiert und ein anderes nachgewiesen"
+    },
+    {
+     "fr": "Une co-IP positive prouve toujours une interaction directe",
+     "en": "A positive co-IP always proves a direct interaction",
+     "de": "Eine positive Ko-IP beweist immer eine direkte Interaktion"
+    },
+    {
+     "fr": "La colocalisation en immunofluorescence apporte la même certitude d'interaction que la co-IP",
+     "en": "Colocalisation by immunofluorescence gives the same certainty of interaction as co-IP",
+     "de": "Kolokalisation in der Immunfluoreszenz gibt dieselbe Interaktionssicherheit wie die Ko-IP"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c'est une méthode de purification.",
+     "en": "True: it is a purification method.",
+     "de": "Richtig: eine Reinigungsmethode."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : cela prouve une interaction physique.",
+     "en": "True: this proves a physical interaction.",
+     "de": "Richtig: Das beweist eine physikalische Interaktion."
+    },
+    {
+     "fr": "Faux : elle peut être indirecte (protéine pont), sauf en milieu purifié avec seulement les deux protéines.",
+     "en": "False: it may be indirect (bridging protein), unless in a purified medium with only the two proteins.",
+     "de": "Falsch: Sie kann indirekt sein (Brückenprotein), außer im gereinigten Milieu mit nur den zwei Proteinen."
+    },
+    {
+     "fr": "Faux : colocalisation ≠ interaction.",
+     "en": "False: colocalisation ≠ interaction.",
+     "de": "Falsch: Kolokalisation ≠ Interaktion."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "b12-0125",
+   "chapter": {
+    "fr": "III. Immunofluorescence et immunohistochimie",
+    "en": "III. Immunofluorescence and immunohistochemistry",
+    "de": "III. Immunfluoreszenz und Immunhistochemie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L'immunofluorescence localise une protéine, compare des tissus, oriente sur son rôle, montre des colocalisations ou des anomalies de localisation.",
+    "en": "Immunofluorescence localises a protein, compares tissues, hints at its role, shows colocalisation or mislocalisation.",
+    "de": "Immunfluoreszenz lokalisiert ein Protein, vergleicht Gewebe, gibt Hinweise auf die Funktion, zeigt Kolokalisation oder Fehllokalisation."
+   },
+   "stem": {
+    "fr": "Concernant l'immunofluorescence :",
+    "en": "Regarding immunofluorescence:",
+    "de": "Zur Immunfluoreszenz:"
+   },
+   "options": [
+    {
+     "fr": "En immunofluorescence indirecte, l'anticorps secondaire est spécifique de l'anticorps primaire et porte le fluorochrome",
+     "en": "In indirect immunofluorescence, the secondary antibody is specific to the primary and carries the fluorochrome",
+     "de": "Bei indirekter Immunfluoreszenz ist der Sekundärantikörper gegen den Primärantikörper gerichtet und trägt das Fluorochrom"
+    },
+    {
+     "fr": "L'immunofluorescence indirecte donne une luminosité plus forte et coûte moins cher",
+     "en": "Indirect immunofluorescence gives a brighter signal and costs less",
+     "de": "Indirekte Immunfluoreszenz liefert ein helleres Signal und ist billiger"
+    },
+    {
+     "fr": "Un rinçage élimine les anticorps non fixés",
+     "en": "Rinsing removes unbound antibodies",
+     "de": "Ein Waschschritt entfernt ungebundene Antikörper"
+    },
+    {
+     "fr": "Le DAPI marque spécifiquement l'ADN, donc le noyau",
+     "en": "DAPI specifically labels DNA, hence the nucleus",
+     "de": "DAPI markiert spezifisch DNA, also den Zellkern"
+    },
+    {
+     "fr": "Deux protéines qui colocalisent interagissent forcément",
+     "en": "Two colocalising proteins necessarily interact",
+     "de": "Zwei kolokalisierende Proteine interagieren zwangsläufig"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : pas besoin de greffer un fluorochrome sur chaque anticorps spécifique.",
+     "en": "True: no need to attach a fluorochrome to each specific antibody.",
+     "de": "Richtig: Kein Fluorochrom an jeden spezifischen Antikörper koppeln nötig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : colocalisation ≠ interaction.",
+     "en": "False: colocalisation ≠ interaction.",
+     "de": "Falsch: Kolokalisation ≠ Interaktion."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "b12-0126",
+   "chapter": {
+    "fr": "III. Immunofluorescence et immunohistochimie",
+    "en": "III. Immunofluorescence and immunohistochemistry",
+    "de": "III. Immunfluoreszenz und Immunhistochemie"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Vrai : même lecture que l'immunofluorescence (localisation, colocalisation), mais avec une coloration enzymatique.",
+    "en": "True: read like immunofluorescence (localisation, colocalisation), but with enzymatic staining.",
+    "de": "Richtig: Auswertung wie Immunfluoreszenz (Lokalisation, Kolokalisation), aber mit enzymatischer Färbung."
+   },
+   "statement": {
+    "fr": "En immunohistochimie, l'anticorps est couplé à une enzyme qui convertit un substrat incolore en produit coloré visible au microscope.",
+    "en": "In immunohistochemistry, the antibody is coupled to an enzyme that converts a colourless substrate into a coloured product visible under the microscope.",
+    "de": "In der Immunhistochemie ist der Antikörper an ein Enzym gekoppelt, das ein farbloses Substrat in ein sichtbares farbiges Produkt umwandelt."
+   },
+   "answer": true
+  },
+  {
+   "id": "b12-0127",
+   "chapter": {
+    "fr": "III. Cytométrie en flux",
+    "en": "III. Flow cytometry",
+    "de": "III. Durchflusszytometrie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Technique de tri : % de cellules positives et niveau d'expression ; résultats en nuages de points avec % ou en courbes d'intensité.",
+    "en": "Sorting technique: % positive cells and expression level; results as dot plots with % or intensity histograms.",
+    "de": "Sortiertechnik: % positive Zellen und Expressionsniveau; Ergebnisse als Punktwolken mit % oder Intensitätskurven."
+   },
+   "stem": {
+    "fr": "Concernant la cytométrie en flux :",
+    "en": "Regarding flow cytometry:",
+    "de": "Zur Durchflusszytometrie:"
+   },
+   "options": [
+    {
+     "fr": "Des anticorps couplés à des fluorochromes marquent des cellules via un épitope spécifique",
+     "en": "Fluorochrome-coupled antibodies label cells via a specific epitope",
+     "de": "Fluorochrom-gekoppelte Antikörper markieren Zellen über ein spezifisches Epitop"
+    },
+    {
+     "fr": "Les cellules passent une par une devant un laser",
+     "en": "Cells pass one by one in front of a laser",
+     "de": "Die Zellen passieren einzeln einen Laser"
+    },
+    {
+     "fr": "Elle donne une mesure semi-quantitative de la quantité de protéine par cellule",
+     "en": "It gives a semi-quantitative measure of protein amount per cell",
+     "de": "Sie liefert ein semiquantitatives Maß der Proteinmenge pro Zelle"
+    },
+    {
+     "fr": "Elle permet de compter le pourcentage de cellules positives dans une population",
+     "en": "It can count the percentage of positive cells in a population",
+     "de": "Sie kann den Anteil positiver Zellen in einer Population bestimmen"
+    },
+    {
+     "fr": "Elle localise une protéine dans un compartiment cellulaire",
+     "en": "It localises a protein within a cell compartment",
+     "de": "Sie lokalisiert ein Protein in einem Zellkompartiment"
+    }
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : selon l'intensité du marquage.",
+     "en": "True: based on labelling intensity.",
+     "de": "Richtig: nach der Markierungsintensität."
+    },
+    {
+     "fr": "Vrai : ex. cellules en apoptose.",
+     "en": "True: e.g. apoptotic cells.",
+     "de": "Richtig: z. B. apoptotische Zellen."
+    },
+    {
+     "fr": "Faux : c'est le rôle de l'immunofluorescence ; la cytométrie trie et compte les cellules.",
+     "en": "False: that is immunofluorescence's job; cytometry sorts and counts cells.",
+     "de": "Falsch: Das leistet die Immunfluoreszenz; die Zytometrie sortiert und zählt Zellen."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ ]
+}

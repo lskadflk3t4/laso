@@ -1,0 +1,1326 @@
+{
+ "id": "diapo-pr-cours-6",
+ "file": "Diapo PR cours 6.md",
+ "driveId": "1wAwXC3EFrpxPOnIOI1OSzF1qLOLB3fUN",
+ "subject": "biocell",
+ "kind": "diapo",
+ "title": {
+  "fr": "Méthodes d’étude et biologie moléculaire (cours 6 – diaporama de tutorat)",
+  "en": "Study methods and molecular biology (lecture 6 – tutoring slides)",
+  "de": "Untersuchungsmethoden und Molekularbiologie (Kurs 6 – Tutoriumsfolien)"
+ },
+ "keypoints": [
+  {
+   "fr": "Hybridation : appariement de simples brins complémentaires ; nécessite une dénaturation et une sonde marquée d’une séquence connue.",
+   "en": "Hybridization: pairing of complementary single strands; requires denaturation and a labeled probe of a known sequence.",
+   "de": "Hybridisierung: Paarung komplementärer Einzelstränge; erfordert Denaturierung und eine markierte Sonde bekannter Sequenz."
+  },
+  {
+   "fr": "Plus de G-C → Tm plus élevée ; forte stringence (T° élevée, peu de sel) défavorise les hétéroduplexes.",
+   "en": "More G-C → higher Tm; high stringency disfavors heteroduplexes.",
+   "de": "Mehr G-C → höhere Tm; hohe Stringenz benachteiligt Heteroduplexe."
+  },
+  {
+   "fr": "Électrophorèse : l’ADN (négatif) migre vers le + ; BET pour l’ADN, Coomassie pour les protéines (non spécifiques).",
+   "en": "Electrophoresis: DNA (negative) moves to +; EtBr for DNA, Coomassie for proteins (non-specific).",
+   "de": "Elektrophorese: DNA (negativ) wandert zum +; EtBr für DNA, Coomassie für Proteine (unspezifisch)."
+  },
+  {
+   "fr": "Southern = ADN, Northern = ARN (sondes) ; Western = protéines (anticorps). Analyses qualitatives et semi-quantitatives.",
+   "en": "Southern = DNA, Northern = RNA (probes); Western = proteins (antibodies). Qualitative and semi-quantitative.",
+   "de": "Southern = DNA, Northern = RNA (Sonden); Western = Proteine (Antikörper). Qualitativ und semiquantitativ."
+  },
+  {
+   "fr": "PCR : polymérase, 2 amorces, dNTP, tampon, ADN matrice ; cycles 95 °C / 50–60 °C / 72 °C ; 2ⁿ copies après n cycles.",
+   "en": "PCR: polymerase, 2 primers, dNTPs, buffer, template; cycles 95 °C / 50–60 °C / 72 °C; 2ⁿ copies after n cycles.",
+   "de": "PCR: Polymerase, 2 Primer, dNTPs, Puffer, Matrize; Zyklen 95 °C / 50–60 °C / 72 °C; 2ⁿ Kopien nach n Zyklen."
+  },
+  {
+   "fr": "RT-PCR : ARN → ADNc par transcriptase inverse puis PCR ; renseigne sur les transcrits, pas sur les protéines.",
+   "en": "RT-PCR: RNA → cDNA via reverse transcriptase, then PCR; informs about transcripts, not proteins.",
+   "de": "RT-PCR: RNA → cDNA durch reverse Transkriptase, dann PCR; gibt Auskunft über Transkripte, nicht Proteine."
+  },
+  {
+   "fr": "Enzymes de restriction : coupe spécifique de sites souvent palindromiques ; extrémités cohésives (BamHI) ou franches (SmaI).",
+   "en": "Restriction enzymes: specific cutting at often palindromic sites; sticky (BamHI) or blunt (SmaI) ends.",
+   "de": "Restriktionsenzyme: spezifischer Schnitt an oft palindromischen Stellen; kohäsive (BamHI) oder glatte (SmaI) Enden."
+  },
+  {
+   "fr": "PCR-RFLP : diagnostic d’une mutation ponctuelle connue ; hétérozygote = bandes des deux allèles.",
+   "en": "PCR-RFLP: diagnosis of a known point mutation; heterozygote = bands of both alleles.",
+   "de": "PCR-RFLP: Diagnose einer bekannten Punktmutation; heterozygot = Banden beider Allele."
+  },
+  {
+   "fr": "Sanger : dNTP non marqués en excès + ddNTP fluorescents en défaut (pas de 3’-OH → arrêt).",
+   "en": "Sanger: unlabeled dNTPs in excess + fluorescent ddNTPs limiting (no 3’-OH → stop).",
+   "de": "Sanger: unmarkierte dNTPs im Überschuss + fluoreszierende ddNTPs im Unterschuss (kein 3’-OH → Abbruch)."
+  },
+  {
+   "fr": "Chromatogramme : 2 pics superposés = hétérozygote ; la hauteur d’un pic ne renseigne pas sur une mutation.",
+   "en": "Chromatogram: 2 overlapping peaks = heterozygous; peak height says nothing about mutation.",
+   "de": "Chromatogramm: 2 überlagerte Peaks = heterozygot; Peakhöhe sagt nichts über Mutationen."
+  }
+ ],
+ "lesson": null,
+ "items": [
+  {
+   "id": "b04-0028",
+   "chapter": {
+    "fr": "1) L’hybridation",
+    "en": "1) Hybridization",
+    "de": "1) Hybridisierung"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Une sonde marquée complémentaire d’une séquence connue s’hybride à sa cible et révèle sa présence (et sa taille).",
+    "en": "A labeled probe complementary to a known sequence hybridizes to its target and reveals its presence (and size).",
+    "de": "Eine markierte, zu einer bekannten Sequenz komplementäre Sonde hybridisiert mit dem Ziel und zeigt dessen Vorhandensein (und Größe)."
+   },
+   "stem": {
+    "fr": "À propos de l’hybridation moléculaire, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "About molecular hybridization, which is (are) correct?",
+    "de": "Welche Aussage(n) zur molekularen Hybridisierung ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Elle repose sur la complémentarité des bases (A-T ; G-C).",
+     "en": "It relies on base complementarity (A-T; G-C).",
+     "de": "Sie beruht auf der Basenkomplementarität (A-T; G-C)."
+    },
+    {
+     "fr": "Elle permet de localiser une séquence cible inconnue.",
+     "en": "It locates an unknown target sequence.",
+     "de": "Sie lokalisiert eine unbekannte Zielsequenz."
+    },
+    {
+     "fr": "Elle nécessite une sonde marquée (radioactive ou fluorescente).",
+     "en": "It requires a labeled probe (radioactive or fluorescent).",
+     "de": "Sie erfordert eine markierte Sonde (radioaktiv oder fluoreszierend)."
+    },
+    {
+     "fr": "Réalisée sur une coupe histologique, on parle d’hybridation in situ.",
+     "en": "On a histological section it is called in situ hybridization.",
+     "de": "An einem histologischen Schnitt spricht man von In-situ-Hybridisierung."
+    },
+    {
+     "fr": "Elle n’est possible qu’entre deux brins d’ADN.",
+     "en": "It is only possible between two DNA strands.",
+     "de": "Sie ist nur zwischen zwei DNA-Strängen möglich."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : la séquence cible doit être connue pour fabriquer la sonde.",
+     "en": "False: the target must be known to design the probe.",
+     "de": "Falsch: die Zielsequenz muss bekannt sein, um die Sonde herzustellen."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : ADN ou ARN simple brin.",
+     "en": "False: single-stranded DNA or RNA.",
+     "de": "Falsch: einzelsträngige DNA oder RNA."
+    }
+   ]
+  },
+  {
+   "id": "b04-0029",
+   "chapter": {
+    "fr": "1) L’hybridation",
+    "en": "1) Hybridization",
+    "de": "1) Hybridisierung"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "G et C sont liées par 3 liaisons H (contre 2 pour A-T) : il faut plus d’énergie pour les séparer. Tm = température où 50 % des paires sont dissociées.",
+    "en": "G and C share 3 H-bonds (vs 2 for A-T): more energy is needed to separate them. Tm = temperature at which 50% of pairs are dissociated.",
+    "de": "G und C haben 3 H-Brücken (A-T nur 2): zur Trennung braucht es mehr Energie. Tm = Temperatur, bei der 50 % der Paare getrennt sind."
+   },
+   "statement": {
+    "fr": "Un ADN riche en G-C a une température de fusion (Tm) plus élevée qu’un ADN riche en A-T.",
+    "en": "A G-C-rich DNA has a higher melting temperature (Tm) than an A-T-rich DNA.",
+    "de": "Eine G-C-reiche DNA hat eine höhere Schmelztemperatur (Tm) als eine A-T-reiche DNA."
+   },
+   "answer": true
+  },
+  {
+   "id": "b04-0030",
+   "chapter": {
+    "fr": "1) L’hybridation",
+    "en": "1) Hybridization",
+    "de": "1) Hybridisierung"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La stringence (température, concentration en sel) règle l’exigence de complémentarité : plus elle est forte, plus seuls les homoduplexes persistent.",
+    "en": "Stringency (temperature, salt) sets how much complementarity is required: the higher it is, the more only homoduplexes remain.",
+    "de": "Die Stringenz (Temperatur, Salz) bestimmt die nötige Komplementarität: je höher, desto eher bleiben nur Homoduplexe."
+   },
+   "prompt": {
+    "fr": "Associez chaque terme à sa définition.",
+    "en": "Match each term with its definition.",
+    "de": "Ordnen Sie jedem Begriff seine Definition zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Dénaturation",
+      "en": "Denaturation",
+      "de": "Denaturierung"
+     },
+     "right": {
+      "fr": "Rupture des liaisons entre les deux brins → deux simples brins",
+      "en": "Breaking of the bonds between strands → two single strands",
+      "de": "Lösen der Bindungen zwischen den Strängen → zwei Einzelstränge"
+     }
+    },
+    {
+     "left": {
+      "fr": "Homoduplex",
+      "en": "Homoduplex",
+      "de": "Homoduplex"
+     },
+     "right": {
+      "fr": "Double brin 100 % complémentaire",
+      "en": "100% complementary duplex",
+      "de": "Zu 100 % komplementärer Doppelstrang"
+     }
+    },
+    {
+     "left": {
+      "fr": "Hétéroduplex",
+      "en": "Heteroduplex",
+      "de": "Heteroduplex"
+     },
+     "right": {
+      "fr": "Double brin imparfaitement complémentaire",
+      "en": "Imperfectly complementary duplex",
+      "de": "Unvollständig komplementärer Doppelstrang"
+     }
+    },
+    {
+     "left": {
+      "fr": "Forte stringence",
+      "en": "High stringency",
+      "de": "Hohe Stringenz"
+     },
+     "right": {
+      "fr": "Conditions défavorisant les hétéroduplexes",
+      "en": "Conditions disfavoring heteroduplexes",
+      "de": "Bedingungen, die Heteroduplexe benachteiligen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b04-0031",
+   "chapter": {
+    "fr": "1) L’hybridation",
+    "en": "1) Hybridization",
+    "de": "1) Hybridisierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "explain": {
+    "fr": "Pour vérifier une hybridation, écrivez la sonde à l’envers (3’→5’) sous la cible 5’→3’ et vérifiez la complémentarité.",
+    "en": "To check hybridization, write the probe reversed (3’→5’) under the 5’→3’ target and check complementarity.",
+    "de": "Zur Prüfung die Sonde umgekehrt (3’→5’) unter das 5’→3’-Ziel schreiben und Komplementarität prüfen."
+   },
+   "stem": {
+    "fr": "Concernant l’hybridation et la stringence : quelle(s) réponse(s) est (sont) exacte(s) ?",
+    "en": "Concerning hybridization and stringency: which answer(s) is (are) correct?",
+    "de": "Zu Hybridisierung und Stringenz: welche Antwort(en) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "L’hybridation est un phénomène irréversible.",
+     "en": "Hybridization is irreversible.",
+     "de": "Hybridisierung ist irreversibel."
+    },
+    {
+     "fr": "La dénaturation d’un fragment d’ADN est nécessaire à son hybridation avec une sonde.",
+     "en": "Denaturation of a DNA fragment is needed for hybridization with a probe.",
+     "de": "Die Denaturierung eines DNA-Fragments ist für die Hybridisierung mit einer Sonde nötig."
+    },
+    {
+     "fr": "La sonde 5’ GAATCT 3’ peut très bien s’hybrider avec la séquence 5’ AGATTCGAG 3’.",
+     "en": "The probe 5’ GAATCT 3’ can hybridize with the sequence 5’ AGATTCGAG 3’.",
+     "de": "Die Sonde 5’ GAATCT 3’ kann mit der Sequenz 5’ AGATTCGAG 3’ hybridisieren."
+    },
+    {
+     "fr": "La température et la concentration en sel sont des facteurs influençant l’hybridation.",
+     "en": "Temperature and salt concentration influence hybridization.",
+     "de": "Temperatur und Salzkonzentration beeinflussen die Hybridisierung."
+    },
+    {
+     "fr": "On trouve de nombreux hétéroduplexes dans un milieu de forte stringence.",
+     "en": "Many heteroduplexes are found under high stringency.",
+     "de": "Unter hoher Stringenz findet man viele Heteroduplexe."
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : on peut dénaturer, hybrider, re-dénaturer et re-hybrider à volonté.",
+     "en": "False: one can denature, hybridize, re-denature and re-hybridize at will.",
+     "de": "Falsch: man kann beliebig denaturieren und rehybridisieren."
+    },
+    {
+     "fr": "Vrai : l’ADN doit être simple brin pour s’hybrider.",
+     "en": "True: DNA must be single-stranded to hybridize.",
+     "de": "Richtig: DNA muss einzelsträngig sein, um zu hybridisieren."
+    },
+    {
+     "fr": "Vrai : antiparallèle, la sonde lue 3’ TCTAAG 5’ s’apparie avec AGATTC.",
+     "en": "True: antiparallel, the probe read 3’ TCTAAG 5’ pairs with AGATTC.",
+     "de": "Richtig: antiparallel gelesen (3’ TCTAAG 5’) paart die Sonde mit AGATTC."
+    },
+    {
+     "fr": "Vrai : ces conditions déterminent la stringence.",
+     "en": "True: these conditions set stringency.",
+     "de": "Richtig: diese Bedingungen bestimmen die Stringenz."
+    },
+    {
+     "fr": "Faux : une forte stringence défavorise les hétéroduplexes.",
+     "en": "False: high stringency disfavors heteroduplexes.",
+     "de": "Falsch: hohe Stringenz benachteiligt Heteroduplexe."
+    }
+   ]
+  },
+  {
+   "id": "b04-0032",
+   "chapter": {
+    "fr": "2) L’électrophorèse sur gel et le Southern blot",
+    "en": "2) Gel electrophoresis and Southern blot",
+    "de": "2) Gelelektrophorese und Southern Blot"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "L’électrophorèse sépare selon la taille ; BET (ADN) et Coomassie (protéines) sont des colorants non spécifiques.",
+    "en": "Electrophoresis separates by size; EtBr (DNA) and Coomassie (proteins) are non-specific stains.",
+    "de": "Elektrophorese trennt nach Größe; EtBr (DNA) und Coomassie (Proteine) sind unspezifische Farbstoffe."
+   },
+   "stem": {
+    "fr": "À propos de l’électrophorèse sur gel d’agarose, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "About agarose gel electrophoresis, which is (are) correct?",
+    "de": "Welche Aussage(n) zur Agarose-Gelelektrophorese ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Les acides nucléiques, chargés négativement, migrent vers le pôle (+).",
+     "en": "Nucleic acids, negatively charged, migrate toward the (+) pole.",
+     "de": "Nukleinsäuren sind negativ geladen und wandern zum (+)-Pol."
+    },
+    {
+     "fr": "Le bromure d’éthidium est un intercalant de l’ADN visualisé aux UV.",
+     "en": "Ethidium bromide is a DNA intercalator visualized under UV.",
+     "de": "Ethidiumbromid ist ein DNA-Interkalator, sichtbar unter UV."
+    },
+    {
+     "fr": "Le bromure d’éthidium est un colorant spécifique d’une séquence.",
+     "en": "Ethidium bromide is sequence-specific.",
+     "de": "Ethidiumbromid ist sequenzspezifisch."
+    },
+    {
+     "fr": "Le bleu de Coomassie colore de façon non spécifique les protéines.",
+     "en": "Coomassie blue stains proteins non-specifically.",
+     "de": "Coomassie-Blau färbt Proteine unspezifisch."
+    },
+    {
+     "fr": "On peut déposer un marqueur de taille pour estimer la taille des fragments.",
+     "en": "A size marker can be loaded to estimate fragment sizes.",
+     "de": "Ein Größenmarker kann zur Abschätzung der Fragmentgröße aufgetragen werden."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : il est non spécifique.",
+     "en": "False: it is non-specific.",
+     "de": "Falsch: er ist unspezifisch."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "b04-0033",
+   "chapter": {
+    "fr": "2) L’électrophorèse sur gel et le Southern blot",
+    "en": "2) Gel electrophoresis and Southern blot",
+    "de": "2) Gelelektrophorese und Southern Blot"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Mnémo : Southern = ADN, Northern = ARN, Western = protéines (anticorps).",
+    "en": "Mnemonic: Southern = DNA, Northern = RNA, Western = proteins (antibodies).",
+    "de": "Merkhilfe: Southern = DNA, Northern = RNA, Western = Proteine (Antikörper)."
+   },
+   "prompt": {
+    "fr": "Associez chaque technique de révélation spécifique à sa cible.",
+    "en": "Match each specific detection technique with its target.",
+    "de": "Ordnen Sie jeder spezifischen Nachweistechnik ihr Ziel zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Southern blot",
+      "en": "Southern blot",
+      "de": "Southern Blot"
+     },
+     "right": {
+      "fr": "ADN, sonde spécifique",
+      "en": "DNA, specific probe",
+      "de": "DNA, spezifische Sonde"
+     }
+    },
+    {
+     "left": {
+      "fr": "Northern blot",
+      "en": "Northern blot",
+      "de": "Northern Blot"
+     },
+     "right": {
+      "fr": "ARN, sonde spécifique",
+      "en": "RNA, specific probe",
+      "de": "RNA, spezifische Sonde"
+     }
+    },
+    {
+     "left": {
+      "fr": "Western blot",
+      "en": "Western blot",
+      "de": "Western Blot"
+     },
+     "right": {
+      "fr": "Protéine, anticorps spécifique",
+      "en": "Protein, specific antibody",
+      "de": "Protein, spezifischer Antikörper"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b04-0034",
+   "chapter": {
+    "fr": "2) L’électrophorèse sur gel et le Southern blot",
+    "en": "2) Gel electrophoresis and Southern blot",
+    "de": "2) Gelelektrophorese und Southern Blot"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les blots révèlent un fragment spécifique par une sonde ; ils sont semi-quantitatifs et détectent de grands remaniements.",
+    "en": "Blots reveal a specific fragment with a probe; they are semi-quantitative and detect large rearrangements.",
+    "de": "Blots zeigen ein spezifisches Fragment mit einer Sonde; sie sind semiquantitativ und erkennen große Umlagerungen."
+   },
+   "stem": {
+    "fr": "À propos des Southern et Northern blots, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "About Southern and Northern blots, which is (are) correct?",
+    "de": "Welche Aussage(n) zu Southern und Northern Blot ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Ils permettent une analyse qualitative (taille) et semi-quantitative.",
+     "en": "They allow qualitative (size) and semi-quantitative analysis.",
+     "de": "Sie erlauben eine qualitative (Größe) und semiquantitative Analyse."
+    },
+    {
+     "fr": "Ils sont plus précis que la PCR/RT-PCR pour quantifier.",
+     "en": "They are more precise than PCR/RT-PCR for quantification.",
+     "de": "Sie sind zur Quantifizierung präziser als PCR/RT-PCR."
+    },
+    {
+     "fr": "Ils donnent la taille d’un fragment au nucléotide près.",
+     "en": "They give fragment size to the nucleotide.",
+     "de": "Sie bestimmen die Fragmentgröße auf das Nukleotid genau."
+    },
+    {
+     "fr": "En Southern, l’ADN génomique est digéré puis dénaturé après l’électrophorèse, avant la révélation.",
+     "en": "In Southern, genomic DNA is digested, then denatured after electrophoresis, before detection.",
+     "de": "Beim Southern wird genomische DNA verdaut und nach der Elektrophorese, vor dem Nachweis, denaturiert."
+    },
+    {
+     "fr": "En Northern, l’électrophorèse se fait en conditions dénaturantes pour que l’ARN migre selon sa taille.",
+     "en": "In Northern, electrophoresis is run under denaturing conditions so RNA migrates by size.",
+     "de": "Beim Northern erfolgt die Elektrophorese unter denaturierenden Bedingungen, damit RNA nach Größe wandert."
+    }
+   ],
+   "correct": [
+    0,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : moins précis.",
+     "en": "False: less precise.",
+     "de": "Falsch: weniger präzise."
+    },
+    {
+     "fr": "Faux : seulement les grands remaniements (dizaines/centaines de pb).",
+     "en": "False: only large rearrangements (tens/hundreds of bp).",
+     "de": "Falsch: nur große Umlagerungen (Dutzende/Hunderte bp)."
+    },
+    {
+     "fr": "Vrai : la sonde ne se fixe que sur du simple brin.",
+     "en": "True: the probe binds only single strands.",
+     "de": "Richtig: die Sonde bindet nur Einzelstränge."
+    },
+    {
+     "fr": "Vrai : l’ARN peut avoir une structure 3D.",
+     "en": "True: RNA can have a 3D structure.",
+     "de": "Richtig: RNA kann eine 3D-Struktur haben."
+    }
+   ]
+  },
+  {
+   "id": "b04-0035",
+   "chapter": {
+    "fr": "3) La PCR",
+    "en": "3) PCR",
+    "de": "3) PCR"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Cocktail PCR : polymérase, amorces, dNTP, tampon, ADN matrice.",
+    "en": "PCR mix: polymerase, primers, dNTPs, buffer, template DNA.",
+    "de": "PCR-Ansatz: Polymerase, Primer, dNTPs, Puffer, Matrizen-DNA."
+   },
+   "stem": {
+    "fr": "Que met-on dans le tube pour réaliser une PCR ?",
+    "en": "What goes into the tube for a PCR?",
+    "de": "Was kommt in das Reaktionsgefäß für eine PCR?"
+   },
+   "options": [
+    {
+     "fr": "Une ADN polymérase (thermostable)",
+     "en": "A (thermostable) DNA polymerase",
+     "de": "Eine (thermostabile) DNA-Polymerase"
+    },
+    {
+     "fr": "Deux amorces (forward et reverse)",
+     "en": "Two primers (forward and reverse)",
+     "de": "Zwei Primer (forward und reverse)"
+    },
+    {
+     "fr": "Des nucléotides (dNTP)",
+     "en": "Nucleotides (dNTPs)",
+     "de": "Nukleotide (dNTPs)"
+    },
+    {
+     "fr": "Une ARN polymérase II",
+     "en": "RNA polymerase II",
+     "de": "RNA-Polymerase II"
+    },
+    {
+     "fr": "L’ADN matrice et un tampon",
+     "en": "Template DNA and a buffer",
+     "de": "Matrizen-DNA und Puffer"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : elles dirigent la réplication.",
+     "en": "True: they direct replication.",
+     "de": "Richtig: sie steuern die Replikation."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : on synthétise de l’ADN, pas de l’ARN.",
+     "en": "False: DNA, not RNA, is synthesized.",
+     "de": "Falsch: es wird DNA, nicht RNA synthetisiert."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "b04-0036",
+   "chapter": {
+    "fr": "3) La PCR",
+    "en": "3) PCR",
+    "de": "3) PCR"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Elle ne peut pas commencer de novo ; les amorces (18–25 nt) fournissent le 3’-OH sur un ADN dénaturé.",
+    "en": "It cannot start de novo; primers (18–25 nt) provide the 3’-OH on denatured DNA.",
+    "de": "Sie kann nicht de novo beginnen; Primer (18–25 nt) liefern das 3’-OH an denaturierter DNA."
+   },
+   "statement": {
+    "fr": "L’ADN polymérase synthétise le nouveau brin de 5’ en 3’ à partir d’une extrémité 3’-OH libre, d’où le besoin d’amorces.",
+    "en": "DNA polymerase synthesizes the new strand 5’ to 3’ from a free 3’-OH end, hence the need for primers.",
+    "de": "Die DNA-Polymerase synthetisiert den neuen Strang 5’ → 3’ ab einem freien 3’-OH-Ende, daher braucht man Primer."
+   },
+   "answer": true
+  },
+  {
+   "id": "b04-0037",
+   "chapter": {
+    "fr": "3) La PCR",
+    "en": "3) PCR",
+    "de": "3) PCR"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque cycle double la quantité de la séquence d’intérêt.",
+    "en": "Each cycle doubles the amount of target.",
+    "de": "Jeder Zyklus verdoppelt die Zielsequenz."
+   },
+   "prompt": {
+    "fr": "Remettez dans l’ordre les étapes d’un cycle de PCR (avec leurs températures).",
+    "en": "Order the steps of a PCR cycle (with temperatures).",
+    "de": "Ordnen Sie die Schritte eines PCR-Zyklus (mit Temperaturen)."
+   },
+   "steps": [
+    {
+     "fr": "Dénaturation à 95 °C",
+     "en": "Denaturation at 95 °C",
+     "de": "Denaturierung bei 95 °C"
+    },
+    {
+     "fr": "Hybridation des amorces à 50–60 °C",
+     "en": "Primer annealing at 50–60 °C",
+     "de": "Primer-Anlagerung bei 50–60 °C"
+    },
+    {
+     "fr": "Élongation par l’ADN polymérase à 72 °C",
+     "en": "Elongation by DNA polymerase at 72 °C",
+     "de": "Elongation durch DNA-Polymerase bei 72 °C"
+    }
+   ]
+  },
+  {
+   "id": "b04-0038",
+   "chapter": {
+    "fr": "3) La PCR",
+    "en": "3) PCR",
+    "de": "3) PCR"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "À chaque cycle la quantité est multipliée par 2.",
+    "en": "Each cycle multiplies the amount by 2.",
+    "de": "Jeder Zyklus verdoppelt die Menge."
+   },
+   "prompt": {
+    "fr": "On part de 1 copie d’une séquence d’intérêt. Combien de copies obtient-on théoriquement après 10 cycles de PCR ?",
+    "en": "Starting from 1 copy of a target, how many copies are theoretically obtained after 10 PCR cycles?",
+    "de": "Ausgehend von 1 Kopie: wie viele Kopien erhält man theoretisch nach 10 PCR-Zyklen?"
+   },
+   "answer": 1024,
+   "unit": "copies",
+   "tol": 0,
+   "steps": {
+    "fr": "Amplification exponentielle : N = N₀ × 2ⁿ = 1 × 2¹⁰ = 1024.",
+    "en": "Exponential amplification: N = N₀ × 2ⁿ = 1 × 2¹⁰ = 1024.",
+    "de": "Exponentielle Amplifikation: N = N₀ × 2ⁿ = 1 × 2¹⁰ = 1024."
+   }
+  },
+  {
+   "id": "b04-0039",
+   "chapter": {
+    "fr": "3) La PCR",
+    "en": "3) PCR",
+    "de": "3) PCR"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Facteur d’amplification après n cycles = 2ⁿ.",
+    "en": "Amplification factor after n cycles = 2ⁿ.",
+    "de": "Amplifikationsfaktor nach n Zyklen = 2ⁿ."
+   },
+   "prompt": {
+    "fr": "Un échantillon contient 50 copies d’un fragment. Combien de cycles faut-il au minimum pour dépasser 50 000 copies ?",
+    "en": "A sample contains 50 copies of a fragment. What is the minimum number of cycles to exceed 50,000 copies?",
+    "de": "Eine Probe enthält 50 Kopien. Wie viele Zyklen sind mindestens nötig, um 50 000 Kopien zu überschreiten?"
+   },
+   "answer": 10,
+   "unit": "cycles",
+   "tol": 0,
+   "steps": {
+    "fr": "Il faut 2ⁿ > 1000. 2⁹ = 512 < 1000 ; 2¹⁰ = 1024 > 1000 → n = 10 (50 × 1024 = 51 200).",
+    "en": "Need 2ⁿ > 1000. 2⁹ = 512 < 1000; 2¹⁰ = 1024 > 1000 → n = 10 (50 × 1024 = 51,200).",
+    "de": "Nötig: 2ⁿ > 1000. 2⁹ = 512 < 1000; 2¹⁰ = 1024 > 1000 → n = 10 (50 × 1024 = 51 200)."
+   }
+  },
+  {
+   "id": "b04-0040",
+   "chapter": {
+    "fr": "3) La PCR",
+    "en": "3) PCR",
+    "de": "3) PCR"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "RT-PCR = transcription inverse (ARN → ADNc) puis PCR ; elle quantifie des ARN, pas des protéines.",
+    "en": "RT-PCR = reverse transcription (RNA → cDNA) then PCR; it quantifies RNA, not protein.",
+    "de": "RT-PCR = reverse Transkription (RNA → cDNA), dann PCR; sie quantifiziert RNA, nicht Protein."
+   },
+   "stem": {
+    "fr": "À propos de la RT-PCR et des applications de la PCR, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "About RT-PCR and PCR applications, which is (are) correct?",
+    "de": "Welche Aussage(n) zu RT-PCR und PCR-Anwendungen ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "La RT-PCR débute par une transcription inverse de l’ARN en ADNc.",
+     "en": "RT-PCR starts with reverse transcription of RNA into cDNA.",
+     "de": "RT-PCR beginnt mit der reversen Transkription von RNA in cDNA."
+    },
+    {
+     "fr": "La transcriptase inverse synthétise de l’ARN à partir d’ADN.",
+     "en": "Reverse transcriptase makes RNA from DNA.",
+     "de": "Die reverse Transkriptase synthetisiert RNA aus DNA."
+    },
+    {
+     "fr": "La PCR permet d’amplifier une très faible quantité d’ADN (ex. diagnostic prénatal).",
+     "en": "PCR can amplify a tiny amount of DNA (e.g. prenatal diagnosis).",
+     "de": "PCR kann sehr geringe DNA-Mengen amplifizieren (z. B. Pränataldiagnostik)."
+    },
+    {
+     "fr": "La PCR peut révéler une insertion/délétion en comparant la taille du produit à celle d’un témoin.",
+     "en": "PCR can reveal an insertion/deletion by comparing product size with a control.",
+     "de": "PCR kann eine Insertion/Deletion durch Größenvergleich mit einer Kontrolle aufdecken."
+    },
+    {
+     "fr": "Une RT-PCR renseigne directement sur la quantité de protéine.",
+     "en": "RT-PCR directly reports protein amount.",
+     "de": "RT-PCR gibt direkt die Proteinmenge an."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : elle synthétise de l’ADNc à partir d’ARN.",
+     "en": "False: it makes cDNA from RNA.",
+     "de": "Falsch: sie synthetisiert cDNA aus RNA."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : elle mesure les transcrits ; pour la protéine il faut un Western blot.",
+     "en": "False: it measures transcripts; protein needs a Western blot.",
+     "de": "Falsch: sie misst Transkripte; für Protein braucht man Western Blot."
+    }
+   ]
+  },
+  {
+   "id": "b04-0041",
+   "chapter": {
+    "fr": "3) La PCR",
+    "en": "3) PCR",
+    "de": "3) PCR"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "poly",
+   "explain": {
+    "fr": "Hypothèse : le miRNA-133a dégrade l’ARNm d’EGFR ; perdu dans le cancer, il ne freine plus la prolifération.",
+    "en": "Hypothesis: miRNA-133a degrades EGFR mRNA; lost in cancer, it no longer restrains proliferation.",
+    "de": "Hypothese: miRNA-133a baut EGFR-mRNA ab; im Krebs verloren, bremst sie die Proliferation nicht mehr."
+   },
+   "stem": {
+    "fr": "Des chercheurs étudient le miRNA-133a dans des cancers du poumon NSCLC. Fig. 1 : RT-PCR de l’ARNm d’EGFR (bande forte dans NSCLC, absente dans le tissu adjacent). Fig. 2 : RT-PCR du miRNA-133a (bande visible). Fig. 3 : la prolifération des NSCLC diminue après transfection de miRNA-133a. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Researchers study miRNA-133a in NSCLC lung cancers. Fig. 1: RT-PCR of EGFR mRNA (strong band in NSCLC, absent in adjacent tissue). Fig. 2: RT-PCR of miRNA-133a (visible band). Fig. 3: NSCLC proliferation decreases after miRNA-133a transfection. Which is (are) correct?",
+    "de": "Forscher untersuchen miRNA-133a in NSCLC-Lungenkarzinomen. Abb. 1: RT-PCR der EGFR-mRNA (starke Bande im NSCLC, fehlt im angrenzenden Gewebe). Abb. 2: RT-PCR der miRNA-133a (sichtbare Bande). Abb. 3: Proliferation der NSCLC sinkt nach Transfektion mit miRNA-133a. Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "La figure 1 indique que la protéine EGFR est fortement exprimée dans les NSCLC.",
+     "en": "Figure 1 shows EGFR protein is strongly expressed in NSCLC.",
+     "de": "Abb. 1 zeigt, dass das EGFR-Protein im NSCLC stark exprimiert ist."
+    },
+    {
+     "fr": "La bande de la figure 2 correspond aux produits d’amplification du gène codant le miRNA-133a.",
+     "en": "The band in figure 2 is the amplification product of the gene encoding miRNA-133a.",
+     "de": "Die Bande in Abb. 2 ist das Amplifikationsprodukt des miRNA-133a-Gens."
+    },
+    {
+     "fr": "La bande de la figure 2 correspond aux produits d’amplification de l’ADNc du miRNA-133a.",
+     "en": "The band in figure 2 is the amplification product of miRNA-133a cDNA.",
+     "de": "Die Bande in Abb. 2 ist das Amplifikationsprodukt der miRNA-133a-cDNA."
+    },
+    {
+     "fr": "Le gène EGFR n’est pas transcrit dans les tissus adjacents.",
+     "en": "The EGFR gene is not transcribed in adjacent tissue.",
+     "de": "Das EGFR-Gen wird im angrenzenden Gewebe nicht transkribiert."
+    },
+    {
+     "fr": "La transfection du miRNA-133a permet de réduire la prolifération des cellules NSCLC.",
+     "en": "Transfection of miRNA-133a reduces NSCLC cell proliferation.",
+     "de": "Die Transfektion von miRNA-133a reduziert die Proliferation der NSCLC-Zellen."
+    }
+   ],
+   "correct": [
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : une RT-PCR mesure les transcrits, pas les protéines (il faudrait un WB).",
+     "en": "False: RT-PCR measures transcripts, not proteins (a WB would be needed).",
+     "de": "Falsch: RT-PCR misst Transkripte, nicht Proteine (dafür Western Blot)."
+    },
+    {
+     "fr": "Faux : en RT-PCR, c’est le miRNA (via son ADNc) qui est amplifié, pas le gène.",
+     "en": "False: in RT-PCR the miRNA (via its cDNA) is amplified, not the gene.",
+     "de": "Falsch: bei RT-PCR wird die miRNA (über ihre cDNA) amplifiziert, nicht das Gen."
+    },
+    {
+     "fr": "Vrai : ADNc obtenu par transcription inverse puis amplifié.",
+     "en": "True: cDNA made by reverse transcription, then amplified.",
+     "de": "Richtig: durch reverse Transkription erhaltene cDNA wird amplifiziert."
+    },
+    {
+     "fr": "Faux : il peut être transcrit mais son ARNm rapidement dégradé (ex. par un miRNA).",
+     "en": "False: it may be transcribed but its mRNA quickly degraded (e.g. by a miRNA).",
+     "de": "Falsch: es kann transkribiert, die mRNA aber schnell abgebaut werden (z. B. durch miRNA)."
+    },
+    {
+     "fr": "Vrai : cf. figure 3.",
+     "en": "True: see figure 3.",
+     "de": "Richtig: siehe Abb. 3."
+    }
+   ]
+  },
+  {
+   "id": "b04-0042",
+   "chapter": {
+    "fr": "4) Les enzymes de restriction et la PCR-RFLP",
+    "en": "4) Restriction enzymes and PCR-RFLP",
+    "de": "4) Restriktionsenzyme und PCR-RFLP"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La PCR-RFLP diagnostique une mutation ponctuelle connue qui crée ou abolit un site de restriction.",
+    "en": "PCR-RFLP diagnoses a known point mutation that creates or abolishes a restriction site.",
+    "de": "PCR-RFLP diagnostiziert eine bekannte Punktmutation, die eine Restriktionsstelle schafft oder zerstört."
+   },
+   "stem": {
+    "fr": "À propos des enzymes de restriction et de la PCR-RFLP, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "About restriction enzymes and PCR-RFLP, which is (are) correct?",
+    "de": "Welche Aussage(n) zu Restriktionsenzymen und PCR-RFLP ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Une enzyme de restriction clive l’ADN double brin au niveau d’un site spécifique.",
+     "en": "A restriction enzyme cleaves double-stranded DNA at a specific site.",
+     "de": "Ein Restriktionsenzym schneidet doppelsträngige DNA an einer spezifischen Stelle."
+    },
+    {
+     "fr": "Les sites de restriction sont souvent palindromiques.",
+     "en": "Restriction sites are often palindromic.",
+     "de": "Restriktionsstellen sind oft palindromisch."
+    },
+    {
+     "fr": "BamHI génère des extrémités cohésives, SmaI des bouts francs.",
+     "en": "BamHI generates sticky ends, SmaI blunt ends.",
+     "de": "BamHI erzeugt kohäsive Enden, SmaI glatte Enden."
+    },
+    {
+     "fr": "La PCR-RFLP permet de rechercher une mutation inconnue.",
+     "en": "PCR-RFLP can search for an unknown mutation.",
+     "de": "PCR-RFLP kann eine unbekannte Mutation suchen."
+    },
+    {
+     "fr": "RFLP signifie Restriction Fragment Length Polymorphism.",
+     "en": "RFLP means Restriction Fragment Length Polymorphism.",
+     "de": "RFLP bedeutet Restriction Fragment Length Polymorphism."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : même séquence sur les 2 brins lue 5’→3’.",
+     "en": "True: same sequence on both strands read 5’→3’.",
+     "de": "Richtig: gleiche Sequenz auf beiden Strängen (5’→3’)."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : la mutation ponctuelle doit être connue (spécificité des enzymes).",
+     "en": "False: the point mutation must be known (enzyme specificity).",
+     "de": "Falsch: die Punktmutation muss bekannt sein (Enzymspezifität)."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "b04-0043",
+   "chapter": {
+    "fr": "4) Les enzymes de restriction et la PCR-RFLP",
+    "en": "4) Restriction enzymes and PCR-RFLP",
+    "de": "4) Restriktionsenzyme und PCR-RFLP"
+   },
+   "type": "match",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "L’allèle muté n’est plus coupé (bande entière) ; l’hétérozygote cumule les profils des deux allèles.",
+    "en": "The mutant allele is no longer cut (whole band); the heterozygote combines both alleles’ patterns.",
+    "de": "Das mutierte Allel wird nicht mehr geschnitten (ganze Bande); der Heterozygote zeigt beide Muster."
+   },
+   "prompt": {
+    "fr": "Un fragment de 300 pb contient un site de restriction (coupure en 200 + 100) ; une mutation abolit ce site. Associez chaque génotype à son profil.",
+    "en": "A 300 bp fragment has one restriction site (cut into 200 + 100); a mutation abolishes it. Match each genotype to its pattern.",
+    "de": "Ein 300-bp-Fragment hat eine Restriktionsstelle (Schnitt in 200 + 100); eine Mutation zerstört sie. Ordnen Sie jedem Genotyp sein Muster zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Homozygote sauvage (AA)",
+      "en": "Wild-type homozygote (AA)",
+      "de": "Homozygot Wildtyp (AA)"
+     },
+     "right": {
+      "fr": "2 bandes : 200 et 100 pb",
+      "en": "2 bands: 200 and 100 bp",
+      "de": "2 Banden: 200 und 100 bp"
+     }
+    },
+    {
+     "left": {
+      "fr": "Hétérozygote (Aa)",
+      "en": "Heterozygote (Aa)",
+      "de": "Heterozygot (Aa)"
+     },
+     "right": {
+      "fr": "3 bandes : 300, 200 et 100 pb",
+      "en": "3 bands: 300, 200 and 100 bp",
+      "de": "3 Banden: 300, 200 und 100 bp"
+     }
+    },
+    {
+     "left": {
+      "fr": "Homozygote muté (aa)",
+      "en": "Mutant homozygote (aa)",
+      "de": "Homozygot mutiert (aa)"
+     },
+     "right": {
+      "fr": "1 bande : 300 pb",
+      "en": "1 band: 300 bp",
+      "de": "1 Bande: 300 bp"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b04-0044",
+   "chapter": {
+    "fr": "4) Les enzymes de restriction et la PCR-RFLP",
+    "en": "4) Restriction enzymes and PCR-RFLP",
+    "de": "4) Restriktionsenzyme und PCR-RFLP"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "poly",
+   "explain": {
+    "fr": "Ici la mutation crée un site : l’allèle muté est coupé (114 + 40), l’allèle sauvage reste à 154 pb.",
+    "en": "Here the mutation creates a site: the mutant allele is cut (114 + 40), the wild-type allele stays at 154 bp.",
+    "de": "Hier schafft die Mutation eine Stelle: das mutierte Allel wird geschnitten (114 + 40), das Wildtyp-Allel bleibt 154 bp."
+   },
+   "stem": {
+    "fr": "Mutation T790M (c.2369C>T) de l’EGFR recherchée par PCR-RFLP (enzyme NlaIII ciblant la séquence mutée) sur un fragment de 154 pb de l’exon 20. Résultats : témoin sain et père = 1 bande à 154 pb ; mère et patient = bandes à 154, 114 et 40 pb. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "EGFR mutation T790M (c.2369C>T) tested by PCR-RFLP (NlaIII targeting the mutant sequence) on a 154 bp fragment of exon 20. Results: healthy control and father = 1 band at 154 bp; mother and patient = bands at 154, 114 and 40 bp. Which is (are) correct?",
+    "de": "EGFR-Mutation T790M (c.2369C>T) per PCR-RFLP (NlaIII erkennt die mutierte Sequenz) an einem 154-bp-Fragment von Exon 20. Ergebnisse: gesunde Kontrolle und Vater = 1 Bande bei 154 bp; Mutter und Patient = Banden bei 154, 114 und 40 bp. Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "La mutation crée deux sites de restriction pour NlaIII, expliquant les 3 bandes chez le patient et sa mère.",
+     "en": "The mutation creates two NlaIII sites, explaining the 3 bands in patient and mother.",
+     "de": "Die Mutation schafft zwei NlaIII-Stellen, was die 3 Banden bei Patient und Mutter erklärt."
+    },
+    {
+     "fr": "Le patient est homozygote pour la mutation.",
+     "en": "The patient is homozygous for the mutation.",
+     "de": "Der Patient ist homozygot für die Mutation."
+    },
+    {
+     "fr": "La mère du patient est hétérozygote pour la mutation.",
+     "en": "The patient’s mother is heterozygous for the mutation.",
+     "de": "Die Mutter des Patienten ist heterozygot für die Mutation."
+    },
+    {
+     "fr": "Il est possible que la mère développe ou ait développé un cancer.",
+     "en": "The mother may develop or have developed cancer.",
+     "de": "Die Mutter könnte Krebs entwickeln oder entwickelt haben."
+    },
+    {
+     "fr": "L’utilisation d’une autre enzyme de restriction conduira forcément aux mêmes résultats.",
+     "en": "Using another restriction enzyme will necessarily give the same results.",
+     "de": "Ein anderes Restriktionsenzym liefert zwangsläufig dieselben Ergebnisse."
+    }
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : 1 seul site créé (154 = 114 + 40) ; l’autre allèle reste entier.",
+     "en": "False: only 1 site created (154 = 114 + 40); the other allele stays whole.",
+     "de": "Falsch: nur 1 Stelle (154 = 114 + 40); das andere Allel bleibt ganz."
+    },
+    {
+     "fr": "Faux : on voit l’allèle entier et l’allèle coupé → hétérozygote.",
+     "en": "False: both whole and cut alleles are seen → heterozygous.",
+     "de": "Falsch: ganzes und geschnittenes Allel sichtbar → heterozygot."
+    },
+    {
+     "fr": "Vrai : 154 + (114 + 40).",
+     "en": "True: 154 + (114 + 40).",
+     "de": "Richtig: 154 + (114 + 40)."
+    },
+    {
+     "fr": "Vrai : elle porte la même mutation impliquée dans le cancer.",
+     "en": "True: she carries the same cancer-related mutation.",
+     "de": "Richtig: sie trägt dieselbe krebsassoziierte Mutation."
+    },
+    {
+     "fr": "Faux : chaque enzyme est spécifique de son site.",
+     "en": "False: each enzyme is site-specific.",
+     "de": "Falsch: jedes Enzym ist stellenspezifisch."
+    }
+   ]
+  },
+  {
+   "id": "b04-0045",
+   "chapter": {
+    "fr": "5) Le séquençage de Sanger",
+    "en": "5) Sanger sequencing",
+    "de": "5) Sanger-Sequenzierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L’incorporation aléatoire d’un ddNTP marqué arrête la synthèse : on obtient des fragments de toutes les longueurs terminés par une base connue.",
+    "en": "Random incorporation of a labeled ddNTP stops synthesis: fragments of every length ending with a known base are obtained.",
+    "de": "Zufälliger Einbau eines markierten ddNTP stoppt die Synthese: Fragmente jeder Länge mit bekannter Endbase entstehen."
+   },
+   "stem": {
+    "fr": "À propos de la méthode de Sanger, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "About the Sanger method, which is (are) correct?",
+    "de": "Welche Aussage(n) zur Sanger-Methode ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Les ddNTP n’ont pas de –OH en 3’, ce qui stoppe l’élongation.",
+     "en": "ddNTPs lack a 3’ –OH, which stops elongation.",
+     "de": "ddNTPs haben kein 3’-OH, was die Elongation stoppt."
+    },
+    {
+     "fr": "Les dNTP sont introduits en défaut et marqués.",
+     "en": "dNTPs are added in limiting amounts and labeled.",
+     "de": "dNTPs werden im Unterschuss und markiert zugegeben."
+    },
+    {
+     "fr": "Les ddNTP sont fluorescents et introduits en défaut.",
+     "en": "ddNTPs are fluorescent and added in limiting amounts.",
+     "de": "ddNTPs sind fluoreszierend und im Unterschuss."
+    },
+    {
+     "fr": "On utilise 4 tubes, chacun avec un type de ddNTP.",
+     "en": "Four tubes are used, each with one ddNTP type.",
+     "de": "Man verwendet 4 Röhrchen mit je einem ddNTP-Typ."
+    },
+    {
+     "fr": "Le résultat peut être lu sur gel ou sous forme de chromatogramme.",
+     "en": "The result can be read on a gel or as a chromatogram.",
+     "de": "Das Ergebnis kann auf einem Gel oder als Chromatogramm gelesen werden."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : dNTP non marqués, en excès.",
+     "en": "False: dNTPs are unlabeled, in excess.",
+     "de": "Falsch: dNTPs unmarkiert, im Überschuss."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "b04-0046",
+   "chapter": {
+    "fr": "5) Le séquençage de Sanger",
+    "en": "5) Sanger sequencing",
+    "de": "5) Sanger-Sequenzierung"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Hétérozygote : 2 pics ; homozygote : un seul pic avec changement de base.",
+    "en": "Heterozygous: 2 peaks; homozygous: a single peak with a changed base.",
+    "de": "Heterozygot: 2 Peaks; homozygot: ein Peak mit veränderter Base."
+   },
+   "statement": {
+    "fr": "Sur un chromatogramme de Sanger, deux pics superposés à la même position évoquent une mutation hétérozygote.",
+    "en": "On a Sanger chromatogram, two overlapping peaks at one position suggest a heterozygous mutation.",
+    "de": "Zwei überlagerte Peaks an derselben Position im Sanger-Chromatogramm deuten auf eine heterozygote Mutation hin."
+   },
+   "answer": true
+  },
+  {
+   "id": "b04-0047",
+   "chapter": {
+    "fr": "5) Le séquençage de Sanger",
+    "en": "5) Sanger sequencing",
+    "de": "5) Sanger-Sequenzierung"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "poly",
+   "explain": {
+    "fr": "Deux pics à une position = hétérozygote ; C↔T est une transition ; un gel de Sanger se lit du bas (petits fragments, 5’) vers le haut.",
+    "en": "Two peaks at one position = heterozygous; C↔T is a transition; a Sanger gel is read from the bottom (short fragments, 5’) upward.",
+    "de": "Zwei Peaks an einer Position = heterozygot; C↔T ist eine Transition; ein Sanger-Gel liest man von unten (kurze Fragmente, 5’) nach oben."
+   },
+   "stem": {
+    "fr": "Séquençage des bases 2366–2372 d’EGFR : le témoin sain montre un C en 2369 ; le patient 1 montre deux pics superposés T/C en 2369. Le gel de Sanger de l’enfant du patient montre la même mutation. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Sequencing of EGFR bases 2366–2372: the healthy control shows C at 2369; patient 1 shows overlapping T/C peaks at 2369. The Sanger gel of the patient’s child shows the same mutation. Which is (are) correct?",
+    "de": "Sequenzierung der EGFR-Basen 2366–2372: die gesunde Kontrolle zeigt C an 2369; Patient 1 zeigt überlagerte T/C-Peaks an 2369. Das Sanger-Gel des Kindes zeigt dieselbe Mutation. Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Le patient 1 porte une mutation de type transition en position 2369, de manière hétérozygote.",
+     "en": "Patient 1 carries a heterozygous transition at position 2369.",
+     "de": "Patient 1 trägt eine heterozygote Transition an Position 2369."
+    },
+    {
+     "fr": "La méthode de Sanger utilise des dNTPs marqués et des ddNTPs non marqués.",
+     "en": "Sanger uses labeled dNTPs and unlabeled ddNTPs.",
+     "de": "Sanger verwendet markierte dNTPs und unmarkierte ddNTPs."
+    },
+    {
+     "fr": "La méthode de Sanger peut nécessiter une reverse transcriptase et une ADN polymérase.",
+     "en": "Sanger may require a reverse transcriptase and a DNA polymerase.",
+     "de": "Sanger kann eine reverse Transkriptase und eine DNA-Polymerase erfordern."
+    },
+    {
+     "fr": "La hauteur plus importante du dernier pic chez le témoin permet de déduire que le patient est hétérozygote pour la base 2372.",
+     "en": "The taller last peak in the control shows the patient is heterozygous at base 2372.",
+     "de": "Der höhere letzte Peak bei der Kontrolle zeigt, dass der Patient an Base 2372 heterozygot ist."
+    },
+    {
+     "fr": "L’enfant du patient 1 risque fortement d’être atteint d’un cancer du poumon à EGFR.",
+     "en": "Patient 1’s child is at high risk of EGFR lung cancer.",
+     "de": "Das Kind von Patient 1 hat ein hohes Risiko für EGFR-Lungenkrebs."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : C↔T = pyrimidine↔pyrimidine, 2 pics = hétérozygote.",
+     "en": "True: C↔T = pyrimidine↔pyrimidine, 2 peaks = heterozygous.",
+     "de": "Richtig: C↔T = Pyrimidin↔Pyrimidin, 2 Peaks = heterozygot."
+    },
+    {
+     "fr": "Faux : c’est l’inverse, les ddNTPs sont marqués.",
+     "en": "False: the reverse, ddNTPs are labeled.",
+     "de": "Falsch: umgekehrt, ddNTPs sind markiert."
+    },
+    {
+     "fr": "Vrai : ADN polymérase toujours ; reverse transcriptase si on séquence un ARN.",
+     "en": "True: DNA polymerase always; reverse transcriptase if sequencing RNA.",
+     "de": "Richtig: DNA-Polymerase immer; reverse Transkriptase bei RNA."
+    },
+    {
+     "fr": "Faux : la hauteur dépend de la fluorescence du ddNTP, pas d’une mutation.",
+     "en": "False: peak height depends on ddNTP fluorescence, not on mutation.",
+     "de": "Falsch: die Peakhöhe hängt von der ddNTP-Fluoreszenz ab, nicht von einer Mutation."
+    },
+    {
+     "fr": "Vrai : il a hérité de la même mutation (lecture du gel de bas en haut).",
+     "en": "True: the child inherited the same mutation (gel read bottom to top).",
+     "de": "Richtig: das Kind erbte dieselbe Mutation (Gel von unten nach oben lesen)."
+    }
+   ]
+  },
+  {
+   "id": "b04-0048",
+   "chapter": {
+    "fr": "5) Le séquençage de Sanger",
+    "en": "5) Sanger sequencing",
+    "de": "5) Sanger-Sequenzierung"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La migration est inversement liée à la taille ; chaque bande correspond à un ddNTP terminal.",
+    "en": "Migration is inversely related to size; each band corresponds to a terminal ddNTP.",
+    "de": "Die Wanderung ist umgekehrt proportional zur Größe; jede Bande entspricht einem terminalen ddNTP."
+   },
+   "front": {
+    "fr": "Pourquoi un gel de Sanger se lit-il du bas vers le haut ?",
+    "en": "Why is a Sanger gel read from bottom to top?",
+    "de": "Warum liest man ein Sanger-Gel von unten nach oben?"
+   },
+   "back": {
+    "fr": "Les fragments les plus courts (arrêtés le plus tôt, près de l’amorce = extrémité 5’) migrent le plus loin : le bas du gel donne les premières bases de la séquence synthétisée.",
+    "en": "The shortest fragments (stopped earliest, near the primer = 5’ end) migrate farthest: the gel bottom gives the first bases of the synthesized sequence.",
+    "de": "Die kürzesten Fragmente (am frühesten gestoppt, nahe dem Primer = 5’-Ende) wandern am weitesten: unten stehen die ersten Basen der synthetisierten Sequenz."
+   }
+  }
+ ]
+}

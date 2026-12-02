@@ -1,0 +1,2861 @@
+{
+ "id": "extra-poly-de-qcm-repliement",
+ "file": "Extra - Poly de QCM Repliement.md",
+ "driveId": "1W_QV9cOIkbbzPxhIJdKjOKEQ_GQUn3D-",
+ "subject": "biochimie",
+ "kind": "qcm",
+ "title": {
+  "fr": "Poly de QCM : Repliement des protéines",
+  "en": "MCQ booklet: Protein folding",
+  "de": "MC-Fragenheft: Proteinfaltung"
+ },
+ "keypoints": [
+  {
+   "fr": "Le repliement (état dénaturé → natif) est dicté par la structure primaire ; la conformation native confère la fonction.",
+   "en": "Folding (denatured → native) is dictated by the primary structure; the native conformation confers function.",
+   "de": "Die Faltung (denaturiert → nativ) wird durch die Primärstruktur bestimmt; die native Konformation verleiht die Funktion."
+  },
+  {
+   "fr": "Anfinsen (Nobel de Chimie) : la ribonucléase A dénaturée (chaleur, urée, β-mercaptoéthanol) retrouve conformation et activité.",
+   "en": "Anfinsen (Nobel in Chemistry): denatured ribonuclease A (heat, urea, β-mercaptoethanol) regains conformation and activity.",
+   "de": "Anfinsen (Chemie-Nobelpreis): denaturierte Ribonuklease A (Hitze, Harnstoff, β-Mercaptoethanol) gewinnt Konformation und Aktivität zurück."
+  },
+  {
+   "fr": "Bilan énergétique du repliement faible : 20 à 40 kJ/mol ; l’effet hydrophobe augmente l’entropie de l’eau libérée.",
+   "en": "Net free energy of folding is small: 20–40 kJ/mol; the hydrophobic effect increases the entropy of released water.",
+   "de": "Die freie Nettoenergie der Faltung ist gering: 20–40 kJ/mol; der hydrophobe Effekt erhöht die Entropie des freigesetzten Wassers."
+  },
+  {
+   "fr": "Cinétique : hélice 0,1–1 µs, brin β 1–10 µs, tertiaire ms à s ; paradoxe de Levinthal : 10¹¹ ans au hasard pour 100 AA.",
+   "en": "Kinetics: helix 0.1–1 µs, β-strand 1–10 µs, tertiary ms to s; Levinthal’s paradox: 10¹¹ years at random for 100 aa.",
+   "de": "Kinetik: Helix 0,1–1 µs, β-Strang 1–10 µs, Tertiär ms bis s; Levinthal-Paradox: 10¹¹ Jahre zufällig für 100 AS."
+  },
+  {
+   "fr": "Dénaturation : sans rupture de liaisons covalentes (sauf ponts disulfures), démasque des régions hydrophobes, réversible ou non.",
+   "en": "Denaturation: no covalent bonds broken (except disulfides), unmasks hydrophobic regions, reversible or not.",
+   "de": "Denaturierung: kein Bruch kovalenter Bindungen (außer Disulfid), legt hydrophobe Bereiche frei, reversibel oder nicht."
+  },
+  {
+   "fr": "Aides enzymatiques dans la lumière du RE : PPI (isomérisation trans-cis X-Pro) et PDI (ponts disulfures, rôle de chaperonne).",
+   "en": "Enzymatic aids in the ER lumen: PPI (trans–cis X-Pro isomerisation) and PDI (disulfide bridges, chaperone role).",
+   "de": "Enzymatische Hilfen im ER-Lumen: PPI (trans-cis-Isomerisierung X-Pro) und PDI (Disulfidbrücken, Chaperonfunktion)."
+  },
+  {
+   "fr": "Hsp : Hsp70 = DnaK, Hsp40 = DnaJ, Hsp60 = GroEL (chaperonine), Hsp10 = GroES ; holdases = Hsp70, foldases = chaperonines (ATP).",
+   "en": "Hsps: Hsp70 = DnaK, Hsp40 = DnaJ, Hsp60 = GroEL (chaperonin), Hsp10 = GroES; holdases = Hsp70, foldases = chaperonins (ATP).",
+   "de": "Hsps: Hsp70 = DnaK, Hsp40 = DnaJ, Hsp60 = GroEL (Chaperonin), Hsp10 = GroES; Holdasen = Hsp70, Foldasen = Chaperonine (ATP)."
+  },
+  {
+   "fr": "Cycle Hsp70 : Hsp40 présente le substrat, hydrolyse d’ATP → Hsp70-ADP haute affinité, NEF (GrpE) échange ADP/ATP → libération.",
+   "en": "Hsp70 cycle: Hsp40 presents the substrate, ATP hydrolysis → high-affinity Hsp70-ADP, NEF (GrpE) swaps ADP/ATP → release.",
+   "de": "Hsp70-Zyklus: Hsp40 präsentiert das Substrat, ATP-Hydrolyse → hochaffines Hsp70-ADP, NEF (GrpE) tauscht ADP/ATP → Freisetzung."
+  },
+  {
+   "fr": "GroEL : 2 couronnes de 7 sous-unités (apical lie substrat et GroES, équatorial lie l’ATP) ; GroES ferme la cavité (effet cage).",
+   "en": "GroEL: 2 rings of 7 subunits (apical binds substrate and GroES, equatorial binds ATP); GroES closes the cavity (cage effect).",
+   "de": "GroEL: 2 Ringe aus 7 Untereinheiten (apikal bindet Substrat und GroES, äquatorial bindet ATP); GroES verschließt den Hohlraum (Käfigeffekt)."
+  },
+  {
+   "fr": "HSF : lié à Hsp70 au repos ; en cas de stress il est libéré, trimérisé, phosphorylé, se fixe aux HSE (nGAAn) et induit les gènes Hsp.",
+   "en": "HSF: bound to Hsp70 at rest; under stress it is released, trimerised, phosphorylated, binds HSEs (nGAAn) and induces Hsp genes.",
+   "de": "HSF: in Ruhe an Hsp70 gebunden; bei Stress freigesetzt, trimerisiert, phosphoryliert, bindet HSE (nGAAn) und induziert Hsp-Gene."
+  },
+  {
+   "fr": "Dégradation : ubiquitinylation (E1 ×2, E2 ≈35, E3 ≈600, E4) puis protéasome 26S cytosolique ; ERAD pour les protéines du RE (dislocons, HRD1, p97).",
+   "en": "Degradation: ubiquitination (E1 ×2, E2 ≈35, E3 ≈600, E4) then cytosolic 26S proteasome; ERAD for ER proteins (dislocons, HRD1, p97).",
+   "de": "Abbau: Ubiquitinierung (E1 ×2, E2 ≈35, E3 ≈600, E4), dann zytosolisches 26S-Proteasom; ERAD für ER-Proteine (Dislocons, HRD1, p97)."
+  },
+  {
+   "fr": "Hsp70 dans le cancer : abondante, anti-apoptotique, inhibe la sénescence, corrélée à l’agressivité ; cible d’inhibiteurs et d’anticorps (épitope TDK).",
+   "en": "Hsp70 in cancer: abundant, anti-apoptotic, inhibits senescence, correlates with aggressiveness; target of inhibitors and antibodies (TDK epitope).",
+   "de": "Hsp70 bei Krebs: reichlich, antiapoptotisch, hemmt Seneszenz, korreliert mit Aggressivität; Ziel von Inhibitoren und Antikörpern (TDK-Epitop)."
+  }
+ ],
+ "lesson": null,
+ "items": [
+  {
+   "chapter": {
+    "fr": "Repliement : définition, Anfinsen, stabilisation, thermodynamique, cinétique, modèles",
+    "en": "Folding: definition, Anfinsen, stabilisation, thermodynamics, kinetics, models",
+    "de": "Faltung: Definition, Anfinsen, Stabilisierung, Thermodynamik, Kinetik, Modelle"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 1 – À propos du repliement des protéines :",
+    "en": "Question 1 – About protein folding:",
+    "de": "Frage 1 – Zur Proteinfaltung:"
+   },
+   "options": [
+    {
+     "fr": "La conformation est principalement dictée par la structure primaire",
+     "en": "Conformation is mainly dictated by the primary structure",
+     "de": "Die Konformation wird hauptsächlich durch die Primärstruktur bestimmt"
+    },
+    {
+     "fr": "Il correspond au passage de l’état dénaturé à l’état natif",
+     "en": "It corresponds to the transition from the denatured to the native state",
+     "de": "Sie entspricht dem Übergang vom denaturierten in den nativen Zustand"
+    },
+    {
+     "fr": "La structure tridimensionnelle native ne confère pas la fonctionnalité de la protéine",
+     "en": "The native 3D structure does not confer the protein’s function",
+     "de": "Die native 3D-Struktur verleiht dem Protein nicht seine Funktion"
+    },
+    {
+     "fr": "Certaines pathologies sont dues à un défaut de repliement entraînant une perte de fonctionnalité",
+     "en": "Some diseases are due to a folding defect causing loss of function",
+     "de": "Manche Krankheiten beruhen auf einem Faltungsdefekt mit Funktionsverlust"
+    },
+    {
+     "fr": "Une modification de la conformation n’a pas d’effet sur l’activité biologique",
+     "en": "A change in conformation has no effect on biological activity",
+     "de": "Eine Konformationsänderung hat keinen Einfluss auf die biologische Aktivität"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : la séquence en AA dicte la conformation.",
+     "en": "True: the amino-acid sequence dictates conformation.",
+     "de": "Richtig: Die AS-Sequenz bestimmt die Konformation."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : la structure native confère la fonctionnalité.",
+     "en": "False: the native structure confers function.",
+     "de": "Falsch: Die native Struktur verleiht die Funktion."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : un changement de conformation modifie l’activité biologique.",
+     "en": "False: a conformational change alters biological activity.",
+     "de": "Falsch: Eine Konformationsänderung verändert die biologische Aktivität."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B, D.",
+    "en": "Correct answers: A, B, D.",
+    "de": "Richtige Antworten: A, B, D."
+   },
+   "id": "b10-0027"
+  },
+  {
+   "chapter": {
+    "fr": "Repliement : définition, Anfinsen, stabilisation, thermodynamique, cinétique, modèles",
+    "en": "Folding: definition, Anfinsen, stabilisation, thermodynamics, kinetics, models",
+    "de": "Faltung: Definition, Anfinsen, Stabilisierung, Thermodynamik, Kinetik, Modelle"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 2 – À propos des travaux d’Anfinsen sur la ribonucléase A :",
+    "en": "Question 2 – About Anfinsen’s work on ribonuclease A:",
+    "de": "Frage 2 – Zu Anfinsens Arbeiten an Ribonuklease A:"
+   },
+   "options": [
+    {
+     "fr": "Ces travaux ont valu à Anfinsen le prix Nobel de Médecine",
+     "en": "This work earned Anfinsen the Nobel Prize in Medicine",
+     "de": "Diese Arbeiten brachten Anfinsen den Nobelpreis für Medizin"
+    },
+    {
+     "fr": "Ils portent sur la ribonucléase A",
+     "en": "They concern ribonuclease A",
+     "de": "Sie betreffen die Ribonuklease A"
+    },
+    {
+     "fr": "La dénaturation n’entraîne pas de perte de la conformation ni de l’activité enzymatique",
+     "en": "Denaturation causes no loss of conformation or enzymatic activity",
+     "de": "Denaturierung führt weder zum Verlust der Konformation noch der Enzymaktivität"
+    },
+    {
+     "fr": "Après refroidissement et retrait des agents dénaturants, la conformation native et l’activité ne sont jamais restaurées",
+     "en": "After cooling and removal of denaturants, native conformation and activity are never restored",
+     "de": "Nach Abkühlen und Entfernen der Denaturierungsmittel werden native Konformation und Aktivität nie wiederhergestellt"
+    },
+    {
+     "fr": "La dénaturation est obtenue par la chaleur, l’urée et le β-mercaptoéthanol",
+     "en": "Denaturation is obtained with heat, urea and β-mercaptoethanol",
+     "de": "Die Denaturierung erfolgt durch Hitze, Harnstoff und β-Mercaptoethanol"
+    }
+   ],
+   "correct": [
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : prix Nobel de Chimie.",
+     "en": "False: Nobel Prize in Chemistry.",
+     "de": "Falsch: Nobelpreis für Chemie."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : la dénaturation fait perdre conformation et activité.",
+     "en": "False: denaturation causes loss of conformation and activity.",
+     "de": "Falsch: Denaturierung führt zum Verlust von Konformation und Aktivität."
+    },
+    {
+     "fr": "Faux : la protéine retrouve sa conformation native et son activité.",
+     "en": "False: the protein regains its native conformation and activity.",
+     "de": "Falsch: Das Protein gewinnt native Konformation und Aktivität zurück."
+    },
+    {
+     "fr": "Vrai : le β-mercaptoéthanol réduit les ponts disulfures.",
+     "en": "True: β-mercaptoethanol reduces disulfide bridges.",
+     "de": "Richtig: β-Mercaptoethanol reduziert Disulfidbrücken."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, E.",
+    "en": "Correct answers: B, E.",
+    "de": "Richtige Antworten: B, E."
+   },
+   "id": "b10-0028"
+  },
+  {
+   "chapter": {
+    "fr": "Repliement : définition, Anfinsen, stabilisation, thermodynamique, cinétique, modèles",
+    "en": "Folding: definition, Anfinsen, stabilisation, thermodynamics, kinetics, models",
+    "de": "Faltung: Definition, Anfinsen, Stabilisierung, Thermodynamik, Kinetik, Modelle"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 3 – À propos de la stabilisation de l’état replié :",
+    "en": "Question 3 – About stabilisation of the folded state:",
+    "de": "Frage 3 – Zur Stabilisierung des gefalteten Zustands:"
+   },
+   "options": [
+    {
+     "fr": "Les ponts salins ne sont pas des liaisons ioniques entre résidus de charges opposées",
+     "en": "Salt bridges are not ionic bonds between oppositely charged residues",
+     "de": "Salzbrücken sind keine Ionenbindungen zwischen entgegengesetzt geladenen Resten"
+    },
+    {
+     "fr": "Les ponts disulfures intracaténaires ne sont pas des liaisons covalentes",
+     "en": "Intrachain disulfide bridges are not covalent bonds",
+     "de": "Intrakatenäre Disulfidbrücken sind keine kovalenten Bindungen"
+    },
+    {
+     "fr": "Des liaisons hydrogène s’établissent uniquement entre atomes des chaînes latérales",
+     "en": "Hydrogen bonds form only between side-chain atoms",
+     "de": "Wasserstoffbrücken bilden sich nur zwischen Seitenkettenatomen"
+    },
+    {
+     "fr": "Les liaisons de van der Waals correspondent aux attractions et répulsions entre atomes à courte distance",
+     "en": "Van der Waals bonds are short-range attractions and repulsions between atoms",
+     "de": "Van-der-Waals-Bindungen sind kurzreichweitige Anziehungen und Abstoßungen zwischen Atomen"
+    },
+    {
+     "fr": "L’effet hydrophobe diminue l’entropie de l’eau",
+     "en": "The hydrophobic effect decreases the entropy of water",
+     "de": "Der hydrophobe Effekt verringert die Entropie des Wassers"
+    }
+   ],
+   "correct": [
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : les ponts salins sont des liaisons ioniques entre résidus de charges opposées.",
+     "en": "False: salt bridges are ionic bonds between oppositely charged residues.",
+     "de": "Falsch: Salzbrücken sind Ionenbindungen zwischen entgegengesetzt geladenen Resten."
+    },
+    {
+     "fr": "Faux : ce sont des liaisons covalentes entre deux cystéines d’une même chaîne.",
+     "en": "False: they are covalent bonds between two cysteines of the same chain.",
+     "de": "Falsch: Es sind kovalente Bindungen zwischen zwei Cysteinen derselben Kette."
+    },
+    {
+     "fr": "Faux : aussi entre atomes du squelette peptidique et avec l’eau.",
+     "en": "False: also between backbone atoms and with water.",
+     "de": "Falsch: auch zwischen Rückgratatomen und mit Wasser."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : l’effet hydrophobe augmente l’entropie de l’eau libérée.",
+     "en": "False: the hydrophobic effect increases the entropy of released water.",
+     "de": "Falsch: Der hydrophobe Effekt erhöht die Entropie des freigesetzten Wassers."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : D.",
+    "en": "Correct answers: D.",
+    "de": "Richtige Antworten: D."
+   },
+   "id": "b10-0029"
+  },
+  {
+   "chapter": {
+    "fr": "Repliement : définition, Anfinsen, stabilisation, thermodynamique, cinétique, modèles",
+    "en": "Folding: definition, Anfinsen, stabilisation, thermodynamics, kinetics, models",
+    "de": "Faltung: Definition, Anfinsen, Stabilisierung, Thermodynamik, Kinetik, Modelle"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 4 – À propos des bases thermodynamiques du repliement :",
+    "en": "Question 4 – About the thermodynamic basis of folding:",
+    "de": "Frage 4 – Zu den thermodynamischen Grundlagen der Faltung:"
+   },
+   "options": [
+    {
+     "fr": "La perte nette d’énergie libre est faible, de l’ordre de 20 à 40 kJ/mol",
+     "en": "The net loss of free energy is small, about 20 to 40 kJ/mol",
+     "de": "Der Nettoverlust an freier Energie ist gering, etwa 20 bis 40 kJ/mol"
+    },
+    {
+     "fr": "L’établissement de nombreuses liaisons faibles intramoléculaires est favorable au repliement",
+     "en": "Forming many weak intramolecular bonds favours folding",
+     "de": "Die Bildung vieler schwacher intramolekularer Bindungen begünstigt die Faltung"
+    },
+    {
+     "fr": "La formation du cœur hydrophobe libère de l’eau et augmente son degré de liberté, ce qui est favorable",
+     "en": "Forming the hydrophobic core releases water and increases its freedom, which is favourable",
+     "de": "Die Bildung des hydrophoben Kerns setzt Wasser frei und erhöht dessen Freiheitsgrad, was günstig ist"
+    },
+    {
+     "fr": "La perte nette d’énergie libre est de plusieurs centaines de kJ/mol",
+     "en": "The net loss of free energy is several hundred kJ/mol",
+     "de": "Der Nettoverlust an freier Energie beträgt mehrere hundert kJ/mol"
+    },
+    {
+     "fr": "L’augmentation du degré d’ordre de la molécule est défavorable au repliement",
+     "en": "The increased order of the molecule is unfavourable to folding",
+     "de": "Die Zunahme der Ordnung des Moleküls ist für die Faltung ungünstig"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : 20 à 40 kJ/mol seulement, ce qui explique la flexibilité des protéines.",
+     "en": "False: only 20 to 40 kJ/mol, which explains protein flexibility.",
+     "de": "Falsch: nur 20 bis 40 kJ/mol, was die Flexibilität der Proteine erklärt."
+    },
+    {
+     "fr": "Vrai : le repliement ordonne la molécule, défavorable sur le plan entropique.",
+     "en": "True: folding orders the molecule, which is entropically unfavourable.",
+     "de": "Richtig: Die Faltung ordnet das Molekül, entropisch ungünstig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B, C, E.",
+    "en": "Correct answers: A, B, C, E.",
+    "de": "Richtige Antworten: A, B, C, E."
+   },
+   "id": "b10-0030"
+  },
+  {
+   "chapter": {
+    "fr": "Repliement : définition, Anfinsen, stabilisation, thermodynamique, cinétique, modèles",
+    "en": "Folding: definition, Anfinsen, stabilisation, thermodynamics, kinetics, models",
+    "de": "Faltung: Definition, Anfinsen, Stabilisierung, Thermodynamik, Kinetik, Modelle"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 5 – À propos de la cinétique du repliement :",
+    "en": "Question 5 – About folding kinetics:",
+    "de": "Frage 5 – Zur Faltungskinetik:"
+   },
+   "options": [
+    {
+     "fr": "La formation de la structure tertiaire prend plusieurs heures",
+     "en": "Forming the tertiary structure takes several hours",
+     "de": "Die Bildung der Tertiärstruktur dauert mehrere Stunden"
+    },
+    {
+     "fr": "Le paradoxe de Levinthal montre qu’un repliement au hasard prendrait environ 10¹¹ années pour une protéine de 100 AA",
+     "en": "Levinthal’s paradox shows random folding would take about 10¹¹ years for a 100-aa protein",
+     "de": "Das Levinthal-Paradox zeigt, dass zufällige Faltung für ein Protein mit 100 AS etwa 10¹¹ Jahre dauern würde"
+    },
+    {
+     "fr": "Une hélice se forme en 0,1 à 1 µs",
+     "en": "A helix forms in 0.1 to 1 µs",
+     "de": "Eine Helix bildet sich in 0,1 bis 1 µs"
+    },
+    {
+     "fr": "Le repliement est uniquement lié au hasard",
+     "en": "Folding is purely random",
+     "de": "Die Faltung ist rein zufällig"
+    },
+    {
+     "fr": "Un brin β se forme en 1 à 10 µs",
+     "en": "A β-strand forms in 1 to 10 µs",
+     "de": "Ein β-Strang bildet sich in 1 bis 10 µs"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : quelques millisecondes à quelques secondes.",
+     "en": "False: a few milliseconds to a few seconds.",
+     "de": "Falsch: wenige Millisekunden bis wenige Sekunden."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : il suit des chemins privilégiés.",
+     "en": "False: it follows preferred pathways.",
+     "de": "Falsch: Sie folgt bevorzugten Wegen."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C, E.",
+    "en": "Correct answers: B, C, E.",
+    "de": "Richtige Antworten: B, C, E."
+   },
+   "id": "b10-0031"
+  },
+  {
+   "chapter": {
+    "fr": "Repliement : définition, Anfinsen, stabilisation, thermodynamique, cinétique, modèles",
+    "en": "Folding: definition, Anfinsen, stabilisation, thermodynamics, kinetics, models",
+    "de": "Faltung: Definition, Anfinsen, Stabilisierung, Thermodynamik, Kinetik, Modelle"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 6 – À propos des modèles de repliement :",
+    "en": "Question 6 – About folding models:",
+    "de": "Frage 6 – Zu Faltungsmodellen:"
+   },
+   "options": [
+    {
+     "fr": "Le modèle unifié implique de multiples chemins de repliement",
+     "en": "The unified model involves multiple folding pathways",
+     "de": "Das vereinheitlichte Modell umfasst mehrere Faltungswege"
+    },
+    {
+     "fr": "Dans l’entonnoir de repliement, plus la pente est forte, plus le repliement est rapide",
+     "en": "In the folding funnel, the steeper the slope, the faster the folding",
+     "de": "Im Faltungstrichter gilt: je steiler, desto schneller die Faltung"
+    },
+    {
+     "fr": "L’énergie libre n’est pas élevée pour la protéine dénaturée",
+     "en": "Free energy is not high for the denatured protein",
+     "de": "Die freie Energie des denaturierten Proteins ist nicht hoch"
+    },
+    {
+     "fr": "Le modèle séquentiel et hiérarchique ne comporte pas de nucléation",
+     "en": "The sequential hierarchical model has no nucleation",
+     "de": "Das sequenzielle hierarchische Modell hat keine Nukleation"
+    },
+    {
+     "fr": "Les intermédiaires de repliement sont toujours instables",
+     "en": "Folding intermediates are always unstable",
+     "de": "Faltungsintermediate sind immer instabil"
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : élevée pour la protéine dénaturée, basse pour la native (bas de l’entonnoir).",
+     "en": "False: high for the denatured protein, low for the native one (funnel bottom).",
+     "de": "Falsch: hoch für das denaturierte, niedrig für das native Protein (Trichterboden)."
+    },
+    {
+     "fr": "Faux : nucléation, puis structures secondaires, super-secondaires et domaines.",
+     "en": "False: nucleation, then secondary, super-secondary structures and domains.",
+     "de": "Falsch: Nukleation, dann Sekundär-, Supersekundärstrukturen und Domänen."
+    },
+    {
+     "fr": "Faux : certains sont relativement stables et forment des agrégats toxiques.",
+     "en": "False: some are fairly stable and form toxic aggregates.",
+     "de": "Falsch: Manche sind relativ stabil und bilden toxische Aggregate."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B.",
+    "en": "Correct answers: A, B.",
+    "de": "Richtige Antworten: A, B."
+   },
+   "id": "b10-0032"
+  },
+  {
+   "chapter": {
+    "fr": "Dénaturation",
+    "en": "Denaturation",
+    "de": "Denaturierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 7 – À propos de la dénaturation :",
+    "en": "Question 7 – About denaturation:",
+    "de": "Frage 7 – Zur Denaturierung:"
+   },
+   "options": [
+    {
+     "fr": "Elle ne démasque pas de régions hydrophobes",
+     "en": "It does not unmask hydrophobic regions",
+     "de": "Sie legt keine hydrophoben Bereiche frei"
+    },
+    {
+     "fr": "Elle est toujours réversible",
+     "en": "It is always reversible",
+     "de": "Sie ist immer reversibel"
+    },
+    {
+     "fr": "Elle modifie toujours la structure primaire",
+     "en": "It always modifies the primary structure",
+     "de": "Sie verändert immer die Primärstruktur"
+    },
+    {
+     "fr": "Elle rompt les liaisons peptidiques",
+     "en": "It breaks peptide bonds",
+     "de": "Sie bricht Peptidbindungen"
+    },
+    {
+     "fr": "Elle se fait sans rupture des liaisons covalentes, à l’exception des ponts disulfures",
+     "en": "It occurs without breaking covalent bonds, except disulfide bridges",
+     "de": "Sie erfolgt ohne Bruch kovalenter Bindungen, außer Disulfidbrücken"
+    }
+   ],
+   "correct": [
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : elle démasque des régions hydrophobes normalement enfouies.",
+     "en": "False: it unmasks normally buried hydrophobic regions.",
+     "de": "Falsch: Sie legt normalerweise verborgene hydrophobe Bereiche frei."
+    },
+    {
+     "fr": "Faux : réversible ou irréversible.",
+     "en": "False: reversible or irreversible.",
+     "de": "Falsch: reversibel oder irreversibel."
+    },
+    {
+     "fr": "Faux : la structure primaire n’est pas modifiée.",
+     "en": "False: the primary structure is not modified.",
+     "de": "Falsch: Die Primärstruktur bleibt unverändert."
+    },
+    {
+     "fr": "Faux : les liaisons peptidiques ne sont pas rompues.",
+     "en": "False: peptide bonds are not broken.",
+     "de": "Falsch: Peptidbindungen werden nicht gebrochen."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : E.",
+    "en": "Correct answers: E.",
+    "de": "Richtige Antworten: E."
+   },
+   "id": "b10-0033"
+  },
+  {
+   "chapter": {
+    "fr": "Dénaturation",
+    "en": "Denaturation",
+    "de": "Denaturierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 8 – Parmi les éléments suivants, lesquels peuvent dénaturer les protéines ?",
+    "en": "Question 8 – Which of the following can denature proteins?",
+    "de": "Frage 8 – Welche der folgenden Faktoren können Proteine denaturieren?"
+   },
+   "options": [
+    {
+     "fr": "Une concentration saline faible",
+     "en": "A low salt concentration",
+     "de": "Eine niedrige Salzkonzentration"
+    },
+    {
+     "fr": "Les rayons UV et X",
+     "en": "UV and X-rays",
+     "de": "UV- und Röntgenstrahlen"
+    },
+    {
+     "fr": "Les agents chaotropes et les détergents",
+     "en": "Chaotropic agents and detergents",
+     "de": "Chaotrope Agenzien und Detergenzien"
+    },
+    {
+     "fr": "Une baisse de la concentration en oxygène",
+     "en": "A decrease in oxygen concentration",
+     "de": "Eine Abnahme der Sauerstoffkonzentration"
+    },
+    {
+     "fr": "Des mutations somatiques ou germinales",
+     "en": "Somatic or germline mutations",
+     "de": "Somatische oder Keimbahnmutationen"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : c’est une concentration saline élevée qui dénature.",
+     "en": "False: a high salt concentration denatures.",
+     "de": "Falsch: Eine hohe Salzkonzentration denaturiert."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : fait partie des facteurs dénaturants du cours.",
+     "en": "True: listed among denaturing factors in the course.",
+     "de": "Richtig: gehört zu den denaturierenden Faktoren im Kurs."
+    },
+    {
+     "fr": "Vrai : elles modifient la séquence et peuvent perturber le repliement.",
+     "en": "True: they change the sequence and can disturb folding.",
+     "de": "Richtig: Sie verändern die Sequenz und können die Faltung stören."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C, D, E.",
+    "en": "Correct answers: B, C, D, E.",
+    "de": "Richtige Antworten: B, C, D, E."
+   },
+   "id": "b10-0034"
+  },
+  {
+   "chapter": {
+    "fr": "Aide enzymatique au repliement et protéines chaperons (Hsp)",
+    "en": "Enzymatic folding aids and chaperone proteins (Hsp)",
+    "de": "Enzymatische Faltungshilfen und Chaperone (Hsp)"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 9 – À propos des mécanismes enzymatiques d’aide au repliement :",
+    "en": "Question 9 – About enzymatic folding-aid mechanisms:",
+    "de": "Frage 9 – Zu enzymatischen Faltungshilfen:"
+   },
+   "options": [
+    {
+     "fr": "Ils n’ont pas lieu dans la lumière du réticulum endoplasmique",
+     "en": "They do not occur in the ER lumen",
+     "de": "Sie finden nicht im ER-Lumen statt"
+    },
+    {
+     "fr": "Les PPI agissent sur les ponts disulfures",
+     "en": "PPIs act on disulfide bridges",
+     "de": "PPIs wirken auf Disulfidbrücken"
+    },
+    {
+     "fr": "Les PPI ne catalysent pas l’isomérisation trans-cis des liaisons X-Pro",
+     "en": "PPIs do not catalyse trans–cis isomerisation of X-Pro bonds",
+     "de": "PPIs katalysieren nicht die trans-cis-Isomerisierung von X-Pro-Bindungen"
+    },
+    {
+     "fr": "Les PDI facilitent la formation et le réarrangement des ponts disulfures intracaténaires",
+     "en": "PDIs facilitate formation and rearrangement of intrachain disulfide bridges",
+     "de": "PDIs erleichtern Bildung und Umlagerung intrakatenärer Disulfidbrücken"
+    },
+    {
+     "fr": "La protéine disulfide isomérase joue un rôle de chaperonne dans le repliement progressif",
+     "en": "Protein disulfide isomerase acts as a chaperone in progressive folding",
+     "de": "Die Protein-Disulfid-Isomerase wirkt als Chaperon bei der schrittweisen Faltung"
+    }
+   ],
+   "correct": [
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : ils ont lieu dans la lumière du RE.",
+     "en": "False: they occur in the ER lumen.",
+     "de": "Falsch: Sie finden im ER-Lumen statt."
+    },
+    {
+     "fr": "Faux : les PPI agissent sur les liaisons X-Pro.",
+     "en": "False: PPIs act on X-Pro bonds.",
+     "de": "Falsch: PPIs wirken auf X-Pro-Bindungen."
+    },
+    {
+     "fr": "Faux : elles catalysent cette isomérisation trans-cis.",
+     "en": "False: they do catalyse this trans–cis isomerisation.",
+     "de": "Falsch: Sie katalysieren diese Isomerisierung."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : D, E.",
+    "en": "Correct answers: D, E.",
+    "de": "Richtige Antworten: D, E."
+   },
+   "id": "b10-0035"
+  },
+  {
+   "chapter": {
+    "fr": "Aide enzymatique au repliement et protéines chaperons (Hsp)",
+    "en": "Enzymatic folding aids and chaperone proteins (Hsp)",
+    "de": "Enzymatische Faltungshilfen und Chaperone (Hsp)"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 10 – À propos des protéines chaperons :",
+    "en": "Question 10 – About chaperone proteins:",
+    "de": "Frage 10 – Zu Chaperonen:"
+   },
+   "options": [
+    {
+     "fr": "Elles sont actives sur les protéines natives",
+     "en": "They are active on native proteins",
+     "de": "Sie sind an nativen Proteinen aktiv"
+    },
+    {
+     "fr": "Elles n’empêchent pas les chaînes mal repliées de s’agréger",
+     "en": "They do not prevent misfolded chains from aggregating",
+     "de": "Sie verhindern nicht die Aggregation fehlgefalteter Ketten"
+    },
+    {
+     "fr": "Elles sont actives sur les chaînes polypeptidiques totalement dépliées",
+     "en": "They are active on fully unfolded polypeptide chains",
+     "de": "Sie sind an vollständig entfalteten Ketten aktiv"
+    },
+    {
+     "fr": "Elles n’aident au repliement d’aucune protéine",
+     "en": "They help no protein to fold",
+     "de": "Sie helfen keinem Protein bei der Faltung"
+    },
+    {
+     "fr": "Elles ont été découvertes par Horwich en 1989",
+     "en": "They were discovered by Horwich in 1989",
+     "de": "Sie wurden 1989 von Horwich entdeckt"
+    }
+   ],
+   "correct": [
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : inactives sur les protéines natives.",
+     "en": "False: inactive on native proteins.",
+     "de": "Falsch: an nativen Proteinen inaktiv."
+    },
+    {
+     "fr": "Faux : elles empêchent l’agrégation.",
+     "en": "False: they prevent aggregation.",
+     "de": "Falsch: Sie verhindern Aggregation."
+    },
+    {
+     "fr": "Faux : inactives sur les chaînes totalement dépliées.",
+     "en": "False: inactive on fully unfolded chains.",
+     "de": "Falsch: an vollständig entfalteten Ketten inaktiv."
+    },
+    {
+     "fr": "Faux : elles aident au repliement de certaines protéines.",
+     "en": "False: they help some proteins fold.",
+     "de": "Falsch: Sie helfen manchen Proteinen bei der Faltung."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : E.",
+    "en": "Correct answers: E.",
+    "de": "Richtige Antworten: E."
+   },
+   "id": "b10-0036"
+  },
+  {
+   "chapter": {
+    "fr": "Aide enzymatique au repliement et protéines chaperons (Hsp)",
+    "en": "Enzymatic folding aids and chaperone proteins (Hsp)",
+    "de": "Enzymatische Faltungshilfen und Chaperone (Hsp)"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 11 – À propos des fonctions des chaperons :",
+    "en": "Question 11 – About chaperone functions:",
+    "de": "Frage 11 – Zu den Funktionen der Chaperone:"
+   },
+   "options": [
+    {
+     "fr": "Les Hsp ne sont exprimées qu’après un stress",
+     "en": "Hsps are expressed only after stress",
+     "de": "Hsps werden nur nach Stress exprimiert"
+    },
+    {
+     "fr": "L’accumulation d’agrégats toxiques est liée à des maladies dégénératives",
+     "en": "Accumulation of toxic aggregates is linked to degenerative diseases",
+     "de": "Die Anhäufung toxischer Aggregate ist mit degenerativen Krankheiten verbunden"
+    },
+    {
+     "fr": "Les chaperons donnent une nouvelle chance de progresser vers la conformation native",
+     "en": "Chaperones give a new chance to progress toward the native conformation",
+     "de": "Chaperone geben eine neue Chance, die native Konformation zu erreichen"
+    },
+    {
+     "fr": "Les Hsp sont les protéines de choc thermique",
+     "en": "Hsps are heat shock proteins",
+     "de": "Hsps sind Hitzeschockproteine"
+    },
+    {
+     "fr": "Les Hsp interviennent dans la réponse cellulaire au stress",
+     "en": "Hsps take part in the cellular stress response",
+     "de": "Hsps sind an der zellulären Stressantwort beteiligt"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : les Hsp constitutives sont exprimées en permanence ; les inductibles augmentent après stress.",
+     "en": "False: constitutive Hsps are always expressed; inducible ones rise after stress.",
+     "de": "Falsch: Konstitutive Hsps sind ständig exprimiert; induzierbare steigen nach Stress."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : heat shock proteins.",
+     "en": "True: heat shock proteins.",
+     "de": "Richtig: heat shock proteins."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C, D, E.",
+    "en": "Correct answers: B, C, D, E.",
+    "de": "Richtige Antworten: B, C, D, E."
+   },
+   "id": "b10-0037"
+  },
+  {
+   "chapter": {
+    "fr": "Aide enzymatique au repliement et protéines chaperons (Hsp)",
+    "en": "Enzymatic folding aids and chaperone proteins (Hsp)",
+    "de": "Enzymatische Faltungshilfen und Chaperone (Hsp)"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 12 – À propos de la classification des Hsp :",
+    "en": "Question 12 – About Hsp classification:",
+    "de": "Frage 12 – Zur Klassifikation der Hsps:"
+   },
+   "options": [
+    {
+     "fr": "Hsp60 correspond aux chaperonines GroE",
+     "en": "Hsp60 corresponds to GroE chaperonins",
+     "de": "Hsp60 entspricht den GroE-Chaperoninen"
+    },
+    {
+     "fr": "Hsp70 chez les eucaryotes correspond à DnaK chez les procaryotes",
+     "en": "Eukaryotic Hsp70 corresponds to prokaryotic DnaK",
+     "de": "Eukaryotisches Hsp70 entspricht prokaryotischem DnaK"
+    },
+    {
+     "fr": "Une Hsp constitutive est exprimée uniquement après un stress",
+     "en": "A constitutive Hsp is expressed only after stress",
+     "de": "Ein konstitutives Hsp wird nur nach Stress exprimiert"
+    },
+    {
+     "fr": "Hsp90 a une masse inférieure à 35 kDa",
+     "en": "Hsp90 has a mass below 35 kDa",
+     "de": "Hsp90 hat eine Masse unter 35 kDa"
+    },
+    {
+     "fr": "Hsp40 correspond à DnaJ",
+     "en": "Hsp40 corresponds to DnaJ",
+     "de": "Hsp40 entspricht DnaJ"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : exprimée en permanence dans toutes les cellules.",
+     "en": "False: expressed permanently in all cells.",
+     "de": "Falsch: in allen Zellen ständig exprimiert."
+    },
+    {
+     "fr": "Faux : Hsp90 = 81 à 99 kDa ; ce sont les petites Hsp qui font moins de 35 kDa.",
+     "en": "False: Hsp90 = 81–99 kDa; small Hsps are below 35 kDa.",
+     "de": "Falsch: Hsp90 = 81–99 kDa; kleine Hsps liegen unter 35 kDa."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B, E.",
+    "en": "Correct answers: A, B, E.",
+    "de": "Richtige Antworten: A, B, E."
+   },
+   "id": "b10-0038"
+  },
+  {
+   "chapter": {
+    "fr": "Aide enzymatique au repliement et protéines chaperons (Hsp)",
+    "en": "Enzymatic folding aids and chaperone proteins (Hsp)",
+    "de": "Enzymatische Faltungshilfen und Chaperone (Hsp)"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 13 – À propos des masses moléculaires des Hsp :",
+    "en": "Question 13 – About Hsp molecular masses:",
+    "de": "Frage 13 – Zu den Molekülmassen der Hsps:"
+   },
+   "options": [
+    {
+     "fr": "Hsp90 n’a pas une masse de 81 à 99 kDa",
+     "en": "Hsp90 does not have a mass of 81 to 99 kDa",
+     "de": "Hsp90 hat keine Masse von 81 bis 99 kDa"
+    },
+    {
+     "fr": "Hsp40 n’a pas une masse de 35 à 54 kDa",
+     "en": "Hsp40 does not have a mass of 35 to 54 kDa",
+     "de": "Hsp40 hat keine Masse von 35 bis 54 kDa"
+    },
+    {
+     "fr": "Hsp70 : 65 à 80 kDa",
+     "en": "Hsp70: 65 to 80 kDa",
+     "de": "Hsp70: 65 bis 80 kDa"
+    },
+    {
+     "fr": "Les petites Hsp ont une masse supérieure à 100 kDa",
+     "en": "Small Hsps have a mass above 100 kDa",
+     "de": "Kleine Hsps haben eine Masse über 100 kDa"
+    },
+    {
+     "fr": "Hsp100 : plus de 100 kDa",
+     "en": "Hsp100: more than 100 kDa",
+     "de": "Hsp100: über 100 kDa"
+    }
+   ],
+   "correct": [
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : Hsp90 a bien une masse de 81 à 99 kDa.",
+     "en": "False: Hsp90 does have a mass of 81–99 kDa.",
+     "de": "Falsch: Hsp90 hat 81–99 kDa."
+    },
+    {
+     "fr": "Faux : Hsp40 a bien une masse de 35 à 54 kDa.",
+     "en": "False: Hsp40 does have a mass of 35–54 kDa.",
+     "de": "Falsch: Hsp40 hat 35–54 kDa."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : les petites Hsp font moins de 35 kDa.",
+     "en": "False: small Hsps are below 35 kDa.",
+     "de": "Falsch: Kleine Hsps liegen unter 35 kDa."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : C, E.",
+    "en": "Correct answers: C, E.",
+    "de": "Richtige Antworten: C, E."
+   },
+   "id": "b10-0039"
+  },
+  {
+   "chapter": {
+    "fr": "Aide enzymatique au repliement et protéines chaperons (Hsp)",
+    "en": "Enzymatic folding aids and chaperone proteins (Hsp)",
+    "de": "Enzymatische Faltungshilfen und Chaperone (Hsp)"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 14 – À propos des holdases et des foldases :",
+    "en": "Question 14 – About holdases and foldases:",
+    "de": "Frage 14 – Zu Holdasen und Foldasen:"
+   },
+   "options": [
+    {
+     "fr": "En cas d’échec de la dégradation lors d’un stress intense ou prolongé, l’apoptose peut être induite",
+     "en": "If degradation fails during intense or prolonged stress, apoptosis can be induced",
+     "de": "Scheitert der Abbau bei starkem oder anhaltendem Stress, kann Apoptose ausgelöst werden"
+    },
+    {
+     "fr": "Le système Hsp70 n’utilise pas d’ATP",
+     "en": "The Hsp70 system does not use ATP",
+     "de": "Das Hsp70-System verbraucht kein ATP"
+    },
+    {
+     "fr": "Les foldases correspondent aux chaperonines",
+     "en": "Foldases correspond to chaperonins",
+     "de": "Foldasen entsprechen den Chaperoninen"
+    },
+    {
+     "fr": "Les holdases correspondent au système Hsp70 / DnaK",
+     "en": "Holdases correspond to the Hsp70 / DnaK system",
+     "de": "Holdasen entsprechen dem Hsp70/DnaK-System"
+    },
+    {
+     "fr": "Une protéine non correctement repliée n’est jamais détruite par le protéasome",
+     "en": "A misfolded protein is never destroyed by the proteasome",
+     "de": "Ein fehlgefaltetes Protein wird nie vom Proteasom abgebaut"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : Hsp70 et les chaperonines consomment de l’ATP.",
+     "en": "False: Hsp70 and chaperonins consume ATP.",
+     "de": "Falsch: Hsp70 und Chaperonine verbrauchen ATP."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : elle est détruite par le protéasome.",
+     "en": "False: it is destroyed by the proteasome.",
+     "de": "Falsch: Es wird vom Proteasom abgebaut."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, C, D.",
+    "en": "Correct answers: A, C, D.",
+    "de": "Richtige Antworten: A, C, D."
+   },
+   "id": "b10-0040"
+  },
+  {
+   "chapter": {
+    "fr": "Repliement assisté chez les bactéries et les eucaryotes",
+    "en": "Assisted folding in bacteria and eukaryotes",
+    "de": "Assistierte Faltung bei Bakterien und Eukaryoten"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 15 – À propos du repliement assisté chez les bactéries :",
+    "en": "Question 15 – About assisted folding in bacteria:",
+    "de": "Frage 15 – Zur assistierten Faltung bei Bakterien:"
+   },
+   "options": [
+    {
+     "fr": "20 % des chaînes ne sont pas prises en charge par DnaJ / DnaK",
+     "en": "20% of chains are not handled by DnaJ / DnaK",
+     "de": "20 % der Ketten werden nicht von DnaJ/DnaK übernommen"
+    },
+    {
+     "fr": "Chez les eucaryotes, seulement 20 % des chaînes se replient sans aide",
+     "en": "In eukaryotes, only 20% of chains fold without help",
+     "de": "Bei Eukaryoten falten sich nur 20 % der Ketten ohne Hilfe"
+    },
+    {
+     "fr": "10 % des chaînes sont transférées au système GroEL / GroES",
+     "en": "10% of chains are transferred to the GroEL / GroES system",
+     "de": "10 % der Ketten werden an das GroEL/GroES-System übergeben"
+    },
+    {
+     "fr": "Chez les eucaryotes, le complexe RAC n’interagit pas avec Hsp70 et Hsp40",
+     "en": "In eukaryotes, the RAC complex does not interact with Hsp70 and Hsp40",
+     "de": "Bei Eukaryoten interagiert der RAC-Komplex nicht mit Hsp70 und Hsp40"
+    },
+    {
+     "fr": "70 % des chaînes ne se replient pas rapidement, via une interaction avec le Trigger factor (TF)",
+     "en": "70% of chains do not fold rapidly via interaction with Trigger factor (TF)",
+     "de": "70 % der Ketten falten sich nicht schnell über den Trigger-Faktor (TF)"
+    }
+   ],
+   "correct": [
+    2
+   ],
+   "why": [
+    {
+     "fr": "Faux : 20 % sont pris en charge par DnaJ/DnaK.",
+     "en": "False: 20% are handled by DnaJ/DnaK.",
+     "de": "Falsch: 20 % werden von DnaJ/DnaK übernommen."
+    },
+    {
+     "fr": "Faux : 70 % se replient sans aide chez les eucaryotes.",
+     "en": "False: 70% fold without help in eukaryotes.",
+     "de": "Falsch: 70 % falten sich bei Eukaryoten ohne Hilfe."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : RAC interagit avec Hsp70 et Hsp40.",
+     "en": "False: RAC interacts with Hsp70 and Hsp40.",
+     "de": "Falsch: RAC interagiert mit Hsp70 und Hsp40."
+    },
+    {
+     "fr": "Faux : 70 % se replient rapidement via le Trigger factor.",
+     "en": "False: 70% fold rapidly via Trigger factor.",
+     "de": "Falsch: 70 % falten sich schnell über den Trigger-Faktor."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : C.",
+    "en": "Correct answers: C.",
+    "de": "Richtige Antworten: C."
+   },
+   "id": "b10-0041"
+  },
+  {
+   "chapter": {
+    "fr": "Repliement assisté chez les bactéries et les eucaryotes",
+    "en": "Assisted folding in bacteria and eukaryotes",
+    "de": "Assistierte Faltung bei Bakterien und Eukaryoten"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 16 – À propos du repliement assisté chez les eucaryotes :",
+    "en": "Question 16 – About assisted folding in eukaryotes:",
+    "de": "Frage 16 – Zur assistierten Faltung bei Eukaryoten:"
+   },
+   "options": [
+    {
+     "fr": "Une fraction des chaînes prises en charge par RAC est transférée à Hsp90",
+     "en": "A fraction of chains handled by RAC is transferred to Hsp90",
+     "de": "Ein Teil der von RAC übernommenen Ketten wird an Hsp90 übergeben"
+    },
+    {
+     "fr": "Le système TRiC/CCT est localisé dans le noyau",
+     "en": "The TRiC/CCT system is located in the nucleus",
+     "de": "Das TRiC/CCT-System befindet sich im Zellkern"
+    },
+    {
+     "fr": "Le complexe Hsp40/Hsp70-préfoldine adresse la chaîne mal repliée aux chaperonines",
+     "en": "The Hsp40/Hsp70–prefoldin complex delivers the misfolded chain to chaperonins",
+     "de": "Der Hsp40/Hsp70-Präfoldin-Komplex leitet die fehlgefaltete Kette an Chaperonine weiter"
+    },
+    {
+     "fr": "Environ 10 % des chaînes sont prises en charge par la préfoldine et Hsp40/70",
+     "en": "About 10% of chains are handled by prefoldin and Hsp40/70",
+     "de": "Etwa 10 % der Ketten werden von Präfoldin und Hsp40/70 übernommen"
+    },
+    {
+     "fr": "Le système TRiC/CCT n’est pas comparable au système GroEL/GroES des procaryotes",
+     "en": "TRiC/CCT is not comparable to prokaryotic GroEL/GroES",
+     "de": "TRiC/CCT ist nicht mit dem prokaryotischen GroEL/GroES vergleichbar"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : TRiC/CCT est cytosolique.",
+     "en": "False: TRiC/CCT is cytosolic.",
+     "de": "Falsch: TRiC/CCT ist zytosolisch."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : il est comparable à GroEL/GroES.",
+     "en": "False: it is comparable to GroEL/GroES.",
+     "de": "Falsch: Es ist mit GroEL/GroES vergleichbar."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, C, D.",
+    "en": "Correct answers: A, C, D.",
+    "de": "Richtige Antworten: A, C, D."
+   },
+   "id": "b10-0042"
+  },
+  {
+   "chapter": {
+    "fr": "Induction des gènes de stress par HSF",
+    "en": "Stress-gene induction by HSF",
+    "de": "Induktion von Stressgenen durch HSF"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 17 – À propos de l’induction des gènes de stress par HSF :",
+    "en": "Question 17 – About stress-gene induction by HSF:",
+    "de": "Frage 17 – Zur Induktion von Stressgenen durch HSF:"
+   },
+   "options": [
+    {
+     "fr": "HSF ne se fixe pas aux HSE sous forme de trimères",
+     "en": "HSF does not bind HSEs as trimers",
+     "de": "HSF bindet nicht als Trimer an HSE"
+    },
+    {
+     "fr": "Les gènes Hsp présentent un promoteur contenant des éléments HSE",
+     "en": "Hsp genes have a promoter containing HSE elements",
+     "de": "Hsp-Gene haben einen Promotor mit HSE-Elementen"
+    },
+    {
+     "fr": "Les HSE sont des motifs nGAAn",
+     "en": "HSEs are nGAAn motifs",
+     "de": "HSE sind nGAAn-Motive"
+    },
+    {
+     "fr": "Lors d’un stress, Hsp70 se fixe davantage sur HSF",
+     "en": "During stress, Hsp70 binds HSF more",
+     "de": "Bei Stress bindet Hsp70 stärker an HSF"
+    },
+    {
+     "fr": "À l’état basal, Hsp70 n’est pas liée à HSF dans le cytoplasme",
+     "en": "At baseline, Hsp70 is not bound to HSF in the cytoplasm",
+     "de": "Im Grundzustand ist Hsp70 im Zytoplasma nicht an HSF gebunden"
+    }
+   ],
+   "correct": [
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Faux : HSF se fixe aux HSE sous forme de trimères.",
+     "en": "False: HSF binds HSEs as trimers.",
+     "de": "Falsch: HSF bindet als Trimer an HSE."
+    },
+    {
+     "fr": "Vrai : HSE = heat shock elements.",
+     "en": "True: HSE = heat shock elements.",
+     "de": "Richtig: HSE = heat shock elements."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : Hsp70 se détache de HSF pour aller vers les protéines mal repliées.",
+     "en": "False: Hsp70 leaves HSF to go to misfolded proteins.",
+     "de": "Falsch: Hsp70 löst sich von HSF und geht zu fehlgefalteten Proteinen."
+    },
+    {
+     "fr": "Faux : à l’état basal, Hsp70 est liée à HSF.",
+     "en": "False: at baseline, Hsp70 is bound to HSF.",
+     "de": "Falsch: Im Grundzustand ist Hsp70 an HSF gebunden."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C.",
+    "en": "Correct answers: B, C.",
+    "de": "Richtige Antworten: B, C."
+   },
+   "id": "b10-0043"
+  },
+  {
+   "chapter": {
+    "fr": "Induction des gènes de stress par HSF",
+    "en": "Stress-gene induction by HSF",
+    "de": "Induktion von Stressgenen durch HSF"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 18 – À propos de l’activation de HSF :",
+    "en": "Question 18 – About HSF activation:",
+    "de": "Frage 18 – Zur Aktivierung von HSF:"
+   },
+   "options": [
+    {
+     "fr": "Hsp70 pénètre dans le noyau, fixe HSF et ressort dans le cytoplasme",
+     "en": "Hsp70 enters the nucleus, binds HSF and returns to the cytoplasm",
+     "de": "Hsp70 gelangt in den Kern, bindet HSF und kehrt ins Zytoplasma zurück"
+    },
+    {
+     "fr": "HSF reste définitivement dans le noyau",
+     "en": "HSF stays permanently in the nucleus",
+     "de": "HSF bleibt dauerhaft im Zellkern"
+    },
+    {
+     "fr": "La libération de HSF démasque des signaux de localisation nucléaire",
+     "en": "Release of HSF unmasks nuclear localisation signals",
+     "de": "Die Freisetzung von HSF legt Kernlokalisationssignale frei"
+    },
+    {
+     "fr": "Lors d’un stress, Hsp70 se déplace vers les protéines mal repliées",
+     "en": "During stress, Hsp70 moves to misfolded proteins",
+     "de": "Bei Stress wandert Hsp70 zu fehlgefalteten Proteinen"
+    },
+    {
+     "fr": "HSF phosphorylée active l’expression des gènes Hsp",
+     "en": "Phosphorylated HSF activates Hsp gene expression",
+     "de": "Phosphoryliertes HSF aktiviert die Expression der Hsp-Gene"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : Hsp70 refixe HSF, retour à l’état basal.",
+     "en": "False: Hsp70 rebinds HSF, returning to baseline.",
+     "de": "Falsch: Hsp70 bindet HSF erneut, Rückkehr zum Grundzustand."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, C, D, E.",
+    "en": "Correct answers: A, C, D, E.",
+    "de": "Richtige Antworten: A, C, D, E."
+   },
+   "id": "b10-0044"
+  },
+  {
+   "chapter": {
+    "fr": "Systèmes Hsp70 (DnaK) et chaperonines GroEL/GroES",
+    "en": "Hsp70 (DnaK) system and GroEL/GroES chaperonins",
+    "de": "Hsp70-(DnaK-)System und GroEL/GroES-Chaperonine"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 19 – À propos du système DnaK (Hsp70) :",
+    "en": "Question 19 – About the DnaK (Hsp70) system:",
+    "de": "Frage 19 – Zum DnaK-(Hsp70-)System:"
+   },
+   "options": [
+    {
+     "fr": "Le domaine C-terminal lie les protéines dénaturées",
+     "en": "The C-terminal domain binds denatured proteins",
+     "de": "Die C-terminale Domäne bindet denaturierte Proteine"
+    },
+    {
+     "fr": "DnaJ (Hsp40) ne favorise pas l’hydrolyse de l’ATP",
+     "en": "DnaJ (Hsp40) does not promote ATP hydrolysis",
+     "de": "DnaJ (Hsp40) fördert die ATP-Hydrolyse nicht"
+    },
+    {
+     "fr": "DnaK-ADP a une faible affinité pour les protéines dénaturées",
+     "en": "DnaK-ADP has low affinity for denatured proteins",
+     "de": "DnaK-ADP hat geringe Affinität zu denaturierten Proteinen"
+    },
+    {
+     "fr": "NEF (GrpE) est un facteur d’échange de nucléotides",
+     "en": "NEF (GrpE) is a nucleotide exchange factor",
+     "de": "NEF (GrpE) ist ein Nukleotidaustauschfaktor"
+    },
+    {
+     "fr": "Le domaine N-terminal de DnaK lie l’ATP",
+     "en": "The N-terminal domain of DnaK binds ATP",
+     "de": "Die N-terminale Domäne von DnaK bindet ATP"
+    }
+   ],
+   "correct": [
+    0,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : DnaJ favorise l’hydrolyse de l’ATP.",
+     "en": "False: DnaJ promotes ATP hydrolysis.",
+     "de": "Falsch: DnaJ fördert die ATP-Hydrolyse."
+    },
+    {
+     "fr": "Faux : DnaK-ADP a une forte affinité.",
+     "en": "False: DnaK-ADP has high affinity.",
+     "de": "Falsch: DnaK-ADP hat hohe Affinität."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, D, E.",
+    "en": "Correct answers: A, D, E.",
+    "de": "Richtige Antworten: A, D, E."
+   },
+   "id": "b10-0045"
+  },
+  {
+   "chapter": {
+    "fr": "Systèmes Hsp70 (DnaK) et chaperonines GroEL/GroES",
+    "en": "Hsp70 (DnaK) system and GroEL/GroES chaperonins",
+    "de": "Hsp70-(DnaK-)System und GroEL/GroES-Chaperonine"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 20 – À propos du cycle de Hsp70 :",
+    "en": "Question 20 – About the Hsp70 cycle:",
+    "de": "Frage 20 – Zum Hsp70-Zyklus:"
+   },
+   "options": [
+    {
+     "fr": "La fixation d’ATP stabilise le complexe avec le substrat",
+     "en": "ATP binding stabilises the complex with the substrate",
+     "de": "ATP-Bindung stabilisiert den Komplex mit dem Substrat"
+    },
+    {
+     "fr": "Hsp70-ADP a une forte affinité pour la protéine dénaturée",
+     "en": "Hsp70-ADP has high affinity for the denatured protein",
+     "de": "Hsp70-ADP hat hohe Affinität zum denaturierten Protein"
+    },
+    {
+     "fr": "NEF ne provoque pas la dissociation de l’ADP",
+     "en": "NEF does not cause ADP dissociation",
+     "de": "NEF bewirkt keine ADP-Dissoziation"
+    },
+    {
+     "fr": "Hsp70-ATP a peu d’affinité pour les protéines dénaturées",
+     "en": "Hsp70-ATP has little affinity for denatured proteins",
+     "de": "Hsp70-ATP hat wenig Affinität zu denaturierten Proteinen"
+    },
+    {
+     "fr": "Hsp40 ne se fixe pas à la protéine mal repliée",
+     "en": "Hsp40 does not bind the misfolded protein",
+     "de": "Hsp40 bindet nicht an das fehlgefaltete Protein"
+    }
+   ],
+   "correct": [
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : la fixation d’ATP libère le substrat et NEF, Hsp70 revient à l’état basal.",
+     "en": "False: ATP binding releases substrate and NEF; Hsp70 returns to baseline.",
+     "de": "Falsch: ATP-Bindung setzt Substrat und NEF frei; Hsp70 kehrt in den Grundzustand zurück."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : NEF provoque la dissociation de l’ADP.",
+     "en": "False: NEF causes ADP dissociation.",
+     "de": "Falsch: NEF bewirkt die ADP-Dissoziation."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : Hsp40 se fixe à la protéine mal repliée et la présente à Hsp70.",
+     "en": "False: Hsp40 binds the misfolded protein and presents it to Hsp70.",
+     "de": "Falsch: Hsp40 bindet das fehlgefaltete Protein und übergibt es an Hsp70."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, D.",
+    "en": "Correct answers: B, D.",
+    "de": "Richtige Antworten: B, D."
+   },
+   "id": "b10-0046"
+  },
+  {
+   "chapter": {
+    "fr": "Systèmes Hsp70 (DnaK) et chaperonines GroEL/GroES",
+    "en": "Hsp70 (DnaK) system and GroEL/GroES chaperonins",
+    "de": "Hsp70-(DnaK-)System und GroEL/GroES-Chaperonine"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 21 – Après un cycle Hsp70, la protéine non repliée peut :",
+    "en": "Question 21 – After an Hsp70 cycle, the unfolded protein can:",
+    "de": "Frage 21 – Nach einem Hsp70-Zyklus kann das ungefaltete Protein:"
+   },
+   "options": [
+    {
+     "fr": "Être transférée à Hsp90 ou à GroES/EL",
+     "en": "Be transferred to Hsp90 or GroES/EL",
+     "de": "an Hsp90 oder GroES/EL übergeben werden"
+    },
+    {
+     "fr": "Être dégradée",
+     "en": "Be degraded",
+     "de": "abgebaut werden"
+    },
+    {
+     "fr": "Être à nouveau prise en charge dans un nouveau cycle",
+     "en": "Be taken up again in a new cycle",
+     "de": "in einem neuen Zyklus erneut übernommen werden"
+    },
+    {
+     "fr": "Retrouver directement sa forme native sans autre étape",
+     "en": "Directly regain its native form without any further step",
+     "de": "direkt ohne weiteren Schritt seine native Form erlangen"
+    },
+    {
+     "fr": "Former des agrégats toxiques",
+     "en": "Form toxic aggregates",
+     "de": "toxische Aggregate bilden"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : une protéine non repliée ne retrouve pas directement sa forme native.",
+     "en": "False: an unfolded protein does not directly regain its native form.",
+     "de": "Falsch: Ein ungefaltetes Protein erlangt nicht direkt seine native Form."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B, C, E.",
+    "en": "Correct answers: A, B, C, E.",
+    "de": "Richtige Antworten: A, B, C, E."
+   },
+   "id": "b10-0047"
+  },
+  {
+   "chapter": {
+    "fr": "Systèmes Hsp70 (DnaK) et chaperonines GroEL/GroES",
+    "en": "Hsp70 (DnaK) system and GroEL/GroES chaperonins",
+    "de": "Hsp70-(DnaK-)System und GroEL/GroES-Chaperonine"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 22 – À propos des chaperonines GroES/GroEL :",
+    "en": "Question 22 – About GroES/GroEL chaperonins:",
+    "de": "Frage 22 – Zu den Chaperoninen GroES/GroEL:"
+   },
+   "options": [
+    {
+     "fr": "GroES est formée de 14 sous-unités",
+     "en": "GroES consists of 14 subunits",
+     "de": "GroES besteht aus 14 Untereinheiten"
+    },
+    {
+     "fr": "GroEL est formée de 2 couronnes homo-heptamériques",
+     "en": "GroEL consists of 2 homo-heptameric rings",
+     "de": "GroEL besteht aus 2 homoheptameren Ringen"
+    },
+    {
+     "fr": "Le domaine apical lie les protéines mal repliées et GroES",
+     "en": "The apical domain binds misfolded proteins and GroES",
+     "de": "Die apikale Domäne bindet fehlgefaltete Proteine und GroES"
+    },
+    {
+     "fr": "Chaque couronne comporte 7 sous-unités",
+     "en": "Each ring has 7 subunits",
+     "de": "Jeder Ring hat 7 Untereinheiten"
+    },
+    {
+     "fr": "Le domaine équatorial lie l’ATP",
+     "en": "The equatorial domain binds ATP",
+     "de": "Die äquatoriale Domäne bindet ATP"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : GroES est un anneau unique de 7 sous-unités.",
+     "en": "False: GroES is a single ring of 7 subunits.",
+     "de": "Falsch: GroES ist ein einzelner Ring aus 7 Untereinheiten."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C, D, E.",
+    "en": "Correct answers: B, C, D, E.",
+    "de": "Richtige Antworten: B, C, D, E."
+   },
+   "id": "b10-0048"
+  },
+  {
+   "chapter": {
+    "fr": "Systèmes Hsp70 (DnaK) et chaperonines GroEL/GroES",
+    "en": "Hsp70 (DnaK) system and GroEL/GroES chaperonins",
+    "de": "Hsp70-(DnaK-)System und GroEL/GroES-Chaperonine"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 23 – À propos du mécanisme d’action de GroEL / GroES :",
+    "en": "Question 23 – About the mechanism of GroEL / GroES:",
+    "de": "Frage 23 – Zum Wirkmechanismus von GroEL/GroES:"
+   },
+   "options": [
+    {
+     "fr": "L’hydrolyse de l’ATP ne masque pas les séquences hydrophobes",
+     "en": "ATP hydrolysis does not mask the hydrophobic sequences",
+     "de": "Die ATP-Hydrolyse maskiert die hydrophoben Sequenzen nicht"
+    },
+    {
+     "fr": "GroES ne ferme pas la cavité et n’emprisonne pas la protéine",
+     "en": "GroES does not close the cavity or trap the protein",
+     "de": "GroES verschließt den Hohlraum nicht und schließt das Protein nicht ein"
+    },
+    {
+     "fr": "La couronne supérieure liée à l’ATP expose des séquences hydrophobes",
+     "en": "The ATP-bound upper ring exposes hydrophobic sequences",
+     "de": "Der ATP-gebundene obere Ring exponiert hydrophobe Sequenzen"
+    },
+    {
+     "fr": "Les équivalents eucaryotes mitochondriaux ne sont pas Hsp60 / Hsp10",
+     "en": "The eukaryotic mitochondrial equivalents are not Hsp60 / Hsp10",
+     "de": "Die eukaryotischen mitochondrialen Entsprechungen sind nicht Hsp60/Hsp10"
+    },
+    {
+     "fr": "Le repliement est toujours garanti",
+     "en": "Folding is always guaranteed",
+     "de": "Die Faltung ist immer garantiert"
+    }
+   ],
+   "correct": [
+    2
+   ],
+   "why": [
+    {
+     "fr": "Faux : elle masque les séquences hydrophobes et expose des séquences hydrophiles.",
+     "en": "False: it masks hydrophobic sequences and exposes hydrophilic ones.",
+     "de": "Falsch: Sie maskiert hydrophobe und exponiert hydrophile Sequenzen."
+    },
+    {
+     "fr": "Faux : GroES ferme la cavité et emprisonne la protéine (« effet cage »).",
+     "en": "False: GroES closes the cavity and traps the protein (\"cage effect\").",
+     "de": "Falsch: GroES verschließt den Hohlraum und schließt das Protein ein („Käfigeffekt“)."
+    },
+    {
+     "fr": "Vrai : elles fixent la protéine mal repliée.",
+     "en": "True: they bind the misfolded protein.",
+     "de": "Richtig: Sie binden das fehlgefaltete Protein."
+    },
+    {
+     "fr": "Faux : ce sont Hsp60 (GroEL) et Hsp10 (GroES).",
+     "en": "False: they are Hsp60 (GroEL) and Hsp10 (GroES).",
+     "de": "Falsch: Es sind Hsp60 (GroEL) und Hsp10 (GroES)."
+    },
+    {
+     "fr": "Faux : le repliement est favorisé mais un échec reste possible.",
+     "en": "False: folding is favoured but failure remains possible.",
+     "de": "Falsch: Die Faltung wird begünstigt, ein Scheitern bleibt möglich."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : C.",
+    "en": "Correct answers: C.",
+    "de": "Richtige Antworten: C."
+   },
+   "id": "b10-0049"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 24 – À propos de l’origine des protéines mal repliées :",
+    "en": "Question 24 – About the origin of misfolded proteins:",
+    "de": "Frage 24 – Zum Ursprung fehlgefalteter Proteine:"
+   },
+   "options": [
+    {
+     "fr": "Les cellules sécrétrices, comme les cellules β pancréatiques, peuvent être débordées",
+     "en": "Secretory cells, such as pancreatic β cells, can be overwhelmed",
+     "de": "Sekretorische Zellen wie pankreatische β-Zellen können überlastet sein"
+    },
+    {
+     "fr": "Une mutation du peptide signal peut entraîner une mauvaise localisation",
+     "en": "A signal-peptide mutation can cause mislocalisation",
+     "de": "Eine Signalpeptidmutation kann zu Fehllokalisation führen"
+    },
+    {
+     "fr": "Moins de 1 % des protéines sont mal conformées après un stress",
+     "en": "Less than 1% of proteins are misfolded after stress",
+     "de": "Weniger als 1 % der Proteine sind nach Stress fehlgefaltet"
+    },
+    {
+     "fr": "Des mutations germinales ou somatiques ne peuvent pas en être la cause",
+     "en": "Germline or somatic mutations cannot be the cause",
+     "de": "Keimbahn- oder somatische Mutationen können nicht die Ursache sein"
+    },
+    {
+     "fr": "Un stress du réticulum endoplasmique peut en être à l’origine",
+     "en": "ER stress can be the cause",
+     "de": "ER-Stress kann die Ursache sein"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : débordées par la quantité de protéines à replier.",
+     "en": "True: overwhelmed by the amount of protein to fold.",
+     "de": "Richtig: überlastet durch die Menge zu faltender Proteine."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : 30 à 40 % des protéines sont mal conformées à un moment donné après un stress.",
+     "en": "False: 30–40% of proteins are misfolded at a given time after stress.",
+     "de": "Falsch: Nach Stress sind zeitweise 30–40 % der Proteine fehlgefaltet."
+    },
+    {
+     "fr": "Faux : elles peuvent en être à l’origine.",
+     "en": "False: they can be the cause.",
+     "de": "Falsch: Sie können die Ursache sein."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B, E.",
+    "en": "Correct answers: A, B, E.",
+    "de": "Richtige Antworten: A, B, E."
+   },
+   "id": "b10-0050"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 25 – À propos des compartiments de repliement et de dégradation :",
+    "en": "Question 25 – About folding and degradation compartments:",
+    "de": "Frage 25 – Zu Faltungs- und Abbaukompartimenten:"
+   },
+   "options": [
+    {
+     "fr": "Seuls les lysosomes sont les compartiments de la protéolyse",
+     "en": "Only lysosomes are proteolysis compartments",
+     "de": "Nur Lysosomen sind Kompartimente der Proteolyse"
+    },
+    {
+     "fr": "Le réticulum endoplasmique n’est jamais saturé",
+     "en": "The ER is never saturated",
+     "de": "Das ER ist nie gesättigt"
+    },
+    {
+     "fr": "Le réticulum endoplasmique est un lieu de repliement et non de dégradation",
+     "en": "The ER is a site of folding, not of degradation",
+     "de": "Das ER ist ein Ort der Faltung, nicht des Abbaus"
+    },
+    {
+     "fr": "Il n’y a pas de lysosomes chez les bactéries",
+     "en": "Bacteria have no lysosomes",
+     "de": "Bakterien haben keine Lysosomen"
+    },
+    {
+     "fr": "Le protéasome est situé dans la lumière du réticulum endoplasmique",
+     "en": "The proteasome is located in the ER lumen",
+     "de": "Das Proteasom befindet sich im ER-Lumen"
+    }
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : protéasome et lysosomes.",
+     "en": "False: proteasome and lysosomes.",
+     "de": "Falsch: Proteasom und Lysosomen."
+    },
+    {
+     "fr": "Faux : le RE est rapidement saturé.",
+     "en": "False: the ER is quickly saturated.",
+     "de": "Falsch: Das ER ist schnell gesättigt."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : le protéasome est cytosolique ; les protéines du RE doivent transiter vers le cytosol.",
+     "en": "False: the proteasome is cytosolic; ER proteins must move to the cytosol.",
+     "de": "Falsch: Das Proteasom ist zytosolisch; ER-Proteine müssen ins Zytosol gelangen."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : C, D.",
+    "en": "Correct answers: C, D.",
+    "de": "Richtige Antworten: C, D."
+   },
+   "id": "b10-0051"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 26 – À propos de BAG6 :",
+    "en": "Question 26 – About BAG6:",
+    "de": "Frage 26 – Zu BAG6:"
+   },
+   "options": [
+    {
+     "fr": "BAG6 est lui-même une protéase",
+     "en": "BAG6 is itself a protease",
+     "de": "BAG6 ist selbst eine Protease"
+    },
+    {
+     "fr": "Il reconnaît les segments hydrophobes des protéines mal repliées",
+     "en": "It recognises hydrophobic segments of misfolded proteins",
+     "de": "Es erkennt hydrophobe Abschnitte fehlgefalteter Proteine"
+    },
+    {
+     "fr": "Le complexe BAG6 est hétérotrimérique (BAG6, TRC35, UBL4A)",
+     "en": "The BAG6 complex is heterotrimeric (BAG6, TRC35, UBL4A)",
+     "de": "Der BAG6-Komplex ist heterotrimer (BAG6, TRC35, UBL4A)"
+    },
+    {
+     "fr": "SGTA adresse les protéines mal repliées au complexe BAG6",
+     "en": "SGTA delivers misfolded proteins to the BAG6 complex",
+     "de": "SGTA leitet fehlgefaltete Proteine an den BAG6-Komplex weiter"
+    },
+    {
+     "fr": "Il n’interagit pas avec une E3 ubiquitine ligase",
+     "en": "It does not interact with an E3 ubiquitin ligase",
+     "de": "Es interagiert nicht mit einer E3-Ubiquitinligase"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : BAG6 permet l’ubiquitinylation, ce n’est pas une protéase.",
+     "en": "False: BAG6 enables ubiquitination; it is not a protease.",
+     "de": "Falsch: BAG6 ermöglicht Ubiquitinierung, es ist keine Protease."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : il interagit avec une E3 ubiquitine ligase.",
+     "en": "False: it interacts with an E3 ubiquitin ligase.",
+     "de": "Falsch: Es interagiert mit einer E3-Ubiquitinligase."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C, D.",
+    "en": "Correct answers: B, C, D.",
+    "de": "Richtige Antworten: B, C, D."
+   },
+   "id": "b10-0052"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 27 – À propos de la dégradation d’une protéine mal repliée dans le cytoplasme :",
+    "en": "Question 27 – About degradation of a misfolded protein in the cytoplasm:",
+    "de": "Frage 27 – Zum Abbau eines fehlgefalteten Proteins im Zytoplasma:"
+   },
+   "options": [
+    {
+     "fr": "La protéine ubiquitinylée est adressée au lysosome via la sous-unité RPN13",
+     "en": "The ubiquitinated protein is sent to the lysosome via the RPN13 subunit",
+     "de": "Das ubiquitinierte Protein wird über die Untereinheit RPN13 zum Lysosom geleitet"
+    },
+    {
+     "fr": "La protéine n’est pas dégradée en peptides puis en acides aminés",
+     "en": "The protein is not degraded into peptides then amino acids",
+     "de": "Das Protein wird nicht zu Peptiden und dann Aminosäuren abgebaut"
+    },
+    {
+     "fr": "Dans le RE, un complexe membranaire comprenant gp78 et Derlin-1 reconnaît les segments hydrophobes",
+     "en": "In the ER, a membrane complex including gp78 and Derlin-1 recognises hydrophobic segments",
+     "de": "Im ER erkennt ein Membrankomplex mit gp78 und Derlin-1 hydrophobe Abschnitte"
+    },
+    {
+     "fr": "La E3 ligase RNF126 ubiquitinyle la protéine",
+     "en": "The E3 ligase RNF126 ubiquitinates the protein",
+     "de": "Die E3-Ligase RNF126 ubiquitiniert das Protein"
+    },
+    {
+     "fr": "Les protéines liées à Hsp70 ou Hsp90 ne sont pas adressées à BAG6 par SGTA",
+     "en": "Proteins bound to Hsp70 or Hsp90 are not delivered to BAG6 by SGTA",
+     "de": "An Hsp70 oder Hsp90 gebundene Proteine werden nicht von SGTA an BAG6 weitergeleitet"
+    }
+   ],
+   "correct": [
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : adressée au protéasome 26S via RPN13.",
+     "en": "False: sent to the 26S proteasome via RPN13.",
+     "de": "Falsch: über RPN13 zum 26S-Proteasom."
+    },
+    {
+     "fr": "Faux : elle est dégradée en peptides puis en AA.",
+     "en": "False: it is degraded into peptides then amino acids.",
+     "de": "Falsch: Es wird zu Peptiden und dann AS abgebaut."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : elles sont adressées à BAG6 par SGTA.",
+     "en": "False: they are delivered to BAG6 by SGTA.",
+     "de": "Falsch: Sie werden von SGTA an BAG6 weitergeleitet."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : C, D.",
+    "en": "Correct answers: C, D.",
+    "de": "Richtige Antworten: C, D."
+   },
+   "id": "b10-0053"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 28 – À propos du système ERAD :",
+    "en": "Question 28 – About the ERAD system:",
+    "de": "Frage 28 – Zum ERAD-System:"
+   },
+   "options": [
+    {
+     "fr": "HRD1 est une kinase",
+     "en": "HRD1 is a kinase",
+     "de": "HRD1 ist eine Kinase"
+    },
+    {
+     "fr": "ERAD-L, ERAD-M et ERAD-C concernent les segments hydrophobes luminaux, membranaires et cytosoliques",
+     "en": "ERAD-L, ERAD-M and ERAD-C concern luminal, membrane and cytosolic hydrophobic segments",
+     "de": "ERAD-L, -M und -C betreffen luminale, membranständige und zytosolische hydrophobe Abschnitte"
+    },
+    {
+     "fr": "Les complexes de rétro-translocation sont appelés dislocons",
+     "en": "Retro-translocation complexes are called dislocons",
+     "de": "Retrotranslokationskomplexe heißen Dislocons"
+    },
+    {
+     "fr": "ERAD désigne la dégradation des protéines associées au réticulum endoplasmique",
+     "en": "ERAD means ER-associated protein degradation",
+     "de": "ERAD bezeichnet den ER-assoziierten Proteinabbau"
+    },
+    {
+     "fr": "Les lectines OS-9 et XTP3-B reconnaissent un oligosaccharide dé-mannosylé",
+     "en": "The lectins OS-9 and XTP3-B recognise a demannosylated oligosaccharide",
+     "de": "Die Lektine OS-9 und XTP3-B erkennen ein demannosyliertes Oligosaccharid"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : HRD1 (= gp78) est une E3 ubiquitine ligase.",
+     "en": "False: HRD1 (= gp78) is an E3 ubiquitin ligase.",
+     "de": "Falsch: HRD1 (= gp78) ist eine E3-Ubiquitinligase."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C, D, E.",
+    "en": "Correct answers: B, C, D, E.",
+    "de": "Richtige Antworten: B, C, D, E."
+   },
+   "id": "b10-0054"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 29 – À propos de la rétrotranslocation et de la dégradation dans ERAD :",
+    "en": "Question 29 – About retrotranslocation and degradation in ERAD:",
+    "de": "Frage 29 – Zu Retrotranslokation und Abbau bei ERAD:"
+   },
+   "options": [
+    {
+     "fr": "L’hydrolyse de l’ATP ne libère pas la protéine de la membrane",
+     "en": "ATP hydrolysis does not release the protein from the membrane",
+     "de": "Die ATP-Hydrolyse löst das Protein nicht aus der Membran"
+    },
+    {
+     "fr": "ERAD-C fait intervenir le complexe Doa10",
+     "en": "ERAD-C involves the Doa10 complex",
+     "de": "ERAD-C beteiligt den Doa10-Komplex"
+    },
+    {
+     "fr": "p97 est une protéase",
+     "en": "p97 is a protease",
+     "de": "p97 ist eine Protease"
+    },
+    {
+     "fr": "Le protéasome 26S ne nécessite pas l’activité d’ATPases",
+     "en": "The 26S proteasome does not require ATPase activity",
+     "de": "Das 26S-Proteasom benötigt keine ATPase-Aktivität"
+    },
+    {
+     "fr": "Des déubiquitinases n’élaguent pas les ubiquitines",
+     "en": "Deubiquitinases do not trim ubiquitins",
+     "de": "Deubiquitinasen kürzen keine Ubiquitine"
+    }
+   ],
+   "correct": [
+    1
+   ],
+   "why": [
+    {
+     "fr": "Faux : l’hydrolyse de l’ATP libère la protéine de la membrane.",
+     "en": "False: ATP hydrolysis releases the protein from the membrane.",
+     "de": "Falsch: Die ATP-Hydrolyse löst das Protein aus der Membran."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : p97 est une ATPase qui lie la protéine.",
+     "en": "False: p97 is an ATPase that binds the protein.",
+     "de": "Falsch: p97 ist eine ATPase, die das Protein bindet."
+    },
+    {
+     "fr": "Faux : il nécessite l’activité d’ATPases.",
+     "en": "False: it requires ATPase activity.",
+     "de": "Falsch: Es benötigt ATPase-Aktivität."
+    },
+    {
+     "fr": "Faux : des déubiquitinases élaguent les ubiquitines.",
+     "en": "False: deubiquitinases do trim ubiquitins.",
+     "de": "Falsch: Deubiquitinasen kürzen Ubiquitine."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B.",
+    "en": "Correct answers: B.",
+    "de": "Richtige Antworten: B."
+   },
+   "id": "b10-0055"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 30 – À propos de l’ubiquitinylation :",
+    "en": "Question 30 – About ubiquitination:",
+    "de": "Frage 30 – Zur Ubiquitinierung:"
+   },
+   "options": [
+    {
+     "fr": "E4 est un facteur d’élongation de la chaîne de polyubiquitine",
+     "en": "E4 is an elongation factor of the polyubiquitin chain",
+     "de": "E4 ist ein Elongationsfaktor der Polyubiquitinkette"
+    },
+    {
+     "fr": "Il existe environ 600 E3 ligases, qui reconnaissent la protéine mal repliée",
+     "en": "There are about 600 E3 ligases, which recognise the misfolded protein",
+     "de": "Es gibt etwa 600 E3-Ligasen, die das fehlgefaltete Protein erkennen"
+    },
+    {
+     "fr": "Il existe 2 enzymes E1 chez l’homme",
+     "en": "Humans have 2 E1 enzymes",
+     "de": "Der Mensch hat 2 E1-Enzyme"
+    },
+    {
+     "fr": "Il existe environ 600 enzymes E2 chez l’homme",
+     "en": "Humans have about 600 E2 enzymes",
+     "de": "Der Mensch hat etwa 600 E2-Enzyme"
+    },
+    {
+     "fr": "E1 active l’ubiquitine en présence d’ATP",
+     "en": "E1 activates ubiquitin in the presence of ATP",
+     "de": "E1 aktiviert Ubiquitin in Gegenwart von ATP"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : environ 35 enzymes E2.",
+     "en": "False: about 35 E2 enzymes.",
+     "de": "Falsch: etwa 35 E2-Enzyme."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B, C, E.",
+    "en": "Correct answers: A, B, C, E.",
+    "de": "Richtige Antworten: A, B, C, E."
+   },
+   "id": "b10-0056"
+  },
+  {
+   "chapter": {
+    "fr": "Protéines mal repliées : origine, dégradation, ERAD, ubiquitinylation",
+    "en": "Misfolded proteins: origin, degradation, ERAD, ubiquitination",
+    "de": "Fehlgefaltete Proteine: Ursprung, Abbau, ERAD, Ubiquitinierung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 31 – À propos des modes d’ubiquitinylation :",
+    "en": "Question 31 – About modes of ubiquitination:",
+    "de": "Frage 31 – Zu den Formen der Ubiquitinierung:"
+   },
+   "options": [
+    {
+     "fr": "L’activation de l’ubiquitine par E1 ne forme pas de liaison thioester avec son carboxyle C-terminal",
+     "en": "Activation of ubiquitin by E1 does not form a thioester bond with its C-terminal carboxyl",
+     "de": "Die Aktivierung von Ubiquitin durch E1 bildet keine Thioesterbindung mit dessen C-terminalem Carboxyl"
+    },
+    {
+     "fr": "La mono-ubiquitination correspond à une seule ubiquitine sur un seul résidu",
+     "en": "Mono-ubiquitination is a single ubiquitin on a single residue",
+     "de": "Monoubiquitinierung ist ein einzelnes Ubiquitin an einem einzelnen Rest"
+    },
+    {
+     "fr": "La poly-ubiquitination homotypique n’est pas une chaîne d’ubiquitine fixée sur un résidu",
+     "en": "Homotypic poly-ubiquitination is not a ubiquitin chain attached to one residue",
+     "de": "Homotypische Polyubiquitinierung ist keine an einem Rest befestigte Ubiquitinkette"
+    },
+    {
+     "fr": "Les altérations de l’ubiquitination n’ont pas de conséquence pathologique",
+     "en": "Alterations of ubiquitination have no pathological consequence",
+     "de": "Störungen der Ubiquitinierung haben keine pathologischen Folgen"
+    },
+    {
+     "fr": "Dans la mono-ubiquitination multiple, des ubiquitines sont fixées sur plusieurs résidus",
+     "en": "In multi-mono-ubiquitination, ubiquitins are attached to several residues",
+     "de": "Bei multipler Monoubiquitinierung sind Ubiquitine an mehreren Resten gebunden"
+    }
+   ],
+   "correct": [
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : E1 forme une liaison thioester avec le carboxyle C-terminal.",
+     "en": "False: E1 forms a thioester bond with the C-terminal carboxyl.",
+     "de": "Falsch: E1 bildet eine Thioesterbindung mit dem C-terminalen Carboxyl."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : c’est bien une chaîne d’ubiquitine sur un résidu.",
+     "en": "False: it is indeed a ubiquitin chain on one residue.",
+     "de": "Falsch: Es ist eine Ubiquitinkette an einem Rest."
+    },
+    {
+     "fr": "Faux : elles sont liées à des pathologies sévères.",
+     "en": "False: they are linked to severe diseases.",
+     "de": "Falsch: Sie sind mit schweren Krankheiten verbunden."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, E.",
+    "en": "Correct answers: B, E.",
+    "de": "Richtige Antworten: B, E."
+   },
+   "id": "b10-0057"
+  },
+  {
+   "chapter": {
+    "fr": "Chaperons, cancer et thérapeutique",
+    "en": "Chaperones, cancer and therapy",
+    "de": "Chaperone, Krebs und Therapie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 32 – À propos de Hsp70 et du cancer :",
+    "en": "Question 32 – About Hsp70 and cancer:",
+    "de": "Frage 32 – Zu Hsp70 und Krebs:"
+   },
+   "options": [
+    {
+     "fr": "Hsp70 favorise la sénescence cellulaire induite par les oncogènes",
+     "en": "Hsp70 promotes oncogene-induced cellular senescence",
+     "de": "Hsp70 fördert die onkogeninduzierte Seneszenz"
+    },
+    {
+     "fr": "Hsp70 n’est pas exprimée constitutivement à bas niveau",
+     "en": "Hsp70 is not constitutively expressed at low level",
+     "de": "Hsp70 wird nicht konstitutiv auf niedrigem Niveau exprimiert"
+    },
+    {
+     "fr": "Hsp70 est abondante dans de nombreux cancers, comme ceux du sein ou du côlon",
+     "en": "Hsp70 is abundant in many cancers, such as breast or colon",
+     "de": "Hsp70 ist in vielen Krebsarten reichlich vorhanden, z. B. Brust- oder Darmkrebs"
+    },
+    {
+     "fr": "Hsp70 n’a pas d’effet anti-apoptotique",
+     "en": "Hsp70 has no anti-apoptotic effect",
+     "de": "Hsp70 hat keine antiapoptotische Wirkung"
+    },
+    {
+     "fr": "Son niveau d’expression n’est pas corrélé à l’agressivité tumorale",
+     "en": "Its expression level is not correlated with tumour aggressiveness",
+     "de": "Ihr Expressionsniveau korreliert nicht mit der Tumoraggressivität"
+    }
+   ],
+   "correct": [
+    2
+   ],
+   "why": [
+    {
+     "fr": "Faux : Hsp70 inhibe cette sénescence.",
+     "en": "False: Hsp70 inhibits this senescence.",
+     "de": "Falsch: Hsp70 hemmt diese Seneszenz."
+    },
+    {
+     "fr": "Faux : exprimée constitutivement à bas niveau et inductible.",
+     "en": "False: constitutively expressed at low level and inducible.",
+     "de": "Falsch: konstitutiv niedrig exprimiert und induzierbar."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : effet anti-apoptotique.",
+     "en": "False: it is anti-apoptotic.",
+     "de": "Falsch: Es wirkt antiapoptotisch."
+    },
+    {
+     "fr": "Faux : corrélé à l’agressivité tumorale.",
+     "en": "False: correlated with tumour aggressiveness.",
+     "de": "Falsch: korreliert mit der Tumoraggressivität."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : C.",
+    "en": "Correct answers: C.",
+    "de": "Richtige Antworten: C."
+   },
+   "id": "b10-0058"
+  },
+  {
+   "chapter": {
+    "fr": "Chaperons, cancer et thérapeutique",
+    "en": "Chaperones, cancer and therapy",
+    "de": "Chaperone, Krebs und Therapie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 33 – À propos des inhibiteurs de chaperons :",
+    "en": "Question 33 – About chaperone inhibitors:",
+    "de": "Frage 33 – Zu Chaperon-Inhibitoren:"
+   },
+   "options": [
+    {
+     "fr": "Le PES se lie au domaine N-terminal d’Hsp70",
+     "en": "PES binds the N-terminal domain of Hsp70",
+     "de": "PES bindet an die N-terminale Domäne von Hsp70"
+    },
+    {
+     "fr": "Certains inhibiteurs d’Hsp70 se lient au domaine N-terminal et bloquent la fixation d’ATP",
+     "en": "Some Hsp70 inhibitors bind the N-terminal domain and block ATP binding",
+     "de": "Manche Hsp70-Inhibitoren binden die N-terminale Domäne und blockieren die ATP-Bindung"
+    },
+    {
+     "fr": "Les inhibiteurs d’Hsp90 ont des modes d’action similaires",
+     "en": "Hsp90 inhibitors have similar modes of action",
+     "de": "Hsp90-Inhibitoren haben ähnliche Wirkmechanismen"
+    },
+    {
+     "fr": "D’autres se lient au domaine C-terminal et bloquent la fixation des protéines dénaturées",
+     "en": "Others bind the C-terminal domain and block binding of denatured proteins",
+     "de": "Andere binden die C-terminale Domäne und blockieren die Bindung denaturierter Proteine"
+    },
+    {
+     "fr": "Ils comportent un risque d’effets secondaires en cas de défaut de ciblage",
+     "en": "They carry a risk of side effects if targeting is poor",
+     "de": "Sie bergen bei mangelnder Zielgenauigkeit ein Nebenwirkungsrisiko"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : le PES se lie au domaine C-terminal.",
+     "en": "False: PES binds the C-terminal domain.",
+     "de": "Falsch: PES bindet die C-terminale Domäne."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B, C, D, E.",
+    "en": "Correct answers: B, C, D, E.",
+    "de": "Richtige Antworten: B, C, D, E."
+   },
+   "id": "b10-0059"
+  },
+  {
+   "chapter": {
+    "fr": "Chaperons, cancer et thérapeutique",
+    "en": "Chaperones, cancer and therapy",
+    "de": "Chaperone, Krebs und Therapie"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 34 – À propos d’Hsp70 et de la réponse immunitaire anti-tumorale :",
+    "en": "Question 34 – About Hsp70 and the anti-tumour immune response:",
+    "de": "Frage 34 – Zu Hsp70 und der antitumoralen Immunantwort:"
+   },
+   "options": [
+    {
+     "fr": "Des anticorps anti-Hsp70 ciblent l’épitope TDK",
+     "en": "Anti-Hsp70 antibodies target the TDK epitope",
+     "de": "Anti-Hsp70-Antikörper zielen auf das TDK-Epitop"
+    },
+    {
+     "fr": "Les cellules tumorales expriment Hsp70 à leur surface et via des exosomes",
+     "en": "Tumour cells express Hsp70 on their surface and via exosomes",
+     "de": "Tumorzellen exprimieren Hsp70 an ihrer Oberfläche und über Exosomen"
+    },
+    {
+     "fr": "Les cellules MDSC stimulent la réponse immunitaire",
+     "en": "MDSCs stimulate the immune response",
+     "de": "MDSCs stimulieren die Immunantwort"
+    },
+    {
+     "fr": "Ces anticorps ne bloquent pas l’interaction avec TLR2",
+     "en": "These antibodies do not block the interaction with TLR2",
+     "de": "Diese Antikörper blockieren die Wechselwirkung mit TLR2 nicht"
+    },
+    {
+     "fr": "Hsp70 des exosomes active TLR2 sur les cellules MDSC",
+     "en": "Exosomal Hsp70 activates TLR2 on MDSCs",
+     "de": "Exosomales Hsp70 aktiviert TLR2 auf MDSCs"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : les MDSC sont immunosuppressives.",
+     "en": "False: MDSCs are immunosuppressive.",
+     "de": "Falsch: MDSCs sind immunsuppressiv."
+    },
+    {
+     "fr": "Faux : ils bloquent l’interaction avec TLR2 et maintiennent la réponse anti-tumorale.",
+     "en": "False: they block the TLR2 interaction and maintain the anti-tumour response.",
+     "de": "Falsch: Sie blockieren die TLR2-Wechselwirkung und erhalten die Antitumorantwort."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : A, B, E.",
+    "en": "Correct answers: A, B, E.",
+    "de": "Richtige Antworten: A, B, E."
+   },
+   "id": "b10-0060"
+  },
+  {
+   "chapter": {
+    "fr": "Chaperons, cancer et thérapeutique",
+    "en": "Chaperones, cancer and therapy",
+    "de": "Chaperone, Krebs und Therapie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "poly",
+   "stem": {
+    "fr": "Question 35 – À propos de la synthèse des systèmes chaperons :",
+    "en": "Question 35 – About the overview of chaperone systems:",
+    "de": "Frage 35 – Zur Übersicht der Chaperonsysteme:"
+   },
+   "options": [
+    {
+     "fr": "Un « nano-carrier » n’aide pas le siRNA à franchir la membrane plasmique",
+     "en": "A \"nano-carrier\" does not help siRNA cross the plasma membrane",
+     "de": "Ein „Nano-Carrier“ hilft der siRNA nicht, die Plasmamembran zu überwinden"
+    },
+    {
+     "fr": "Un siRNA anti-HSP70 associé à un inhibiteur de HSP90 favorise la mort des cellules tumorales",
+     "en": "An anti-HSP70 siRNA combined with an HSP90 inhibitor promotes tumour-cell death",
+     "de": "Eine Anti-HSP70-siRNA mit einem HSP90-Inhibitor fördert den Tumorzelltod"
+    },
+    {
+     "fr": "Hsp100 n’est pas présente dans le cytosol, le noyau et la mitochondrie",
+     "en": "Hsp100 is not present in the cytosol, nucleus and mitochondria",
+     "de": "Hsp100 kommt nicht im Zytosol, Kern und Mitochondrium vor"
+    },
+    {
+     "fr": "Le système GroES/L est présent dans le réticulum endoplasmique",
+     "en": "The GroES/L system is present in the ER",
+     "de": "Das GroES/L-System kommt im ER vor"
+    },
+    {
+     "fr": "Hsp90 n’est pas présente dans le cytosol et le réticulum endoplasmique",
+     "en": "Hsp90 is not present in the cytosol and ER",
+     "de": "Hsp90 kommt nicht im Zytosol und ER vor"
+    }
+   ],
+   "correct": [
+    1
+   ],
+   "why": [
+    {
+     "fr": "Faux : le nano-carrier aide le siRNA à franchir la membrane.",
+     "en": "False: the nano-carrier helps siRNA cross the membrane.",
+     "de": "Falsch: Der Nano-Carrier hilft der siRNA durch die Membran."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : Hsp100 est présente dans le cytosol, le noyau et la mitochondrie.",
+     "en": "False: Hsp100 is present in cytosol, nucleus and mitochondria.",
+     "de": "Falsch: Hsp100 kommt in Zytosol, Kern und Mitochondrium vor."
+    },
+    {
+     "fr": "Faux : GroES/L est présent dans le cytosol et la mitochondrie.",
+     "en": "False: GroES/L is in the cytosol and mitochondria.",
+     "de": "Falsch: GroES/L kommt im Zytosol und Mitochondrium vor."
+    },
+    {
+     "fr": "Faux : Hsp90 est présente dans le cytosol et le RE.",
+     "en": "False: Hsp90 is in the cytosol and ER.",
+     "de": "Falsch: Hsp90 kommt in Zytosol und ER vor."
+    }
+   ],
+   "explain": {
+    "fr": "Réponses vraies : B.",
+    "en": "Correct answers: B.",
+    "de": "Richtige Antworten: B."
+   },
+   "id": "b10-0061"
+  }
+ ]
+}

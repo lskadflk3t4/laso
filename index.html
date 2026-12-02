@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LASO · L3-LAS</title>
+<meta name="description" content="Manuel illustré et drills pour la L3-LAS (médecine / pharmacie) — FR / EN / DE, hors ligne.">
+<meta name="theme-color" content="#1f4fd8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1220" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LASO">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<header>
+  <button class="brand" id="home-btn" aria-label="Accueil"><i aria-hidden="true"><b class="f"></b><b></b><b class="f"></b><b></b><b class="f"></b><b></b></i><span>LASO</span></button>
+  <div class="hr">
+    <span class="net hide" id="net"></span>
+    <button class="btn hide" id="inst" style="min-height:40px;padding:0 12px"></button>
+    <label class="tog" id="fr2wrap"><input type="checkbox" id="fr2"><span id="fr2lbl">FR</span></label>
+    <div class="seg" role="group" aria-label="Language" id="langseg"><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="de">DE</button></div>
+  </div>
+</header>
+<main id="app"><div class="loading">Chargement…<div class="bar"><i style="width:15%"></i></div></div></main>
+<noscript><p style="padding:20px">LASO a besoin de JavaScript.</p></noscript>
+<script src="assets/app.js"></script>
+</body>
+</html>
