@@ -76,7 +76,2115 @@
    "de": "Le Chatelier: ein gestörtes System weicht der Störung aus; ↑T begünstigt die endotherme Richtung (Van't Hoff: ln(K₂/K₁) = −ΔrH°/R × (1/T₂ − 1/T₁))."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Thermodynamique chimique",
+   "en": "Chemical thermodynamics",
+   "de": "Chemische Thermodynamik"
+  },
+  "intro": {
+   "fr": "Ce chapitre construit l'outil thermodynamique : système, fonctions d'état, premier principe, puis les trois grandeurs clés ΔrH (chaleur), ΔrS (désordre) et ΔrG (sens d'évolution). Il relie ΔrG au quotient de réaction et à la constante K, explique Le Châtelier et Van't Hoff, et entraîne aux calculs typiques de QCM (loi de Hess, ΔrG° = −RT ln K).",
+   "en": "This chapter builds the thermodynamic toolkit: system, state functions, first law, then the three key quantities ΔrH (heat), ΔrS (disorder) and ΔrG (direction of change). It links ΔrG to the reaction quotient and the constant K, explains Le Chatelier and Van't Hoff, and trains typical QCM calculations (Hess's law, ΔrG° = −RT ln K).",
+   "de": "Dieses Kapitel baut das thermodynamische Werkzeug auf: System, Zustandsfunktionen, erster Hauptsatz, dann die drei Schlüsselgrößen ΔrH (Wärme), ΔrS (Unordnung) und ΔrG (Entwicklungsrichtung). Es verknüpft ΔrG mit dem Reaktionsquotienten und der Konstante K, erklärt Le Chatelier und Van't Hoff und übt typische QCM-Rechnungen (Satz von Hess, ΔrG° = −RT ln K)."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Caractérisation d'un système thermodynamique",
+     "en": "Characterising a thermodynamic system",
+     "de": "Charakterisierung eines thermodynamischen Systems"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un système thermodynamique est une portion de l'univers que l'on isole du reste de l'univers, appelé « milieu extérieur », par une paroi (limite). Un système est homogène s'il ne comporte qu'une phase (liquide, solide ou gaz), hétérogène s'il en comporte au moins deux.",
+       "en": "A thermodynamic system is a portion of the universe separated from the rest of the universe, called the 'surroundings', by a wall (boundary). A system is homogeneous if it has only one phase (liquid, solid or gas), heterogeneous if it has at least two.",
+       "de": "Ein thermodynamisches System ist ein Teil des Universums, der durch eine Wand (Grenze) vom Rest des Universums, der „Umgebung“, abgetrennt ist. Ein System ist homogen, wenn es nur eine Phase hat (flüssig, fest oder gasförmig), heterogen, wenn es mindestens zwei hat."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Système, paroi et milieu extérieur",
+       "en": "System, wall and surroundings",
+       "de": "System, Wand und Umgebung"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"20\" y=\"20\" width=\"560\" height=\"200\" rx=\"12\"/><rect class=\"f2\" x=\"200\" y=\"60\" width=\"200\" height=\"120\" rx=\"10\" opacity=\"0.6\"/><rect class=\"s\" x=\"200\" y=\"60\" width=\"200\" height=\"120\" rx=\"10\" fill=\"none\" stroke-width=\"4\"/><text class=\"t\" x=\"300\" y=\"125\" font-size=\"15\" text-anchor=\"middle\" data-k=\"sys\"></text><text class=\"tm\" x=\"100\" y=\"50\" font-size=\"13\" text-anchor=\"middle\" data-k=\"ext\"></text><text class=\"tm\" x=\"300\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" data-k=\"wall\"></text><line class=\"s\" x1=\"110\" y1=\"120\" x2=\"195.0\" y2=\"120.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"195.0,120.0 187.8,123.5 187.8,116.5\"/><line class=\"s\" x1=\"405\" y1=\"120\" x2=\"490.0\" y2=\"120.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"490.0,120.0 482.8,123.5 482.8,116.5\"/><text class=\"t\" x=\"110\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" data-k=\"in\"></text><text class=\"t\" x=\"495\" y=\"105\" font-size=\"12\" text-anchor=\"middle\" data-k=\"out\"></text></svg>",
+      "labels": {
+       "sys": {
+        "fr": "système",
+        "en": "system",
+        "de": "System"
+       },
+       "ext": {
+        "fr": "milieu extérieur",
+        "en": "surroundings",
+        "de": "Umgebung"
+       },
+       "wall": {
+        "fr": "paroi (limite)",
+        "en": "wall (boundary)",
+        "de": "Wand (Grenze)"
+       },
+       "in": {
+        "fr": "reçu (+)",
+        "en": "received (+)",
+        "de": "aufgenommen (+)"
+       },
+       "out": {
+        "fr": "cédé (−)",
+        "en": "given (−)",
+        "de": "abgegeben (−)"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Système",
+        "en": "System",
+        "de": "System"
+       },
+       {
+        "fr": "Échanges avec l'extérieur",
+        "en": "Exchanges with surroundings",
+        "de": "Austausch mit der Umgebung"
+       },
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "ouvert",
+         "en": "open",
+         "de": "offen"
+        },
+        {
+         "fr": "énergie + matière",
+         "en": "energy + matter",
+         "de": "Energie + Materie"
+        },
+        {
+         "fr": "cellule vivante",
+         "en": "living cell",
+         "de": "lebende Zelle"
+        }
+       ],
+       [
+        {
+         "fr": "fermé",
+         "en": "closed",
+         "de": "geschlossen"
+        },
+        {
+         "fr": "énergie seulement",
+         "en": "energy only",
+         "de": "nur Energie"
+        },
+        {
+         "fr": "récipient clos (type « tupperware ») siège d'une réaction",
+         "en": "closed container (lunch-box type) holding a reaction",
+         "de": "geschlossenes Gefäß (Brotdose) mit einer Reaktion"
+        }
+       ],
+       [
+        {
+         "fr": "isolé",
+         "en": "isolated",
+         "de": "isoliert"
+        },
+        {
+         "fr": "aucun",
+         "en": "none",
+         "de": "keiner"
+        },
+        {
+         "fr": "récipient scellé totalement isolé (théorique)",
+         "en": "fully insulated sealed container (theoretical)",
+         "de": "vollständig isoliertes, verschlossenes Gefäß (theoretisch)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Un système FERMÉ échange de l'énergie (pas de matière) ; c'est le système ISOLÉ qui n'échange rien.",
+       "en": "A CLOSED system exchanges energy (not matter); it is the ISOLATED system that exchanges nothing.",
+       "de": "Ein GESCHLOSSENES System tauscht Energie aus (keine Materie); nur das ISOLIERTE System tauscht nichts aus."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "État, variables d'état et fonctions d'état",
+     "en": "State, state variables and state functions",
+     "de": "Zustand, Zustandsgrößen und Zustandsfunktionen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "On peut décrire un système à deux échelles. Microscopique : on considère les particules, décrites par des lois statistiques. Macroscopique : on considère les propriétés observables et mesurables. Un système qui ne se transforme pas a des propriétés macroscopiques stables dans le temps, alors qu'il est le siège de modifications permanentes à l'échelle microscopique.",
+       "en": "A system can be described at two scales. Microscopic: the particles, described by statistical laws. Macroscopic: observable, measurable properties. A system that does not transform has macroscopic properties stable over time, while undergoing constant changes at the microscopic scale.",
+       "de": "Ein System lässt sich auf zwei Ebenen beschreiben. Mikroskopisch: die Teilchen, beschrieben durch statistische Gesetze. Makroskopisch: beobachtbare, messbare Eigenschaften. Ein System ohne Umwandlung hat zeitlich stabile makroskopische Eigenschaften, ist aber mikroskopisch ständigen Veränderungen unterworfen."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Variables d'état (décrivent l'état macroscopique)",
+       "en": "State variables (describe the macroscopic state)",
+       "de": "Zustandsgrößen (beschreiben den makroskopischen Zustand)"
+      },
+      "root": {
+       "fr": "Variables d'état",
+       "en": "State variables",
+       "de": "Zustandsgrößen"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "extensives = additives",
+         "en": "extensive = additive",
+         "de": "extensiv = additiv"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "masse, volume",
+           "en": "mass, volume",
+           "de": "Masse, Volumen"
+          }
+         },
+         {
+          "label": {
+           "fr": "composition (quantité de matière), énergie",
+           "en": "composition (amount of substance), energy",
+           "de": "Zusammensetzung (Stoffmenge), Energie"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "intensives = non additives",
+         "en": "intensive = non-additive",
+         "de": "intensiv = nicht additiv"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "pression P",
+           "en": "pressure P",
+           "de": "Druck P"
+          }
+         },
+         {
+          "label": {
+           "fr": "température T",
+           "en": "temperature T",
+           "de": "Temperatur T"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une fonction d'état est une fonction des variables d'état, F = f(T, P, n). Elle ne dépend que de l'état du système et est indépendante du chemin suivi : ΔF = F₂ − F₁ quel que soit le chemin a, b ou c. Exemple : V = nRT/P. Les grandeurs principales de la thermodynamique (U, H, S, G) sont des fonctions d'état.",
+       "en": "A state function is a function of the state variables, F = f(T, P, n). It depends only on the state of the system and is independent of the path followed: ΔF = F₂ − F₁ whatever the path a, b or c. Example: V = nRT/P. The main thermodynamic quantities (U, H, S, G) are state functions.",
+       "de": "Eine Zustandsfunktion ist eine Funktion der Zustandsgrößen, F = f(T, P, n). Sie hängt nur vom Zustand des Systems ab und ist wegunabhängig: ΔF = F₂ − F₁, egal ob Weg a, b oder c. Beispiel: V = nRT/P. Die wichtigsten thermodynamischen Größen (U, H, S, G) sind Zustandsfunktionen."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Fonction d'état : la variation ne dépend pas du chemin",
+       "en": "State function: the change does not depend on the path",
+       "de": "Zustandsfunktion: die Änderung hängt nicht vom Weg ab"
+      },
+      "svg": "<svg viewBox=\"0 0 600 265\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"f1\" cx=\"90\" cy=\"180\" r=\"10\"/><circle class=\"f1\" cx=\"510\" cy=\"60\" r=\"10\"/><path class=\"s\" d=\"M100,175 C200,170 300,90 500,62\" fill=\"none\" stroke-width=\"2.5\"/><path class=\"s\" d=\"M98,170 C120,40 380,30 500,55\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><path class=\"s\" d=\"M100,185 C330,230 480,170 508,72\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"2 4\"/><text class=\"t\" x=\"90\" y=\"215\" font-size=\"13\" text-anchor=\"middle\" data-k=\"s1\"></text><text class=\"t\" x=\"510\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" data-k=\"s2\"></text><text class=\"t\" x=\"300\" y=\"95\" font-size=\"14\" text-anchor=\"middle\">a</text><text class=\"t\" x=\"220\" y=\"60\" font-size=\"14\" text-anchor=\"middle\">b</text><text class=\"t\" x=\"380\" y=\"215\" font-size=\"14\" text-anchor=\"middle\">c</text><text class=\"t\" x=\"300\" y=\"250\" font-size=\"13\" text-anchor=\"middle\" data-k=\"df\"></text></svg>",
+      "labels": {
+       "s1": {
+        "fr": "état 1 (F₁)",
+        "en": "state 1 (F₁)",
+        "de": "Zustand 1 (F₁)"
+       },
+       "s2": {
+        "fr": "état 2 (F₂)",
+        "en": "state 2 (F₂)",
+        "de": "Zustand 2 (F₂)"
+       },
+       "df": {
+        "fr": "ΔF = F₂ − F₁ par a, b ou c",
+        "en": "ΔF = F₂ − F₁ via a, b or c",
+        "de": "ΔF = F₂ − F₁ über a, b oder c"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "État d'équilibre",
+       "en": "Equilibrium state",
+       "de": "Gleichgewichtszustand"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un système est à l'équilibre (au sens macroscopique) si ses variables macroscopiques n'évoluent pas dans le temps et sont uniformes en tout point. L'équilibre peut être thermique (même température partout), mécanique (résultante des forces nulle) ou chimique (composition invariante). Un équilibre thermodynamique est à la fois thermique, mécanique et chimique.",
+       "en": "A system is at (macroscopic) equilibrium if its macroscopic variables do not change over time and are uniform everywhere. Equilibrium can be thermal (same temperature everywhere), mechanical (zero net force) or chemical (constant composition). A thermodynamic equilibrium is thermal, mechanical and chemical at once.",
+       "de": "Ein System ist (makroskopisch) im Gleichgewicht, wenn seine makroskopischen Größen sich zeitlich nicht ändern und überall gleich sind. Das Gleichgewicht kann thermisch (überall gleiche Temperatur), mechanisch (resultierende Kraft null) oder chemisch (konstante Zusammensetzung) sein. Ein thermodynamisches Gleichgewicht ist all dies zugleich."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Idées clés, premier principe et énergie interne",
+     "en": "Key ideas, first law and internal energy",
+     "de": "Kernideen, erster Hauptsatz und innere Energie"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Plus un système a d'énergie (ex. électron excité sur une orbitale externe), plus il est instable. Les systèmes cherchent naturellement la stabilité et tendent donc à céder spontanément de l'énergie (réactions chimiques, désexcitations…).",
+        "en": "The more energy a system has (e.g. an electron excited to an outer orbital), the more unstable it is. Systems naturally seek stability and therefore tend to release energy spontaneously (chemical reactions, de-excitations…).",
+        "de": "Je mehr Energie ein System hat (z. B. ein auf ein äußeres Orbital angeregtes Elektron), desto instabiler ist es. Systeme streben natürlich nach Stabilität und geben daher spontan Energie ab (chemische Reaktionen, Abregungen…)."
+       },
+       {
+        "fr": "Un système tend spontanément à se désordonner (une goutte d'encre se disperse d'elle-même dans l'eau).",
+        "en": "A system spontaneously tends towards disorder (a drop of ink spreads by itself in water).",
+        "de": "Ein System strebt spontan nach Unordnung (ein Tintentropfen verteilt sich von selbst im Wasser)."
+       },
+       {
+        "fr": "Premier principe (à connaître par cœur) : l'énergie ne peut être ni créée ni détruite. C'est le principe de conservation de l'énergie, qui implique des échanges d'énergie avec le milieu extérieur.",
+        "en": "First law (learn by heart): energy can be neither created nor destroyed. This is the principle of conservation of energy, which implies energy exchanges with the surroundings.",
+        "de": "Erster Hauptsatz (auswendig lernen): Energie kann weder erzeugt noch vernichtet werden. Das ist der Energieerhaltungssatz, der Energieaustausch mit der Umgebung voraussetzt."
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "ΔE = + Er − Ec",
+      "where": [
+       {
+        "sym": "Er",
+        "text": {
+         "fr": "énergie reçue par le système, comptée positivement (+)",
+         "en": "energy received by the system, counted positive (+)",
+         "de": "vom System aufgenommene Energie, positiv gezählt (+)"
+        }
+       },
+       {
+        "sym": "Ec",
+        "text": {
+         "fr": "énergie cédée par le système, comptée négativement (−)",
+         "en": "energy given off by the system, counted negative (−)",
+         "de": "vom System abgegebene Energie, negativ gezählt (−)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "Esys = Ecin + Epot + U",
+      "where": [
+       {
+        "sym": "U",
+        "text": {
+         "fr": "énergie interne : énergie de la matière du système (vibration, rotation, interactions intermoléculaires, liaisons)",
+         "en": "internal energy: energy of the matter in the system (vibration, rotation, intermolecular interactions, bonds)",
+         "de": "innere Energie: Energie der Materie im System (Schwingung, Rotation, zwischenmolekulare Wechselwirkungen, Bindungen)"
+        }
+       },
+       {
+        "sym": "Ecin, Epot",
+        "text": {
+         "fr": "énergies cinétique et potentielle du système entier ; en chimie, ΔEcin et ΔEpot sont généralement négligeables devant ΔU",
+         "en": "kinetic and potential energy of the whole system; in chemistry ΔEkin and ΔEpot are usually negligible compared with ΔU",
+         "de": "kinetische und potentielle Energie des Gesamtsystems; in der Chemie sind ΔEkin und ΔEpot meist gegenüber ΔU vernachlässigbar"
+        }
+       }
+      ],
+      "note": {
+       "fr": "U est une fonction d'état extensive. On ne peut pas la déterminer de façon absolue : seule ΔU = U₂ − U₁ est accessible pour une transformation définie.",
+       "en": "U is an extensive state function. It cannot be determined absolutely: only ΔU = U₂ − U₁ is accessible for a given transformation.",
+       "de": "U ist eine extensive Zustandsfunktion. Sie lässt sich nicht absolut bestimmen: nur ΔU = U₂ − U₁ ist für eine bestimmte Umwandlung zugänglich."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les fonctions d'état utiles en chimie : H, S, G",
+     "en": "Useful state functions in chemistry: H, S, G",
+     "de": "Nützliche Zustandsfunktionen in der Chemie: H, S, G"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Toute transformation physico-chimique pose deux questions : dans quel sens le système évolue-t-il spontanément, et quel est son état d'équilibre ? Trois fonctions d'état extensives y répondent.",
+       "en": "Every physicochemical transformation raises two questions: in which direction does the system evolve spontaneously, and what is its equilibrium state? Three extensive state functions answer them.",
+       "de": "Jede physikalisch-chemische Umwandlung wirft zwei Fragen auf: in welche Richtung entwickelt sich das System spontan, und was ist sein Gleichgewichtszustand? Drei extensive Zustandsfunktionen beantworten sie."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Fonction",
+        "en": "Function",
+        "de": "Funktion"
+       },
+       {
+        "fr": "Définition / unité",
+        "en": "Definition / unit",
+        "de": "Definition / Einheit"
+       },
+       {
+        "fr": "Variation de réaction",
+        "en": "Reaction change",
+        "de": "Reaktionsgröße"
+       },
+       {
+        "fr": "Signification",
+        "en": "Meaning",
+        "de": "Bedeutung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "enthalpie H",
+         "en": "enthalpy H",
+         "de": "Enthalpie H"
+        },
+        {
+         "fr": "H = U + PV (J)",
+         "en": "H = U + PV (J)",
+         "de": "H = U + PV (J)"
+        },
+        {
+         "fr": "ΔrH (J·mol⁻¹)",
+         "en": "ΔrH (J·mol⁻¹)",
+         "de": "ΔrH (J·mol⁻¹)"
+        },
+        {
+         "fr": "énergie thermique échangée avec l'extérieur ; bilan des liaisons formées et rompues",
+         "en": "heat exchanged with the surroundings; balance of bonds formed and broken",
+         "de": "mit der Umgebung ausgetauschte Wärme; Bilanz gebildeter und gebrochener Bindungen"
+        }
+       ],
+       [
+        {
+         "fr": "entropie S",
+         "en": "entropy S",
+         "de": "Entropie S"
+        },
+        {
+         "fr": "S (J·K⁻¹)",
+         "en": "S (J·K⁻¹)",
+         "de": "S (J·K⁻¹)"
+        },
+        {
+         "fr": "ΔrS (J·K⁻¹·mol⁻¹)",
+         "en": "ΔrS (J·K⁻¹·mol⁻¹)",
+         "de": "ΔrS (J·K⁻¹·mol⁻¹)"
+        },
+        {
+         "fr": "variation de « désordre » entre l'état initial et l'état final",
+         "en": "change in 'disorder' between initial and final states",
+         "de": "Änderung der „Unordnung“ zwischen Anfangs- und Endzustand"
+        }
+       ],
+       [
+        {
+         "fr": "enthalpie libre G",
+         "en": "free enthalpy (Gibbs energy) G",
+         "de": "freie Enthalpie G"
+        },
+        {
+         "fr": "G = H − TS (J)",
+         "en": "G = H − TS (J)",
+         "de": "G = H − TS (J)"
+        },
+        {
+         "fr": "ΔrG (J·mol⁻¹)",
+         "en": "ΔrG (J·mol⁻¹)",
+         "de": "ΔrG (J·mol⁻¹)"
+        },
+        {
+         "fr": "sens d'évolution vers l'équilibre",
+         "en": "direction of evolution towards equilibrium",
+         "de": "Entwicklungsrichtung zum Gleichgewicht"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Wooclap Q1 (pièges) : « plus d'énergie = plus stable » est faux ; ΔrH ne mesure pas le désordre (c'est ΔrS) ; l'énergie est extensive ; un système fermé échange de l'énergie.",
+       "en": "Wooclap Q1 (traps): 'more energy = more stable' is false; ΔrH does not measure disorder (ΔrS does); energy is extensive; a closed system exchanges energy.",
+       "de": "Wooclap F1 (Fallen): „mehr Energie = stabiler“ ist falsch; ΔrH misst nicht die Unordnung (das tut ΔrS); Energie ist extensiv; ein geschlossenes System tauscht Energie aus."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "État standard et état standard de référence",
+     "en": "Standard state and standard reference state",
+     "de": "Standardzustand und Standardreferenzzustand"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "État standard (conditions standards) : état de référence des réactifs et produits = corps pur à P = 1 atm et T constante (donnée), et concentration [i] = 1 mol·L⁻¹ pour un soluté.",
+        "en": "Standard state (standard conditions): reference state of reactants and products = pure substance at P = 1 atm and constant (given) T, and concentration [i] = 1 mol·L⁻¹ for a solute.",
+        "de": "Standardzustand (Standardbedingungen): Referenzzustand der Edukte und Produkte = Reinstoff bei P = 1 atm und konstanter (gegebener) T, und Konzentration [i] = 1 mol·L⁻¹ für einen gelösten Stoff."
+       },
+       {
+        "fr": "État standard de référence : l'état physique le plus stable du corps à P = 1 atm et à la température T.",
+        "en": "Standard reference state: the most stable physical state of the substance at P = 1 atm and temperature T.",
+        "de": "Standardreferenzzustand: der stabilste Aggregatzustand des Stoffes bei P = 1 atm und Temperatur T."
+       },
+       {
+        "fr": "Notation ° (ΔrH°) ; par convention, sans précision de température, ΔrH° est donnée à T = 298 K.",
+        "en": "Notation ° (ΔrH°); by convention, without a stated temperature, ΔrH° is given at T = 298 K.",
+        "de": "Schreibweise ° (ΔrH°); ohne Temperaturangabe gilt per Konvention T = 298 K."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Changements d'état : enthalpies opposées",
+       "en": "Changes of state: opposite enthalpies",
+       "de": "Phasenübergänge: entgegengesetzte Enthalpien"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"100\" y=\"200\" font-size=\"1\" text-anchor=\"middle\"></text><rect class=\"fl\" x=\"40\" y=\"170\" width=\"120\" height=\"50\" rx=\"8\"/><rect class=\"fl\" x=\"440\" y=\"170\" width=\"120\" height=\"50\" rx=\"8\"/><rect class=\"fl\" x=\"240\" y=\"20\" width=\"120\" height=\"50\" rx=\"8\"/><text class=\"t\" x=\"100\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" data-k=\"sol\"></text><text class=\"t\" x=\"500\" y=\"200\" font-size=\"14\" text-anchor=\"middle\" data-k=\"liq\"></text><text class=\"t\" x=\"300\" y=\"50\" font-size=\"14\" text-anchor=\"middle\" data-k=\"gas\"></text><line class=\"s\" x1=\"165\" y1=\"185\" x2=\"435.0\" y2=\"185.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"435.0,185.0 427.8,188.5 427.8,181.5\"/><line class=\"s\" x1=\"435\" y1=\"207\" x2=\"165.0\" y2=\"207.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"165.0,207.0 172.2,203.5 172.2,210.5\"/><line class=\"s\" x1=\"110\" y1=\"165\" x2=\"240.0\" y2=\"75.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"240.0,75.0 236.1,82.0 232.1,76.2\"/><line class=\"s\" x1=\"255\" y1=\"75\" x2=\"125.0\" y2=\"165.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"125.0,165.0 128.9,158.0 132.9,163.8\"/><line class=\"s\" x1=\"490\" y1=\"165\" x2=\"360.0\" y2=\"75.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"360.0,75.0 367.9,76.2 363.9,82.0\"/><line class=\"s\" x1=\"345\" y1=\"75\" x2=\"475.0\" y2=\"165.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"475.0,165.0 467.1,163.8 471.1,158.0\"/><text class=\"t\" x=\"300\" y=\"178\" font-size=\"12\" text-anchor=\"middle\">ΔfusH°</text><text class=\"t\" x=\"300\" y=\"226\" font-size=\"12\" text-anchor=\"middle\">ΔsolH° = −ΔfusH°</text><text class=\"t\" x=\"140\" y=\"105\" font-size=\"12\" text-anchor=\"middle\">ΔsubH°</text><text class=\"t\" x=\"240\" y=\"140\" font-size=\"12\" text-anchor=\"middle\">ΔcondH°</text><text class=\"t\" x=\"460\" y=\"105\" font-size=\"12\" text-anchor=\"middle\">ΔvapH°</text><text class=\"t\" x=\"370\" y=\"140\" font-size=\"12\" text-anchor=\"middle\">ΔliqH°</text></svg>",
+      "labels": {
+       "sol": {
+        "fr": "solide",
+        "en": "solid",
+        "de": "fest"
+       },
+       "liq": {
+        "fr": "liquide",
+        "en": "liquid",
+        "de": "flüssig"
+       },
+       "gas": {
+        "fr": "gazeux",
+        "en": "gas",
+        "de": "gasförmig"
+       }
+      },
+      "caption": {
+       "fr": "Chaque changement d'état et son inverse ont des enthalpies opposées : ΔfusH° = −ΔsolH°, ΔsubH° = −ΔcondH°, ΔvapH° = −ΔliqH°. Toujours faire attention aux états physiques !",
+       "en": "Each change of state and its reverse have opposite enthalpies: ΔfusH° = −ΔsolH°, ΔsubH° = −ΔcondH°, ΔvapH° = −ΔliqH°. Always watch the physical states!",
+       "de": "Jeder Phasenübergang und seine Umkehrung haben entgegengesetzte Enthalpien: ΔSchmH° = −ΔErstH°, ΔSublH° = −ΔResublH°, ΔVerdH° = −ΔKondH°. Immer auf die Aggregatzustände achten!"
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Remarque : le cours (et cette fiche) prend P = 1 atm. La pression standard recommandée par l'IUPAC est P° = 1 bar = 10⁵ Pa (≈ 0,987 atm) ; l'écart est négligeable dans les exercices.",
+       "en": "Note: the course (and this sheet) uses P = 1 atm. The IUPAC-recommended standard pressure is P° = 1 bar = 10⁵ Pa (≈ 0.987 atm); the difference is negligible in exercises.",
+       "de": "Hinweis: der Kurs (und dieses Blatt) verwendet P = 1 atm. Der von der IUPAC empfohlene Standarddruck ist P° = 1 bar = 10⁵ Pa (≈ 0,987 atm); der Unterschied ist in Aufgaben vernachlässigbar."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Enthalpie de réaction à pression constante",
+     "en": "Reaction enthalpy at constant pressure",
+     "de": "Reaktionsenthalpie bei konstantem Druck"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "ΔrH est l'énergie thermique échangée avec le milieu extérieur au cours de la réaction (en J ou kJ, ramenée à une mole d'avancement : J·mol⁻¹). Son signe classe la réaction.",
+       "en": "ΔrH is the heat exchanged with the surroundings during the reaction (in J or kJ, per mole of reaction: J·mol⁻¹). Its sign classifies the reaction.",
+       "de": "ΔrH ist die während der Reaktion mit der Umgebung ausgetauschte Wärme (in J oder kJ, pro Mol Formelumsatz: J·mol⁻¹). Ihr Vorzeichen ordnet die Reaktion ein."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Signe",
+        "en": "Sign",
+        "de": "Vorzeichen"
+       },
+       {
+        "fr": "Nom",
+        "en": "Name",
+        "de": "Name"
+       },
+       {
+        "fr": "Ce qui se passe",
+        "en": "What happens",
+        "de": "Was passiert"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "ΔrH > 0",
+         "en": "ΔrH > 0",
+         "de": "ΔrH > 0"
+        },
+        {
+         "fr": "endothermique",
+         "en": "endothermic",
+         "de": "endotherm"
+        },
+        {
+         "fr": "le système REÇOIT de l'énergie du milieu extérieur",
+         "en": "the system RECEIVES energy from the surroundings",
+         "de": "das System NIMMT Energie aus der Umgebung AUF"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrH < 0",
+         "en": "ΔrH < 0",
+         "de": "ΔrH < 0"
+        },
+        {
+         "fr": "exothermique",
+         "en": "exothermic",
+         "de": "exotherm"
+        },
+        {
+         "fr": "le système CÈDE de l'énergie au milieu extérieur",
+         "en": "the system GIVES energy to the surroundings",
+         "de": "das System GIBT Energie an die Umgebung AB"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrH = 0",
+         "en": "ΔrH = 0",
+         "de": "ΔrH = 0"
+        },
+        {
+         "fr": "athermique",
+         "en": "athermic",
+         "de": "athermisch"
+        },
+        {
+         "fr": "pas d'échange de chaleur",
+         "en": "no heat exchange",
+         "de": "kein Wärmeaustausch"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Enthalpies standard de combustion citées dans le cours (valeur absolue, kJ·mol⁻¹)",
+       "en": "Standard combustion enthalpies quoted in the course (absolute value, kJ·mol⁻¹)",
+       "de": "Im Kurs genannte Standardverbrennungsenthalpien (Betrag, kJ·mol⁻¹)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "méthane (calcul avec ΔfH° tabulées)",
+         "en": "methane (computed from tabulated ΔfH°)",
+         "de": "Methan (aus tabellierten ΔfH° berechnet)"
+        },
+        "value": 890,
+        "unit": "kJ/mol"
+       },
+       {
+        "label": {
+         "fr": "éthanol (exercice)",
+         "en": "ethanol (exercise)",
+         "de": "Ethanol (Übung)"
+        },
+        "value": 1368,
+        "unit": "kJ/mol"
+       },
+       {
+        "label": {
+         "fr": "glucose",
+         "en": "glucose",
+         "de": "Glucose"
+        },
+        "value": 2810,
+        "unit": "kJ/mol"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Exemple : combustion du glucose C₆H₁₂O₆(s) + 6 O₂(g) → 6 CO₂(g) + 6 H₂O(l), ΔrH° = −2810 kJ·mol⁻¹ : très exothermique (c'est l'énergie que la cellule récupère par la respiration).",
+       "en": "Example: combustion of glucose C₆H₁₂O₆(s) + 6 O₂(g) → 6 CO₂(g) + 6 H₂O(l), ΔrH° = −2810 kJ·mol⁻¹: very exothermic (this is the energy the cell recovers by respiration).",
+       "de": "Beispiel: Verbrennung von Glucose C₆H₁₂O₆(s) + 6 O₂(g) → 6 CO₂(g) + 6 H₂O(l), ΔrH° = −2810 kJ·mol⁻¹: stark exotherm (diese Energie gewinnt die Zelle durch die Atmung)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Enthalpie standard de formation et enthalpie de liaison",
+     "en": "Standard enthalpy of formation and bond enthalpy",
+     "de": "Standardbildungsenthalpie und Bindungsenthalpie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "ΔfH° est l'enthalpie de la réaction qui forme 1 mole d'un composé dans son état standard à partir des corps simples pris dans leur état standard de référence (P = 1 atm, T = 298 K). Elle dépend de l'état physique : ΔfH°(liquide) ≠ ΔfH°(solide) ≠ ΔfH°(gaz).",
+       "en": "ΔfH° is the enthalpy of the reaction forming 1 mole of a compound in its standard state from the elements in their standard reference state (P = 1 atm, T = 298 K). It depends on the physical state: ΔfH°(liquid) ≠ ΔfH°(solid) ≠ ΔfH°(gas).",
+       "de": "ΔfH° ist die Enthalpie der Reaktion, die 1 mol einer Verbindung im Standardzustand aus den Elementen in ihrem Standardreferenzzustand bildet (P = 1 atm, T = 298 K). Sie hängt vom Aggregatzustand ab: ΔfH°(flüssig) ≠ ΔfH°(fest) ≠ ΔfH°(gasförmig)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Corps simple",
+        "en": "Element",
+        "de": "Element"
+       },
+       {
+        "fr": "État standard de référence",
+        "en": "Standard reference state",
+        "de": "Standardreferenzzustand"
+       },
+       {
+        "fr": "ΔfH°",
+        "en": "ΔfH°",
+        "de": "ΔfH°"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "dihydrogène",
+         "en": "dihydrogen",
+         "de": "Diwasserstoff"
+        },
+        {
+         "fr": "H₂(g)",
+         "en": "H₂(g)",
+         "de": "H₂(g)"
+        },
+        {
+         "fr": "0 (pour tout T)",
+         "en": "0 (at any T)",
+         "de": "0 (bei jeder T)"
+        }
+       ],
+       [
+        {
+         "fr": "dioxygène",
+         "en": "dioxygen",
+         "de": "Disauerstoff"
+        },
+        {
+         "fr": "O₂(g)",
+         "en": "O₂(g)",
+         "de": "O₂(g)"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ],
+       [
+        {
+         "fr": "carbone",
+         "en": "carbon",
+         "de": "Kohlenstoff"
+        },
+        {
+         "fr": "C(graphite)",
+         "en": "C(graphite)",
+         "de": "C(Graphit)"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ],
+       [
+        {
+         "fr": "diazote",
+         "en": "dinitrogen",
+         "de": "Distickstoff"
+        },
+        {
+         "fr": "N₂(g)",
+         "en": "N₂(g)",
+         "de": "N₂(g)"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'enthalpie de liaison ΔlH est l'énergie libérée (toujours < 0) lors de la formation d'une liaison covalente d'un produit gazeux à partir de 2 atomes gazeux, à P = 1 atm. C'est aussi, au signe près, l'énergie à fournir pour rompre la liaison : énergie de rupture = −ΔlH. Plus ΔlH est négative, plus la liaison est résistante. Les tableaux de valeurs ne sont pas à apprendre : ils sont rappelés dans les exercices.",
+       "en": "The bond enthalpy ΔlH is the energy released (always < 0) when a covalent bond of a gaseous product forms from 2 gaseous atoms, at P = 1 atm. Up to the sign, it is also the energy needed to break the bond: bond-breaking energy = −ΔlH. The more negative ΔlH, the stronger the bond. Value tables need not be learnt: they are given in exercises.",
+       "de": "Die Bindungsenthalpie ΔlH ist die Energie, die bei der Bildung einer kovalenten Bindung eines gasförmigen Produkts aus 2 gasförmigen Atomen bei P = 1 atm frei wird (immer < 0). Bis aufs Vorzeichen ist sie auch die zum Bindungsbruch nötige Energie: Spaltungsenergie = −ΔlH. Je negativer ΔlH, desto stärker die Bindung. Wertetabellen muss man nicht lernen: sie stehen in den Aufgaben."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Calculer ΔrH° : liaisons, cycles et loi de Hess",
+     "en": "Computing ΔrH°: bonds, cycles and Hess's law",
+     "de": "ΔrH° berechnen: Bindungen, Kreisprozesse und Satz von Hess"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Comme H est une fonction d'état, sa variation est indépendante du chemin réactionnel : on peut remplacer une réaction par une suite d'étapes dont on connaît les enthalpies.",
+       "en": "Since H is a state function, its change does not depend on the reaction path: a reaction can be replaced by a sequence of steps whose enthalpies are known.",
+       "de": "Da H eine Zustandsfunktion ist, hängt ihre Änderung nicht vom Reaktionsweg ab: man kann eine Reaktion durch eine Folge von Schritten mit bekannten Enthalpien ersetzen."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrH° = ΣΔlH°(liaisons créées) − ΣΔlH°(liaisons détruites) + ΔrH°(changements d'état)",
+      "where": [
+       {
+        "sym": "ΔlH°",
+        "text": {
+         "fr": "enthalpie de liaison (négative)",
+         "en": "bond enthalpy (negative)",
+         "de": "Bindungsenthalpie (negativ)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Méthode des enthalpies de liaison : la réaction A–B + C–D → A–D + B–C se résume à des liaisons rompues et formées (+ éventuels changements d'état).",
+       "en": "Bond-enthalpy method: the reaction A–B + C–D → A–D + B–C boils down to bonds broken and formed (+ any changes of state).",
+       "de": "Bindungsenthalpie-Methode: die Reaktion A–B + C–D → A–D + B–C reduziert sich auf gebrochene und gebildete Bindungen (+ eventuelle Phasenübergänge)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrH1° = ΔrH2° + ΔrH3°",
+      "where": [
+       {
+        "sym": "ΔrH1°",
+        "text": {
+         "fr": "réaction directe aA + bB → cC + dD",
+         "en": "direct reaction aA + bB → cC + dD",
+         "de": "direkte Reaktion aA + bB → cC + dD"
+        }
+       },
+       {
+        "sym": "ΔrH2°, ΔrH3°",
+        "text": {
+         "fr": "étapes passant par un intermédiaire xX + yY",
+         "en": "steps through an intermediate xX + yY",
+         "de": "Schritte über ein Zwischenprodukt xX + yY"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Méthode des cycles.",
+       "en": "Cycle method.",
+       "de": "Kreisprozessmethode."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrH° = Σ νᵢ ΔfH°(produits) − Σ νᵢ ΔfH°(réactifs)",
+      "where": [
+       {
+        "sym": "νᵢ",
+        "text": {
+         "fr": "coefficients stœchiométriques",
+         "en": "stoichiometric coefficients",
+         "de": "stöchiometrische Koeffizienten"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Loi de Hess (enthalpies de formation).",
+       "en": "Hess's law (enthalpies of formation).",
+       "de": "Satz von Hess (Bildungsenthalpien)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Cycle de Hess : passer par les corps simples",
+       "en": "Hess cycle: going through the elements",
+       "de": "Hess-Kreisprozess: über die Elemente"
+      },
+      "svg": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"30\" y=\"30\" width=\"170\" height=\"44\" rx=\"8\"/><rect class=\"fl\" x=\"400\" y=\"30\" width=\"170\" height=\"44\" rx=\"8\"/><rect class=\"fl\" x=\"215\" y=\"190\" width=\"170\" height=\"44\" rx=\"8\"/><text class=\"t\" x=\"115\" y=\"58\" font-size=\"15\" text-anchor=\"middle\">αA + βB</text><text class=\"t\" x=\"485\" y=\"58\" font-size=\"15\" text-anchor=\"middle\">γC + δD</text><text class=\"t\" x=\"300\" y=\"217\" font-size=\"13\" text-anchor=\"middle\" data-k=\"cs\"></text><line class=\"s\" x1=\"205\" y1=\"52\" x2=\"395.0\" y2=\"52.0\" stroke-width=\"2.5\"/><polygon class=\"f1\" points=\"395.0,52.0 387.8,55.5 387.8,48.5\"/><text class=\"t\" x=\"300\" y=\"40\" font-size=\"14\" text-anchor=\"middle\">ΔrH°</text><line class=\"s\" x1=\"110\" y1=\"80\" x2=\"230.0\" y2=\"185.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"230.0,185.0 222.3,182.9 226.9,177.6\"/><line class=\"s\" x1=\"370\" y1=\"185\" x2=\"490.0\" y2=\"80.0\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"490.0,80.0 486.9,87.4 482.3,82.1\"/><text class=\"t\" x=\"120\" y=\"150\" font-size=\"12\" text-anchor=\"middle\">−ΣΔfH°(réactifs)</text><text class=\"t\" x=\"490\" y=\"150\" font-size=\"12\" text-anchor=\"middle\">+ΣΔfH°(produits)</text></svg>",
+      "labels": {
+       "cs": {
+        "fr": "corps simples (état standard)",
+        "en": "elements (standard state)",
+        "de": "Elemente (Standardzustand)"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple du cours : combustion du méthane",
+       "en": "Course example: combustion of methane",
+       "de": "Kursbeispiel: Verbrennung von Methan"
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(l)",
+       "en": "CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(l)",
+       "de": "CH₄(g) + 2 O₂(g) → CO₂(g) + 2 H₂O(l)"
+      },
+      "steps": [
+       {
+        "fr": "Écrire ΔrH° = ΔfH°(CO₂) + 2ΔfH°(H₂O(l)) − ΔfH°(CH₄) − 2ΔfH°(O₂)",
+        "en": "Write ΔrH° = ΔfH°(CO₂) + 2ΔfH°(H₂O(l)) − ΔfH°(CH₄) − 2ΔfH°(O₂)",
+        "de": "ΔrH° = ΔfH°(CO₂) + 2ΔfH°(H₂O(l)) − ΔfH°(CH₄) − 2ΔfH°(O₂) aufschreiben"
+       },
+       {
+        "fr": "ΔfH°(O₂(g)) = 0 (corps simple)",
+        "en": "ΔfH°(O₂(g)) = 0 (element)",
+        "de": "ΔfH°(O₂(g)) = 0 (Element)"
+       },
+       {
+        "fr": "Valeurs tabulées : −393,5 ; −286 ; −74,8 kJ/mol",
+        "en": "Tabulated values: −393.5; −286; −74.8 kJ/mol",
+        "de": "Tabellenwerte: −393,5; −286; −74,8 kJ/mol"
+       },
+       {
+        "fr": "ΔrH° = −393,5 − 572 + 74,8 ≈ −891 kJ/mol (exothermique)",
+        "en": "ΔrH° = −393.5 − 572 + 74.8 ≈ −891 kJ/mol (exothermic)",
+        "de": "ΔrH° = −393,5 − 572 + 74,8 ≈ −891 kJ/mol (exotherm)"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Pièges : oublier les coefficients stœchiométriques, oublier le signe « − » devant les réactifs, ou utiliser ΔfH° de H₂O gazeux au lieu de liquide. Le cours écrit seulement la formule littérale ; la valeur ΔfH°(CH₄) = −74,8 kJ/mol est une donnée tabulée ajoutée ici pour l'application.",
+       "en": "Traps: forgetting stoichiometric coefficients, forgetting the '−' before reactants, or using ΔfH° of gaseous instead of liquid H₂O. The course only writes the literal formula; ΔfH°(CH₄) = −74.8 kJ/mol is a tabulated value added here for the application.",
+       "de": "Fallen: stöchiometrische Koeffizienten vergessen, das „−“ vor den Edukten vergessen, oder ΔfH° von gasförmigem statt flüssigem H₂O verwenden. Der Kurs schreibt nur die Formel; ΔfH°(CH₄) = −74,8 kJ/mol ist ein hier ergänzter Tabellenwert."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Entropie : deuxième et troisième principes",
+     "en": "Entropy: second and third laws",
+     "de": "Entropie: zweiter und dritter Hauptsatz"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deuxième principe : dans un système isolé, toute transformation (infinitésimale) s'accompagne d'une variation d'entropie positive. Une variation d'entropie positive traduit une augmentation du désordre. ΔrS (J·mol⁻¹·K⁻¹) mesure la création d'ordre ou de désordre au cours de la réaction : plus il est élevé, plus il y a de désordre créé, ce qui favorise le sens direct.",
+       "en": "Second law: in an isolated system every (infinitesimal) transformation is accompanied by a positive entropy change. A positive entropy change means increasing disorder. ΔrS (J·mol⁻¹·K⁻¹) measures the creation of order or disorder during the reaction: the higher it is, the more disorder is created, which favours the forward direction.",
+       "de": "Zweiter Hauptsatz: in einem isolierten System geht jede (infinitesimale) Umwandlung mit einer positiven Entropieänderung einher. Eine positive Entropieänderung bedeutet zunehmende Unordnung. ΔrS (J·mol⁻¹·K⁻¹) misst die Bildung von Ordnung oder Unordnung bei der Reaktion: je höher, desto mehr Unordnung entsteht, was die Hinrichtung begünstigt."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Troisième principe (principe de Nernst) : au zéro absolu (T = 0 K), un corps pur adopte un ordre parfait (cristal parfait) : S(corps pur, 0 K) = 0 J·K⁻¹. Conséquence : on peut calculer une entropie absolue standard S°, variation d'entropie entre 0 K et T : ΔS = S_T − S_0K = S_T = S°. Contrairement à U et H, l'entropie a donc une origine absolue.",
+       "en": "Third law (Nernst's principle): at absolute zero (T = 0 K) a pure substance adopts perfect order (perfect crystal): S(pure substance, 0 K) = 0 J·K⁻¹. Consequence: an absolute standard entropy S° can be computed, the entropy change between 0 K and T: ΔS = S_T − S_0K = S_T = S°. Unlike U and H, entropy therefore has an absolute origin.",
+       "de": "Dritter Hauptsatz (Nernst'scher Wärmesatz): am absoluten Nullpunkt (T = 0 K) nimmt ein Reinstoff perfekte Ordnung an (idealer Kristall): S(Reinstoff, 0 K) = 0 J·K⁻¹. Folge: man kann eine absolute Standardentropie S° berechnen, die Entropieänderung zwischen 0 K und T: ΔS = S_T − S_0K = S_T = S°. Anders als U und H hat die Entropie also einen absoluten Nullpunkt."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Repères de température (en K)",
+       "en": "Temperature landmarks (in K)",
+       "de": "Temperaturmarken (in K)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "zéro absolu : S(cristal parfait) = 0",
+         "en": "absolute zero: S(perfect crystal) = 0",
+         "de": "absoluter Nullpunkt: S(idealer Kristall) = 0"
+        },
+        "value": 0,
+        "unit": "K"
+       },
+       {
+        "label": {
+         "fr": "0 °C",
+         "en": "0 °C",
+         "de": "0 °C"
+        },
+        "value": 273.15,
+        "unit": "K"
+       },
+       {
+        "label": {
+         "fr": "conditions standards usuelles (25 °C)",
+         "en": "usual standard conditions (25 °C)",
+         "de": "übliche Standardbedingungen (25 °C)"
+        },
+        "value": 298.15,
+        "unit": "K"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours écrit « T = 0 K ou −273,25 °C ». Le zéro absolu vaut −273,15 °C (T(K) = θ(°C) + 273,15).",
+       "en": "⚠ The course writes 'T = 0 K or −273.25 °C'. Absolute zero is −273.15 °C (T(K) = θ(°C) + 273.15).",
+       "de": "⚠ Der Kurs schreibt „T = 0 K oder −273,25 °C“. Der absolute Nullpunkt liegt bei −273,15 °C (T(K) = θ(°C) + 273,15)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Précision : le 2e principe s'écrit rigoureusement ΔS ≥ 0 pour un système isolé (égalité pour une transformation réversible idéale), et il porte sur l'entropie du système isolé, pas sur le ΔrS d'une réaction quelconque, qui peut être négatif.",
+       "en": "Precision: the 2nd law strictly reads ΔS ≥ 0 for an isolated system (equality for an ideal reversible process), and it concerns the entropy of the isolated system, not the ΔrS of any reaction, which can be negative.",
+       "de": "Präzisierung: der 2. Hauptsatz lautet streng ΔS ≥ 0 für ein isoliertes System (Gleichheit bei idealem reversiblem Vorgang) und betrifft die Entropie des isolierten Systems, nicht das ΔrS einer beliebigen Reaktion, das negativ sein kann."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Calculer ΔrS°",
+     "en": "Computing ΔrS°",
+     "de": "ΔrS° berechnen"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "1. Méthode des cycles : S est une fonction d'état, ΔrS est indépendant du chemin réactionnel (même principe que pour H).",
+        "en": "1. Cycle method: S is a state function, ΔrS does not depend on the reaction path (same principle as for H).",
+        "de": "1. Kreisprozessmethode: S ist eine Zustandsfunktion, ΔrS ist wegunabhängig (wie bei H)."
+       },
+       {
+        "fr": "2. Loi de Hess avec les entropies standard de formation : ΔrS° = ΣΔfS°(produits) − ΣΔfS°(réactifs).",
+        "en": "2. Hess's law with standard entropies of formation: ΔrS° = ΣΔfS°(products) − ΣΔfS°(reactants).",
+        "de": "2. Satz von Hess mit Standardbildungsentropien: ΔrS° = ΣΔfS°(Produkte) − ΣΔfS°(Edukte)."
+       },
+       {
+        "fr": "3. À partir des entropies standard absolues (méthode la plus courante, grâce au 3e principe).",
+        "en": "3. From absolute standard entropies (the most common method, thanks to the 3rd law).",
+        "de": "3. Aus absoluten Standardentropien (häufigste Methode, dank dem 3. Hauptsatz)."
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrS° = Σ νᵢ S°(produits) − Σ νᵢ S°(réactifs)",
+      "where": [
+       {
+        "sym": "S°",
+        "text": {
+         "fr": "entropie absolue standard (J·K⁻¹·mol⁻¹) ; elle n'est PAS nulle pour les corps simples",
+         "en": "absolute standard entropy (J·K⁻¹·mol⁻¹); it is NOT zero for elements",
+         "de": "absolute Standardentropie (J·K⁻¹·mol⁻¹); sie ist für Elemente NICHT null"
+        }
+       },
+       {
+        "sym": "νᵢ",
+        "text": {
+         "fr": "coefficients stœchiométriques",
+         "en": "stoichiometric coefficients",
+         "de": "stöchiometrische Koeffizienten"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Prévoir le signe sans calcul : ΔrS° > 0 si la réaction augmente le nombre de moles de gaz (ou passe solide → liquide → gaz) ; ΔrS° < 0 si elle en consomme.",
+       "en": "Predicting the sign without calculation: ΔrS° > 0 if the reaction increases the number of moles of gas (or goes solid → liquid → gas); ΔrS° < 0 if it consumes gas.",
+       "de": "Vorzeichen ohne Rechnung abschätzen: ΔrS° > 0, wenn die Reaktion die Molzahl an Gas erhöht (oder fest → flüssig → gasförmig); ΔrS° < 0, wenn sie Gas verbraucht."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Enthalpie libre de Gibbs : définition et critère d'évolution",
+     "en": "Gibbs free enthalpy: definition and criterion of evolution",
+     "de": "Freie Enthalpie nach Gibbs: Definition und Entwicklungskriterium"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une réaction peut se faire dans le sens 1 (direct, αA + βB → γC + δD) ou dans le sens 2 (indirect) : c'est l'enthalpie libre qui permet de savoir lequel. Elle dépend de deux paramètres, l'enthalpie H et l'entropie S. Au cours d'une réaction, on la définit par rapport à l'avancement ξ.",
+       "en": "A reaction can proceed in direction 1 (forward, αA + βB → γC + δD) or direction 2 (reverse): the free enthalpy tells which. It depends on two parameters, enthalpy H and entropy S. During a reaction it is defined with respect to the extent of reaction ξ.",
+       "de": "Eine Reaktion kann in Richtung 1 (Hinreaktion, αA + βB → γC + δD) oder Richtung 2 (Rückreaktion) ablaufen: die freie Enthalpie zeigt, welche. Sie hängt von zwei Größen ab, Enthalpie H und Entropie S. Während einer Reaktion wird sie in Bezug auf den Reaktionsfortschritt ξ definiert."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "G = H − T·S        ΔrG = ΔrH − T·ΔrS",
+      "where": [
+       {
+        "sym": "T",
+        "text": {
+         "fr": "température en kelvins (K) ; conversion : T(K) = θ(°C) + 273",
+         "en": "temperature in kelvins (K); conversion: T(K) = θ(°C) + 273",
+         "de": "Temperatur in Kelvin (K); Umrechnung: T(K) = θ(°C) + 273"
+        }
+       },
+       {
+        "sym": "ΔrG",
+        "text": {
+         "fr": "en kJ·mol⁻¹",
+         "en": "in kJ·mol⁻¹",
+         "de": "in kJ·mol⁻¹"
+        }
+       },
+       {
+        "sym": "ΔrS",
+        "text": {
+         "fr": "en J·K⁻¹·mol⁻¹ : convertir en kJ (× 10⁻³) avant de soustraire",
+         "en": "in J·K⁻¹·mol⁻¹: convert to kJ (× 10⁻³) before subtracting",
+         "de": "in J·K⁻¹·mol⁻¹: vor dem Subtrahieren in kJ umrechnen (× 10⁻³)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Signe de ΔrG",
+        "en": "Sign of ΔrG",
+        "de": "Vorzeichen von ΔrG"
+       },
+       {
+        "fr": "Avancement",
+        "en": "Extent",
+        "de": "Fortschritt"
+       },
+       {
+        "fr": "Nom",
+        "en": "Name",
+        "de": "Name"
+       },
+       {
+        "fr": "Sens spontané",
+        "en": "Spontaneous direction",
+        "de": "Spontane Richtung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "ΔrG < 0",
+         "en": "ΔrG < 0",
+         "de": "ΔrG < 0"
+        },
+        {
+         "fr": "ξ < ξéq",
+         "en": "ξ < ξéq",
+         "de": "ξ < ξéq"
+        },
+        {
+         "fr": "exergonique",
+         "en": "exergonic",
+         "de": "exergon"
+        },
+        {
+         "fr": "sens 1 : A → B (direct)",
+         "en": "direction 1: A → B (forward)",
+         "de": "Richtung 1: A → B (hin)"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrG = 0",
+         "en": "ΔrG = 0",
+         "de": "ΔrG = 0"
+        },
+        {
+         "fr": "ξ = ξéq",
+         "en": "ξ = ξéq",
+         "de": "ξ = ξéq"
+        },
+        {
+         "fr": "équilibre atteint",
+         "en": "equilibrium reached",
+         "de": "Gleichgewicht erreicht"
+        },
+        {
+         "fr": "pas d'évolution",
+         "en": "no change",
+         "de": "keine Änderung"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrG > 0",
+         "en": "ΔrG > 0",
+         "de": "ΔrG > 0"
+        },
+        {
+         "fr": "ξ > ξéq",
+         "en": "ξ > ξéq",
+         "de": "ξ > ξéq"
+        },
+        {
+         "fr": "endergonique",
+         "en": "endergonic",
+         "de": "endergon"
+        },
+        {
+         "fr": "sens 2 : B → A (indirect)",
+         "en": "direction 2: B → A (reverse)",
+         "de": "Richtung 2: B → A (rück)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "G en fonction de l'avancement : le minimum est l'équilibre",
+       "en": "G versus extent: the minimum is equilibrium",
+       "de": "G in Abhängigkeit vom Fortschritt: das Minimum ist das Gleichgewicht"
+      },
+      "svg": "<svg viewBox=\"0 0 600 245\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"210\" x2=\"560\" y2=\"210\" stroke-width=\"1.5\" /><line class=\"s\" x1=\"60\" y1=\"210\" x2=\"60\" y2=\"30\" stroke-width=\"1.5\" /><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M70,50 C150,190 250,200 300,200 C360,200 470,150 550,60\"/><line class=\"s\" x1=\"300\" y1=\"200\" x2=\"300\" y2=\"210\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text class=\"t\" x=\"300\" y=\"228\" font-size=\"14\" text-anchor=\"middle\">ξéq</text><text class=\"t\" x=\"40\" y=\"40\" font-size=\"16\" text-anchor=\"middle\">G</text><text class=\"t\" x=\"570\" y=\"228\" font-size=\"16\" text-anchor=\"middle\">ξ</text><text class=\"t\" x=\"160\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" data-k=\"d\"></text><text class=\"t\" x=\"470\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" data-k=\"i\"></text><text class=\"t\" x=\"300\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" data-k=\"eq\"></text></svg>",
+      "labels": {
+       "d": {
+        "fr": "ΔrG < 0 : sens direct",
+        "en": "ΔrG < 0: forward",
+        "de": "ΔrG < 0: Hinrichtung"
+       },
+       "i": {
+        "fr": "ΔrG > 0 : sens indirect",
+        "en": "ΔrG > 0: reverse",
+        "de": "ΔrG > 0: Rückrichtung"
+       },
+       "eq": {
+        "fr": "ΔrG = 0",
+        "en": "ΔrG = 0",
+        "de": "ΔrG = 0"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le « but » d'une réaction est de minimiser G : c'est ce qui rend le système le plus stable. Selon ξ, la réaction avance dans un sens ou dans l'autre jusqu'au point d'équilibre où ΔrG = 0.",
+       "en": "The 'goal' of a reaction is to minimise G: that is what makes the system most stable. Depending on ξ, the reaction proceeds one way or the other until the equilibrium point where ΔrG = 0.",
+       "de": "Das „Ziel“ einer Reaktion ist, G zu minimieren: das macht das System am stabilsten. Je nach ξ läuft die Reaktion in die eine oder andere Richtung bis zum Gleichgewichtspunkt mit ΔrG = 0."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Application : interpréter ΔrH°, ΔrS° et ΔrG°",
+     "en": "Application: interpreting ΔrH°, ΔrS° and ΔrG°",
+     "de": "Anwendung: ΔrH°, ΔrS° und ΔrG° deuten"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Méthode du wooclap Q2 (ΔrH° = 2698 kJ·mol⁻¹, ΔrS° = 590 J·K⁻¹·mol⁻¹, T = 298 K) : on lit chaque signe, puis on calcule ΔrG° en convertissant ΔrS° en kJ.",
+       "en": "Method of wooclap Q2 (ΔrH° = 2698 kJ·mol⁻¹, ΔrS° = 590 J·K⁻¹·mol⁻¹, T = 298 K): read each sign, then compute ΔrG° converting ΔrS° to kJ.",
+       "de": "Methode von Wooclap F2 (ΔrH° = 2698 kJ·mol⁻¹, ΔrS° = 590 J·K⁻¹·mol⁻¹, T = 298 K): jedes Vorzeichen deuten, dann ΔrG° berechnen und ΔrS° in kJ umrechnen."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Raisonnement pas à pas",
+       "en": "Step-by-step reasoning",
+       "de": "Schrittweise Überlegung"
+      },
+      "steps": [
+       {
+        "fr": "ΔrH° > 0 → endothermique",
+        "en": "ΔrH° > 0 → endothermic",
+        "de": "ΔrH° > 0 → endotherm"
+       },
+       {
+        "fr": "ΔrS° > 0 → le désordre augmente",
+        "en": "ΔrS° > 0 → disorder increases",
+        "de": "ΔrS° > 0 → Unordnung nimmt zu"
+       },
+       {
+        "fr": "ΔrG° = 2698 − 298 × 0,590 ≈ 2698 − 0,3 × 590 = 2698 − 177 = 2521 kJ·mol⁻¹",
+        "en": "ΔrG° = 2698 − 298 × 0.590 ≈ 2698 − 0.3 × 590 = 2698 − 177 = 2521 kJ·mol⁻¹",
+        "de": "ΔrG° = 2698 − 298 × 0,590 ≈ 2698 − 0,3 × 590 = 2698 − 177 = 2521 kJ·mol⁻¹"
+       },
+       {
+        "fr": "ΔrG° > 0 → endergonique : pas spontanée dans le sens direct",
+        "en": "ΔrG° > 0 → endergonic: not spontaneous forward",
+        "de": "ΔrG° > 0 → endergon: in Hinrichtung nicht spontan"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le calcul exact donne 2698 − 175,8 = 2522,2 kJ·mol⁻¹. L'énoncé du wooclap indique 2522 et la correction 2521 (aide au calcul 0,3 × 590 = 177, qui arrondit 298 K à 300 K) : les deux valeurs sont acceptables, l'écart vient de l'arrondi.",
+       "en": "The exact calculation gives 2698 − 175.8 = 2522.2 kJ·mol⁻¹. The wooclap statement shows 2522 and the correction 2521 (calculation aid 0.3 × 590 = 177, which rounds 298 K to 300 K): both are acceptable, the gap comes from rounding.",
+       "de": "Die exakte Rechnung ergibt 2698 − 175,8 = 2522,2 kJ·mol⁻¹. Die Wooclap-Frage zeigt 2522, die Korrektur 2521 (Rechenhilfe 0,3 × 590 = 177, die 298 K auf 300 K rundet): beide Werte sind akzeptabel, die Abweichung kommt vom Runden."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Calculer ΔrG : activité, conditions standards et quotient de réaction",
+     "en": "Computing ΔrG: activity, standard conditions and reaction quotient",
+     "de": "ΔrG berechnen: Aktivität, Standardbedingungen und Reaktionsquotient"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dans un QCM, il faut souvent jongler entre les formules. La loi de Hess et la méthode des cycles s'appliquent aussi à ΔrG. On pourrait toujours utiliser ΔrG = ΔrH − TΔrS, mais on n'a pas toujours accès à ΔrH et ΔrS : d'où la formule avec le quotient de réaction.",
+       "en": "In a QCM you often have to juggle formulas. Hess's law and the cycle method also apply to ΔrG. One could always use ΔrG = ΔrH − TΔrS, but ΔrH and ΔrS are not always available: hence the formula with the reaction quotient.",
+       "de": "Im QCM muss man oft zwischen Formeln wechseln. Satz von Hess und Kreisprozessmethode gelten auch für ΔrG. Man könnte immer ΔrG = ΔrH − TΔrS nutzen, aber ΔrH und ΔrS sind nicht immer bekannt: daher die Formel mit dem Reaktionsquotienten."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Constituant i",
+        "en": "Component i",
+        "de": "Bestandteil i"
+       },
+       {
+        "fr": "Activité aᵢ",
+        "en": "Activity aᵢ",
+        "de": "Aktivität aᵢ"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "soluté en solution diluée (le cas le plus utile)",
+         "en": "solute in dilute solution (the most useful case)",
+         "de": "gelöster Stoff in verdünnter Lösung (wichtigster Fall)"
+        },
+        {
+         "fr": "[i] en mol·L⁻¹ (rapportée à 1 mol·L⁻¹)",
+         "en": "[i] in mol·L⁻¹ (relative to 1 mol·L⁻¹)",
+         "de": "[i] in mol·L⁻¹ (bezogen auf 1 mol·L⁻¹)"
+        }
+       ],
+       [
+        {
+         "fr": "gaz",
+         "en": "gas",
+         "de": "Gas"
+        },
+        {
+         "fr": "pᵢ/P° : pression partielle rapportée à la pression standard",
+         "en": "pᵢ/P°: partial pressure relative to standard pressure",
+         "de": "pᵢ/P°: Partialdruck bezogen auf den Standarddruck"
+        }
+       ],
+       [
+        {
+         "fr": "solide, solvant (ex. l'eau solvant ET réactif/produit)",
+         "en": "solid, solvent (e.g. water as solvent AND reactant/product)",
+         "de": "Feststoff, Lösungsmittel (z. B. Wasser als Lösungsmittel UND Edukt/Produkt)"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours écrit « aᵢ = pᵢ (pression partielle) pour un gaz, en Pascal ». L'activité est sans unité : aᵢ = pᵢ/P°, soit la pression partielle exprimée en bar (ou en atm), pas en Pa — sinon les valeurs seraient environ 10⁵ fois trop grandes.",
+       "en": "⚠ The course writes 'aᵢ = pᵢ (partial pressure) for a gas, in pascals'. Activity is dimensionless: aᵢ = pᵢ/P°, i.e. the partial pressure expressed in bar (or atm), not in Pa — otherwise values would be about 10⁵ times too large.",
+       "de": "⚠ Der Kurs schreibt „aᵢ = pᵢ (Partialdruck) für ein Gas, in Pascal“. Die Aktivität ist dimensionslos: aᵢ = pᵢ/P°, also der Partialdruck in bar (oder atm), nicht in Pa — sonst wären die Werte etwa 10⁵-mal zu groß."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrG(T,P) = ΔrG°(T) + R·T·ln Γ    avec Γ = (a_C^γ · a_D^δ) / (a_A^α · a_B^β)",
+      "where": [
+       {
+        "sym": "ΔrG°",
+        "text": {
+         "fr": "variation d'enthalpie libre dans les conditions standards (P = 1 atm, T fixée, [i] = 1 mol·L⁻¹) ; arbitraire, ≠ conditions biologiques ; INDÉPENDANTE de ξ",
+         "en": "free-enthalpy change under standard conditions (P = 1 atm, fixed T, [i] = 1 mol·L⁻¹); arbitrary, ≠ biological conditions; INDEPENDENT of ξ",
+         "de": "Änderung der freien Enthalpie unter Standardbedingungen (P = 1 atm, feste T, [i] = 1 mol·L⁻¹); willkürlich, ≠ biologische Bedingungen; UNABHÄNGIG von ξ"
+        }
+       },
+       {
+        "sym": "ΔrG",
+        "text": {
+         "fr": "valeur réelle, DÉPENDANTE de ξ (via Γ)",
+         "en": "actual value, DEPENDENT on ξ (via Γ)",
+         "de": "tatsächlicher Wert, ABHÄNGIG von ξ (über Γ)"
+        }
+       },
+       {
+        "sym": "R",
+        "text": {
+         "fr": "constante des gaz parfaits = 8,31 J·mol⁻¹·K⁻¹",
+         "en": "ideal gas constant = 8.31 J·mol⁻¹·K⁻¹",
+         "de": "ideale Gaskonstante = 8,31 J·mol⁻¹·K⁻¹"
+        }
+       },
+       {
+        "sym": "T",
+        "text": {
+         "fr": "température (K)",
+         "en": "temperature (K)",
+         "de": "Temperatur (K)"
+        }
+       },
+       {
+        "sym": "Γ",
+        "text": {
+         "fr": "quotient de réaction (en solution diluée : concentrations)",
+         "en": "reaction quotient (in dilute solution: concentrations)",
+         "de": "Reaktionsquotient (in verdünnter Lösung: Konzentrationen)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "L'indice « T,P » signifie que température et pression sont fixées.",
+       "en": "The subscript 'T,P' means temperature and pressure are fixed.",
+       "de": "Der Index „T,P“ bedeutet, dass Temperatur und Druck festgelegt sind."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Unités : R en J, ΔrG° souvent en kJ. Convertir RT ln Γ en kJ (× 10⁻³) avant d'additionner.",
+       "en": "Units: R in J, ΔrG° often in kJ. Convert RT ln Γ to kJ (× 10⁻³) before adding.",
+       "de": "Einheiten: R in J, ΔrG° oft in kJ. RT ln Γ vor dem Addieren in kJ umrechnen (× 10⁻³)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Équilibre chimique et constante K",
+     "en": "Chemical equilibrium and the constant K",
+     "de": "Chemisches Gleichgewicht und Konstante K"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "À l'équilibre, ΔrG = 0 et le quotient de réaction prend une valeur particulière : la constante d'équilibre K_T. En remplaçant dans ΔrG = ΔrG° + RT ln Γ, on obtient ΔrG° = −RT ln K, puis ΔrG = RT ln(Γ/K_T). La comparaison de Γ et K donne donc le sens d'évolution.",
+       "en": "At equilibrium ΔrG = 0 and the reaction quotient takes a particular value: the equilibrium constant K_T. Substituting into ΔrG = ΔrG° + RT ln Γ gives ΔrG° = −RT ln K, then ΔrG = RT ln(Γ/K_T). Comparing Γ with K thus gives the direction of evolution.",
+       "de": "Im Gleichgewicht ist ΔrG = 0 und der Reaktionsquotient nimmt einen besonderen Wert an: die Gleichgewichtskonstante K_T. Eingesetzt in ΔrG = ΔrG° + RT ln Γ ergibt sich ΔrG° = −RT ln K, dann ΔrG = RT ln(Γ/K_T). Der Vergleich von Γ und K liefert also die Entwicklungsrichtung."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrG° = −R·T·ln K        ΔrG = R·T·ln(Γ / K_T)",
+      "where": [
+       {
+        "sym": "K",
+        "text": {
+         "fr": "constante d'équilibre (valeur de Γ à l'équilibre) ; ne dépend QUE de la température",
+         "en": "equilibrium constant (value of Γ at equilibrium); depends ONLY on temperature",
+         "de": "Gleichgewichtskonstante (Wert von Γ im Gleichgewicht); hängt NUR von der Temperatur ab"
+        }
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Comparaison",
+        "en": "Comparison",
+        "de": "Vergleich"
+       },
+       {
+        "fr": "ΔrG",
+        "en": "ΔrG",
+        "de": "ΔrG"
+       },
+       {
+        "fr": "Évolution",
+        "en": "Evolution",
+        "de": "Entwicklung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Γ < K_T",
+         "en": "Γ < K_T",
+         "de": "Γ < K_T"
+        },
+        {
+         "fr": "< 0",
+         "en": "< 0",
+         "de": "< 0"
+        },
+        {
+         "fr": "sens direct (1)",
+         "en": "forward (1)",
+         "de": "Hinrichtung (1)"
+        }
+       ],
+       [
+        {
+         "fr": "Γ = K_T",
+         "en": "Γ = K_T",
+         "de": "Γ = K_T"
+        },
+        {
+         "fr": "= 0",
+         "en": "= 0",
+         "de": "= 0"
+        },
+        {
+         "fr": "équilibre chimique",
+         "en": "chemical equilibrium",
+         "de": "chemisches Gleichgewicht"
+        }
+       ],
+       [
+        {
+         "fr": "Γ > K_T",
+         "en": "Γ > K_T",
+         "de": "Γ > K_T"
+        },
+        {
+         "fr": "> 0",
+         "en": "> 0",
+         "de": "> 0"
+        },
+        {
+         "fr": "sens indirect (2)",
+         "en": "reverse (2)",
+         "de": "Rückrichtung (2)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "K > 1 ⇔ ΔrG° < 0 : réaction exergonique dans les conditions standards ; K < 1 ⇔ endergonique.",
+        "en": "K > 1 ⇔ ΔrG° < 0: exergonic under standard conditions; K < 1 ⇔ endergonic.",
+        "de": "K > 1 ⇔ ΔrG° < 0: exergon unter Standardbedingungen; K < 1 ⇔ endergon."
+       },
+       {
+        "fr": "Réaction considérée comme totale si K > 10² (convention du cours).",
+        "en": "Reaction considered complete if K > 10² (course convention).",
+        "de": "Reaktion gilt als vollständig, wenn K > 10² (Kurskonvention)."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Wooclap Q3 : à l'équilibre c'est ΔrG qui vaut 0, pas K ; Γ > K donne le sens INDIRECT ; K dépend de la température (et seulement d'elle).",
+       "en": "Wooclap Q3: at equilibrium it is ΔrG that equals 0, not K; Γ > K gives the REVERSE direction; K depends on temperature (and only on it).",
+       "de": "Wooclap F3: im Gleichgewicht ist ΔrG gleich 0, nicht K; Γ > K ergibt die RÜCKrichtung; K hängt von der Temperatur ab (und nur davon)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le seuil « réaction totale si K > 10² » est une convention de ce cours ; d'autres cours prennent K > 10³ ou 10⁴ (cela dépend de la stœchiométrie et de la précision voulue). Utilisez la valeur de votre cours à l'examen.",
+       "en": "The threshold 'reaction complete if K > 10²' is this course's convention; other courses use K > 10³ or 10⁴ (it depends on stoichiometry and the precision wanted). Use your course's value in the exam.",
+       "de": "Die Schwelle „vollständige Reaktion bei K > 10²“ ist eine Konvention dieses Kurses; andere Kurse nehmen K > 10³ oder 10⁴ (abhängig von Stöchiometrie und gewünschter Genauigkeit). In der Prüfung den Wert des eigenen Kurses verwenden."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Principe de Le Châtelier",
+     "en": "Le Chatelier's principle",
+     "de": "Prinzip von Le Chatelier"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Tout système à l'équilibre soumis à une perturbation évolue de façon à modérer cette perturbation : il réagit dans le sens qui la réduit, jusqu'à un nouvel état d'équilibre.",
+       "en": "Any system at equilibrium subjected to a disturbance evolves so as to moderate it: it reacts in the direction that reduces it, until a new equilibrium state is reached.",
+       "de": "Jedes gestörte System im Gleichgewicht entwickelt sich so, dass die Störung abgeschwächt wird: es reagiert in die Richtung, die sie verringert, bis ein neues Gleichgewicht erreicht ist."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Perturbation",
+        "en": "Disturbance",
+        "de": "Störung"
+       },
+       {
+        "fr": "Réponse du système",
+        "en": "System's response",
+        "de": "Reaktion des Systems"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "on retire un produit (ou un réactif)",
+         "en": "a product (or reactant) is removed",
+         "de": "ein Produkt (oder Edukt) wird entfernt"
+        },
+        {
+         "fr": "évolution dans le sens qui le reforme",
+         "en": "shift in the direction that re-forms it",
+         "de": "Verschiebung in die Richtung, die es nachbildet"
+        }
+       ],
+       [
+        {
+         "fr": "on ajoute des produits",
+         "en": "products are added",
+         "de": "Produkte werden zugegeben"
+        },
+        {
+         "fr": "↑ Γ → ↑ ΔrG : moins spontanée en sens direct, plus en sens indirect",
+         "en": "↑ Γ → ↑ ΔrG: less spontaneous forward, more in reverse",
+         "de": "↑ Γ → ↑ ΔrG: weniger spontan hin, mehr zurück"
+        }
+       ],
+       [
+        {
+         "fr": "on augmente la température",
+         "en": "temperature is raised",
+         "de": "Temperatur wird erhöht"
+        },
+        {
+         "fr": "sens qui consomme de la chaleur : sens endothermique (cf. Van't Hoff)",
+         "en": "direction that absorbs heat: the endothermic direction (see Van't Hoff)",
+         "de": "Richtung, die Wärme verbraucht: endotherme Richtung (vgl. Van't Hoff)"
+        }
+       ],
+       [
+        {
+         "fr": "on augmente le pH (↓ [H⁺], pH = −log[H⁺])",
+         "en": "pH is raised (↓ [H⁺], pH = −log[H⁺])",
+         "de": "pH wird erhöht (↓ [H⁺], pH = −log[H⁺])"
+        },
+        {
+         "fr": "sens qui produit H⁺ ; aucun effet si H⁺ n'apparaît pas dans l'équation",
+         "en": "direction that produces H⁺; no effect if H⁺ is not in the equation",
+         "de": "Richtung, die H⁺ bildet; kein Effekt, wenn H⁺ nicht in der Gleichung steht"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Boucle de Le Châtelier",
+       "en": "Le Chatelier loop",
+       "de": "Le-Chatelier-Schleife"
+      },
+      "steps": [
+       {
+        "fr": "équilibre (Γ = K)",
+        "en": "equilibrium (Γ = K)",
+        "de": "Gleichgewicht (Γ = K)"
+       },
+       {
+        "fr": "perturbation (Γ ≠ K)",
+        "en": "disturbance (Γ ≠ K)",
+        "de": "Störung (Γ ≠ K)"
+       },
+       {
+        "fr": "ΔrG ≠ 0 : évolution qui modère",
+        "en": "ΔrG ≠ 0: moderating shift",
+        "de": "ΔrG ≠ 0: abschwächende Verschiebung"
+       },
+       {
+        "fr": "nouvel équilibre",
+        "en": "new equilibrium",
+        "de": "neues Gleichgewicht"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Loi de Van't Hoff",
+     "en": "Van't Hoff's law",
+     "de": "Van't-Hoff-Gleichung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En combinant ΔrG° = −RT ln K et ΔrG° = ΔrH° − TΔrS°, on obtient ln K = −ΔrH°/(RT) + ΔrS°/R. Dans les intervalles de température usuels, ΔrH° et ΔrS° peuvent être considérés comme constants. En écrivant cette égalité à deux températures proches T₁ et T₂ et en soustrayant membre à membre, on obtient la loi de Van't Hoff (à savoir retrouver).",
+       "en": "Combining ΔrG° = −RT ln K and ΔrG° = ΔrH° − TΔrS° gives ln K = −ΔrH°/(RT) + ΔrS°/R. Over usual temperature ranges ΔrH° and ΔrS° can be taken as constant. Writing this equality at two nearby temperatures T₁ and T₂ and subtracting gives Van't Hoff's law (you must be able to derive it).",
+       "de": "Aus ΔrG° = −RT ln K und ΔrG° = ΔrH° − TΔrS° folgt ln K = −ΔrH°/(RT) + ΔrS°/R. In üblichen Temperaturbereichen kann man ΔrH° und ΔrS° als konstant ansehen. Schreibt man diese Gleichung für zwei nahe Temperaturen T₁ und T₂ und subtrahiert, erhält man die Van't-Hoff-Gleichung (muss man herleiten können)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ln(K₂/K₁) = −(ΔrH°/R) × (1/T₂ − 1/T₁)",
+      "where": [
+       {
+        "sym": "K₁, K₂",
+        "text": {
+         "fr": "constantes d'équilibre aux températures T₁ et T₂",
+         "en": "equilibrium constants at T₁ and T₂",
+         "de": "Gleichgewichtskonstanten bei T₁ und T₂"
+        }
+       },
+       {
+        "sym": "ΔrH°",
+        "text": {
+         "fr": "supposée constante entre T₁ et T₂",
+         "en": "assumed constant between T₁ and T₂",
+         "de": "zwischen T₁ und T₂ als konstant angenommen"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "ln K en fonction de 1/T",
+       "en": "ln K versus 1/T",
+       "de": "ln K gegen 1/T"
+      },
+      "svg": "<svg viewBox=\"0 0 600 255\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"210\" x2=\"560\" y2=\"210\" stroke-width=\"1.5\" /><line class=\"s\" x1=\"60\" y1=\"210\" x2=\"60\" y2=\"30\" stroke-width=\"1.5\" /><line class=\"s\" x1=\"80\" y1=\"60\" x2=\"540\" y2=\"180\" stroke-width=\"3\" /><line class=\"s\" x1=\"80\" y1=\"180\" x2=\"540\" y2=\"60\" stroke-width=\"3\" stroke-dasharray=\"7 4\"/><text class=\"t\" x=\"40\" y=\"40\" font-size=\"14\" text-anchor=\"middle\">ln K</text><text class=\"t\" x=\"560\" y=\"230\" font-size=\"14\" text-anchor=\"middle\">1/T</text><text class=\"t\" x=\"420\" y=\"150\" font-size=\"12\" text-anchor=\"start\" data-k=\"exo\"></text><text class=\"t\" x=\"420\" y=\"90\" font-size=\"12\" text-anchor=\"start\" data-k=\"endo\"></text><text class=\"tm\" x=\"300\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cap\"></text></svg>",
+      "labels": {
+       "exo": {
+        "fr": "ΔrH° < 0 : pente positive, K diminue quand T augmente",
+        "en": "ΔrH° < 0: positive slope, K falls as T rises",
+        "de": "ΔrH° < 0: positive Steigung, K sinkt mit steigender T"
+       },
+       "endo": {
+        "fr": "ΔrH° > 0 : K augmente avec T",
+        "en": "ΔrH° > 0: K rises with T",
+        "de": "ΔrH° > 0: K steigt mit T"
+       },
+       "cap": {
+        "fr": "pente = −ΔrH°/R",
+        "en": "slope = −ΔrH°/R",
+        "de": "Steigung = −ΔrH°/R"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "K ne dépend QUE de la température. Van't Hoff sert à calculer K à T₂ à partir de K à T₁, et donc ΔrG°(T₂) à partir de ΔrG°(T₁). C'est la version quantitative de Le Châtelier pour la température.",
+       "en": "K depends ONLY on temperature. Van't Hoff is used to compute K at T₂ from K at T₁, and hence ΔrG°(T₂) from ΔrG°(T₁). It is the quantitative version of Le Chatelier for temperature.",
+       "de": "K hängt NUR von der Temperatur ab. Van't Hoff dient dazu, K bei T₂ aus K bei T₁ zu berechnen, und damit ΔrG°(T₂) aus ΔrG°(T₁). Es ist die quantitative Form von Le Chatelier für die Temperatur."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercice corrigé : combustion de l'éthanol",
+     "en": "Worked exercise: combustion of ethanol",
+     "de": "Gelöste Übung: Verbrennung von Ethanol"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Réaction : C₂H₅OH(l) + 3 O₂(g) → 2 CO₂(g) + 3 H₂O(l). Données : ΔfH°(CO₂(g)) = −393,5 kJ/mol ; ΔfH°(H₂O(l)) = −286 kJ/mol ; ΔfH°(C₂H₅OH(l)) = −277 kJ/mol ; K = e^558,6 ; R ≈ 8,3 J/mol/K ; T ≈ 300 K.",
+       "en": "Reaction: C₂H₅OH(l) + 3 O₂(g) → 2 CO₂(g) + 3 H₂O(l). Data: ΔfH°(CO₂(g)) = −393.5 kJ/mol; ΔfH°(H₂O(l)) = −286 kJ/mol; ΔfH°(C₂H₅OH(l)) = −277 kJ/mol; K = e^558.6; R ≈ 8.3 J/mol/K; T ≈ 300 K.",
+       "de": "Reaktion: C₂H₅OH(l) + 3 O₂(g) → 2 CO₂(g) + 3 H₂O(l). Daten: ΔfH°(CO₂(g)) = −393,5 kJ/mol; ΔfH°(H₂O(l)) = −286 kJ/mol; ΔfH°(C₂H₅OH(l)) = −277 kJ/mol; K = e^558,6; R ≈ 8,3 J/mol/K; T ≈ 300 K."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les 3 questions enchaînées",
+       "en": "The 3 chained questions",
+       "de": "Die 3 verketteten Fragen"
+      },
+      "steps": [
+       {
+        "fr": "1) Hess : ΔrH° = [2(−393,5) + 3(−286)] − [(−277) + 3 × 0] = −787 − 858 + 277 = −1368 kJ/mol → fortement exothermique",
+        "en": "1) Hess: ΔrH° = [2(−393.5) + 3(−286)] − [(−277) + 3 × 0] = −787 − 858 + 277 = −1368 kJ/mol → strongly exothermic",
+        "de": "1) Hess: ΔrH° = [2(−393,5) + 3(−286)] − [(−277) + 3 × 0] = −787 − 858 + 277 = −1368 kJ/mol → stark exotherm"
+       },
+       {
+        "fr": "2) ΔrG° = −RT ln K = −8,3 × 300 × 558,6 J/mol = −4636 × 0,3 kJ/mol = −1391 kJ/mol → exergonique, sens direct (K énorme : réaction totale)",
+        "en": "2) ΔrG° = −RT ln K = −8.3 × 300 × 558.6 J/mol = −4636 × 0.3 kJ/mol = −1391 kJ/mol → exergonic, forward (huge K: complete reaction)",
+        "de": "2) ΔrG° = −RT ln K = −8,3 × 300 × 558,6 J/mol = −4636 × 0,3 kJ/mol = −1391 kJ/mol → exergon, Hinrichtung (riesiges K: vollständige Reaktion)"
+       },
+       {
+        "fr": "3) ΔrS° = (ΔrH° − ΔrG°)/T = (−1368 + 1391)/300 = 23/300 kJ·mol⁻¹·K⁻¹ ≈ 77 J·mol⁻¹·K⁻¹",
+        "en": "3) ΔrS° = (ΔrH° − ΔrG°)/T = (−1368 + 1391)/300 = 23/300 kJ·mol⁻¹·K⁻¹ ≈ 77 J·mol⁻¹·K⁻¹",
+        "de": "3) ΔrS° = (ΔrH° − ΔrG°)/T = (−1368 + 1391)/300 = 23/300 kJ·mol⁻¹·K⁻¹ ≈ 77 J·mol⁻¹·K⁻¹"
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrS° = (ΔrH° − ΔrG°) / T",
+      "where": [
+       {
+        "sym": "T",
+        "text": {
+         "fr": "en K ; résultat en kJ·mol⁻¹·K⁻¹ à multiplier par 10³ pour avoir des J",
+         "en": "in K; result in kJ·mol⁻¹·K⁻¹ to multiply by 10³ to get J",
+         "de": "in K; Ergebnis in kJ·mol⁻¹·K⁻¹, mit 10³ multiplizieren für J"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Relation « ultra importante » réarrangée depuis ΔrG° = ΔrH° − TΔrS°.",
+       "en": "'Ultra-important' relation rearranged from ΔrG° = ΔrH° − TΔrS°.",
+       "de": "„Ultrawichtige“ Beziehung, umgestellt aus ΔrG° = ΔrH° − TΔrS°."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction conclut que « le désordre augmente pendant la réaction » (ΔrS° = +77 J·mol⁻¹·K⁻¹). C'est cohérent avec les données de l'exercice, mais celles-ci sont fictives : en réalité ΔrS° de cette combustion est négatif (≈ −139 J·mol⁻¹·K⁻¹), car on passe de 3 mol de gaz à 2 mol de gaz et l'eau formée est liquide ; le ΔrG° réel est ≈ −1325 kJ/mol, pas −1391. La règle « plus de gaz = plus de désordre » permet de le vérifier.",
+       "en": "⚠ The correction concludes that 'disorder increases during the reaction' (ΔrS° = +77 J·mol⁻¹·K⁻¹). This is consistent with the exercise data, but they are fictitious: in reality the ΔrS° of this combustion is negative (≈ −139 J·mol⁻¹·K⁻¹), since 3 mol of gas become 2 mol of gas and the water formed is liquid; the real ΔrG° is ≈ −1325 kJ/mol, not −1391. The rule 'more gas = more disorder' lets you check it.",
+       "de": "⚠ Die Korrektur folgert, dass „die Unordnung während der Reaktion zunimmt“ (ΔrS° = +77 J·mol⁻¹·K⁻¹). Das passt zu den Übungsdaten, die aber fiktiv sind: tatsächlich ist ΔrS° dieser Verbrennung negativ (≈ −139 J·mol⁻¹·K⁻¹), da aus 3 mol Gas 2 mol Gas werden und das gebildete Wasser flüssig ist; das reale ΔrG° beträgt ≈ −1325 kJ/mol, nicht −1391. Die Regel „mehr Gas = mehr Unordnung“ erlaubt die Kontrolle."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Take home message",
+     "en": "Take-home message",
+     "de": "Kernaussagen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Grandeur",
+        "en": "Quantity",
+        "de": "Größe"
+       },
+       {
+        "fr": "Unité",
+        "en": "Unit",
+        "de": "Einheit"
+       },
+       {
+        "fr": "Signe → vocabulaire",
+        "en": "Sign → vocabulary",
+        "de": "Vorzeichen → Begriff"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "ΔrH",
+         "en": "ΔrH",
+         "de": "ΔrH"
+        },
+        {
+         "fr": "J·mol⁻¹",
+         "en": "J·mol⁻¹",
+         "de": "J·mol⁻¹"
+        },
+        {
+         "fr": "< 0 exothermique ; > 0 endothermique",
+         "en": "< 0 exothermic; > 0 endothermic",
+         "de": "< 0 exotherm; > 0 endotherm"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrS",
+         "en": "ΔrS",
+         "de": "ΔrS"
+        },
+        {
+         "fr": "J·K⁻¹·mol⁻¹",
+         "en": "J·K⁻¹·mol⁻¹",
+         "de": "J·K⁻¹·mol⁻¹"
+        },
+        {
+         "fr": "> 0 création de désordre ; < 0 création d'ordre",
+         "en": "> 0 disorder created; < 0 order created",
+         "de": "> 0 Unordnung entsteht; < 0 Ordnung entsteht"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrG = ΔrH − TΔrS",
+         "en": "ΔrG = ΔrH − TΔrS",
+         "de": "ΔrG = ΔrH − TΔrS"
+        },
+        {
+         "fr": "J·mol⁻¹",
+         "en": "J·mol⁻¹",
+         "de": "J·mol⁻¹"
+        },
+        {
+         "fr": "< 0 exergonique (sens direct) ; > 0 endergonique ; = 0 équilibre",
+         "en": "< 0 exergonic (forward); > 0 endergonic; = 0 equilibrium",
+         "de": "< 0 exergon (hin); > 0 endergon; = 0 Gleichgewicht"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "L'équilibre d'une réaction tend à se déplacer dans le sens direct si elle libère de l'énergie (ΔrH < 0) et/ou si elle crée du désordre (ΔrS > 0) : les deux rendent ΔrG plus négatif. Concentrez-vous sur ΔrG, ΔrG° et K : les exercices reposent toujours sur le même mécanisme.",
+       "en": "A reaction's equilibrium tends to shift forward if it releases energy (ΔrH < 0) and/or creates disorder (ΔrS > 0): both make ΔrG more negative. Focus on ΔrG, ΔrG° and K: exercises always rely on the same mechanism.",
+       "de": "Das Gleichgewicht einer Reaktion verschiebt sich eher in Hinrichtung, wenn sie Energie freisetzt (ΔrH < 0) und/oder Unordnung schafft (ΔrS > 0): beides macht ΔrG negativer. Konzentrieren Sie sich auf ΔrG, ΔrG° und K: die Aufgaben beruhen immer auf demselben Mechanismus."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Système ouvert (énergie + matière), fermé (énergie), isolé (rien).",
+    "en": "Open system (energy + matter), closed (energy), isolated (nothing).",
+    "de": "Offenes System (Energie + Materie), geschlossenes (Energie), isoliertes (nichts)."
+   },
+   {
+    "fr": "Variables extensives additives (masse, volume, composition, énergie) ; intensives non additives (P, T).",
+    "en": "Extensive variables are additive (mass, volume, composition, energy); intensive are not (P, T).",
+    "de": "Extensive Größen sind additiv (Masse, Volumen, Zusammensetzung, Energie); intensive nicht (P, T)."
+   },
+   {
+    "fr": "Fonction d'état : ne dépend que de l'état, pas du chemin (U, H, S, G).",
+    "en": "State function: depends only on the state, not the path (U, H, S, G).",
+    "de": "Zustandsfunktion: hängt nur vom Zustand ab, nicht vom Weg (U, H, S, G)."
+   },
+   {
+    "fr": "1er principe : l'énergie se conserve ; énergie reçue +, cédée − ; seule ΔU est mesurable.",
+    "en": "1st law: energy is conserved; received +, given −; only ΔU is measurable.",
+    "de": "1. Hauptsatz: Energie bleibt erhalten; aufgenommen +, abgegeben −; nur ΔU ist messbar."
+   },
+   {
+    "fr": "ΔrH > 0 endothermique, < 0 exothermique ; ΔfH°(corps simple de référence) = 0.",
+    "en": "ΔrH > 0 endothermic, < 0 exothermic; ΔfH°(reference element) = 0.",
+    "de": "ΔrH > 0 endotherm, < 0 exotherm; ΔfH°(Referenzelement) = 0."
+   },
+   {
+    "fr": "Hess : ΔrH° = ΣνΔfH°(produits) − ΣνΔfH°(réactifs) ; aussi par enthalpies de liaison ou cycles.",
+    "en": "Hess: ΔrH° = ΣνΔfH°(products) − ΣνΔfH°(reactants); also via bond enthalpies or cycles.",
+    "de": "Hess: ΔrH° = ΣνΔfH°(Produkte) − ΣνΔfH°(Edukte); auch über Bindungsenthalpien oder Kreisprozesse."
+   },
+   {
+    "fr": "2e principe : système isolé → ΔS > 0 (≥ 0) ; 3e principe : S(corps pur, 0 K) = 0, d'où des entropies absolues S°.",
+    "en": "2nd law: isolated system → ΔS > 0 (≥ 0); 3rd law: S(pure substance, 0 K) = 0, hence absolute entropies S°.",
+    "de": "2. Hauptsatz: isoliertes System → ΔS > 0 (≥ 0); 3. Hauptsatz: S(Reinstoff, 0 K) = 0, daher absolute Entropien S°."
+   },
+   {
+    "fr": "ΔrG = ΔrH − TΔrS (T en K, ΔrS en kJ) ; ΔrG < 0 exergonique, > 0 endergonique, = 0 équilibre.",
+    "en": "ΔrG = ΔrH − TΔrS (T in K, ΔrS in kJ); ΔrG < 0 exergonic, > 0 endergonic, = 0 equilibrium.",
+    "de": "ΔrG = ΔrH − TΔrS (T in K, ΔrS in kJ); ΔrG < 0 exergon, > 0 endergon, = 0 Gleichgewicht."
+   },
+   {
+    "fr": "ΔrG = ΔrG° + RT ln Γ ; activités : [i] soluté, pᵢ/P° gaz, 1 solide/solvant.",
+    "en": "ΔrG = ΔrG° + RT ln Γ; activities: [i] solute, pᵢ/P° gas, 1 solid/solvent.",
+    "de": "ΔrG = ΔrG° + RT ln Γ; Aktivitäten: [i] gelöst, pᵢ/P° Gas, 1 Feststoff/Lösungsmittel."
+   },
+   {
+    "fr": "ΔrG° = −RT ln K ; Γ < K sens direct, Γ > K sens indirect ; K > 1 ⇔ ΔrG° < 0 ; totale si K > 10² (cours).",
+    "en": "ΔrG° = −RT ln K; Γ < K forward, Γ > K reverse; K > 1 ⇔ ΔrG° < 0; complete if K > 10² (course).",
+    "de": "ΔrG° = −RT ln K; Γ < K hin, Γ > K rück; K > 1 ⇔ ΔrG° < 0; vollständig bei K > 10² (Kurs)."
+   },
+   {
+    "fr": "K ne dépend que de T ; Van't Hoff : ln(K₂/K₁) = −(ΔrH°/R)(1/T₂ − 1/T₁).",
+    "en": "K depends only on T; Van't Hoff: ln(K₂/K₁) = −(ΔrH°/R)(1/T₂ − 1/T₁).",
+    "de": "K hängt nur von T ab; Van't Hoff: ln(K₂/K₁) = −(ΔrH°/R)(1/T₂ − 1/T₁)."
+   },
+   {
+    "fr": "Le Châtelier : le système modère toute perturbation (↑T → sens endothermique ; ajout de produit → sens indirect).",
+    "en": "Le Chatelier: the system moderates any disturbance (↑T → endothermic direction; added product → reverse).",
+    "de": "Le Chatelier: das System schwächt jede Störung ab (↑T → endotherme Richtung; Produktzugabe → Rückrichtung)."
+   }
+  ],
+  "errata": [
+   {
+    "where": "III.B Principe de Nernst",
+    "claim": {
+     "fr": "Zéro absolu : T = 0 K ou −273,25 °C.",
+     "en": "Absolute zero: T = 0 K or −273.25 °C.",
+     "de": "Absoluter Nullpunkt: T = 0 K oder −273,25 °C."
+    },
+    "fix": {
+     "fr": "Le zéro absolu vaut −273,15 °C.",
+     "en": "Absolute zero is −273.15 °C.",
+     "de": "Der absolute Nullpunkt liegt bei −273,15 °C."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "IV.C Activité",
+    "claim": {
+     "fr": "Pour un gaz, aᵢ = pᵢ (pression partielle) en Pascal.",
+     "en": "For a gas, aᵢ = pᵢ (partial pressure) in pascals.",
+     "de": "Für ein Gas aᵢ = pᵢ (Partialdruck) in Pascal."
+    },
+    "fix": {
+     "fr": "L'activité est sans dimension : aᵢ = pᵢ/P° (pression en bar ou atm), pas en Pa.",
+     "en": "Activity is dimensionless: aᵢ = pᵢ/P° (pressure in bar or atm), not in Pa.",
+     "de": "Die Aktivität ist dimensionslos: aᵢ = pᵢ/P° (Druck in bar oder atm), nicht in Pa."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Correction exercice, Q3",
+    "claim": {
+     "fr": "ΔrS° = +77 J·mol⁻¹·K⁻¹ : le désordre augmente lors de la combustion de l'éthanol.",
+     "en": "ΔrS° = +77 J·mol⁻¹·K⁻¹: disorder increases in ethanol combustion.",
+     "de": "ΔrS° = +77 J·mol⁻¹·K⁻¹: die Unordnung nimmt bei der Ethanolverbrennung zu."
+    },
+    "fix": {
+     "fr": "Résultat cohérent avec les données (fictives) de l'exercice, mais physiquement faux : 3 mol de gaz → 2 mol de gaz, eau liquide ; ΔrS° réel ≈ −139 J·mol⁻¹·K⁻¹ (et ΔrG° réel ≈ −1325 kJ/mol, K = e^558,6 est inventé).",
+     "en": "Consistent with the exercise's (fictitious) data but physically wrong: 3 mol gas → 2 mol gas, liquid water; real ΔrS° ≈ −139 J·mol⁻¹·K⁻¹ (and real ΔrG° ≈ −1325 kJ/mol; K = e^558.6 is made up).",
+     "de": "Mit den (fiktiven) Übungsdaten stimmig, physikalisch aber falsch: 3 mol Gas → 2 mol Gas, flüssiges Wasser; reales ΔrS° ≈ −139 J·mol⁻¹·K⁻¹ (und reales ΔrG° ≈ −1325 kJ/mol; K = e^558,6 ist erfunden)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Wooclap Q2 D",
+    "claim": {
+     "fr": "ΔrG° = 2522 kJ·mol⁻¹ dans l'énoncé, 2521 kJ·mol⁻¹ dans la correction.",
+     "en": "ΔrG° = 2522 kJ·mol⁻¹ in the question, 2521 kJ·mol⁻¹ in the correction.",
+     "de": "ΔrG° = 2522 kJ·mol⁻¹ in der Frage, 2521 kJ·mol⁻¹ in der Korrektur."
+    },
+    "fix": {
+     "fr": "Valeur exacte 2522,2 ; 2521 vient de l'arrondi 298 K ≈ 300 K. Les deux sont acceptables, mais l'énoncé et la correction devraient concorder.",
+     "en": "Exact value 2522.2; 2521 comes from rounding 298 K ≈ 300 K. Both are acceptable, but question and correction should agree.",
+     "de": "Exakter Wert 2522,2; 2521 entsteht durch Rundung 298 K ≈ 300 K. Beide sind akzeptabel, Frage und Korrektur sollten aber übereinstimmen."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Wooclap Q2 D (énoncé)",
+    "claim": {
+     "fr": "« L'enthalpie a pour enthalpie libre standard ΔrG° = … »",
+     "en": "'The enthalpy has a standard free enthalpy ΔrG° = …'",
+     "de": "„Die Enthalpie hat eine freie Standardenthalpie ΔrG° = …“"
+    },
+    "fix": {
+     "fr": "Formulation incorrecte : c'est la RÉACTION qui a pour enthalpie libre standard ΔrG°.",
+     "en": "Wrong wording: it is the REACTION that has the standard free enthalpy ΔrG°.",
+     "de": "Falsche Formulierung: die REAKTION hat die freie Standardenthalpie ΔrG°."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "III.A Second principe",
+    "claim": {
+     "fr": "Dans un système isolé, toute transformation s'accompagne d'une variation d'entropie positive ΔrS > 0.",
+     "en": "In an isolated system every transformation has a positive entropy change ΔrS > 0.",
+     "de": "In einem isolierten System geht jede Umwandlung mit einer positiven Entropieänderung ΔrS > 0 einher."
+    },
+    "fix": {
+     "fr": "Rigoureusement ΔS ≥ 0 pour le système isolé (= 0 si réversible) ; ce n'est pas le ΔrS d'une réaction, qui peut être négatif.",
+     "en": "Strictly ΔS ≥ 0 for the isolated system (= 0 if reversible); it is not the ΔrS of a reaction, which can be negative.",
+     "de": "Streng ΔS ≥ 0 für das isolierte System (= 0 bei Reversibilität); es ist nicht das ΔrS einer Reaktion, das negativ sein kann."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "II.A / IV.C État standard",
+    "claim": {
+     "fr": "État standard à P = 1 atm.",
+     "en": "Standard state at P = 1 atm.",
+     "de": "Standardzustand bei P = 1 atm."
+    },
+    "fix": {
+     "fr": "La référence IUPAC actuelle est P° = 1 bar (≈ 0,987 atm) ; différence négligeable en pratique.",
+     "en": "The current IUPAC reference is P° = 1 bar (≈ 0.987 atm); negligible difference in practice.",
+     "de": "Die aktuelle IUPAC-Referenz ist P° = 1 bar (≈ 0,987 atm); in der Praxis vernachlässigbarer Unterschied."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "IV.D Équilibre",
+    "claim": {
+     "fr": "Réaction totale si K > 10².",
+     "en": "Reaction complete if K > 10².",
+     "de": "Reaktion vollständig bei K > 10²."
+    },
+    "fix": {
+     "fr": "Seuil conventionnel variable selon les cours (souvent 10³ ou 10⁴) ; il dépend de la stœchiométrie et de la précision voulue.",
+     "en": "Conventional threshold that varies between courses (often 10³ or 10⁴); it depends on stoichiometry and the precision required.",
+     "de": "Konventionelle Schwelle, je nach Kurs verschieden (oft 10³ oder 10⁴); abhängig von Stöchiometrie und gewünschter Genauigkeit."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
  "items": [
   {
    "id": "b02-0071",

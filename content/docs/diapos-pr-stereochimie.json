@@ -81,7 +81,2203 @@
    "de": "(+)/(−) = Drehwert; R/S = Konfiguration eines C*; D/L = Reihe (Zucker, AS). Aus dem Drehwert lässt sich R/S nicht ableiten."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Stéréochimie",
+   "en": "Stereochemistry",
+   "de": "Stereochemie"
+  },
+  "intro": {
+   "fr": "Ce chapitre classe les isomères (constitution, tautomérie, stéréoisomérie) et apprend à lire et convertir les représentations de Cram, Newman et Fischer. Il donne les outils d'examen : repérer les C*, juger la chiralité, déterminer R/S, Z/E et D/L, et dénombrer énantiomères et diastéréoisomères, indispensables pour les sucres et les acides aminés.",
+   "en": "This chapter classifies isomers (constitution, tautomerism, stereoisomerism) and teaches reading and converting Cram, Newman and Fischer representations. It gives the exam tools: spotting C*, judging chirality, assigning R/S, Z/E and D/L, and counting enantiomers and diastereomers, essential for sugars and amino acids.",
+   "de": "Dieses Kapitel ordnet die Isomere (Konstitution, Tautomerie, Stereoisomerie) und lehrt, Cram-, Newman- und Fischer-Darstellungen zu lesen und umzuwandeln. Es liefert die Prüfungswerkzeuge: C* erkennen, Chiralität beurteilen, R/S, Z/E und D/L bestimmen sowie Enantiomere und Diastereomere zählen, unverzichtbar für Zucker und Aminosäuren."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Introduction : définition et représentations",
+     "en": "Introduction: definition and representations",
+     "de": "Einführung: Definition und Darstellungen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La stéréochimie étudie l'enchaînement des atomes et leur arrangement spatial relatif au sein d'une molécule. Pour représenter la 3D sur une feuille, on utilise trois représentations majeures : Cram, Newman et Fischer.",
+       "en": "Stereochemistry studies how atoms are connected and how they are arranged relative to each other in space within a molecule. To draw 3D on paper, three main representations are used: Cram, Newman and Fischer.",
+       "de": "Die Stereochemie untersucht die Verknüpfung der Atome und ihre relative räumliche Anordnung im Molekül. Um 3D auf Papier darzustellen, nutzt man drei Hauptdarstellungen: Cram, Newman und Fischer."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Représentation",
+        "en": "Representation",
+        "de": "Darstellung"
+       },
+       {
+        "fr": "Ce qu'elle montre",
+        "en": "What it shows",
+        "de": "Was sie zeigt"
+       },
+       {
+        "fr": "Usage typique",
+        "en": "Typical use",
+        "de": "Typische Verwendung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Cram",
+         "en": "Cram",
+         "de": "Cram"
+        },
+        {
+         "fr": "la position spatiale des substituants d'un carbone (plein, pointillé, gras)",
+         "en": "spatial position of a carbon's substituents (plain, dashed, bold)",
+         "de": "räumliche Lage der Substituenten eines C (normal, gestrichelt, fett)"
+        },
+        {
+         "fr": "configuration absolue d'un C*",
+         "en": "absolute configuration of a C*",
+         "de": "absolute Konfiguration eines C*"
+        }
+       ],
+       [
+        {
+         "fr": "Newman",
+         "en": "Newman",
+         "de": "Newman"
+        },
+        {
+         "fr": "les substituants de 2 carbones liés, vus dans l'axe de leur liaison simple",
+         "en": "substituents of 2 bonded carbons, viewed along their single bond",
+         "de": "Substituenten zweier gebundener C, entlang ihrer Einfachbindung gesehen"
+        },
+        {
+         "fr": "conformations et stabilité",
+         "en": "conformations and stability",
+         "de": "Konformationen und Stabilität"
+        }
+       ],
+       [
+        {
+         "fr": "Fischer",
+         "en": "Fischer",
+         "de": "Fischer"
+        },
+        {
+         "fr": "une projection plane de Cram (croix)",
+         "en": "a flat projection of Cram (cross)",
+         "de": "eine ebene Projektion von Cram (Kreuz)"
+        },
+        {
+         "fr": "sucres et acides aminés, séries D/L",
+         "en": "sugars and amino acids, D/L series",
+         "de": "Zucker und Aminosäuren, D/L-Reihen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Schéma introductif : les familles d'isomères",
+       "en": "Overview: families of isomers",
+       "de": "Überblick: Familien von Isomeren"
+      },
+      "root": {
+       "fr": "Isomères (même formule brute)",
+       "en": "Isomers (same molecular formula)",
+       "de": "Isomere (gleiche Summenformel)"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Isomères de constitution (enchaînement différent)",
+         "en": "Constitutional isomers (different connectivity)",
+         "de": "Konstitutionsisomere (andere Verknüpfung)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "de fonction",
+           "en": "functional",
+           "de": "Funktions-"
+          }
+         },
+         {
+          "label": {
+           "fr": "de squelette",
+           "en": "skeletal",
+           "de": "Gerüst-"
+          }
+         },
+         {
+          "label": {
+           "fr": "de position",
+           "en": "positional",
+           "de": "Stellungs-"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Stéréoisomères (même enchaînement)",
+         "en": "Stereoisomers (same connectivity)",
+         "de": "Stereoisomere (gleiche Verknüpfung)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "de conformation (rotation)",
+           "en": "conformational (rotation)",
+           "de": "Konformations- (Rotation)"
+          }
+         },
+         {
+          "label": {
+           "fr": "de configuration (rupture) : énantiomères",
+           "en": "configurational (breaking): enantiomers",
+           "de": "Konfigurations- (Bruch): Enantiomere"
+          }
+         },
+         {
+          "label": {
+           "fr": "de configuration (rupture) : diastéréoisomères (dont Z/E)",
+           "en": "configurational (breaking): diastereomers (incl. Z/E)",
+           "de": "Konfigurations- (Bruch): Diastereomere (inkl. Z/E)"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Isomérie de constitution",
+     "en": "Constitutional isomerism",
+     "de": "Konstitutionsisomerie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Des isomères de constitution ont la même formule brute mais un enchaînement d'atomes différent. Ce sont des composés différents, aux propriétés physiques et chimiques différentes. On en distingue trois types.",
+       "en": "Constitutional isomers have the same molecular formula but a different connectivity of atoms. They are different compounds with different physical and chemical properties. Three types are distinguished.",
+       "de": "Konstitutionsisomere haben dieselbe Summenformel, aber eine andere Verknüpfung der Atome. Es sind verschiedene Verbindungen mit unterschiedlichen physikalischen und chemischen Eigenschaften. Man unterscheidet drei Typen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Typ"
+       },
+       {
+        "fr": "Ce qui change",
+        "en": "What changes",
+        "de": "Was sich ändert"
+       },
+       {
+        "fr": "Exemple (C₂H₆O, C₄H₁₀, C₃H₈O)",
+        "en": "Example (C₂H₆O, C₄H₁₀, C₃H₈O)",
+        "de": "Beispiel (C₂H₆O, C₄H₁₀, C₃H₈O)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "isomères de fonction",
+         "en": "functional isomers",
+         "de": "Funktionsisomere"
+        },
+        {
+         "fr": "la fonction chimique",
+         "en": "the chemical function",
+         "de": "die funktionelle Gruppe"
+        },
+        {
+         "fr": "éthanol CH₃CH₂OH / méthoxyméthane CH₃OCH₃",
+         "en": "ethanol CH₃CH₂OH / methoxymethane CH₃OCH₃",
+         "de": "Ethanol CH₃CH₂OH / Methoxymethan CH₃OCH₃"
+        }
+       ],
+       [
+        {
+         "fr": "isomères de squelette",
+         "en": "skeletal isomers",
+         "de": "Gerüstisomere"
+        },
+        {
+         "fr": "la chaîne carbonée",
+         "en": "the carbon chain",
+         "de": "die Kohlenstoffkette"
+        },
+        {
+         "fr": "butane / méthylpropane",
+         "en": "butane / methylpropane",
+         "de": "Butan / Methylpropan"
+        }
+       ],
+       [
+        {
+         "fr": "isomères de position (régioisomères)",
+         "en": "positional isomers (regioisomers)",
+         "de": "Stellungsisomere (Regioisomere)"
+        },
+        {
+         "fr": "la position de la fonction sur la même chaîne",
+         "en": "the position of the function on the same chain",
+         "de": "die Stellung der Gruppe an derselben Kette"
+        },
+        {
+         "fr": "propan-1-ol / propan-2-ol",
+         "en": "propan-1-ol / propan-2-ol",
+         "de": "Propan-1-ol / Propan-2-ol"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Tautomérie",
+     "en": "Tautomerism",
+     "de": "Tautomerie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La tautomérie est la transformation d'un groupement fonctionnel en un autre par déplacement d'un atome d'hydrogène labile, concerté avec un réarrangement du système π. Les deux formes (tautomères) sont en équilibre ; généralement l'une est prépondérante parce que plus stable.",
+       "en": "Tautomerism is the conversion of one functional group into another by moving a labile hydrogen atom, together with a rearrangement of the π system. The two forms (tautomers) are in equilibrium; usually one predominates because it is more stable.",
+       "de": "Tautomerie ist die Umwandlung einer funktionellen Gruppe in eine andere durch Wanderung eines labilen Wasserstoffatoms, gekoppelt mit einer Umordnung des π-Systems. Die beiden Formen (Tautomere) stehen im Gleichgewicht; meist überwiegt eine, weil sie stabiler ist."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Tautomérie céto-énolique (acétone)",
+       "en": "Keto–enol tautomerism (acetone)",
+       "de": "Keto-Enol-Tautomerie (Aceton)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"110\" y=\"70\" font-size=\"18\" text-anchor=\"middle\">O</text><line class=\"s\" x1=\"110\" y1=\"78\" x2=\"110\" y2=\"105\" stroke-width=\"2\" /><line class=\"s\" x1=\"116\" y1=\"78\" x2=\"116\" y2=\"105\" stroke-width=\"2\" /><text class=\"t\" x=\"110\" y=\"125\" font-size=\"18\" text-anchor=\"middle\">C</text><text class=\"t\" x=\"60\" y=\"128\" font-size=\"16\" text-anchor=\"middle\">H₃C</text><text class=\"t\" x=\"170\" y=\"128\" font-size=\"16\" text-anchor=\"middle\">CH₂</text><text class=\"t\" x=\"198\" y=\"110\" font-size=\"14\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"300\" y=\"125\" font-size=\"28\" text-anchor=\"middle\">⇌</text><text class=\"t\" x=\"410\" y=\"70\" font-size=\"18\" text-anchor=\"middle\">OH</text><line class=\"s\" x1=\"410\" y1=\"80\" x2=\"410\" y2=\"105\" stroke-width=\"2\" /><text class=\"t\" x=\"410\" y=\"125\" font-size=\"18\" text-anchor=\"middle\">C</text><text class=\"t\" x=\"360\" y=\"128\" font-size=\"16\" text-anchor=\"middle\">H₃C</text><text class=\"t\" x=\"470\" y=\"128\" font-size=\"16\" text-anchor=\"middle\">CH₂</text><line class=\"s\" x1=\"425\" y1=\"118\" x2=\"452\" y2=\"118\" stroke-width=\"2\" /><line class=\"s\" x1=\"425\" y1=\"124\" x2=\"452\" y2=\"124\" stroke-width=\"2\" /><text class=\"t\" x=\"110\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" data-k=\"k\"></text><text class=\"t\" x=\"410\" y=\"175\" font-size=\"13\" text-anchor=\"middle\" data-k=\"e\"></text><text class=\"tm\" x=\"300\" y=\"210\" font-size=\"12\" text-anchor=\"middle\" data-k=\"d\"></text></svg>",
+      "labels": {
+       "k": {
+        "fr": "forme cétone (prépondérante)",
+        "en": "keto form (predominant)",
+        "de": "Ketoform (überwiegend)"
+       },
+       "e": {
+        "fr": "forme énol",
+        "en": "enol form",
+        "de": "Enolform"
+       },
+       "d": {
+        "fr": "un H passe du carbone à l'oxygène et la double liaison se déplace",
+        "en": "an H moves from carbon to oxygen and the double bond shifts",
+        "de": "ein H wandert vom C zum O und die Doppelbindung verschiebt sich"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Céto-énolique : fonction cétone (C=O, H sur le carbone voisin) ⇌ fonction énol (C=C–OH).",
+        "en": "Keto–enol: ketone function (C=O, H on the neighbouring carbon) ⇌ enol function (C=C–OH).",
+        "de": "Keto-Enol: Ketonfunktion (C=O, H am Nachbar-C) ⇌ Enolfunktion (C=C–OH)."
+       },
+       {
+        "fr": "Imine-énamine : fonction imine (C=N, H sur le carbone voisin) ⇌ fonction énamine (C=C–NH).",
+        "en": "Imine–enamine: imine function (C=N, H on the neighbouring carbon) ⇌ enamine function (C=C–NH).",
+        "de": "Imin-Enamin: Iminfunktion (C=N, H am Nachbar-C) ⇌ Enaminfunktion (C=C–NH)."
+       },
+       {
+        "fr": "Ces exemples sont à comprendre, pas à apprendre par cœur.",
+        "en": "These examples are to be understood, not memorised.",
+        "de": "Diese Beispiele soll man verstehen, nicht auswendig lernen."
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Tautomérie",
+        "en": "Tautomerism",
+        "de": "Tautomerie"
+       },
+       {
+        "fr": "Mésomérie",
+        "en": "Resonance",
+        "de": "Mesomerie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Nombre de molécules",
+         "en": "Number of molecules",
+         "de": "Anzahl der Moleküle"
+        },
+        {
+         "fr": "2 molécules distinctes en équilibre (⇌)",
+         "en": "2 distinct molecules in equilibrium (⇌)",
+         "de": "2 verschiedene Moleküle im Gleichgewicht (⇌)"
+        },
+        {
+         "fr": "1 seule molécule, plusieurs écritures (↔)",
+         "en": "1 single molecule, several drawings (↔)",
+         "de": "1 einziges Molekül, mehrere Schreibweisen (↔)"
+        }
+       ],
+       [
+        {
+         "fr": "Ce qui bouge",
+         "en": "What moves",
+         "de": "Was sich bewegt"
+        },
+        {
+         "fr": "un atome (H labile) + les électrons π",
+         "en": "an atom (labile H) + π electrons",
+         "de": "ein Atom (labiles H) + π-Elektronen"
+        },
+        {
+         "fr": "seulement les électrons π / p",
+         "en": "only π / p electrons",
+         "de": "nur π-/p-Elektronen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "La tautomérie N'EST PAS de la mésomérie. Méthode (wooclap) : deux molécules sont tautomères si et seulement si 1) un (ou des) H labile(s) a (ont) changé de place dans la molécule ET 2) le système π s'est réarrangé. Sans déplacement d'H ni réarrangement π → pas tautomères.",
+       "en": "Tautomerism is NOT resonance. Method (wooclap): two molecules are tautomers if and only if 1) one (or more) labile H has moved within the molecule AND 2) the π system has rearranged. No H shift and no π rearrangement → not tautomers.",
+       "de": "Tautomerie ist KEINE Mesomerie. Methode (Wooclap): zwei Moleküle sind Tautomere genau dann, wenn 1) ein (oder mehrere) labile(s) H im Molekül gewandert ist (sind) UND 2) das π-System sich umgeordnet hat. Ohne H-Wanderung und π-Umordnung → keine Tautomere."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Stéréoisomérie : définitions",
+     "en": "Stereoisomerism: definitions",
+     "de": "Stereoisomerie: Definitionen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux stéréoisomères ont la même formule brute et le même enchaînement d'atomes (formules topologique, semi-développée et développée identiques), mais un arrangement spatial différent.",
+       "en": "Two stereoisomers have the same molecular formula and the same connectivity (identical skeletal, condensed and full structural formulas), but a different spatial arrangement.",
+       "de": "Zwei Stereoisomere haben dieselbe Summenformel und dieselbe Verknüpfung (gleiche Skelett-, Halbstruktur- und Strukturformel), aber eine andere räumliche Anordnung."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Typ"
+       },
+       {
+        "fr": "Passage d'une forme à l'autre",
+        "en": "Going from one form to the other",
+        "de": "Übergang von einer Form zur anderen"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "stéréoisomères de configuration",
+         "en": "configurational stereoisomers",
+         "de": "Konfigurationsisomere"
+        },
+        {
+         "fr": "il faut ROMPRE des liaisons",
+         "en": "bonds must be BROKEN",
+         "de": "Bindungen müssen GEBROCHEN werden"
+        },
+        {
+         "fr": "énantiomères, diastéréoisomères, Z/E",
+         "en": "enantiomers, diastereomers, Z/E",
+         "de": "Enantiomere, Diastereomere, Z/E"
+        }
+       ],
+       [
+        {
+         "fr": "stéréoisomères de conformation (conformères)",
+         "en": "conformational stereoisomers (conformers)",
+         "de": "Konformationsisomere (Konformere)"
+        },
+        {
+         "fr": "simple rotation autour de liaisons simples, sans rupture",
+         "en": "simple rotation about single bonds, no breaking",
+         "de": "einfache Drehung um Einfachbindungen, ohne Bruch"
+        },
+        {
+         "fr": "décalée / éclipsée du butane",
+         "en": "staggered / eclipsed butane",
+         "de": "gestaffeltes / ekliptisches Butan"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Astuce : configURation = UR = RUpture (il faut casser des liaisons pour changer de configuration).",
+       "en": "Tip (French pun): configURation = UR = RUpture (bonds must break to change configuration).",
+       "de": "Merkhilfe (französisches Wortspiel): configURation = UR = RUpture (Bruch: Bindungen müssen brechen, um die Konfiguration zu ändern)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Rappels : représentations de Cram et de Newman",
+     "en": "Reminder: Cram and Newman representations",
+     "de": "Wiederholung: Cram- und Newman-Darstellung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Cram est une représentation tridimensionnelle : elle montre la position spatiale des substituants d'un carbone. Trait plein = liaison dans le plan de la feuille ; trait pointillé (hachuré) = liaison en arrière ; trait gras (coin plein) = liaison en avant.",
+       "en": "Cram is a three-dimensional representation: it shows the spatial position of a carbon's substituents. Plain line = bond in the plane of the paper; dashed (hashed) line = bond behind; bold line (solid wedge) = bond in front.",
+       "de": "Cram ist eine dreidimensionale Darstellung: sie zeigt die räumliche Lage der Substituenten eines C-Atoms. Normale Linie = Bindung in der Papierebene; gestrichelte Linie = Bindung nach hinten; fette Linie (Keil) = Bindung nach vorne."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Newman permet de voir dans un même plan les substituants de deux carbones liés par une liaison simple. L'œil se place dans l'axe de cette liaison. « Projection dans l'axe C2–C3 » signifie que C2 est en avant (liaisons partant du centre) et C3 en arrière (cercle, liaisons partant du bord).",
+       "en": "Newman shows in one plane the substituents of two carbons joined by a single bond. The eye looks straight along that bond. 'Projection along the C2–C3 axis' means C2 is in front (bonds from the centre) and C3 behind (circle, bonds from the edge).",
+       "de": "Newman zeigt in einer Ebene die Substituenten zweier über eine Einfachbindung verbundener C-Atome. Das Auge blickt entlang dieser Bindung. „Projektion entlang der C2–C3-Achse“ heißt: C2 ist vorne (Bindungen vom Mittelpunkt), C3 hinten (Kreis, Bindungen vom Rand)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Cram (à gauche) et Newman (à droite)",
+       "en": "Cram (left) and Newman (right)",
+       "de": "Cram (links) und Newman (rechts)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 270\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"150\" y=\"130\" font-size=\"22\" text-anchor=\"middle\">C</text><line class=\"s\" x1=\"150\" y1=\"112\" x2=\"150\" y2=\"50\" stroke-width=\"3\" /><line class=\"s\" x1=\"160\" y1=\"135\" x2=\"230\" y2=\"165\" stroke-width=\"3\" /><polygon class=\"f1\" points=\"140,135 71.7,163.8 78.3,176.2\"/><line class=\"s\" x1=\"140\" y1=\"125\" x2=\"70\" y2=\"105\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"150\" y=\"40\" font-size=\"15\" text-anchor=\"middle\">a</text><text class=\"t\" x=\"250\" y=\"175\" font-size=\"15\" text-anchor=\"middle\">b</text><text class=\"t\" x=\"60\" y=\"190\" font-size=\"15\" text-anchor=\"middle\">c</text><text class=\"t\" x=\"55\" y=\"100\" font-size=\"15\" text-anchor=\"middle\">d</text><text class=\"tm\" x=\"150\" y=\"225\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cap\"></text><circle class=\"s\" cx=\"450\" cy=\"120\" r=\"60\" fill=\"none\" stroke-width=\"2\"/><line class=\"s\" x1=\"450\" y1=\"120\" x2=\"450\" y2=\"40\" stroke-width=\"3\" /><line class=\"s\" x1=\"450\" y1=\"120\" x2=\"381\" y2=\"160\" stroke-width=\"3\" /><line class=\"s\" x1=\"450\" y1=\"120\" x2=\"519\" y2=\"160\" stroke-width=\"3\" /><line class=\"s\" x1=\"450\" y1=\"60\" x2=\"450\" y2=\"60\" stroke-width=\"1\" /><line class=\"s\" x1=\"397\" y1=\"90\" x2=\"355\" y2=\"66\" stroke-width=\"3\" /><line class=\"s\" x1=\"503\" y1=\"90\" x2=\"545\" y2=\"66\" stroke-width=\"3\" /><line class=\"s\" x1=\"450\" y1=\"180\" x2=\"450\" y2=\"215\" stroke-width=\"3\" /><text class=\"tm\" x=\"450\" y=\"250\" font-size=\"12\" text-anchor=\"middle\" data-k=\"nw\"></text><text class=\"tm\" x=\"330\" y=\"60\" font-size=\"11\" text-anchor=\"end\" data-k=\"back\"></text><text class=\"tm\" x=\"560\" y=\"40\" font-size=\"11\" text-anchor=\"start\" data-k=\"front\"></text></svg>",
+      "labels": {
+       "cap": {
+        "fr": "a, b : plan ; c : avant (gras) ; d : arrière (pointillé)",
+        "en": "a, b: plane; c: front (bold); d: behind (dashed)",
+        "de": "a, b: Ebene; c: vorne (fett); d: hinten (gestrichelt)"
+       },
+       "nw": {
+        "fr": "conformation décalée vue dans l'axe C2–C3",
+        "en": "staggered conformation viewed along C2–C3",
+        "de": "gestaffelte Konformation entlang C2–C3"
+       },
+       "back": {
+        "fr": "C3 (arrière)",
+        "en": "C3 (behind)",
+        "de": "C3 (hinten)"
+       },
+       "front": {
+        "fr": "C2 (avant)",
+        "en": "C2 (front)",
+        "de": "C2 (vorne)"
+       }
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode : passer de Cram à Newman (et vérifier)",
+       "en": "Method: going from Cram to Newman (and checking)",
+       "de": "Methode: von Cram zu Newman (und prüfen)"
+      },
+      "steps": [
+       {
+        "fr": "Choisir l'axe (ex. C2–C3) : C2 devant, C3 derrière",
+        "en": "Choose the axis (e.g. C2–C3): C2 in front, C3 behind",
+        "de": "Achse wählen (z. B. C2–C3): C2 vorne, C3 hinten"
+       },
+       {
+        "fr": "Placer l'œil dans l'axe, du côté de C2",
+        "en": "Put your eye on the axis, on the C2 side",
+        "de": "Auge auf die Achse setzen, auf der Seite von C2"
+       },
+       {
+        "fr": "Un substituant en avant du plan (gras) apparaît du côté de l'observateur selon ce point de vue ; en arrière, de l'autre côté",
+        "en": "A substituent in front of the plane (bold) appears on the observer's side from that viewpoint; behind, on the other side",
+        "de": "Ein Substituent vor der Ebene (fett) erscheint aus dieser Sicht auf der Seite des Betrachters; hinten auf der anderen Seite"
+       },
+       {
+        "fr": "Contrôler : les configurations absolues (R/S) lues sur le Newman doivent être les mêmes",
+        "en": "Check: the absolute configurations (R/S) read on the Newman must be the same",
+        "de": "Prüfen: die am Newman abgelesenen absoluten Konfigurationen (R/S) müssen gleich bleiben"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Conformères et stabilité",
+     "en": "Conformers and stability",
+     "de": "Konformere und Stabilität"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les conformères sont des stéréoisomères de conformation : c'est la MÊME molécule agencée différemment dans l'espace par rotation autour d'une liaison simple. Ils ont des stabilités différentes, qui dépendent des interactions entre substituants et de leur proximité.",
+       "en": "Conformers are conformational stereoisomers: the SAME molecule arranged differently in space by rotation about a single bond. They have different stabilities, depending on interactions between substituents and how close they are.",
+       "de": "Konformere sind Konformationsisomere: das GLEICHE Molekül, durch Drehung um eine Einfachbindung räumlich anders angeordnet. Sie haben unterschiedliche Stabilitäten, abhängig von den Wechselwirkungen zwischen Substituenten und deren Nähe."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple : le butane C₄H₁₀ vu dans l'axe C2–C3. Quand des atomes sont trop proches, ils se gênent : c'est l'encombrement (gêne) stérique, qui élève l'énergie. Des charges de même signe proches peuvent aussi rendre une conformation défavorable (répulsion).",
+       "en": "Example: butane C₄H₁₀ viewed along C2–C3. When atoms are too close they hinder each other: this steric hindrance raises the energy. Nearby charges of the same sign can also make a conformation unfavourable (repulsion).",
+       "de": "Beispiel: Butan C₄H₁₀ entlang C2–C3 betrachtet. Sind Atome zu nah, behindern sie sich: diese sterische Hinderung erhöht die Energie. Nahe gleichnamige Ladungen können eine Konformation ebenfalls ungünstig machen (Abstoßung)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Énergie du butane selon la rotation autour de C2–C3",
+       "en": "Butane energy versus rotation about C2–C3",
+       "de": "Energie des Butans in Abhängigkeit von der Drehung um C2–C3"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"200\" x2=\"570\" y2=\"200\" stroke-width=\"1.5\" /><line class=\"s\" x1=\"60\" y1=\"200\" x2=\"60\" y2=\"30\" stroke-width=\"1.5\" /><path class=\"s\" fill=\"none\" stroke-width=\"2.5\" d=\"M60,190 C90,190 100,60 120,50 C140,60 150,150 180,150 C210,150 220,80 240,80 C260,80 270,150 300,150 C330,150 340,60 360,50 C380,60 390,150 420,150 C450,150 460,80 480,80 C500,80 510,190 540,190\"/><text class=\"t\" x=\"120\" y=\"40\" font-size=\"11\" text-anchor=\"middle\" data-k=\"ecl\"></text><text class=\"t\" x=\"240\" y=\"70\" font-size=\"11\" text-anchor=\"middle\" data-k=\"ecl2\"></text><text class=\"t\" x=\"180\" y=\"170\" font-size=\"11\" text-anchor=\"middle\" data-k=\"g\"></text><text class=\"t\" x=\"60\" y=\"218\" font-size=\"11\" text-anchor=\"middle\" data-k=\"anti\"></text><text class=\"t\" x=\"540\" y=\"218\" font-size=\"11\" text-anchor=\"middle\" data-k=\"anti\"></text><text class=\"tm\" x=\"310\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" data-k=\"x\"></text><text class=\"tm\" x=\"35\" y=\"110\" font-size=\"12\" text-anchor=\"middle\" data-k=\"y\"></text></svg>",
+      "labels": {
+       "ecl": {
+        "fr": "éclipsée CH₃/CH₃",
+        "en": "eclipsed CH₃/CH₃",
+        "de": "ekliptisch CH₃/CH₃"
+       },
+       "ecl2": {
+        "fr": "éclipsée CH₃/H",
+        "en": "eclipsed CH₃/H",
+        "de": "ekliptisch CH₃/H"
+       },
+       "g": {
+        "fr": "décalée gauche (60°)",
+        "en": "staggered gauche (60°)",
+        "de": "gestaffelt gauche (60°)"
+       },
+       "anti": {
+        "fr": "anti (180°)",
+        "en": "anti (180°)",
+        "de": "anti (180°)"
+       },
+       "x": {
+        "fr": "angle dièdre CH₃–C2–C3–CH₃",
+        "en": "CH₃–C2–C3–CH₃ dihedral angle",
+        "de": "Diederwinkel CH₃–C2–C3–CH₃"
+       },
+       "y": {
+        "fr": "énergie",
+        "en": "energy",
+        "de": "Energie"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Conformation",
+        "en": "Conformation",
+        "de": "Konformation"
+       },
+       {
+        "fr": "Angle entre les 2 CH₃",
+        "en": "Angle between the 2 CH₃",
+        "de": "Winkel zwischen den 2 CH₃"
+       },
+       {
+        "fr": "Stabilité",
+        "en": "Stability",
+        "de": "Stabilität"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "décalée anti",
+         "en": "staggered anti",
+         "de": "gestaffelt anti"
+        },
+        {
+         "fr": "180°",
+         "en": "180°",
+         "de": "180°"
+        },
+        {
+         "fr": "la plus stable",
+         "en": "most stable",
+         "de": "am stabilsten"
+        }
+       ],
+       [
+        {
+         "fr": "décalée gauche",
+         "en": "staggered gauche",
+         "de": "gestaffelt gauche"
+        },
+        {
+         "fr": "60°",
+         "en": "60°",
+         "de": "60°"
+        },
+        {
+         "fr": "intermédiaire (gêne entre CH₃)",
+         "en": "intermediate (CH₃ hindrance)",
+         "de": "mittel (CH₃-Hinderung)"
+        }
+       ],
+       [
+        {
+         "fr": "éclipsée",
+         "en": "eclipsed",
+         "de": "ekliptisch"
+        },
+        {
+         "fr": "0° (superposés)",
+         "en": "0° (overlapping)",
+         "de": "0° (verdeckt)"
+        },
+        {
+         "fr": "la moins stable",
+         "en": "least stable",
+         "de": "am wenigsten stabil"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Chiralité : carbone asymétrique et activité optique",
+     "en": "Chirality: asymmetric carbon and optical activity",
+     "de": "Chiralität: asymmetrisches C-Atom und optische Aktivität"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La chiralité se rencontre surtout dans les composés possédant un carbone asymétrique, noté C* : un carbone portant quatre substituants différents. Est chiral ce qui n'est pas superposable à son image dans un miroir (comme nos mains). Un composé chiral ne possède ni plan ni centre de symétrie ; un composé achiral est superposable à son image.",
+       "en": "Chirality is found mainly in compounds with an asymmetric carbon, written C*: a carbon bearing four different substituents. Chiral means not superimposable on its mirror image (like our hands). A chiral compound has neither a plane nor a centre of symmetry; an achiral compound is superimposable on its image.",
+       "de": "Chiralität findet man vor allem bei Verbindungen mit einem asymmetrischen C-Atom, C*: ein C mit vier verschiedenen Substituenten. Chiral ist, was mit seinem Spiegelbild nicht zur Deckung gebracht werden kann (wie unsere Hände). Eine chirale Verbindung hat weder Symmetrieebene noch Symmetriezentrum; eine achirale ist mit ihrem Spiegelbild deckungsgleich."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Un C* et son image dans un miroir",
+       "en": "A C* and its mirror image",
+       "de": "Ein C* und sein Spiegelbild"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"300\" y1=\"20\" x2=\"300\" y2=\"220\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text class=\"t\" x=\"170\" y=\"130\" font-size=\"20\" text-anchor=\"middle\">C</text><line class=\"s\" x1=\"170\" y1=\"112\" x2=\"170\" y2=\"60\" stroke-width=\"3\" /><line class=\"s\" x1=\"180\" y1=\"135\" x2=\"240\" y2=\"160\" stroke-width=\"3\" /><polygon class=\"f1\" points=\"160,135 106.4,159.0 113.6,171.0\"/><line class=\"s\" x1=\"160\" y1=\"125\" x2=\"105\" y2=\"105\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"170\" y=\"50\" font-size=\"15\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"258\" y=\"168\" font-size=\"15\" text-anchor=\"middle\">Br</text><text class=\"t\" x=\"100\" y=\"185\" font-size=\"15\" text-anchor=\"middle\">CH₃</text><text class=\"t\" x=\"90\" y=\"100\" font-size=\"15\" text-anchor=\"middle\">Cl</text><text class=\"t\" x=\"430\" y=\"130\" font-size=\"20\" text-anchor=\"middle\">C</text><line class=\"s\" x1=\"430\" y1=\"112\" x2=\"430\" y2=\"60\" stroke-width=\"3\" /><line class=\"s\" x1=\"420\" y1=\"135\" x2=\"360\" y2=\"160\" stroke-width=\"3\" /><polygon class=\"f1\" points=\"440,135 486.4,171.0 493.6,159.0\"/><line class=\"s\" x1=\"440\" y1=\"125\" x2=\"495\" y2=\"105\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"430\" y=\"50\" font-size=\"15\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"342\" y=\"168\" font-size=\"15\" text-anchor=\"middle\">Br</text><text class=\"t\" x=\"505\" y=\"185\" font-size=\"15\" text-anchor=\"middle\">CH₃</text><text class=\"t\" x=\"510\" y=\"100\" font-size=\"15\" text-anchor=\"middle\">Cl</text><text class=\"tm\" x=\"300\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" data-k=\"m\"></text></svg>",
+      "labels": {
+       "m": {
+        "fr": "miroir : les deux molécules ne sont pas superposables (chiralité)",
+        "en": "mirror: the two molecules cannot be superimposed (chirality)",
+        "de": "Spiegel: die beiden Moleküle sind nicht deckungsgleich (Chiralität)"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "En solution, la chiralité se manifeste par l'activité optique : une substance optiquement active dévie le plan de la lumière polarisée d'un angle α spécifique, son pouvoir rotatoire. Seules les molécules chirales sont optiquement actives.",
+       "en": "In solution, chirality shows up as optical activity: an optically active substance rotates the plane of polarised light by a specific angle α, its optical rotation. Only chiral molecules are optically active.",
+       "de": "In Lösung zeigt sich Chiralität als optische Aktivität: eine optisch aktive Substanz dreht die Ebene des polarisierten Lichts um einen spezifischen Winkel α, ihr Drehvermögen. Nur chirale Moleküle sind optisch aktiv."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Terme",
+        "en": "Term",
+        "de": "Begriff"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "dextrogyre (+)",
+         "en": "dextrorotatory (+)",
+         "de": "rechtsdrehend (+)"
+        },
+        {
+         "fr": "dévie la lumière polarisée vers la droite",
+         "en": "rotates polarised light to the right",
+         "de": "dreht polarisiertes Licht nach rechts"
+        }
+       ],
+       [
+        {
+         "fr": "lévogyre (−)",
+         "en": "levorotatory (−)",
+         "de": "linksdrehend (−)"
+        },
+        {
+         "fr": "dévie la lumière polarisée vers la gauche",
+         "en": "rotates polarised light to the left",
+         "de": "dreht polarisiertes Licht nach links"
+        }
+       ],
+       [
+        {
+         "fr": "pouvoir rotatoire",
+         "en": "optical rotation",
+         "de": "Drehvermögen"
+        },
+        {
+         "fr": "angle α de déviation, propre à la substance",
+         "en": "deviation angle α, specific to the substance",
+         "de": "Ablenkungswinkel α, stoffspezifisch"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Un composé à UN seul C* est toujours chiral. Un composé à PLUSIEURS C* peut être achiral s'il possède un plan ou un centre de symétrie (composé méso, ex. une forme de l'acide tartrique).",
+       "en": "A compound with ONE C* is always chiral. A compound with SEVERAL C* can be achiral if it has a plane or a centre of symmetry (meso compound, e.g. one form of tartaric acid).",
+       "de": "Eine Verbindung mit EINEM C* ist immer chiral. Eine Verbindung mit MEHREREN C* kann achiral sein, wenn sie eine Symmetrieebene oder ein Symmetriezentrum hat (Mesoverbindung, z. B. eine Form der Weinsäure)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours dit que « la chiralité d'une molécule dépend de sa conformation 3D ». Plus précisément, elle dépend de sa configuration (arrangement fixe des substituants) : changer de conformation par rotation ne rend pas une molécule chirale ou achirale.",
+       "en": "⚠ The course says 'a molecule's chirality depends on its 3D conformation'. More precisely, it depends on its configuration (fixed arrangement of substituents): changing conformation by rotation does not make a molecule chiral or achiral.",
+       "de": "⚠ Der Kurs sagt, „die Chiralität eines Moleküls hängt von seiner 3D-Konformation ab“. Genauer hängt sie von seiner Konfiguration ab (feste Anordnung der Substituenten): eine Konformationsänderung durch Drehung macht ein Molekül nicht chiral oder achiral."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Énantiomères, mélange racémique et diastéréoisomères",
+     "en": "Enantiomers, racemic mixture and diastereomers",
+     "de": "Enantiomere, Racemat und Diastereomere"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux énantiomères sont des stéréoisomères de configuration, images l'un de l'autre dans un miroir et non superposables. Ils ont les mêmes propriétés physiques et chimiques, sauf celles liées à la chiralité : dans les mêmes conditions, leurs pouvoirs rotatoires sont égaux en valeur absolue et de signes opposés.",
+       "en": "Two enantiomers are configurational stereoisomers that are mirror images of each other and not superimposable. They have the same physical and chemical properties except those linked to chirality: under the same conditions their optical rotations are equal in magnitude and opposite in sign.",
+       "de": "Zwei Enantiomere sind Konfigurationsisomere, die Spiegelbilder voneinander und nicht deckungsgleich sind. Sie haben dieselben physikalischen und chemischen Eigenschaften außer denen, die mit der Chiralität zusammenhängen: unter gleichen Bedingungen sind ihre Drehwerte betragsmäßig gleich, mit entgegengesetztem Vorzeichen."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un mélange racémique est un mélange équimolaire d'un couple d'énantiomères. Il est optiquement inactif par compensation (les déviations s'annulent), et ses propriétés sont différentes de celles de chaque énantiomère pris à part.",
+       "en": "A racemic mixture is an equimolar mixture of a pair of enantiomers. It is optically inactive by compensation (the rotations cancel), and its properties differ from those of each enantiomer taken alone.",
+       "de": "Ein Racemat ist ein äquimolares Gemisch eines Enantiomerenpaars. Es ist durch Kompensation optisch inaktiv (die Drehungen heben sich auf), und seine Eigenschaften unterscheiden sich von denen jedes einzelnen Enantiomers."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux diastéréoisomères sont des stéréoisomères de configuration qui ne sont PAS images l'un de l'autre dans un miroir. Ils ont des propriétés physico-chimiques différentes et sont donc facilement séparables par des méthodes physiques usuelles.",
+       "en": "Two diastereomers are configurational stereoisomers that are NOT mirror images of each other. They have different physicochemical properties and can therefore easily be separated by usual physical methods.",
+       "de": "Zwei Diastereomere sind Konfigurationsisomere, die KEINE Spiegelbilder voneinander sind. Sie haben unterschiedliche physikalisch-chemische Eigenschaften und lassen sich daher leicht mit üblichen physikalischen Methoden trennen."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Nombre max de stéréoisomères de configuration = 2ⁿ ; couples d'énantiomères = 2ⁿ⁻¹",
+      "where": [
+       {
+        "sym": "n",
+        "text": {
+         "fr": "nombre de carbones asymétriques C*",
+         "en": "number of asymmetric carbons C*",
+         "de": "Anzahl asymmetrischer C-Atome C*"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Maximum : une forme méso diminue ce nombre. Ex. n = 2 : 4 stéréoisomères (RR, SS, RS, SR), 2 couples ; chaque énantiomère d'un couple est diastéréoisomère des deux molécules de l'autre couple.",
+       "en": "Maximum: a meso form lowers this number. E.g. n = 2: 4 stereoisomers (RR, SS, RS, SR), 2 pairs; each enantiomer of one pair is a diastereomer of both molecules of the other pair.",
+       "de": "Maximum: eine Mesoform verringert die Zahl. Z. B. n = 2: 4 Stereoisomere (RR, SS, RS, SR), 2 Paare; jedes Enantiomer eines Paars ist Diastereomer zu beiden Molekülen des anderen Paars."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Nombre maximal de stéréoisomères selon n (C*)",
+       "en": "Maximum number of stereoisomers by n (C*)",
+       "de": "Maximale Zahl der Stereoisomere nach n (C*)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "n = 1",
+         "en": "n = 1",
+         "de": "n = 1"
+        },
+        "value": 2,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "n = 2",
+         "en": "n = 2",
+         "de": "n = 2"
+        },
+        "value": 4,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "n = 3",
+         "en": "n = 3",
+         "de": "n = 3"
+        },
+        "value": 8,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "n = 4 (ex. aldohexoses)",
+         "en": "n = 4 (e.g. aldohexoses)",
+         "de": "n = 4 (z. B. Aldohexosen)"
+        },
+        "value": 16,
+        "unit": ""
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours cite la séparation des diastéréoisomères « par cristallographie ». La cristallographie détermine la structure d'un cristal ; la méthode de séparation est la cristallisation (ou la distillation, la chromatographie).",
+       "en": "⚠ The course cites separating diastereomers 'by crystallography'. Crystallography determines a crystal's structure; the separation method is crystallisation (or distillation, chromatography).",
+       "de": "⚠ Der Kurs nennt die Trennung von Diastereomeren „durch Kristallographie“. Kristallographie bestimmt die Struktur eines Kristalls; die Trennmethode ist die Kristallisation (oder Destillation, Chromatographie)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Composé méso : l'exemple de l'acide tartrique",
+     "en": "Meso compound: the example of tartaric acid",
+     "de": "Mesoverbindung: das Beispiel der Weinsäure"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un composé méso est un stéréoisomère achiral qui possède des C* mais aussi un plan de symétrie interne ; il est optiquement inactif par nature (et non par compensation comme un racémique).",
+       "en": "A meso compound is an achiral stereoisomer that has C* atoms but also an internal plane of symmetry; it is optically inactive by nature (not by compensation like a racemate).",
+       "de": "Eine Mesoverbindung ist ein achirales Stereoisomer mit C*-Atomen, aber auch einer inneren Symmetrieebene; sie ist von Natur aus optisch inaktiv (nicht durch Kompensation wie ein Racemat)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'acide tartrique HOOC–CH(OH)–CH(OH)–COOH possède 2 C* : on attendrait 2² = 4 stéréoisomères. Il n'en existe que 3 : un couple d'énantiomères (R,R)/(S,S) et une forme méso. Les formes notées (R,S) et (S,R) sont en fait la même molécule : à cause du plan de symétrie, l'une se superpose à l'autre après une rotation de 180°.",
+       "en": "Tartaric acid HOOC–CH(OH)–CH(OH)–COOH has 2 C*: one would expect 2² = 4 stereoisomers. Only 3 exist: one pair of enantiomers (R,R)/(S,S) and a meso form. The forms written (R,S) and (S,R) are in fact the same molecule: because of the symmetry plane, one superimposes on the other after a 180° rotation.",
+       "de": "Weinsäure HOOC–CH(OH)–CH(OH)–COOH hat 2 C*: man erwartet 2² = 4 Stereoisomere. Es gibt nur 3: ein Enantiomerenpaar (R,R)/(S,S) und eine Mesoform. Die als (R,S) und (S,R) geschriebenen Formen sind dasselbe Molekül: wegen der Symmetrieebene sind sie nach einer 180°-Drehung deckungsgleich."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Les 3 stéréoisomères de l'acide tartrique (Fischer)",
+       "en": "The 3 stereoisomers of tartaric acid (Fischer)",
+       "de": "Die 3 Stereoisomere der Weinsäure (Fischer)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"100\" y=\"38\" font-size=\"14\" text-anchor=\"middle\">COOH</text><line class=\"s\" x1=\"100\" y1=\"45\" x2=\"100\" y2=\"155\" stroke-width=\"2\" /><line class=\"s\" x1=\"55\" y1=\"75.0\" x2=\"145\" y2=\"75.0\" stroke-width=\"2\" /><text class=\"t\" x=\"38\" y=\"80.0\" font-size=\"13\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"162\" y=\"80.0\" font-size=\"13\" text-anchor=\"middle\">OH</text><line class=\"s\" x1=\"55\" y1=\"125.0\" x2=\"145\" y2=\"125.0\" stroke-width=\"2\" /><text class=\"t\" x=\"38\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\">HO</text><text class=\"t\" x=\"162\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"100\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">COOH</text><text class=\"t\" x=\"300\" y=\"38\" font-size=\"14\" text-anchor=\"middle\">COOH</text><line class=\"s\" x1=\"300\" y1=\"45\" x2=\"300\" y2=\"155\" stroke-width=\"2\" /><line class=\"s\" x1=\"255\" y1=\"75.0\" x2=\"345\" y2=\"75.0\" stroke-width=\"2\" /><text class=\"t\" x=\"238\" y=\"80.0\" font-size=\"13\" text-anchor=\"middle\">HO</text><text class=\"t\" x=\"362\" y=\"80.0\" font-size=\"13\" text-anchor=\"middle\">H</text><line class=\"s\" x1=\"255\" y1=\"125.0\" x2=\"345\" y2=\"125.0\" stroke-width=\"2\" /><text class=\"t\" x=\"238\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"362\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\">OH</text><text class=\"t\" x=\"300\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">COOH</text><text class=\"t\" x=\"500\" y=\"38\" font-size=\"14\" text-anchor=\"middle\">COOH</text><line class=\"s\" x1=\"500\" y1=\"45\" x2=\"500\" y2=\"155\" stroke-width=\"2\" /><line class=\"s\" x1=\"455\" y1=\"75.0\" x2=\"545\" y2=\"75.0\" stroke-width=\"2\" /><text class=\"t\" x=\"438\" y=\"80.0\" font-size=\"13\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"562\" y=\"80.0\" font-size=\"13\" text-anchor=\"middle\">OH</text><line class=\"s\" x1=\"455\" y1=\"125.0\" x2=\"545\" y2=\"125.0\" stroke-width=\"2\" /><text class=\"t\" x=\"438\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"562\" y=\"130.0\" font-size=\"13\" text-anchor=\"middle\">OH</text><text class=\"t\" x=\"500\" y=\"172\" font-size=\"14\" text-anchor=\"middle\">COOH</text><line class=\"s\" x1=\"500\" y1=\"75\" x2=\"500\" y2=\"75\" stroke-width=\"2\" /><line class=\"s\" x1=\"445\" y1=\"100\" x2=\"555\" y2=\"100\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><text class=\"t\" x=\"200\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" data-k=\"en\"></text><text class=\"t\" x=\"500\" y=\"200\" font-size=\"12\" text-anchor=\"middle\" data-k=\"meso\"></text></svg>",
+      "labels": {
+       "en": {
+        "fr": "couple d'énantiomères (chiraux)",
+        "en": "pair of enantiomers (chiral)",
+        "de": "Enantiomerenpaar (chiral)"
+       },
+       "meso": {
+        "fr": "forme méso : plan de symétrie (pointillé)",
+        "en": "meso form: symmetry plane (dashed)",
+        "de": "Mesoform: Symmetrieebene (gestrichelt)"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Réflexe : avant d'appliquer 2ⁿ, cherchez un plan de symétrie (substituants identiques aux deux bouts, ex. COOH/COOH). Si oui, une forme méso existe et le nombre réel de stéréoisomères est inférieur.",
+       "en": "Reflex: before applying 2ⁿ, look for a plane of symmetry (identical ends, e.g. COOH/COOH). If so, a meso form exists and the real number of stereoisomers is smaller.",
+       "de": "Reflex: vor der Anwendung von 2ⁿ nach einer Symmetrieebene suchen (gleiche Enden, z. B. COOH/COOH). Wenn ja, gibt es eine Mesoform und die tatsächliche Zahl der Stereoisomere ist kleiner."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Configuration absolue et règle de Cahn-Ingold-Prelog",
+     "en": "Absolute configuration and the Cahn–Ingold–Prelog rule",
+     "de": "Absolute Konfiguration und Cahn-Ingold-Prelog-Regel"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La configuration absolue d'un C* décrit l'arrangement relatif dans l'espace de ses quatre substituants. Il en existe deux : R (rectus) ou S (sinister). Connaître le pouvoir rotatoire (+/−) ne permet PAS de déterminer R ou S.",
+       "en": "The absolute configuration of a C* describes the relative spatial arrangement of its four substituents. There are two: R (rectus) or S (sinister). Knowing the optical rotation (+/−) does NOT tell you R or S.",
+       "de": "Die absolute Konfiguration eines C* beschreibt die relative räumliche Anordnung seiner vier Substituenten. Es gibt zwei: R (rectus) oder S (sinister). Das Drehvermögen (+/−) erlaubt KEINE Bestimmung von R oder S."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Un échange de deux substituants inverse la configuration absolue.",
+        "en": "Swapping two substituents inverts the absolute configuration.",
+        "de": "Das Vertauschen zweier Substituenten kehrt die absolute Konfiguration um."
+       },
+       {
+        "fr": "Deux échanges successifs redonnent la même configuration.",
+        "en": "Two successive swaps restore the same configuration.",
+        "de": "Zwei aufeinanderfolgende Vertauschungen ergeben wieder dieselbe Konfiguration."
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Règle CIP pas à pas",
+       "en": "CIP rule step by step",
+       "de": "CIP-Regel Schritt für Schritt"
+      },
+      "steps": [
+       {
+        "fr": "Classer les 4 substituants de 1 à 4 : priorité au plus grand numéro atomique Z de l'atome lié au C*",
+        "en": "Rank the 4 substituents 1 to 4: priority to the highest atomic number Z of the atom bonded to C*",
+        "de": "Die 4 Substituenten von 1 bis 4 ordnen: Vorrang hat die höchste Ordnungszahl Z des an C* gebundenen Atoms"
+       },
+       {
+        "fr": "Égalité : comparer les Z des atomes rattachés, de proche en proche",
+        "en": "Tie: compare the Z of the attached atoms, step by step",
+        "de": "Gleichstand: Z der angebundenen Atome Schritt für Schritt vergleichen"
+       },
+       {
+        "fr": "Une double liaison compte comme deux simples (triple comme trois)",
+        "en": "A double bond counts as two single bonds (triple as three)",
+        "de": "Eine Doppelbindung zählt wie zwei Einfachbindungen (Dreifach wie drei)"
+       },
+       {
+        "fr": "Placer le n°4 en arrière et lire 1 → 2 → 3",
+        "en": "Put no. 4 at the back and read 1 → 2 → 3",
+        "de": "Nr. 4 nach hinten setzen und 1 → 2 → 3 lesen"
+       },
+       {
+        "fr": "Sens horaire = R ; antihoraire = S ; si le n°4 est en avant, inverser",
+        "en": "Clockwise = R; anticlockwise = S; if no. 4 is in front, invert",
+        "de": "Uhrzeigersinn = R; gegen = S; ist Nr. 4 vorne, umkehren"
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Lecture de la séquence 1 → 2 → 3 (n°4 en arrière)",
+       "en": "Reading the sequence 1 → 2 → 3 (no. 4 at the back)",
+       "de": "Ablesen der Folge 1 → 2 → 3 (Nr. 4 hinten)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 265\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"s\" cx=\"160\" cy=\"120\" r=\"70\" fill=\"none\" stroke-width=\"2\"/><text class=\"t\" x=\"160\" y=\"125\" font-size=\"16\" text-anchor=\"middle\">C*</text><text class=\"t\" x=\"160\" y=\"40\" font-size=\"16\" text-anchor=\"middle\">1</text><text class=\"t\" x=\"235\" y=\"165\" font-size=\"16\" text-anchor=\"middle\">2</text><text class=\"t\" x=\"85\" y=\"165\" font-size=\"16\" text-anchor=\"middle\">3</text><path class=\"s\" d=\"M185,55 A70,70 0 0 1 225,140\" fill=\"none\" stroke-width=\"3\"/><polygon class=\"f1\" points=\"225,140 214,128 230,128\"/><text class=\"t\" x=\"160\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" data-k=\"r\"></text><circle class=\"s\" cx=\"440\" cy=\"120\" r=\"70\" fill=\"none\" stroke-width=\"2\"/><text class=\"t\" x=\"440\" y=\"125\" font-size=\"16\" text-anchor=\"middle\">C*</text><text class=\"t\" x=\"440\" y=\"40\" font-size=\"16\" text-anchor=\"middle\">1</text><text class=\"t\" x=\"365\" y=\"165\" font-size=\"16\" text-anchor=\"middle\">2</text><text class=\"t\" x=\"515\" y=\"165\" font-size=\"16\" text-anchor=\"middle\">3</text><path class=\"s\" d=\"M415,55 A70,70 0 0 0 375,140\" fill=\"none\" stroke-width=\"3\"/><polygon class=\"f1\" points=\"375,140 386,128 370,128\"/><text class=\"t\" x=\"440\" y=\"225\" font-size=\"14\" text-anchor=\"middle\" data-k=\"s\"></text><text class=\"tm\" x=\"300\" y=\"250\" font-size=\"12\" text-anchor=\"middle\" data-k=\"n4\"></text></svg>",
+      "labels": {
+       "r": {
+        "fr": "sens horaire : R (rectus)",
+        "en": "clockwise: R (rectus)",
+        "de": "Uhrzeigersinn: R (rectus)"
+       },
+       "s": {
+        "fr": "sens antihoraire : S (sinister)",
+        "en": "anticlockwise: S (sinister)",
+        "de": "gegen den Uhrzeigersinn: S (sinister)"
+       },
+       "n4": {
+        "fr": "le substituant n°4 pointe derrière la feuille",
+        "en": "substituent no. 4 points behind the paper",
+        "de": "Substituent Nr. 4 zeigt hinter das Papier"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Méthode",
+        "en": "Method",
+        "de": "Methode"
+       },
+       {
+        "fr": "Principe",
+        "en": "Principle",
+        "de": "Prinzip"
+       },
+       {
+        "fr": "Points forts",
+        "en": "Strengths",
+        "de": "Stärken"
+       },
+       {
+        "fr": "Points faibles",
+        "en": "Weaknesses",
+        "de": "Schwächen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "visuelle",
+         "en": "visual",
+         "de": "visuell"
+        },
+        {
+         "fr": "se représenter la molécule avec le n°4 derrière et lire directement",
+         "en": "picture the molecule with no. 4 behind and read directly",
+         "de": "sich das Molekül mit Nr. 4 hinten vorstellen und direkt ablesen"
+        },
+        {
+         "fr": "très rapide une fois maîtrisée ; utile pour les molécules complexes difficiles à manipuler",
+         "en": "very fast once mastered; useful for complex molecules hard to manipulate",
+         "de": "sehr schnell, wenn beherrscht; nützlich bei komplexen, schwer zu drehenden Molekülen"
+        },
+        {
+         "fr": "demande une bonne vision dans l'espace et de l'entraînement",
+         "en": "needs good spatial vision and practice",
+         "de": "braucht gutes räumliches Vorstellungsvermögen und Übung"
+        }
+       ],
+       [
+        {
+         "fr": "des rotations",
+         "en": "rotations",
+         "de": "Rotationen"
+        },
+        {
+         "fr": "tourner la molécule (autour du centre ou d'une liaison) ; astuce : échanger le n°4 avec le groupe en arrière, lire, puis inverser",
+         "en": "rotate the molecule (about the centre or a bond); tip: swap no. 4 with the group at the back, read, then invert",
+         "de": "das Molekül drehen (um das Zentrum oder eine Bindung); Trick: Nr. 4 mit der hinteren Gruppe tauschen, ablesen, dann umkehren"
+        },
+        {
+         "fr": "très facile à comprendre ; pas besoin de vision spatiale",
+         "en": "very easy to understand; no spatial vision needed",
+         "de": "sehr leicht verständlich; kein räumliches Vorstellungsvermögen nötig"
+        },
+        {
+         "fr": "lente ; peu pratique avec de grosses molécules",
+         "en": "slow; impractical for large molecules",
+         "de": "langsam; unpraktisch bei großen Molekülen"
+        }
+       ],
+       [
+        {
+         "fr": "du dessin",
+         "en": "drawing",
+         "de": "Zeichnung"
+        },
+        {
+         "fr": "tracer la flèche 1 → 2 → 3 sur le dessin, la prolonger en R ou S, puis vérifier où est le n°4 (en avant → inverser ; ni avant ni arrière → autre méthode)",
+         "en": "draw the 1 → 2 → 3 arrow on the drawing, extend it into an R or S, then check where no. 4 is (front → invert; neither front nor back → other method)",
+         "de": "den Pfeil 1 → 2 → 3 einzeichnen, zu R oder S verlängern, dann prüfen, wo Nr. 4 ist (vorne → umkehren; weder vorne noch hinten → andere Methode)"
+        },
+        {
+         "fr": "très facile et rapide ; pas besoin de vision spatiale",
+         "en": "very easy and fast; no spatial vision needed",
+         "de": "sehr leicht und schnell; kein räumliches Vorstellungsvermögen nötig"
+        },
+        {
+         "fr": "certains ne voient pas comment « tourner » pour obtenir la lettre",
+         "en": "some do not see how to 'turn' to get the letter",
+         "de": "manche sehen nicht, wie man „drehen“ muss, um den Buchstaben zu erhalten"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exemples résolus de configuration absolue",
+     "en": "Worked examples of absolute configuration",
+     "de": "Gelöste Beispiele zur absoluten Konfiguration"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       },
+       {
+        "fr": "Priorités",
+        "en": "Priorities",
+        "de": "Prioritäten"
+       },
+       {
+        "fr": "Position du n°4",
+        "en": "Position of no. 4",
+        "de": "Lage von Nr. 4"
+       },
+       {
+        "fr": "Résultat",
+        "en": "Result",
+        "de": "Ergebnis"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "C* portant F, OH, CH₃, H (cours)",
+         "en": "C* bearing F, OH, CH₃, H (course)",
+         "de": "C* mit F, OH, CH₃, H (Kurs)"
+        },
+        {
+         "fr": "F (Z = 9) > OH (8) > CH₃ (6) > H (1)",
+         "en": "F (Z = 9) > OH (8) > CH₃ (6) > H (1)",
+         "de": "F (Z = 9) > OH (8) > CH₃ (6) > H (1)"
+        },
+        {
+         "fr": "arrière (méthode visuelle / rotations)",
+         "en": "behind (visual / rotation method)",
+         "de": "hinten (visuell / Rotationen)"
+        },
+        {
+         "fr": "sens horaire → R",
+         "en": "clockwise → R",
+         "de": "Uhrzeigersinn → R"
+        }
+       ],
+       [
+        {
+         "fr": "même C*, méthode du dessin, H dessiné en avant",
+         "en": "same C*, drawing method, H drawn in front",
+         "de": "gleiches C*, Zeichenmethode, H vorne gezeichnet"
+        },
+        {
+         "fr": "idem",
+         "en": "same",
+         "de": "gleich"
+        },
+        {
+         "fr": "avant",
+         "en": "front",
+         "de": "vorne"
+        },
+        {
+         "fr": "lu S → inversé en R",
+         "en": "read S → inverted to R",
+         "de": "S abgelesen → zu R umgekehrt"
+        }
+       ],
+       [
+        {
+         "fr": "C* avec Br, Cl, CH₃, H (dessin)",
+         "en": "C* with Br, Cl, CH₃, H (drawing)",
+         "de": "C* mit Br, Cl, CH₃, H (Zeichnung)"
+        },
+        {
+         "fr": "Br > Cl > CH₃ > H",
+         "en": "Br > Cl > CH₃ > H",
+         "de": "Br > Cl > CH₃ > H"
+        },
+        {
+         "fr": "arrière (pointillé)",
+         "en": "behind (dashed)",
+         "de": "hinten (gestrichelt)"
+        },
+        {
+         "fr": "pas d'inversion : R",
+         "en": "no inversion: R",
+         "de": "keine Umkehr: R"
+        }
+       ],
+       [
+        {
+         "fr": "C* avec H dans le plan (ni avant ni arrière)",
+         "en": "C* with H in the plane (neither front nor back)",
+         "de": "C* mit H in der Ebene (weder vorne noch hinten)"
+        },
+        {
+         "fr": "F > COOH > CH₃ > H",
+         "en": "F > COOH > CH₃ > H",
+         "de": "F > COOH > CH₃ > H"
+        },
+        {
+         "fr": "dans le plan : piège",
+         "en": "in the plane: trap",
+         "de": "in der Ebene: Falle"
+        },
+        {
+         "fr": "lecture « instinctive » S fausse ; il faut tourner la molécule : R",
+         "en": "'instinctive' reading S is wrong; rotate the molecule: R",
+         "de": "„intuitive“ Ablesung S ist falsch; Molekül drehen: R"
+        }
+       ],
+       [
+        {
+         "fr": "Wooclap Q5 : C* portant NH₂ (avant), H implicite, C(a) lié à O, C, H et C(b) lié à C, H, H",
+         "en": "Wooclap Q5: C* with NH₂ (front), implicit H, C(a) bonded to O, C, H and C(b) bonded to C, H, H",
+         "de": "Wooclap F5: C* mit NH₂ (vorne), implizitem H, C(a) an O, C, H und C(b) an C, H, H"
+        },
+        {
+         "fr": "NH₂ (N) > C(a) (porte O) > C(b) > H",
+         "en": "NH₂ (N) > C(a) (bears O) > C(b) > H",
+         "de": "NH₂ (N) > C(a) (trägt O) > C(b) > H"
+        },
+        {
+         "fr": "H implicitement en arrière (l'amine est en avant)",
+         "en": "H implicitly behind (the amine is in front)",
+         "de": "H implizit hinten (das Amin ist vorne)"
+        },
+        {
+         "fr": "antihoraire, pas d'inversion → S",
+         "en": "anticlockwise, no inversion → S",
+         "de": "gegen den Uhrzeigersinn, keine Umkehr → S"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Seule la position du substituant n°4 décide d'une inversion. Un groupe prioritaire (ex. NH₂) en avant ne change rien. Un H non dessiné est implicite : il pointe à l'opposé des liaisons dessinées en gras.",
+       "en": "Only the position of substituent no. 4 decides an inversion. A priority group (e.g. NH₂) in front changes nothing. An H that is not drawn is implicit: it points opposite to the bonds drawn in bold.",
+       "de": "Nur die Lage von Substituent Nr. 4 entscheidet über eine Umkehr. Eine vorrangige Gruppe (z. B. NH₂) vorne ändert nichts. Ein nicht gezeichnetes H ist implizit: es zeigt entgegengesetzt zu den fett gezeichneten Bindungen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Isomérie Z/E",
+     "en": "Z/E isomerism",
+     "de": "Z/E-Isomerie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une double liaison bloque la rotation : elle permet deux configurations si chacun des deux carbones porte deux substituants différents. On classe les deux substituants de chaque carbone par la règle CIP (plus grand Z prioritaire).",
+       "en": "A double bond blocks rotation: it allows two configurations if each of the two carbons carries two different substituents. The two substituents on each carbon are ranked by the CIP rule (higher Z has priority).",
+       "de": "Eine Doppelbindung blockiert die Drehung: sie erlaubt zwei Konfigurationen, wenn jedes der beiden C zwei verschiedene Substituenten trägt. Die zwei Substituenten jedes C werden nach CIP geordnet (höheres Z hat Vorrang)."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Z (zusammen = ensemble) : les deux substituants prioritaires sont du même côté de la double liaison.",
+        "en": "Z (zusammen = together): the two priority substituents are on the same side of the double bond.",
+        "de": "Z (zusammen): die beiden vorrangigen Substituenten liegen auf derselben Seite der Doppelbindung."
+       },
+       {
+        "fr": "E (entgegen = contre) : ils sont de part et d'autre.",
+        "en": "E (entgegen = opposite): they are on opposite sides.",
+        "de": "E (entgegen): sie liegen auf entgegengesetzten Seiten."
+       },
+       {
+        "fr": "Les isomères Z et E sont des diastéréoisomères (pas images miroir).",
+        "en": "Z and E isomers are diastereomers (not mirror images).",
+        "de": "Z- und E-Isomere sind Diastereomere (keine Spiegelbilder)."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Exemple du cours : configuration Z",
+       "en": "Course example: Z configuration",
+       "de": "Kursbeispiel: Z-Konfiguration"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"220\" y=\"125\" font-size=\"20\" text-anchor=\"middle\">C</text><text class=\"t\" x=\"380\" y=\"125\" font-size=\"20\" text-anchor=\"middle\">C</text><line class=\"s\" x1=\"235\" y1=\"115\" x2=\"365\" y2=\"115\" stroke-width=\"3\" /><line class=\"s\" x1=\"235\" y1=\"125\" x2=\"365\" y2=\"125\" stroke-width=\"3\" /><line class=\"s\" x1=\"210\" y1=\"108\" x2=\"150\" y2=\"60\" stroke-width=\"3\" /><line class=\"s\" x1=\"210\" y1=\"135\" x2=\"150\" y2=\"185\" stroke-width=\"3\" /><line class=\"s\" x1=\"390\" y1=\"108\" x2=\"450\" y2=\"60\" stroke-width=\"3\" /><line class=\"s\" x1=\"390\" y1=\"135\" x2=\"450\" y2=\"185\" stroke-width=\"3\" /><text class=\"t\" x=\"130\" y=\"55\" font-size=\"18\" text-anchor=\"middle\">Br</text><text class=\"t\" x=\"135\" y=\"205\" font-size=\"18\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"470\" y=\"55\" font-size=\"18\" text-anchor=\"middle\">OH</text><text class=\"t\" x=\"470\" y=\"205\" font-size=\"18\" text-anchor=\"middle\">NH₂</text><line class=\"s\" x1=\"110\" y1=\"85\" x2=\"490\" y2=\"85\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text class=\"t\" x=\"300\" y=\"30\" font-size=\"13\" text-anchor=\"middle\" data-k=\"z\"></text><text class=\"tm\" x=\"300\" y=\"245\" font-size=\"12\" text-anchor=\"middle\" data-k=\"p\"></text></svg>",
+      "labels": {
+       "z": {
+        "fr": "Br > H et OH > NH₂ : prioritaires du même côté → Z",
+        "en": "Br > H and OH > NH₂: priority groups on the same side → Z",
+        "de": "Br > H und OH > NH₂: vorrangige Gruppen auf derselben Seite → Z"
+       },
+       "p": {
+        "fr": "Z(Br) = 35 > Z(H) = 1 ; Z(O) = 8 > Z(N) = 7",
+        "en": "Z(Br) = 35 > Z(H) = 1; Z(O) = 8 > Z(N) = 7",
+        "de": "Z(Br) = 35 > Z(H) = 1; Z(O) = 8 > Z(N) = 7"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Le « Z » de la configuration (zusammen) n'a rien à voir avec le numéro atomique Z qui sert à classer. Et Z/E ≠ cis/trans dans tous les cas : on raisonne sur les groupes PRIORITAIRES, pas sur les groupes identiques.",
+       "en": "The 'Z' of the configuration (zusammen) has nothing to do with the atomic number Z used for ranking. And Z/E ≠ cis/trans in every case: reason on the PRIORITY groups, not on identical groups.",
+       "de": "Das „Z“ der Konfiguration (zusammen) hat nichts mit der Ordnungszahl Z zum Ordnen zu tun. Und Z/E ≠ cis/trans in jedem Fall: man argumentiert mit den VORRANGIGEN Gruppen, nicht mit gleichen Gruppen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Représentation de Fischer : règles",
+     "en": "Fischer projection: rules",
+     "de": "Fischer-Projektion: Regeln"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La projection de Fischer est une projection de la représentation de Cram dans le plan de la feuille. Chaque stéréoisomère a une représentation de Fischer unique (avec les conventions ci-dessous), ce qui évite les confusions, et l'énantiomère s'obtient très facilement (on échange gauche et droite partout). Elle est très utilisée pour les sucres et les acides aminés : ce sera souvent la seule représentation donnée.",
+       "en": "The Fischer projection is a projection of the Cram representation onto the plane of the paper. Each stereoisomer has a unique Fischer representation (with the conventions below), which avoids confusion, and the enantiomer is very easy to get (swap left and right everywhere). It is widely used for sugars and amino acids: it will often be the only representation given.",
+       "de": "Die Fischer-Projektion projiziert die Cram-Darstellung in die Papierebene. Jedes Stereoisomer hat (mit den Konventionen unten) eine eindeutige Fischer-Darstellung, was Verwechslungen vermeidet, und das Enantiomer erhält man sehr leicht (überall links und rechts tauschen). Sie wird viel für Zucker und Aminosäuren verwendet: oft ist sie die einzige gegebene Darstellung."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Chaîne verticale = chaîne carbonée la plus longue.",
+        "en": "Vertical chain = longest carbon chain.",
+        "de": "Vertikale Kette = längste Kohlenstoffkette."
+       },
+       {
+        "fr": "Traits verticaux = liaisons dans le plan ou en arrière.",
+        "en": "Vertical lines = bonds in the plane or behind.",
+        "de": "Vertikale Linien = Bindungen in der Ebene oder nach hinten."
+       },
+       {
+        "fr": "Traits horizontaux = liaisons vers l'avant.",
+        "en": "Horizontal lines = bonds pointing forward.",
+        "de": "Horizontale Linien = Bindungen nach vorne."
+       },
+       {
+        "fr": "Groupe carboné le plus oxydé en haut (une double liaison compte pour deux atomes : –CHO est plus oxydé que –CH₂OH).",
+        "en": "Most oxidised carbon group at the top (a double bond counts as two atoms: –CHO is more oxidised than –CH₂OH).",
+        "de": "Am stärksten oxidierte C-Gruppe oben (eine Doppelbindung zählt für zwei Atome: –CHO ist stärker oxidiert als –CH₂OH)."
+       },
+       {
+        "fr": "Groupe carboné le plus hydrogéné en bas.",
+        "en": "Most hydrogenated carbon group at the bottom.",
+        "de": "Am stärksten hydrierte C-Gruppe unten."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Fischer et sa signification en 3D (glycéraldéhyde)",
+       "en": "Fischer and its 3D meaning (glyceraldehyde)",
+       "de": "Fischer und seine 3D-Bedeutung (Glycerinaldehyd)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 270\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"150\" y1=\"40\" x2=\"150\" y2=\"200\" stroke-width=\"3\" /><line class=\"s\" x1=\"70\" y1=\"120\" x2=\"230\" y2=\"120\" stroke-width=\"3\" /><text class=\"t\" x=\"150\" y=\"30\" font-size=\"15\" text-anchor=\"middle\">CHO</text><text class=\"t\" x=\"150\" y=\"222\" font-size=\"15\" text-anchor=\"middle\">CH₂OH</text><text class=\"t\" x=\"50\" y=\"125\" font-size=\"15\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"255\" y=\"125\" font-size=\"15\" text-anchor=\"middle\">OH</text><text class=\"t\" x=\"300\" y=\"125\" font-size=\"24\" text-anchor=\"middle\">⇔</text><text class=\"t\" x=\"450\" y=\"120\" font-size=\"18\" text-anchor=\"middle\">C</text><line class=\"s\" x1=\"450\" y1=\"105\" x2=\"450\" y2=\"50\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><line class=\"s\" x1=\"450\" y1=\"135\" x2=\"450\" y2=\"190\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><polygon class=\"f1\" points=\"440,120 380.0,113.0 380.0,127.0\"/><polygon class=\"f1\" points=\"460,120 520.0,127.0 520.0,113.0\"/><text class=\"t\" x=\"450\" y=\"40\" font-size=\"15\" text-anchor=\"middle\">CHO</text><text class=\"t\" x=\"450\" y=\"210\" font-size=\"15\" text-anchor=\"middle\">CH₂OH</text><text class=\"t\" x=\"365\" y=\"125\" font-size=\"15\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"540\" y=\"125\" font-size=\"15\" text-anchor=\"middle\">OH</text><text class=\"tm\" x=\"150\" y=\"250\" font-size=\"12\" text-anchor=\"middle\" data-k=\"v\"></text><text class=\"tm\" x=\"450\" y=\"250\" font-size=\"12\" text-anchor=\"middle\" data-k=\"c\"></text></svg>",
+      "labels": {
+       "v": {
+        "fr": "projection de Fischer",
+        "en": "Fischer projection",
+        "de": "Fischer-Projektion"
+       },
+       "c": {
+        "fr": "horizontales vers l'avant, verticales vers l'arrière",
+        "en": "horizontals forward, verticals backward",
+        "de": "Horizontale nach vorne, Vertikale nach hinten"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Passage de Cram à Fischer, méthode n°1 (ex. glucose)",
+       "en": "Cram to Fischer, method no. 1 (e.g. glucose)",
+       "de": "Von Cram zu Fischer, Methode Nr. 1 (z. B. Glucose)"
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode n°1",
+       "en": "Method no. 1",
+       "de": "Methode Nr. 1"
+      },
+      "steps": [
+       {
+        "fr": "Se placer sur la chaîne carbonée la plus longue (zigzag de Cram)",
+        "en": "Take the longest carbon chain (Cram zigzag)",
+        "de": "Die längste Kohlenstoffkette wählen (Cram-Zickzack)"
+       },
+       {
+        "fr": "Repérer le carbone le plus oxydé : il ira en haut",
+        "en": "Find the most oxidised carbon: it goes on top",
+        "de": "Das am stärksten oxidierte C finden: es kommt nach oben"
+       },
+       {
+        "fr": "Repérer le plus hydrogéné : il ira en bas",
+        "en": "Find the most hydrogenated: it goes at the bottom",
+        "de": "Das am stärksten hydrierte finden: es kommt nach unten"
+       },
+       {
+        "fr": "Groupes au-dessus de la chaîne : inchangés ; groupes en dessous : inverser plein ↔ pointillé",
+        "en": "Groups above the chain: unchanged; groups below: swap wedge ↔ dash",
+        "de": "Gruppen über der Kette: unverändert; darunter: Keil ↔ Strich tauschen"
+       },
+       {
+        "fr": "Avec le plus oxydé à gauche : traits pleins → à gauche en Fischer, pointillés → à droite",
+        "en": "With the most oxidised on the left: wedges → left in Fischer, dashes → right",
+        "de": "Mit dem oxidiertesten links: Keile → links in Fischer, Striche → rechts"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Méthode n°1 : très facile à comprendre et ne demande pas une bonne vision spatiale, mais prend du temps et devient peu pratique avec des molécules gigantesques.",
+       "en": "Method no. 1: very easy to understand and needs no good spatial vision, but it takes time and becomes impractical with huge molecules.",
+       "de": "Methode Nr. 1: sehr leicht verständlich und ohne gutes räumliches Vorstellungsvermögen, aber zeitaufwendig und bei riesigen Molekülen unpraktisch."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Méthode n°2 : le « bonhomme » (ex. talose)",
+       "en": "Method no. 2: the 'little man' (e.g. talose)",
+       "de": "Methode Nr. 2: das „Männchen“ (z. B. Talose)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On imagine un petit bonhomme couché le long de la chaîne, vu de dessus, la tête toujours vers la fonction la plus oxydée, placé du côté où se trouve le OH étudié (dessus ou dessous de la chaîne). Un OH du côté de sa main gauche va à gauche en Fischer ; du côté de sa main droite, à droite. Pour le talose : C2 (OH en arrière, bonhomme dessus) → gauche ; C4 (même situation) → gauche ; C3 (OH dessous et en avant, bonhomme dessous) → gauche ; C5 (OH dessous et en arrière) → droite.",
+       "en": "Imagine a little man lying along the chain, seen from above, head always towards the most oxidised function, placed on the side of the OH being studied (above or below the chain). An OH on his left-hand side goes left in Fischer; on his right-hand side, right. For talose: C2 (OH behind, man above) → left; C4 (same) → left; C3 (OH below and in front, man below) → left; C5 (OH below and behind) → right.",
+       "de": "Man stellt sich ein Männchen vor, das entlang der Kette liegt, von oben gesehen, Kopf immer zur oxidiertesten Funktion, auf der Seite der betrachteten OH (über oder unter der Kette). Eine OH auf seiner linken Hand kommt in Fischer nach links, auf seiner rechten nach rechts. Für Talose: C2 (OH hinten, Männchen oben) → links; C4 (ebenso) → links; C3 (OH unten und vorne, Männchen unten) → links; C5 (OH unten und hinten) → rechts."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Référence fixe si vous ne « voyez » pas dans l'espace : quand l'élément le plus oxydé est à gauche en Cram, les groupes en bas et en avant (ou en haut et en arrière) passent à droite en Fischer. Méthode du bonhomme : très rapide une fois maîtrisée, utile pour les molécules complexes, mais demande vision spatiale et entraînement.",
+       "en": "Fixed reference if you cannot 'see' in space: when the most oxidised element is on the left in Cram, groups at the bottom and in front (or at the top and behind) go to the right in Fischer. Little-man method: very fast once mastered, useful for complex molecules, but needs spatial vision and practice.",
+       "de": "Feste Referenz, wenn man räumlich nicht „sieht“: ist das oxidierteste Element in Cram links, kommen Gruppen unten-vorne (oder oben-hinten) in Fischer nach rechts. Männchen-Methode: sehr schnell, wenn beherrscht, nützlich bei komplexen Molekülen, braucht aber räumliches Vorstellungsvermögen und Übung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Configuration absolue à partir de Fischer",
+     "en": "Absolute configuration from Fischer",
+     "de": "Absolute Konfiguration aus Fischer"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Fischer permet de déterminer R/S sans visualiser la 3D : on classe les substituants par CIP directement sur la projection, puis on lit 1 → 2 → 3 sur le papier.",
+       "en": "Fischer lets you determine R/S without visualising 3D: rank the substituents by CIP directly on the projection, then read 1 → 2 → 3 on the paper.",
+       "de": "Mit Fischer bestimmt man R/S ohne 3D-Vorstellung: die Substituenten direkt auf der Projektion nach CIP ordnen, dann 1 → 2 → 3 auf dem Papier ablesen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Où est le n°4 ?",
+        "en": "Where is no. 4?",
+        "de": "Wo ist Nr. 4?"
+       },
+       {
+        "fr": "Sa position réelle",
+        "en": "Its real position",
+        "de": "Seine tatsächliche Lage"
+       },
+       {
+        "fr": "Que faire ?",
+        "en": "What to do?",
+        "de": "Was tun?"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "sur la chaîne verticale (haut ou bas)",
+         "en": "on the vertical chain (top or bottom)",
+         "de": "auf der vertikalen Kette (oben oder unten)"
+        },
+        {
+         "fr": "en arrière",
+         "en": "behind",
+         "de": "hinten"
+        },
+        {
+         "fr": "la configuration lue est la vraie (ex. du cours : S)",
+         "en": "the configuration read is the real one (course example: S)",
+         "de": "die abgelesene Konfiguration ist die echte (Kursbeispiel: S)"
+        }
+       ],
+       [
+        {
+         "fr": "sur un trait horizontal",
+         "en": "on a horizontal line",
+         "de": "auf einer horizontalen Linie"
+        },
+        {
+         "fr": "en avant",
+         "en": "in front",
+         "de": "vorne"
+        },
+        {
+         "fr": "inverser la configuration lue (ex. du cours : R lu → S)",
+         "en": "invert the configuration read (course example: R read → S)",
+         "de": "die abgelesene Konfiguration umkehren (Kursbeispiel: R abgelesen → S)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Dans les sucres et acides aminés, H est presque toujours sur un trait horizontal : on lit, puis on inverse.",
+       "en": "In sugars and amino acids, H is almost always on a horizontal line: read, then invert.",
+       "de": "Bei Zuckern und Aminosäuren steht H fast immer auf einer horizontalen Linie: ablesen, dann umkehren."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Nomenclature : cas particuliers des sucres et acides aminés",
+     "en": "Nomenclature: special cases of sugars and amino acids",
+     "de": "Nomenklatur: Sonderfälle Zucker und Aminosäuren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Sucres : en projection de Fischer, on regarde le OH du dernier carbone asymétrique (le plus éloigné de la fonction la plus oxydée). OH à Droite → série D ; OH à gauche (Left) → série L. Les oses naturels sont de la série D.",
+       "en": "Sugars: in Fischer projection, look at the OH of the last asymmetric carbon (farthest from the most oxidised function). OH on the right (D for 'droite') → D series; OH on the left → L series. Natural sugars belong to the D series.",
+       "de": "Zucker: in der Fischer-Projektion betrachtet man die OH am letzten asymmetrischen C (am weitesten von der oxidiertesten Funktion). OH rechts (D, „dexter“) → D-Reihe; OH links (L, „laevus“) → L-Reihe. Natürliche Zucker gehören zur D-Reihe."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Acides aminés : en Fischer (COOH en haut), on regarde le NH₂ du premier carbone asymétrique (le carbone α). NH₂ à droite → série D ; NH₂ à gauche → série L. Les acides aminés naturels (des protéines des eucaryotes) sont de la série L.",
+       "en": "Amino acids: in Fischer (COOH on top), look at the NH₂ of the first asymmetric carbon (the α carbon). NH₂ on the right → D series; NH₂ on the left → L series. Natural amino acids (of eukaryotic proteins) are L.",
+       "de": "Aminosäuren: in Fischer (COOH oben) betrachtet man die NH₂ am ersten asymmetrischen C (dem α-C). NH₂ rechts → D-Reihe; NH₂ links → L-Reihe. Natürliche Aminosäuren (der Proteine der Eukaryoten) sind L."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "D- et L-glycéraldéhyde",
+       "en": "D- and L-glyceraldehyde",
+       "de": "D- und L-Glycerinaldehyd"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"150\" y=\"58\" font-size=\"14\" text-anchor=\"middle\">CHO</text><line class=\"s\" x1=\"150\" y1=\"65\" x2=\"150\" y2=\"145\" stroke-width=\"2\" /><line class=\"s\" x1=\"105\" y1=\"105.0\" x2=\"195\" y2=\"105.0\" stroke-width=\"2\" /><text class=\"t\" x=\"88\" y=\"110.0\" font-size=\"13\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"212\" y=\"110.0\" font-size=\"13\" text-anchor=\"middle\">OH</text><text class=\"t\" x=\"150\" y=\"162\" font-size=\"14\" text-anchor=\"middle\">CH₂OH</text><text class=\"t\" x=\"450\" y=\"58\" font-size=\"14\" text-anchor=\"middle\">CHO</text><line class=\"s\" x1=\"450\" y1=\"65\" x2=\"450\" y2=\"145\" stroke-width=\"2\" /><line class=\"s\" x1=\"405\" y1=\"105.0\" x2=\"495\" y2=\"105.0\" stroke-width=\"2\" /><text class=\"t\" x=\"388\" y=\"110.0\" font-size=\"13\" text-anchor=\"middle\">HO</text><text class=\"t\" x=\"512\" y=\"110.0\" font-size=\"13\" text-anchor=\"middle\">H</text><text class=\"t\" x=\"450\" y=\"162\" font-size=\"14\" text-anchor=\"middle\">CH₂OH</text><text class=\"t\" x=\"150\" y=\"200\" font-size=\"13\" text-anchor=\"middle\" data-k=\"d\"></text><text class=\"t\" x=\"450\" y=\"200\" font-size=\"13\" text-anchor=\"middle\" data-k=\"l\"></text><text class=\"tm\" x=\"300\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cap\"></text></svg>",
+      "labels": {
+       "d": {
+        "fr": "série D : OH à droite",
+        "en": "D series: OH on the right",
+        "de": "D-Reihe: OH rechts"
+       },
+       "l": {
+        "fr": "série L : OH à gauche",
+        "en": "L series: OH on the left",
+        "de": "L-Reihe: OH links"
+       },
+       "cap": {
+        "fr": "on regarde le dernier C* (ici le seul)",
+        "en": "look at the last C* (here the only one)",
+        "de": "man betrachtet das letzte C* (hier das einzige)"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Notation",
+        "en": "Notation",
+        "de": "Bezeichnung"
+       },
+       {
+        "fr": "Portée",
+        "en": "Scope",
+        "de": "Geltungsbereich"
+       },
+       {
+        "fr": "Ce qu'elle désigne",
+        "en": "What it denotes",
+        "de": "Was sie bezeichnet"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "(+) / (−)",
+         "en": "(+) / (−)",
+         "de": "(+) / (−)"
+        },
+        {
+         "fr": "générale",
+         "en": "general",
+         "de": "allgemein"
+        },
+        {
+         "fr": "le pouvoir rotatoire de la molécule (mesuré)",
+         "en": "the molecule's optical rotation (measured)",
+         "de": "das Drehvermögen des Moleküls (gemessen)"
+        }
+       ],
+       [
+        {
+         "fr": "(R) / (S)",
+         "en": "(R) / (S)",
+         "de": "(R) / (S)"
+        },
+        {
+         "fr": "systématique",
+         "en": "systematic",
+         "de": "systematisch"
+        },
+        {
+         "fr": "la configuration absolue d'UN carbone asymétrique, pas d'une molécule",
+         "en": "the absolute configuration of ONE asymmetric carbon, not of a molecule",
+         "de": "die absolute Konfiguration EINES asymmetrischen C, nicht eines Moleküls"
+        }
+       ],
+       [
+        {
+         "fr": "(D) / (L)",
+         "en": "(D) / (L)",
+         "de": "(D) / (L)"
+        },
+        {
+         "fr": "moléculaire, jamais générale (sucres, acides aminés)",
+         "en": "molecular, never general (sugars, amino acids)",
+         "de": "molekular, nie allgemein (Zucker, Aminosäuren)"
+        },
+        {
+         "fr": "la position d'un C* de référence, pour nommer deux énantiomères",
+         "en": "the position of one reference C*, used to name two enantiomers",
+         "de": "die Lage eines Referenz-C*, um zwei Enantiomere zu benennen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Pour passer d'un sucre D à son énantiomère L (ex. D-galactose → L-galactose), il faut inverser TOUS les C*, pas seulement celui du groupe de référence (sinon on obtient un diastéréoisomère). Et D/L, R/S et (+)/(−) sont indépendants.",
+       "en": "To go from a D sugar to its L enantiomer (e.g. D-galactose → L-galactose), ALL C* must be inverted, not only the reference one (otherwise you get a diastereomer). And D/L, R/S and (+)/(−) are independent.",
+       "de": "Um von einem D-Zucker zu seinem L-Enantiomer zu kommen (z. B. D-Galactose → L-Galactose), müssen ALLE C* umgekehrt werden, nicht nur das Referenz-C* (sonst entsteht ein Diastereomer). Und D/L, R/S und (+)/(−) sind unabhängig."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ « Tous les oses naturels sont D » et « chez les eucaryotes, tous les acides aminés naturels sont L » sont des généralisations : il existe des oses L naturels (L-fucose, L-arabinose, L-rhamnose) et des acides aminés D libres (D-sérine, D-aspartate). La règle vaut pour la grande majorité des oses et pour les acides aminés incorporés dans les protéines.",
+       "en": "⚠ 'All natural sugars are D' and 'in eukaryotes all natural amino acids are L' are generalisations: natural L-sugars exist (L-fucose, L-arabinose, L-rhamnose) and so do free D-amino acids (D-serine, D-aspartate). The rule holds for most sugars and for amino acids built into proteins.",
+       "de": "⚠ „Alle natürlichen Zucker sind D“ und „bei Eukaryoten sind alle natürlichen Aminosäuren L“ sind Verallgemeinerungen: es gibt natürliche L-Zucker (L-Fucose, L-Arabinose, L-Rhamnose) und freie D-Aminosäuren (D-Serin, D-Aspartat). Die Regel gilt für die meisten Zucker und für die in Proteine eingebauten Aminosäuren."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Tableau récapitulatif des isomères et arbre de décision",
+     "en": "Summary table of isomers and decision tree",
+     "de": "Übersichtstabelle der Isomere und Entscheidungsbaum"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Isomères de constitution",
+        "en": "Constitutional isomers",
+        "de": "Konstitutionsisomere"
+       },
+       {
+        "fr": "Énantiomères",
+        "en": "Enantiomers",
+        "de": "Enantiomere"
+       },
+       {
+        "fr": "Diastéréoisomères",
+        "en": "Diastereomers",
+        "de": "Diastereomere"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Formule brute",
+         "en": "Molecular formula",
+         "de": "Summenformel"
+        },
+        {
+         "fr": "identique",
+         "en": "identical",
+         "de": "gleich"
+        },
+        {
+         "fr": "identique",
+         "en": "identical",
+         "de": "gleich"
+        },
+        {
+         "fr": "identique",
+         "en": "identical",
+         "de": "gleich"
+        }
+       ],
+       [
+        {
+         "fr": "Enchaînement d'atomes",
+         "en": "Connectivity",
+         "de": "Verknüpfung"
+        },
+        {
+         "fr": "différent",
+         "en": "different",
+         "de": "verschieden"
+        },
+        {
+         "fr": "identique",
+         "en": "identical",
+         "de": "gleich"
+        },
+        {
+         "fr": "identique",
+         "en": "identical",
+         "de": "gleich"
+        }
+       ],
+       [
+        {
+         "fr": "Propriétés physico-chimiques",
+         "en": "Physicochemical properties",
+         "de": "Physikalisch-chemische Eigenschaften"
+        },
+        {
+         "fr": "différentes",
+         "en": "different",
+         "de": "verschieden"
+        },
+        {
+         "fr": "identiques (sauf celles liées à la chiralité)",
+         "en": "identical (except chirality-related)",
+         "de": "gleich (außer chiralitätsbezogene)"
+        },
+        {
+         "fr": "différentes",
+         "en": "different",
+         "de": "verschieden"
+        }
+       ],
+       [
+        {
+         "fr": "Superposables",
+         "en": "Superimposable",
+         "de": "Deckungsgleich"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        }
+       ],
+       [
+        {
+         "fr": "Images dans un miroir plan",
+         "en": "Mirror images",
+         "de": "Spiegelbilder"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        },
+        {
+         "fr": "oui",
+         "en": "yes",
+         "de": "ja"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        }
+       ],
+       [
+        {
+         "fr": "Carbones asymétriques",
+         "en": "Asymmetric carbons",
+         "de": "Asymmetrische C"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        },
+        {
+         "fr": "tous inversés",
+         "en": "all inverted",
+         "de": "alle umgekehrt"
+        },
+        {
+         "fr": "un ou plusieurs inversés, mais pas tous",
+         "en": "one or more inverted, but not all",
+         "de": "eines oder mehrere umgekehrt, aber nicht alle"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Arbre de décision (Extras)",
+       "en": "Decision tree (Extras)",
+       "de": "Entscheidungsbaum (Extras)"
+      },
+      "steps": [
+       {
+        "fr": "Molécules superposables ? Oui → même molécule (structures identiques)",
+        "en": "Superimposable? Yes → same molecule (identical structures)",
+        "de": "Deckungsgleich? Ja → dasselbe Molekül"
+       },
+       {
+        "fr": "Non → même enchaînement d'atomes ? Non → isomères de constitution (mêmes groupes caractéristiques ? oui : de position/squelette ; non : de fonction)",
+        "en": "No → same connectivity? No → constitutional isomers (same characteristic groups? yes: positional/skeletal; no: functional)",
+        "de": "Nein → gleiche Verknüpfung? Nein → Konstitutionsisomere (gleiche charakteristische Gruppen? ja: Stellung/Gerüst; nein: Funktion)"
+       },
+       {
+        "fr": "Oui → stéréoisomères : passage par simple rotation autour de liaisons simples ? Oui → conformation",
+        "en": "Yes → stereoisomers: interconvert by rotation about single bonds? Yes → conformation",
+        "de": "Ja → Stereoisomere: Übergang durch Drehung um Einfachbindungen? Ja → Konformation"
+       },
+       {
+        "fr": "Non → configuration : images miroir ? Oui → énantiomères ; non → diastéréoisomères",
+        "en": "No → configuration: mirror images? Yes → enantiomers; no → diastereomers",
+        "de": "Nein → Konfiguration: Spiegelbilder? Ja → Enantiomere; nein → Diastereomere"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercice corrigé : étude complète d'une molécule",
+     "en": "Worked exercise: full study of a molecule",
+     "de": "Gelöste Übung: vollständige Untersuchung eines Moleküls"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'exercice de fin de cours enchaîne toutes les compétences sur la « molécule 1 », un acide butanoïque substitué : HOOC–C3H(OH)–C2H(Br)–CH₃ dans la numérotation de l'exercice (C3 porte OH et COOH, C2 porte Br et CH₃), dessiné en Cram avec les deux H en arrière.",
+       "en": "The end-of-course exercise chains all the skills on 'molecule 1', a substituted butanoic acid: HOOC–C3H(OH)–C2H(Br)–CH₃ in the exercise's numbering (C3 carries OH and COOH, C2 carries Br and CH₃), drawn in Cram with both H atoms behind.",
+       "de": "Die Abschlussübung verbindet alle Fertigkeiten am „Molekül 1“, einer substituierten Butansäure: HOOC–C3H(OH)–C2H(Br)–CH₃ in der Nummerierung der Übung (C3 trägt OH und COOH, C2 trägt Br und CH₃), in Cram mit beiden H hinten gezeichnet."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Molécule 1 (schéma simplifié)",
+       "en": "Molecule 1 (simplified drawing)",
+       "de": "Molekül 1 (vereinfachte Zeichnung)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"150\" y=\"110\" font-size=\"15\" text-anchor=\"middle\">C3</text><text class=\"t\" x=\"290\" y=\"110\" font-size=\"15\" text-anchor=\"middle\">C2</text><line class=\"s\" x1=\"170\" y1=\"105\" x2=\"270\" y2=\"105\" stroke-width=\"3\" /><text class=\"t\" x=\"90\" y=\"50\" font-size=\"15\" text-anchor=\"middle\">HO</text><line class=\"s\" x1=\"140\" y1=\"95\" x2=\"105\" y2=\"60\" stroke-width=\"2\" /><text class=\"t\" x=\"80\" y=\"175\" font-size=\"15\" text-anchor=\"middle\">HOOC</text><line class=\"s\" x1=\"140\" y1=\"120\" x2=\"100\" y2=\"160\" stroke-width=\"2\" /><text class=\"t\" x=\"350\" y=\"50\" font-size=\"15\" text-anchor=\"middle\">CH₃</text><line class=\"s\" x1=\"300\" y1=\"95\" x2=\"335\" y2=\"60\" stroke-width=\"2\" /><text class=\"t\" x=\"355\" y=\"175\" font-size=\"15\" text-anchor=\"middle\">Br</text><line class=\"s\" x1=\"300\" y1=\"120\" x2=\"340\" y2=\"160\" stroke-width=\"2\" /><line class=\"s\" x1=\"150\" y1=\"120\" x2=\"150\" y2=\"150\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"150\" y=\"168\" font-size=\"14\" text-anchor=\"middle\">H</text><line class=\"s\" x1=\"290\" y1=\"120\" x2=\"290\" y2=\"150\" stroke-width=\"2.5\" stroke-dasharray=\"4 3\"/><text class=\"t\" x=\"290\" y=\"168\" font-size=\"14\" text-anchor=\"middle\">H</text><text class=\"tm\" x=\"220\" y=\"215\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cap\"></text><text class=\"t\" x=\"480\" y=\"80\" font-size=\"13\" text-anchor=\"middle\" data-k=\"c1\"></text><text class=\"t\" x=\"480\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" data-k=\"c2\"></text><text class=\"t\" x=\"480\" y=\"140\" font-size=\"13\" text-anchor=\"middle\" data-k=\"c3\"></text></svg>",
+      "labels": {
+       "cap": {
+        "fr": "les deux H sont en arrière (pointillés)",
+        "en": "both H atoms are behind (dashed)",
+        "de": "beide H sind hinten (gestrichelt)"
+       },
+       "c1": {
+        "fr": "2 C* : C2 et C3",
+        "en": "2 C*: C2 and C3",
+        "de": "2 C*: C2 und C3"
+       },
+       "c2": {
+        "fr": "configuration (2R,3R)",
+        "en": "configuration (2R,3R)",
+        "de": "Konfiguration (2R,3R)"
+       },
+       "c3": {
+        "fr": "chirale",
+        "en": "chiral",
+        "de": "chiral"
+       }
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les 6 questions et leur méthode",
+       "en": "The 6 questions and their method",
+       "de": "Die 6 Fragen und ihre Methode"
+      },
+      "steps": [
+       {
+        "fr": "1) C* : chercher les C à 4 substituants différents → C2 et C3 ; le C du COOH n'en est pas un (C=O)",
+        "en": "1) C*: look for C with 4 different substituents → C2 and C3; the COOH carbon is not one (C=O)",
+        "de": "1) C*: C mit 4 verschiedenen Substituenten suchen → C2 und C3; das COOH-C ist keines (C=O)"
+       },
+       {
+        "fr": "2) Chiralité : pas superposable à son image, ni plan ni centre de symétrie → chirale",
+        "en": "2) Chirality: not superimposable on its image, no plane or centre of symmetry → chiral",
+        "de": "2) Chiralität: nicht deckungsgleich mit Spiegelbild, weder Ebene noch Zentrum → chiral"
+       },
+       {
+        "fr": "3) CIP sur chaque C* : H en arrière → lecture directe → (2R,3R)",
+        "en": "3) CIP on each C*: H behind → direct reading → (2R,3R)",
+        "de": "3) CIP an jedem C*: H hinten → direkte Ablesung → (2R,3R)"
+       },
+       {
+        "fr": "4) Énantiomère : inverser les deux C* → (2S,3S) = molécule A (dessinée avec les H en avant)",
+        "en": "4) Enantiomer: invert both C* → (2S,3S) = molecule A (drawn with H in front)",
+        "de": "4) Enantiomer: beide C* umkehren → (2S,3S) = Molekül A (mit H vorne gezeichnet)"
+       },
+       {
+        "fr": "5) Diastéréoisomères : inverser un seul C* → (2S,3R) et (2R,3S) (molécule B), énantiomères entre eux",
+        "en": "5) Diastereomers: invert one C* only → (2S,3R) and (2R,3S) (molecule B), enantiomers of each other",
+        "de": "5) Diastereomere: nur ein C* umkehren → (2S,3R) und (2R,3S) (Molekül B), zueinander Enantiomere"
+       },
+       {
+        "fr": "6) Newman dans l'axe C2–C3 : décalée gauche (Br et COOH à 60°) → pas la plus stable ; la plus stable est la décalée anti (180°)",
+        "en": "6) Newman along C2–C3: staggered gauche (Br and COOH at 60°) → not the most stable; the most stable is staggered anti (180°)",
+        "de": "6) Newman entlang C2–C3: gestaffelt gauche (Br und COOH bei 60°) → nicht die stabilste; am stabilsten ist gestaffelt anti (180°)"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Dans la molécule A, les liaisons ont été « cassées » pour mettre les H en avant : il faut alors inverser la configuration lue. Ne concluez jamais sur un dessin sans vérifier la position du n°4.",
+       "en": "In molecule A the bonds were 'broken' to put the H atoms in front: the configuration read must then be inverted. Never conclude from a drawing without checking the position of no. 4.",
+       "de": "In Molekül A wurden die Bindungen „gebrochen“, um die H nach vorne zu setzen: die abgelesene Konfiguration muss dann umgekehrt werden. Nie aus einer Zeichnung schließen, ohne die Lage von Nr. 4 zu prüfen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction justifie la chiralité par l'absence d'« axe de symétrie ». Le bon critère est l'absence de plan et de centre de symétrie : une molécule possédant seulement un axe de rotation peut très bien être chirale.",
+       "en": "⚠ The correction justifies chirality by the absence of a 'symmetry axis'. The right criterion is the absence of a plane and a centre of symmetry: a molecule with only a rotation axis can perfectly well be chiral.",
+       "de": "⚠ Die Korrektur begründet die Chiralität mit dem Fehlen einer „Symmetrieachse“. Richtiges Kriterium ist das Fehlen von Symmetrieebene und Symmetriezentrum: ein Molekül mit nur einer Drehachse kann durchaus chiral sein."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Isomères de constitution : même formule brute, enchaînement différent (fonction, squelette, position) ; propriétés différentes.",
+    "en": "Constitutional isomers: same formula, different connectivity (function, skeleton, position); different properties.",
+    "de": "Konstitutionsisomere: gleiche Summenformel, andere Verknüpfung (Funktion, Gerüst, Stellung); andere Eigenschaften."
+   },
+   {
+    "fr": "Tautomérie = déplacement d'un H labile + réarrangement π : deux molécules en équilibre ; ce n'est pas de la mésomérie.",
+    "en": "Tautomerism = shift of a labile H + π rearrangement: two molecules in equilibrium; it is not resonance.",
+    "de": "Tautomerie = Wanderung eines labilen H + π-Umordnung: zwei Moleküle im Gleichgewicht; keine Mesomerie."
+   },
+   {
+    "fr": "Stéréoisomères : même enchaînement, arrangement spatial différent ; configuration (rupture) vs conformation (rotation).",
+    "en": "Stereoisomers: same connectivity, different spatial arrangement; configuration (breaking) vs conformation (rotation).",
+    "de": "Stereoisomere: gleiche Verknüpfung, andere räumliche Anordnung; Konfiguration (Bruch) vs Konformation (Drehung)."
+   },
+   {
+    "fr": "Cram : plein = plan, pointillé = arrière, gras = avant ; Newman : vue dans l'axe d'une liaison simple, carbone avant au centre.",
+    "en": "Cram: plain = plane, dashed = behind, bold = front; Newman: view along a single bond, front carbon at the centre.",
+    "de": "Cram: normal = Ebene, gestrichelt = hinten, fett = vorne; Newman: Blick entlang einer Einfachbindung, vorderes C in der Mitte."
+   },
+   {
+    "fr": "Butane : décalée anti (180°) la plus stable, puis gauche (60°), éclipsée la moins stable (gêne stérique).",
+    "en": "Butane: staggered anti (180°) most stable, then gauche (60°), eclipsed least stable (steric hindrance).",
+    "de": "Butan: gestaffelt anti (180°) am stabilsten, dann gauche (60°), ekliptisch am wenigsten stabil (sterische Hinderung)."
+   },
+   {
+    "fr": "C* = 4 substituants différents ; chiral = non superposable à son image ; seules les molécules chirales dévient la lumière polarisée (+ dextrogyre, − lévogyre).",
+    "en": "C* = 4 different substituents; chiral = not superimposable on its image; only chiral molecules rotate polarised light (+ dextro, − levo).",
+    "de": "C* = 4 verschiedene Substituenten; chiral = nicht deckungsgleich mit Spiegelbild; nur chirale Moleküle drehen polarisiertes Licht (+ rechts, − links)."
+   },
+   {
+    "fr": "Énantiomères : images miroir, mêmes propriétés sauf liées à la chiralité ; racémique (50/50) optiquement inactif par compensation.",
+    "en": "Enantiomers: mirror images, same properties except chirality-related ones; racemate (50/50) optically inactive by compensation.",
+    "de": "Enantiomere: Spiegelbilder, gleiche Eigenschaften außer chiralitätsbezogenen; Racemat (50/50) durch Kompensation optisch inaktiv."
+   },
+   {
+    "fr": "Diastéréoisomères : pas images miroir, propriétés différentes, séparables ; n C* → au plus 2ⁿ stéréoisomères (2ⁿ⁻¹ couples).",
+    "en": "Diastereomers: not mirror images, different properties, separable; n C* → at most 2ⁿ stereoisomers (2ⁿ⁻¹ pairs).",
+    "de": "Diastereomere: keine Spiegelbilder, andere Eigenschaften, trennbar; n C* → höchstens 2ⁿ Stereoisomere (2ⁿ⁻¹ Paare)."
+   },
+   {
+    "fr": "Méso : achiral malgré des C*, plan de symétrie (acide tartrique : 3 stéréoisomères au lieu de 4).",
+    "en": "Meso: achiral despite C*, plane of symmetry (tartaric acid: 3 stereoisomers instead of 4).",
+    "de": "Meso: achiral trotz C*, Symmetrieebene (Weinsäure: 3 statt 4 Stereoisomere)."
+   },
+   {
+    "fr": "CIP : plus grand Z prioritaire ; n°4 en arrière ; horaire = R, antihoraire = S ; n°4 en avant → inverser ; 1 échange inverse, 2 échanges conservent.",
+    "en": "CIP: highest Z first; no. 4 behind; clockwise = R, anticlockwise = S; no. 4 in front → invert; 1 swap inverts, 2 swaps keep.",
+    "de": "CIP: höchstes Z zuerst; Nr. 4 hinten; Uhrzeigersinn = R, gegen = S; Nr. 4 vorne → umkehren; 1 Tausch kehrt um, 2 Täusche erhalten."
+   },
+   {
+    "fr": "Z/E : groupes prioritaires du même côté = Z, opposés = E ; Z et E sont diastéréoisomères.",
+    "en": "Z/E: priority groups same side = Z, opposite = E; Z and E are diastereomers.",
+    "de": "Z/E: vorrangige Gruppen gleiche Seite = Z, gegenüber = E; Z und E sind Diastereomere."
+   },
+   {
+    "fr": "Fischer : verticales en arrière, horizontales en avant, le plus oxydé en haut ; n°4 horizontal → inverser la configuration lue.",
+    "en": "Fischer: verticals back, horizontals front, most oxidised on top; no. 4 horizontal → invert the configuration read.",
+    "de": "Fischer: Vertikale hinten, Horizontale vorne, oxidiertestes oben; Nr. 4 horizontal → abgelesene Konfiguration umkehren."
+   },
+   {
+    "fr": "D/L : OH du dernier C* (sucres) ou NH₂ du C α (acides aminés) à droite = D, à gauche = L ; oses naturels surtout D, acides aminés des protéines L.",
+    "en": "D/L: OH of the last C* (sugars) or NH₂ of the α C (amino acids) on the right = D, on the left = L; natural sugars mostly D, protein amino acids L.",
+    "de": "D/L: OH am letzten C* (Zucker) bzw. NH₂ am α-C (Aminosäuren) rechts = D, links = L; natürliche Zucker meist D, Protein-Aminosäuren L."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Diastéréoisomères (diapo 27)",
+    "claim": {
+     "fr": "Les diastéréoisomères sont facilement séparables « par cristallographie ».",
+     "en": "Diastereomers are easily separated 'by crystallography'.",
+     "de": "Diastereomere lassen sich leicht „durch Kristallographie“ trennen."
+    },
+    "fix": {
+     "fr": "La cristallographie est une méthode de détermination de structure ; la séparation se fait par cristallisation, distillation ou chromatographie.",
+     "en": "Crystallography is a structure-determination method; separation is done by crystallisation, distillation or chromatography.",
+     "de": "Kristallographie ist eine Methode der Strukturbestimmung; getrennt wird durch Kristallisation, Destillation oder Chromatographie."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Correction exercice, Q2",
+    "claim": {
+     "fr": "La molécule 1 est chirale car elle « ne possède pas d'axe de symétrie ».",
+     "en": "Molecule 1 is chiral because it 'has no symmetry axis'.",
+     "de": "Molekül 1 ist chiral, weil es „keine Symmetrieachse hat“."
+    },
+    "fix": {
+     "fr": "Le critère est l'absence de plan et de centre de symétrie (plus généralement d'axe impropre) ; un axe de rotation simple n'empêche pas la chiralité.",
+     "en": "The criterion is the absence of a plane and a centre of symmetry (more generally of an improper axis); a simple rotation axis does not prevent chirality.",
+     "de": "Kriterium ist das Fehlen von Symmetrieebene und -zentrum (allgemein einer Drehspiegelachse); eine einfache Drehachse verhindert Chiralität nicht."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Chiralité (diapo 23)",
+    "claim": {
+     "fr": "La chiralité d'une molécule dépend de sa conformation 3D.",
+     "en": "A molecule's chirality depends on its 3D conformation.",
+     "de": "Die Chiralität eines Moleküls hängt von seiner 3D-Konformation ab."
+    },
+    "fix": {
+     "fr": "Elle dépend de la configuration (arrangement fixe) ; une rotation autour d'une liaison simple ne rend pas une molécule chirale ou achirale.",
+     "en": "It depends on configuration (fixed arrangement); rotation about a single bond does not make a molecule chiral or achiral.",
+     "de": "Sie hängt von der Konfiguration (feste Anordnung) ab; eine Drehung um eine Einfachbindung macht ein Molekül nicht chiral oder achiral."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Nomenclature, sucres et acides aminés",
+    "claim": {
+     "fr": "Tous les oses naturels sont de la série D ; chez les eucaryotes tous les acides aminés naturels sont L.",
+     "en": "All natural sugars are D; in eukaryotes all natural amino acids are L.",
+     "de": "Alle natürlichen Zucker sind D; bei Eukaryoten sind alle natürlichen Aminosäuren L."
+    },
+    "fix": {
+     "fr": "Vrai pour la grande majorité et pour les acides aminés des protéines, mais il existe des oses L naturels (L-fucose, L-arabinose) et des acides aminés D libres (D-sérine).",
+     "en": "True for the vast majority and for protein amino acids, but natural L-sugars (L-fucose, L-arabinose) and free D-amino acids (D-serine) exist.",
+     "de": "Gilt für die große Mehrheit und für Protein-Aminosäuren, es gibt aber natürliche L-Zucker (L-Fucose, L-Arabinose) und freie D-Aminosäuren (D-Serin)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Wooclap Newman/Cram (diapos 18–20)",
+    "claim": {
+     "fr": "Les corrections des questions 3 et 4 sont titrées « Question 1 ».",
+     "en": "The corrections of questions 3 and 4 are headed 'Question 1'.",
+     "de": "Die Korrekturen der Fragen 3 und 4 sind mit „Frage 1“ überschrieben."
+    },
+    "fix": {
+     "fr": "Simple erreur de numérotation : il s'agit des questions 3 (Newman) et 4 (Cram).",
+     "en": "Just a numbering slip: they are questions 3 (Newman) and 4 (Cram).",
+     "de": "Nur ein Nummerierungsfehler: es sind Frage 3 (Newman) und 4 (Cram)."
+    },
+    "kind": "inconsistency"
+   }
+  ]
+ },
  "items": [
   {
    "id": "b02-0040",

@@ -66,7 +66,1732 @@
    "de": "Anreicherungsfaktor = SA-Verhältnis (steigt); Ausbeute = GA-Verhältnis × 100 (sinkt); beide ohne Einheit."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Activité enzymatique : cinétique michaelienne, inhibiteurs, purification",
+   "en": "Enzyme activity: Michaelis kinetics, inhibitors, purification",
+   "de": "Enzymaktivität: Michaelis-Kinetik, Inhibitoren, Reinigung"
+  },
+  "intro": {
+   "fr": "Ce chapitre (diaporama de tutorat, cours 4) explique comment mesurer et décrire l’activité d’une enzyme : courbes primaire et secondaire, constantes Km, kcat et kcat/Km, équation de Michaelis-Menten et représentation de Lineweaver-Burk, effets des inhibiteurs, puis suivi d’une purification. Des exercices sur la protéase Mpro du SARS-CoV-2 servent d’application.",
+   "en": "This chapter (tutoring slides, lecture 4) explains how to measure and describe enzyme activity: primary and secondary curves, the constants Km, kcat and kcat/Km, the Michaelis–Menten equation and the Lineweaver–Burk plot, the effects of inhibitors, then monitoring a purification. Exercises on the SARS-CoV-2 Mpro protease serve as applications.",
+   "de": "Dieses Kapitel (Tutoriumsfolien, Vorlesung 4) erklärt, wie man Enzymaktivität misst und beschreibt: Primär- und Sekundärkurve, die Konstanten Km, kcat und kcat/Km, die Michaelis-Menten-Gleichung und die Lineweaver-Burk-Darstellung, die Wirkung von Inhibitoren und die Verfolgung einer Reinigung. Übungen zur SARS-CoV-2-Protease Mpro dienen als Anwendung."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "1. Courbe primaire [P] = f(t)",
+     "en": "1. Primary curve [P] = f(t)",
+     "de": "1. Primärkurve [P] = f(t)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La courbe primaire suit la concentration de produit [P] au cours du temps pour UNE réaction (une concentration de substrat donnée). La vitesse initiale v₀ est la pente de la tangente à l’origine : elle caractérise la phase initiale de la réaction.",
+       "en": "The primary curve follows the product concentration [P] over time for ONE reaction (one given substrate concentration). The initial rate v₀ is the slope of the tangent at the origin: it characterises the initial phase of the reaction.",
+       "de": "Die Primärkurve verfolgt die Produktkonzentration [P] über die Zeit für EINE Reaktion (eine gegebene Substratkonzentration). Die Anfangsgeschwindigkeit v₀ ist die Steigung der Tangente im Ursprung: Sie kennzeichnet die Anfangsphase der Reaktion."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Courbe primaire",
+       "en": "Primary curve",
+       "de": "Primärkurve"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"60\" y1=\"210\" x2=\"560\" y2=\"210\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"60\" y1=\"210\" x2=\"60\" y2=\"20\" stroke-width=\"1.5\"/>\n<path class=\"s\" fill=\"none\" stroke-width=\"2.5\" d=\"M60,210 L200,110 C260,68 330,52 420,48 L550,47\"/>\n<line class=\"s\" x1=\"60\" y1=\"210\" x2=\"270\" y2=\"60\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/>\n<line class=\"s\" x1=\"60\" y1=\"47\" x2=\"560\" y2=\"47\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\"0.6\"/>\n<text class=\"t\" x=\"20\" y=\"30\" font-size=\"13\">[P]</text><text class=\"t\" x=\"545\" y=\"230\" font-size=\"13\">t</text>\n<text class=\"t\" x=\"215\" y=\"150\" font-size=\"13\" data-k=\"lin\"></text>\n<text class=\"t\" x=\"95\" y=\"100\" font-size=\"13\" data-k=\"tan\"></text>\n<text class=\"t\" x=\"420\" y=\"38\" font-size=\"13\" data-k=\"eq\"></text>\n</svg>",
+      "labels": {
+       "lin": {
+        "fr": "phase linéaire (état stationnaire)",
+        "en": "linear phase (steady state)",
+        "de": "lineare Phase (Fließgleichgewicht)"
+       },
+       "tan": {
+        "fr": "tangente à l’origine : v₀",
+        "en": "tangent at origin: v₀",
+        "de": "Tangente im Ursprung: v₀"
+       },
+       "eq": {
+        "fr": "plateau : équilibre",
+        "en": "plateau: equilibrium",
+        "de": "Plateau: Gleichgewicht"
+       }
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Phases d’une courbe primaire",
+       "en": "Phases of a primary curve",
+       "de": "Phasen einer Primärkurve"
+      },
+      "steps": [
+       {
+        "fr": "pré-état stationnaire très bref (formation de ES)",
+        "en": "very short pre-steady state (ES forms)",
+        "de": "sehr kurzer Prä-Steady-State (ES entsteht)"
+       },
+       {
+        "fr": "état stationnaire : [ES] constant, [P] croît linéairement → on mesure v₀",
+        "en": "steady state: [ES] constant, [P] rises linearly → v₀ is measured",
+        "de": "Fließgleichgewicht: [ES] konstant, [P] steigt linear → v₀ wird gemessen"
+       },
+       {
+        "fr": "ralentissement (substrat consommé)",
+        "en": "slowing down (substrate consumed)",
+        "de": "Verlangsamung (Substrat verbraucht)"
+       },
+       {
+        "fr": "plateau = équilibre de la réaction",
+        "en": "plateau = reaction equilibrium",
+        "de": "Plateau = Reaktionsgleichgewicht"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Il n’y a PAS de proportionnalité directe entre [S]₀ et v₀ : doubler [S]₀ ne double pas v₀ (l’enzyme finit par saturer).",
+       "en": "There is NO direct proportionality between [S]₀ and v₀: doubling [S]₀ does not double v₀ (the enzyme eventually saturates).",
+       "de": "Es gibt KEINE direkte Proportionalität zwischen [S]₀ und v₀: Verdoppelt man [S]₀, verdoppelt sich v₀ nicht (das Enzym sättigt)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2. Courbe secondaire v₀ = f([S])",
+     "en": "2. Secondary curve v₀ = f([S])",
+     "de": "2. Sekundärkurve v₀ = f([S])"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La courbe secondaire rassemble les vitesses initiales de nombreuses expériences menées à différentes concentrations de substrat. Elle a une forme d’hyperbole. Quand [S] est très élevée, tous les sites actifs sont occupés : c’est la saturation, la vitesse est constante et maximale (Vmax).",
+       "en": "The secondary curve gathers the initial rates of many experiments run at different substrate concentrations. It is hyperbolic. When [S] is very high, all active sites are occupied: this is saturation, the rate is constant and maximal (Vmax).",
+       "de": "Die Sekundärkurve fasst die Anfangsgeschwindigkeiten vieler Versuche bei verschiedenen Substratkonzentrationen zusammen. Sie ist hyperbelförmig. Bei sehr hohem [S] sind alle aktiven Zentren besetzt: Sättigung, die Geschwindigkeit ist konstant und maximal (Vmax)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Courbe secondaire (exemple Mpro : Vmax = 120, Km = 10 µM)",
+       "en": "Secondary curve (Mpro example: Vmax = 120, Km = 10 µM)",
+       "de": "Sekundärkurve (Beispiel Mpro: Vmax = 120, Km = 10 µM)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"60\" y1=\"210\" x2=\"570\" y2=\"210\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"60\" y1=\"210\" x2=\"60\" y2=\"15\" stroke-width=\"1.5\"/>\n<polyline class=\"s\" fill=\"none\" stroke-width=\"2.5\" points=\"60,210 64,195 69,182 78,162 87,147 96,135 105,126 118,115 132,107 150,98 172,90 195,84 240,76 285,70 330,66 375,63 420,61 465,59 510,57 555,56\"/>\n<line class=\"s\" x1=\"60\" y1=\"42\" x2=\"570\" y2=\"42\" stroke-width=\"1\" stroke-dasharray=\"6 4\"/>\n<line class=\"s\" x1=\"60\" y1=\"126\" x2=\"105\" y2=\"126\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n<line class=\"s\" x1=\"105\" y1=\"126\" x2=\"105\" y2=\"210\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/>\n<text class=\"t\" x=\"10\" y=\"46\" font-size=\"13\">Vmax</text><text class=\"t\" x=\"5\" y=\"130\" font-size=\"13\">Vmax/2</text>\n<text class=\"t\" x=\"97\" y=\"228\" font-size=\"13\">Km</text>\n<text class=\"t\" x=\"510\" y=\"228\" font-size=\"13\">[S]</text><text class=\"t\" x=\"70\" y=\"20\" font-size=\"13\">v₀</text>\n<text class=\"t\" x=\"330\" y=\"34\" font-size=\"13\" data-k=\"sat\"></text>\n</svg>",
+      "labels": {
+       "sat": {
+        "fr": "saturation : tous les sites occupés",
+        "en": "saturation: all sites occupied",
+        "de": "Sättigung: alle Zentren besetzt"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Courbe Secondaire = Substrat en abscisse ; courbe primaire = temps en abscisse.",
+       "en": "Secondary curve = Substrate on the x-axis; primary curve = time on the x-axis.",
+       "de": "Sekundärkurve = Substrat auf der x-Achse; Primärkurve = Zeit auf der x-Achse."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Le plateau d’une courbe SECONDAIRE n’est pas l’équilibre de la réaction (on n’y étudie que des vitesses initiales) : c’est la saturation de l’enzyme. Vmax dépend de [E], donc des conditions expérimentales.",
+       "en": "The plateau of a SECONDARY curve is not the reaction equilibrium (only initial rates are studied): it is enzyme saturation. Vmax depends on [E], hence on experimental conditions.",
+       "de": "Das Plateau einer SEKUNDÄRkurve ist nicht das Reaktionsgleichgewicht (es werden nur Anfangsgeschwindigkeiten betrachtet): Es ist die Enzymsättigung. Vmax hängt von [E] ab, also von den Versuchsbedingungen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "3. Constantes : Km et hypothèse du quasi-équilibre",
+     "en": "3. Constants: Km and the quasi-equilibrium hypothesis",
+     "de": "3. Konstanten: Km und Quasi-Gleichgewichtsannahme"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Schéma réactionnel",
+       "en": "Reaction scheme",
+       "de": "Reaktionsschema"
+      },
+      "steps": [
+       {
+        "fr": "E + S",
+        "en": "E + S",
+        "de": "E + S"
+       },
+       {
+        "fr": "⇌ (k₁ / k₋₁)",
+        "en": "⇌ (k₁ / k₋₁)",
+        "de": "⇌ (k₁ / k₋₁)"
+       },
+       {
+        "fr": "ES",
+        "en": "ES",
+        "de": "ES"
+       },
+       {
+        "fr": "→ (k₂)",
+        "en": "→ (k₂)",
+        "de": "→ (k₂)"
+       },
+       {
+        "fr": "E + P",
+        "en": "E + P",
+        "de": "E + P"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Km (constante de Michaelis) est la concentration de substrat (en mol·L⁻¹) pour laquelle v = Vmax/2 : c’est la demi-saturation de l’enzyme. Elle sert à comparer les affinités de différents couples enzyme-substrat : plus Km est faible, plus l’affinité est grande (dans l’hypothèse du quasi-équilibre).",
+       "en": "Km (Michaelis constant) is the substrate concentration (in mol·L⁻¹) at which v = Vmax/2: half-saturation of the enzyme. It is used to compare the affinities of different enzyme–substrate pairs: the lower Km, the higher the affinity (under the quasi-equilibrium hypothesis).",
+       "de": "Km (Michaelis-Konstante) ist die Substratkonzentration (in mol·L⁻¹), bei der v = Vmax/2: Halbsättigung des Enzyms. Sie dient zum Vergleich der Affinitäten verschiedener Enzym-Substrat-Paare: Je kleiner Km, desto größer die Affinität (unter der Quasi-Gleichgewichtsannahme)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Établir Km (état stationnaire : formation de ES = disparition de ES)",
+       "en": "Deriving Km (steady state: ES formation = ES breakdown)",
+       "de": "Herleitung von Km (Fließgleichgewicht: Bildung von ES = Abbau von ES)"
+      },
+      "steps": [
+       {
+        "fr": "k₁[E][S] = k₋₁[ES] + k₂[ES]",
+        "en": "k₁[E][S] = k₋₁[ES] + k₂[ES]",
+        "de": "k₁[E][S] = k₋₁[ES] + k₂[ES]"
+       },
+       {
+        "fr": "[ES](k₋₁ + k₂) = k₁[E][S]",
+        "en": "[ES](k₋₁ + k₂) = k₁[E][S]",
+        "de": "[ES](k₋₁ + k₂) = k₁[E][S]"
+       },
+       {
+        "fr": "Km = (k₋₁ + k₂)/k₁ = [E][S]/[ES]",
+        "en": "Km = (k₋₁ + k₂)/k₁ = [E][S]/[ES]",
+        "de": "Km = (k₋₁ + k₂)/k₁ = [E][S]/[ES]"
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "Si k₂ ≪ k₋₁ :  Km = k₋₁/k₁ = [E][S]/[ES] = K_D",
+      "where": [
+       {
+        "sym": "K_D",
+        "text": {
+         "fr": "constante de dissociation du complexe ES",
+         "en": "dissociation constant of the ES complex",
+         "de": "Dissoziationskonstante des ES-Komplexes"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Hypothèse du quasi-équilibre (théorie de Henri) : transformer S en P prend beaucoup plus de temps que la dissociation de ES. Valable pour la majorité des enzymes ; le modèle de Briggs et Haldane (état stationnaire) est plus rigoureux.",
+       "en": "Quasi-equilibrium hypothesis (Henri’s theory): converting S into P takes much longer than ES dissociation. Valid for most enzymes; the Briggs–Haldane (steady-state) model is more rigorous.",
+       "de": "Quasi-Gleichgewichtsannahme (Henri): Die Umwandlung S → P dauert viel länger als die Dissoziation von ES. Für die meisten Enzyme gültig; das Briggs-Haldane-Modell (Fließgleichgewicht) ist strenger."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Lecture : si le numérateur [E][S] augmente, il y a plus d’enzyme et de substrat libres que de complexe ES : l’affinité diminue. C’est pourquoi on dit que Km varie en sens inverse de l’affinité.",
+       "en": "Reading: if the numerator [E][S] increases, there is more free enzyme and substrate than ES complex: affinity decreases. That is why Km is said to vary inversely with affinity.",
+       "de": "Lesart: Steigt der Zähler [E][S], gibt es mehr freies Enzym und Substrat als ES-Komplex: Die Affinität sinkt. Deshalb sagt man, Km verhalte sich umgekehrt zur Affinität."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo justifie « [ES] constant » par « toutes les enzymes sont fixées à un substrat ». C’est la définition de la SATURATION. L’état stationnaire signifie seulement que ES se forme aussi vite qu’il disparaît (d[ES]/dt = 0), à n’importe quelle [S].",
+       "en": "⚠ The slide justifies “constant [ES]” by “all enzymes are bound to a substrate”. That is the definition of SATURATION. Steady state only means ES forms as fast as it disappears (d[ES]/dt = 0), at any [S].",
+       "de": "⚠ Die Folie begründet „[ES] konstant“ mit „alle Enzyme sind an Substrat gebunden“. Das ist die Definition der SÄTTIGUNG. Fließgleichgewicht bedeutet nur, dass ES so schnell entsteht wie es zerfällt (d[ES]/dt = 0), bei jedem [S]."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ « Km indépendante des conditions expérimentales » : Km ne dépend pas de la quantité d’enzyme (contrairement à Vmax), mais elle varie avec le pH, la température, la force ionique.",
+       "en": "⚠ “Km independent of experimental conditions”: Km does not depend on the amount of enzyme (unlike Vmax), but it varies with pH, temperature and ionic strength.",
+       "de": "⚠ „Km unabhängig von den Versuchsbedingungen“: Km hängt nicht von der Enzymmenge ab (anders als Vmax), ändert sich aber mit pH, Temperatur und Ionenstärke."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercice d’application 1 : Mpro et polyphénols du thé vert",
+     "en": "Application exercise 1: Mpro and green-tea polyphenols",
+     "de": "Anwendungsübung 1: Mpro und Grüntee-Polyphenole"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Contexte : des chercheurs étudient l’activité de la protéase principale (Mpro) du SARS-CoV-2 en présence de polyphénols du thé vert. La figure 1 donne l’activité de Mpro en fonction de [S] (en µM) : plateau à 120 mM/min/mg, demi-vitesse 60 atteinte pour [S] = 10 µM.",
+       "en": "Context: researchers study the activity of the main protease (Mpro) of SARS-CoV-2 with green-tea polyphenols. Figure 1 gives Mpro activity as a function of [S] (in µM): plateau at 120 mM/min/mg, half-rate 60 reached at [S] = 10 µM.",
+       "de": "Kontext: Forscher untersuchen die Aktivität der Hauptprotease (Mpro) von SARS-CoV-2 mit Grüntee-Polyphenolen. Abbildung 1 zeigt die Mpro-Aktivität in Abhängigkeit von [S] (in µM): Plateau bei 120 mM/min/mg, halbe Geschwindigkeit 60 bei [S] = 10 µM."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode de lecture graphique",
+       "en": "Graph-reading method",
+       "de": "Methode des grafischen Ablesens"
+      },
+      "steps": [
+       {
+        "fr": "Identifier les axes : v en fonction de [S] → courbe secondaire",
+        "en": "Identify the axes: v versus [S] → secondary curve",
+        "de": "Achsen bestimmen: v gegen [S] → Sekundärkurve"
+       },
+       {
+        "fr": "Lire le plateau → Vmax = 120 mM/min/mg",
+        "en": "Read the plateau → Vmax = 120 mM/min/mg",
+        "de": "Plateau ablesen → Vmax = 120 mM/min/mg"
+       },
+       {
+        "fr": "Calculer Vmax/2 = 60",
+        "en": "Compute Vmax/2 = 60",
+        "de": "Vmax/2 = 60 berechnen"
+       },
+       {
+        "fr": "Lire l’abscisse correspondante → Km = 10 µmol·L⁻¹",
+        "en": "Read the corresponding abscissa → Km = 10 µmol·L⁻¹",
+        "de": "Zugehörige Abszisse ablesen → Km = 10 µmol·L⁻¹"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Item",
+        "en": "Item",
+        "de": "Item"
+       },
+       {
+        "fr": "Réponse",
+        "en": "Answer",
+        "de": "Antwort"
+       },
+       {
+        "fr": "Justification",
+        "en": "Justification",
+        "de": "Begründung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "A. Courbe secondaire",
+         "en": "A. Secondary curve",
+         "de": "A. Sekundärkurve"
+        },
+        {
+         "fr": "VRAI",
+         "en": "TRUE",
+         "de": "RICHTIG"
+        },
+        {
+         "fr": "v = f([S])",
+         "en": "v = f([S])",
+         "de": "v = f([S])"
+        }
+       ],
+       [
+        {
+         "fr": "B. Km = vitesse à la demi-saturation",
+         "en": "B. Km = rate at half-saturation",
+         "de": "B. Km = Geschwindigkeit bei Halbsättigung"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        },
+        {
+         "fr": "Km est une CONCENTRATION",
+         "en": "Km is a CONCENTRATION",
+         "de": "Km ist eine KONZENTRATION"
+        }
+       ],
+       [
+        {
+         "fr": "C. Km = 10 µmol·L⁻¹",
+         "en": "C. Km = 10 µmol·L⁻¹",
+         "de": "C. Km = 10 µmol·L⁻¹"
+        },
+        {
+         "fr": "VRAI",
+         "en": "TRUE",
+         "de": "RICHTIG"
+        },
+        {
+         "fr": "lecture à Vmax/2",
+         "en": "read at Vmax/2",
+         "de": "bei Vmax/2 abgelesen"
+        }
+       ],
+       [
+        {
+         "fr": "D. Plateau = équilibre",
+         "en": "D. Plateau = equilibrium",
+         "de": "D. Plateau = Gleichgewicht"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        },
+        {
+         "fr": "plateau = saturation",
+         "en": "plateau = saturation",
+         "de": "Plateau = Sättigung"
+        }
+       ],
+       [
+        {
+         "fr": "E. Vmax = 120 mM/min/mg",
+         "en": "E. Vmax = 120 mM/min/mg",
+         "de": "E. Vmax = 120 mM/min/mg"
+        },
+        {
+         "fr": "VRAI",
+         "en": "TRUE",
+         "de": "RICHTIG"
+        },
+        {
+         "fr": "valeur du plateau",
+         "en": "plateau value",
+         "de": "Plateauwert"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Application de l’équation (voir §5) : pour [S] = 30 µM = 3 Km, v = 120 × 30/(10 + 30) = 90 mM/min/mg (¾ de Vmax).",
+       "en": "Applying the equation (see §5): for [S] = 30 µM = 3 Km, v = 120 × 30/(10 + 30) = 90 mM/min/mg (¾ of Vmax).",
+       "de": "Anwendung der Gleichung (siehe §5): Für [S] = 30 µM = 3 Km gilt v = 120 × 30/(10 + 30) = 90 mM/min/mg (¾ von Vmax)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "4. Paramètres catalytiques : kcat et kcat/Km",
+     "en": "4. Catalytic parameters: kcat and kcat/Km",
+     "de": "4. Katalytische Parameter: kcat und kcat/Km"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Paramètre",
+        "en": "Parameter",
+        "de": "Parameter"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       },
+       {
+        "fr": "Utilité",
+        "en": "Use",
+        "de": "Nutzen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Constante catalytique kcat (s⁻¹) — « turnover number », « activité spécifique moléculaire »",
+         "en": "Catalytic constant kcat (s⁻¹) — “turnover number”, “molecular specific activity”",
+         "de": "Katalytische Konstante kcat (s⁻¹) — „Wechselzahl“, „molekulare spezifische Aktivität“"
+        },
+        {
+         "fr": "nombre de molécules de S transformées en P par UNE enzyme, par unité de temps, quand E est saturée par S",
+         "en": "number of S molecules converted to P by ONE enzyme per unit time when E is saturated with S",
+         "de": "Zahl der von EINEM Enzym pro Zeiteinheit in P umgesetzten S-Moleküle bei Sättigung mit S"
+        },
+        {
+         "fr": "plus kcat est élevée, plus S → P est rapide",
+         "en": "the higher kcat, the faster S → P",
+         "de": "je größer kcat, desto schneller S → P"
+        }
+       ],
+       [
+        {
+         "fr": "Efficacité catalytique kcat/Km",
+         "en": "Catalytic efficiency kcat/Km",
+         "de": "Katalytische Effizienz kcat/Km"
+        },
+        {
+         "fr": "pertinente quand [S] ≪ Km ; renseigne à la fois sur l’affinité et le pouvoir catalytique",
+         "en": "relevant when [S] ≪ Km; informs on both affinity and catalytic power",
+         "de": "relevant bei [S] ≪ Km; gibt Auskunft über Affinität und katalytische Leistung"
+        },
+        {
+         "fr": "comparer différents couples ES",
+         "en": "compare different ES pairs",
+         "de": "verschiedene ES-Paare vergleichen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "Vmax = kcat · [E]totale   (kcat = k₂ si ES → E + P en une seule étape)",
+      "where": [
+       {
+        "sym": "[E]totale",
+        "text": {
+         "fr": "concentration totale d’enzyme",
+         "en": "total enzyme concentration",
+         "de": "Gesamtenzymkonzentration"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Méthode : Vmax = 2 × 10⁻⁴ mol·L⁻¹·s⁻¹ et [E]totale = 2 × 10⁻⁶ mol·L⁻¹ → kcat = Vmax/[E]totale = 100 s⁻¹.",
+       "en": "Method: Vmax = 2 × 10⁻⁴ mol·L⁻¹·s⁻¹ and [E]total = 2 × 10⁻⁶ mol·L⁻¹ → kcat = Vmax/[E]total = 100 s⁻¹.",
+       "de": "Methode: Vmax = 2 × 10⁻⁴ mol·L⁻¹·s⁻¹ und [E]gesamt = 2 × 10⁻⁶ mol·L⁻¹ → kcat = Vmax/[E]gesamt = 100 s⁻¹."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Vocabulaire : « activité spécifique moléculaire » = kcat (pas kcat/Km) ; « efficacité catalytique » = kcat/Km (pas kcat).",
+       "en": "Vocabulary: “molecular specific activity” = kcat (not kcat/Km); “catalytic efficiency” = kcat/Km (not kcat).",
+       "de": "Begriffe: „molekulare spezifische Aktivität“ = kcat (nicht kcat/Km); „katalytische Effizienz“ = kcat/Km (nicht kcat)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercice d’application 2 : Km et kcat de Mpro avec 6-Dea ou UNI",
+     "en": "Application exercise 2: Km and kcat of Mpro with 6-Dea or UNI",
+     "de": "Anwendungsübung 2: Km und kcat von Mpro mit 6-Dea oder UNI"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "On teste deux effecteurs sur Mpro, le 6-Deaminosinefungin (6-Dea) et l’UNII-O9H5KY11SV (UNI) ; la cinétique suit l’hypothèse du quasi-équilibre (Km reflète donc l’affinité).",
+       "en": "Two effectors are tested on Mpro, 6-deaminosinefungin (6-Dea) and UNII-O9H5KY11SV (UNI); kinetics follow the quasi-equilibrium hypothesis (so Km reflects affinity).",
+       "de": "Zwei Effektoren werden an Mpro getestet, 6-Deaminosinefungin (6-Dea) und UNII-O9H5KY11SV (UNI); die Kinetik folgt der Quasi-Gleichgewichtsannahme (Km spiegelt also die Affinität)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Condition",
+        "en": "Condition",
+        "de": "Bedingung"
+       },
+       {
+        "fr": "Km",
+        "en": "Km",
+        "de": "Km"
+       },
+       {
+        "fr": "kcat (s⁻¹)",
+        "en": "kcat (s⁻¹)",
+        "de": "kcat (s⁻¹)"
+       },
+       {
+        "fr": "kcat/Km",
+        "en": "kcat/Km",
+        "de": "kcat/Km"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Mpro seule",
+         "en": "Mpro alone",
+         "de": "Mpro allein"
+        },
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        },
+        {
+         "fr": "100",
+         "en": "100",
+         "de": "100"
+        },
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        }
+       ],
+       [
+        {
+         "fr": "Mpro + 6-Dea",
+         "en": "Mpro + 6-Dea",
+         "de": "Mpro + 6-Dea"
+        },
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        },
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        }
+       ],
+       [
+        {
+         "fr": "Mpro + UNI",
+         "en": "Mpro + UNI",
+         "de": "Mpro + UNI"
+        },
+        {
+         "fr": "50",
+         "en": "50",
+         "de": "50"
+        },
+        {
+         "fr": "100",
+         "en": "100",
+         "de": "100"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "A. « kcat avec UNI > kcat avec 6-Dea, reflétant une affinité inférieure » : FAUX — kcat mesure la vitesse de transformation, pas l’affinité (c’est Km).",
+        "en": "A. “kcat with UNI > kcat with 6-Dea, reflecting lower affinity”: FALSE — kcat measures conversion speed, not affinity (that is Km).",
+        "de": "A. „kcat mit UNI > kcat mit 6-Dea, was geringere Affinität zeigt“: FALSCH — kcat misst die Umsatzgeschwindigkeit, nicht die Affinität (das ist Km)."
+       },
+       {
+        "fr": "B. « efficacité avec 6-Dea = 10 s⁻¹ » : FAUX — c’est kcat qui vaut 10 s⁻¹ ; kcat/Km = 10/10 = 1.",
+        "en": "B. “efficiency with 6-Dea = 10 s⁻¹”: FALSE — it is kcat that is 10 s⁻¹; kcat/Km = 10/10 = 1.",
+        "de": "B. „Effizienz mit 6-Dea = 10 s⁻¹“: FALSCH — kcat beträgt 10 s⁻¹; kcat/Km = 10/10 = 1."
+       },
+       {
+        "fr": "C. « efficacité 5 fois supérieure sans UNI » : VRAI — 100/10 = 10 contre 100/50 = 2.",
+        "en": "C. “efficiency 5 times higher without UNI”: TRUE — 100/10 = 10 versus 100/50 = 2.",
+        "de": "C. „Effizienz ohne UNI 5-mal höher“: RICHTIG — 100/10 = 10 gegenüber 100/50 = 2."
+       },
+       {
+        "fr": "D. « Vmax = Km × [E]totale » : FAUX — par les unités, concentration × concentration n’est pas une vitesse ; Vmax = k₂ × [E]totale.",
+        "en": "D. “Vmax = Km × [E]total”: FALSE — by units, concentration × concentration is not a rate; Vmax = k₂ × [E]total.",
+        "de": "D. „Vmax = Km × [E]gesamt“: FALSCH — von den Einheiten her ist Konzentration × Konzentration keine Geschwindigkeit; Vmax = k₂ × [E]gesamt."
+       },
+       {
+        "fr": "E. « activité spécifique moléculaire = kcat/Km » : FAUX — c’est kcat.",
+        "en": "E. “molecular specific activity = kcat/Km”: FALSE — it is kcat.",
+        "de": "E. „molekulare spezifische Aktivität = kcat/Km“: FALSCH — das ist kcat."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Bien distinguer les constantes de vitesse des étapes (k₁, k₋₁, k₂) des constantes enzymatiques (Km, K_D, kcat). Profils observés : UNI augmente Km sans changer kcat (type compétitif) ; 6-Dea diminue kcat sans changer Km (type non compétitif).",
+       "en": "Distinguish the step rate constants (k₁, k₋₁, k₂) from the enzyme constants (Km, K_D, kcat). Observed profiles: UNI raises Km without changing kcat (competitive type); 6-Dea lowers kcat without changing Km (non-competitive type).",
+       "de": "Die Geschwindigkeitskonstanten der Schritte (k₁, k₋₁, k₂) von den Enzymkonstanten (Km, K_D, kcat) unterscheiden. Beobachtete Profile: UNI erhöht Km ohne kcat zu ändern (kompetitiver Typ); 6-Dea senkt kcat ohne Km zu ändern (nichtkompetitiver Typ)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction écrit « kcat/Km = 10/10 = 1 » sans unité : l’efficacité catalytique a une unité (concentration⁻¹·temps⁻¹), ici µM⁻¹·s⁻¹ si Km est en µM.",
+       "en": "⚠ The key writes “kcat/Km = 10/10 = 1” without a unit: catalytic efficiency has a unit (concentration⁻¹·time⁻¹), here µM⁻¹·s⁻¹ if Km is in µM.",
+       "de": "⚠ Die Lösung schreibt „kcat/Km = 10/10 = 1“ ohne Einheit: Die katalytische Effizienz hat eine Einheit (Konzentration⁻¹·Zeit⁻¹), hier µM⁻¹·s⁻¹, wenn Km in µM angegeben ist."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "5. Équation de Michaelis-Menten",
+     "en": "5. Michaelis–Menten equation",
+     "de": "5. Michaelis-Menten-Gleichung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Objectif : relier v₀, Vmax, [S] et Km. On part de Km[ES] = [E][S], de la conservation de l’enzyme et de l’excès de substrat.",
+       "en": "Goal: relate v₀, Vmax, [S] and Km. Start from Km[ES] = [E][S], enzyme conservation and substrate excess.",
+       "de": "Ziel: v₀, Vmax, [S] und Km verknüpfen. Ausgangspunkt sind Km[ES] = [E][S], die Enzymerhaltung und der Substratüberschuss."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Démonstration",
+       "en": "Derivation",
+       "de": "Herleitung"
+      },
+      "steps": [
+       {
+        "fr": "[E]₀ = [E] + [ES] ⇒ [E] = [E]₀ − [ES]",
+        "en": "[E]₀ = [E] + [ES] ⇒ [E] = [E]₀ − [ES]",
+        "de": "[E]₀ = [E] + [ES] ⇒ [E] = [E]₀ − [ES]"
+       },
+       {
+        "fr": "[S]₀ ≫ [E] ⇒ [S] ≈ [S]₀",
+        "en": "[S]₀ ≫ [E] ⇒ [S] ≈ [S]₀",
+        "de": "[S]₀ ≫ [E] ⇒ [S] ≈ [S]₀"
+       },
+       {
+        "fr": "Km[ES] = ([E]₀ − [ES])[S]",
+        "en": "Km[ES] = ([E]₀ − [ES])[S]",
+        "de": "Km[ES] = ([E]₀ − [ES])[S]"
+       },
+       {
+        "fr": "[ES](Km + [S]) = [E]₀[S]",
+        "en": "[ES](Km + [S]) = [E]₀[S]",
+        "de": "[ES](Km + [S]) = [E]₀[S]"
+       },
+       {
+        "fr": "[ES] = [E]₀[S]/(Km + [S])",
+        "en": "[ES] = [E]₀[S]/(Km + [S])",
+        "de": "[ES] = [E]₀[S]/(Km + [S])"
+       },
+       {
+        "fr": "v = d[P]/dt = k₂[ES]",
+        "en": "v = d[P]/dt = k₂[ES]",
+        "de": "v = d[P]/dt = k₂[ES]"
+       },
+       {
+        "fr": "v = k₂[E]₀[S]/(Km + [S])",
+        "en": "v = k₂[E]₀[S]/(Km + [S])",
+        "de": "v = k₂[E]₀[S]/(Km + [S])"
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "v₀ = Vmax·[S] / (Km + [S])      avec Vmax = k₂[E]₀",
+      "where": [
+       {
+        "sym": "[S]",
+        "text": {
+         "fr": "concentration en substrat",
+         "en": "substrate concentration",
+         "de": "Substratkonzentration"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Si [S] = Km, v = Vmax/2 ; si [S] ≫ Km, v → Vmax.",
+       "en": "If [S] = Km, v = Vmax/2; if [S] ≫ Km, v → Vmax.",
+       "de": "Wenn [S] = Km, v = Vmax/2; wenn [S] ≫ Km, v → Vmax."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo dit que [ES] = [E]₀[S]₀/(Km + [S]) est « l’équation de la vitesse d’une courbe primaire ». C’est faux : cette relation et v = Vmax[S]/(Km + [S]) décrivent la courbe SECONDAIRE (v₀ en fonction de [S]).",
+       "en": "⚠ The slide says [ES] = [E]₀[S]₀/(Km + [S]) is “the rate equation of a primary curve”. This is wrong: this relation and v = Vmax[S]/(Km + [S]) describe the SECONDARY curve (v₀ versus [S]).",
+       "de": "⚠ Die Folie nennt [ES] = [E]₀[S]₀/(Km + [S]) „die Geschwindigkeitsgleichung einer Primärkurve“. Das ist falsch: Diese Beziehung und v = Vmax[S]/(Km + [S]) beschreiben die SEKUNDÄRkurve (v₀ gegen [S])."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "6. Représentation en double inverse de Lineweaver-Burk",
+     "en": "6. Lineweaver–Burk double-reciprocal plot",
+     "de": "6. Doppelt-reziproke Darstellung nach Lineweaver-Burk"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En inversant l’équation de Michaelis-Menten, on obtient une droite, plus facile à exploiter graphiquement pour lire Vmax et Km.",
+       "en": "Inverting the Michaelis–Menten equation gives a straight line, easier to use graphically to read Vmax and Km.",
+       "de": "Durch Umkehren der Michaelis-Menten-Gleichung erhält man eine Gerade, aus der sich Vmax und Km grafisch leichter ablesen lassen."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "1/v = (Km/Vmax)·(1/[S]) + 1/Vmax",
+      "where": [
+       {
+        "sym": "Km/Vmax",
+        "text": {
+         "fr": "pente",
+         "en": "slope",
+         "de": "Steigung"
+        }
+       },
+       {
+        "sym": "1/Vmax",
+        "text": {
+         "fr": "ordonnée à l’origine",
+         "en": "y-intercept",
+         "de": "y-Achsenabschnitt"
+        }
+       },
+       {
+        "sym": "−1/Km",
+        "text": {
+         "fr": "intersection avec l’axe des abscisses",
+         "en": "x-axis intercept",
+         "de": "x-Achsenabschnitt"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Droite de Lineweaver-Burk",
+       "en": "Lineweaver–Burk line",
+       "de": "Lineweaver-Burk-Gerade"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"40\" y1=\"200\" x2=\"570\" y2=\"200\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"180\" y1=\"225\" x2=\"180\" y2=\"15\" stroke-width=\"1.5\"/>\n<line class=\"s\" x1=\"110\" y1=\"200\" x2=\"540\" y2=\"40\" stroke-width=\"2.5\"/>\n<circle class=\"f3\" cx=\"110\" cy=\"200\" r=\"5\"/><circle class=\"f3\" cx=\"180\" cy=\"174\" r=\"5\"/>\n<text class=\"t\" x=\"80\" y=\"222\" font-size=\"13\">−1/Km</text>\n<text class=\"t\" x=\"190\" y=\"180\" font-size=\"13\">1/Vmax</text>\n<text class=\"t\" x=\"530\" y=\"222\" font-size=\"13\">1/[S]</text><text class=\"t\" x=\"190\" y=\"25\" font-size=\"13\">1/v</text>\n<text class=\"t\" x=\"330\" y=\"155\" font-size=\"13\" data-k=\"sl\"></text>\n</svg>",
+      "labels": {
+       "sl": {
+        "fr": "pente = Km/Vmax",
+        "en": "slope = Km/Vmax",
+        "de": "Steigung = Km/Vmax"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Attention : quand Km augmente, 1/Km diminue donc −1/Km AUGMENTE (se rapproche de 0) : l’intersection avec l’axe des abscisses se rapproche de l’origine.",
+       "en": "Careful: when Km increases, 1/Km decreases so −1/Km INCREASES (moves towards 0): the x-intercept moves closer to the origin.",
+       "de": "Achtung: Steigt Km, sinkt 1/Km, also STEIGT −1/Km (nähert sich 0): Der x-Achsenabschnitt rückt näher an den Ursprung."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Méthode : la droite coupe l’axe des abscisses en −0,1 L·µmol⁻¹ → Km = 1/0,1 = 10 µmol·L⁻¹.",
+       "en": "Method: the line crosses the x-axis at −0.1 L·µmol⁻¹ → Km = 1/0.1 = 10 µmol·L⁻¹.",
+       "de": "Methode: Die Gerade schneidet die x-Achse bei −0,1 L·µmol⁻¹ → Km = 1/0,1 = 10 µmol·L⁻¹."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Les diapos écrivent « Lineweaver-Burke » : le nom correct est Lineweaver-Burk (Hans Lineweaver et Dean Burk).",
+       "en": "⚠ The slides write “Lineweaver-Burke”: the correct name is Lineweaver–Burk (Hans Lineweaver and Dean Burk).",
+       "de": "⚠ Die Folien schreiben „Lineweaver-Burke“: Richtig ist Lineweaver-Burk (Hans Lineweaver und Dean Burk)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "7. Inhibiteurs : compétitifs, non compétitifs, incompétitifs",
+     "en": "7. Inhibitors: competitive, non-competitive, uncompetitive",
+     "de": "7. Inhibitoren: kompetitiv, nichtkompetitiv, unkompetitiv"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Typ"
+       },
+       {
+        "fr": "Fixation",
+        "en": "Binding",
+        "de": "Bindung"
+       },
+       {
+        "fr": "Km apparente",
+        "en": "Apparent Km",
+        "de": "Scheinbares Km"
+       },
+       {
+        "fr": "Vmax apparente",
+        "en": "Apparent Vmax",
+        "de": "Scheinbares Vmax"
+       },
+       {
+        "fr": "Lineweaver-Burk",
+        "en": "Lineweaver–Burk",
+        "de": "Lineweaver-Burk"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Compétitif",
+         "en": "Competitive",
+         "de": "Kompetitiv"
+        },
+        {
+         "fr": "même site que S (en compétition) ; levé par excès de substrat",
+         "en": "same site as S (competition); overcome by excess substrate",
+         "de": "gleiches Zentrum wie S (Konkurrenz); durch Substratüberschuss aufgehoben"
+        },
+        {
+         "fr": "↑",
+         "en": "↑",
+         "de": "↑"
+        },
+        {
+         "fr": "inchangée",
+         "en": "unchanged",
+         "de": "unverändert"
+        },
+        {
+         "fr": "même ordonnée 1/Vmax ; −1/Km se rapproche de l’ordonnée",
+         "en": "same y-intercept 1/Vmax; −1/Km moves towards the y-axis",
+         "de": "gleicher y-Abschnitt 1/Vmax; −1/Km rückt zur y-Achse"
+        }
+       ],
+       [
+        {
+         "fr": "Non compétitif",
+         "en": "Non-competitive",
+         "de": "Nichtkompetitiv"
+        },
+        {
+         "fr": "site différent ; S se fixe librement ; « ralentit » l’enzyme sans changer l’affinité",
+         "en": "different site; S binds freely; “slows” the enzyme without changing affinity",
+         "de": "anderes Zentrum; S bindet frei; „verlangsamt“ das Enzym ohne Affinitätsänderung"
+        },
+        {
+         "fr": "inchangée",
+         "en": "unchanged",
+         "de": "unverändert"
+        },
+        {
+         "fr": "↓",
+         "en": "↓",
+         "de": "↓"
+        },
+        {
+         "fr": "même abscisse −1/Km ; coupe l’ordonnée plus haut",
+         "en": "same x-intercept −1/Km; crosses the y-axis higher",
+         "de": "gleicher x-Abschnitt −1/Km; schneidet die y-Achse höher"
+        }
+       ],
+       [
+        {
+         "fr": "Incompétitif",
+         "en": "Uncompetitive",
+         "de": "Unkompetitiv"
+        },
+        {
+         "fr": "uniquement au complexe ES, qu’il « stabilise »",
+         "en": "only to the ES complex, which it “stabilises”",
+         "de": "nur an den ES-Komplex, den er „stabilisiert“"
+        },
+        {
+         "fr": "↓ (affinité apparente ↑)",
+         "en": "↓ (apparent affinity ↑)",
+         "de": "↓ (scheinbare Affinität ↑)"
+        },
+        {
+         "fr": "↓",
+         "en": "↓",
+         "de": "↓"
+        },
+        {
+         "fr": "droites parallèles : abscisse plus à gauche, ordonnée plus haut",
+         "en": "parallel lines: x-intercept further left, y-intercept higher",
+         "de": "parallele Geraden: x-Abschnitt weiter links, y-Abschnitt höher"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Effet des trois inhibiteurs en double inverse",
+       "en": "Effect of the three inhibitors in double-reciprocal plots",
+       "de": "Wirkung der drei Inhibitoren in doppelt-reziproker Darstellung"
+      },
+      "svg": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"10\" y1=\"170\" x2=\"190\" y2=\"170\" stroke-width=\"1\"/><line class=\"s\" x1=\"70\" y1=\"190\" x2=\"70\" y2=\"30\" stroke-width=\"1\"/>\n<line class=\"s\" x1=\"40\" y1=\"170\" x2=\"185\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"55\" y1=\"170\" x2=\"185\" y2=\"50\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<line class=\"s\" x1=\"210\" y1=\"170\" x2=\"390\" y2=\"170\" stroke-width=\"1\"/><line class=\"s\" x1=\"270\" y1=\"190\" x2=\"270\" y2=\"30\" stroke-width=\"1\"/>\n<line class=\"s\" x1=\"240\" y1=\"170\" x2=\"385\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"240\" y1=\"170\" x2=\"385\" y2=\"40\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<line class=\"s\" x1=\"410\" y1=\"170\" x2=\"590\" y2=\"170\" stroke-width=\"1\"/><line class=\"s\" x1=\"470\" y1=\"190\" x2=\"470\" y2=\"30\" stroke-width=\"1\"/>\n<line class=\"s\" x1=\"440\" y1=\"170\" x2=\"585\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"420\" y1=\"170\" x2=\"585\" y2=\"90\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<text class=\"t\" x=\"20\" y=\"210\" font-size=\"13\" data-k=\"c\"></text>\n<text class=\"t\" x=\"215\" y=\"210\" font-size=\"13\" data-k=\"nc\"></text>\n<text class=\"t\" x=\"420\" y=\"210\" font-size=\"13\" data-k=\"uc\"></text>\n<text class=\"tm\" x=\"10\" y=\"20\" font-size=\"12\" data-k=\"leg\"></text>\n</svg>",
+      "labels": {
+       "c": {
+        "fr": "compétitif",
+        "en": "competitive",
+        "de": "kompetitiv"
+       },
+       "nc": {
+        "fr": "non compétitif",
+        "en": "non-competitive",
+        "de": "nichtkompetitiv"
+       },
+       "uc": {
+        "fr": "incompétitif",
+        "en": "uncompetitive",
+        "de": "unkompetitiv"
+       },
+       "leg": {
+        "fr": "trait plein : sans inhibiteur ; pointillés : avec inhibiteur",
+        "en": "solid: no inhibitor; dashed: with inhibitor",
+        "de": "durchgezogen: ohne Inhibitor; gestrichelt: mit Inhibitor"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Compétitif → touche Km ; non compétitif → touche Vmax ; incompétitif → touche les deux (dans le même sens, ↓).",
+       "en": "Competitive → affects Km; non-competitive → affects Vmax; uncompetitive → affects both (same direction, ↓).",
+       "de": "Kompetitiv → betrifft Km; nichtkompetitiv → betrifft Vmax; unkompetitiv → betrifft beide (gleiche Richtung, ↓)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Un incompétitif AUGMENTE l’affinité apparente (Km ↓) tout en ralentissant la formation du produit ; un non compétitif ne change PAS l’affinité.",
+       "en": "An uncompetitive inhibitor INCREASES apparent affinity (Km ↓) while slowing product formation; a non-competitive one does NOT change affinity.",
+       "de": "Ein unkompetitiver Inhibitor ERHÖHT die scheinbare Affinität (Km ↓) und verlangsamt die Produktbildung; ein nichtkompetitiver ändert die Affinität NICHT."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "8. Suivi de purification",
+     "en": "8. Monitoring a purification",
+     "de": "8. Verfolgung einer Reinigung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Objectif : isoler une enzyme d’un milieu riche en nombreuses autres protéines. On mesure l’activité de l’enzyme à chaque étape. La mesure se fait à concentration SATURANTE de substrat : on mesure Vmax, qui est alors proportionnelle à la quantité d’enzyme présente.",
+       "en": "Goal: isolate one enzyme from a medium rich in many other proteins. Enzyme activity is measured at each step. The measurement is made at SATURATING substrate concentration: Vmax is measured, which is then proportional to the amount of enzyme present.",
+       "de": "Ziel: ein Enzym aus einem an vielen anderen Proteinen reichen Medium isolieren. Bei jedem Schritt wird die Enzymaktivität gemessen, und zwar bei SÄTTIGENDER Substratkonzentration: Gemessen wird Vmax, die dann proportional zur vorhandenen Enzymmenge ist."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Grandeur",
+        "en": "Quantity",
+        "de": "Größe"
+       },
+       {
+        "fr": "Formule",
+        "en": "Formula",
+        "de": "Formel"
+       },
+       {
+        "fr": "Évolution",
+        "en": "Trend",
+        "de": "Verlauf"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Activité totale AT (quantité·temps⁻¹, ex. U)",
+         "en": "Total activity TA (amount·time⁻¹, e.g. U)",
+         "de": "Gesamtaktivität GA (Menge·Zeit⁻¹, z. B. U)"
+        },
+        {
+         "fr": "activité dans tout l’échantillon",
+         "en": "activity in the whole sample",
+         "de": "Aktivität in der ganzen Probe"
+        },
+        {
+         "fr": "diminue (pertes) ; ne peut augmenter que si un inhibiteur est éliminé",
+         "en": "decreases (losses); can only rise if an inhibitor is removed",
+         "de": "sinkt (Verluste); steigt nur, wenn ein Inhibitor entfernt wird"
+        }
+       ],
+       [
+        {
+         "fr": "Activité spécifique AS (U·mg⁻¹)",
+         "en": "Specific activity SA (U·mg⁻¹)",
+         "de": "Spezifische Aktivität SA (U·mg⁻¹)"
+        },
+        {
+         "fr": "AT / masse de protéines totales",
+         "en": "TA / total protein mass",
+         "de": "GA / Gesamtproteinmasse"
+        },
+        {
+         "fr": "augmente : plus elle est haute, plus l’enzyme est pure",
+         "en": "increases: the higher, the purer the enzyme",
+         "de": "steigt: je höher, desto reiner das Enzym"
+        }
+       ],
+       [
+        {
+         "fr": "Indice de purification d’une étape X",
+         "en": "Purification index of step X",
+         "de": "Reinigungsfaktor von Schritt X"
+        },
+        {
+         "fr": "AS(X) / AS(X−1)",
+         "en": "AS(X) / AS(X−1)",
+         "de": "AS(X) / AS(X−1)"
+        },
+        {
+         "fr": "> 1 si l’étape a purifié",
+         "en": "> 1 if the step purified",
+         "de": "> 1, wenn der Schritt gereinigt hat"
+        }
+       ],
+       [
+        {
+         "fr": "Indice de purification global",
+         "en": "Overall purification index",
+         "de": "Gesamtreinigungsfaktor"
+        },
+        {
+         "fr": "AS(X) / AS(extrait brut)",
+         "en": "SA(X) / SA(crude extract)",
+         "de": "SA(X) / SA(Rohextrakt)"
+        },
+        {
+         "fr": "augmente au fil des étapes",
+         "en": "increases over the steps",
+         "de": "steigt mit den Schritten"
+        }
+       ],
+       [
+        {
+         "fr": "Rendement d’une étape X (%)",
+         "en": "Yield of step X (%)",
+         "de": "Ausbeute von Schritt X (%)"
+        },
+        {
+         "fr": "AT(X) / AT(X−1) × 100",
+         "en": "TA(X) / TA(X−1) × 100",
+         "de": "GA(X) / GA(X−1) × 100"
+        },
+        {
+         "fr": "≤ 100 %",
+         "en": "≤ 100 %",
+         "de": "≤ 100 %"
+        }
+       ],
+       [
+        {
+         "fr": "Rendement global (%)",
+         "en": "Overall yield (%)",
+         "de": "Gesamtausbeute (%)"
+        },
+        {
+         "fr": "AT(X) / AT(extrait brut) × 100",
+         "en": "TA(X) / TA(crude extract) × 100",
+         "de": "GA(X) / GA(Rohextrakt) × 100"
+        },
+        {
+         "fr": "diminue au fil des étapes",
+         "en": "decreases over the steps",
+         "de": "sinkt mit den Schritten"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Indice de purification et rendement sont des RAPPORTS : ils n’ont pas d’unité.",
+       "en": "Purification index and yield are RATIOS: they have no unit.",
+       "de": "Reinigungsfaktor und Ausbeute sind VERHÄLTNISSE: Sie haben keine Einheit."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Indice de purIfIcatIon ↔ activité spécIfIque (beaucoup de i) ; rendemenT ↔ activiTé ToTale (des t). Mieux vaut comprendre ce qu’ils représentent.",
+       "en": "Purification Index ↔ specIfIc actIvIty (lots of i); yield ↔ Total acTiviTy (French: rendemenT ↔ activiTé ToTale). Better still, understand what they mean.",
+       "de": "Reinigungsfaktor (indIce) ↔ spezIfIsche AktIvItät (viele i); Ausbeute (rendemenT) ↔ GesamTakTiviTäT (viele t). Besser noch: verstehen, was sie bedeuten."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercice d’application : suivi de purification de la Mpro",
+     "en": "Application exercise: monitoring the purification of Mpro",
+     "de": "Anwendungsübung: Verfolgung der Mpro-Reinigung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La Mpro est purifiée par chromatographie d’affinité, précipitation, chromatographie échangeuse d’ions puis une dernière chromatographie d’affinité. Tableau complété (rendement et indice globaux) :",
+       "en": "Mpro is purified by affinity chromatography, precipitation, ion-exchange chromatography and a final affinity chromatography. Completed table (overall yield and index):",
+       "de": "Mpro wird durch Affinitätschromatographie, Fällung, Ionenaustauschchromatographie und eine letzte Affinitätschromatographie gereinigt. Vervollständigte Tabelle (Gesamtausbeute und -faktor):"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Étape",
+        "en": "Step",
+        "de": "Schritt"
+       },
+       {
+        "fr": "Masse de protéines (mg)",
+        "en": "Protein mass (mg)",
+        "de": "Proteinmasse (mg)"
+       },
+       {
+        "fr": "AS (U/mg)",
+        "en": "SA (U/mg)",
+        "de": "SA (U/mg)"
+       },
+       {
+        "fr": "AT (U)",
+        "en": "TA (U)",
+        "de": "GA (U)"
+       },
+       {
+        "fr": "Rendement global (%)",
+        "en": "Overall yield (%)",
+        "de": "Gesamtausbeute (%)"
+       },
+       {
+        "fr": "Indice global",
+        "en": "Overall index",
+        "de": "Gesamtfaktor"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "1. Échantillon initial",
+         "en": "1. Initial sample",
+         "de": "1. Ausgangsprobe"
+        },
+        {
+         "fr": "5 000",
+         "en": "5 000",
+         "de": "5 000"
+        },
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        },
+        {
+         "fr": "50 000",
+         "en": "50 000",
+         "de": "50 000"
+        },
+        {
+         "fr": "100",
+         "en": "100",
+         "de": "100"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        }
+       ],
+       [
+        {
+         "fr": "2. Chromatographie d’affinité",
+         "en": "2. Affinity chromatography",
+         "de": "2. Affinitätschromatographie"
+        },
+        {
+         "fr": "900",
+         "en": "900",
+         "de": "900"
+        },
+        {
+         "fr": "30",
+         "en": "30",
+         "de": "30"
+        },
+        {
+         "fr": "27 000",
+         "en": "27 000",
+         "de": "27 000"
+        },
+        {
+         "fr": "54",
+         "en": "54",
+         "de": "54"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        }
+       ],
+       [
+        {
+         "fr": "3. Précipitation",
+         "en": "3. Precipitation",
+         "de": "3. Fällung"
+        },
+        {
+         "fr": "280",
+         "en": "280",
+         "de": "280"
+        },
+        {
+         "fr": "50",
+         "en": "50",
+         "de": "50"
+        },
+        {
+         "fr": "14 000",
+         "en": "14 000",
+         "de": "14 000"
+        },
+        {
+         "fr": "28",
+         "en": "28",
+         "de": "28"
+        },
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        }
+       ],
+       [
+        {
+         "fr": "4. Chromatographie échangeuse d’ions",
+         "en": "4. Ion-exchange chromatography",
+         "de": "4. Ionenaustauschchromatographie"
+        },
+        {
+         "fr": "50",
+         "en": "50",
+         "de": "50"
+        },
+        {
+         "fr": "200",
+         "en": "200",
+         "de": "200"
+        },
+        {
+         "fr": "10 000",
+         "en": "10 000",
+         "de": "10 000"
+        },
+        {
+         "fr": "20",
+         "en": "20",
+         "de": "20"
+        },
+        {
+         "fr": "20",
+         "en": "20",
+         "de": "20"
+        }
+       ],
+       [
+        {
+         "fr": "5. Chromatographie d’affinité",
+         "en": "5. Affinity chromatography",
+         "de": "5. Affinitätschromatographie"
+        },
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        },
+        {
+         "fr": "500",
+         "en": "500",
+         "de": "500"
+        },
+        {
+         "fr": "5 000",
+         "en": "5 000",
+         "de": "5 000"
+        },
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        },
+        {
+         "fr": "50",
+         "en": "50",
+         "de": "50"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Activité spécifique au fil des étapes (log)",
+       "en": "Specific activity across steps (log)",
+       "de": "Spezifische Aktivität über die Schritte (log)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "1. Échantillon initial",
+         "en": "1. Initial sample",
+         "de": "1. Ausgangsprobe"
+        },
+        "value": 10,
+        "unit": "U/mg"
+       },
+       {
+        "label": {
+         "fr": "2. Chromatographie d’affinité",
+         "en": "2. Affinity chromatography",
+         "de": "2. Affinitätschromatographie"
+        },
+        "value": 30,
+        "unit": "U/mg"
+       },
+       {
+        "label": {
+         "fr": "3. Précipitation",
+         "en": "3. Precipitation",
+         "de": "3. Fällung"
+        },
+        "value": 50,
+        "unit": "U/mg"
+       },
+       {
+        "label": {
+         "fr": "4. Chromatographie échangeuse d’ions",
+         "en": "4. Ion-exchange chromatography",
+         "de": "4. Ionenaustauschchromatographie"
+        },
+        "value": 200,
+        "unit": "U/mg"
+       },
+       {
+        "label": {
+         "fr": "5. Chromatographie d’affinité",
+         "en": "5. Affinity chromatography",
+         "de": "5. Affinitätschromatographie"
+        },
+        "value": 500,
+        "unit": "U/mg"
+       }
+      ],
+      "log": true
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode pour compléter le tableau",
+       "en": "Method to complete the table",
+       "de": "Methode zum Ausfüllen der Tabelle"
+      },
+      "steps": [
+       {
+        "fr": "AS = AT / masse",
+        "en": "SA = TA / mass",
+        "de": "SA = GA / Masse"
+       },
+       {
+        "fr": "masse = AT / AS",
+        "en": "mass = TA / SA",
+        "de": "Masse = GA / SA"
+       },
+       {
+        "fr": "AT(X) = rendement global × AT(1)",
+        "en": "TA(X) = overall yield × TA(1)",
+        "de": "GA(X) = Gesamtausbeute × GA(1)"
+       },
+       {
+        "fr": "indice d’étape = AS(X)/AS(X−1) ; indice global = AS(X)/AS(1)",
+        "en": "step index = SA(X)/SA(X−1); overall index = SA(X)/SA(1)",
+        "de": "Schrittfaktor = SA(X)/SA(X−1); Gesamtfaktor = SA(X)/SA(1)"
+       }
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "AS après échange d’ions = 10 000/50 = 200 U/mg (VRAI) ; masse après précipitation = 14 000/50 = 280 mg (VRAI).",
+        "en": "SA after ion exchange = 10,000/50 = 200 U/mg (TRUE); mass after precipitation = 14,000/50 = 280 mg (TRUE).",
+        "de": "SA nach Ionenaustausch = 10 000/50 = 200 U/mg (RICHTIG); Masse nach Fällung = 14 000/50 = 280 mg (RICHTIG)."
+       },
+       {
+        "fr": "Rendement global après échange d’ions = 10 000/50 000 = 20 % (et non 50 %) : il ne peut pas dépasser celui de l’étape précédente.",
+        "en": "Overall yield after ion exchange = 10,000/50,000 = 20 % (not 50 %): it cannot exceed the previous step’s.",
+        "de": "Gesamtausbeute nach Ionenaustausch = 10 000/50 000 = 20 % (nicht 50 %): Sie kann die des vorigen Schritts nicht übersteigen."
+       },
+       {
+        "fr": "Indice de la dernière étape = 500/200 = 2,5 (indice global = 500/10 = 50) : « 20 » est FAUX.",
+        "en": "Index of the last step = 500/200 = 2.5 (overall index = 500/10 = 50): “20” is FALSE.",
+        "de": "Faktor des letzten Schritts = 500/200 = 2,5 (Gesamtfaktor = 500/10 = 50): „20“ ist FALSCH."
+       },
+       {
+        "fr": "L’échange d’ions était utile : masse ÷ 5,6 (280 → 50 mg), AS × 4, AT peu diminuée (14 000 → 10 000), rendement 28 → 20 %.",
+        "en": "Ion exchange was useful: mass ÷ 5.6 (280 → 50 mg), SA × 4, TA only slightly lower (14,000 → 10,000), yield 28 → 20 %.",
+        "de": "Der Ionenaustausch war nützlich: Masse ÷ 5,6 (280 → 50 mg), SA × 4, GA nur wenig gesunken (14 000 → 10 000), Ausbeute 28 → 20 %."
+       },
+       {
+        "fr": "Échantillon initial = 50 000/10 = 5 000 mg = 5 g (et non 50 g).",
+        "en": "Initial sample = 50,000/10 = 5,000 mg = 5 g (not 50 g).",
+        "de": "Ausgangsprobe = 50 000/10 = 5 000 mg = 5 g (nicht 50 g)."
+       },
+       {
+        "fr": "Indice > 1 après précipitation : l’AS a augmenté, l’étape a réussi (VRAI). Le rendement qui baisse n’a rien d’étonnant (FAUX).",
+        "en": "Index > 1 after precipitation: SA increased, the step worked (TRUE). A falling yield is not surprising (FALSE).",
+        "de": "Faktor > 1 nach Fällung: SA ist gestiegen, der Schritt war erfolgreich (RICHTIG). Eine sinkende Ausbeute ist nicht erstaunlich (FALSCH)."
+       },
+       {
+        "fr": "Une forte perte de protéines « inutiles » peut beaucoup augmenter l’AS sans augmenter l’AT (qui baisse en parallèle) (VRAI).",
+        "en": "A large loss of “useless” proteins can greatly raise SA without raising TA (which falls in parallel) (TRUE).",
+        "de": "Ein großer Verlust „unnützer“ Proteine kann die SA stark erhöhen, ohne die GA zu erhöhen (die parallel sinkt) (RICHTIG)."
+       },
+       {
+        "fr": "AT(5) = 10 % × 50 000 = 5 000 U = AT(4)/2 : elle a été divisée par 2, pas multipliée par 10.",
+        "en": "TA(5) = 10 % × 50,000 = 5,000 U = TA(4)/2: it was halved, not multiplied by 10.",
+        "de": "GA(5) = 10 % × 50 000 = 5 000 U = GA(4)/2: Sie wurde halbiert, nicht verzehnfacht."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Attention aux unités, pas toujours indiquées dans les tableaux (mg ↔ g) ; un rendement « global » se calcule par rapport à l’extrait brut, un rendement « d’étape » par rapport à l’étape précédente.",
+       "en": "Watch the units, not always given in tables (mg ↔ g); an “overall” yield is relative to the crude extract, a “step” yield to the previous step.",
+       "de": "Auf Einheiten achten, die nicht immer in Tabellen stehen (mg ↔ g); eine „Gesamt“-Ausbeute bezieht sich auf den Rohextrakt, eine „Schritt“-Ausbeute auf den vorigen Schritt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Correction de l’item D : la diapo calcule « I = 500/(1000/50) = 25 » ; AT(4) vaut 10 000 et non 1 000, l’indice d’étape est 500/200 = 2,5 (la réponse « faux » reste juste). Item E : la diapo compare à « l’étape 4 (280 mg) » alors que 280 mg est la masse de l’étape 3 (précipitation).",
+       "en": "⚠ Key for item D: the slide computes “I = 500/(1000/50) = 25”; TA(4) is 10,000 not 1,000, so the step index is 500/200 = 2.5 (the answer “false” is still right). Item E: the slide refers to “step 4 (280 mg)” whereas 280 mg is the mass at step 3 (precipitation).",
+       "de": "⚠ Lösung zu Item D: Die Folie rechnet „I = 500/(1000/50) = 25“; GA(4) beträgt 10 000, nicht 1 000, der Schrittfaktor ist also 500/200 = 2,5 (die Antwort „falsch“ bleibt richtig). Item E: Die Folie verweist auf „Schritt 4 (280 mg)“, obwohl 280 mg die Masse von Schritt 3 (Fällung) ist."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Courbe primaire [P] = f(t) : v₀ = pente de la tangente à l’origine (phase linéaire, état stationnaire).",
+    "en": "Primary curve [P] = f(t): v₀ = slope of the tangent at the origin (linear phase, steady state).",
+    "de": "Primärkurve [P] = f(t): v₀ = Steigung der Tangente im Ursprung (lineare Phase, Fließgleichgewicht)."
+   },
+   {
+    "fr": "Courbe secondaire v₀ = f([S]) : hyperbole, plateau = saturation (Vmax), pas l’équilibre.",
+    "en": "Secondary curve v₀ = f([S]): hyperbola, plateau = saturation (Vmax), not equilibrium.",
+    "de": "Sekundärkurve v₀ = f([S]): Hyperbel, Plateau = Sättigung (Vmax), nicht Gleichgewicht."
+   },
+   {
+    "fr": "Km = [S] à Vmax/2 (mol·L⁻¹), indépendante de [E] ; Km faible = forte affinité (quasi-équilibre).",
+    "en": "Km = [S] at Vmax/2 (mol·L⁻¹), independent of [E]; low Km = high affinity (quasi-equilibrium).",
+    "de": "Km = [S] bei Vmax/2 (mol·L⁻¹), unabhängig von [E]; kleines Km = hohe Affinität (Quasi-Gleichgewicht)."
+   },
+   {
+    "fr": "Km = (k₋₁ + k₂)/k₁ ; si k₂ ≪ k₋₁, Km = k₋₁/k₁ = K_D.",
+    "en": "Km = (k₋₁ + k₂)/k₁; if k₂ ≪ k₋₁, Km = k₋₁/k₁ = K_D.",
+    "de": "Km = (k₋₁ + k₂)/k₁; wenn k₂ ≪ k₋₁, Km = k₋₁/k₁ = K_D."
+   },
+   {
+    "fr": "Vmax = kcat[E]totale ; kcat (s⁻¹) = turnover number = activité spécifique moléculaire.",
+    "en": "Vmax = kcat[E]total; kcat (s⁻¹) = turnover number = molecular specific activity.",
+    "de": "Vmax = kcat[E]gesamt; kcat (s⁻¹) = Wechselzahl = molekulare spezifische Aktivität."
+   },
+   {
+    "fr": "kcat/Km = efficacité catalytique (affinité + pouvoir catalytique), utile quand [S] ≪ Km.",
+    "en": "kcat/Km = catalytic efficiency (affinity + catalytic power), useful when [S] ≪ Km.",
+    "de": "kcat/Km = katalytische Effizienz (Affinität + katalytische Leistung), nützlich bei [S] ≪ Km."
+   },
+   {
+    "fr": "Michaelis-Menten : v = Vmax[S]/(Km + [S]).",
+    "en": "Michaelis–Menten: v = Vmax[S]/(Km + [S]).",
+    "de": "Michaelis-Menten: v = Vmax[S]/(Km + [S])."
+   },
+   {
+    "fr": "Lineweaver-Burk : 1/v = (Km/Vmax)(1/[S]) + 1/Vmax ; ordonnée 1/Vmax, abscisse −1/Km.",
+    "en": "Lineweaver–Burk: 1/v = (Km/Vmax)(1/[S]) + 1/Vmax; y-intercept 1/Vmax, x-intercept −1/Km.",
+    "de": "Lineweaver-Burk: 1/v = (Km/Vmax)(1/[S]) + 1/Vmax; y-Abschnitt 1/Vmax, x-Abschnitt −1/Km."
+   },
+   {
+    "fr": "Compétitif : Km ↑, Vmax = ; non compétitif : Km =, Vmax ↓ ; incompétitif : Km ↓, Vmax ↓.",
+    "en": "Competitive: Km ↑, Vmax =; non-competitive: Km =, Vmax ↓; uncompetitive: Km ↓, Vmax ↓.",
+    "de": "Kompetitiv: Km ↑, Vmax =; nichtkompetitiv: Km =, Vmax ↓; unkompetitiv: Km ↓, Vmax ↓."
+   },
+   {
+    "fr": "Purification : AS = AT/masse ; indice = rapport d’AS (↑) ; rendement = rapport d’AT × 100 (↓) ; sans unité.",
+    "en": "Purification: SA = TA/mass; index = ratio of SA (↑); yield = ratio of TA × 100 (↓); unitless.",
+    "de": "Reinigung: SA = GA/Masse; Faktor = SA-Verhältnis (↑); Ausbeute = GA-Verhältnis × 100 (↓); einheitenlos."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Courbe primaire",
+    "claim": {
+     "fr": "« État stationnaire : plateau atteint à l’équilibre (évolution linéaire) ».",
+     "en": "“Steady state: plateau reached at equilibrium (linear evolution)”.",
+     "de": "„Fließgleichgewicht: am Gleichgewicht erreichtes Plateau (lineare Entwicklung)“."
+    },
+    "fix": {
+     "fr": "Deux phases différentes : l’état stationnaire est la phase LINÉAIRE initiale ([ES] constant, mesure de v₀) ; le plateau final est l’équilibre.",
+     "en": "Two different phases: the steady state is the initial LINEAR phase ([ES] constant, v₀ measured); the final plateau is equilibrium.",
+     "de": "Zwei verschiedene Phasen: Das Fließgleichgewicht ist die anfängliche LINEARE Phase ([ES] konstant, v₀-Messung); das Endplateau ist das Gleichgewicht."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Constantes – Explications",
+    "claim": {
+     "fr": "[ES] est constant car, durant la phase stationnaire, toutes les enzymes sont fixées à un substrat.",
+     "en": "[ES] is constant because, during the steady state, all enzymes are bound to a substrate.",
+     "de": "[ES] ist konstant, weil im Fließgleichgewicht alle Enzyme an Substrat gebunden sind."
+    },
+    "fix": {
+     "fr": "C’est la saturation ; l’état stationnaire signifie formation de ES = disparition de ES (d[ES]/dt = 0) quelle que soit [S].",
+     "en": "That is saturation; steady state means ES formation = ES breakdown (d[ES]/dt = 0) at any [S].",
+     "de": "Das ist Sättigung; Fließgleichgewicht bedeutet Bildung von ES = Abbau von ES (d[ES]/dt = 0) bei jedem [S]."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Constantes",
+    "claim": {
+     "fr": "Km indépendante des conditions expérimentales.",
+     "en": "Km independent of experimental conditions.",
+     "de": "Km unabhängig von den Versuchsbedingungen."
+    },
+    "fix": {
+     "fr": "Indépendante de [E], mais dépendante du pH, de la température et du milieu.",
+     "en": "Independent of [E], but dependent on pH, temperature and medium.",
+     "de": "Unabhängig von [E], aber abhängig von pH, Temperatur und Medium."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Équation de Michaelis-Menten",
+    "claim": {
+     "fr": "[ES] = [E]₀[S]₀/(Km + [S]) est « l’équation de la vitesse d’une courbe primaire ».",
+     "en": "[ES] = [E]₀[S]₀/(Km + [S]) is “the rate equation of a primary curve”.",
+     "de": "[ES] = [E]₀[S]₀/(Km + [S]) ist „die Geschwindigkeitsgleichung einer Primärkurve“."
+    },
+    "fix": {
+     "fr": "Elle conduit à v = f([S]), c’est-à-dire la courbe SECONDAIRE.",
+     "en": "It leads to v = f([S]), i.e. the SECONDARY curve.",
+     "de": "Sie führt zu v = f([S]), also zur SEKUNDÄRkurve."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Double inverse",
+    "claim": {
+     "fr": "« Lineweaver-Burke ».",
+     "en": "“Lineweaver-Burke”.",
+     "de": "„Lineweaver-Burke“."
+    },
+    "fix": {
+     "fr": "Orthographe correcte : Lineweaver-Burk.",
+     "en": "Correct spelling: Lineweaver–Burk.",
+     "de": "Richtige Schreibweise: Lineweaver-Burk."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Exercice 2, item B",
+    "claim": {
+     "fr": "Efficacité catalytique = 10/10 = 1 (sans unité).",
+     "en": "Catalytic efficiency = 10/10 = 1 (no unit).",
+     "de": "Katalytische Effizienz = 10/10 = 1 (ohne Einheit)."
+    },
+    "fix": {
+     "fr": "kcat/Km a une unité : concentration⁻¹·temps⁻¹ (µM⁻¹·s⁻¹ ici).",
+     "en": "kcat/Km has a unit: concentration⁻¹·time⁻¹ (µM⁻¹·s⁻¹ here).",
+     "de": "kcat/Km hat eine Einheit: Konzentration⁻¹·Zeit⁻¹ (hier µM⁻¹·s⁻¹)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Exercice purification, item D",
+    "claim": {
+     "fr": "I = AS(x)/[AT(x−1)/masse(x−1)] = 500/(1000/50) = 25.",
+     "en": "I = SA(x)/[TA(x−1)/mass(x−1)] = 500/(1000/50) = 25.",
+     "de": "I = SA(x)/[GA(x−1)/Masse(x−1)] = 500/(1000/50) = 25."
+    },
+    "fix": {
+     "fr": "AT(4) = 10 000 U : I = 500/(10 000/50) = 500/200 = 2,5 (indice global 50). L’item reste faux.",
+     "en": "TA(4) = 10,000 U: I = 500/(10,000/50) = 500/200 = 2.5 (overall index 50). The item is still false.",
+     "de": "GA(4) = 10 000 U: I = 500/(10 000/50) = 500/200 = 2,5 (Gesamtfaktor 50). Das Item bleibt falsch."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Exercice purification, item E",
+    "claim": {
+     "fr": "« Masse : 50 mg (à l’étape 4 elle était de 280 mg) ».",
+     "en": "“Mass: 50 mg (at step 4 it was 280 mg)”.",
+     "de": "„Masse: 50 mg (in Schritt 4 waren es 280 mg)“."
+    },
+    "fix": {
+     "fr": "280 mg est la masse de l’étape 3 (précipitation) ; 50 mg est celle de l’étape 4.",
+     "en": "280 mg is the mass at step 3 (precipitation); 50 mg is that of step 4.",
+     "de": "280 mg ist die Masse von Schritt 3 (Fällung); 50 mg die von Schritt 4."
+    },
+    "kind": "inconsistency"
+   }
+  ]
+ },
  "items": [
   {
    "id": "b03-0103",

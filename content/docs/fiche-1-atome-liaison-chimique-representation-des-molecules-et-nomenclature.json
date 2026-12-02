@@ -76,7 +76,2656 @@
    "de": "Nomenklatur: Hauptfunktion + längste Kette → Nummerierung (niedrigste Nummer) → Substituenten als alphabetische Präfixe; Alkan CₙH₂ₙ₊₂ (-an), Alkyl CₙH₂ₙ₊₁ (-yl)."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Atome, liaison chimique, représentation des molécules et nomenclature",
+   "en": "Atom, chemical bond, representation of molecules and nomenclature",
+   "de": "Atom, chemische Bindung, Darstellung von Molekülen und Nomenklatur"
+  },
+  "intro": {
+   "fr": "Cette fiche récapitule les bases de la chimie de l’année : la structure de l’atome et la façon de placer ses électrons, puis la formation des liaisons (Lewis, VSEPR, orbitales moléculaires, hybridation), enfin l’écriture et le nom des molécules organiques. Tout le reste du programme (mésomérie, stéréochimie, réactivité) s’appuie sur ces notions : il faut les maîtriser sans hésitation.",
+   "en": "This fiche sums up the chemistry basics of the year: the structure of the atom and how to place its electrons, then how bonds form (Lewis, VSEPR, molecular orbitals, hybridisation), and finally how organic molecules are drawn and named. Everything else in the course (resonance, stereochemistry, reactivity) builds on these notions, so they must be mastered without hesitation.",
+   "de": "Dieses Skript fasst die Chemie-Grundlagen des Jahres zusammen: den Aufbau des Atoms und die Verteilung seiner Elektronen, dann die Bindungsbildung (Lewis, VSEPR, Molekülorbitale, Hybridisierung) und schließlich das Zeichnen und Benennen organischer Moleküle. Der ganze übrige Stoff (Mesomerie, Stereochemie, Reaktivität) baut darauf auf – diese Begriffe müssen sitzen."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "I – L’atome : constitution et notation",
+     "en": "I – The atom: composition and notation",
+     "de": "I – Das Atom: Aufbau und Schreibweise"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un atome est une entité électriquement neutre formée d’un noyau et d’un nuage électronique. Le noyau contient les nucléons : les protons (charge +) et les neutrons (neutres). Le nuage électronique contient les électrons (charge −).",
+       "en": "An atom is an electrically neutral entity made of a nucleus and an electron cloud. The nucleus contains the nucleons: protons (charge +) and neutrons (neutral). The electron cloud contains the electrons (charge −).",
+       "de": "Ein Atom ist ein elektrisch neutrales Gebilde aus Kern und Elektronenhülle. Der Kern enthält die Nukleonen: Protonen (Ladung +) und Neutronen (neutral). Die Elektronenhülle enthält die Elektronen (Ladung −)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Notation d’un atome ᴬ_Z X",
+       "en": "Notation of an atom ᴬ_Z X",
+       "de": "Schreibweise eines Atoms ᴬ_Z X"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"260\" y=\"128\" font-size=\"64\">X</text><text class=\"t\" x=\"222\" y=\"82\" font-size=\"26\">A</text><text class=\"t\" x=\"222\" y=\"146\" font-size=\"26\">Z</text><line class=\"s\" x1=\"215\" y1=\"74\" x2=\"150\" y2=\"48\" stroke-width=\"1.5\"/><text class=\"t\" x=\"10\" y=\"44\" font-size=\"14\" data-k=\"a\"></text><line class=\"s\" x1=\"215\" y1=\"140\" x2=\"150\" y2=\"166\" stroke-width=\"1.5\"/><text class=\"t\" x=\"10\" y=\"182\" font-size=\"14\" data-k=\"z\"></text><line class=\"s\" x1=\"310\" y1=\"104\" x2=\"370\" y2=\"104\" stroke-width=\"1.5\"/><text class=\"t\" x=\"378\" y=\"109\" font-size=\"14\" data-k=\"x\"></text></svg>",
+      "labels": {
+       "a": {
+        "fr": "A : nombre de masse = nucléons",
+        "en": "A: mass number = nucleons",
+        "de": "A: Massenzahl = Nukleonen"
+       },
+       "z": {
+        "fr": "Z : numéro atomique = protons",
+        "en": "Z: atomic number = protons",
+        "de": "Z: Ordnungszahl = Protonen"
+       },
+       "x": {
+        "fr": "symbole de l’élément",
+        "en": "symbol of the element",
+        "de": "Elementsymbol"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "X : symbole de l’élément chimique.",
+        "en": "X: symbol of the chemical element.",
+        "de": "X: Symbol des chemischen Elements."
+       },
+       {
+        "fr": "A : nombre de masse = nombre de nucléons (protons + neutrons). La fiche l’assimile à la masse molaire atomique en g·mol⁻¹.",
+        "en": "A: mass number = number of nucleons (protons + neutrons). The fiche equates it with the atomic molar mass in g·mol⁻¹.",
+        "de": "A: Massenzahl = Zahl der Nukleonen (Protonen + Neutronen). Das Skript setzt sie der molaren Atommasse in g·mol⁻¹ gleich."
+       },
+       {
+        "fr": "Z : numéro atomique = nombre de protons ; c’est aussi le nombre d’électrons, mais uniquement pour un atome neutre (pas pour un ion).",
+        "en": "Z: atomic number = number of protons; it is also the number of electrons, but only for a neutral atom (not for an ion).",
+        "de": "Z: Ordnungszahl = Zahl der Protonen; sie ist auch die Elektronenzahl, aber nur beim neutralen Atom (nicht beim Ion)."
+       },
+       {
+        "fr": "A − Z = nombre de neutrons.",
+        "en": "A − Z = number of neutrons.",
+        "de": "A − Z = Zahl der Neutronen."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La fiche dit que A est « le nombre de masse ou la masse molaire atomique ». En réalité A est un nombre entier de nucléons ; la masse molaire n’en est qu’une valeur approchée (¹⁴C : 14,003 g/mol ; chlore naturel : 35,45 g/mol).",
+       "en": "⚠ The fiche says A is “the mass number or the atomic molar mass”. In fact A is a whole number of nucleons; the molar mass is only approximately equal to it (¹⁴C: 14.003 g/mol; natural chlorine: 35.45 g/mol).",
+       "de": "⚠ Das Skript sagt, A sei „die Massenzahl oder die molare Atommasse“. Tatsächlich ist A eine ganze Nukleonenzahl; die molare Masse ist ihr nur ungefähr gleich (¹⁴C: 14,003 g/mol; natürliches Chlor: 35,45 g/mol)."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Isotopes",
+       "en": "Isotopes",
+       "de": "Isotope"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux atomes sont isotopes s’ils ont le même Z (même nombre de protons, donc même élément) mais un A différent : ils ne diffèrent que par leur nombre de neutrons. Exemple : ¹²C et ¹⁴C ont tous deux Z = 6 ; ¹⁴C a 14 − 6 = 8 neutrons.",
+       "en": "Two atoms are isotopes if they have the same Z (same number of protons, hence the same element) but a different A: they differ only in their number of neutrons. Example: ¹²C and ¹⁴C both have Z = 6; ¹⁴C has 14 − 6 = 8 neutrons.",
+       "de": "Zwei Atome sind Isotope, wenn sie dasselbe Z (gleiche Protonenzahl, also gleiches Element), aber ein anderes A haben: Sie unterscheiden sich nur in der Neutronenzahl. Beispiel: ¹²C und ¹⁴C haben beide Z = 6; ¹⁴C hat 14 − 6 = 8 Neutronen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Atome",
+        "en": "Atom",
+        "de": "Atom"
+       },
+       {
+        "fr": "Z",
+        "en": "Z",
+        "de": "Z"
+       },
+       {
+        "fr": "A",
+        "en": "A",
+        "de": "A"
+       },
+       {
+        "fr": "Neutrons (A − Z)",
+        "en": "Neutrons (A − Z)",
+        "de": "Neutronen (A − Z)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "¹²C",
+         "en": "¹²C",
+         "de": "¹²C"
+        },
+        {
+         "fr": "6",
+         "en": "6",
+         "de": "6"
+        },
+        {
+         "fr": "12",
+         "en": "12",
+         "de": "12"
+        },
+        {
+         "fr": "6",
+         "en": "6",
+         "de": "6"
+        }
+       ],
+       [
+        {
+         "fr": "¹⁴C",
+         "en": "¹⁴C",
+         "de": "¹⁴C"
+        },
+        {
+         "fr": "6",
+         "en": "6",
+         "de": "6"
+        },
+        {
+         "fr": "14",
+         "en": "14",
+         "de": "14"
+        },
+        {
+         "fr": "8",
+         "en": "8",
+         "de": "8"
+        }
+       ],
+       [
+        {
+         "fr": "¹⁴C est un isotope de ¹²C",
+         "en": "¹⁴C is an isotope of ¹²C",
+         "de": "¹⁴C ist ein Isotop von ¹²C"
+        },
+        {
+         "fr": "même Z",
+         "en": "same Z",
+         "de": "gleiches Z"
+        },
+        {
+         "fr": "A différent",
+         "en": "different A",
+         "de": "anderes A"
+        },
+        {
+         "fr": "seule différence",
+         "en": "only difference",
+         "de": "einziger Unterschied"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Piège : « des isotopes ont le même A mais un Z différent » est faux. Si Z change, ce n’est plus le même élément.",
+       "en": "Trap: “isotopes have the same A but a different Z” is false. If Z changes, it is no longer the same element.",
+       "de": "Falle: „Isotope haben dasselbe A, aber ein anderes Z“ ist falsch. Ändert sich Z, ist es ein anderes Element."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Nombre d’Avogadro : 1 mole d’atomes = 6,02 × 10²³ atomes. Il fait passer de l’échelle microscopique à l’échelle macroscopique ; voyez la mole comme un « paquet » de 6,02 × 10²³ objets.",
+       "en": "Avogadro’s number: 1 mole of atoms = 6.02 × 10²³ atoms. It links the microscopic and macroscopic scales; think of the mole as a “pack” of 6.02 × 10²³ objects.",
+       "de": "Avogadro-Zahl: 1 Mol Atome = 6,02 × 10²³ Atome. Sie verbindet die mikroskopische mit der makroskopischen Ebene; das Mol ist ein „Paket“ aus 6,02 × 10²³ Teilchen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "I.a – Orbitales atomiques et nombres quantiques",
+     "en": "I.a – Atomic orbitals and quantum numbers",
+     "de": "I.a – Atomorbitale und Quantenzahlen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Principe d’incertitude de Heisenberg : on ne peut pas connaître en même temps la position et la vitesse d’un électron. On raisonne donc en probabilité de présence. L’équation de Schrödinger (à connaître dans son principe, pas à manipuler) relie propriétés ondulatoires et énergie : un électron ne peut occuper que certains états d’énergie E(n), chacun décrit par une fonction d’onde Ψ dépendant de 3 nombres quantiques n, l et m.",
+       "en": "Heisenberg’s uncertainty principle: the position and the velocity of an electron cannot be known at the same time, so we reason in terms of probability of presence. The Schrödinger equation (know its meaning, no need to handle it) links wave properties and energy: an electron can only occupy certain energy states E(n), each described by a wave function Ψ depending on 3 quantum numbers n, l and m.",
+       "de": "Heisenbergsche Unschärferelation: Ort und Geschwindigkeit eines Elektrons sind nicht gleichzeitig bestimmbar, man denkt daher in Aufenthaltswahrscheinlichkeiten. Die Schrödinger-Gleichung (Prinzip kennen, nicht rechnen) verknüpft Welleneigenschaften und Energie: Ein Elektron kann nur bestimmte Energiezustände E(n) einnehmen, jeweils beschrieben durch eine Wellenfunktion Ψ mit den 3 Quantenzahlen n, l und m."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Une orbitale atomique (OA) est la représentation graphique d’une solution de l’équation de Schrödinger : le volume dans lequel on a 95 % de chances de trouver l’électron.",
+       "en": "An atomic orbital (AO) is the graphical representation of a solution of the Schrödinger equation: the volume in which there is a 95 % chance of finding the electron.",
+       "de": "Ein Atomorbital (AO) ist die grafische Darstellung einer Lösung der Schrödinger-Gleichung: das Volumen, in dem das Elektron mit 95 % Wahrscheinlichkeit anzutreffen ist."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Nombre quantique",
+        "en": "Quantum number",
+        "de": "Quantenzahl"
+       },
+       {
+        "fr": "Définit",
+        "en": "Defines",
+        "de": "Legt fest"
+       },
+       {
+        "fr": "Valeurs",
+        "en": "Values",
+        "de": "Werte"
+       },
+       {
+        "fr": "Effet sur l’énergie",
+        "en": "Effect on energy",
+        "de": "Einfluss auf die Energie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "n, principal",
+         "en": "n, principal",
+         "de": "n, Haupt-"
+        },
+        {
+         "fr": "la couche et le volume de l’OA",
+         "en": "the shell and the volume of the AO",
+         "de": "Schale und Volumen des AO"
+        },
+        {
+         "fr": "entier ≥ 1 (K : 1, L : 2, M : 3)",
+         "en": "integer ≥ 1 (K: 1, L: 2, M: 3)",
+         "de": "ganze Zahl ≥ 1 (K: 1, L: 2, M: 3)"
+        },
+        {
+         "fr": "E augmente avec n (K plus stable que M)",
+         "en": "E rises with n (K more stable than M)",
+         "de": "E steigt mit n (K stabiler als M)"
+        }
+       ],
+       [
+        {
+         "fr": "l, secondaire",
+         "en": "l, secondary (azimuthal)",
+         "de": "l, Neben-"
+        },
+        {
+         "fr": "la sous-couche et la forme",
+         "en": "the subshell and the shape",
+         "de": "Unterschale und Form"
+        },
+        {
+         "fr": "0 ≤ l ≤ n − 1 (s, p, d, f)",
+         "en": "0 ≤ l ≤ n − 1 (s, p, d, f)",
+         "de": "0 ≤ l ≤ n − 1 (s, p, d, f)"
+        },
+        {
+         "fr": "E augmente avec l (2s < 2p)",
+         "en": "E rises with l (2s < 2p)",
+         "de": "E steigt mit l (2s < 2p)"
+        }
+       ],
+       [
+        {
+         "fr": "m, magnétique",
+         "en": "m, magnetic",
+         "de": "m, magnetische"
+        },
+        {
+         "fr": "l’orientation et le nombre d’OA de la sous-couche",
+         "en": "the orientation and number of AOs in the subshell",
+         "de": "Orientierung und Zahl der AO der Unterschale"
+        },
+        {
+         "fr": "−l ≤ m ≤ +l : 2l + 1 valeurs",
+         "en": "−l ≤ m ≤ +l: 2l + 1 values",
+         "de": "−l ≤ m ≤ +l: 2l + 1 Werte"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        }
+       ],
+       [
+        {
+         "fr": "s, spin",
+         "en": "s, spin",
+         "de": "s, Spin"
+        },
+        {
+         "fr": "propre à l’électron (intrinsèque)",
+         "en": "specific to the electron (intrinsic)",
+         "de": "dem Elektron eigen (intrinsisch)"
+        },
+        {
+         "fr": "+½ ou −½",
+         "en": "+½ or −½",
+         "de": "+½ oder −½"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "n, l et m sont extrinsèques : ils décrivent l’OA (la « case quantique ») où se trouve l’électron. Le spin s, 4ᵉ nombre quantique, est intrinsèque : il caractérise l’électron lui-même. Il y a autant d’OA dans une sous-couche que de valeurs de m.",
+       "en": "n, l and m are extrinsic: they describe the AO (the “quantum box”) where the electron sits. Spin s, the 4th quantum number, is intrinsic: it characterises the electron itself. A subshell contains as many AOs as there are values of m.",
+       "de": "n, l und m sind extrinsisch: Sie beschreiben das AO (das „Quantenkästchen“), in dem das Elektron sitzt. Der Spin s, die 4. Quantenzahl, ist intrinsisch: Er kennzeichnet das Elektron selbst. Eine Unterschale enthält so viele AO, wie m Werte hat."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Couche (n)",
+        "en": "Shell (n)",
+        "de": "Schale (n)"
+       },
+       {
+        "fr": "Sous-couches (l)",
+        "en": "Subshells (l)",
+        "de": "Unterschalen (l)"
+       },
+       {
+        "fr": "Nombre d’OA",
+        "en": "Number of AOs",
+        "de": "Zahl der AO"
+       },
+       {
+        "fr": "Électrons max",
+        "en": "Max electrons",
+        "de": "Max. Elektronen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "K (1)",
+         "en": "K (1)",
+         "de": "K (1)"
+        },
+        {
+         "fr": "1s (l = 0)",
+         "en": "1s (l = 0)",
+         "de": "1s (l = 0)"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        }
+       ],
+       [
+        {
+         "fr": "L (2)",
+         "en": "L (2)",
+         "de": "L (2)"
+        },
+        {
+         "fr": "2s, 2p (l = 0, 1)",
+         "en": "2s, 2p (l = 0, 1)",
+         "de": "2s, 2p (l = 0, 1)"
+        },
+        {
+         "fr": "1 + 3 = 4",
+         "en": "1 + 3 = 4",
+         "de": "1 + 3 = 4"
+        },
+        {
+         "fr": "8",
+         "en": "8",
+         "de": "8"
+        }
+       ],
+       [
+        {
+         "fr": "M (3)",
+         "en": "M (3)",
+         "de": "M (3)"
+        },
+        {
+         "fr": "3s, 3p, 3d (l = 0, 1, 2)",
+         "en": "3s, 3p, 3d (l = 0, 1, 2)",
+         "de": "3s, 3p, 3d (l = 0, 1, 2)"
+        },
+        {
+         "fr": "1 + 3 + 5 = 9",
+         "en": "1 + 3 + 5 = 9",
+         "de": "1 + 3 + 5 = 9"
+        },
+        {
+         "fr": "18",
+         "en": "18",
+         "de": "18"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "L’appartement : n = l’étage, l = le numéro de l’appartement, m = le nombre de pièces de l’appartement.",
+       "en": "The flat: n = the floor, l = the flat number, m = the number of rooms in the flat.",
+       "de": "Die Wohnung: n = Stockwerk, l = Wohnungsnummer, m = Zahl der Zimmer der Wohnung."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Représentation graphique des OA",
+       "en": "Shapes of the AOs",
+       "de": "Form der AO"
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Orbitales s et p",
+       "en": "s and p orbitals",
+       "de": "s- und p-Orbitale"
+      },
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"f1\" cx=\"80\" cy=\"100\" r=\"46\" opacity=\"0.7\"/><text class=\"t\" x=\"80\" y=\"200\" text-anchor=\"middle\" font-size=\"15\">s (l = 0)</text><ellipse class=\"f1\" cx=\"196\" cy=\"100\" rx=\"34\" ry=\"20\" opacity=\"0.8\"/><ellipse class=\"f2\" cx=\"264\" cy=\"100\" rx=\"34\" ry=\"20\" opacity=\"0.8\"/><line class=\"s\" x1=\"230\" y1=\"50\" x2=\"230\" y2=\"150\" stroke-dasharray=\"5 4\"/><text class=\"t\" x=\"230\" y=\"200\" text-anchor=\"middle\" font-size=\"15\">px</text><ellipse class=\"f1\" cx=\"370\" cy=\"66\" rx=\"20\" ry=\"32\" opacity=\"0.8\"/><ellipse class=\"f2\" cx=\"370\" cy=\"134\" rx=\"20\" ry=\"32\" opacity=\"0.8\"/><line class=\"s\" x1=\"320\" y1=\"100\" x2=\"420\" y2=\"100\" stroke-dasharray=\"5 4\"/><text class=\"t\" x=\"370\" y=\"200\" text-anchor=\"middle\" font-size=\"15\">pz</text><ellipse class=\"f1\" cx=\"487\" cy=\"76\" rx=\"30\" ry=\"17\" opacity=\"0.8\" transform=\"rotate(-35 487 76)\"/><ellipse class=\"f2\" cx=\"533\" cy=\"124\" rx=\"30\" ry=\"17\" opacity=\"0.8\" transform=\"rotate(-35 533 124)\"/><line class=\"s\" x1=\"470\" y1=\"140\" x2=\"550\" y2=\"60\" stroke-dasharray=\"5 4\"/><text class=\"t\" x=\"510\" y=\"200\" text-anchor=\"middle\" font-size=\"15\">py</text><text class=\"tm\" x=\"300\" y=\"222\" text-anchor=\"middle\" font-size=\"13\" data-k=\"np\"></text></svg>",
+      "labels": {
+       "np": {
+        "fr": "pointillés = plan nodal (probabilité de présence nulle) ; 2 couleurs = 2 phases",
+        "en": "dashed = nodal plane (zero probability); 2 colours = 2 phases",
+        "de": "gestrichelt = Knotenebene (Aufenthaltswahrscheinlichkeit null); 2 Farben = 2 Phasen"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "OA s (l = 0) : symétrie sphérique (1s, 2s… de même forme, plus volumineuse quand n augmente).",
+        "en": "s AO (l = 0): spherical symmetry (1s, 2s… same shape, larger as n increases).",
+        "de": "s-AO (l = 0): kugelsymmetrisch (1s, 2s … gleiche Form, größer mit steigendem n)."
+       },
+       {
+        "fr": "OA p (l = 1, m = −1, 0, 1) : 3 OA px, py, pz ; deux lobes séparés par un plan nodal (yOz pour px, xOz pour py, xOy pour pz).",
+        "en": "p AO (l = 1, m = −1, 0, 1): 3 AOs px, py, pz; two lobes separated by a nodal plane (yOz for px, xOz for py, xOy for pz).",
+        "de": "p-AO (l = 1, m = −1, 0, 1): 3 AO px, py, pz; zwei Lappen, getrennt durch eine Knotenebene (yOz für px, xOz für py, xOy für pz)."
+       },
+       {
+        "fr": "OA d (l = 2, m = −2 à +2) : 5 OA ; 3 orientées selon les bissectrices des axes dans 3 plans (dxy, dxz, dyz) et 2 selon les axes (dx²−y², dz²).",
+        "en": "d AO (l = 2, m = −2 to +2): 5 AOs; 3 oriented along the bisectors of the axes in 3 planes (dxy, dxz, dyz) and 2 along the axes (dx²−y², dz²).",
+        "de": "d-AO (l = 2, m = −2 bis +2): 5 AO; 3 entlang der Winkelhalbierenden in 3 Ebenen (dxy, dxz, dyz) und 2 entlang der Achsen (dx²−y², dz²)."
+       },
+       {
+        "fr": "Plan nodal : plan situé entre les lobes, où la probabilité de trouver l’électron est nulle. Les teintes des lobes indiquent le signe (la phase) de la fonction d’onde.",
+        "en": "Nodal plane: plane between the lobes where the probability of finding the electron is zero. The shading of the lobes shows the sign (phase) of the wave function.",
+        "de": "Knotenebene: Ebene zwischen den Lappen, in der die Aufenthaltswahrscheinlichkeit null ist. Die Färbung der Lappen zeigt das Vorzeichen (die Phase) der Wellenfunktion."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "I.b – Établir une configuration électronique",
+     "en": "I.b – Writing an electron configuration",
+     "de": "I.b – Elektronenkonfiguration aufstellen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La configuration électronique décrit la répartition des électrons dans les OA. On l’écrit en cases quantiques ou de façon linéaire (1s² 2s² 2p⁶…). Trois règles s’appliquent.",
+       "en": "The electron configuration describes how electrons are distributed among the AOs. It is written with quantum boxes or linearly (1s² 2s² 2p⁶…). Three rules apply.",
+       "de": "Die Elektronenkonfiguration beschreibt die Verteilung der Elektronen auf die AO. Man schreibt sie als Kästchen oder linear (1s² 2s² 2p⁶ …). Drei Regeln gelten."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "1. Règle de remplissage (Klechkowski)",
+       "en": "1. Filling rule (Klechkowski / Madelung)",
+       "de": "1. Besetzungsregel (Klechkowski/Madelung)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On remplit les sous-couches par n + l croissant ; à n + l égal, d’abord celle de plus petit n. D’où l’ordre 1s 2s 2p 3s 3p 4s 3d… : la 4s (n + l = 4) se remplit avant la 3d (n + l = 5).",
+       "en": "Subshells are filled in order of increasing n + l; for equal n + l, the one with smaller n first. Hence the order 1s 2s 2p 3s 3p 4s 3d…: 4s (n + l = 4) fills before 3d (n + l = 5).",
+       "de": "Die Unterschalen werden nach steigendem n + l besetzt; bei gleichem n + l zuerst die mit kleinerem n. Daher die Reihenfolge 1s 2s 2p 3s 3p 4s 3d …: 4s (n + l = 4) vor 3d (n + l = 5)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Diagramme de Klechkowski",
+       "en": "Klechkowski diagram",
+       "de": "Klechkowski-Diagramm"
+      },
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"60\" y=\"28\" font-size=\"15\" text-anchor=\"middle\">1s</text><text class=\"t\" x=\"60\" y=\"58\" font-size=\"15\" text-anchor=\"middle\">2s</text><text class=\"t\" x=\"150\" y=\"58\" font-size=\"15\" text-anchor=\"middle\">2p</text><text class=\"t\" x=\"60\" y=\"88\" font-size=\"15\" text-anchor=\"middle\">3s</text><text class=\"t\" x=\"150\" y=\"88\" font-size=\"15\" text-anchor=\"middle\">3p</text><text class=\"t\" x=\"240\" y=\"88\" font-size=\"15\" text-anchor=\"middle\">3d</text><text class=\"t\" x=\"60\" y=\"118\" font-size=\"15\" text-anchor=\"middle\">4s</text><text class=\"t\" x=\"150\" y=\"118\" font-size=\"15\" text-anchor=\"middle\">4p</text><text class=\"t\" x=\"240\" y=\"118\" font-size=\"15\" text-anchor=\"middle\">4d</text><text class=\"t\" x=\"330\" y=\"118\" font-size=\"15\" text-anchor=\"middle\">4f</text><text class=\"t\" x=\"60\" y=\"148\" font-size=\"15\" text-anchor=\"middle\">5s</text><text class=\"t\" x=\"150\" y=\"148\" font-size=\"15\" text-anchor=\"middle\">5p</text><text class=\"t\" x=\"240\" y=\"148\" font-size=\"15\" text-anchor=\"middle\">5d</text><text class=\"t\" x=\"330\" y=\"148\" font-size=\"15\" text-anchor=\"middle\">5f</text><text class=\"t\" x=\"60\" y=\"178\" font-size=\"15\" text-anchor=\"middle\">6s</text><text class=\"t\" x=\"150\" y=\"178\" font-size=\"15\" text-anchor=\"middle\">6p</text><text class=\"t\" x=\"240\" y=\"178\" font-size=\"15\" text-anchor=\"middle\">6d</text><text class=\"t\" x=\"60\" y=\"208\" font-size=\"15\" text-anchor=\"middle\">7s</text><text class=\"t\" x=\"150\" y=\"208\" font-size=\"15\" text-anchor=\"middle\">7p</text><line class=\"s\" x1=\"78\" y1=\"14\" x2=\"40\" y2=\"32\" stroke-width=\"1.2\" opacity=\"0.6\"/><line class=\"s\" x1=\"78\" y1=\"44\" x2=\"40\" y2=\"62\" stroke-width=\"1.2\" opacity=\"0.6\"/><line class=\"s\" x1=\"168\" y1=\"44\" x2=\"40\" y2=\"92\" stroke-width=\"1.2\" opacity=\"0.6\"/><line class=\"s\" x1=\"168\" y1=\"74\" x2=\"40\" y2=\"122\" stroke-width=\"1.2\" opacity=\"0.6\"/><line class=\"s\" x1=\"258\" y1=\"74\" x2=\"40\" y2=\"152\" stroke-width=\"1.2\" opacity=\"0.6\"/><line class=\"s\" x1=\"258\" y1=\"104\" x2=\"40\" y2=\"182\" stroke-width=\"1.2\" opacity=\"0.6\"/><line class=\"s\" x1=\"348\" y1=\"104\" x2=\"40\" y2=\"212\" stroke-width=\"1.2\" opacity=\"0.6\"/><line class=\"s\" x1=\"348\" y1=\"134\" x2=\"130\" y2=\"212\" stroke-width=\"1.2\" opacity=\"0.6\"/><text class=\"tm\" x=\"400\" y=\"60\" font-size=\"13\" data-k=\"r1\"></text><text class=\"tm\" x=\"400\" y=\"82\" font-size=\"13\" data-k=\"r2\"></text><text class=\"t\" x=\"400\" y=\"130\" font-size=\"14\">1s 2s 2p 3s 3p 4s 3d</text><text class=\"t\" x=\"400\" y=\"152\" font-size=\"14\">4p 5s 4d 5p 6s 4f…</text></svg>",
+      "labels": {
+       "r1": {
+        "fr": "lire selon les diagonales,",
+        "en": "read along the diagonals,",
+        "de": "entlang der Diagonalen lesen,"
+       },
+       "r2": {
+        "fr": "de haut en bas (n + l croissant)",
+        "en": "top to bottom (increasing n + l)",
+        "de": "von oben nach unten (n + l steigend)"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Attention à l’inversion 4s / 3d ! Pour les cations, la fiche précise qu’on suit directement l’ordre des couches : pas d’inversion entre 4s et 3d (les électrons 4s, plus externes, partent en premier).",
+       "en": "Watch the 4s / 3d inversion! For cations, the fiche states that the shell order is followed directly: no inversion between 4s and 3d (the outer 4s electrons leave first).",
+       "de": "Achtung bei der 4s/3d-Umkehr! Bei Kationen folgt man laut Skript direkt der Schalenreihenfolge: keine Umkehr zwischen 4s und 3d (die äußeren 4s-Elektronen gehen zuerst)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Exception",
+        "en": "Exception",
+        "de": "Ausnahme"
+       },
+       {
+        "fr": "Configuration attendue",
+        "en": "Expected configuration",
+        "de": "Erwartete Konfiguration"
+       },
+       {
+        "fr": "Configuration réelle",
+        "en": "Actual configuration",
+        "de": "Tatsächliche Konfiguration"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "₂₄Cr",
+         "en": "₂₄Cr",
+         "de": "₂₄Cr"
+        },
+        {
+         "fr": "[Ar] 4s² 3d⁴",
+         "en": "[Ar] 4s² 3d⁴",
+         "de": "[Ar] 4s² 3d⁴"
+        },
+        {
+         "fr": "[Ar] 4s¹ 3d⁵ ⚠",
+         "en": "[Ar] 4s¹ 3d⁵ ⚠",
+         "de": "[Ar] 4s¹ 3d⁵ ⚠"
+        }
+       ],
+       [
+        {
+         "fr": "₂₉Cu",
+         "en": "₂₉Cu",
+         "de": "₂₉Cu"
+        },
+        {
+         "fr": "[Ar] 4s² 3d⁹",
+         "en": "[Ar] 4s² 3d⁹",
+         "de": "[Ar] 4s² 3d⁹"
+        },
+        {
+         "fr": "[Ar] 4s¹ 3d¹⁰ ⚠",
+         "en": "[Ar] 4s¹ 3d¹⁰ ⚠",
+         "de": "[Ar] 4s¹ 3d¹⁰ ⚠"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Écriture abrégée : on écrit le gaz rare précédent entre crochets puis seulement les électrons supplémentaires. Ex. : ₁₁Na = [Ne] 3s¹.",
+       "en": "Short form: write the previous noble gas in brackets, then only the extra electrons. E.g. ₁₁Na = [Ne] 3s¹.",
+       "de": "Kurzschreibweise: das vorherige Edelgas in Klammern, dann nur die zusätzlichen Elektronen. Z. B. ₁₁Na = [Ne] 3s¹."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "2. Principe d’exclusion de Pauli",
+       "en": "2. Pauli exclusion principle",
+       "de": "2. Pauli-Prinzip"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux électrons ne peuvent pas avoir le même état quantique (les 4 mêmes nombres quantiques). Deux électrons dans la même case ont donc des spins opposés (antiparallèles) : une case contient au plus 2 électrons.",
+       "en": "Two electrons cannot have the same quantum state (the same 4 quantum numbers). Two electrons in the same box therefore have opposite (antiparallel) spins: a box holds at most 2 electrons.",
+       "de": "Zwei Elektronen können nicht denselben Quantenzustand (alle 4 Quantenzahlen gleich) haben. Zwei Elektronen im selben Kästchen haben daher entgegengesetzten (antiparallelen) Spin: höchstens 2 pro Kästchen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Deux chaussures dans une boîte : pour les faire rentrer, il faut les mettre tête-bêche.",
+       "en": "Two shoes in a box: to fit them in, you put them head-to-tail.",
+       "de": "Zwei Schuhe in einem Karton: Damit sie passen, legt man sie gegenläufig."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "3. Règle de Hund",
+       "en": "3. Hund’s rule",
+       "de": "3. Hundsche Regel"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "À un même niveau d’énergie, les électrons occupent le plus d’OA possible, avec des spins parallèles (s = +½) tant qu’ils ne sont pas appariés.",
+       "en": "At the same energy level, electrons occupy as many AOs as possible, with parallel spins (s = +½) as long as they are unpaired.",
+       "de": "Auf gleichem Energieniveau besetzen Elektronen möglichst viele AO, mit parallelem Spin (s = +½), solange sie ungepaart sind."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Cases quantiques de l’oxygène (Z = 8) : 1s² 2s² 2p⁴",
+       "en": "Quantum boxes of oxygen (Z = 8): 1s² 2s² 2p⁴",
+       "de": "Quantenkästchen von Sauerstoff (Z = 8): 1s² 2s² 2p⁴"
+      },
+      "svg": "<svg viewBox=\"0 0 600 130\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"20\" y=\"40\" font-size=\"14\">1s</text><rect class=\"s\" x=\"20\" y=\"52\" width=\"40\" height=\"36\" fill=\"none\"/><text class=\"t\" x=\"40\" y=\"77\" font-size=\"18\" text-anchor=\"middle\">↑↓</text><text class=\"t\" x=\"90\" y=\"40\" font-size=\"14\">2s</text><rect class=\"s\" x=\"90\" y=\"52\" width=\"40\" height=\"36\" fill=\"none\"/><text class=\"t\" x=\"110\" y=\"77\" font-size=\"18\" text-anchor=\"middle\">↑↓</text><text class=\"t\" x=\"160\" y=\"40\" font-size=\"14\">2p</text><rect class=\"s\" x=\"160\" y=\"52\" width=\"40\" height=\"36\" fill=\"none\"/><text class=\"t\" x=\"180\" y=\"77\" font-size=\"18\" text-anchor=\"middle\">↑↓</text><rect class=\"s\" x=\"200\" y=\"52\" width=\"40\" height=\"36\" fill=\"none\"/><text class=\"t\" x=\"220\" y=\"77\" font-size=\"18\" text-anchor=\"middle\">↑</text><rect class=\"s\" x=\"240\" y=\"52\" width=\"40\" height=\"36\" fill=\"none\"/><text class=\"t\" x=\"260\" y=\"77\" font-size=\"18\" text-anchor=\"middle\">↑</text><text class=\"tm\" x=\"20\" y=\"118\" font-size=\"13\" data-k=\"c\"></text></svg>",
+      "labels": {
+       "c": {
+        "fr": "Hund : 2p remplie d’abord avec 1 électron par case, puis appariement → 2 électrons célibataires",
+        "en": "Hund: 2p first gets 1 electron per box, then pairing → 2 unpaired electrons",
+        "de": "Hund: 2p zuerst mit 1 Elektron pro Kästchen, dann Paarung → 2 ungepaarte Elektronen"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "I.c – Électrons de valence et notation de Lewis",
+     "en": "I.c – Valence electrons and Lewis notation",
+     "de": "I.c – Valenzelektronen und Lewis-Schreibweise"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les électrons de valence sont ceux de la couche la plus externe (et éventuellement d’une sous-couche de n inférieur en cours de remplissage). Ce sont les plus énergétiques et les plus accessibles : ce sont eux qui forment les liaisons. Les autres, dans les couches profondes, sont les électrons de cœur.",
+       "en": "Valence electrons are those of the outermost shell (and possibly of a lower-n subshell still being filled). They are the most energetic and most accessible: they form the bonds. The others, in the inner shells, are core electrons.",
+       "de": "Valenzelektronen sind die der äußersten Schale (und ggf. einer sich noch füllenden Unterschale mit kleinerem n). Sie sind am energiereichsten und am besten zugänglich: Sie bilden die Bindungen. Die übrigen, in inneren Schalen, sind Rumpfelektronen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La fiche définit aussi les électrons de valence comme « ceux qu’on rajoute en plus du gaz rare précédent ». C’est faux pour Br ([Ar] 4s² 3d¹⁰ 4p⁵ : 17 électrons ajoutés mais 7 de valence) ou Ga (3 de valence) : une sous-couche 3d¹⁰ saturée fait partie du cœur. Retenir : couche externe + sous-couches de n inférieur non saturées.",
+       "en": "⚠ The fiche also defines valence electrons as “those added beyond the previous noble gas”. This is wrong for Br ([Ar] 4s² 3d¹⁰ 4p⁵: 17 electrons added but 7 valence) or Ga (3 valence): a filled 3d¹⁰ subshell belongs to the core. Remember: outer shell + unfilled lower-n subshells.",
+       "de": "⚠ Das Skript definiert Valenzelektronen auch als „die über das vorherige Edelgas hinaus hinzugefügten“. Das ist falsch für Br ([Ar] 4s² 3d¹⁰ 4p⁵: 17 hinzugefügt, aber 7 Valenzelektronen) oder Ga (3): Eine volle 3d¹⁰-Unterschale gehört zum Rumpf. Merke: äußere Schale + nicht abgeschlossene Unterschalen mit kleinerem n."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La représentation de Lewis ne montre que la couche de valence, car c’est elle qui participe aux liaisons et aux interactions.",
+       "en": "The Lewis representation shows only the valence shell, because it is the one involved in bonds and interactions.",
+       "de": "Die Lewis-Darstellung zeigt nur die Valenzschale, weil nur sie an Bindungen und Wechselwirkungen beteiligt ist."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Symbole",
+        "en": "Symbol",
+        "de": "Symbol"
+       },
+       {
+        "fr": "Signification",
+        "en": "Meaning",
+        "de": "Bedeutung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "X•",
+         "en": "X•",
+         "de": "X•"
+        },
+        {
+         "fr": "électron célibataire",
+         "en": "unpaired electron",
+         "de": "ungepaartes Elektron"
+        }
+       ],
+       [
+        {
+         "fr": "X̅  ou  :X",
+         "en": "X̅  ou  :X",
+         "de": "X̅  ou  :X"
+        },
+        {
+         "fr": "doublet non liant (2 électrons appariés)",
+         "en": "lone pair (2 paired electrons)",
+         "de": "freies Elektronenpaar (2 gepaarte Elektronen)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Lewis de l’oxygène et du chlore",
+       "en": "Lewis symbols of oxygen and chlorine",
+       "de": "Lewis-Symbole von Sauerstoff und Chlor"
+      },
+      "svg": "<svg viewBox=\"0 0 600 140\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"120\" y=\"80\" font-size=\"40\" text-anchor=\"middle\">O</text><line class=\"s\" x1=\"98\" y1=\"40\" x2=\"142\" y2=\"40\" stroke-width=\"3\"/><line class=\"s\" x1=\"98\" y1=\"96\" x2=\"142\" y2=\"96\" stroke-width=\"3\"/><circle class=\"f3\" cx=\"80\" cy=\"66\" r=\"4\"/><circle class=\"f3\" cx=\"160\" cy=\"66\" r=\"4\"/><text class=\"t\" x=\"420\" y=\"80\" font-size=\"40\" text-anchor=\"middle\">Cl</text><line class=\"s\" x1=\"395\" y1=\"38\" x2=\"445\" y2=\"38\" stroke-width=\"3\"/><line class=\"s\" x1=\"395\" y1=\"98\" x2=\"445\" y2=\"98\" stroke-width=\"3\"/><line class=\"s\" x1=\"372\" y1=\"50\" x2=\"372\" y2=\"82\" stroke-width=\"3\"/><circle class=\"f3\" cx=\"470\" cy=\"66\" r=\"4\"/><text class=\"tm\" x=\"120\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" data-k=\"o\"></text><text class=\"tm\" x=\"420\" y=\"130\" font-size=\"13\" text-anchor=\"middle\" data-k=\"cl\"></text></svg>",
+      "labels": {
+       "o": {
+        "fr": "O : 2s² 2p⁴ → 2 doublets + 2 célibataires",
+        "en": "O: 2s² 2p⁴ → 2 lone pairs + 2 unpaired",
+        "de": "O: 2s² 2p⁴ → 2 freie Paare + 2 ungepaarte"
+       },
+       "cl": {
+        "fr": "Cl : 3s² 3p⁵ → 3 doublets + 1 célibataire",
+        "en": "Cl: 3s² 3p⁵ → 3 lone pairs + 1 unpaired",
+        "de": "Cl: 3s² 3p⁵ → 3 freie Paare + 1 ungepaartes"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "I.d – Tableau périodique et électronégativité",
+     "en": "I.d – Periodic table and electronegativity",
+     "de": "I.d – Periodensystem und Elektronegativität"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le tableau périodique classe les atomes par Z croissant. Une ligne est une période : ses atomes ont la même valeur de n pour la couche externe. Une colonne est une famille : ses atomes ont le même nombre d’électrons de valence.",
+       "en": "The periodic table ranks atoms by increasing Z. A row is a period: its atoms share the same n for the outer shell. A column is a family (group): its atoms have the same number of valence electrons.",
+       "de": "Das Periodensystem ordnet die Atome nach steigendem Z. Eine Zeile ist eine Periode: gleiche Hauptquantenzahl n der Außenschale. Eine Spalte ist eine Gruppe: gleiche Zahl an Valenzelektronen."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Organisation du tableau périodique",
+       "en": "Layout of the periodic table",
+       "de": "Aufbau des Periodensystems"
+      },
+      "svg": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"f1\" x=\"20\" y=\"40\" width=\"60\" height=\"140\" opacity=\"0.7\"/><rect class=\"f2\" x=\"90\" y=\"90\" width=\"250\" height=\"90\" opacity=\"0.7\"/><rect class=\"f3\" x=\"350\" y=\"40\" width=\"150\" height=\"140\" opacity=\"0.6\"/><rect class=\"fl\" x=\"90\" y=\"195\" width=\"300\" height=\"30\"/><text class=\"t\" x=\"50\" y=\"115\" text-anchor=\"middle\" font-size=\"15\" data-k=\"s\"></text><text class=\"t\" x=\"215\" y=\"140\" text-anchor=\"middle\" font-size=\"15\" data-k=\"d\"></text><text class=\"t\" x=\"425\" y=\"115\" text-anchor=\"middle\" font-size=\"15\" data-k=\"p\"></text><text class=\"t\" x=\"240\" y=\"215\" text-anchor=\"middle\" font-size=\"13\" data-k=\"f\"></text><text class=\"t\" x=\"475\" y=\"58\" font-size=\"15\" font-weight=\"bold\">F</text><text class=\"t\" x=\"28\" y=\"172\" font-size=\"13\">Fr</text><line class=\"s\" x1=\"420\" y1=\"230\" x2=\"580\" y2=\"70\" stroke-width=\"2\"/><polygon class=\"f3\" points=\"580,70 566,78 574,86\"/><text class=\"t\" x=\"520\" y=\"200\" font-size=\"14\" data-k=\"en\"></text><text class=\"tm\" x=\"20\" y=\"28\" font-size=\"13\" data-k=\"rows\"></text></svg>",
+      "labels": {
+       "s": {
+        "fr": "bloc s",
+        "en": "s block",
+        "de": "s-Block"
+       },
+       "d": {
+        "fr": "bloc d (métaux de transition)",
+        "en": "d block (transition metals)",
+        "de": "d-Block (Übergangsmetalle)"
+       },
+       "p": {
+        "fr": "bloc p",
+        "en": "p block",
+        "de": "p-Block"
+       },
+       "f": {
+        "fr": "bloc f (lanthanides, actinides)",
+        "en": "f block (lanthanides, actinides)",
+        "de": "f-Block (Lanthanoide, Actinoide)"
+       },
+       "en": {
+        "fr": "EN croissante",
+        "en": "EN increases",
+        "de": "EN steigt"
+       },
+       "rows": {
+        "fr": "ligne = période (même n) · colonne = famille (même valence)",
+        "en": "row = period (same n) · column = family (same valence)",
+        "de": "Zeile = Periode (gleiches n) · Spalte = Gruppe (gleiche Valenz)"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Électronégativité (EN) : capacité d’un atome à attirer les électrons (et à augmenter sa densité électronique, d’où la polarisation des liaisons). Elle croît de gauche à droite et de bas en haut : le fluor (en haut à droite) est le plus électronégatif. Notion essentielle.",
+       "en": "Electronegativity (EN): ability of an atom to attract electrons (and increase its electron density, hence bond polarisation). It increases from left to right and from bottom to top: fluorine (top right) is the most electronegative. Essential notion.",
+       "de": "Elektronegativität (EN): Fähigkeit eines Atoms, Elektronen anzuziehen (und seine Elektronendichte zu erhöhen, daher Bindungspolarisierung). Sie steigt von links nach rechts und von unten nach oben: Fluor (oben rechts) ist am elektronegativsten. Zentraler Begriff."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Même LIGNE = même n ; même COLONNE = même nombre d’électrons de valence. L’inversion est un piège classique (QCM 2C).",
+       "en": "Same ROW = same n; same COLUMN = same number of valence electrons. Swapping them is a classic trap (QCM 2C).",
+       "de": "Gleiche ZEILE = gleiches n; gleiche SPALTE = gleiche Zahl an Valenzelektronen. Die Verwechslung ist eine klassische Falle (QCM 2C)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "II.a – La liaison covalente (modèle de Lewis) et les règles du duet et de l’octet",
+     "en": "II.a – The covalent bond (Lewis model) and the duet and octet rules",
+     "de": "II.a – Die kovalente Bindung (Lewis-Modell) und Duett-/Oktettregel"
+    },
+    "blocks": [
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "À retenir : une liaison chimique ne se forme que si elle abaisse l’énergie du système, donc le rend plus stable.",
+       "en": "Remember: a chemical bond only forms if it lowers the energy of the system, i.e. makes it more stable.",
+       "de": "Merke: Eine chemische Bindung entsteht nur, wenn sie die Energie des Systems senkt, es also stabilisiert."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La liaison covalente est la mise en commun d’une paire d’électrons de valence. Elle se forme de deux façons : homolytique (chaque atome apporte 1 électron) ou hétérolytique (un seul atome apporte les 2 électrons dans l’OA vacante, la lacune, de l’autre).",
+       "en": "A covalent bond is the sharing of a pair of valence electrons. It forms in two ways: homolytic (each atom brings 1 electron) or heterolytic (one atom brings both electrons into the empty AO, the vacancy, of the other).",
+       "de": "Eine kovalente Bindung ist ein gemeinsam genutztes Valenzelektronenpaar. Sie entsteht auf zwei Arten: homolytisch (jedes Atom bringt 1 Elektron) oder heterolytisch (ein Atom bringt beide Elektronen in das leere AO, die Lücke, des anderen)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Formation homolytique ou hétérolytique d’une liaison",
+       "en": "Homolytic vs heterolytic bond formation",
+       "de": "Homolytische vs. heterolytische Bindungsbildung"
+      },
+      "svg": "<svg viewBox=\"0 0 600 170\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"20\" y=\"35\" font-size=\"14\" font-weight=\"bold\" data-k=\"ho\"></text><text class=\"t\" x=\"40\" y=\"75\" font-size=\"22\">A•  +  •B</text><line class=\"s\" x1=\"170\" y1=\"68\" x2=\"230\" y2=\"68\" stroke-width=\"2\"/><polygon class=\"f3\" points=\"230,68 220,63 220,73\"/><text class=\"t\" x=\"245\" y=\"75\" font-size=\"22\">A–B</text><text class=\"t\" x=\"20\" y=\"115\" font-size=\"14\" font-weight=\"bold\" data-k=\"he\"></text><text class=\"t\" x=\"40\" y=\"155\" font-size=\"22\">A:  +  ▯B</text><line class=\"s\" x1=\"170\" y1=\"148\" x2=\"230\" y2=\"148\" stroke-width=\"2\"/><polygon class=\"f3\" points=\"230,148 220,143 220,153\"/><text class=\"t\" x=\"245\" y=\"155\" font-size=\"22\">A–B</text><text class=\"tm\" x=\"330\" y=\"75\" font-size=\"13\" data-k=\"c1\"></text><text class=\"tm\" x=\"330\" y=\"155\" font-size=\"13\" data-k=\"c2\"></text></svg>",
+      "labels": {
+       "ho": {
+        "fr": "Homolytique",
+        "en": "Homolytic",
+        "de": "Homolytisch"
+       },
+       "he": {
+        "fr": "Hétérolytique",
+        "en": "Heterolytic",
+        "de": "Heterolytisch"
+       },
+       "c1": {
+        "fr": "1 électron apporté par chaque atome",
+        "en": "1 electron from each atom",
+        "de": "je 1 Elektron von jedem Atom"
+       },
+       "c2": {
+        "fr": "doublet de A (base de Lewis) → lacune de B (acide de Lewis)",
+        "en": "pair of A (Lewis base) → vacancy of B (Lewis acid)",
+        "de": "Paar von A (Lewis-Base) → Lücke von B (Lewis-Säure)"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Tout système tend vers la stabilité, c’est-à-dire une énergie plus basse. Pour cela, les atomes cherchent à saturer leur couche de valence en partageant des électrons :",
+       "en": "Every system tends towards stability, i.e. lower energy. To get there, atoms try to saturate their valence shell by sharing electrons:",
+       "de": "Jedes System strebt nach Stabilität, also niedrigerer Energie. Dazu versuchen Atome, ihre Valenzschale durch geteilte Elektronen abzusättigen:"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Règle",
+        "en": "Rule",
+        "de": "Regel"
+       },
+       {
+        "fr": "Concerne",
+        "en": "Applies to",
+        "de": "Gilt für"
+       },
+       {
+        "fr": "Objectif",
+        "en": "Target",
+        "de": "Ziel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Duet",
+         "en": "Duet",
+         "de": "Duett"
+        },
+        {
+         "fr": "H (1ʳᵉ période)",
+         "en": "H (period 1)",
+         "de": "H (1. Periode)"
+        },
+        {
+         "fr": "configuration de He, 1s² : 2 électrons (1 liaison covalente)",
+         "en": "He configuration, 1s²: 2 electrons (1 covalent bond)",
+         "de": "He-Konfiguration 1s²: 2 Elektronen (1 kovalente Bindung)"
+        }
+       ],
+       [
+        {
+         "fr": "Octet",
+         "en": "Octet",
+         "de": "Oktett"
+        },
+        {
+         "fr": "2ᵉ période",
+         "en": "period 2",
+         "de": "2. Periode"
+        },
+        {
+         "fr": "configuration de Ne, 2s² 2p⁶ : 8 électrons dans l’environnement de l’atome = 4 doublets liants ou non",
+         "en": "Ne configuration, 2s² 2p⁶: 8 electrons around the atom = 4 pairs, bonding or not",
+         "de": "Ne-Konfiguration 2s² 2p⁶: 8 Elektronen in der Umgebung = 4 Paare, bindend oder frei"
+        }
+       ],
+       [
+        {
+         "fr": "Octet dépassable",
+         "en": "Octet can be exceeded",
+         "de": "Oktett überschreitbar"
+        },
+        {
+         "fr": "3ᵉ période",
+         "en": "period 3",
+         "de": "3. Periode"
+        },
+        {
+         "fr": "plus de 8 électrons possibles",
+         "en": "more than 8 electrons possible",
+         "de": "mehr als 8 Elektronen möglich"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "L’octet compte les électrons de l’environnement proche de l’atome (doublets liants + non liants), pas ses électrons propres. Et un atome de la 2ᵉ période ne peut jamais dépasser l’octet.",
+       "en": "The octet counts the electrons in the atom’s immediate surroundings (bonding + lone pairs), not its own electrons. And a period-2 atom can never exceed the octet.",
+       "de": "Das Oktett zählt die Elektronen in der Umgebung des Atoms (bindende + freie Paare), nicht seine eigenen. Ein Atom der 2. Periode kann das Oktett nie überschreiten."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "II.a.2 – Théorie VSEPR",
+     "en": "II.a.2 – VSEPR theory",
+     "de": "II.a.2 – VSEPR-Theorie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le modèle de Lewis montre les liaisons mais pas la géométrie (angles réels, forme de la molécule). Les électrons des liaisons et des doublets non liants, tous négatifs, se repoussent comme des aimants : ils s’éloignent au maximum. La VSEPR (Valence Shell Electron Pair Repulsion) prédit la géométrie qui en résulte.",
+       "en": "The Lewis model shows bonds but not geometry (real angles, overall shape). The electrons of bonds and lone pairs, all negative, repel each other like magnets and move as far apart as possible. VSEPR (Valence Shell Electron Pair Repulsion) predicts the resulting geometry.",
+       "de": "Das Lewis-Modell zeigt Bindungen, aber nicht die Geometrie (reale Winkel, Gesamtform). Die Elektronen der Bindungen und freien Paare, alle negativ, stoßen sich wie Magnete ab und entfernen sich maximal. VSEPR (Valence Shell Electron Pair Repulsion) sagt die resultierende Geometrie voraus."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ALₙEₘ",
+      "where": [
+       {
+        "sym": "A",
+        "text": {
+         "fr": "atome central",
+         "en": "central atom",
+         "de": "Zentralatom"
+        }
+       },
+       {
+        "sym": "L",
+        "text": {
+         "fr": "atome voisin ; n = nombre de voisins",
+         "en": "neighbouring atom; n = number of neighbours",
+         "de": "Nachbaratom; n = Zahl der Nachbarn"
+        }
+       },
+       {
+        "sym": "E",
+        "text": {
+         "fr": "paire d’électrons non liants ; m = nombre de doublets non liants",
+         "en": "non-bonding electron pair; m = number of lone pairs",
+         "de": "nichtbindendes Elektronenpaar; m = Zahl der freien Paare"
+        }
+       }
+      ],
+      "note": {
+       "fr": "La géométrie dépend de n + m.",
+       "en": "The geometry depends on n + m.",
+       "de": "Die Geometrie hängt von n + m ab."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "n + m",
+        "en": "n + m",
+        "de": "n + m"
+       },
+       {
+        "fr": "Géométrie",
+        "en": "Geometry",
+        "de": "Geometrie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "linéaire",
+         "en": "linear",
+         "de": "linear"
+        }
+       ],
+       [
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "trigonale plane",
+         "en": "trigonal planar",
+         "de": "trigonal-planar"
+        }
+       ],
+       [
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "tétraédrique",
+         "en": "tetrahedral",
+         "de": "tetraedrisch"
+        }
+       ],
+       [
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "bipyramide trigonale",
+         "en": "trigonal bipyramid",
+         "de": "trigonale Bipyramide"
+        }
+       ],
+       [
+        {
+         "fr": "6",
+         "en": "6",
+         "de": "6"
+        },
+        {
+         "fr": "octaédrique",
+         "en": "octahedral",
+         "de": "oktaedrisch"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Les 5 géométries VSEPR",
+       "en": "The 5 VSEPR geometries",
+       "de": "Die 5 VSEPR-Geometrien"
+      },
+      "svg": "<svg viewBox=\"0 0 600 180\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"20\" y1=\"80\" x2=\"100\" y2=\"80\" stroke-width=\"2\"/><circle class=\"f1\" cx=\"60\" cy=\"80\" r=\"8\"/><text class=\"tm\" x=\"60\" y=\"68\" text-anchor=\"middle\" font-size=\"12\">180°</text><line class=\"s\" x1=\"175\" y1=\"80\" x2=\"175\" y2=\"40\" stroke-width=\"2\"/><line class=\"s\" x1=\"175\" y1=\"80\" x2=\"140\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"175\" y1=\"80\" x2=\"210\" y2=\"100\" stroke-width=\"2\"/><circle class=\"f1\" cx=\"175\" cy=\"80\" r=\"8\"/><text class=\"tm\" x=\"175\" y=\"125\" text-anchor=\"middle\" font-size=\"12\">120°</text><line class=\"s\" x1=\"290\" y1=\"80\" x2=\"290\" y2=\"38\" stroke-width=\"2\"/><line class=\"s\" x1=\"290\" y1=\"80\" x2=\"255\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"290\" y1=\"80\" x2=\"325\" y2=\"104\" stroke-width=\"5\"/><line class=\"s\" x1=\"290\" y1=\"80\" x2=\"312\" y2=\"94\" stroke-width=\"2\" stroke-dasharray=\"3 3\" transform=\"rotate(-50 290 80)\"/><circle class=\"f1\" cx=\"290\" cy=\"80\" r=\"8\"/><text class=\"tm\" x=\"290\" y=\"125\" text-anchor=\"middle\" font-size=\"12\">109,5°</text><line class=\"s\" x1=\"410\" y1=\"35\" x2=\"410\" y2=\"125\" stroke-width=\"2\"/><line class=\"s\" x1=\"410\" y1=\"80\" x2=\"370\" y2=\"88\" stroke-width=\"2\"/><line class=\"s\" x1=\"410\" y1=\"80\" x2=\"445\" y2=\"98\" stroke-width=\"2\"/><line class=\"s\" x1=\"410\" y1=\"80\" x2=\"440\" y2=\"64\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><circle class=\"f1\" cx=\"410\" cy=\"80\" r=\"8\"/><line class=\"s\" x1=\"530\" y1=\"35\" x2=\"530\" y2=\"125\" stroke-width=\"2\"/><line class=\"s\" x1=\"488\" y1=\"80\" x2=\"572\" y2=\"80\" stroke-width=\"2\"/><line class=\"s\" x1=\"508\" y1=\"100\" x2=\"552\" y2=\"60\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><circle class=\"f1\" cx=\"530\" cy=\"80\" r=\"8\"/><text class=\"t\" x=\"60\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" data-k=\"l\"></text><text class=\"t\" x=\"60\" y=\"170\" text-anchor=\"middle\" font-size=\"13\">n + m = 2</text><text class=\"t\" x=\"175\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" data-k=\"tp\"></text><text class=\"t\" x=\"175\" y=\"170\" text-anchor=\"middle\" font-size=\"13\">n + m = 3</text><text class=\"t\" x=\"290\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" data-k=\"te\"></text><text class=\"t\" x=\"290\" y=\"170\" text-anchor=\"middle\" font-size=\"13\">n + m = 4</text><text class=\"t\" x=\"410\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" data-k=\"bp\"></text><text class=\"t\" x=\"410\" y=\"170\" text-anchor=\"middle\" font-size=\"13\">n + m = 5</text><text class=\"t\" x=\"530\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" data-k=\"oc\"></text><text class=\"t\" x=\"530\" y=\"170\" text-anchor=\"middle\" font-size=\"13\">n + m = 6</text></svg>",
+      "labels": {
+       "l": {
+        "fr": "linéaire",
+        "en": "linear",
+        "de": "linear"
+       },
+       "tp": {
+        "fr": "trigonale plane",
+        "en": "trigonal planar",
+        "de": "trigonal-planar"
+       },
+       "te": {
+        "fr": "tétraédrique",
+        "en": "tetrahedral",
+        "de": "tetraedrisch"
+       },
+       "bp": {
+        "fr": "bipyramide trig.",
+        "en": "trig. bipyramid",
+        "de": "trig. Bipyramide"
+       },
+       "oc": {
+        "fr": "octaédrique",
+        "en": "octahedral",
+        "de": "oktaedrisch"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "On compte les VOISINS, pas les liaisons : une double liaison avec un atome = 1 seul voisin. Ex. : un carbone lié à 3 atomes dont un par une double liaison est AL₃ (n = 3), pas 4. CO₂ : C est AL₂E₀ → linéaire.",
+       "en": "Count NEIGHBOURS, not bonds: a double bond to one atom = only 1 neighbour. E.g. a carbon bound to 3 atoms, one by a double bond, is AL₃ (n = 3), not 4. CO₂: C is AL₂E₀ → linear.",
+       "de": "NACHBARN zählen, nicht Bindungen: eine Doppelbindung zu einem Atom = nur 1 Nachbar. Z. B. ein C mit 3 Partnern, einer davon doppelt gebunden, ist AL₃ (n = 3), nicht 4. CO₂: C ist AL₂E₀ → linear."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "II.b.1 – Orbitales moléculaires des molécules diatomiques",
+     "en": "II.b.1 – Molecular orbitals of diatomic molecules",
+     "de": "II.b.1 – Molekülorbitale zweiatomiger Moleküle"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une orbitale moléculaire (OM) est la région où la probabilité de trouver l’électron est de 95 %. C’est la combinaison linéaire de 2 OA de même symétrie (taille et forme compatibles) et d’énergies voisines. On la remplit avec les mêmes règles que les OA (énergie croissante, Pauli, Hund).",
+       "en": "A molecular orbital (MO) is the region where the probability of finding the electron is 95 %. It is the linear combination of 2 AOs of the same symmetry (compatible size and shape) and similar energy. It is filled with the same rules as AOs (increasing energy, Pauli, Hund).",
+       "de": "Ein Molekülorbital (MO) ist der Bereich mit 95 % Aufenthaltswahrscheinlichkeit. Es ist die Linearkombination von 2 AO gleicher Symmetrie (passende Größe und Form) und ähnlicher Energie. Es wird nach denselben Regeln wie AO besetzt (steigende Energie, Pauli, Hund)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "2 OA combinées donnent toujours 2 OM (conservation) : l’une plus basse en énergie que les OA de départ (liante), l’autre plus haute (anti-liante). Une OM existe même si elle est vide.",
+       "en": "2 combined AOs always give 2 MOs (conservation): one lower in energy than the starting AOs (bonding), the other higher (antibonding). An MO exists even when empty.",
+       "de": "2 kombinierte AO ergeben immer 2 MO (Erhaltung): eines energieärmer als die Ausgangs-AO (bindend), das andere energiereicher (antibindend). Ein MO existiert auch leer."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Diagramme d’OM de H₂",
+       "en": "MO diagram of H₂",
+       "de": "MO-Diagramm von H₂"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"120\" x2=\"140\" y2=\"120\" stroke-width=\"3\"/><line class=\"s\" x1=\"460\" y1=\"120\" x2=\"540\" y2=\"120\" stroke-width=\"3\"/><line class=\"s\" x1=\"260\" y1=\"190\" x2=\"340\" y2=\"190\" stroke-width=\"3\"/><line class=\"s\" x1=\"260\" y1=\"50\" x2=\"340\" y2=\"50\" stroke-width=\"3\"/><line class=\"s\" x1=\"140\" y1=\"120\" x2=\"260\" y2=\"190\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"140\" y1=\"120\" x2=\"260\" y2=\"50\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"460\" y1=\"120\" x2=\"340\" y2=\"190\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"460\" y1=\"120\" x2=\"340\" y2=\"50\" stroke-dasharray=\"4 4\"/><text class=\"t\" x=\"100\" y=\"112\" text-anchor=\"middle\" font-size=\"18\">↑</text><text class=\"t\" x=\"500\" y=\"112\" text-anchor=\"middle\" font-size=\"18\">↓</text><text class=\"t\" x=\"300\" y=\"182\" text-anchor=\"middle\" font-size=\"18\">↑↓</text><text class=\"t\" x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"14\">1s (H)</text><text class=\"t\" x=\"500\" y=\"142\" text-anchor=\"middle\" font-size=\"14\">1s (H)</text><text class=\"t\" x=\"350\" y=\"195\" font-size=\"15\">σ</text><text class=\"t\" x=\"350\" y=\"55\" font-size=\"15\">σ*</text><line class=\"s\" x1=\"20\" y1=\"225\" x2=\"20\" y2=\"25\" stroke-width=\"1.5\"/><polygon class=\"f3\" points=\"20,20 15,32 25,32\"/><text class=\"tm\" x=\"28\" y=\"30\" font-size=\"13\">E</text><text class=\"tm\" x=\"360\" y=\"215\" font-size=\"12\" data-k=\"li\"></text><text class=\"tm\" x=\"360\" y=\"75\" font-size=\"12\" data-k=\"al\"></text></svg>",
+      "labels": {
+       "li": {
+        "fr": "liante : en phase, stabilise",
+        "en": "bonding: in phase, stabilising",
+        "de": "bindend: in Phase, stabilisierend"
+       },
+       "al": {
+        "fr": "anti-liante : opposition de phase",
+        "en": "antibonding: out of phase",
+        "de": "antibindend: gegenphasig"
+       }
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Recouvrement axial (σ) et latéral (π)",
+       "en": "Axial (σ) and lateral (π) overlap",
+       "de": "Axiale (σ) und seitliche (π) Überlappung"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"20\" y1=\"60\" x2=\"290\" y2=\"60\" stroke-dasharray=\"2 4\"/><ellipse class=\"f1\" cx=\"70\" cy=\"60\" rx=\"30\" ry=\"16\" opacity=\"0.6\"/><ellipse class=\"f2\" cx=\"125\" cy=\"60\" rx=\"30\" ry=\"16\" opacity=\"0.8\"/><ellipse class=\"f2\" cx=\"185\" cy=\"60\" rx=\"30\" ry=\"16\" opacity=\"0.8\"/><ellipse class=\"f1\" cx=\"240\" cy=\"60\" rx=\"30\" ry=\"16\" opacity=\"0.6\"/><text class=\"t\" x=\"150\" y=\"110\" text-anchor=\"middle\" font-size=\"14\" data-k=\"ax\"></text><line class=\"s\" x1=\"320\" y1=\"80\" x2=\"590\" y2=\"80\" stroke-dasharray=\"2 4\"/><ellipse class=\"f2\" cx=\"410\" cy=\"50\" rx=\"16\" ry=\"28\" opacity=\"0.8\"/><ellipse class=\"f1\" cx=\"410\" cy=\"110\" rx=\"16\" ry=\"28\" opacity=\"0.6\"/><ellipse class=\"f2\" cx=\"490\" cy=\"50\" rx=\"16\" ry=\"28\" opacity=\"0.8\"/><ellipse class=\"f1\" cx=\"490\" cy=\"110\" rx=\"16\" ry=\"28\" opacity=\"0.6\"/><circle class=\"f3\" cx=\"410\" cy=\"80\" r=\"4\"/><circle class=\"f3\" cx=\"490\" cy=\"80\" r=\"4\"/><text class=\"t\" x=\"450\" y=\"170\" text-anchor=\"middle\" font-size=\"14\" data-k=\"la\"></text><text class=\"tm\" x=\"150\" y=\"135\" text-anchor=\"middle\" font-size=\"12\" data-k=\"ax2\"></text><text class=\"tm\" x=\"450\" y=\"190\" text-anchor=\"middle\" font-size=\"12\" data-k=\"la2\"></text></svg>",
+      "labels": {
+       "ax": {
+        "fr": "recouvrement axial → σ",
+        "en": "axial overlap → σ",
+        "de": "axiale Überlappung → σ"
+       },
+       "ax2": {
+        "fr": "sur l’axe internucléaire, plus efficace",
+        "en": "on the internuclear axis, more efficient",
+        "de": "auf der Kernverbindungsachse, effizienter"
+       },
+       "la": {
+        "fr": "recouvrement latéral → π",
+        "en": "lateral overlap → π",
+        "de": "seitliche Überlappung → π"
+       },
+       "la2": {
+        "fr": "au-dessus et en dessous de l’axe (plan nodal)",
+        "en": "above and below the axis (nodal plane)",
+        "de": "ober- und unterhalb der Achse (Knotenebene)"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Liaison σ",
+        "en": "σ bond",
+        "de": "σ-Bindung"
+       },
+       {
+        "fr": "Liaison π",
+        "en": "π bond",
+        "de": "π-Bindung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Recouvrement",
+         "en": "Overlap",
+         "de": "Überlappung"
+        },
+        {
+         "fr": "axial (longitudinal), sur l’axe internucléaire",
+         "en": "axial (end-on), on the internuclear axis",
+         "de": "axial (längs), auf der Kernverbindungsachse"
+        },
+        {
+         "fr": "latéral, plan nodal contenant l’axe (au-dessus et en dessous)",
+         "en": "lateral (side-on), nodal plane containing the axis (above and below)",
+         "de": "seitlich, Knotenebene enthält die Achse (ober- und unterhalb)"
+        }
+       ],
+       [
+        {
+         "fr": "Ordre de formation",
+         "en": "Order of formation",
+         "de": "Bildungsreihenfolge"
+        },
+        {
+         "fr": "formée en premier",
+         "en": "formed first",
+         "de": "zuerst gebildet"
+        },
+        {
+         "fr": "ajoutée ensuite (double, triple)",
+         "en": "added afterwards (double, triple)",
+         "de": "danach hinzugefügt (Doppel-, Dreifach-)"
+        }
+       ],
+       [
+        {
+         "fr": "Énergie / stabilité",
+         "en": "Energy / stability",
+         "de": "Energie / Stabilität"
+        },
+        {
+         "fr": "plus basse, plus stable",
+         "en": "lower, more stable",
+         "de": "niedriger, stabiler"
+        },
+        {
+         "fr": "plus haute, moins stable, plus facile à rompre",
+         "en": "higher, less stable, easier to break",
+         "de": "höher, weniger stabil, leichter zu spalten"
+        }
+       ],
+       [
+        {
+         "fr": "OM liante / anti-liante",
+         "en": "Bonding / antibonding MO",
+         "de": "Bindendes / antibindendes MO"
+        },
+        {
+         "fr": "σ (en phase) / σ* (opposition de phase)",
+         "en": "σ (in phase) / σ* (out of phase)",
+         "de": "σ (in Phase) / σ* (gegenphasig)"
+        },
+        {
+         "fr": "π / π*",
+         "en": "π / π*",
+         "de": "π / π*"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une OM anti-liante, une fois remplie, affaiblit ou détruit la liaison. Liaison simple = σ ; liaison double = σ + 1 π (perpendiculaire à la σ) ; liaison triple = σ + 2 π.",
+       "en": "An antibonding MO, once filled, weakens or destroys the bond. Single bond = σ; double bond = σ + 1 π (perpendicular to σ); triple bond = σ + 2 π.",
+       "de": "Ein antibindendes MO schwächt oder zerstört, wenn besetzt, die Bindung. Einfachbindung = σ; Doppelbindung = σ + 1 π (senkrecht zu σ); Dreifachbindung = σ + 2 π."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "II.b.2 – Molécules polyatomiques : l’hybridation",
+     "en": "II.b.2 – Polyatomic molecules: hybridisation",
+     "de": "II.b.2 – Mehratomige Moleküle: Hybridisierung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Avec des OA pures, les liaisons ne formeraient que des angles de 90°. Or on observe 120° (trigonale plane) ou 109,5° (tétraédrique), comme le prévoit la VSEPR. Pour décrire ces géométries, certaines OA (2s et 2p) se combinent en OA hybrides : c’est l’hybridation. Ensuite, les OM se construisent comme pour les diatomiques.",
+       "en": "With pure AOs, bonds would only form 90° angles. Yet 120° (trigonal planar) or 109.5° (tetrahedral) are observed, as VSEPR predicts. To describe these geometries, some AOs (2s and 2p) combine into hybrid AOs: this is hybridisation. MOs are then built as for diatomics.",
+       "de": "Mit reinen AO gäbe es nur 90°-Winkel. Beobachtet werden aber 120° (trigonal-planar) oder 109,5° (tetraedrisch), wie VSEPR vorhersagt. Um diese Geometrien zu beschreiben, kombinieren einige AO (2s und 2p) zu Hybrid-AO: Hybridisierung. Danach werden MO wie bei Zweiatomigen gebildet."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Hybridation",
+        "en": "Hybridisation",
+        "de": "Hybridisierung"
+       },
+       {
+        "fr": "OA combinées",
+        "en": "AOs combined",
+        "de": "Kombinierte AO"
+       },
+       {
+        "fr": "OA obtenues",
+        "en": "AOs obtained",
+        "de": "Erhaltene AO"
+       },
+       {
+        "fr": "DNL délocalisable possible ?",
+        "en": "Delocalisable lone pair possible?",
+        "de": "Delokalisierbares freies Paar möglich?"
+       },
+       {
+        "fr": "Géométrie",
+        "en": "Geometry",
+        "de": "Geometrie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "sp",
+         "en": "sp",
+         "de": "sp"
+        },
+        {
+         "fr": "2s + une 2p",
+         "en": "2s + one 2p",
+         "de": "2s + ein 2p"
+        },
+        {
+         "fr": "2 sp + 2 p pures",
+         "en": "2 sp + 2 pure p",
+         "de": "2 sp + 2 reine p"
+        },
+        {
+         "fr": "oui, jusqu’à 2 (dans les p pures)",
+         "en": "yes, up to 2 (in the pure p)",
+         "de": "ja, bis zu 2 (in den reinen p)"
+        },
+        {
+         "fr": "linéaire, 180°",
+         "en": "linear, 180°",
+         "de": "linear, 180°"
+        }
+       ],
+       [
+        {
+         "fr": "sp²",
+         "en": "sp²",
+         "de": "sp²"
+        },
+        {
+         "fr": "2s + deux 2p",
+         "en": "2s + two 2p",
+         "de": "2s + zwei 2p"
+        },
+        {
+         "fr": "3 sp² + 1 p pure",
+         "en": "3 sp² + 1 pure p",
+         "de": "3 sp² + 1 reines p"
+        },
+        {
+         "fr": "oui, 1",
+         "en": "yes, 1",
+         "de": "ja, 1"
+        },
+        {
+         "fr": "trigonale plane, 120°",
+         "en": "trigonal planar, 120°",
+         "de": "trigonal-planar, 120°"
+        }
+       ],
+       [
+        {
+         "fr": "sp³",
+         "en": "sp³",
+         "de": "sp³"
+        },
+        {
+         "fr": "2s + trois 2p",
+         "en": "2s + three 2p",
+         "de": "2s + drei 2p"
+        },
+        {
+         "fr": "4 sp³, aucune p pure",
+         "en": "4 sp³, no pure p",
+         "de": "4 sp³, kein reines p"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        },
+        {
+         "fr": "tétraédrique, 109,5°",
+         "en": "tetrahedral, 109.5°",
+         "de": "tetraedrisch, 109,5°"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Autant d’OA hybrides obtenues que d’OA de départ. Seules les OA p « pures » (non hybridées) permettent les liaisons doubles ou triples (liaisons π). Donc un doublet non liant délocalisable est toujours dans une OA p pure.",
+       "en": "As many hybrid AOs come out as AOs went in. Only “pure” (unhybridised) p AOs allow double or triple bonds (π bonds). Hence a delocalisable lone pair is always in a pure p AO.",
+       "de": "Es entstehen so viele Hybrid-AO wie Ausgangs-AO. Nur „reine“ (nicht hybridisierte) p-AO ermöglichen Doppel- oder Dreifachbindungen (π). Ein delokalisierbares freies Paar sitzt daher immer in einem reinen p-AO."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les liaisons simples, elles, peuvent se former par combinaison de 2 OA s, de 2 OA p ou d’une s et d’une p, si leurs énergies sont assez proches.",
+       "en": "Single bonds, by contrast, can form from 2 s AOs, 2 p AOs, or one s and one p, provided their energies are close enough.",
+       "de": "Einfachbindungen dagegen können aus 2 s-AO, 2 p-AO oder einem s- und einem p-AO entstehen, wenn ihre Energien nahe genug sind."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Lien VSEPR – hybridation",
+       "en": "Link VSEPR – hybridisation",
+       "de": "Zusammenhang VSEPR – Hybridisierung"
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "De n + m à l’hybridation de l’atome central",
+       "en": "From n + m to the hybridisation of the central atom",
+       "de": "Von n + m zur Hybridisierung des Zentralatoms"
+      },
+      "root": {
+       "fr": "n + m de l’atome central",
+       "en": "n + m of the central atom",
+       "de": "n + m des Zentralatoms"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "n + m = 2",
+         "en": "n + m = 2",
+         "de": "n + m = 2"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "sp → linéaire",
+           "en": "sp → linear",
+           "de": "sp → linear"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "n + m = 3",
+         "en": "n + m = 3",
+         "de": "n + m = 3"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "sp² → trigonale plane",
+           "en": "sp² → trigonal planar",
+           "de": "sp² → trigonal-planar"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "n + m = 4",
+         "en": "n + m = 4",
+         "de": "n + m = 4"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "DNL délocalisable → sp², trigonale plane",
+           "en": "delocalisable lone pair → sp², trigonal planar",
+           "de": "delokalisierbares freies Paar → sp², trigonal-planar"
+          }
+         },
+         {
+          "label": {
+           "fr": "DNL non délocalisable → sp³, tétraédrique",
+           "en": "non-delocalisable lone pair → sp³, tetrahedral",
+           "de": "nicht delokalisierbares freies Paar → sp³, tetraedrisch"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Pour n + m = 4, la réponse « sp³ ou sp² » est juste (QCM 4D) : sp² si un doublet non liant est délocalisable, sinon sp³. La notion de doublet délocalisable est développée avec les effets inductifs et mésomères.",
+       "en": "For n + m = 4, the answer “sp³ or sp²” is correct (QCM 4D): sp² if a lone pair is delocalisable, otherwise sp³. Delocalisable lone pairs are developed with inductive and mesomeric effects.",
+       "de": "Für n + m = 4 ist „sp³ oder sp²“ richtig (QCM 4D): sp², wenn ein freies Paar delokalisierbar ist, sonst sp³. Delokalisierbare Paare werden bei induktiven und mesomeren Effekten vertieft."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "III.a – Représentations des molécules",
+     "en": "III.a – Representing molecules",
+     "de": "III.a – Darstellung von Molekülen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Représentation",
+        "en": "Representation",
+        "de": "Darstellung"
+       },
+       {
+        "fr": "Ce qu’on dessine",
+        "en": "What is drawn",
+        "de": "Was gezeichnet wird"
+       },
+       {
+        "fr": "Exemple (éthanol)",
+        "en": "Example (ethanol)",
+        "de": "Beispiel (Ethanol)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Formule brute",
+         "en": "Molecular formula",
+         "de": "Summenformel"
+        },
+        {
+         "fr": "seulement les atomes et leur nombre : C, puis H, puis hétéroatomes par ordre alphabétique",
+         "en": "only atoms and their number: C, then H, then heteroatoms alphabetically",
+         "de": "nur Atome und Anzahl: C, dann H, dann Heteroatome alphabetisch"
+        },
+        {
+         "fr": "C₂H₆O",
+         "en": "C₂H₆O",
+         "de": "C₂H₆O"
+        }
+       ],
+       [
+        {
+         "fr": "Formule développée",
+         "en": "Full structural formula",
+         "de": "Strukturformel"
+        },
+        {
+         "fr": "tous les atomes et toutes les liaisons, sans information sur la géométrie",
+         "en": "all atoms and all bonds, no geometric information",
+         "de": "alle Atome und Bindungen, ohne Geometrie"
+        },
+        {
+         "fr": "H–C(H)(H)–C(H)(H)–O–H",
+         "en": "H–C(H)(H)–C(H)(H)–O–H",
+         "de": "H–C(H)(H)–C(H)(H)–O–H"
+        }
+       ],
+       [
+        {
+         "fr": "Formule semi-développée",
+         "en": "Condensed structural formula",
+         "de": "Halbstrukturformel"
+        },
+        {
+         "fr": "les liaisons C–H ne sont pas dessinées",
+         "en": "C–H bonds are not drawn",
+         "de": "C–H-Bindungen werden nicht gezeichnet"
+        },
+        {
+         "fr": "CH₃–CH₂–OH",
+         "en": "CH₃–CH₂–OH",
+         "de": "CH₃–CH₂–OH"
+        }
+       ],
+       [
+        {
+         "fr": "Représentation topologique",
+         "en": "Skeletal (line) formula",
+         "de": "Skelettformel"
+        },
+        {
+         "fr": "ni les C ni les H liés aux C ; les liaisons C–C sont des traits, chaque coude ou extrémité est un C ; les H existent quand même !",
+         "en": "neither C nor H bound to C; C–C bonds are lines, each bend or end is a C; the H are still there!",
+         "de": "weder C noch an C gebundene H; C–C-Bindungen sind Striche, jeder Knick/jedes Ende ist ein C; die H sind trotzdem da!"
+        },
+        {
+         "fr": "un trait puis OH",
+         "en": "a line then OH",
+         "de": "ein Strich, dann OH"
+        }
+       ],
+       [
+        {
+         "fr": "Représentation de Cram",
+         "en": "Cram (wedge) representation",
+         "de": "Keilstrichformel (Cram)"
+        },
+        {
+         "fr": "3D : trait simple = dans le plan ; trait/triangle gras = vers l’avant ; pointillés = vers l’arrière",
+         "en": "3D: plain line = in plane; bold line/wedge = towards viewer; dashed = behind",
+         "de": "3D: einfacher Strich = Ebene; fetter Keil = nach vorne; gestrichelt = nach hinten"
+        },
+        {
+         "fr": "voir schéma",
+         "en": "see drawing",
+         "de": "siehe Abbildung"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Conventions de Cram",
+       "en": "Cram conventions",
+       "de": "Cram-Konventionen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"290\" y=\"100\" font-size=\"20\" text-anchor=\"middle\">C</text><line class=\"s\" x1=\"280\" y1=\"85\" x2=\"230\" y2=\"40\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"85\" x2=\"350\" y2=\"40\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"282,105 230,150 242,158\"/><line class=\"s\" x1=\"300\" y1=\"105\" x2=\"352\" y2=\"152\" stroke-width=\"2\" stroke-dasharray=\"3 3\"/><text class=\"tm\" x=\"60\" y=\"40\" font-size=\"13\" data-k=\"pl\"></text><text class=\"tm\" x=\"40\" y=\"168\" font-size=\"13\" data-k=\"av\"></text><text class=\"tm\" x=\"370\" y=\"168\" font-size=\"13\" data-k=\"ar\"></text></svg>",
+      "labels": {
+       "pl": {
+        "fr": "trait simple : dans le plan",
+        "en": "plain line: in the plane",
+        "de": "einfacher Strich: in der Ebene"
+       },
+       "av": {
+        "fr": "triangle plein (gras) : vers l’avant",
+        "en": "solid (bold) wedge: towards you",
+        "de": "Vollkeil (fett): nach vorne"
+       },
+       "ar": {
+        "fr": "pointillés : vers l’arrière",
+        "en": "dashed: behind the plane",
+        "de": "gestrichelt: nach hinten"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Topologique et Cram seront les plus utilisées toute l’année. Piège (QCM 5A) : en topologique on ne dessine PAS les liaisons C–H.",
+       "en": "Skeletal and Cram formulas will be used most all year. Trap (QCM 5A): in skeletal formulas the C–H bonds are NOT drawn.",
+       "de": "Skelett- und Cram-Formeln werden das ganze Jahr am meisten genutzt. Falle (QCM 5A): In der Skelettformel werden C–H-Bindungen NICHT gezeichnet."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "III.b – Insaturations ; III.c.1 – Fonctions et classes de carbone",
+     "en": "III.b – Unsaturations; III.c.1 – Functional groups and carbon classes",
+     "de": "III.b – Ungesättigtheit; III.c.1 – Funktionelle Gruppen und C-Klassen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une chaîne est saturée si elle ne contient que des liaisons simples : on ne peut plus y ajouter d’atomes. Le nombre d’insaturations est le nombre de paires de H qu’on pourrait ajouter pour n’avoir que des liaisons simples : il compte les liaisons π (doubles = 1, triples = 2) et les cycles.",
+       "en": "A chain is saturated if it contains only single bonds: no atoms can be added. The number of unsaturations is the number of H pairs that could be added to have only single bonds: it counts π bonds (double = 1, triple = 2) and rings.",
+       "de": "Eine Kette ist gesättigt, wenn sie nur Einfachbindungen enthält: Es lassen sich keine Atome mehr anlagern. Die Zahl der Ungesättigtheiten ist die Zahl der H-Paare, die man anlagern könnte: Sie zählt π-Bindungen (Doppel = 1, Dreifach = 2) und Ringe."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "insaturations = nombre de liaisons π + nombre de cycles",
+      "where": [
+       {
+        "sym": "π",
+        "text": {
+         "fr": "double liaison = 1 π, triple = 2 π",
+         "en": "double bond = 1 π, triple = 2 π",
+         "de": "Doppelbindung = 1 π, Dreifach = 2 π"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Ex. : benzène = 3 π + 1 cycle = 4 insaturations.",
+       "en": "E.g. benzene = 3 π + 1 ring = 4 unsaturations.",
+       "de": "Z. B. Benzol = 3 π + 1 Ring = 4 Ungesättigtheiten."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La valence d’une fonction est le nombre d’atomes d’H que la fonction remplace sur le carbone qui la porte (par rapport à l’hydrocarbure correspondant).",
+       "en": "The valence of a functional group is the number of H atoms it replaces on the carbon carrying it (compared with the parent hydrocarbon).",
+       "de": "Die Wertigkeit einer funktionellen Gruppe ist die Zahl der H-Atome, die sie am tragenden C ersetzt (verglichen mit dem Stammkohlenwasserstoff)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Valence",
+        "en": "Valence",
+        "de": "Wertigkeit"
+       },
+       {
+        "fr": "Fonctions",
+        "en": "Functional groups",
+        "de": "Funktionelle Gruppen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Hydrocarbures",
+         "en": "Hydrocarbons",
+         "de": "Kohlenwasserstoffe"
+        },
+        {
+         "fr": "alcane, alcène (C=C), alcyne (C≡C), arène",
+         "en": "alkane, alkene (C=C), alkyne (C≡C), arene",
+         "de": "Alkan, Alken (C=C), Alkin (C≡C), Aren"
+        }
+       ],
+       [
+        {
+         "fr": "Monovalentes",
+         "en": "Monovalent",
+         "de": "Einwertig"
+        },
+        {
+         "fr": "halogénure –C–X (X = F, Cl, Br, I), alcool –C–OH, thiol –C–SH, éther R–O–R', thioéther, amine (I, II, III), ammonium",
+         "en": "halide –C–X (X = F, Cl, Br, I), alcohol –C–OH, thiol –C–SH, ether R–O–R', thioether, amine (I, II, III), ammonium",
+         "de": "Halogenid –C–X (X = F, Cl, Br, I), Alkohol –C–OH, Thiol –C–SH, Ether R–O–R', Thioether, Amin (I, II, III), Ammonium"
+        }
+       ],
+       [
+        {
+         "fr": "Divalentes",
+         "en": "Divalent",
+         "de": "Zweiwertig"
+        },
+        {
+         "fr": "aldéhyde, cétone, hémiacétal, acétal, hémicétal, imine",
+         "en": "aldehyde, ketone, hemiacetal, acetal, hemiketal, imine",
+         "de": "Aldehyd, Keton, Halbacetal, Acetal, Halbketal, Imin"
+        }
+       ],
+       [
+        {
+         "fr": "Trivalentes",
+         "en": "Trivalent",
+         "de": "Dreiwertig"
+        },
+        {
+         "fr": "acide carboxylique, ester, thioester, chlorure d’acide, amide, anhydride d’acide, nitrile R–C≡N",
+         "en": "carboxylic acid, ester, thioester, acyl chloride, amide, acid anhydride, nitrile R–C≡N",
+         "de": "Carbonsäure, Ester, Thioester, Säurechlorid, Amid, Säureanhydrid, Nitril R–C≡N"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Hydrocarbures cycliques : non benzéniques (ex. cyclanes) ou benzéniques, appelés arènes.",
+       "en": "Cyclic hydrocarbons: non-benzenoid (e.g. cycloalkanes) or benzenoid, called arenes.",
+       "de": "Cyclische Kohlenwasserstoffe: nicht benzoid (z. B. Cycloalkane) oder benzoid, Arene genannt."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Classe d’un atome de carbone",
+       "en": "Class of a carbon atom",
+       "de": "Klasse eines C-Atoms"
+      },
+      "root": {
+       "fr": "Nombre d’autres C liés",
+       "en": "Number of other C bonded",
+       "de": "Zahl gebundener anderer C"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "1 → primaire",
+         "en": "1 → primary",
+         "de": "1 → primär"
+        }
+       },
+       {
+        "label": {
+         "fr": "2 → secondaire",
+         "en": "2 → secondary",
+         "de": "2 → sekundär"
+        }
+       },
+       {
+        "label": {
+         "fr": "3 → tertiaire",
+         "en": "3 → tertiary",
+         "de": "3 → tertiär"
+        }
+       },
+       {
+        "label": {
+         "fr": "4 → quaternaire",
+         "en": "4 → quaternary",
+         "de": "4 → quartär"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Primaire = lié à UN autre carbone, pas « lié à un seul H » (QCM 5B). Le nombre d’H n’entre pas dans la définition.",
+       "en": "Primary = bonded to ONE other carbon, not “bonded to a single H” (QCM 5B). The number of H is not part of the definition.",
+       "de": "Primär = an EIN anderes C gebunden, nicht „an ein einziges H“ (QCM 5B). Die H-Zahl gehört nicht zur Definition."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "III.c.2 – Règles de nomenclature",
+     "en": "III.c.2 – Naming rules",
+     "de": "III.c.2 – Nomenklaturregeln"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Nommer une molécule",
+       "en": "Naming a molecule",
+       "de": "Ein Molekül benennen"
+      },
+      "steps": [
+       {
+        "fr": "Repérer la fonction principale et la chaîne carbonée la plus longue",
+        "en": "Find the principal function and the longest carbon chain",
+        "de": "Hauptfunktion und längste C-Kette bestimmen"
+       },
+       {
+        "fr": "Numéroter de 1 à n depuis l’extrémité la plus proche de la fonction principale (indice le plus bas)",
+        "en": "Number 1 to n from the end nearest the principal function (lowest locant)",
+        "de": "Von 1 bis n ab dem Ende nächst der Hauptfunktion nummerieren (niedrigster Lokant)"
+       },
+       {
+        "fr": "Identifier les substituants et leur donner les indices les plus bas",
+        "en": "Identify substituents and give them the lowest locants",
+        "de": "Substituenten bestimmen, niedrigste Lokanten vergeben"
+       },
+       {
+        "fr": "Écrire : préfixes (ordre alphabétique, di/tri/tétra) + chaîne + insaturation + suffixe",
+        "en": "Write: prefixes (alphabetical, di/tri/tetra) + chain + unsaturation + suffix",
+        "de": "Schreiben: Präfixe (alphabetisch, di/tri/tetra) + Kette + Ungesättigtheit + Suffix"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un tableau classe les fonctions par ordre de priorité ; la plus prioritaire donne le suffixe, les autres deviennent des préfixes. Les halogènes sont toujours en préfixe (halogéno).",
+       "en": "A table ranks functional groups by priority; the highest gives the suffix, the others become prefixes. Halogens are always prefixes (halo-).",
+       "de": "Eine Tabelle ordnet funktionelle Gruppen nach Priorität; die höchste liefert das Suffix, die übrigen werden Präfixe. Halogene stehen immer als Präfix (Halogen-)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Halogène",
+        "en": "Halogen",
+        "de": "Halogen"
+       },
+       {
+        "fr": "Préfixe",
+        "en": "Prefix",
+        "de": "Präfix"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "F",
+         "en": "F",
+         "de": "F"
+        },
+        {
+         "fr": "fluoro / fluorure",
+         "en": "fluoro / fluorure",
+         "de": "fluoro / fluorure"
+        }
+       ],
+       [
+        {
+         "fr": "Cl",
+         "en": "Cl",
+         "de": "Cl"
+        },
+        {
+         "fr": "chloro / chlorure",
+         "en": "chloro / chlorure",
+         "de": "chloro / chlorure"
+        }
+       ],
+       [
+        {
+         "fr": "Br",
+         "en": "Br",
+         "de": "Br"
+        },
+        {
+         "fr": "bromo / bromure",
+         "en": "bromo / bromure",
+         "de": "bromo / bromure"
+        }
+       ],
+       [
+        {
+         "fr": "I",
+         "en": "I",
+         "de": "I"
+        },
+        {
+         "fr": "iodo / iodure",
+         "en": "iodo / iodure",
+         "de": "iodo / iodure"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Nombre de C",
+        "en": "Number of C",
+        "de": "Zahl der C"
+       },
+       {
+        "fr": "Alcane CₙH₂ₙ₊₂ (-ane)",
+        "en": "Alkane CₙH₂ₙ₊₂ (-ane)",
+        "de": "Alkan CₙH₂ₙ₊₂ (-an)"
+       },
+       {
+        "fr": "Alkyle CₙH₂ₙ₊₁ (-yle)",
+        "en": "Alkyl CₙH₂ₙ₊₁ (-yl)",
+        "de": "Alkyl CₙH₂ₙ₊₁ (-yl)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "méthane CH₄",
+         "en": "méthane CH₄",
+         "de": "méthane CH₄"
+        },
+        {
+         "fr": "méthyle CH₃–",
+         "en": "méthyle CH₃–",
+         "de": "méthyle CH₃–"
+        }
+       ],
+       [
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "éthane C₂H₆",
+         "en": "éthane C₂H₆",
+         "de": "éthane C₂H₆"
+        },
+        {
+         "fr": "éthyle C₂H₅–",
+         "en": "éthyle C₂H₅–",
+         "de": "éthyle C₂H₅–"
+        }
+       ],
+       [
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "propane C₃H₈",
+         "en": "propane C₃H₈",
+         "de": "propane C₃H₈"
+        },
+        {
+         "fr": "propyle C₃H₇–",
+         "en": "propyle C₃H₇–",
+         "de": "propyle C₃H₇–"
+        }
+       ],
+       [
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "butane C₄H₁₀",
+         "en": "butane C₄H₁₀",
+         "de": "butane C₄H₁₀"
+        },
+        {
+         "fr": "butyle C₄H₉–",
+         "en": "butyle C₄H₉–",
+         "de": "butyle C₄H₉–"
+        }
+       ],
+       [
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "pentane C₅H₁₂",
+         "en": "pentane C₅H₁₂",
+         "de": "pentane C₅H₁₂"
+        },
+        {
+         "fr": "pentyle C₅H₁₁–",
+         "en": "pentyle C₅H₁₁–",
+         "de": "pentyle C₅H₁₁–"
+        }
+       ],
+       [
+        {
+         "fr": "6",
+         "en": "6",
+         "de": "6"
+        },
+        {
+         "fr": "hexane C₆H₁₄",
+         "en": "hexane C₆H₁₄",
+         "de": "hexane C₆H₁₄"
+        },
+        {
+         "fr": "hexyle C₆H₁₃–",
+         "en": "hexyle C₆H₁₃–",
+         "de": "hexyle C₆H₁₃–"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Alcanes : hydrocarbures (C et H seulement) formant la chaîne principale. Alkyles : chaînes carbonées en ramification. Cycles saturés = cyclanes (préfixe cyclo-, ex. cyclohexane). Cycle insaturé classique : le benzène (6 C) ; benzène + méthyle = toluène.",
+       "en": "Alkanes: hydrocarbons (C and H only) forming the main chain. Alkyls: carbon chains as branches. Saturated rings = cycloalkanes (prefix cyclo-, e.g. cyclohexane). Classic unsaturated ring: benzene (6 C); benzene + methyl = toluene.",
+       "de": "Alkane: Kohlenwasserstoffe (nur C und H) als Hauptkette. Alkyle: C-Ketten als Verzweigung. Gesättigte Ringe = Cycloalkane (Präfix Cyclo-, z. B. Cyclohexan). Klassischer ungesättigter Ring: Benzol (6 C); Benzol + Methyl = Toluol."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La fiche décrit le benzène comme « un enchaînement de simples et de doubles liaisons ». C’est l’écriture de Lewis ; en réalité les 6 liaisons C–C sont identiques (≈ 140 pm), les électrons π étant délocalisés sur le cycle (aromaticité).",
+       "en": "⚠ The fiche describes benzene as “alternating single and double bonds”. That is the Lewis drawing; in reality all 6 C–C bonds are identical (≈ 140 pm), the π electrons being delocalised around the ring (aromaticity).",
+       "de": "⚠ Das Skript beschreibt Benzol als „Abfolge von Einfach- und Doppelbindungen“. Das ist die Lewis-Schreibweise; tatsächlich sind alle 6 C–C-Bindungen gleich (≈ 140 pm), die π-Elektronen sind über den Ring delokalisiert (Aromatizität)."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Mise en pratique (exemple de la fiche)",
+       "en": "Worked example (from the fiche)",
+       "de": "Übungsbeispiel (aus dem Skript)"
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "1-amino-2-méthylpent-3-én-1-ol",
+       "en": "1-amino-2-methylpent-3-en-1-ol",
+       "de": "1-Amino-2-methylpent-3-en-1-ol"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\"><polyline class=\"s\" fill=\"none\" stroke-width=\"2.5\" points=\"150,120 220,80 290,120 360,80 430,120\"/><line class=\"s\" x1=\"296\" y1=\"108\" x2=\"356\" y2=\"73\" stroke-width=\"2.5\"/><line class=\"s\" x1=\"220\" y1=\"80\" x2=\"220\" y2=\"30\" stroke-width=\"2.5\"/><line class=\"s\" x1=\"150\" y1=\"120\" x2=\"95\" y2=\"90\" stroke-width=\"2.5\"/><line class=\"s\" x1=\"150\" y1=\"120\" x2=\"150\" y2=\"170\" stroke-width=\"2.5\"/><text class=\"t\" x=\"60\" y=\"92\" font-size=\"18\">HO</text><text class=\"t\" x=\"128\" y=\"192\" font-size=\"18\">H₂N</text><text class=\"tm\" x=\"150\" y=\"108\" font-size=\"13\" text-anchor=\"middle\">1</text><text class=\"tm\" x=\"236\" y=\"98\" font-size=\"13\">2</text><text class=\"tm\" x=\"290\" y=\"140\" font-size=\"13\" text-anchor=\"middle\">3</text><text class=\"tm\" x=\"360\" y=\"68\" font-size=\"13\" text-anchor=\"middle\">4</text><text class=\"tm\" x=\"438\" y=\"138\" font-size=\"13\">5</text><text class=\"tm\" x=\"230\" y=\"34\" font-size=\"13\" data-k=\"me\"></text><text class=\"tm\" x=\"460\" y=\"80\" font-size=\"13\" data-k=\"db\"></text></svg>",
+      "labels": {
+       "me": {
+        "fr": "méthyle en 2 (préfixe)",
+        "en": "methyl at 2 (prefix)",
+        "de": "Methyl an 2 (Präfix)"
+       },
+       "db": {
+        "fr": "C3=C4 : « -3-én- »",
+        "en": "C3=C4: “-3-en-”",
+        "de": "C3=C4: „-3-en-“"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Chaîne la plus longue : 5 C → pent-.",
+        "en": "Longest chain: 5 C → pent-.",
+        "de": "Längste Kette: 5 C → Pent-."
+       },
+       {
+        "fr": "Fonctions : alcool (OH), amine (NH₂), alcène (C=C) et une ramification méthyle.",
+        "en": "Groups: alcohol (OH), amine (NH₂), alkene (C=C) and a methyl branch.",
+        "de": "Gruppen: Alkohol (OH), Amin (NH₂), Alken (C=C) und eine Methylverzweigung."
+       },
+       {
+        "fr": "Priorité OH > NH₂ : OH reçoit l’indice le plus bas (C1) ; l’amine est sur le même carbone (1-amino).",
+        "en": "Priority OH > NH₂: OH gets the lowest locant (C1); the amine is on the same carbon (1-amino).",
+        "de": "Priorität OH > NH₂: OH erhält den niedrigsten Lokanten (C1); das Amin sitzt am selben C (1-Amino)."
+       },
+       {
+        "fr": "L’alcool donne le suffixe -ol ; ramifications toujours en préfixe (2-méthyl), insaturations dans le suffixe (-3-ène-).",
+        "en": "The alcohol gives the suffix -ol; branches always as prefixes (2-methyl), unsaturations in the suffix (-3-ene-).",
+        "de": "Der Alkohol liefert das Suffix -ol; Verzweigungen immer als Präfix (2-Methyl), Ungesättigtheiten im Suffix (-3-en-)."
+       },
+       {
+        "fr": "Préfixes par ordre alphabétique (amino avant méthyl) : 1-amino-2-méthylpent-3-ène-1-ol (écriture de la fiche).",
+        "en": "Prefixes in alphabetical order (amino before methyl): 1-amino-2-methylpent-3-ene-1-ol (as written in the fiche).",
+        "de": "Präfixe alphabetisch (Amino vor Methyl): 1-Amino-2-methylpent-3-en-1-ol (Schreibweise des Skripts sinngemäß)."
+       }
+      ],
+      "ordered": true
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La fiche écrit « …pent-3-ène-1-ol ». En IUPAC strict, le e final de « ène » s’élide devant une voyelle : 1-amino-2-méthylpent-3-én-1-ol.",
+       "en": "⚠ The fiche writes “…pent-3-ène-1-ol”. In strict IUPAC the final e of “-ene” is dropped before a vowel: 1-amino-2-methylpent-3-en-1-ol.",
+       "de": "⚠ Das Skript schreibt „…pent-3-ène-1-ol“. Streng nach IUPAC entfällt das End-e vor einem Vokal: 1-Amino-2-methylpent-3-en-1-ol."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "QCMs d’entraînement : méthodes et pièges",
+     "en": "Practice MCQs: methods and traps",
+     "de": "Übungs-MCQs: Methoden und Fallen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les 5 QCM de la fiche testent des définitions précises ; presque toutes les propositions fausses sont des inversions de notions voisines. La méthode : pour chaque item, retrouver la définition exacte puis chercher le mot qui a été échangé.",
+       "en": "The fiche’s 5 MCQs test precise definitions; almost every false item swaps two neighbouring notions. Method: for each item, recall the exact definition, then look for the word that has been swapped.",
+       "de": "Die 5 MCQs des Skripts prüfen genaue Definitionen; fast jede falsche Aussage vertauscht zwei benachbarte Begriffe. Methode: Für jede Aussage die genaue Definition abrufen und das vertauschte Wort suchen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Inversion piège",
+        "en": "Swap trap",
+        "de": "Vertauschungsfalle"
+       },
+       {
+        "fr": "Correct",
+        "en": "Correct",
+        "de": "Richtig"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Z = nombre de masse ; électrons = neutrons",
+         "en": "Z = mass number; electrons = neutrons",
+         "de": "Z = Massenzahl; Elektronen = Neutronen"
+        },
+        {
+         "fr": "A = nombre de masse ; électrons = protons (atome neutre)",
+         "en": "A = mass number; electrons = protons (neutral atom)",
+         "de": "A = Massenzahl; Elektronen = Protonen (neutrales Atom)"
+        }
+       ],
+       [
+        {
+         "fr": "isotopes : même A, Z différent",
+         "en": "isotopes: same A, different Z",
+         "de": "Isotope: gleiches A, anderes Z"
+        },
+        {
+         "fr": "isotopes : même Z, A différent",
+         "en": "isotopes: same Z, different A",
+         "de": "Isotope: gleiches Z, anderes A"
+        }
+       ],
+       [
+        {
+         "fr": "même ligne = même valence",
+         "en": "same row = same valence",
+         "de": "gleiche Zeile = gleiche Valenz"
+        },
+        {
+         "fr": "même colonne = même valence ; même ligne = même n",
+         "en": "same column = same valence; same row = same n",
+         "de": "gleiche Spalte = gleiche Valenz; gleiche Zeile = gleiches n"
+        }
+       ],
+       [
+        {
+         "fr": "Pauli : maximum d’OA, spins parallèles",
+         "en": "Pauli: maximum AOs, parallel spins",
+         "de": "Pauli: max. AO, paralleler Spin"
+        },
+        {
+         "fr": "c’est Hund ; Pauli = pas 2 électrons au même état quantique",
+         "en": "that is Hund; Pauli = no 2 electrons in the same quantum state",
+         "de": "das ist Hund; Pauli = keine 2 Elektronen im gleichen Zustand"
+        }
+       ],
+       [
+        {
+         "fr": "électrons de cœur sur la couche externe",
+         "en": "core electrons on the outer shell",
+         "de": "Rumpfelektronen in der Außenschale"
+        },
+        {
+         "fr": "cœur = couches profondes ; valence = couche externe",
+         "en": "core = inner shells; valence = outer shell",
+         "de": "Rumpf = innere Schalen; Valenz = Außenschale"
+        }
+       ],
+       [
+        {
+         "fr": "H respecte l’octet",
+         "en": "H obeys the octet",
+         "de": "H folgt dem Oktett"
+        },
+        {
+         "fr": "H : duet (1ʳᵉ période, 2 électrons max)",
+         "en": "H: duet (period 1, 2 electrons max)",
+         "de": "H: Duett (1. Periode, max. 2 Elektronen)"
+        }
+       ],
+       [
+        {
+         "fr": "VSEPR : L = nombre de liaisons",
+         "en": "VSEPR: L = number of bonds",
+         "de": "VSEPR: L = Zahl der Bindungen"
+        },
+        {
+         "fr": "L = voisin, n = nombre de voisins",
+         "en": "L = neighbour, n = number of neighbours",
+         "de": "L = Nachbar, n = Zahl der Nachbarn"
+        }
+       ],
+       [
+        {
+         "fr": "latéral = σ ; opposition de phase = liante",
+         "en": "lateral = σ; out of phase = bonding",
+         "de": "seitlich = σ; gegenphasig = bindend"
+        },
+        {
+         "fr": "axial = σ, latéral = π ; opposition de phase = anti-liante",
+         "en": "axial = σ, lateral = π; out of phase = antibonding",
+         "de": "axial = σ, seitlich = π; gegenphasig = antibindend"
+        }
+       ],
+       [
+        {
+         "fr": "n + m = 3 → linéaire",
+         "en": "n + m = 3 → linear",
+         "de": "n + m = 3 → linear"
+        },
+        {
+         "fr": "n + m = 2 → linéaire ; 3 → trigonale plane",
+         "en": "n + m = 2 → linear; 3 → trigonal planar",
+         "de": "n + m = 2 → linear; 3 → trigonal-planar"
+        }
+       ],
+       [
+        {
+         "fr": "alkyle = CₙH₂ₙ₊₂ ; benzène = liaisons simples",
+         "en": "alkyl = CₙH₂ₙ₊₂; benzene = single bonds",
+         "de": "Alkyl = CₙH₂ₙ₊₂; Benzol = Einfachbindungen"
+        },
+        {
+         "fr": "alcane = CₙH₂ₙ₊₂, alkyle = CₙH₂ₙ₊₁ ; benzène = cycle avec doubles liaisons",
+         "en": "alkane = CₙH₂ₙ₊₂, alkyl = CₙH₂ₙ₊₁; benzene = ring with double bonds",
+         "de": "Alkan = CₙH₂ₙ₊₂, Alkyl = CₙH₂ₙ₊₁; Benzol = Ring mit Doppelbindungen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "QCM",
+        "en": "QCM",
+        "de": "QCM"
+       },
+       {
+        "fr": "Réponses justes",
+        "en": "Correct answers",
+        "de": "Richtige Antworten"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "B, E",
+         "en": "B, E",
+         "de": "B, E"
+        }
+       ],
+       [
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "A, B",
+         "en": "A, B",
+         "de": "A, B"
+        }
+       ],
+       [
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "A, C, D (la correction écrit « A et C » mais valide D)",
+         "en": "A, C, D (the key says “A and C” but confirms D)",
+         "de": "A, C, D (Lösung nennt „A und C“, bestätigt aber D)"
+        }
+       ],
+       [
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "D, E",
+         "en": "D, E",
+         "de": "D, E"
+        }
+       ],
+       [
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "D",
+         "en": "D",
+         "de": "D"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ QCM 3 : la correction annonce « Réponses exactes : A et C » alors que son propre commentaire de l’item D dit VRAI (2 OA → 2 OM). La bonne réponse est A, C, D.",
+       "en": "⚠ QCM 3: the key announces “Correct answers: A and C” whereas its own comment on item D says TRUE (2 AOs → 2 MOs). The correct answer is A, C, D.",
+       "de": "⚠ QCM 3: Die Lösung nennt „Richtige Antworten: A und C“, obwohl der eigene Kommentar zu D RICHTIG sagt (2 AO → 2 MO). Richtig ist A, C, D."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ QCM 5B (correction) : « un carbone primaire sera donc à 3 H + 1 C ». Pas forcément : le carbone de CH₂OH dans l’éthanol est primaire (1 seul C voisin) mais ne porte que 2 H.",
+       "en": "⚠ QCM 5B (key): “a primary carbon therefore carries 3 H + 1 C”. Not necessarily: the CH₂OH carbon of ethanol is primary (only 1 C neighbour) but carries only 2 H.",
+       "de": "⚠ QCM 5B (Lösung): „ein primäres C trägt also 3 H + 1 C“. Nicht zwingend: Das CH₂OH-C im Ethanol ist primär (nur 1 C-Nachbar), trägt aber nur 2 H."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "A = nucléons (protons + neutrons), Z = protons (= électrons de l’atome neutre), neutrons = A − Z ; isotopes : même Z, A différent.",
+    "en": "A = nucleons (protons + neutrons), Z = protons (= electrons of the neutral atom), neutrons = A − Z; isotopes: same Z, different A.",
+    "de": "A = Nukleonen (Protonen + Neutronen), Z = Protonen (= Elektronen des neutralen Atoms), Neutronen = A − Z; Isotope: gleiches Z, anderes A."
+   },
+   {
+    "fr": "OA = volume à 95 % de probabilité de présence ; n (couche), l (sous-couche, forme, 0 à n − 1), m (orientation, 2l + 1 valeurs), s = ±½ (intrinsèque).",
+    "en": "AO = volume with 95 % probability of presence; n (shell), l (subshell, shape, 0 to n − 1), m (orientation, 2l + 1 values), s = ±½ (intrinsic).",
+    "de": "AO = Volumen mit 95 % Aufenthaltswahrscheinlichkeit; n (Schale), l (Unterschale, Form, 0 bis n − 1), m (Orientierung, 2l + 1 Werte), s = ±½ (intrinsisch)."
+   },
+   {
+    "fr": "Klechkowski (n + l croissant, 4s avant 3d), Pauli (2 électrons max par case, spins opposés), Hund (maximum d’OA, spins parallèles). Exceptions : Cr [Ar] 4s¹ 3d⁵, Cu [Ar] 4s¹ 3d¹⁰.",
+    "en": "Klechkowski (increasing n + l, 4s before 3d), Pauli (max 2 electrons per box, opposite spins), Hund (maximum AOs, parallel spins). Exceptions: Cr [Ar] 4s¹ 3d⁵, Cu [Ar] 4s¹ 3d¹⁰.",
+    "de": "Klechkowski (steigendes n + l, 4s vor 3d), Pauli (max. 2 Elektronen pro Kästchen, Gegenspin), Hund (max. AO, paralleler Spin). Ausnahmen: Cr [Ar] 4s¹ 3d⁵, Cu [Ar] 4s¹ 3d¹⁰."
+   },
+   {
+    "fr": "Électrons de valence = couche externe (+ sous-couches non saturées) : ils forment les liaisons ; Lewis ne montre qu’eux.",
+    "en": "Valence electrons = outer shell (+ unfilled subshells): they form bonds; Lewis shows only them.",
+    "de": "Valenzelektronen = Außenschale (+ nicht abgeschlossene Unterschalen): Sie bilden Bindungen; Lewis zeigt nur sie."
+   },
+   {
+    "fr": "Période = même n ; famille = même nombre d’électrons de valence ; l’EN croît vers la droite et vers le haut (F maximal).",
+    "en": "Period = same n; family = same number of valence electrons; EN increases to the right and upwards (F maximal).",
+    "de": "Periode = gleiches n; Gruppe = gleiche Valenzelektronenzahl; EN steigt nach rechts und oben (F maximal)."
+   },
+   {
+    "fr": "Une liaison se forme si elle abaisse l’énergie ; homolytique (1 + 1 électron) ou hétérolytique (2 électrons d’un seul atome vers une lacune).",
+    "en": "A bond forms if it lowers the energy; homolytic (1 + 1 electron) or heterolytic (2 electrons from one atom into a vacancy).",
+    "de": "Eine Bindung entsteht, wenn sie die Energie senkt; homolytisch (1 + 1 Elektron) oder heterolytisch (2 Elektronen eines Atoms in eine Lücke)."
+   },
+   {
+    "fr": "Duet pour H, octet pour la 2ᵉ période (jamais dépassé), octet dépassable à partir de la 3ᵉ période.",
+    "en": "Duet for H, octet for period 2 (never exceeded), octet can be exceeded from period 3.",
+    "de": "Duett für H, Oktett für die 2. Periode (nie überschritten), ab der 3. Periode überschreitbar."
+   },
+   {
+    "fr": "VSEPR ALₙEₘ : on compte voisins + doublets non liants ; n + m = 2, 3, 4, 5, 6 → linéaire, trigonale plane, tétraédrique, bipyramide trigonale, octaédrique.",
+    "en": "VSEPR ALₙEₘ: count neighbours + lone pairs; n + m = 2, 3, 4, 5, 6 → linear, trigonal planar, tetrahedral, trigonal bipyramid, octahedral.",
+    "de": "VSEPR ALₙEₘ: Nachbarn + freie Paare zählen; n + m = 2, 3, 4, 5, 6 → linear, trigonal-planar, tetraedrisch, trigonal-bipyramidal, oktaedrisch."
+   },
+   {
+    "fr": "2 OA → 2 OM (liante en phase, anti-liante en opposition de phase), même vides ; σ axiale avant π latérale ; double = σ + π, triple = σ + 2π.",
+    "en": "2 AOs → 2 MOs (bonding in phase, antibonding out of phase), even if empty; axial σ before lateral π; double = σ + π, triple = σ + 2π.",
+    "de": "2 AO → 2 MO (bindend in Phase, antibindend gegenphasig), auch leer; axiale σ vor seitlicher π; Doppel = σ + π, Dreifach = σ + 2π."
+   },
+   {
+    "fr": "sp (180°, 2 p pures), sp² (120°, 1 p pure), sp³ (109,5°, 0 p pure) ; n + m = 4 : sp² si DNL délocalisable, sinon sp³ ; DNL délocalisable toujours en p pure.",
+    "en": "sp (180°, 2 pure p), sp² (120°, 1 pure p), sp³ (109.5°, no pure p); n + m = 4: sp² if lone pair delocalisable, else sp³; delocalisable lone pair always in pure p.",
+    "de": "sp (180°, 2 reine p), sp² (120°, 1 reines p), sp³ (109,5°, kein reines p); n + m = 4: sp² bei delokalisierbarem freiem Paar, sonst sp³; delokalisierbares Paar immer im reinen p."
+   },
+   {
+    "fr": "Représentations : brute, développée, semi-développée, topologique (sans C ni H liés aux C), Cram (gras = avant, pointillés = arrière).",
+    "en": "Representations: molecular, full structural, condensed, skeletal (no C nor C-bound H), Cram (bold = front, dashed = back).",
+    "de": "Darstellungen: Summen-, Struktur-, Halbstruktur-, Skelettformel (ohne C und C-gebundene H), Cram (fett = vorne, gestrichelt = hinten)."
+   },
+   {
+    "fr": "Insaturations = liaisons π + cycles. Carbone primaire/secondaire/tertiaire/quaternaire = 1/2/3/4 C voisins.",
+    "en": "Unsaturations = π bonds + rings. Primary/secondary/tertiary/quaternary carbon = 1/2/3/4 C neighbours.",
+    "de": "Ungesättigtheiten = π-Bindungen + Ringe. Primäres/sekundäres/tertiäres/quartäres C = 1/2/3/4 C-Nachbarn."
+   },
+   {
+    "fr": "Nomenclature : fonction principale (suffixe, indice le plus bas) + chaîne la plus longue + substituants en préfixes alphabétiques ; alcane CₙH₂ₙ₊₂ (-ane), alkyle CₙH₂ₙ₊₁ (-yle).",
+    "en": "Nomenclature: principal function (suffix, lowest locant) + longest chain + substituents as alphabetical prefixes; alkane CₙH₂ₙ₊₂ (-ane), alkyl CₙH₂ₙ₊₁ (-yl).",
+    "de": "Nomenklatur: Hauptfunktion (Suffix, niedrigster Lokant) + längste Kette + Substituenten als alphabetische Präfixe; Alkan CₙH₂ₙ₊₂ (-an), Alkyl CₙH₂ₙ₊₁ (-yl)."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§I Introduction (notation)",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "A est « le nombre de masse ou la masse molaire atomique (en g·mol⁻¹) ».",
+     "en": "A is “the mass number or the atomic molar mass (in g·mol⁻¹)”.",
+     "de": "A ist „die Massenzahl oder die molare Atommasse (in g·mol⁻¹)“."
+    },
+    "fix": {
+     "fr": "A est un nombre entier de nucléons ; la masse molaire en g·mol⁻¹ n’est qu’approximativement égale à A (¹⁴C : 14,003 ; Cl naturel : 35,45).",
+     "en": "A is an integer count of nucleons; the molar mass in g·mol⁻¹ is only approximately A (¹⁴C: 14.003; natural Cl: 35.45).",
+     "de": "A ist eine ganze Nukleonenzahl; die molare Masse in g·mol⁻¹ ist nur ungefähr A (¹⁴C: 14,003; natürliches Cl: 35,45)."
+    }
+   },
+   {
+    "where": "§I.c Électrons de valence",
+    "kind": "error",
+    "claim": {
+     "fr": "Les électrons de valence sont « ceux qu’on rajoute en plus de la configuration du gaz rare précédent ».",
+     "en": "Valence electrons are “those added beyond the configuration of the previous noble gas”.",
+     "de": "Valenzelektronen sind „die über die Konfiguration des vorherigen Edelgases hinaus hinzugefügten“."
+    },
+    "fix": {
+     "fr": "Faux dès qu’une sous-couche d est saturée : Br ([Ar] 4s² 3d¹⁰ 4p⁵) a 7 électrons de valence, pas 17. Définition correcte : couche externe + sous-couches de n inférieur non saturées.",
+     "en": "Wrong as soon as a d subshell is full: Br ([Ar] 4s² 3d¹⁰ 4p⁵) has 7 valence electrons, not 17. Correct definition: outer shell + unfilled lower-n subshells.",
+     "de": "Falsch, sobald eine d-Unterschale voll ist: Br ([Ar] 4s² 3d¹⁰ 4p⁵) hat 7 Valenzelektronen, nicht 17. Richtig: Außenschale + nicht abgeschlossene Unterschalen mit kleinerem n."
+    }
+   },
+   {
+    "where": "§III.c.2 Cycles (benzène)",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Le benzène est « un enchaînement de simples et de doubles liaisons ».",
+     "en": "Benzene is “a sequence of single and double bonds”.",
+     "de": "Benzol ist „eine Abfolge von Einfach- und Doppelbindungen“."
+    },
+    "fix": {
+     "fr": "C’est la formule de Lewis ; les 6 liaisons C–C réelles sont équivalentes (≈ 140 pm) car les électrons π sont délocalisés.",
+     "en": "That is the Lewis formula; the 6 real C–C bonds are equivalent (≈ 140 pm) because the π electrons are delocalised.",
+     "de": "Das ist die Lewis-Formel; die 6 realen C–C-Bindungen sind gleichwertig (≈ 140 pm), da die π-Elektronen delokalisiert sind."
+    }
+   },
+   {
+    "where": "§III.c.2 Mise en pratique",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Nom donné : « 1-amino-2-méthylpent–3-ène-1-ol ».",
+     "en": "Name given: “1-amino-2-méthylpent–3-ène-1-ol”.",
+     "de": "Angegebener Name: „1-amino-2-méthylpent–3-ène-1-ol“."
+    },
+    "fix": {
+     "fr": "Écriture IUPAC : 1-amino-2-méthylpent-3-én-1-ol (élision du e devant une voyelle).",
+     "en": "IUPAC spelling: 1-amino-2-methylpent-3-en-1-ol (e elided before a vowel).",
+     "de": "IUPAC-Schreibweise: 1-Amino-2-methylpent-3-en-1-ol (e entfällt vor Vokal)."
+    }
+   },
+   {
+    "where": "QCM 3 – correction",
+    "kind": "key",
+    "claim": {
+     "fr": "« Réponses exactes : A et C ».",
+     "en": "“Correct answers: A and C”.",
+     "de": "„Richtige Antworten: A und C“."
+    },
+    "fix": {
+     "fr": "L’item D (2 OA → 2 OM) est commenté VRAI par la correction elle-même : réponses A, C, D.",
+     "en": "Item D (2 AOs → 2 MOs) is marked TRUE by the key’s own comment: answers A, C, D.",
+     "de": "Aussage D (2 AO → 2 MO) wird vom eigenen Kommentar als RICHTIG bewertet: Antworten A, C, D."
+    }
+   },
+   {
+    "where": "QCM 5B – correction",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Un carbone primaire « sera donc à 3 hydrogènes + 1 autre atome de carbone ».",
+     "en": "A primary carbon “will therefore have 3 hydrogens + 1 other carbon”.",
+     "de": "Ein primäres C „hat also 3 H + 1 weiteres C“."
+    },
+    "fix": {
+     "fr": "Primaire = 1 seul C voisin ; les autres liaisons peuvent porter des hétéroatomes (ex. CH₂OH de l’éthanol : primaire avec 2 H).",
+     "en": "Primary = only 1 C neighbour; the other bonds may carry heteroatoms (e.g. CH₂OH of ethanol: primary with 2 H).",
+     "de": "Primär = nur 1 C-Nachbar; die übrigen Bindungen können Heteroatome tragen (z. B. CH₂OH im Ethanol: primär mit 2 H)."
+    }
+   }
+  ]
+ },
  "items": [
   {
    "id": "b01-0001",
