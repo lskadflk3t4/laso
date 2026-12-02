@@ -1,0 +1,2242 @@
+{
+ "id": "biochimie-weinman-05",
+ "file": "Toute la biochimie (Weinman & Méhul) — Chapitre 5 — Cinétique enzymatique",
+ "collection": "livres",
+ "book": {
+  "id": "biochimie-weinman",
+  "title": "Toute la biochimie (Weinman & Méhul)",
+  "n": 5
+ },
+ "subject": "biochimie",
+ "kind": "livre",
+ "title": {
+  "fr": "Chapitre 5 — Cinétique enzymatique",
+  "en": "Chapter 5 — Enzyme kinetics",
+  "de": "Kapitel 5 — Enzymkinetik"
+ },
+ "keypoints": [
+  {
+   "fr": "6 classes : oxydoréductases, transférases, hydrolases, lyases, isomérases, ligases (numéro EC).",
+   "en": "6 classes: oxidoreductases, transferases, hydrolases, lyases, isomerases, ligases (EC number).",
+   "de": "6 Klassen: Oxidoreduktasen, Transferasen, Hydrolasen, Lyasen, Isomerasen, Ligasen (EC-Nummer)."
+  },
+  {
+   "fr": "On mesure la vitesse initiale V₀, quand la réaction inverse est négligeable.",
+   "en": "The initial velocity V₀ is measured, when the reverse reaction is negligible.",
+   "de": "Gemessen wird die Anfangsgeschwindigkeit V₀, solange die Rückreaktion vernachlässigbar ist."
+  },
+  {
+   "fr": "V₀ = f([S]) hyperbolique avec saturation ; V₀ ∝ [E] à [S] saturante.",
+   "en": "V₀ = f([S]) hyperbolic with saturation; V₀ ∝ [E] at saturating [S].",
+   "de": "V₀ = f([S]) hyperbolisch mit Sättigung; V₀ ∝ [E] bei sättigendem [S]."
+  },
+  {
+   "fr": "Michaelis-Menten : V₀ = Vmax[S]/(KM + [S]), état stationnaire de ES.",
+   "en": "Michaelis–Menten: V₀ = Vmax[S]/(KM + [S]), steady state of ES.",
+   "de": "Michaelis-Menten: V₀ = Vmax[S]/(KM + [S]), Fließgleichgewicht von ES."
+  },
+  {
+   "fr": "KM = (k₋₁ + kcat)/k₁ = [S] à Vmax/2 ; ≈ Kd si kcat ≪ k₋₁.",
+   "en": "KM = (k₋₁ + kcat)/k₁ = [S] at Vmax/2; ≈ Kd if kcat ≪ k₋₁.",
+   "de": "KM = (k₋₁ + kcat)/k₁ = [S] bei Vmax/2; ≈ Kd wenn kcat ≪ k₋₁."
+  },
+  {
+   "fr": "Lineweaver-Burk : 1/V₀ vs 1/[S], intercepts −1/KM et 1/Vmax ; Eadie-Hofstee : V₀ vs V₀/[S], pente −KM.",
+   "en": "Lineweaver–Burk: 1/V₀ vs 1/[S], intercepts −1/KM and 1/Vmax; Eadie–Hofstee: V₀ vs V₀/[S], slope −KM.",
+   "de": "Lineweaver-Burk: 1/V₀ gegen 1/[S], Achsenabschnitte −1/KM und 1/Vmax; Eadie-Hofstee: V₀ gegen V₀/[S], Steigung −KM."
+  },
+  {
+   "fr": "kcat = Vmax/[ET] (turnover, s⁻¹).",
+   "en": "kcat = Vmax/[ET] (turnover, s⁻¹).",
+   "de": "kcat = Vmax/[ET] (Wechselzahl, s⁻¹)."
+  },
+  {
+   "fr": "kcat/KM = constante de spécificité ; plafond de diffusion 10⁸–10⁹ M⁻¹·s⁻¹ = perfection cinétique.",
+   "en": "kcat/KM = specificity constant; diffusion ceiling 10⁸–10⁹ M⁻¹·s⁻¹ = kinetic perfection.",
+   "de": "kcat/KM = Spezifitätskonstante; Diffusionsgrenze 10⁸–10⁹ M⁻¹·s⁻¹ = kinetische Perfektion."
+  },
+  {
+   "fr": "Deux substrats : séquentiel (ordonné ou aléatoire) ou ping-pong.",
+   "en": "Two substrates: sequential (ordered or random) or ping-pong.",
+   "de": "Zwei Substrate: sequenziell (geordnet oder zufällig) oder Ping-Pong."
+  },
+  {
+   "fr": "Arrhenius : ln k = ln A − E/RT ; mesures limitées à 0–60 °C (dénaturation).",
+   "en": "Arrhenius: ln k = ln A − E/RT; measurements limited to 0–60 °C (denaturation).",
+   "de": "Arrhenius: ln k = ln A − E/RT; Messungen auf 0–60 °C beschränkt (Denaturierung)."
+  },
+  {
+   "fr": "L’enzyme abaisse ΔG‡ grâce à l’énergie de liaison ; elle est complémentaire de l’état de transition.",
+   "en": "The enzyme lowers ΔG‡ through binding energy; it is complementary to the transition state.",
+   "de": "Das Enzym senkt ΔG‡ durch Bindungsenergie; es ist komplementär zum Übergangszustand."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "Chapitre 5 — Cinétique enzymatique",
+   "en": "Chapter 5 — Enzyme kinetics",
+   "de": "Kapitel 5 — Enzymkinetik"
+  },
+  "intro": {
+   "fr": "Ce chapitre ouvre l’étude des enzymes : leur classification, puis la cinétique d’une réaction à un substrat (vitesse initiale, équation de Michaelis-Menten, KM, kcat, kcat/KM), les réactions à deux substrats, l’effet de la température et la raison profonde de la catalyse : l’abaissement de l’énergie d’activation.",
+   "en": "This chapter opens the study of enzymes: their classification, then the kinetics of a one-substrate reaction (initial velocity, Michaelis–Menten equation, KM, kcat, kcat/KM), two-substrate reactions, the effect of temperature and the fundamental reason for catalysis: lowering of the activation energy.",
+   "de": "Dieses Kapitel eröffnet die Enzymlehre: ihre Einteilung, dann die Kinetik einer Ein-Substrat-Reaktion (Anfangsgeschwindigkeit, Michaelis-Menten-Gleichung, KM, kcat, kcat/KM), Zwei-Substrat-Reaktionen, den Temperatureinfluss und den eigentlichen Grund der Katalyse: die Senkung der Aktivierungsenergie."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Classes d’enzymes et intérêt de leur étude",
+     "en": "Enzyme classes and why they matter",
+     "de": "Enzymklassen und Bedeutung ihrer Untersuchung"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Classe",
+        "en": "Class",
+        "de": "Klasse"
+       },
+       {
+        "fr": "Réaction catalysée",
+        "en": "Reaction catalysed",
+        "de": "Katalysierte Reaktion"
+       },
+       {
+        "fr": "Exemples, remarques",
+        "en": "Examples, notes",
+        "de": "Beispiele, Hinweise"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "1. Oxydoréductases",
+         "en": "1. Oxidoreductases",
+         "de": "1. Oxidoreduktasen"
+        },
+        {
+         "fr": "oxydo-réductions",
+         "en": "redox reactions",
+         "de": "Redoxreaktionen"
+        },
+        {
+         "fr": "déshydrogénases surtout ; oxydases, peroxydases, oxygénases, réductases",
+         "en": "mainly dehydrogenases; oxidases, peroxidases, oxygenases, reductases",
+         "de": "vor allem Dehydrogenasen; Oxidasen, Peroxidasen, Oxygenasen, Reduktasen"
+        }
+       ],
+       [
+        {
+         "fr": "2. Transférases",
+         "en": "2. Transferases",
+         "de": "2. Transferasen"
+        },
+        {
+         "fr": "transfert d’un groupe d’une molécule à une autre",
+         "en": "transfer of a group from one molecule to another",
+         "de": "Übertragung einer Gruppe von einem Molekül auf ein anderes"
+        },
+        {
+         "fr": "inclut les kinases",
+         "en": "includes kinases",
+         "de": "umfasst die Kinasen"
+        }
+       ],
+       [
+        {
+         "fr": "3. Hydrolases",
+         "en": "3. Hydrolases",
+         "de": "3. Hydrolasen"
+        },
+        {
+         "fr": "coupures par l’eau",
+         "en": "cleavage by water",
+         "de": "Spaltung durch Wasser"
+        },
+        {
+         "fr": "protéases, estérases…",
+         "en": "proteases, esterases…",
+         "de": "Proteasen, Esterasen…"
+        }
+       ],
+       [
+        {
+         "fr": "4. Lyases",
+         "en": "4. Lyases",
+         "de": "4. Lyasen"
+        },
+        {
+         "fr": "élimination non hydrolytique et non oxydative créant une double liaison (ou addition inverse)",
+         "en": "non-hydrolytic, non-oxidative elimination creating a double bond (or the reverse addition)",
+         "de": "nicht hydrolytische, nicht oxidative Eliminierung unter Bildung einer Doppelbindung (oder umgekehrte Addition)"
+        },
+        {
+         "fr": "appelées « synthases » quand elles additionnent",
+         "en": "called “synthases” when they add",
+         "de": "„Synthasen“ genannt, wenn sie addieren"
+        }
+       ],
+       [
+        {
+         "fr": "5. Isomérases",
+         "en": "5. Isomerases",
+         "de": "5. Isomerasen"
+        },
+        {
+         "fr": "isomérisations, réarrangements internes",
+         "en": "isomerisations, internal rearrangements",
+         "de": "Isomerisierungen, innere Umlagerungen"
+        },
+        {
+         "fr": "ex. triose phosphate isomérase",
+         "en": "e.g. triose phosphate isomerase",
+         "de": "z. B. Triosephosphat-Isomerase"
+        }
+       ],
+       [
+        {
+         "fr": "6. Ligases",
+         "en": "6. Ligases",
+         "de": "6. Ligasen"
+        },
+        {
+         "fr": "union de deux molécules avec dépense d’énergie (souvent ATP)",
+         "en": "joining of two molecules using energy (often ATP)",
+         "de": "Verknüpfung zweier Moleküle unter Energieverbrauch (oft ATP)"
+        },
+        {
+         "fr": "aussi appelées « synthétases »",
+         "en": "also called “synthetases”",
+         "de": "auch „Synthetasen“ genannt"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Synthase (lyase, sans ATP) ≠ synthétase (ligase, avec ATP). Chaque enzyme reçoit un numéro de code (EC) indiquant sa classe et ses sous-classes.",
+       "en": "Synthase (lyase, no ATP) ≠ synthetase (ligase, with ATP). Each enzyme gets a code number (EC) giving its class and subclasses.",
+       "de": "Synthase (Lyase, ohne ATP) ≠ Synthetase (Ligase, mit ATP). Jedes Enzym erhält eine Codenummer (EC) mit Klasse und Unterklassen."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les deux temps d’une réaction enzymatique",
+       "en": "The two stages of an enzymatic reaction",
+       "de": "Die zwei Phasen einer Enzymreaktion"
+      },
+      "steps": [
+       {
+        "fr": "Formation du complexe stéréospécifique ES : choix du substrat et orientation précise",
+        "en": "Formation of the stereospecific ES complex: substrate selection and precise orientation",
+        "de": "Bildung des stereospezifischen ES-Komplexes: Substratauswahl und genaue Ausrichtung"
+       },
+       {
+        "fr": "Activation catalytique au sein du complexe",
+        "en": "Catalytic activation within the complex",
+        "de": "Katalytische Aktivierung im Komplex"
+       },
+       {
+        "fr": "Transformation en produit et libération",
+        "en": "Conversion into product and release",
+        "de": "Umwandlung in Produkt und Freisetzung"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les mécanismes enzymatiques ont d’abord été déduits de la cinétique (approche phénoménologique), puis confirmés par l’étude des structures des enzymes et de leurs complexes. Intérêt pratique : comprendre les maladies génétiques par déficit enzymatique, utiliser le dosage d’enzymes tissulaires ou plasmatiques pour le diagnostic et le pronostic, expliquer l’action de nombreux médicaments, et exploiter les enzymes en agriculture, agroalimentaire et chimie.",
+       "en": "Enzyme mechanisms were first deduced from kinetics (phenomenological approach), then confirmed by studying the structures of enzymes and their complexes. Practical interest: understanding genetic diseases caused by enzyme deficiency, using tissue or plasma enzyme assays for diagnosis and prognosis, explaining the action of many drugs, and exploiting enzymes in agriculture, food industry and chemistry.",
+       "de": "Enzymmechanismen wurden zuerst aus der Kinetik abgeleitet (phänomenologischer Ansatz) und dann durch Strukturstudien von Enzymen und ihren Komplexen bestätigt. Praktische Bedeutung: genetische Krankheiten durch Enzymmangel verstehen, Gewebe- oder Plasmaenzyme für Diagnose und Prognose messen, die Wirkung vieler Arzneimittel erklären und Enzyme in Landwirtschaft, Lebensmittelindustrie und Chemie nutzen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Mesurer une vitesse : la vitesse initiale V₀",
+     "en": "Measuring a rate: the initial velocity V₀",
+     "de": "Eine Geschwindigkeit messen: die Anfangsgeschwindigkeit V₀"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La vitesse V d’une réaction est la quantité de substrat consommé, ou de produit formé, par unité de temps : V = −Δ[S]/Δt = Δ[P]/Δt. Elle dépend des concentrations de substrat(s) et d’enzyme, de la température, du pH et des effecteurs ; en pratique on ne fait varier qu’un paramètre à la fois, le reste étant fixé (milieu tamponné, thermostat).",
+       "en": "The rate V of a reaction is the amount of substrate consumed, or product formed, per unit time: V = −Δ[S]/Δt = Δ[P]/Δt. It depends on substrate and enzyme concentrations, temperature, pH and effectors; in practice only one parameter is varied at a time, the rest being fixed (buffered medium, thermostat).",
+       "de": "Die Geschwindigkeit V einer Reaktion ist die pro Zeiteinheit verbrauchte Substrat- bzw. gebildete Produktmenge: V = −Δ[S]/Δt = Δ[P]/Δt. Sie hängt von Substrat- und Enzymkonzentration, Temperatur, pH und Effektoren ab; praktisch variiert man nur einen Parameter, der Rest bleibt fest (gepuffertes Medium, Thermostat)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Courbe d’avancement et vitesse initiale",
+       "en": "Progress curve and initial velocity",
+       "de": "Reaktionsverlaufskurve und Anfangsgeschwindigkeit"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"220\" x2=\"570\" y2=\"220\"/><line class=\"s\" x1=\"60\" y1=\"220\" x2=\"60\" y2=\"20\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M60 220 L 160 140 Q 260 70 360 55 L 560 52\"/><line class=\"s\" x1=\"60\" y1=\"220\" x2=\"250\" y2=\"68\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"60\" y1=\"52\" x2=\"570\" y2=\"52\" stroke-dasharray=\"3 5\" opacity=\"0.6\"/><text class=\"t\" x=\"255\" y=\"90\" font-size=\"13\" data-k=\"k1\"></text><text class=\"tm\" x=\"420\" y=\"45\" font-size=\"12\" data-k=\"k2\"></text><text class=\"tm\" x=\"300\" y=\"250\" font-size=\"12\" data-k=\"k3\"></text><text class=\"tm\" x=\"10\" y=\"40\" font-size=\"12\" data-k=\"k4\"></text><text class=\"tm\" x=\"270\" y=\"125\" font-size=\"12\" data-k=\"k5\"></text></svg>",
+      "labels": {
+       "k1": {
+        "fr": "V₀ = pente initiale",
+        "en": "V₀ = initial slope",
+        "de": "V₀ = Anfangssteigung"
+       },
+       "k2": {
+        "fr": "équilibre avec la réaction inverse",
+        "en": "equilibrium with the reverse reaction",
+        "de": "Gleichgewicht mit der Rückreaktion"
+       },
+       "k3": {
+        "fr": "temps",
+        "en": "time",
+        "de": "Zeit"
+       },
+       "k4": {
+        "fr": "[P]",
+        "en": "[P]",
+        "de": "[P]"
+       },
+       "k5": {
+        "fr": "ralentissement : le substrat s’épuise",
+        "en": "slowing: substrate runs out",
+        "de": "Verlangsamung: Substrat wird verbraucht"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Après mélange de l’enzyme et du substrat, [P] croît d’abord linéairement (vitesse constante), puis la réaction ralentit à mesure que le substrat s’épuise et s’arrête à l’équilibre avec la réaction inverse P → S. Pour comparer des conditions entre elles, on mesure la vitesse initiale V₀, pente de la tangente à l’origine, période où la réaction inverse est négligeable.",
+       "en": "After mixing enzyme and substrate, [P] first rises linearly (constant rate), then the reaction slows as substrate runs out and stops at equilibrium with the reverse reaction P → S. To compare conditions, the initial velocity V₀ is measured, the slope of the tangent at the origin, a period when the reverse reaction is negligible.",
+       "de": "Nach dem Mischen von Enzym und Substrat steigt [P] zunächst linear (konstante Geschwindigkeit), dann verlangsamt sich die Reaktion mit abnehmendem Substrat und stoppt im Gleichgewicht mit der Rückreaktion P → S. Zum Vergleich von Bedingungen misst man die Anfangsgeschwindigkeit V₀, die Steigung der Tangente im Ursprung, in der die Rückreaktion vernachlässigbar ist."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "V₀ en fonction de [S] et de [E] ; le complexe ES",
+     "en": "V₀ as a function of [S] and [E]; the ES complex",
+     "de": "V₀ in Abhängigkeit von [S] und [E]; der ES-Komplex"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "À [E] fixe, on mesure V₀ pour des [S] croissantes : la courbe V₀ = f([S]) est une hyperbole qui tend vers un plateau, la vitesse maximale Vmax, atteinte à [S] saturante. Cette saturation est la signature d’une catalyse enzymatique ; une réaction non catalysée ne la montre pas. À [S] saturante, V₀ est proportionnelle à [E] : c’est la base du dosage d’une enzyme par son activité. L’unité d’activité correspond à une quantité de produit formée par unité de temps dans des conditions définies.",
+       "en": "At fixed [E], V₀ is measured for increasing [S]: the curve V₀ = f([S]) is a hyperbola tending to a plateau, the maximal velocity Vmax, reached at saturating [S]. This saturation is the hallmark of enzymatic catalysis; an uncatalysed reaction does not show it. At saturating [S], V₀ is proportional to [E]: this is the basis for assaying an enzyme by its activity. The activity unit corresponds to an amount of product formed per unit time under defined conditions.",
+       "de": "Bei festem [E] misst man V₀ für steigende [S]: Die Kurve V₀ = f([S]) ist eine Hyperbel, die einem Plateau zustrebt, der Maximalgeschwindigkeit Vmax bei sättigendem [S]. Diese Sättigung kennzeichnet die Enzymkatalyse; eine unkatalysierte Reaktion zeigt sie nicht. Bei sättigendem [S] ist V₀ proportional zu [E]: Grundlage der Enzymbestimmung über die Aktivität. Die Aktivitätseinheit entspricht einer pro Zeiteinheit gebildeten Produktmenge unter definierten Bedingungen."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "E + S ⇌ ES → E + P (k₁, k₋₁, kcat)",
+      "where": [
+       {
+        "sym": "k₁",
+        "text": {
+         "fr": "constante d’association de S à E",
+         "en": "association rate constant of S to E",
+         "de": "Assoziationskonstante von S an E"
+        }
+       },
+       {
+        "sym": "k₋₁",
+        "text": {
+         "fr": "constante de dissociation de ES en E + S",
+         "en": "dissociation rate constant of ES to E + S",
+         "de": "Dissoziationskonstante von ES zu E + S"
+        }
+       },
+       {
+        "sym": "kcat",
+        "text": {
+         "fr": "constante catalytique (turnover) : ES → E + P",
+         "en": "catalytic constant (turnover): ES → E + P",
+         "de": "katalytische Konstante (Wechselzahl): ES → E + P"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Explication : l’enzyme agit via un complexe transitoire ES. À faible [S], seule une partie des sites actifs est occupée ; quand [S] augmente, l’occupation croît de façon hyperbolique, et V₀ avec elle. Quand tous les sites sont occupés, l’enzyme est saturée et V₀ = Vmax. À [S] saturante, V₀ ne dépend que de [ES], donc de [E].",
+       "en": "Explanation: the enzyme acts through a transient ES complex. At low [S], only part of the active sites are occupied; as [S] increases, occupancy rises hyperbolically, and V₀ with it. When all sites are occupied, the enzyme is saturated and V₀ = Vmax. At saturating [S], V₀ depends only on [ES], hence on [E].",
+       "de": "Erklärung: Das Enzym wirkt über einen kurzlebigen ES-Komplex. Bei niedrigem [S] ist nur ein Teil der aktiven Zentren besetzt; mit steigendem [S] nimmt die Besetzung hyperbolisch zu und V₀ mit ihr. Sind alle Zentren besetzt, ist das Enzym gesättigt und V₀ = Vmax. Bei sättigendem [S] hängt V₀ nur von [ES], also von [E] ab."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours définit l’unité d’enzyme comme la quantité donnant une mole de produit par unité de temps. En pratique, l’unité internationale (U) correspond à 1 µmol de substrat transformé par minute, et l’unité SI, le katal, à 1 mol par seconde.",
+       "en": "⚠ The course defines the enzyme unit as the amount giving one mole of product per unit time. In practice, the international unit (U) corresponds to 1 µmol of substrate converted per minute, and the SI unit, the katal, to 1 mol per second.",
+       "de": "⚠ Der Kurs definiert die Enzymeinheit als die Menge, die ein Mol Produkt pro Zeiteinheit liefert. Praktisch entspricht die internationale Einheit (U) 1 µmol umgesetztem Substrat pro Minute, die SI-Einheit Katal 1 mol pro Sekunde."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L’équation de Michaelis-Menten",
+     "en": "The Michaelis–Menten equation",
+     "de": "Die Michaelis-Menten-Gleichung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Hypothèses : on étudie la phase initiale (réaction inverse négligeable) et l’état stationnaire, où [ES] reste constant car il se forme aussi vite qu’il disparaît (d[ES]/dt = 0). Avant cet état, une brève phase pré-stationnaire voit ES se constituer.",
+       "en": "Assumptions: the initial phase is studied (reverse reaction negligible) and the steady state, where [ES] stays constant because it forms as fast as it disappears (d[ES]/dt = 0). Before this state, a brief pre-steady-state phase sees ES build up.",
+       "de": "Annahmen: Man betrachtet die Anfangsphase (Rückreaktion vernachlässigbar) und den Fließgleichgewichtszustand, in dem [ES] konstant bleibt, weil es so schnell entsteht wie es verschwindet (d[ES]/dt = 0). Davor baut sich ES in einer kurzen Prä-Steady-State-Phase auf."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Démonstration en cinq étapes",
+       "en": "Derivation in five steps",
+       "de": "Herleitung in fünf Schritten"
+      },
+      "steps": [
+       {
+        "fr": "V₀ = kcat[ES] ; à saturation [ES] = [ET] donc Vmax = kcat[ET]",
+        "en": "V₀ = kcat[ES]; at saturation [ES] = [ET] so Vmax = kcat[ET]",
+        "de": "V₀ = kcat[ES]; bei Sättigung [ES] = [ET], also Vmax = kcat[ET]"
+       },
+       {
+        "fr": "Donc V₀/Vmax = [ES]/[ET]",
+        "en": "Hence V₀/Vmax = [ES]/[ET]",
+        "de": "Also V₀/Vmax = [ES]/[ET]"
+       },
+       {
+        "fr": "Stationnarité : k₁[EL][S] = (k₋₁ + kcat)[ES]",
+        "en": "Steady state: k₁[EL][S] = (k₋₁ + kcat)[ES]",
+        "de": "Fließgleichgewicht: k₁[EL][S] = (k₋₁ + kcat)[ES]"
+       },
+       {
+        "fr": "D’où [EL][S]/[ES] = (k₋₁ + kcat)/k₁ = KM, avec [EL] = [ET] − [ES]",
+        "en": "Hence [EL][S]/[ES] = (k₋₁ + kcat)/k₁ = KM, with [EL] = [ET] − [ES]",
+        "de": "Daraus [EL][S]/[ES] = (k₋₁ + kcat)/k₁ = KM, mit [EL] = [ET] − [ES]"
+       },
+       {
+        "fr": "On remplace [ET]/[ES] par Vmax/V₀ → V₀ = Vmax[S]/(KM + [S])",
+        "en": "Replace [ET]/[ES] by Vmax/V₀ → V₀ = Vmax[S]/(KM + [S])",
+        "de": "[ET]/[ES] durch Vmax/V₀ ersetzen → V₀ = Vmax[S]/(KM + [S])"
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "V₀ = Vmax·[S] / (KM + [S])",
+      "where": [
+       {
+        "sym": "Vmax",
+        "text": {
+         "fr": "vitesse maximale = kcat[ET]",
+         "en": "maximal velocity = kcat[ET]",
+         "de": "Maximalgeschwindigkeit = kcat[ET]"
+        }
+       },
+       {
+        "sym": "KM",
+        "text": {
+         "fr": "constante de Michaelis = (k₋₁ + kcat)/k₁ ; [S] donnant V₀ = Vmax/2",
+         "en": "Michaelis constant = (k₋₁ + kcat)/k₁; [S] giving V₀ = Vmax/2",
+         "de": "Michaelis-Konstante = (k₋₁ + kcat)/k₁; [S] mit V₀ = Vmax/2"
+        }
+       },
+       {
+        "sym": "[EL]",
+        "text": {
+         "fr": "enzyme libre",
+         "en": "free enzyme",
+         "de": "freies Enzym"
+        }
+       },
+       {
+        "sym": "[ET]",
+        "text": {
+         "fr": "enzyme totale",
+         "en": "total enzyme",
+         "de": "Gesamtenzym"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "La courbe de Michaelis-Menten",
+       "en": "The Michaelis–Menten curve",
+       "de": "Die Michaelis-Menten-Kurve"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"580\" y2=\"250\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"20\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"3\" points=\"60,250 65,232 70,217 75,204 80,193 85,183 90,175 95,168 100,161 105,155 110,150 115,145 120,141 125,137 130,133 135,130 140,127 145,124 150,121 155,119 160,117 165,115 170,112 175,111 180,109 185,107 190,106 195,104 200,103 205,101 210,100 215,99 220,98 225,97 230,95 235,94 240,93 245,93 250,92 255,91 260,90 265,89 270,88 275,88 280,87 285,86 290,86 295,85 300,84 305,84 310,83 315,83 320,82 325,82 330,81 335,81 340,80 345,80 350,79 355,79 360,79 365,78 370,78 375,77 380,77 385,77 390,76 395,76 400,76 405,75 410,75 415,75 420,74 425,74 430,74 435,74 440,73 445,73 450,73 455,72 460,72 465,72 470,72 475,72 480,71 485,71 490,71 495,71 500,70 505,70 510,70 515,70 520,70 525,69 530,69 535,69 540,69 545,69 550,69 555,68 560,68\"/><line class=\"s\" x1=\"60\" y1=\"50\" x2=\"580\" y2=\"50\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"60\" y1=\"150\" x2=\"110\" y2=\"150\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"110\" y1=\"150\" x2=\"110\" y2=\"250\" stroke-dasharray=\"4 4\"/><text class=\"t\" x=\"15\" y=\"55\" font-size=\"13\">Vmax</text><text class=\"t\" x=\"5\" y=\"155\" font-size=\"13\">Vmax/2</text><text class=\"t\" x=\"100\" y=\"268\" font-size=\"13\">KM</text><text class=\"tm\" x=\"400\" y=\"272\" font-size=\"12\" data-k=\"k1\"></text><text class=\"tm\" x=\"70\" y=\"35\" font-size=\"12\" data-k=\"k2\"></text><text class=\"tm\" x=\"130\" y=\"215\" font-size=\"12\" data-k=\"k3\"></text><text class=\"tm\" x=\"380\" y=\"80\" font-size=\"12\" data-k=\"k4\"></text></svg>",
+      "labels": {
+       "k1": {
+        "fr": "[S]",
+        "en": "[S]",
+        "de": "[S]"
+       },
+       "k2": {
+        "fr": "V₀",
+        "en": "V₀",
+        "de": "V₀"
+       },
+       "k3": {
+        "fr": "région A : [S] ≪ KM, V₀ ≈ (kcat/KM)[E][S]",
+        "en": "region A: [S] ≪ KM, V₀ ≈ (kcat/KM)[E][S]",
+        "de": "Bereich A: [S] ≪ KM, V₀ ≈ (kcat/KM)[E][S]"
+       },
+       "k4": {
+        "fr": "région B : saturation, V₀ ≈ kcat[ET]",
+        "en": "region B: saturation, V₀ ≈ kcat[ET]",
+        "de": "Bereich B: Sättigung, V₀ ≈ kcat[ET]"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Si [S] = KM, V₀ = Vmax/2. La plupart des enzymes suivent bien cette loi, mais il y a des exceptions (enzymes allostériques, sigmoïdes).",
+       "en": "If [S] = KM, V₀ = Vmax/2. Most enzymes follow this law well, but there are exceptions (allosteric, sigmoid enzymes).",
+       "de": "Bei [S] = KM ist V₀ = Vmax/2. Die meisten Enzyme folgen diesem Gesetz gut, es gibt aber Ausnahmen (allosterische, sigmoide Enzyme)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Déterminer Vmax et KM : représentations linéaires",
+     "en": "Determining Vmax and KM: linear plots",
+     "de": "Vmax und KM bestimmen: lineare Darstellungen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Vmax et KM caractérisent un système enzymatique. On les obtient en mesurant V₀ à [E] fixe pour des [S] bien réparties de part et d’autre de KM. Aujourd’hui des logiciels ajustent directement l’hyperbole ; on utilise aussi des transformations linéaires de l’équation.",
+       "en": "Vmax and KM characterise an enzyme system. They are obtained by measuring V₀ at fixed [E] for [S] values well spread on both sides of KM. Today software fits the hyperbola directly; linear transformations of the equation are also used.",
+       "de": "Vmax und KM kennzeichnen ein Enzymsystem. Man erhält sie, indem man V₀ bei festem [E] für [S]-Werte beiderseits von KM misst. Heute passt Software die Hyperbel direkt an; außerdem verwendet man lineare Umformungen der Gleichung."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "1/V₀ = (KM/Vmax)·(1/[S]) + 1/Vmax",
+      "where": [
+       {
+        "sym": "pente",
+        "text": {
+         "fr": "KM/Vmax",
+         "en": "KM/Vmax",
+         "de": "KM/Vmax"
+        }
+       },
+       {
+        "sym": "ordonnée à l’origine",
+        "text": {
+         "fr": "1/Vmax",
+         "en": "1/Vmax",
+         "de": "1/Vmax"
+        }
+       },
+       {
+        "sym": "abscisse à l’origine",
+        "text": {
+         "fr": "−1/KM",
+         "en": "−1/KM",
+         "de": "−1/KM"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Représentation de Lineweaver-Burk (double inverse).",
+       "en": "Lineweaver–Burk (double-reciprocal) plot.",
+       "de": "Lineweaver-Burk-Darstellung (doppelt reziprok)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Droite de Lineweaver-Burk",
+       "en": "Lineweaver–Burk line",
+       "de": "Lineweaver-Burk-Gerade"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"20\" y1=\"220\" x2=\"580\" y2=\"220\"/><line class=\"s\" x1=\"200\" y1=\"240\" x2=\"200\" y2=\"20\"/><line class=\"s\" x1=\"110\" y1=\"220\" x2=\"560\" y2=\"40\" stroke-width=\"3\"/><circle class=\"f3\" cx=\"110\" cy=\"220\" r=\"6\"/><circle class=\"f3\" cx=\"200\" cy=\"184\" r=\"6\"/><text class=\"t\" x=\"70\" y=\"245\" font-size=\"13\">−1/KM</text><text class=\"t\" x=\"210\" y=\"190\" font-size=\"13\">1/Vmax</text><text class=\"t\" x=\"420\" y=\"90\" font-size=\"13\" data-k=\"k1\"></text><text class=\"tm\" x=\"500\" y=\"240\" font-size=\"12\">1/[S]</text><text class=\"tm\" x=\"210\" y=\"30\" font-size=\"12\">1/V₀</text><text class=\"tm\" x=\"250\" y=\"140\" font-size=\"12\" data-k=\"k2\"></text></svg>",
+      "labels": {
+       "k1": {
+        "fr": "pente = KM/Vmax",
+        "en": "slope = KM/Vmax",
+        "de": "Steigung = KM/Vmax"
+       },
+       "k2": {
+        "fr": "on extrapole vers les 1/[S] négatifs",
+        "en": "extrapolate to negative 1/[S]",
+        "de": "zu negativen 1/[S] extrapolieren"
+       }
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "V₀ = Vmax − KM·(V₀/[S])",
+      "where": [
+       {
+        "sym": "pente",
+        "text": {
+         "fr": "−KM",
+         "en": "−KM",
+         "de": "−KM"
+        }
+       },
+       {
+        "sym": "ordonnée à l’origine",
+        "text": {
+         "fr": "Vmax",
+         "en": "Vmax",
+         "de": "Vmax"
+        }
+       },
+       {
+        "sym": "abscisse à l’origine",
+        "text": {
+         "fr": "Vmax/KM",
+         "en": "Vmax/KM",
+         "de": "Vmax/KM"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Représentation d’Eadie-Hofstee : V₀ en fonction de V₀/[S], analogue d’une courbe de Scatchard.",
+       "en": "Eadie–Hofstee plot: V₀ versus V₀/[S], analogous to a Scatchard plot.",
+       "de": "Eadie-Hofstee-Darstellung: V₀ gegen V₀/[S], analog zum Scatchard-Plot."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Signification physique de KM et de kcat",
+     "en": "Physical meaning of KM and kcat",
+     "de": "Physikalische Bedeutung von KM und kcat"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Constante",
+        "en": "Constant",
+        "de": "Konstante"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       },
+       {
+        "fr": "Interprétation",
+        "en": "Interpretation",
+        "de": "Deutung"
+       },
+       {
+        "fr": "Ordre de grandeur",
+        "en": "Order of magnitude",
+        "de": "Größenordnung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "KM",
+         "en": "KM",
+         "de": "KM"
+        },
+        {
+         "fr": "(k₋₁ + kcat)/k₁, en mol/L",
+         "en": "(k₋₁ + kcat)/k₁, in mol/L",
+         "de": "(k₋₁ + kcat)/k₁, in mol/L"
+        },
+        {
+         "fr": "si kcat ≪ k₋₁ : KM ≈ k₋₁/k₁ = Kd de ES → mesure de l’affinité (KM faible = forte affinité) ; si kcat ≫ k₋₁ (catalase, peroxydase) : KM ≈ kcat/k₁, ce n’est plus une affinité",
+         "en": "if kcat ≪ k₋₁: KM ≈ k₋₁/k₁ = Kd of ES → measures affinity (low KM = high affinity); if kcat ≫ k₋₁ (catalase, peroxidase): KM ≈ kcat/k₁, no longer an affinity",
+         "de": "bei kcat ≪ k₋₁: KM ≈ k₋₁/k₁ = Kd von ES → Maß der Affinität (kleines KM = hohe Affinität); bei kcat ≫ k₋₁ (Katalase, Peroxidase): KM ≈ kcat/k₁, keine Affinität mehr"
+        },
+        {
+         "fr": "10⁻¹ à 10⁻⁷ M",
+         "en": "10⁻¹ to 10⁻⁷ M",
+         "de": "10⁻¹ bis 10⁻⁷ M"
+        }
+       ],
+       [
+        {
+         "fr": "kcat",
+         "en": "kcat",
+         "de": "kcat"
+        },
+        {
+         "fr": "Vmax/[ET], en s⁻¹",
+         "en": "Vmax/[ET], in s⁻¹",
+         "de": "Vmax/[ET], in s⁻¹"
+        },
+        {
+         "fr": "nombre de turnover : molécules de substrat converties par molécule d’enzyme et par seconde à saturation ; 1/kcat = temps d’un cycle catalytique",
+         "en": "turnover number: substrate molecules converted per enzyme molecule per second at saturation; 1/kcat = time of one catalytic cycle",
+         "de": "Wechselzahl: pro Enzymmolekül und Sekunde bei Sättigung umgesetzte Substratmoleküle; 1/kcat = Dauer eines Katalysezyklus"
+        },
+        {
+         "fr": "souvent 10² à 10⁴ s⁻¹",
+         "en": "often 10² to 10⁴ s⁻¹",
+         "de": "oft 10² bis 10⁴ s⁻¹"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "kcat = Vmax / [ET]",
+      "where": [
+       {
+        "sym": "[ET]",
+        "text": {
+         "fr": "concentration totale d’enzyme (sites actifs)",
+         "en": "total enzyme concentration (active sites)",
+         "de": "Gesamtenzymkonzentration (aktive Zentren)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "KM n’est une constante de dissociation que si kcat est négligeable devant k₋₁. Ne pas confondre « KM faible » (forte affinité, dans ce cas) et « kcat élevé » (catalyse rapide).",
+       "en": "KM is a dissociation constant only if kcat is negligible compared with k₋₁. Do not confuse “low KM” (high affinity, in that case) and “high kcat” (fast catalysis).",
+       "de": "KM ist nur dann eine Dissoziationskonstante, wenn kcat gegenüber k₋₁ vernachlässigbar ist. „Kleines KM“ (hier hohe Affinität) nicht mit „großem kcat“ (schnelle Katalyse) verwechseln."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "kcat/KM : spécificité, efficacité et perfection cinétique",
+     "en": "kcat/KM: specificity, efficiency and kinetic perfection",
+     "de": "kcat/KM: Spezifität, Effizienz und kinetische Perfektion"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "À faible [S] (≪ KM), presque toute l’enzyme est libre ([EL] ≈ [ET]) et l’équation devient V₀ = (kcat/KM)[EL][S] : kcat/KM est la constante de vitesse d’une réaction du deuxième ordre entre enzyme libre et substrat. Elle mesure à la fois la spécificité et l’efficacité.",
+       "en": "At low [S] (≪ KM), almost all enzyme is free ([EL] ≈ [ET]) and the equation becomes V₀ = (kcat/KM)[EL][S]: kcat/KM is the rate constant of a second-order reaction between free enzyme and substrate. It measures both specificity and efficiency.",
+       "de": "Bei niedrigem [S] (≪ KM) ist fast das ganze Enzym frei ([EL] ≈ [ET]), und die Gleichung wird zu V₀ = (kcat/KM)[EL][S]: kcat/KM ist die Geschwindigkeitskonstante einer Reaktion zweiter Ordnung zwischen freiem Enzym und Substrat. Sie misst Spezifität und Effizienz zugleich."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "V_A / V_B = (kcat/KM)_A / (kcat/KM)_B   (à [A] = [B])",
+      "where": [
+       {
+        "sym": "kcat/KM",
+        "text": {
+         "fr": "constante de spécificité (M⁻¹·s⁻¹)",
+         "en": "specificity constant (M⁻¹·s⁻¹)",
+         "de": "Spezifitätskonstante (M⁻¹·s⁻¹)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Deux substrats en compétition à la même concentration : le rapport des vitesses égale le rapport des kcat/KM.",
+       "en": "Two competing substrates at equal concentration: the rate ratio equals the ratio of kcat/KM values.",
+       "de": "Zwei konkurrierende Substrate gleicher Konzentration: Das Geschwindigkeitsverhältnis entspricht dem Verhältnis der kcat/KM-Werte."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Si kcat ≫ k₋₁, KM ≈ kcat/k₁ et kcat/KM ≈ k₁ : l’efficacité ne dépend plus que de la vitesse de rencontre enzyme-substrat, limitée par la diffusion à environ 10⁸–10⁹ M⁻¹·s⁻¹. Les enzymes qui atteignent ce plafond ont atteint la « perfection cinétique ». Dans la cellule, regrouper les enzymes d’une voie en complexes multienzymatiques contourne en partie cette limite : le produit d’une enzyme est aussitôt capté par la suivante.",
+       "en": "If kcat ≫ k₋₁, KM ≈ kcat/k₁ and kcat/KM ≈ k₁: efficiency then depends only on the enzyme–substrate encounter rate, limited by diffusion to about 10⁸–10⁹ M⁻¹·s⁻¹. Enzymes reaching this ceiling have attained “kinetic perfection”. In the cell, grouping a pathway’s enzymes into multienzyme complexes partly bypasses this limit: the product of one enzyme is immediately captured by the next.",
+       "de": "Bei kcat ≫ k₋₁ gilt KM ≈ kcat/k₁ und kcat/KM ≈ k₁: Die Effizienz hängt dann nur noch von der Begegnungsrate Enzym–Substrat ab, diffusionsbegrenzt auf etwa 10⁸–10⁹ M⁻¹·s⁻¹. Enzyme an dieser Obergrenze haben „kinetische Perfektion“ erreicht. In der Zelle umgeht die Bündelung der Enzyme eines Weges in Multienzymkomplexen diese Grenze teilweise: Das Produkt eines Enzyms wird sofort vom nächsten übernommen."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "kcat/KM de quelques enzymes rapides (M⁻¹·s⁻¹, échelle log)",
+       "en": "kcat/KM of some fast enzymes (M⁻¹·s⁻¹, log scale)",
+       "de": "kcat/KM einiger schneller Enzyme (M⁻¹·s⁻¹, log. Skala)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "triose phosphate isomérase",
+         "en": "triose phosphate isomerase",
+         "de": "Triosephosphat-Isomerase"
+        },
+        "value": 240000000.0,
+        "unit": "M⁻¹·s⁻¹"
+       },
+       {
+        "label": {
+         "fr": "acétylcholinestérase",
+         "en": "acetylcholinesterase",
+         "de": "Acetylcholinesterase"
+        },
+        "value": 160000000.0,
+        "unit": "M⁻¹·s⁻¹"
+       },
+       {
+        "label": {
+         "fr": "fumarase (fumarate)",
+         "en": "fumarase (fumarate)",
+         "de": "Fumarase (Fumarat)"
+        },
+        "value": 160000000.0,
+        "unit": "M⁻¹·s⁻¹"
+       },
+       {
+        "label": {
+         "fr": "anhydrase carbonique (CO₂)",
+         "en": "carbonic anhydrase (CO₂)",
+         "de": "Carboanhydrase (CO₂)"
+        },
+        "value": 83000000.0,
+        "unit": "M⁻¹·s⁻¹"
+       },
+       {
+        "label": {
+         "fr": "catalase (H₂O₂)",
+         "en": "catalase (H₂O₂)",
+         "de": "Katalase (H₂O₂)"
+        },
+        "value": 40000000.0,
+        "unit": "M⁻¹·s⁻¹"
+       }
+      ],
+      "log": true
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "La catalase a un KM énorme (≈ 1 M) mais un kcat gigantesque (≈ 4 × 10⁷ s⁻¹) : c’est le rapport kcat/KM, pas KM seul, qui juge l’efficacité.",
+       "en": "Catalase has a huge KM (≈ 1 M) but an enormous kcat (≈ 4 × 10⁷ s⁻¹): it is the kcat/KM ratio, not KM alone, that judges efficiency.",
+       "de": "Katalase hat ein riesiges KM (≈ 1 M), aber ein gewaltiges kcat (≈ 4 × 10⁷ s⁻¹): Über die Effizienz entscheidet das Verhältnis kcat/KM, nicht KM allein."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Réactions à plusieurs substrats",
+     "en": "Reactions with several substrates",
+     "de": "Reaktionen mit mehreren Substraten"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Rares sont les réactions à un seul substrat : la plupart en ont deux ou plus. L’ordre de fixation des substrats et de libération des produits fait partie du mécanisme. Pour S1 + S2 → P1 + P2, on distingue :",
+       "en": "Single-substrate reactions are rare: most have two or more substrates. The order of substrate binding and product release is part of the mechanism. For S1 + S2 → P1 + P2, one distinguishes:",
+       "de": "Reaktionen mit nur einem Substrat sind selten: Die meisten haben zwei oder mehr. Die Reihenfolge von Substratbindung und Produktfreisetzung gehört zum Mechanismus. Für S1 + S2 → P1 + P2 unterscheidet man:"
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Mécanismes à deux substrats",
+       "en": "Two-substrate mechanisms",
+       "de": "Zwei-Substrat-Mechanismen"
+      },
+      "root": {
+       "fr": "S1 + S2 → P1 + P2",
+       "en": "S1 + S2 → P1 + P2",
+       "de": "S1 + S2 → P1 + P2"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Séquentiel : complexe ternaire E·S1·S2 avant toute libération",
+         "en": "Sequential: ternary complex E·S1·S2 before any release",
+         "de": "Sequenziell: ternärer Komplex E·S1·S2 vor jeder Freisetzung"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "ordonné : un substrat obligatoirement en premier (déshydrogénases à NAD⁺, ex. NADH puis pyruvate pour la lactate déshydrogénase)",
+           "en": "ordered: one substrate must bind first (NAD⁺ dehydrogenases, e.g. NADH then pyruvate for lactate dehydrogenase)",
+           "de": "geordnet: ein Substrat muss zuerst binden (NAD⁺-Dehydrogenasen, z. B. NADH dann Pyruvat bei der Lactatdehydrogenase)"
+          }
+         },
+         {
+          "label": {
+           "fr": "aléatoire : l’un ou l’autre d’abord (créatine kinase : créatine + ATP → phosphocréatine + ADP)",
+           "en": "random: either one first (creatine kinase: creatine + ATP → phosphocreatine + ADP)",
+           "de": "zufällig: beliebiges zuerst (Kreatinkinase: Kreatin + ATP → Phosphokreatin + ADP)"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Ping-pong (double déplacement) : S1 entre, P1 sort, enzyme modifiée E*, puis S2 entre, P2 sort",
+         "en": "Ping-pong (double displacement): S1 enters, P1 leaves, modified enzyme E*, then S2 enters, P2 leaves",
+         "de": "Ping-Pong (Doppelverdrängung): S1 bindet, P1 geht, modifiziertes Enzym E*, dann bindet S2, P2 geht"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "transaminases (aspartate + α-cétoglutarate → oxaloacétate + glutamate, via E–NH₃⁺)",
+           "en": "transaminases (aspartate + α-ketoglutarate → oxaloacetate + glutamate, via E–NH₃⁺)",
+           "de": "Transaminasen (Aspartat + α-Ketoglutarat → Oxalacetat + Glutamat, über E–NH₃⁺)"
+          }
+         },
+         {
+          "label": {
+           "fr": "déshydrogénases à FAD ; catalyse covalente des sérine protéases",
+           "en": "FAD dehydrogenases; covalent catalysis of serine proteases",
+           "de": "FAD-Dehydrogenasen; kovalente Katalyse der Serinproteasen"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "On analyse ces réactions avec la même théorie, en faisant varier un substrat à concentration fixe de l’autre. En double inverse, des droites qui se croisent signent un mécanisme séquentiel ; des droites parallèles, un mécanisme ping-pong.",
+       "en": "These reactions are analysed with the same theory, varying one substrate at a fixed concentration of the other. In double-reciprocal plots, intersecting lines indicate a sequential mechanism; parallel lines, a ping-pong mechanism.",
+       "de": "Man analysiert diese Reaktionen mit derselben Theorie, indem man ein Substrat bei fester Konzentration des anderen variiert. Im doppelt reziproken Diagramm zeigen sich schneidende Geraden einen sequenziellen, parallele Geraden einen Ping-Pong-Mechanismus."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Effet de la température : loi d’Arrhenius",
+     "en": "Effect of temperature: Arrhenius law",
+     "de": "Temperatureinfluss: Arrhenius-Gesetz"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La température agit de deux façons indépendantes : elle modifie les constantes de vitesse et, au-delà d’un seuil, dénature l’enzyme. Les réactions organiques n’ont une vitesse appréciable qu’à température modérée ou élevée, contrairement aux réactions ioniques très rapides même à froid ; c’est ce qui permet aux grandes molécules du vivant d’être stables.",
+       "en": "Temperature acts in two independent ways: it changes the rate constants and, beyond a threshold, denatures the enzyme. Organic reactions only proceed at an appreciable rate at moderate or high temperature, unlike ionic reactions that are very fast even when cold; this is what allows the large molecules of life to be stable.",
+       "de": "Die Temperatur wirkt auf zwei unabhängige Weisen: Sie verändert die Geschwindigkeitskonstanten und denaturiert oberhalb einer Schwelle das Enzym. Organische Reaktionen laufen erst bei mäßiger oder hoher Temperatur merklich ab, anders als ionische Reaktionen, die selbst in der Kälte sehr schnell sind; deshalb sind die großen Moleküle des Lebens stabil."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "k = A·e^(−E/RT)  ⇔  ln k = ln A − E/(RT)",
+      "where": [
+       {
+        "sym": "A",
+        "text": {
+         "fr": "facteur préexponentiel",
+         "en": "pre-exponential factor",
+         "de": "präexponentieller Faktor"
+        }
+       },
+       {
+        "sym": "E",
+        "text": {
+         "fr": "énergie d’activation expérimentale (J/mol)",
+         "en": "experimental activation energy (J/mol)",
+         "de": "experimentelle Aktivierungsenergie (J/mol)"
+        }
+       },
+       {
+        "sym": "R",
+        "text": {
+         "fr": "8,314 J·mol⁻¹·K⁻¹",
+         "en": "8.314 J·mol⁻¹·K⁻¹",
+         "de": "8,314 J·mol⁻¹·K⁻¹"
+        }
+       },
+       {
+        "sym": "T",
+        "text": {
+         "fr": "température absolue (K)",
+         "en": "absolute temperature (K)",
+         "de": "absolute Temperatur (K)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Loi d’Arrhenius : ln k en fonction de 1/T donne une droite de pente −E/R.",
+       "en": "Arrhenius law: ln k versus 1/T gives a straight line of slope −E/R.",
+       "de": "Arrhenius-Gesetz: ln k gegen 1/T ergibt eine Gerade mit Steigung −E/R."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Diagramme d’Arrhenius d’une réaction enzymatique",
+       "en": "Arrhenius plot of an enzymatic reaction",
+       "de": "Arrhenius-Diagramm einer Enzymreaktion"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"220\" x2=\"570\" y2=\"220\"/><line class=\"s\" x1=\"60\" y1=\"220\" x2=\"60\" y2=\"20\"/><line class=\"s\" x1=\"90\" y1=\"40\" x2=\"320\" y2=\"130\" stroke-width=\"3\"/><line class=\"s\" x1=\"320\" y1=\"130\" x2=\"540\" y2=\"200\" stroke-width=\"3\"/><circle class=\"f3\" cx=\"320\" cy=\"130\" r=\"6\"/><text class=\"tm\" x=\"470\" y=\"245\" font-size=\"12\">1/T (K⁻¹)</text><text class=\"tm\" x=\"10\" y=\"30\" font-size=\"12\">ln k</text><text class=\"t\" x=\"160\" y=\"60\" font-size=\"13\" data-k=\"k1\"></text><text class=\"t\" x=\"335\" y=\"120\" font-size=\"13\" data-k=\"k2\"></text><text class=\"tm\" x=\"380\" y=\"190\" font-size=\"12\" data-k=\"k3\"></text></svg>",
+      "labels": {
+       "k1": {
+        "fr": "pente = −E/R",
+        "en": "slope = −E/R",
+        "de": "Steigung = −E/R"
+       },
+       "k2": {
+        "fr": "cassure : changement de E",
+        "en": "break: change in E",
+        "de": "Knick: Änderung von E"
+       },
+       "k3": {
+        "fr": "domaine utile ≈ 0–60 °C",
+        "en": "usable range ≈ 0–60 °C",
+        "de": "nutzbarer Bereich ≈ 0–60 °C"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour une enzyme, on ne peut explorer qu’environ 273 à 333 K (0 à 60 °C) : au-delà, la dénaturation thermique fausse les mesures. Dans ce domaine, la vitesse croît avec la température et suit bien la loi d’Arrhenius, mais la droite présente souvent une cassure : deux segments de pentes différentes, signe d’un changement d’énergie d’activation et donc de mécanisme.",
+       "en": "For an enzyme, only about 273 to 333 K (0 to 60 °C) can be explored: beyond that, thermal denaturation distorts measurements. In this range, rate rises with temperature and follows the Arrhenius law well, but the line often shows a break: two segments of different slopes, indicating a change of activation energy and hence of mechanism.",
+       "de": "Bei einem Enzym kann man nur etwa 273 bis 333 K (0 bis 60 °C) untersuchen: Darüber verfälscht die Hitzedenaturierung die Messungen. In diesem Bereich steigt die Geschwindigkeit mit der Temperatur und folgt gut dem Arrhenius-Gesetz, doch die Gerade zeigt oft einen Knick: zwei Abschnitte unterschiedlicher Steigung, Zeichen einer Änderung der Aktivierungsenergie und damit des Mechanismus."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "État de transition : signification de A et E",
+     "en": "Transition state: meaning of A and E",
+     "de": "Übergangszustand: Bedeutung von A und E"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Passer d’une structure stable à une autre impose de traverser des structures intermédiaires instables (complexes activés). La plus critique est l’état de transition, qui a autant de chances de revenir à l’état initial que d’aller vers l’état final. Pour réagir, les molécules doivent se heurter avec la bonne orientation et assez d’énergie (énergie libre d’activation ΔG‡) ; à un instant donné, seule une infime fraction des molécules possède cette énergie.",
+       "en": "Going from one stable structure to another requires passing through unstable intermediate structures (activated complexes). The most critical is the transition state, which is equally likely to return to the initial state or to go on to the final state. To react, molecules must collide with the right orientation and enough energy (Gibbs free energy of activation ΔG‡); at any moment only a tiny fraction of molecules has this energy.",
+       "de": "Der Übergang von einer stabilen Struktur zu einer anderen erfordert das Durchlaufen instabiler Zwischenstrukturen (aktivierter Komplexe). Am kritischsten ist der Übergangszustand, der mit gleicher Wahrscheinlichkeit in den Ausgangs- oder Endzustand übergeht. Um zu reagieren, müssen Moleküle mit richtiger Orientierung und genügend Energie (freie Aktivierungsenthalpie ΔG‡) zusammenstoßen; zu jedem Zeitpunkt besitzt nur ein winziger Bruchteil diese Energie."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "k = (kB·T/h)·e^(−ΔG‡/RT) = (kB·T/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT)",
+      "where": [
+       {
+        "sym": "kB",
+        "text": {
+         "fr": "constante de Boltzmann",
+         "en": "Boltzmann constant",
+         "de": "Boltzmann-Konstante"
+        }
+       },
+       {
+        "sym": "h",
+        "text": {
+         "fr": "constante de Planck",
+         "en": "Planck constant",
+         "de": "Planck-Konstante"
+        }
+       },
+       {
+        "sym": "ΔG‡ = ΔH‡ − TΔS‡",
+        "text": {
+         "fr": "enthalpie et entropie d’activation",
+         "en": "enthalpy and entropy of activation",
+         "de": "Aktivierungsenthalpie und -entropie"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Par comparaison avec Arrhenius : A contient le terme d’entropie, A ≈ (kBT/h)·e^(ΔS‡/R), et E correspond à l’enthalpie d’activation ΔH‡.",
+       "en": "Compared with Arrhenius: A contains the entropy term, A ≈ (kBT/h)·e^(ΔS‡/R), and E corresponds to the activation enthalpy ΔH‡.",
+       "de": "Im Vergleich mit Arrhenius: A enthält den Entropieterm, A ≈ (kBT/h)·e^(ΔS‡/R), und E entspricht der Aktivierungsenthalpie ΔH‡."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours écrit la population de l’état de transition avec ΔH‡ au lieu de ΔG‡, et le terme entropique sous la forme e^(−ΔS‡/R). La forme correcte (Eyring) est k = (kBT/h)·e^(−ΔG‡/RT) = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT) : une entropie d’activation positive accélère la réaction.",
+       "en": "⚠ The course writes the transition-state population with ΔH‡ instead of ΔG‡, and the entropy term as e^(−ΔS‡/R). The correct (Eyring) form is k = (kBT/h)·e^(−ΔG‡/RT) = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): a positive activation entropy speeds the reaction up.",
+       "de": "⚠ Der Kurs schreibt die Population des Übergangszustands mit ΔH‡ statt ΔG‡ und den Entropieterm als e^(−ΔS‡/R). Richtig (Eyring) ist k = (kBT/h)·e^(−ΔG‡/RT) = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): Eine positive Aktivierungsentropie beschleunigt die Reaktion."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Logique de la théorie de l’état de transition",
+       "en": "Logic of transition-state theory",
+       "de": "Logik der Theorie des Übergangszustands"
+      },
+      "steps": [
+       {
+        "fr": "Collision orientée avec énergie suffisante",
+        "en": "Oriented collision with enough energy",
+        "de": "Orientierter Stoß mit genügend Energie"
+       },
+       {
+        "fr": "Fraction de molécules à l’état de transition ∝ e^(−ΔG‡/RT)",
+        "en": "Fraction of molecules in the transition state ∝ e^(−ΔG‡/RT)",
+        "de": "Anteil der Moleküle im Übergangszustand ∝ e^(−ΔG‡/RT)"
+       },
+       {
+        "fr": "k proportionnelle à cette population (facteur kBT/h)",
+        "en": "k proportional to this population (factor kBT/h)",
+        "de": "k proportional zu dieser Population (Faktor kBT/h)"
+       },
+       {
+        "fr": "Identification : E ≈ ΔH‡, A contient ΔS‡",
+        "en": "Identification: E ≈ ΔH‡, A contains ΔS‡",
+        "de": "Zuordnung: E ≈ ΔH‡, A enthält ΔS‡"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les enzymes abaissent l’énergie d’activation",
+     "en": "Enzymes lower the activation energy",
+     "de": "Enzyme senken die Aktivierungsenergie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Mesurer k à plusieurs températures montre que l’énergie d’activation est plus basse en présence de l’enzyme. C’est l’essence de la catalyse : à température physiologique, la réaction s’accélère parce que la barrière énergétique entre état initial et état final est abaissée. L’enzyme ne « pousse » pas la réaction : elle lui ouvre un autre chemin, avec d’autres états de transition (E + S ⇌ ES ⇌ ES‡ ⇌ EP ⇌ E + P).",
+       "en": "Measuring k at several temperatures shows that the activation energy is lower in the presence of the enzyme. This is the essence of catalysis: at physiological temperature the reaction speeds up because the energy barrier between initial and final states is lowered. The enzyme does not “push” the reaction: it opens another route, with other transition states (E + S ⇌ ES ⇌ ES‡ ⇌ EP ⇌ E + P).",
+       "de": "Misst man k bei mehreren Temperaturen, zeigt sich, dass die Aktivierungsenergie mit Enzym niedriger ist. Das ist das Wesen der Katalyse: Bei physiologischer Temperatur wird die Reaktion schneller, weil die Energiebarriere zwischen Anfangs- und Endzustand gesenkt ist. Das Enzym „schiebt“ die Reaktion nicht an: Es eröffnet einen anderen Weg mit anderen Übergangszuständen (E + S ⇌ ES ⇌ ES‡ ⇌ EP ⇌ E + P)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Profil énergétique avec et sans enzyme",
+       "en": "Energy profile with and without enzyme",
+       "de": "Energieprofil mit und ohne Enzym"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"40\" y1=\"260\" x2=\"580\" y2=\"260\"/><line class=\"s\" x1=\"40\" y1=\"260\" x2=\"40\" y2=\"20\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M60 180 L 120 180 C 200 180, 230 40, 300 40 C 370 40, 400 220, 480 220 L 560 220\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" stroke-dasharray=\"8 5\" d=\"M60 180 L 110 180 C 140 180, 150 200, 175 205 C 210 210, 225 130, 255 130 C 290 130, 300 175, 330 175 C 360 175, 370 120, 395 120 C 425 120, 440 220, 480 220\"/><text class=\"t\" x=\"285\" y=\"30\" font-size=\"13\">S‡</text><text class=\"t\" x=\"240\" y=\"122\" font-size=\"13\">ES‡</text><text class=\"t\" x=\"65\" y=\"170\" font-size=\"13\">E + S</text><text class=\"t\" x=\"500\" y=\"212\" font-size=\"13\">E + P</text><text class=\"tm\" x=\"160\" y=\"222\" font-size=\"12\">ES</text><text class=\"tm\" x=\"320\" y=\"192\" font-size=\"12\">EP</text><text class=\"t\" x=\"330\" y=\"60\" font-size=\"13\" data-k=\"k1\"></text><text class=\"t\" x=\"410\" y=\"140\" font-size=\"13\" data-k=\"k2\"></text><text class=\"tm\" x=\"5\" y=\"15\" font-size=\"12\">G</text><text class=\"tm\" x=\"420\" y=\"276\" font-size=\"12\" data-k=\"k3\"></text></svg>",
+      "labels": {
+       "k1": {
+        "fr": "sans enzyme : une seule haute barrière",
+        "en": "without enzyme: one high barrier",
+        "de": "ohne Enzym: eine einzige hohe Barriere"
+       },
+       "k2": {
+        "fr": "avec enzyme : petites barrières successives",
+        "en": "with enzyme: small successive barriers",
+        "de": "mit Enzym: kleine aufeinanderfolgende Barrieren"
+       },
+       "k3": {
+        "fr": "avancement de la réaction",
+        "en": "reaction progress",
+        "de": "Reaktionsverlauf"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Quand la réaction passe par plusieurs complexes (ES1, ES2, …, EP), chaque intermédiaire ressemble au précédent : chaque barrière est plus basse que la barrière unique de la réaction non catalysée. Seule la barrière la plus haute fixe la vitesse globale ; ce principe vaut aussi pour les chaînes de réactions du métabolisme.",
+       "en": "When the reaction passes through several complexes (ES1, ES2, …, EP), each intermediate resembles the previous one: each barrier is lower than the single barrier of the uncatalysed reaction. Only the highest barrier sets the overall rate; this principle also applies to the reaction chains of metabolism.",
+       "de": "Durchläuft die Reaktion mehrere Komplexe (ES1, ES2, …, EP), ähnelt jede Zwischenstufe der vorigen: Jede Barriere ist niedriger als die einzige Barriere der unkatalysierten Reaktion. Nur die höchste Barriere bestimmt die Gesamtgeschwindigkeit; das gilt auch für die Reaktionsketten des Stoffwechsels."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "D’où vient l’énergie qui abaisse ΔG‡ ? De l’énergie de liaison libérée par les nombreuses interactions faibles entre enzyme et substrat, maximales à l’état de transition : l’enzyme est complémentaire de l’état de transition, pas du substrat lui-même.",
+       "en": "Where does the energy that lowers ΔG‡ come from? From the binding energy released by the many weak interactions between enzyme and substrate, maximal at the transition state: the enzyme is complementary to the transition state, not to the substrate itself.",
+       "de": "Woher stammt die Energie, die ΔG‡ senkt? Aus der Bindungsenergie der vielen schwachen Wechselwirkungen zwischen Enzym und Substrat, die im Übergangszustand maximal sind: Das Enzym ist komplementär zum Übergangszustand, nicht zum Substrat selbst."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "6 classes : oxydoréductases, transférases, hydrolases, lyases, isomérases, ligases (numéro EC).",
+    "en": "6 classes: oxidoreductases, transferases, hydrolases, lyases, isomerases, ligases (EC number).",
+    "de": "6 Klassen: Oxidoreduktasen, Transferasen, Hydrolasen, Lyasen, Isomerasen, Ligasen (EC-Nummer)."
+   },
+   {
+    "fr": "On mesure la vitesse initiale V₀, quand la réaction inverse est négligeable.",
+    "en": "The initial velocity V₀ is measured, when the reverse reaction is negligible.",
+    "de": "Gemessen wird die Anfangsgeschwindigkeit V₀, solange die Rückreaktion vernachlässigbar ist."
+   },
+   {
+    "fr": "V₀ = f([S]) hyperbolique avec saturation ; V₀ ∝ [E] à [S] saturante.",
+    "en": "V₀ = f([S]) hyperbolic with saturation; V₀ ∝ [E] at saturating [S].",
+    "de": "V₀ = f([S]) hyperbolisch mit Sättigung; V₀ ∝ [E] bei sättigendem [S]."
+   },
+   {
+    "fr": "Michaelis-Menten : V₀ = Vmax[S]/(KM + [S]), état stationnaire de ES.",
+    "en": "Michaelis–Menten: V₀ = Vmax[S]/(KM + [S]), steady state of ES.",
+    "de": "Michaelis-Menten: V₀ = Vmax[S]/(KM + [S]), Fließgleichgewicht von ES."
+   },
+   {
+    "fr": "KM = (k₋₁ + kcat)/k₁ = [S] à Vmax/2 ; ≈ Kd si kcat ≪ k₋₁.",
+    "en": "KM = (k₋₁ + kcat)/k₁ = [S] at Vmax/2; ≈ Kd if kcat ≪ k₋₁.",
+    "de": "KM = (k₋₁ + kcat)/k₁ = [S] bei Vmax/2; ≈ Kd wenn kcat ≪ k₋₁."
+   },
+   {
+    "fr": "Lineweaver-Burk : 1/V₀ vs 1/[S], intercepts −1/KM et 1/Vmax ; Eadie-Hofstee : V₀ vs V₀/[S], pente −KM.",
+    "en": "Lineweaver–Burk: 1/V₀ vs 1/[S], intercepts −1/KM and 1/Vmax; Eadie–Hofstee: V₀ vs V₀/[S], slope −KM.",
+    "de": "Lineweaver-Burk: 1/V₀ gegen 1/[S], Achsenabschnitte −1/KM und 1/Vmax; Eadie-Hofstee: V₀ gegen V₀/[S], Steigung −KM."
+   },
+   {
+    "fr": "kcat = Vmax/[ET] (turnover, s⁻¹).",
+    "en": "kcat = Vmax/[ET] (turnover, s⁻¹).",
+    "de": "kcat = Vmax/[ET] (Wechselzahl, s⁻¹)."
+   },
+   {
+    "fr": "kcat/KM = constante de spécificité ; plafond de diffusion 10⁸–10⁹ M⁻¹·s⁻¹ = perfection cinétique.",
+    "en": "kcat/KM = specificity constant; diffusion ceiling 10⁸–10⁹ M⁻¹·s⁻¹ = kinetic perfection.",
+    "de": "kcat/KM = Spezifitätskonstante; Diffusionsgrenze 10⁸–10⁹ M⁻¹·s⁻¹ = kinetische Perfektion."
+   },
+   {
+    "fr": "Deux substrats : séquentiel (ordonné ou aléatoire) ou ping-pong.",
+    "en": "Two substrates: sequential (ordered or random) or ping-pong.",
+    "de": "Zwei Substrate: sequenziell (geordnet oder zufällig) oder Ping-Pong."
+   },
+   {
+    "fr": "Arrhenius : ln k = ln A − E/RT ; mesures limitées à 0–60 °C (dénaturation).",
+    "en": "Arrhenius: ln k = ln A − E/RT; measurements limited to 0–60 °C (denaturation).",
+    "de": "Arrhenius: ln k = ln A − E/RT; Messungen auf 0–60 °C beschränkt (Denaturierung)."
+   },
+   {
+    "fr": "L’enzyme abaisse ΔG‡ grâce à l’énergie de liaison ; elle est complémentaire de l’état de transition.",
+    "en": "The enzyme lowers ΔG‡ through binding energy; it is complementary to the transition state.",
+    "de": "Das Enzym senkt ΔG‡ durch Bindungsenergie; es ist komplementär zum Übergangszustand."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§ V₀ en fonction de [E] (unité d’enzyme)",
+    "claim": {
+     "fr": "L’unité d’enzyme est définie comme la quantité donnant une mole de produit par unité de temps.",
+     "en": "The enzyme unit is defined as the amount giving one mole of product per unit time.",
+     "de": "Die Enzymeinheit wird als die Menge definiert, die ein Mol Produkt pro Zeiteinheit liefert."
+    },
+    "fix": {
+     "fr": "L’unité internationale (U) vaut 1 µmol de substrat transformé par minute ; le katal (SI) vaut 1 mol par seconde (1 U ≈ 16,7 nkat).",
+     "en": "The international unit (U) is 1 µmol of substrate converted per minute; the katal (SI) is 1 mol per second (1 U ≈ 16.7 nkat).",
+     "de": "Die internationale Einheit (U) entspricht 1 µmol umgesetztem Substrat pro Minute; das Katal (SI) 1 mol pro Sekunde (1 U ≈ 16,7 nkat)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§ Signification physique de A et de E",
+    "claim": {
+     "fr": "La fraction de molécules activées et la constante de vitesse sont écrites avec e^(−ΔH‡/RT), puis avec un terme e^(−ΔS‡/R).",
+     "en": "The fraction of activated molecules and the rate constant are written with e^(−ΔH‡/RT), then with a term e^(−ΔS‡/R).",
+     "de": "Der Anteil aktivierter Moleküle und die Geschwindigkeitskonstante werden mit e^(−ΔH‡/RT) und dann mit einem Term e^(−ΔS‡/R) geschrieben."
+    },
+    "fix": {
+     "fr": "La population de l’état de transition dépend de ΔG‡ ; avec ΔG‡ = ΔH‡ − TΔS‡ on obtient k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT), donc le signe du terme entropique est positif.",
+     "en": "The transition-state population depends on ΔG‡; with ΔG‡ = ΔH‡ − TΔS‡ one gets k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT), so the entropy term has a positive sign.",
+     "de": "Die Population des Übergangszustands hängt von ΔG‡ ab; mit ΔG‡ = ΔH‡ − TΔS‡ erhält man k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT), der Entropieterm hat also positives Vorzeichen."
+    },
+    "kind": "error"
+   }
+  ]
+ },
+ "items": [
+  {
+   "chapter": {
+    "fr": "Classes d’enzymes et intérêt de leur étude",
+    "en": "Enzyme classes and why they matter",
+    "de": "Enzymklassen und Bedeutung ihrer Untersuchung"
+   },
+   "type": "match",
+   "level": 1,
+   "prompt": {
+    "fr": "Associez chaque enzyme à sa classe.",
+    "en": "Match each enzyme with its class.",
+    "de": "Ordnen Sie jedes Enzym seiner Klasse zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Lactate déshydrogénase",
+      "en": "Lactate dehydrogenase",
+      "de": "Lactatdehydrogenase"
+     },
+     "right": {
+      "fr": "oxydoréductase",
+      "en": "oxidoreductase",
+      "de": "Oxidoreduktase"
+     }
+    },
+    {
+     "left": {
+      "fr": "Hexokinase",
+      "en": "Hexokinase",
+      "de": "Hexokinase"
+     },
+     "right": {
+      "fr": "transférase",
+      "en": "transferase",
+      "de": "Transferase"
+     }
+    },
+    {
+     "left": {
+      "fr": "Trypsine",
+      "en": "Trypsin",
+      "de": "Trypsin"
+     },
+     "right": {
+      "fr": "hydrolase",
+      "en": "hydrolase",
+      "de": "Hydrolase"
+     }
+    },
+    {
+     "left": {
+      "fr": "Triose phosphate isomérase",
+      "en": "Triose phosphate isomerase",
+      "de": "Triosephosphat-Isomerase"
+     },
+     "right": {
+      "fr": "isomérase",
+      "en": "isomerase",
+      "de": "Isomerase"
+     }
+    },
+    {
+     "left": {
+      "fr": "Pyruvate carboxylase (utilise l’ATP)",
+      "en": "Pyruvate carboxylase (uses ATP)",
+      "de": "Pyruvat-Carboxylase (verbraucht ATP)"
+     },
+     "right": {
+      "fr": "ligase",
+      "en": "ligase",
+      "de": "Ligase"
+     }
+    }
+   ],
+   "explain": {
+    "fr": "Kinase = transférase ; carboxylase ATP-dépendante = ligase.",
+    "en": "Kinase = transferase; ATP-dependent carboxylase = ligase.",
+    "de": "Kinase = Transferase; ATP-abhängige Carboxylase = Ligase."
+   },
+   "id": "biochimie-weinman-05-0001",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Classes d’enzymes et intérêt de leur étude",
+    "en": "Enzyme classes and why they matter",
+    "de": "Enzymklassen und Bedeutung ihrer Untersuchung"
+   },
+   "type": "tf",
+   "level": 2,
+   "statement": {
+    "fr": "Une « synthase » est une ligase qui consomme de l’ATP.",
+    "en": "A “synthase” is a ligase that consumes ATP.",
+    "de": "Eine „Synthase“ ist eine ATP-verbrauchende Ligase."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "Synthase = lyase catalysant une addition, sans ATP ; la ligase ATP-dépendante est une « synthétase ».",
+    "en": "Synthase = lyase catalysing an addition, without ATP; the ATP-dependent ligase is a “synthetase”.",
+    "de": "Synthase = Lyase, die eine Addition katalysiert, ohne ATP; die ATP-abhängige Ligase ist eine „Synthetase“."
+   },
+   "id": "biochimie-weinman-05-0002",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Mesurer une vitesse : la vitesse initiale V₀",
+    "en": "Measuring a rate: the initial velocity V₀",
+    "de": "Eine Geschwindigkeit messen: die Anfangsgeschwindigkeit V₀"
+   },
+   "type": "qcm",
+   "level": 1,
+   "stem": {
+    "fr": "Pourquoi mesure-t-on la vitesse initiale V₀ ?",
+    "en": "Why is the initial velocity V₀ measured?",
+    "de": "Warum misst man die Anfangsgeschwindigkeit V₀?"
+   },
+   "options": [
+    {
+     "fr": "Parce que la réaction inverse y est négligeable.",
+     "en": "Because the reverse reaction is negligible then.",
+     "de": "Weil die Rückreaktion dann vernachlässigbar ist."
+    },
+    {
+     "fr": "Parce que [S] y est encore pratiquement égale à sa valeur de départ.",
+     "en": "Because [S] is still practically equal to its starting value.",
+     "de": "Weil [S] dann praktisch noch dem Ausgangswert entspricht."
+    },
+    {
+     "fr": "Parce que l’enzyme n’est active qu’au début.",
+     "en": "Because the enzyme is only active at the beginning.",
+     "de": "Weil das Enzym nur am Anfang aktiv ist."
+    },
+    {
+     "fr": "Parce que la courbe [P] = f(t) y est linéaire.",
+     "en": "Because the [P] = f(t) curve is linear then.",
+     "de": "Weil die Kurve [P] = f(t) dann linear ist."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "[P] encore très faible.",
+     "en": "[P] still very low.",
+     "de": "[P] noch sehr niedrig."
+    },
+    {
+     "fr": "Conditions bien définies.",
+     "en": "Well-defined conditions.",
+     "de": "Gut definierte Bedingungen."
+    },
+    {
+     "fr": "Le ralentissement vient de l’épuisement de S et de l’équilibre.",
+     "en": "Slowing comes from S depletion and equilibrium.",
+     "de": "Die Verlangsamung kommt vom S-Verbrauch und dem Gleichgewicht."
+    },
+    {
+     "fr": "V₀ = pente de la tangente initiale.",
+     "en": "V₀ = slope of the initial tangent.",
+     "de": "V₀ = Steigung der Anfangstangente."
+    }
+   ],
+   "explain": {
+    "fr": "V₀ : phase linéaire, sans réaction inverse, [S] connue.",
+    "en": "V₀: linear phase, no reverse reaction, known [S].",
+    "de": "V₀: lineare Phase, ohne Rückreaktion, bekanntes [S]."
+   },
+   "id": "biochimie-weinman-05-0003",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "V₀ en fonction de [S] et de [E] ; le complexe ES",
+    "en": "V₀ as a function of [S] and [E]; the ES complex",
+    "de": "V₀ in Abhängigkeit von [S] und [E]; der ES-Komplex"
+   },
+   "type": "qcm",
+   "level": 2,
+   "stem": {
+    "fr": "Concernant V₀ en fonction de [S] et de [E] :",
+    "en": "Regarding V₀ as a function of [S] and [E]:",
+    "de": "Zu V₀ in Abhängigkeit von [S] und [E]:"
+   },
+   "options": [
+    {
+     "fr": "À [E] fixe, V₀ = f([S]) est une hyperbole.",
+     "en": "At fixed [E], V₀ = f([S]) is a hyperbola.",
+     "de": "Bei festem [E] ist V₀ = f([S]) eine Hyperbel."
+    },
+    {
+     "fr": "À [S] saturante, V₀ est proportionnelle à [E].",
+     "en": "At saturating [S], V₀ is proportional to [E].",
+     "de": "Bei sättigendem [S] ist V₀ proportional zu [E]."
+    },
+    {
+     "fr": "Une réaction non catalysée présente aussi une saturation par le substrat.",
+     "en": "An uncatalysed reaction also shows substrate saturation.",
+     "de": "Eine unkatalysierte Reaktion zeigt ebenfalls Substratsättigung."
+    },
+    {
+     "fr": "Vmax dépend de la quantité d’enzyme.",
+     "en": "Vmax depends on the amount of enzyme.",
+     "de": "Vmax hängt von der Enzymmenge ab."
+    },
+    {
+     "fr": "KM dépend de la quantité d’enzyme.",
+     "en": "KM depends on the amount of enzyme.",
+     "de": "KM hängt von der Enzymmenge ab."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Avec plateau Vmax.",
+     "en": "With a Vmax plateau.",
+     "de": "Mit Vmax-Plateau."
+    },
+    {
+     "fr": "Base du dosage d’activité.",
+     "en": "Basis of activity assays.",
+     "de": "Grundlage der Aktivitätsbestimmung."
+    },
+    {
+     "fr": "La saturation est propre aux enzymes (sites limités).",
+     "en": "Saturation is specific to enzymes (limited sites).",
+     "de": "Sättigung ist enzymtypisch (begrenzte Zentren)."
+    },
+    {
+     "fr": "Vmax = kcat[ET].",
+     "en": "Vmax = kcat[ET].",
+     "de": "Vmax = kcat[ET]."
+    },
+    {
+     "fr": "KM est une constante de l’enzyme, indépendante de [E].",
+     "en": "KM is a constant of the enzyme, independent of [E].",
+     "de": "KM ist eine Enzymkonstante, unabhängig von [E]."
+    }
+   ],
+   "explain": {
+    "fr": "Vmax ∝ [E] ; KM indépendant de [E].",
+    "en": "Vmax ∝ [E]; KM independent of [E].",
+    "de": "Vmax ∝ [E]; KM unabhängig von [E]."
+   },
+   "id": "biochimie-weinman-05-0004",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "L’équation de Michaelis-Menten",
+    "en": "The Michaelis–Menten equation",
+    "de": "Die Michaelis-Menten-Gleichung"
+   },
+   "type": "calc",
+   "level": 1,
+   "prompt": {
+    "fr": "Vmax = 120 µmol/min, KM = 4 mM. Calculez V₀ pour [S] = 12 mM.",
+    "en": "Vmax = 120 µmol/min, KM = 4 mM. Calculate V₀ for [S] = 12 mM.",
+    "de": "Vmax = 120 µmol/min, KM = 4 mM. Berechnen Sie V₀ für [S] = 12 mM."
+   },
+   "answer": 90,
+   "unit": "µmol/min",
+   "tol": 0.02,
+   "steps": {
+    "fr": "V₀ = 120 × 12/(4 + 12) = 120 × 0,75 = 90 µmol/min.",
+    "en": "V₀ = 120 × 12/(4 + 12) = 120 × 0.75 = 90 µmol/min.",
+    "de": "V₀ = 120 × 12/(4 + 12) = 120 × 0,75 = 90 µmol/min."
+   },
+   "explain": {
+    "fr": "[S] = 3 KM donne 75 % de Vmax.",
+    "en": "[S] = 3 KM gives 75 % of Vmax.",
+    "de": "[S] = 3 KM ergibt 75 % von Vmax."
+   },
+   "id": "biochimie-weinman-05-0005",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "L’équation de Michaelis-Menten",
+    "en": "The Michaelis–Menten equation",
+    "de": "Die Michaelis-Menten-Gleichung"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "KM = 0,5 mM. Quelle [S] (en mM) donne V₀ = 0,8 Vmax ?",
+    "en": "KM = 0.5 mM. What [S] (in mM) gives V₀ = 0.8 Vmax?",
+    "de": "KM = 0,5 mM. Welches [S] (in mM) ergibt V₀ = 0,8 Vmax?"
+   },
+   "answer": 2,
+   "unit": "mM",
+   "tol": 0.02,
+   "steps": {
+    "fr": "0,8 = [S]/(KM + [S]) → [S] = 4 KM = 2 mM.",
+    "en": "0.8 = [S]/(KM + [S]) → [S] = 4 KM = 2 mM.",
+    "de": "0,8 = [S]/(KM + [S]) → [S] = 4 KM = 2 mM."
+   },
+   "explain": {
+    "fr": "[S] = KM·f/(1 − f) pour une fraction f de Vmax.",
+    "en": "[S] = KM·f/(1 − f) for a fraction f of Vmax.",
+    "de": "[S] = KM·f/(1 − f) für einen Anteil f von Vmax."
+   },
+   "id": "biochimie-weinman-05-0006",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "L’équation de Michaelis-Menten",
+    "en": "The Michaelis–Menten equation",
+    "de": "Die Michaelis-Menten-Gleichung"
+   },
+   "type": "order",
+   "level": 2,
+   "prompt": {
+    "fr": "Ordonnez les étapes de la démonstration de Michaelis-Menten.",
+    "en": "Order the steps of the Michaelis–Menten derivation.",
+    "de": "Ordnen Sie die Schritte der Michaelis-Menten-Herleitung."
+   },
+   "steps": [
+    {
+     "fr": "V₀ = kcat[ES] et Vmax = kcat[ET]",
+     "en": "V₀ = kcat[ES] and Vmax = kcat[ET]",
+     "de": "V₀ = kcat[ES] und Vmax = kcat[ET]"
+    },
+    {
+     "fr": "V₀/Vmax = [ES]/[ET]",
+     "en": "V₀/Vmax = [ES]/[ET]",
+     "de": "V₀/Vmax = [ES]/[ET]"
+    },
+    {
+     "fr": "État stationnaire : d[ES]/dt = 0",
+     "en": "Steady state: d[ES]/dt = 0",
+     "de": "Fließgleichgewicht: d[ES]/dt = 0"
+    },
+    {
+     "fr": "[EL][S]/[ES] = KM avec [EL] = [ET] − [ES]",
+     "en": "[EL][S]/[ES] = KM with [EL] = [ET] − [ES]",
+     "de": "[EL][S]/[ES] = KM mit [EL] = [ET] − [ES]"
+    },
+    {
+     "fr": "V₀ = Vmax[S]/(KM + [S])",
+     "en": "V₀ = Vmax[S]/(KM + [S])",
+     "de": "V₀ = Vmax[S]/(KM + [S])"
+    }
+   ],
+   "explain": {
+    "fr": "La clé est l’hypothèse de l’état stationnaire de ES.",
+    "en": "The key is the steady-state assumption for ES.",
+    "de": "Der Schlüssel ist die Fließgleichgewichtsannahme für ES."
+   },
+   "id": "biochimie-weinman-05-0007",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Déterminer Vmax et KM : représentations linéaires",
+    "en": "Determining Vmax and KM: linear plots",
+    "de": "Vmax und KM bestimmen: lineare Darstellungen"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Sur un graphe de Lineweaver-Burk, la droite coupe l’axe des abscisses à −0,25 mM⁻¹. Que vaut KM (mM) ?",
+    "en": "On a Lineweaver–Burk plot, the line crosses the x-axis at −0.25 mM⁻¹. What is KM (mM)?",
+    "de": "Im Lineweaver-Burk-Diagramm schneidet die Gerade die x-Achse bei −0,25 mM⁻¹. Wie groß ist KM (mM)?"
+   },
+   "answer": 4,
+   "unit": "mM",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Abscisse à l’origine = −1/KM → KM = 1/0,25 = 4 mM.",
+    "en": "x-intercept = −1/KM → KM = 1/0.25 = 4 mM.",
+    "de": "x-Achsenabschnitt = −1/KM → KM = 1/0,25 = 4 mM."
+   },
+   "explain": {
+    "fr": "Ordonnée à l’origine = 1/Vmax ; pente = KM/Vmax.",
+    "en": "y-intercept = 1/Vmax; slope = KM/Vmax.",
+    "de": "y-Achsenabschnitt = 1/Vmax; Steigung = KM/Vmax."
+   },
+   "id": "biochimie-weinman-05-0008",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Déterminer Vmax et KM : représentations linéaires",
+    "en": "Determining Vmax and KM: linear plots",
+    "de": "Vmax und KM bestimmen: lineare Darstellungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "stem": {
+    "fr": "À propos des représentations linéaires :",
+    "en": "About linear plots:",
+    "de": "Zu den linearen Darstellungen:"
+   },
+   "options": [
+    {
+     "fr": "En Lineweaver-Burk, l’ordonnée à l’origine vaut 1/Vmax.",
+     "en": "In Lineweaver–Burk, the y-intercept is 1/Vmax.",
+     "de": "Bei Lineweaver-Burk ist der y-Achsenabschnitt 1/Vmax."
+    },
+    {
+     "fr": "En Lineweaver-Burk, la pente vaut Vmax/KM.",
+     "en": "In Lineweaver–Burk, the slope is Vmax/KM.",
+     "de": "Bei Lineweaver-Burk ist die Steigung Vmax/KM."
+    },
+    {
+     "fr": "En Eadie-Hofstee, on trace V₀ en fonction de V₀/[S].",
+     "en": "In Eadie–Hofstee, V₀ is plotted against V₀/[S].",
+     "de": "Bei Eadie-Hofstee trägt man V₀ gegen V₀/[S] auf."
+    },
+    {
+     "fr": "Eadie-Hofstee est l’analogue d’une courbe de Scatchard.",
+     "en": "Eadie–Hofstee is the analogue of a Scatchard plot.",
+     "de": "Eadie-Hofstee entspricht einem Scatchard-Plot."
+    },
+    {
+     "fr": "Pour bien déterminer KM, il suffit de mesurer à des [S] très supérieures à KM.",
+     "en": "To determine KM well, it is enough to measure at [S] far above KM.",
+     "de": "Für ein gutes KM genügt es, bei [S] weit über KM zu messen."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "1/[S] → 0.",
+     "en": "1/[S] → 0.",
+     "de": "1/[S] → 0."
+    },
+    {
+     "fr": "La pente vaut KM/Vmax.",
+     "en": "The slope is KM/Vmax.",
+     "de": "Die Steigung ist KM/Vmax."
+    },
+    {
+     "fr": "Pente −KM.",
+     "en": "Slope −KM.",
+     "de": "Steigung −KM."
+    },
+    {
+     "fr": "Même logique (lié / libre).",
+     "en": "Same logic (bound / free).",
+     "de": "Gleiche Logik (gebunden / frei)."
+    },
+    {
+     "fr": "Il faut des [S] de part et d’autre de KM.",
+     "en": "[S] values on both sides of KM are needed.",
+     "de": "Man braucht [S]-Werte beiderseits von KM."
+    }
+   ],
+   "explain": {
+    "fr": "LB : pente KM/Vmax, intercepts 1/Vmax et −1/KM ; EH : pente −KM, ordonnée Vmax.",
+    "en": "LB: slope KM/Vmax, intercepts 1/Vmax and −1/KM; EH: slope −KM, intercept Vmax.",
+    "de": "LB: Steigung KM/Vmax, Achsenabschnitte 1/Vmax und −1/KM; EH: Steigung −KM, Abschnitt Vmax."
+   },
+   "id": "biochimie-weinman-05-0009",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Signification physique de KM et de kcat",
+    "en": "Physical meaning of KM and kcat",
+    "de": "Physikalische Bedeutung von KM und kcat"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Vmax = 2,0 µM/s pour [ET] = 10 nM. Calculez kcat (s⁻¹).",
+    "en": "Vmax = 2.0 µM/s for [ET] = 10 nM. Calculate kcat (s⁻¹).",
+    "de": "Vmax = 2,0 µM/s bei [ET] = 10 nM. Berechnen Sie kcat (s⁻¹)."
+   },
+   "answer": 200,
+   "unit": "s⁻¹",
+   "tol": 0.02,
+   "steps": {
+    "fr": "kcat = Vmax/[ET] = 2,0 × 10⁻⁶ / 1,0 × 10⁻⁸ = 200 s⁻¹.",
+    "en": "kcat = Vmax/[ET] = 2.0 × 10⁻⁶ / 1.0 × 10⁻⁸ = 200 s⁻¹.",
+    "de": "kcat = Vmax/[ET] = 2,0 × 10⁻⁶ / 1,0 × 10⁻⁸ = 200 s⁻¹."
+   },
+   "explain": {
+    "fr": "Chaque molécule d’enzyme convertit 200 molécules par seconde ; un cycle dure 5 ms.",
+    "en": "Each enzyme molecule converts 200 molecules per second; one cycle lasts 5 ms.",
+    "de": "Jedes Enzymmolekül setzt 200 Moleküle pro Sekunde um; ein Zyklus dauert 5 ms."
+   },
+   "id": "biochimie-weinman-05-0010",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Signification physique de KM et de kcat",
+    "en": "Physical meaning of KM and kcat",
+    "de": "Physikalische Bedeutung von KM und kcat"
+   },
+   "type": "qcm",
+   "level": 3,
+   "stem": {
+    "fr": "Concernant KM :",
+    "en": "Regarding KM:",
+    "de": "Zu KM:"
+   },
+   "options": [
+    {
+     "fr": "KM = (k₋₁ + kcat)/k₁.",
+     "en": "KM = (k₋₁ + kcat)/k₁.",
+     "de": "KM = (k₋₁ + kcat)/k₁."
+    },
+    {
+     "fr": "KM est toujours égale à la constante de dissociation de ES.",
+     "en": "KM is always equal to the dissociation constant of ES.",
+     "de": "KM ist immer gleich der Dissoziationskonstante von ES."
+    },
+    {
+     "fr": "Pour la catalase, KM ≈ kcat/k₁.",
+     "en": "For catalase, KM ≈ kcat/k₁.",
+     "de": "Bei Katalase ist KM ≈ kcat/k₁."
+    },
+    {
+     "fr": "KM s’exprime en s⁻¹.",
+     "en": "KM is expressed in s⁻¹.",
+     "de": "KM wird in s⁻¹ angegeben."
+    },
+    {
+     "fr": "KM est la [S] donnant Vmax/2.",
+     "en": "KM is the [S] giving Vmax/2.",
+     "de": "KM ist das [S], das Vmax/2 ergibt."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Définition stationnaire.",
+     "en": "Steady-state definition.",
+     "de": "Definition im Fließgleichgewicht."
+    },
+    {
+     "fr": "Seulement si kcat ≪ k₋₁.",
+     "en": "Only if kcat ≪ k₋₁.",
+     "de": "Nur wenn kcat ≪ k₋₁."
+    },
+    {
+     "fr": "kcat ≫ k₋₁.",
+     "en": "kcat ≫ k₋₁.",
+     "de": "kcat ≫ k₋₁."
+    },
+    {
+     "fr": "En unité de concentration (M).",
+     "en": "In concentration units (M).",
+     "de": "In Konzentrationseinheiten (M)."
+    },
+    {
+     "fr": "Définition opérationnelle.",
+     "en": "Operational definition.",
+     "de": "Operative Definition."
+    }
+   ],
+   "explain": {
+    "fr": "KM ≈ Kd seulement si l’étape catalytique est lente devant la dissociation.",
+    "en": "KM ≈ Kd only if the catalytic step is slow compared with dissociation.",
+    "de": "KM ≈ Kd nur, wenn der katalytische Schritt langsamer als die Dissoziation ist."
+   },
+   "id": "biochimie-weinman-05-0011",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "kcat/KM : spécificité, efficacité et perfection cinétique",
+    "en": "kcat/KM: specificity, efficiency and kinetic perfection",
+    "de": "kcat/KM: Spezifität, Effizienz und kinetische Perfektion"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Deux substrats A et B, à la même concentration, sont en compétition : (kcat/KM)A = 2 × 10⁶ M⁻¹·s⁻¹, (kcat/KM)B = 5 × 10⁴ M⁻¹·s⁻¹. Calculez VA/VB.",
+    "en": "Two substrates A and B at the same concentration compete: (kcat/KM)A = 2 × 10⁶ M⁻¹·s⁻¹, (kcat/KM)B = 5 × 10⁴ M⁻¹·s⁻¹. Calculate VA/VB.",
+    "de": "Zwei Substrate A und B gleicher Konzentration konkurrieren: (kcat/KM)A = 2 × 10⁶ M⁻¹·s⁻¹, (kcat/KM)B = 5 × 10⁴ M⁻¹·s⁻¹. Berechnen Sie VA/VB."
+   },
+   "answer": 40,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "VA/VB = (2 × 10⁶)/(5 × 10⁴) = 40.",
+    "en": "VA/VB = (2 × 10⁶)/(5 × 10⁴) = 40.",
+    "de": "VA/VB = (2 × 10⁶)/(5 × 10⁴) = 40."
+   },
+   "explain": {
+    "fr": "kcat/KM est la constante de spécificité.",
+    "en": "kcat/KM is the specificity constant.",
+    "de": "kcat/KM ist die Spezifitätskonstante."
+   },
+   "id": "biochimie-weinman-05-0012",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "kcat/KM : spécificité, efficacité et perfection cinétique",
+    "en": "kcat/KM: specificity, efficiency and kinetic perfection",
+    "de": "kcat/KM: Spezifität, Effizienz und kinetische Perfektion"
+   },
+   "type": "qcm",
+   "level": 2,
+   "stem": {
+    "fr": "Concernant kcat/KM :",
+    "en": "Regarding kcat/KM:",
+    "de": "Zu kcat/KM:"
+   },
+   "options": [
+    {
+     "fr": "C’est une constante de vitesse du second ordre (M⁻¹·s⁻¹).",
+     "en": "It is a second-order rate constant (M⁻¹·s⁻¹).",
+     "de": "Es ist eine Geschwindigkeitskonstante zweiter Ordnung (M⁻¹·s⁻¹)."
+    },
+    {
+     "fr": "Sa valeur maximale est limitée par la diffusion vers 10⁸–10⁹ M⁻¹·s⁻¹.",
+     "en": "Its maximal value is limited by diffusion to about 10⁸–10⁹ M⁻¹·s⁻¹.",
+     "de": "Ihr Höchstwert ist diffusionsbegrenzt bei etwa 10⁸–10⁹ M⁻¹·s⁻¹."
+    },
+    {
+     "fr": "La triose phosphate isomérase est proche de la perfection cinétique.",
+     "en": "Triose phosphate isomerase is close to kinetic perfection.",
+     "de": "Die Triosephosphat-Isomerase ist nahe an der kinetischen Perfektion."
+    },
+    {
+     "fr": "Un enzyme à KM très élevé est forcément peu efficace.",
+     "en": "An enzyme with a very high KM is necessarily inefficient.",
+     "de": "Ein Enzym mit sehr hohem KM ist zwangsläufig ineffizient."
+    },
+    {
+     "fr": "Les complexes multienzymatiques permettent de contourner en partie la limite de diffusion.",
+     "en": "Multienzyme complexes partly bypass the diffusion limit.",
+     "de": "Multienzymkomplexe umgehen die Diffusionsgrenze teilweise."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Réaction E libre + S.",
+     "en": "Free E + S reaction.",
+     "de": "Reaktion freies E + S."
+    },
+    {
+     "fr": "Perfection cinétique.",
+     "en": "Kinetic perfection.",
+     "de": "Kinetische Perfektion."
+    },
+    {
+     "fr": "≈ 2,4 × 10⁸ M⁻¹·s⁻¹.",
+     "en": "≈ 2.4 × 10⁸ M⁻¹·s⁻¹.",
+     "de": "≈ 2,4 × 10⁸ M⁻¹·s⁻¹."
+    },
+    {
+     "fr": "La catalase (KM ≈ 1 M) reste très efficace grâce à son kcat énorme.",
+     "en": "Catalase (KM ≈ 1 M) remains very efficient thanks to its huge kcat.",
+     "de": "Katalase (KM ≈ 1 M) bleibt dank riesigem kcat sehr effizient."
+    },
+    {
+     "fr": "Confinement des intermédiaires.",
+     "en": "Confinement of intermediates.",
+     "de": "Einschluss der Zwischenprodukte."
+    }
+   ],
+   "explain": {
+    "fr": "kcat/KM juge spécificité et efficacité ; plafond = diffusion.",
+    "en": "kcat/KM judges specificity and efficiency; ceiling = diffusion.",
+    "de": "kcat/KM bewertet Spezifität und Effizienz; Obergrenze = Diffusion."
+   },
+   "id": "biochimie-weinman-05-0013",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Réactions à plusieurs substrats",
+    "en": "Reactions with several substrates",
+    "de": "Reaktionen mit mehreren Substraten"
+   },
+   "type": "match",
+   "level": 2,
+   "prompt": {
+    "fr": "Associez chaque réaction à son mécanisme.",
+    "en": "Match each reaction with its mechanism.",
+    "de": "Ordnen Sie jeder Reaktion ihren Mechanismus zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Lactate déshydrogénase (NADH puis pyruvate)",
+      "en": "Lactate dehydrogenase (NADH then pyruvate)",
+      "de": "Lactatdehydrogenase (NADH dann Pyruvat)"
+     },
+     "right": {
+      "fr": "séquentiel ordonné",
+      "en": "ordered sequential",
+      "de": "geordnet sequenziell"
+     }
+    },
+    {
+     "left": {
+      "fr": "Créatine kinase",
+      "en": "Creatine kinase",
+      "de": "Kreatinkinase"
+     },
+     "right": {
+      "fr": "séquentiel aléatoire",
+      "en": "random sequential",
+      "de": "zufällig sequenziell"
+     }
+    },
+    {
+     "left": {
+      "fr": "Aspartate aminotransférase",
+      "en": "Aspartate aminotransferase",
+      "de": "Aspartat-Aminotransferase"
+     },
+     "right": {
+      "fr": "ping-pong",
+      "en": "ping-pong",
+      "de": "Ping-Pong"
+     }
+    },
+    {
+     "left": {
+      "fr": "Sérine protéase (catalyse covalente)",
+      "en": "Serine protease (covalent catalysis)",
+      "de": "Serinprotease (kovalente Katalyse)"
+     },
+     "right": {
+      "fr": "ping-pong",
+      "en": "ping-pong",
+      "de": "Ping-Pong"
+     }
+    }
+   ],
+   "explain": {
+    "fr": "Ping-pong : enzyme modifiée intermédiaire, pas de complexe ternaire.",
+    "en": "Ping-pong: modified enzyme intermediate, no ternary complex.",
+    "de": "Ping-Pong: modifiziertes Enzym als Zwischenstufe, kein ternärer Komplex."
+   },
+   "id": "biochimie-weinman-05-0014",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Réactions à plusieurs substrats",
+    "en": "Reactions with several substrates",
+    "de": "Reaktionen mit mehreren Substraten"
+   },
+   "type": "tf",
+   "level": 2,
+   "statement": {
+    "fr": "Dans un mécanisme ping-pong, les deux substrats sont fixés simultanément sur l’enzyme avant la libération du premier produit.",
+    "en": "In a ping-pong mechanism, both substrates are bound simultaneously before the first product is released.",
+    "de": "Beim Ping-Pong-Mechanismus sind beide Substrate gleichzeitig gebunden, bevor das erste Produkt frei wird."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "Le premier produit sort avant l’entrée du second substrat ; le complexe ternaire caractérise le mécanisme séquentiel.",
+    "en": "The first product leaves before the second substrate enters; the ternary complex characterises the sequential mechanism.",
+    "de": "Das erste Produkt geht, bevor das zweite Substrat bindet; der ternäre Komplex kennzeichnet den sequenziellen Mechanismus."
+   },
+   "id": "biochimie-weinman-05-0015",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Effet de la température : loi d’Arrhenius",
+    "en": "Effect of temperature: Arrhenius law",
+    "de": "Temperatureinfluss: Arrhenius-Gesetz"
+   },
+   "type": "calc",
+   "level": 3,
+   "prompt": {
+    "fr": "La constante de vitesse d’une réaction double quand on passe de 298 K à 308 K. Estimez l’énergie d’activation (kJ/mol ; R = 8,314 J·mol⁻¹·K⁻¹).",
+    "en": "A reaction’s rate constant doubles from 298 K to 308 K. Estimate the activation energy (kJ/mol; R = 8.314 J·mol⁻¹·K⁻¹).",
+    "de": "Die Geschwindigkeitskonstante einer Reaktion verdoppelt sich von 298 K auf 308 K. Schätzen Sie die Aktivierungsenergie (kJ/mol; R = 8,314 J·mol⁻¹·K⁻¹)."
+   },
+   "answer": 52.9,
+   "unit": "kJ/mol",
+   "tol": 0.02,
+   "steps": {
+    "fr": "ln 2 = (E/R)(1/298 − 1/308) ; 1/298 − 1/308 = 1,0895 × 10⁻⁴ K⁻¹ ; E = 8,314 × 0,693/1,0895 × 10⁻⁴ ≈ 52 900 J/mol ≈ 52,9 kJ/mol.",
+    "en": "ln 2 = (E/R)(1/298 − 1/308); 1/298 − 1/308 = 1.0895 × 10⁻⁴ K⁻¹; E = 8.314 × 0.693/1.0895 × 10⁻⁴ ≈ 52,900 J/mol ≈ 52.9 kJ/mol.",
+    "de": "ln 2 = (E/R)(1/298 − 1/308); 1/298 − 1/308 = 1,0895 × 10⁻⁴ K⁻¹; E = 8,314 × 0,693/1,0895 × 10⁻⁴ ≈ 52 900 J/mol ≈ 52,9 kJ/mol."
+   },
+   "explain": {
+    "fr": "Forme à deux points de la loi d’Arrhenius : ln(k₂/k₁) = (E/R)(1/T₁ − 1/T₂).",
+    "en": "Two-point form of the Arrhenius law: ln(k₂/k₁) = (E/R)(1/T₁ − 1/T₂).",
+    "de": "Zwei-Punkte-Form des Arrhenius-Gesetzes: ln(k₂/k₁) = (E/R)(1/T₁ − 1/T₂)."
+   },
+   "id": "biochimie-weinman-05-0016",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Effet de la température : loi d’Arrhenius",
+    "en": "Effect of temperature: Arrhenius law",
+    "de": "Temperatureinfluss: Arrhenius-Gesetz"
+   },
+   "type": "qcm",
+   "level": 2,
+   "stem": {
+    "fr": "Concernant l’effet de la température :",
+    "en": "Regarding the effect of temperature:",
+    "de": "Zum Temperatureinfluss:"
+   },
+   "options": [
+    {
+     "fr": "ln k en fonction de 1/T donne une droite de pente −E/R.",
+     "en": "ln k versus 1/T gives a line of slope −E/R.",
+     "de": "ln k gegen 1/T ergibt eine Gerade mit Steigung −E/R."
+    },
+    {
+     "fr": "Pour une enzyme, on peut explorer sans problème de 0 à 100 °C.",
+     "en": "For an enzyme, one can explore 0 to 100 °C without problem.",
+     "de": "Bei einem Enzym kann man problemlos 0 bis 100 °C untersuchen."
+    },
+    {
+     "fr": "Une cassure dans le diagramme d’Arrhenius traduit un changement d’énergie d’activation.",
+     "en": "A break in the Arrhenius plot reflects a change of activation energy.",
+     "de": "Ein Knick im Arrhenius-Diagramm zeigt eine Änderung der Aktivierungsenergie."
+    },
+    {
+     "fr": "Dans l’équation d’Arrhenius, E correspond à l’enthalpie d’activation.",
+     "en": "In the Arrhenius equation, E corresponds to the activation enthalpy.",
+     "de": "In der Arrhenius-Gleichung entspricht E der Aktivierungsenthalpie."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Loi d’Arrhenius.",
+     "en": "Arrhenius law.",
+     "de": "Arrhenius-Gesetz."
+    },
+    {
+     "fr": "Au-delà de ≈ 60 °C, la dénaturation fausse les mesures.",
+     "en": "Above ≈ 60 °C, denaturation distorts measurements.",
+     "de": "Über ≈ 60 °C verfälscht die Denaturierung die Messungen."
+    },
+    {
+     "fr": "Donc de mécanisme.",
+     "en": "Hence of mechanism.",
+     "de": "Also des Mechanismus."
+    },
+    {
+     "fr": "A contient le terme d’entropie.",
+     "en": "A contains the entropy term.",
+     "de": "A enthält den Entropieterm."
+    }
+   ],
+   "explain": {
+    "fr": "Deux effets : constantes de vitesse (Arrhenius) et dénaturation.",
+    "en": "Two effects: rate constants (Arrhenius) and denaturation.",
+    "de": "Zwei Effekte: Geschwindigkeitskonstanten (Arrhenius) und Denaturierung."
+   },
+   "id": "biochimie-weinman-05-0017",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "État de transition : signification de A et E",
+    "en": "Transition state: meaning of A and E",
+    "de": "Übergangszustand: Bedeutung von A und E"
+   },
+   "type": "tf",
+   "level": 3,
+   "statement": {
+    "fr": "Selon la théorie de l’état de transition, une entropie d’activation positive augmente la constante de vitesse.",
+    "en": "According to transition-state theory, a positive activation entropy increases the rate constant.",
+    "de": "Nach der Theorie des Übergangszustands erhöht eine positive Aktivierungsentropie die Geschwindigkeitskonstante."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT) : ΔS‡ > 0 donne un facteur > 1 (le livre écrit le signe à l’envers).",
+    "en": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): ΔS‡ > 0 gives a factor > 1 (the book writes the sign the wrong way).",
+    "de": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): ΔS‡ > 0 ergibt einen Faktor > 1 (das Buch hat das Vorzeichen falsch)."
+   },
+   "id": "biochimie-weinman-05-0018",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Les enzymes abaissent l’énergie d’activation",
+    "en": "Enzymes lower the activation energy",
+    "de": "Enzyme senken die Aktivierungsenergie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "stem": {
+    "fr": "Comment une enzyme accélère-t-elle une réaction ?",
+    "en": "How does an enzyme speed up a reaction?",
+    "de": "Wie beschleunigt ein Enzym eine Reaktion?"
+   },
+   "options": [
+    {
+     "fr": "Elle abaisse l’énergie d’activation en offrant une autre voie réactionnelle.",
+     "en": "It lowers the activation energy by offering another reaction path.",
+     "de": "Sie senkt die Aktivierungsenergie, indem sie einen anderen Reaktionsweg bietet."
+    },
+    {
+     "fr": "Elle déplace l’équilibre vers les produits.",
+     "en": "It shifts the equilibrium toward products.",
+     "de": "Sie verschiebt das Gleichgewicht zu den Produkten."
+    },
+    {
+     "fr": "Elle est complémentaire de l’état de transition plutôt que du substrat.",
+     "en": "It is complementary to the transition state rather than to the substrate.",
+     "de": "Sie ist eher zum Übergangszustand als zum Substrat komplementär."
+    },
+    {
+     "fr": "L’énergie nécessaire vient de l’hydrolyse d’ATP par l’enzyme.",
+     "en": "The energy needed comes from ATP hydrolysis by the enzyme.",
+     "de": "Die nötige Energie stammt aus ATP-Hydrolyse durch das Enzym."
+    },
+    {
+     "fr": "Seule la barrière la plus haute de la séquence détermine la vitesse globale.",
+     "en": "Only the highest barrier in the sequence determines the overall rate.",
+     "de": "Nur die höchste Barriere der Abfolge bestimmt die Gesamtgeschwindigkeit."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Autres états de transition.",
+     "en": "Other transition states.",
+     "de": "Andere Übergangszustände."
+    },
+    {
+     "fr": "La position de l’équilibre est inchangée.",
+     "en": "The equilibrium position is unchanged.",
+     "de": "Die Gleichgewichtslage bleibt unverändert."
+    },
+    {
+     "fr": "Interactions maximales à l’état de transition.",
+     "en": "Interactions maximal at the transition state.",
+     "de": "Wechselwirkungen im Übergangszustand maximal."
+    },
+    {
+     "fr": "Elle vient de l’énergie de liaison enzyme-substrat.",
+     "en": "It comes from enzyme–substrate binding energy.",
+     "de": "Sie stammt aus der Enzym-Substrat-Bindungsenergie."
+    },
+    {
+     "fr": "Étape limitante.",
+     "en": "Rate-limiting step.",
+     "de": "Geschwindigkeitsbestimmender Schritt."
+    }
+   ],
+   "explain": {
+    "fr": "Catalyse = abaissement de ΔG‡ par l’énergie de liaison, équilibre inchangé.",
+    "en": "Catalysis = lowering of ΔG‡ through binding energy, equilibrium unchanged.",
+    "de": "Katalyse = Senkung von ΔG‡ durch Bindungsenergie, Gleichgewicht unverändert."
+   },
+   "id": "biochimie-weinman-05-0019",
+   "source": "gen"
+  }
+ ]
+}
