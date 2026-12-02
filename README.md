@@ -1,10 +1,10 @@
 # LASO — L3-LAS textbook & drills
 
-An offline-first web app (PWA) for first-year French health studies (LAS, médecine / pharmacie). It is built from the course documents of the L3-LAS folder:
+An offline-first web app (PWA) for first-year French health studies (LAS, médecine / pharmacie). It is built from all **83 course documents** of the L3-LAS folder and has **83 textbook chapters, 2,556 drill questions and 642 errata**:
 
 - **Textbook (Manuel):** one illustrated chapter per course document. It has flow, cycle and tree diagrams, timelines, scales, tables, formulas and custom drawings, plus traps, exam tips and a "remember" summary.
 - **Drills:** QCMs (several correct answers, scored like the exam), true/false, flashcards, ordering, calculations and matching. Each question has a plain-language explanation after Check.
-- **Errata:** every factual error, inconsistency and wrong answer key found in the course documents. Each one is shown where it occurs and also collected on one page.
+- **Errata:** every factual error, inconsistency and wrong answer key found in the course documents. Each one is shown where it occurs and also collected on one page. The full list is also in [ERRATA.md](ERRATA.md).
 - **Modes:** mixed review, never seen, my mistakes, a timed mock exam (/20 with the usual 1 / 0.5 / 0.2 marking) and search across all content.
 - **Languages:** French (course language), English and German. You can switch at any time, and the "FR below" option shows the French wording under the translation.
 - **Offline:** everything (fonts, data, chapters) is cached on first visit. You can install it on a tablet or phone from the browser's "Install" / "Add to home screen".
