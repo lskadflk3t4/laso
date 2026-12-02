@@ -56,7 +56,1575 @@
    "de": "SDS-PAGE trennt nach Größe, weist aber nicht nach; Western Blot semiquantitativ; IP: denaturierend = Nachweis, nativ = Partner."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "ECUE 2.1 — Structure et macromolécules : introduction à l'étude des protéines",
+   "en": "ECUE 2.1 — Structure and macromolecules: introduction to the study of proteins",
+   "de": "ECUE 2.1 — Struktur und Makromoleküle: Einführung in die Proteinanalytik"
+  },
+  "intro": {
+   "fr": "Cette diapo de tutorat fait le tour des grandes familles de macromolécules — glucides, lipides, acides aminés et protéines — puis présente les premières méthodes d'étude des protéines : SDS-PAGE, anticorps, immunoprécipitation et Western blot. Elle se termine par l'analyse d'une vraie expérience (BLCAP et Rb) et par des exercices corrigés. C'est une base de vocabulaire pour toute la biochimie structurale.",
+   "en": "This tutoring slide deck surveys the main families of macromolecules — carbohydrates, lipids, amino acids and proteins — then introduces the first methods for studying proteins: SDS-PAGE, antibodies, immunoprecipitation and Western blot. It ends with the analysis of a real experiment (BLCAP and Rb) and corrected exercises. It is a vocabulary base for all of structural biochemistry.",
+   "de": "Dieser Tutoriumsfoliensatz gibt einen Überblick über die großen Makromolekülfamilien — Kohlenhydrate, Lipide, Aminosäuren und Proteine — und stellt dann die ersten Methoden der Proteinanalytik vor: SDS-PAGE, Antikörper, Immunpräzipitation und Western Blot. Er endet mit der Analyse eines echten Experiments (BLCAP und Rb) und korrigierten Übungen. Er bildet die Vokabelgrundlage der gesamten strukturellen Biochemie."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Glucides : oses et osides",
+     "en": "Carbohydrates: monosaccharides and glycosides",
+     "de": "Kohlenhydrate: Monosaccharide und Glykoside"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les oses sont les sucres élémentaires, non hydrolysables, de formule générale Cn(H₂O)n. On les classe en aldoses (fonction aldéhyde) et cétoses (fonction cétone). Les osides sont formés de plusieurs oses et sont hydrolysables.",
+       "en": "Monosaccharides (oses) are the elementary, non-hydrolysable sugars, general formula Cn(H₂O)n. They are classed as aldoses (aldehyde group) and ketoses (ketone group). Glycosides (osides) are made of several oses and are hydrolysable.",
+       "de": "Monosaccharide (Osen) sind die elementaren, nicht hydrolysierbaren Zucker mit der allgemeinen Formel Cn(H₂O)n. Man unterscheidet Aldosen (Aldehydgruppe) und Ketosen (Ketogruppe). Oside bestehen aus mehreren Osen und sind hydrolysierbar."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Classification des glucides",
+       "en": "Classification of carbohydrates",
+       "de": "Einteilung der Kohlenhydrate"
+      },
+      "root": {
+       "fr": "Glucides",
+       "en": "Carbohydrates",
+       "de": "Kohlenhydrate"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Oses (non hydrolysables)",
+         "en": "Oses (non-hydrolysable)",
+         "de": "Osen (nicht hydrolysierbar)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Aldoses",
+           "en": "Aldoses",
+           "de": "Aldosen"
+          }
+         },
+         {
+          "label": {
+           "fr": "Cétoses",
+           "en": "Ketoses",
+           "de": "Ketosen"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Osides (hydrolysables)",
+         "en": "Osides (hydrolysable)",
+         "de": "Oside (hydrolysierbar)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Holosides : uniquement des oses — oligosides (une dizaine d'oses) ou polyosides (davantage)",
+           "en": "Holosides: oses only — oligosides (about ten oses) or polyosides (more)",
+           "de": "Holoside: nur Osen — Oligoside (etwa zehn Osen) oder Polyoside (mehr)"
+          }
+         },
+         {
+          "label": {
+           "fr": "Hétérosides : oses + aglycone (partie non osidique)",
+           "en": "Heterosides: oses + aglycone (non-sugar part)",
+           "de": "Heteroside: Osen + Aglykon (Nichtzuckeranteil)"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Méthode : déterminer la série D ou L",
+       "en": "Method: determining the D or L series",
+       "de": "Methode: D- oder L-Reihe bestimmen"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "En projection de Fischer, on regarde le groupement –OH du carbone asymétrique le plus éloigné de la fonction aldéhyde ou cétone : à droite → série D ; à gauche → série L. Dans l'organisme, les glucides sont le plus souvent sous forme cyclique.",
+       "en": "In the Fischer projection, look at the –OH group of the asymmetric carbon furthest from the aldehyde or ketone group: on the right → D series; on the left → L series. In the body, carbohydrates are mostly in cyclic form.",
+       "de": "In der Fischer-Projektion betrachtet man die –OH-Gruppe des asymmetrischen C-Atoms, das am weitesten von der Aldehyd- oder Ketogruppe entfernt ist: rechts → D-Reihe; links → L-Reihe. Im Körper liegen Kohlenhydrate meist in zyklischer Form vor."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "D- et L-glucose en projection de Fischer",
+       "en": "D- and L-glucose in Fischer projection",
+       "de": "D- und L-Glucose in der Fischer-Projektion"
+      },
+      "svg": "<svg viewBox=\"0 0 600 330\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"170\" y1=\"50\" x2=\"170\" y2=\"270\" stroke-width=\"2\"/><line class=\"s\" x1=\"430\" y1=\"50\" x2=\"430\" y2=\"270\" stroke-width=\"2\"/><line class=\"s\" x1=\"120\" y1=\"100\" x2=\"220\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"120\" y1=\"150\" x2=\"220\" y2=\"150\" stroke-width=\"2\"/><line class=\"s\" x1=\"120\" y1=\"200\" x2=\"220\" y2=\"200\" stroke-width=\"2\"/><line class=\"s\" x1=\"120\" y1=\"250\" x2=\"220\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"380\" y1=\"100\" x2=\"480\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"380\" y1=\"150\" x2=\"480\" y2=\"150\" stroke-width=\"2\"/><line class=\"s\" x1=\"380\" y1=\"200\" x2=\"480\" y2=\"200\" stroke-width=\"2\"/><line class=\"s\" x1=\"380\" y1=\"250\" x2=\"480\" y2=\"250\" stroke-width=\"2\"/><text class=\"t\" x=\"170\" y=\"40\" text-anchor=\"middle\" font-size=\"15\">CHO</text><text class=\"t\" x=\"430\" y=\"40\" text-anchor=\"middle\" font-size=\"15\">CHO</text><text class=\"t\" x=\"100\" y=\"105\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"240\" y=\"105\" text-anchor=\"middle\" font-size=\"14\">OH</text><text class=\"t\" x=\"100\" y=\"155\" text-anchor=\"middle\" font-size=\"14\">HO</text><text class=\"t\" x=\"240\" y=\"155\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"100\" y=\"205\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"240\" y=\"205\" text-anchor=\"middle\" font-size=\"14\">OH</text><text class=\"t\" x=\"100\" y=\"255\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"240\" y=\"255\" text-anchor=\"middle\" font-size=\"14\">OH</text><text class=\"t\" x=\"360\" y=\"105\" text-anchor=\"middle\" font-size=\"14\">HO</text><text class=\"t\" x=\"500\" y=\"105\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"360\" y=\"155\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"500\" y=\"155\" text-anchor=\"middle\" font-size=\"14\">OH</text><text class=\"t\" x=\"360\" y=\"205\" text-anchor=\"middle\" font-size=\"14\">HO</text><text class=\"t\" x=\"500\" y=\"205\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"360\" y=\"255\" text-anchor=\"middle\" font-size=\"14\">HO</text><text class=\"t\" x=\"500\" y=\"255\" text-anchor=\"middle\" font-size=\"14\">H</text><text class=\"t\" x=\"170\" y=\"290\" text-anchor=\"middle\" font-size=\"15\">CH₂OH</text><text class=\"t\" x=\"430\" y=\"290\" text-anchor=\"middle\" font-size=\"15\">CH₂OH</text><rect class=\"f3\" x=\"215\" y=\"236\" width=\"52\" height=\"28\" rx=\"6\" opacity=\"0.35\"/><rect class=\"f3\" x=\"333\" y=\"236\" width=\"52\" height=\"28\" rx=\"6\" opacity=\"0.35\"/><text class=\"t\" x=\"170\" y=\"318\" text-anchor=\"middle\" font-size=\"14\">D-glucose</text><text class=\"t\" x=\"430\" y=\"318\" text-anchor=\"middle\" font-size=\"14\">L-glucose</text><text class=\"tm\" x=\"300\" y=\"18\" text-anchor=\"middle\" font-size=\"12\" data-k=\"c5\"></text></svg>",
+      "labels": {
+       "c5": {
+        "fr": "C5 : –OH à droite = D ; à gauche = L",
+        "en": "C5: –OH on the right = D; on the left = L",
+        "de": "C5: –OH rechts = D; links = L"
+       }
+      },
+      "caption": {
+       "fr": "L'OH encadré (C5, dernier carbone asymétrique) décide de la série.",
+       "en": "The boxed OH (C5, last asymmetric carbon) decides the series.",
+       "de": "Das markierte OH (C5, letztes asymmetrisches C) bestimmt die Reihe."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Piège d'exercice : « un ose est hydrolysable » → FAUX ; ce sont les osides qui le sont.",
+       "en": "Exercise trap: 'an ose is hydrolysable' → FALSE; osides are.",
+       "de": "Übungsfalle: „eine Ose ist hydrolysierbar“ → FALSCH; Oside sind es."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Glycémie et diabète",
+     "en": "Blood glucose and diabetes",
+     "de": "Blutzucker und Diabetes"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La glycémie est le taux de glucose dans le sang ; à jeun, elle doit rester entre 0,70 et 1,10 g/L. Une hyperglycémie peut révéler un diabète, trouble de l'assimilation, de l'utilisation et du stockage des sucres.",
+       "en": "Blood glucose (glycaemia) is the glucose level in the blood; fasting, it should stay between 0.70 and 1.10 g/L. Hyperglycaemia may reveal diabetes, a disorder of sugar uptake, use and storage.",
+       "de": "Der Blutzucker (Glykämie) ist der Glukosespiegel im Blut; nüchtern sollte er zwischen 0,70 und 1,10 g/L liegen. Eine Hyperglykämie kann einen Diabetes anzeigen, eine Störung der Aufnahme, Verwertung und Speicherung von Zucker."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Action de l'insuline",
+       "en": "Action of insulin",
+       "de": "Wirkung von Insulin"
+      },
+      "steps": [
+       {
+        "fr": "Cellules β du pancréas",
+        "en": "Pancreatic β cells",
+        "de": "β-Zellen des Pankreas"
+       },
+       {
+        "fr": "Sécrétion d'insuline",
+        "en": "Insulin secretion",
+        "de": "Insulinsekretion"
+       },
+       {
+        "fr": "Le glucose entre dans les cellules (transformé, stocké)",
+        "en": "Glucose enters cells (converted, stored)",
+        "de": "Glukose gelangt in die Zellen (umgewandelt, gespeichert)"
+       },
+       {
+        "fr": "La glycémie diminue",
+        "en": "Blood glucose falls",
+        "de": "Der Blutzucker sinkt"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Aspect",
+        "en": "Aspect",
+        "de": "Aspekt"
+       },
+       {
+        "fr": "Diabète de type 1",
+        "en": "Type 1 diabetes",
+        "de": "Typ-1-Diabetes"
+       },
+       {
+        "fr": "Diabète de type 2",
+        "en": "Type 2 diabetes",
+        "de": "Typ-2-Diabetes"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Qui ?",
+         "en": "Who?",
+         "de": "Wer?"
+        },
+        {
+         "fr": "diagnostiqué chez les jeunes",
+         "en": "diagnosed in young people",
+         "de": "bei jungen Menschen diagnostiziert"
+        },
+        {
+         "fr": "≈ 90 % des diabètes, lié au mode de vie",
+         "en": "≈ 90 % of diabetes, lifestyle-related",
+         "de": "≈ 90 % der Diabetesfälle, lebensstilbedingt"
+        }
+       ],
+       [
+        {
+         "fr": "Mécanisme",
+         "en": "Mechanism",
+         "de": "Mechanismus"
+        },
+        {
+         "fr": "destruction auto-immune des cellules β",
+         "en": "autoimmune destruction of β cells",
+         "de": "autoimmune Zerstörung der β-Zellen"
+        },
+        {
+         "fr": "résistance du corps à l'insuline",
+         "en": "body resistance to insulin",
+         "de": "Insulinresistenz des Körpers"
+        }
+       ],
+       [
+        {
+         "fr": "Insuline",
+         "en": "Insulin",
+         "de": "Insulin"
+        },
+        {
+         "fr": "absence de production",
+         "en": "no production",
+         "de": "keine Produktion"
+        },
+        {
+         "fr": "pas suffisamment d'insuline",
+         "en": "not enough insulin",
+         "de": "nicht genug Insulin"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le diabète gestationnel est un diabète transitoire qui peut survenir pendant la grossesse.",
+       "en": "Gestational diabetes is a transient diabetes that may occur during pregnancy.",
+       "de": "Der Gestationsdiabetes ist ein vorübergehender Diabetes, der in der Schwangerschaft auftreten kann."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Lipides : amphiphiles, acides gras et assemblages",
+     "en": "Lipids: amphiphiles, fatty acids and assemblies",
+     "de": "Lipide: Amphiphile, Fettsäuren und Aggregate"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un lipide membranaire possède un pôle hydrophile (tête) et un pôle hydrophobe (queues). Dans l'eau, les lipides s'assemblent spontanément en micelles, liposomes ou bicouches, en cachant leurs queues hydrophobes. La membrane biologique est une bicouche de lipides complexes (hétérolipides), surtout des phospholipides.",
+       "en": "A membrane lipid has a hydrophilic pole (head) and a hydrophobic pole (tails). In water, lipids spontaneously assemble into micelles, liposomes or bilayers, hiding their hydrophobic tails. The biological membrane is a bilayer of complex lipids (heterolipids), mainly phospholipids.",
+       "de": "Ein Membranlipid hat einen hydrophilen Pol (Kopf) und einen hydrophoben Pol (Schwänze). In Wasser lagern sich Lipide spontan zu Mizellen, Liposomen oder Doppelschichten zusammen und verbergen dabei ihre hydrophoben Schwänze. Die biologische Membran ist eine Doppelschicht aus komplexen Lipiden (Heterolipiden), v. a. Phospholipiden."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Tête hydrophile, queue hydrophobe : micelle et bicouche",
+       "en": "Hydrophilic head, hydrophobic tail: micelle and bilayer",
+       "de": "Hydrophiler Kopf, hydrophober Schwanz: Mizelle und Doppelschicht"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"f3\" cx=\"80\" cy=\"70\" r=\"20\"/><path class=\"s\" d=\"M74 90 l-6 20 l6 20 l-6 20 l6 20\" stroke-width=\"2.5\"/><path class=\"s\" d=\"M86 90 l6 20 l-6 20 l6 20 l-6 20\" stroke-width=\"2.5\"/><text class=\"tm\" x=\"110\" y=\"70\" font-size=\"12\" data-k=\"head\"></text><text class=\"tm\" x=\"110\" y=\"150\" font-size=\"12\" data-k=\"tail\"></text><circle class=\"f3\" cx=\"350\" cy=\"90\" r=\"9\"/><circle class=\"f3\" cx=\"343\" cy=\"115\" r=\"9\"/><circle class=\"f3\" cx=\"325\" cy=\"133\" r=\"9\"/><circle class=\"f3\" cx=\"300\" cy=\"140\" r=\"9\"/><circle class=\"f3\" cx=\"275\" cy=\"133\" r=\"9\"/><circle class=\"f3\" cx=\"257\" cy=\"115\" r=\"9\"/><circle class=\"f3\" cx=\"250\" cy=\"90\" r=\"9\"/><circle class=\"f3\" cx=\"257\" cy=\"65\" r=\"9\"/><circle class=\"f3\" cx=\"275\" cy=\"47\" r=\"9\"/><circle class=\"f3\" cx=\"300\" cy=\"40\" r=\"9\"/><circle class=\"f3\" cx=\"325\" cy=\"47\" r=\"9\"/><circle class=\"f3\" cx=\"343\" cy=\"65\" r=\"9\"/><circle class=\"f2\" cx=\"300\" cy=\"90\" r=\"32\" opacity=\"0.5\"/><circle class=\"f3\" cx=\"440\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"440\" cy=\"140\" r=\"7\"/><circle class=\"f3\" cx=\"456\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"456\" cy=\"140\" r=\"7\"/><circle class=\"f3\" cx=\"472\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"472\" cy=\"140\" r=\"7\"/><circle class=\"f3\" cx=\"488\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"488\" cy=\"140\" r=\"7\"/><circle class=\"f3\" cx=\"504\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"504\" cy=\"140\" r=\"7\"/><circle class=\"f3\" cx=\"520\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"520\" cy=\"140\" r=\"7\"/><circle class=\"f3\" cx=\"536\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"536\" cy=\"140\" r=\"7\"/><circle class=\"f3\" cx=\"552\" cy=\"70\" r=\"7\"/><circle class=\"f3\" cx=\"552\" cy=\"140\" r=\"7\"/><rect class=\"f2\" x=\"434\" y=\"80\" width=\"124\" height=\"50\" opacity=\"0.5\"/><text class=\"t\" x=\"300\" y=\"170\" text-anchor=\"middle\" font-size=\"13\" data-k=\"mic\"></text><text class=\"t\" x=\"496\" y=\"170\" text-anchor=\"middle\" font-size=\"13\" data-k=\"bil\"></text><text class=\"tm\" x=\"300\" y=\"215\" text-anchor=\"middle\" font-size=\"12\" data-k=\"lipo\"></text><text class=\"tm\" x=\"300\" y=\"245\" text-anchor=\"middle\" font-size=\"12\" data-k=\"rule\"></text></svg>",
+      "labels": {
+       "head": {
+        "fr": "tête hydrophile (polaire)",
+        "en": "hydrophilic (polar) head",
+        "de": "hydrophiler (polarer) Kopf"
+       },
+       "tail": {
+        "fr": "queues hydrophobes",
+        "en": "hydrophobic tails",
+        "de": "hydrophobe Schwänze"
+       },
+       "mic": {
+        "fr": "micelle",
+        "en": "micelle",
+        "de": "Mizelle"
+       },
+       "bil": {
+        "fr": "bicouche lipidique",
+        "en": "lipid bilayer",
+        "de": "Lipiddoppelschicht"
+       },
+       "lipo": {
+        "fr": "liposome = bicouche refermée en sphère creuse",
+        "en": "liposome = bilayer closed into a hollow sphere",
+        "de": "Liposom = zu einer Hohlkugel geschlossene Doppelschicht"
+       },
+       "rule": {
+        "fr": "règle : les queues fuient l'eau, les têtes la touchent",
+        "en": "rule: tails avoid water, heads touch it",
+        "de": "Regel: Schwänze meiden Wasser, Köpfe berühren es"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Les acides gras",
+       "en": "Fatty acids",
+       "de": "Fettsäuren"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un acide gras est une longue chaîne carbonée (4 à 24 carbones) portant une fonction carboxyle –COOH. Ils ont le plus souvent un nombre pair de carbones et circulent surtout sous forme estérifiée, peu sous forme d'acide libre.",
+       "en": "A fatty acid is a long carbon chain (4 to 24 carbons) bearing a carboxyl group –COOH. They usually have an even number of carbons and circulate mostly in esterified form, little as free acid.",
+       "de": "Eine Fettsäure ist eine lange Kohlenstoffkette (4 bis 24 C-Atome) mit einer Carboxylgruppe –COOH. Sie hat meist eine gerade Anzahl von C-Atomen und zirkuliert überwiegend verestert, kaum als freie Säure."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Typ"
+       },
+       {
+        "fr": "Doubles liaisons C=C",
+        "en": "C=C double bonds",
+        "de": "C=C-Doppelbindungen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Saturé",
+         "en": "Saturated",
+         "de": "Gesättigt"
+        },
+        {
+         "fr": "aucune",
+         "en": "none",
+         "de": "keine"
+        }
+       ],
+       [
+        {
+         "fr": "Mono-insaturé",
+         "en": "Monounsaturated",
+         "de": "Einfach ungesättigt"
+        },
+        {
+         "fr": "une",
+         "en": "one",
+         "de": "eine"
+        }
+       ],
+       [
+        {
+         "fr": "Poly-insaturé",
+         "en": "Polyunsaturated",
+         "de": "Mehrfach ungesättigt"
+        },
+        {
+         "fr": "plusieurs",
+         "en": "several",
+         "de": "mehrere"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Piège d'exercice : « un lipide possède une tête hydrophobe et une queue hydrophile » → FAUX, c'est l'inverse.",
+       "en": "Exercise trap: 'a lipid has a hydrophobic head and a hydrophilic tail' → FALSE, it is the reverse.",
+       "de": "Übungsfalle: „ein Lipid hat einen hydrophoben Kopf und einen hydrophilen Schwanz“ → FALSCH, umgekehrt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Lipides simples et complexes ; la sphingomyéline",
+     "en": "Simple and complex lipids; sphingomyelin",
+     "de": "Einfache und komplexe Lipide; Sphingomyelin"
+    },
+    "blocks": [
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Classification présentée",
+       "en": "Classification presented",
+       "de": "Vorgestellte Einteilung"
+      },
+      "root": {
+       "fr": "Lipides",
+       "en": "Lipids",
+       "de": "Lipide"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Lipides simples (alcool + acide gras)",
+         "en": "Simple lipids (alcohol + fatty acid)",
+         "de": "Einfache Lipide (Alkohol + Fettsäure)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "glycérides (glycérol)",
+           "en": "glycerides (glycerol)",
+           "de": "Glyceride (Glycerin)"
+          }
+         },
+         {
+          "label": {
+           "fr": "stérides (stérol, ex. cholestérol)",
+           "en": "sterides (sterol, e.g. cholesterol)",
+           "de": "Steride (Sterol, z. B. Cholesterin)"
+          }
+         },
+         {
+          "label": {
+           "fr": "à base sphingoïde (alcool aminé à longue chaîne)",
+           "en": "sphingoid base (long-chain amino alcohol)",
+           "de": "Sphingoidbase (langkettiger Aminoalkohol)"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Lipides complexes",
+         "en": "Complex lipids",
+         "de": "Komplexe Lipide"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "glycérophospholipides",
+           "en": "glycerophospholipids",
+           "de": "Glycerophospholipide"
+          }
+         },
+         {
+          "label": {
+           "fr": "sphingophospholipides",
+           "en": "sphingophospholipids",
+           "de": "Sphingophospholipide"
+          }
+         },
+         {
+          "label": {
+           "fr": "osidolipides (glycolipides)",
+           "en": "osidolipids (glycolipids)",
+           "de": "Osidolipide (Glykolipide)"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La sphingomyéline est un sphingophospholipide. Associée au cholestérol, elle rigidifie les membranes. Elle est essentielle à la gaine de myéline qui entoure les axones ; la perte de myéline dans le système nerveux central caractérise la sclérose en plaques. Son alcool, la sphingosine, est un alcool aminé : d'où « les sphingophospholipides possèdent un groupement alcool » (vrai).",
+       "en": "Sphingomyelin is a sphingophospholipid. Together with cholesterol, it stiffens membranes. It is essential to the myelin sheath around axons; loss of myelin in the central nervous system characterises multiple sclerosis. Its alcohol, sphingosine, is an amino alcohol: hence 'sphingophospholipids have an alcohol group' (true).",
+       "de": "Sphingomyelin ist ein Sphingophospholipid. Zusammen mit Cholesterin versteift es Membranen. Es ist essenziell für die Myelinscheide um Axone; der Myelinverlust im Zentralnervensystem kennzeichnet die Multiple Sklerose. Sein Alkohol, Sphingosin, ist ein Aminoalkohol: daher „Sphingophospholipide besitzen eine Alkoholgruppe“ (richtig)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo dit que la sphingomyéline « constitue 30 % de la membrane plasmique » et que la « perte de sphingomyéline » caractérise la sclérose en plaques. La proportion varie selon la cellule (souvent de l'ordre de 10 à 20 % des lipides membranaires, davantage dans la myéline) ; et la sclérose en plaques se définit par une démyélinisation inflammatoire (perte de toute la gaine de myéline), pas par la perte d'un seul lipide.",
+       "en": "⚠ The slide says sphingomyelin 'makes up 30 % of the plasma membrane' and that 'loss of sphingomyelin' characterises multiple sclerosis. The proportion varies by cell (often around 10 to 20 % of membrane lipids, more in myelin); and multiple sclerosis is defined by inflammatory demyelination (loss of the whole myelin sheath), not by loss of a single lipid.",
+       "de": "⚠ Die Folie sagt, Sphingomyelin „macht 30 % der Plasmamembran aus“ und der „Verlust von Sphingomyelin“ kennzeichne die Multiple Sklerose. Der Anteil variiert je nach Zelle (oft etwa 10 bis 20 % der Membranlipide, mehr im Myelin); und die Multiple Sklerose ist durch eine entzündliche Demyelinisierung definiert (Verlust der gesamten Myelinscheide), nicht durch den Verlust eines einzelnen Lipids."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Acides aminés",
+     "en": "Amino acids",
+     "de": "Aminosäuren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les acides aminés ont des rôles structural, métabolique et énergétique. Tous possèdent un groupe amine, un groupe carboxylique et une chaîne latérale R propre à chacun (et un H) sur le même carbone α.",
+       "en": "Amino acids have structural, metabolic and energetic roles. All have an amine group, a carboxylic group and a side chain R specific to each (plus an H) on the same α carbon.",
+       "de": "Aminosäuren haben strukturelle, metabolische und energetische Funktionen. Alle besitzen eine Aminogruppe, eine Carboxylgruppe und eine jeweils eigene Seitenkette R (sowie ein H) am selben α-C-Atom."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Structure générale d'un acide aminé",
+       "en": "General structure of an amino acid",
+       "de": "Allgemeine Struktur einer Aminosäure"
+      },
+      "svg": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"300\" y1=\"125\" x2=\"190\" y2=\"125\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"125\" x2=\"410\" y2=\"125\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"125\" x2=\"300\" y2=\"55\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"125\" x2=\"300\" y2=\"190\" stroke-width=\"2\"/><circle class=\"f3\" cx=\"300\" cy=\"125\" r=\"24\"/><text class=\"t\" x=\"300\" y=\"131\" text-anchor=\"middle\" font-size=\"16\">Cα</text><rect class=\"f1\" x=\"125\" y=\"107\" width=\"66\" height=\"36\" rx=\"6\"/><text class=\"t\" x=\"158\" y=\"131\" text-anchor=\"middle\" font-size=\"16\">H₂N</text><rect class=\"f2\" x=\"410\" y=\"107\" width=\"76\" height=\"36\" rx=\"6\"/><text class=\"t\" x=\"448\" y=\"131\" text-anchor=\"middle\" font-size=\"16\">COOH</text><rect class=\"fl\" x=\"280\" y=\"22\" width=\"40\" height=\"34\" rx=\"6\"/><text class=\"t\" x=\"300\" y=\"45\" text-anchor=\"middle\" font-size=\"16\">R</text><text class=\"t\" x=\"300\" y=\"210\" text-anchor=\"middle\" font-size=\"16\">H</text><text class=\"tm\" x=\"158\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" data-k=\"am\"></text><text class=\"tm\" x=\"448\" y=\"165\" text-anchor=\"middle\" font-size=\"12\" data-k=\"co\"></text><text class=\"tm\" x=\"335\" y=\"40\" font-size=\"12\" data-k=\"r\"></text></svg>",
+      "labels": {
+       "am": {
+        "fr": "groupe amine",
+        "en": "amine group",
+        "de": "Aminogruppe"
+       },
+       "co": {
+        "fr": "groupe carboxylique",
+        "en": "carboxylic group",
+        "de": "Carboxylgruppe"
+       },
+       "r": {
+        "fr": "chaîne latérale R (variable)",
+        "en": "side chain R (variable)",
+        "de": "Seitenkette R (variabel)"
+       }
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Deux façons de classer les AA",
+       "en": "Two ways to classify amino acids",
+       "de": "Zwei Arten, Aminosäuren einzuteilen"
+      },
+      "root": {
+       "fr": "Acides aminés",
+       "en": "Amino acids",
+       "de": "Aminosäuren"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Selon la nature de R",
+         "en": "By the nature of R",
+         "de": "Nach der Art von R"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "aliphatiques : chaîne linéaire ou ramifiée",
+           "en": "aliphatic: linear or branched chain",
+           "de": "aliphatisch: lineare oder verzweigte Kette"
+          }
+         },
+         {
+          "label": {
+           "fr": "cycliques",
+           "en": "cyclic",
+           "de": "zyklisch"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Selon la polarité",
+         "en": "By polarity",
+         "de": "Nach der Polarität"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "polaires : zones chargées (pôles)",
+           "en": "polar: charged zones (poles)",
+           "de": "polar: geladene Zonen (Pole)"
+          }
+         },
+         {
+          "label": {
+           "fr": "apolaires",
+           "en": "apolar",
+           "de": "apolar"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La polarité détermine le type de liaisons qu'un AA peut établir. Une molécule est polaire quand un atome plus électronégatif (O plus électronégatif que H ou C) attire les électrons et crée des pôles partiellement chargés.",
+       "en": "Polarity determines the type of bonds an amino acid can form. A molecule is polar when a more electronegative atom (O is more electronegative than H or C) attracts electrons and creates partially charged poles.",
+       "de": "Die Polarität bestimmt, welche Bindungen eine AS eingehen kann. Ein Molekül ist polar, wenn ein elektronegativeres Atom (O ist elektronegativer als H oder C) Elektronen anzieht und teilgeladene Pole erzeugt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Propriété propre à chaque AA",
+        "en": "Property specific to each AA",
+        "de": "Eigenschaft jeder AS"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Charge ionique",
+         "en": "Ionic charge",
+         "de": "Ionische Ladung"
+        },
+        {
+         "fr": "+, − ou neutre",
+         "en": "+, − or neutral",
+         "de": "+, − oder neutral"
+        }
+       ],
+       [
+        {
+         "fr": "Caractéristiques acido-basiques",
+         "en": "Acid-base characteristics",
+         "de": "Säure-Base-Eigenschaften"
+        },
+        {
+         "fr": "acide, basique ou neutre (selon le pH)",
+         "en": "acidic, basic or neutral (depending on pH)",
+         "de": "sauer, basisch oder neutral (pH-abhängig)"
+        }
+       ],
+       [
+        {
+         "fr": "Fonctions chimiques spécifiques",
+         "en": "Specific chemical groups",
+         "de": "Spezifische funktionelle Gruppen"
+        },
+        {
+         "fr": "fonction alcool, fonction amide…",
+         "en": "alcohol group, amide group…",
+         "de": "Alkoholgruppe, Amidgruppe…"
+        }
+       ],
+       [
+        {
+         "fr": "Propriétés spectrales",
+         "en": "Spectral properties",
+         "de": "Spektrale Eigenschaften"
+        },
+        {
+         "fr": "les AA aromatiques absorbent dans l'UV",
+         "en": "aromatic AA absorb in the UV",
+         "de": "aromatische AS absorbieren im UV"
+        }
+       ],
+       [
+        {
+         "fr": "Modifications post-traductionnelles",
+         "en": "Post-translational modifications",
+         "de": "Posttranslationale Modifikationen"
+        },
+        {
+         "fr": "ponts disulfures, glycosylation…",
+         "en": "disulfide bridges, glycosylation…",
+         "de": "Disulfidbrücken, Glykosylierung…"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Liaison peptidique et niveaux de structure des protéines",
+     "en": "Peptide bond and levels of protein structure",
+     "de": "Peptidbindung und Strukturebenen der Proteine"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les AA se polymérisent par des liaisons peptidiques (entre l'amine d'un AA et le carboxyle du précédent) pour former des peptides (moins de 100 AA) ou des protéines (plus de 100 AA).",
+       "en": "Amino acids polymerise through peptide bonds (between the amine of one AA and the carboxyl of the previous one) to form peptides (fewer than 100 AA) or proteins (more than 100 AA).",
+       "de": "Aminosäuren polymerisieren über Peptidbindungen (zwischen der Aminogruppe einer AS und der Carboxylgruppe der vorherigen) zu Peptiden (weniger als 100 AS) oder Proteinen (mehr als 100 AS)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les 4 niveaux de structure",
+       "en": "The 4 levels of structure",
+       "de": "Die 4 Strukturebenen"
+      },
+      "steps": [
+       {
+        "fr": "Primaire : enchaînement d'AA reliés par des liaisons peptidiques",
+        "en": "Primary: chain of AA linked by peptide bonds",
+        "de": "Primär: Abfolge von AS, verbunden durch Peptidbindungen"
+       },
+       {
+        "fr": "Secondaire : structure 3D locale régulière (hélice α, feuillet β, coude/boucle)",
+        "en": "Secondary: regular local 3D structure (α helix, β sheet, turn/loop)",
+        "de": "Sekundär: regelmäßige lokale 3D-Struktur (α-Helix, β-Faltblatt, Schleife)"
+       },
+       {
+        "fr": "Tertiaire : conformation 3D d'UNE chaîne polypeptidique",
+        "en": "Tertiary: 3D conformation of ONE polypeptide chain",
+        "de": "Tertiär: 3D-Konformation EINER Polypeptidkette"
+       },
+       {
+        "fr": "Quaternaire : assemblage de PLUSIEURS chaînes polypeptidiques",
+        "en": "Quaternary: assembly of SEVERAL polypeptide chains",
+        "de": "Quartär: Zusammenlagerung MEHRERER Polypeptidketten"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La structure secondaire repose sur des interactions locales entre résidus proches ; la tertiaire est l'assemblage des structures secondaires stabilisé par des liaisons covalentes ou non. Une sous-unité est une chaîne polypeptidique (1 N-ter, 1 C-ter) ; un domaine est une région compacte d'une chaîne, qui se replie de façon autonome.",
+       "en": "Secondary structure relies on local interactions between nearby residues; tertiary is the assembly of secondary structures stabilised by covalent or non-covalent bonds. A subunit is one polypeptide chain (1 N-terminus, 1 C-terminus); a domain is a compact region of a chain that folds autonomously.",
+       "de": "Die Sekundärstruktur beruht auf lokalen Wechselwirkungen benachbarter Reste; die Tertiärstruktur ist die Anordnung der Sekundärstrukturen, stabilisiert durch kovalente oder nichtkovalente Bindungen. Eine Untereinheit ist eine Polypeptidkette (1 N-, 1 C-Terminus); eine Domäne ist ein kompakter, eigenständig faltender Bereich einer Kette."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo définit le domaine comme une « démarcation structurale visible à l'œil nu ». Rien d'une protéine n'est visible à l'œil nu : un domaine est une région compacte d'une chaîne, souvent fonctionnelle, repérée sur la structure 3D (et en ce sens « visible » sur un modèle). La distinction utile reste : domaine (partie d'UNE chaîne) ≠ sous-unité (une chaîne entière).",
+       "en": "⚠ The slide defines a domain as a 'structural demarcation visible to the naked eye'. Nothing in a protein is visible to the naked eye: a domain is a compact, often functional region of a chain, identified on the 3D structure (and in that sense 'visible' on a model). The useful distinction remains: domain (part of ONE chain) ≠ subunit (a whole chain).",
+       "de": "⚠ Die Folie definiert die Domäne als „mit bloßem Auge sichtbare strukturelle Abgrenzung“. Nichts an einem Protein ist mit bloßem Auge sichtbar: Eine Domäne ist ein kompakter, oft funktioneller Bereich einer Kette, erkennbar an der 3D-Struktur (in diesem Sinn „sichtbar“ am Modell). Die nützliche Unterscheidung bleibt: Domäne (Teil EINER Kette) ≠ Untereinheit (ganze Kette)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Exercice Q3 : B (secondaire = conformation 3D de la protéine) et C (tertiaire = structure 3D locale) sont inversés → faux ; E décrit la liaison hydrogène, pas la liaison peptidique → faux.",
+       "en": "Exercise Q3: B (secondary = 3D conformation of the protein) and C (tertiary = local 3D structure) are swapped → false; E describes the hydrogen bond, not the peptide bond → false.",
+       "de": "Übung F3: B (sekundär = 3D-Konformation des Proteins) und C (tertiär = lokale 3D-Struktur) sind vertauscht → falsch; E beschreibt die Wasserstoffbrücke, nicht die Peptidbindung → falsch."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Liaisons qui stabilisent les protéines ; dénaturant vs réducteur",
+     "en": "Bonds stabilising proteins; denaturant vs reducing agent",
+     "de": "Bindungen, die Proteine stabilisieren; Denaturierungs- vs. Reduktionsmittel"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Liaison",
+        "en": "Bond",
+        "de": "Bindung"
+       },
+       {
+        "fr": "Covalente ?",
+        "en": "Covalent?",
+        "de": "Kovalent?"
+       },
+       {
+        "fr": "Caractéristiques",
+        "en": "Features",
+        "de": "Merkmale"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Hydrogène",
+         "en": "Hydrogen",
+         "de": "Wasserstoffbrücke"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        },
+        {
+         "fr": "entre un H et un atome plus électronégatif (O, N, F…)",
+         "en": "between an H and a more electronegative atom (O, N, F…)",
+         "de": "zwischen einem H und einem elektronegativeren Atom (O, N, F…)"
+        }
+       ],
+       [
+        {
+         "fr": "Pont disulfure",
+         "en": "Disulfide bridge",
+         "de": "Disulfidbrücke"
+        },
+        {
+         "fr": "oui",
+         "en": "yes",
+         "de": "ja"
+        },
+        {
+         "fr": "entre les thiols (–SH) de 2 cystéines",
+         "en": "between the thiols (–SH) of 2 cysteines",
+         "de": "zwischen den Thiolen (–SH) zweier Cysteine"
+        }
+       ],
+       [
+        {
+         "fr": "Hydrophobe",
+         "en": "Hydrophobic",
+         "de": "Hydrophob"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        },
+        {
+         "fr": "regroupement de résidus apolaires",
+         "en": "clustering of apolar residues",
+         "de": "Zusammenlagerung apolarer Reste"
+        }
+       ],
+       [
+        {
+         "fr": "Ionique",
+         "en": "Ionic",
+         "de": "Ionisch"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        },
+        {
+         "fr": "entre un AA chargé + et un AA chargé −",
+         "en": "between a + charged and a − charged AA",
+         "de": "zwischen einer +- und einer −-geladenen AS"
+        }
+       ],
+       [
+        {
+         "fr": "Peptidique",
+         "en": "Peptide",
+         "de": "Peptidbindung"
+        },
+        {
+         "fr": "oui",
+         "en": "yes",
+         "de": "ja"
+        },
+        {
+         "fr": "entre l'amine de l'AA1 et le carboxyle de l'AA2",
+         "en": "between the amine of AA1 and the carboxyl of AA2",
+         "de": "zwischen der Aminogruppe von AS1 und der Carboxylgruppe von AS2"
+        }
+       ],
+       [
+        {
+         "fr": "Coordination",
+         "en": "Coordination",
+         "de": "Koordination"
+        },
+        {
+         "fr": "non (selon le cours)",
+         "en": "no (per course)",
+         "de": "nein (laut Kurs)"
+        },
+        {
+         "fr": "avec un ion métallique (Fe, Zn…)",
+         "en": "with a metal ion (Fe, Zn…)",
+         "de": "mit einem Metallion (Fe, Zn…)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Dénaturation et renaturation",
+       "en": "Denaturation and renaturation",
+       "de": "Denaturierung und Renaturierung"
+      },
+      "steps": [
+       {
+        "fr": "Protéine native, active",
+        "en": "Native, active protein",
+        "de": "Natives, aktives Protein"
+       },
+       {
+        "fr": "Agents : pH, température, force ionique, détergents → dénaturation",
+        "en": "Agents: pH, temperature, ionic strength, detergents → denaturation",
+        "de": "Agenzien: pH, Temperatur, Ionenstärke, Detergenzien → Denaturierung"
+       },
+       {
+        "fr": "Protéine dépliée : perte d'activité biologique",
+        "en": "Unfolded protein: loss of biological activity",
+        "de": "Entfaltetes Protein: Verlust der biologischen Aktivität"
+       },
+       {
+        "fr": "Renaturation possible : la protéine retrouve son activité",
+        "en": "Renaturation possible: the protein regains activity",
+        "de": "Renaturierung möglich: Das Protein gewinnt seine Aktivität zurück"
+       }
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Dénaturant (ex. SDS) : linéarise la protéine en cassant les liaisons faibles (hydrogène, ioniques, hydrophobes).",
+        "en": "Denaturant (e.g. SDS): linearises the protein by breaking weak bonds (hydrogen, ionic, hydrophobic).",
+        "de": "Denaturierungsmittel (z. B. SDS): linearisiert das Protein durch Brechen schwacher Bindungen (Wasserstoff-, ionische, hydrophobe)."
+       },
+       {
+        "fr": "Réducteur (DTT, β-mercaptoéthanol) : coupe en plus les ponts disulfures.",
+        "en": "Reducing agent (DTT, β-mercaptoethanol): additionally cuts disulfide bridges.",
+        "de": "Reduktionsmittel (DTT, β-Mercaptoethanol): spaltet zusätzlich Disulfidbrücken."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo dit qu'un réducteur « casse toutes les liaisons (faibles et fortes) ». Faux : un réducteur ne coupe que les ponts disulfures ; les liaisons peptidiques (covalentes) restent intactes, sinon la protéine serait hydrolysée. Elle appelle aussi le SDS « détergent hydrophobe » : c'est un détergent amphiphile anionique.",
+       "en": "⚠ The slide says a reducing agent 'breaks all bonds (weak and strong)'. False: a reducing agent only cuts disulfide bridges; (covalent) peptide bonds remain intact, otherwise the protein would be hydrolysed. It also calls SDS a 'hydrophobic detergent': it is an anionic amphiphilic detergent.",
+       "de": "⚠ Die Folie sagt, ein Reduktionsmittel „bricht alle Bindungen (schwache und starke)“. Falsch: Ein Reduktionsmittel spaltet nur Disulfidbrücken; die (kovalenten) Peptidbindungen bleiben intakt, sonst würde das Protein hydrolysiert. Sie nennt SDS auch ein „hydrophobes Detergens“: Es ist ein anionisches amphiphiles Detergens."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Exercice Q4E : « un dénaturant permet de casser toutes les liaisons » → FAUX (il casse les liaisons faibles).",
+       "en": "Exercise Q4E: 'a denaturant breaks all bonds' → FALSE (it breaks weak bonds).",
+       "de": "Übung F4E: „ein Denaturierungsmittel bricht alle Bindungen“ → FALSCH (es bricht schwache Bindungen)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L'électrophorèse SDS-PAGE (rappel de la diapo)",
+     "en": "SDS-PAGE electrophoresis (slide reminder)",
+     "de": "SDS-PAGE-Elektrophorese (Folien-Wiederholung)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La SDS-PAGE sépare les protéines selon leur taille. Le SDS les dénature ; sous l'effet du champ électrique, les plus petites (masse la plus faible) migrent le plus loin vers le bas.",
+       "en": "SDS-PAGE separates proteins by size. SDS denatures them; under the electric field, the smallest (lowest mass) migrate furthest down.",
+       "de": "Die SDS-PAGE trennt Proteine nach Größe. SDS denaturiert sie; im elektrischen Feld wandern die kleinsten (geringste Masse) am weitesten nach unten."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Exemple : SDS-PAGE de variants de GFP et CA",
+       "en": "Example: SDS-PAGE of GFP and CA variants",
+       "de": "Beispiel: SDS-PAGE von GFP- und CA-Varianten"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"120\" y=\"30\" width=\"340\" height=\"210\" rx=\"4\"/><rect class=\"f2\" x=\"135\" y=\"70\" width=\"40\" height=\"5\"/><text class=\"tm\" x=\"110\" y=\"76\" text-anchor=\"end\" font-size=\"12\">50</text><rect class=\"f2\" x=\"135\" y=\"150\" width=\"40\" height=\"5\"/><text class=\"tm\" x=\"110\" y=\"156\" text-anchor=\"end\" font-size=\"12\">25</text><rect class=\"f2\" x=\"135\" y=\"210\" width=\"40\" height=\"5\"/><text class=\"tm\" x=\"110\" y=\"216\" text-anchor=\"end\" font-size=\"12\">15</text><rect class=\"f1\" x=\"195\" y=\"150\" width=\"40\" height=\"6\"/><rect class=\"f1\" x=\"247\" y=\"150\" width=\"40\" height=\"6\"/><rect class=\"f1\" x=\"299\" y=\"165\" width=\"40\" height=\"6\"/><rect class=\"f1\" x=\"351\" y=\"140\" width=\"40\" height=\"6\"/><rect class=\"f1\" x=\"403\" y=\"210\" width=\"40\" height=\"6\"/><text class=\"t\" x=\"20\" y=\"22\" font-size=\"13\">kDa</text><text class=\"tm\" x=\"290\" y=\"265\" text-anchor=\"middle\" font-size=\"13\" data-k=\"cap\"></text><text class=\"tm\" x=\"470\" y=\"155\" font-size=\"12\" data-k=\"note\"></text></svg>",
+      "labels": {
+       "cap": {
+        "fr": "pistes de variants : chaque bande = une masse ; aucune identité",
+        "en": "variant lanes: each band = a mass; no identity",
+        "de": "Varianten-Spuren: jede Bande = eine Masse; keine Identität"
+       },
+       "note": {
+        "fr": "schéma simplifié",
+        "en": "simplified sketch",
+        "de": "vereinfachte Skizze"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "La SDS-PAGE ne DÉTECTE pas une protéine précise : elle sépare et donne des masses. Pour détecter une protéine donnée, il faut un Western blot (anticorps).",
+       "en": "SDS-PAGE does not DETECT a specific protein: it separates and gives masses. To detect a given protein, a Western blot (antibodies) is needed.",
+       "de": "Die SDS-PAGE WEIST kein bestimmtes Protein NACH: Sie trennt und liefert Massen. Für den Nachweis eines bestimmten Proteins braucht man einen Western Blot (Antikörper)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Anticorps et antigènes",
+     "en": "Antibodies and antigens",
+     "de": "Antikörper und Antigene"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un anticorps reconnaît, par son paratope, une petite région de l'antigène : l'épitope. Un même antigène porte plusieurs épitopes. Les Ac monoclonaux ne reconnaissent qu'un seul épitope ; les Ac polyclonaux sont un mélange de monoclonaux dirigés contre des épitopes différents.",
+       "en": "An antibody recognises, through its paratope, a small region of the antigen: the epitope. One antigen carries several epitopes. Monoclonal Ab recognise a single epitope; polyclonal Ab are a mixture of monoclonals directed against different epitopes.",
+       "de": "Ein Antikörper erkennt mit seinem Paratop einen kleinen Bereich des Antigens: das Epitop. Ein Antigen trägt mehrere Epitope. Monoklonale Ak erkennen nur ein Epitop; polyklonale Ak sind ein Gemisch monoklonaler Ak gegen verschiedene Epitope."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Un antigène, plusieurs épitopes",
+       "en": "One antigen, several epitopes",
+       "de": "Ein Antigen, mehrere Epitope"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse class=\"fl\" cx=\"300\" cy=\"140\" rx=\"90\" ry=\"60\"/><ellipse class=\"s\" cx=\"300\" cy=\"140\" rx=\"90\" ry=\"60\" fill=\"none\" stroke-width=\"2\"/><rect class=\"f3\" x=\"220\" y=\"85\" width=\"18\" height=\"18\"/><polygon class=\"f2\" points=\"365,88 383,88 374,72\"/><circle class=\"f1\" cx=\"300\" cy=\"205\" r=\"10\"/><line class=\"s\" x1=\"160\" y1=\"60\" x2=\"215\" y2=\"88\" stroke-width=\"5\"/><line class=\"s\" x1=\"440\" y1=\"60\" x2=\"385\" y2=\"85\" stroke-width=\"5\"/><line class=\"s\" x1=\"300\" y1=\"250\" x2=\"300\" y2=\"218\" stroke-width=\"5\"/><text class=\"tm\" x=\"300\" y=\"145\" text-anchor=\"middle\" font-size=\"13\" data-k=\"ag\"></text><text class=\"tm\" x=\"40\" y=\"45\" font-size=\"12\" data-k=\"e1\"></text><text class=\"tm\" x=\"430\" y=\"45\" font-size=\"12\" data-k=\"e2\"></text><text class=\"tm\" x=\"330\" y=\"240\" font-size=\"12\" data-k=\"e3\"></text></svg>",
+      "labels": {
+       "ag": {
+        "fr": "antigène (protéine)",
+        "en": "antigen (protein)",
+        "de": "Antigen (Protein)"
+       },
+       "e1": {
+        "fr": "Ac anti-épitope 1",
+        "en": "anti-epitope 1 Ab",
+        "de": "Anti-Epitop-1-Ak"
+       },
+       "e2": {
+        "fr": "Ac anti-épitope 2",
+        "en": "anti-epitope 2 Ab",
+        "de": "Anti-Epitop-2-Ak"
+       },
+       "e3": {
+        "fr": "Ac anti-épitope 3",
+        "en": "anti-epitope 3 Ab",
+        "de": "Anti-Epitop-3-Ak"
+       }
+      },
+      "caption": {
+       "fr": "Polyclonal = les trois à la fois ; monoclonal = un seul d'entre eux.",
+       "en": "Polyclonal = all three together; monoclonal = only one of them.",
+       "de": "Polyklonal = alle drei zusammen; monoklonal = nur einer davon."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Selon la diapo, toutes les protéines sont des antigènes ; les anticorps, étant des protéines, sont eux-mêmes des antigènes : on peut donc diriger des Ac contre d'autres Ac (Ac secondaires).",
+       "en": "According to the slide, all proteins are antigens; antibodies, being proteins, are themselves antigens: so Ab can be raised against other Ab (secondary Ab).",
+       "de": "Laut Folie sind alle Proteine Antigene; Antikörper sind als Proteine selbst Antigene: Man kann also Ak gegen andere Ak richten (Sekundär-Ak)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo dit que les Ac sont « l'assemblage de 2 protéines spécifiques ». Un anticorps (IgG) comporte 4 chaînes polypeptidiques : 2 chaînes lourdes et 2 chaînes légères, reliées par des ponts disulfures. Et « toutes les protéines sont des Ag » est une simplification : une protéine est potentiellement antigénique.",
+       "en": "⚠ The slide says Ab are 'the assembly of 2 specific proteins'. An antibody (IgG) has 4 polypeptide chains: 2 heavy and 2 light chains, linked by disulfide bridges. And 'all proteins are Ag' is a simplification: a protein is potentially antigenic.",
+       "de": "⚠ Die Folie sagt, Ak seien „der Zusammenschluss von 2 spezifischen Proteinen“. Ein Antikörper (IgG) hat 4 Polypeptidketten: 2 schwere und 2 leichte, verbunden durch Disulfidbrücken. Und „alle Proteine sind Ag“ ist eine Vereinfachung: Ein Protein ist potenziell antigen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Immunoprécipitation et Western blot",
+     "en": "Immunoprecipitation and Western blot",
+     "de": "Immunpräzipitation und Western Blot"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'immunoprécipitation (IP) purifie une protéine. En conditions dénaturantes, elle met en avant la présence d'une protéine ; en conditions natives, ses partenaires d'interaction. On utilise des Ac « alourdis » (fixés sur des billes) qui reconnaissent la protéine d'intérêt et l'entraînent au fond du tube ; on se débarrasse du reste. La révélation se fait ensuite par Western blot avec des Ac contre la protéine d'intérêt (± contre ses partenaires potentiels).",
+       "en": "Immunoprecipitation (IP) purifies a protein. Under denaturing conditions, it shows the presence of a protein; under native conditions, its interaction partners. 'Weighted' Ab (bound to beads) recognise the protein of interest and drag it to the bottom of the tube; the rest is discarded. Detection is then done by Western blot with Ab against the protein of interest (± against its potential partners).",
+       "de": "Die Immunpräzipitation (IP) reinigt ein Protein. Unter denaturierenden Bedingungen zeigt sie die Anwesenheit eines Proteins, unter nativen seine Interaktionspartner. „Beschwerte“ Ak (an Kügelchen gebunden) erkennen das Zielprotein und ziehen es auf den Röhrchenboden; der Rest wird verworfen. Der Nachweis erfolgt dann per Western Blot mit Ak gegen das Zielprotein (± gegen mögliche Partner)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Le Western blot",
+       "en": "The Western blot",
+       "de": "Der Western Blot"
+      },
+      "steps": [
+       {
+        "fr": "1. Électrophorèse (SDS-PAGE)",
+        "en": "1. Electrophoresis (SDS-PAGE)",
+        "de": "1. Elektrophorese (SDS-PAGE)"
+       },
+       {
+        "fr": "2. Transfert sur membrane",
+        "en": "2. Transfer to membrane",
+        "de": "2. Transfer auf Membran"
+       },
+       {
+        "fr": "3. Ac primaire contre la protéine",
+        "en": "3. Primary Ab against the protein",
+        "de": "3. Primär-Ak gegen das Protein"
+       },
+       {
+        "fr": "4. Ac secondaire anti-Ac primaire → apparition d'une bande",
+        "en": "4. Secondary anti-primary Ab → a band appears",
+        "de": "4. Sekundär-Ak gegen Primär-Ak → eine Bande erscheint"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le WB est semi-quantitatif : on ne peut pas déterminer la quantité précise de protéine, mais on peut dire s'il y en a plus ou moins que dans un autre puits.",
+       "en": "The WB is semi-quantitative: the exact amount of protein cannot be determined, but one can say whether there is more or less than in another lane.",
+       "de": "Der WB ist semiquantitativ: Die genaue Proteinmenge lässt sich nicht bestimmen, aber man kann sagen, ob mehr oder weniger als in einer anderen Spur vorhanden ist."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le schéma de la diapo numérote les étapes du WB « 1) Électrophorèse, 2) Immunoprécipitation, 3) Ac secondaires ». L'étape 2 d'un Western blot est le TRANSFERT sur membrane ; l'immunoprécipitation est une technique distincte, qui peut précéder un WB mais n'en fait pas partie.",
+       "en": "⚠ The slide's diagram numbers the WB steps '1) Electrophoresis, 2) Immunoprecipitation, 3) Secondary Ab'. Step 2 of a Western blot is TRANSFER to a membrane; immunoprecipitation is a separate technique, which can precede a WB but is not part of it.",
+       "de": "⚠ Das Folienschema nummeriert die WB-Schritte „1) Elektrophorese, 2) Immunpräzipitation, 3) Sekundär-Ak“. Schritt 2 eines Western Blots ist der TRANSFER auf eine Membran; die Immunpräzipitation ist eine eigene Technik, die einem WB vorausgehen kann, aber nicht dazugehört."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Exercice Q4C : « l'immunoprécipitation utilise un champ électrique » → FAUX (c'est l'électrophorèse) ; Q4D : Ac alourdis → VRAI.",
+       "en": "Exercise Q4C: 'immunoprecipitation uses an electric field' → FALSE (that is electrophoresis); Q4D: weighted Ab → TRUE.",
+       "de": "Übung F4C: „die Immunpräzipitation nutzt ein elektrisches Feld“ → FALSCH (das ist die Elektrophorese); F4D: beschwerte Ak → RICHTIG."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exemple d'analyse : BLCAP et Rb (IP + Western blot)",
+     "en": "Worked analysis: BLCAP and Rb (IP + Western blot)",
+     "de": "Analysebeispiel: BLCAP und Rb (IP + Western Blot)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Contexte : le gène BLCAP produirait une protéine suppresseur de tumeurs. On l'étudie dans des cellules de cancer du col de l'utérus (HeLa). Hypothèse : BLCAP agirait avec la protéine Rb ; cette interaction permettrait la mort des cellules cancéreuses si Rb n'est pas phosphorylée (la forme phosphorylée s'appelle pRb).",
+       "en": "Context: the BLCAP gene is thought to encode a tumour-suppressor protein. It is studied in cervical cancer cells (HeLa). Hypothesis: BLCAP acts together with the Rb protein; this interaction would allow cancer-cell death if Rb is not phosphorylated (the phosphorylated form is called pRb).",
+       "de": "Kontext: Das Gen BLCAP soll ein Tumorsuppressorprotein codieren. Es wird in Gebärmutterhalskrebszellen (HeLa) untersucht. Hypothese: BLCAP wirkt mit dem Protein Rb zusammen; diese Interaktion würde den Tod der Krebszellen ermöglichen, wenn Rb nicht phosphoryliert ist (die phosphorylierte Form heißt pRb)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Expérience : cellules HeLa avec (+) ou sans (−) Flag-BLCAP (BLCAP fusionnée à l'étiquette Flag). Immunoprécipitation anti-Flag dans les deux cas, puis Western blot (IB) avec trois anticorps : anti-Flag, anti-pRb, anti-Rb1.",
+       "en": "Experiment: HeLa cells with (+) or without (−) Flag-BLCAP (BLCAP fused to the Flag tag). Anti-Flag immunoprecipitation in both cases, then Western blot (IB) with three antibodies: anti-Flag, anti-pRb, anti-Rb1.",
+       "de": "Experiment: HeLa-Zellen mit (+) oder ohne (−) Flag-BLCAP (BLCAP mit Flag-Tag fusioniert). Anti-Flag-Immunpräzipitation in beiden Fällen, dann Western Blot (IB) mit drei Antikörpern: Anti-Flag, Anti-pRb, Anti-Rb1."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Résultat (schéma reconstitué d'après la correction)",
+       "en": "Result (sketch reconstructed from the answer key)",
+       "de": "Ergebnis (aus der Lösung rekonstruierte Skizze)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"t\" x=\"330\" y=\"30\" text-anchor=\"middle\" font-size=\"14\">−</text><text class=\"t\" x=\"430\" y=\"30\" text-anchor=\"middle\" font-size=\"14\">+</text><text class=\"tm\" x=\"20\" y=\"30\" font-size=\"13\">Flag-BLCAP</text><text class=\"tm\" x=\"20\" y=\"60\" font-size=\"13\" data-k=\"ip\"></text><text class=\"t\" x=\"330\" y=\"60\" text-anchor=\"middle\" font-size=\"14\">+</text><text class=\"t\" x=\"430\" y=\"60\" text-anchor=\"middle\" font-size=\"14\">+</text><rect class=\"fl\" x=\"280\" y=\"85\" width=\"200\" height=\"34\" rx=\"3\"/><text class=\"tm\" x=\"20\" y=\"107\" font-size=\"13\">IB : anti-Flag</text><rect class=\"fl\" x=\"280\" y=\"135\" width=\"200\" height=\"34\" rx=\"3\"/><text class=\"tm\" x=\"20\" y=\"157\" font-size=\"13\">IB : anti-pRb</text><rect class=\"fl\" x=\"280\" y=\"185\" width=\"200\" height=\"34\" rx=\"3\"/><text class=\"tm\" x=\"20\" y=\"207\" font-size=\"13\">IB : anti-Rb1</text><rect class=\"f1\" x=\"405\" y=\"98\" width=\"50\" height=\"9\" rx=\"2\"/><rect class=\"f1\" x=\"405\" y=\"148\" width=\"50\" height=\"9\" rx=\"2\"/><rect class=\"f1\" x=\"405\" y=\"198\" width=\"50\" height=\"9\" rx=\"2\"/><text class=\"tm\" x=\"490\" y=\"106\" font-size=\"12\">BLCAP-Flag</text><text class=\"tm\" x=\"490\" y=\"156\" font-size=\"12\">pRb</text><text class=\"tm\" x=\"490\" y=\"206\" font-size=\"12\">Rb1</text><text class=\"tm\" x=\"300\" y=\"250\" text-anchor=\"middle\" font-size=\"12\" data-k=\"cap\"></text></svg>",
+      "labels": {
+       "ip": {
+        "fr": "IP : anti-Flag",
+        "en": "IP: anti-Flag",
+        "de": "IP: Anti-Flag"
+       },
+       "cap": {
+        "fr": "bandes seulement dans la colonne + : BLCAP, pRb et Rb1 co-immunoprécipitent",
+        "en": "bands only in the + lane: BLCAP, pRb and Rb1 co-immunoprecipitate",
+        "de": "Banden nur in der +-Spur: BLCAP, pRb und Rb1 ko-immunpräzipitieren"
+       }
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Raisonnement",
+       "en": "Reasoning",
+       "de": "Überlegung"
+      },
+      "steps": [
+       {
+        "fr": "Colonne − : pas de Flag → l'IP anti-Flag ne ramène rien → aucune bande (témoin)",
+        "en": "Lane −: no Flag → anti-Flag IP pulls down nothing → no band (control)",
+        "de": "Spur −: kein Flag → Anti-Flag-IP zieht nichts herunter → keine Bande (Kontrolle)"
+       },
+       {
+        "fr": "Colonne + : bande anti-Flag → BLCAP a bien été purifiée",
+        "en": "Lane +: anti-Flag band → BLCAP was purified",
+        "de": "Spur +: Anti-Flag-Bande → BLCAP wurde gereinigt"
+       },
+       {
+        "fr": "Bandes pRb et Rb1 dans la colonne + → elles ont été entraînées AVEC BLCAP",
+        "en": "pRb and Rb1 bands in lane + → they were pulled down WITH BLCAP",
+        "de": "pRb- und Rb1-Banden in Spur + → sie wurden MIT BLCAP heruntergezogen"
+       },
+       {
+        "fr": "Conclusion : BLCAP interagit avec Rb1 ET avec pRb",
+        "en": "Conclusion: BLCAP interacts with Rb1 AND with pRb",
+        "de": "Schluss: BLCAP interagiert mit Rb1 UND mit pRb"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Question",
+        "en": "Question",
+        "de": "Frage"
+       },
+       {
+        "fr": "Réponse de la diapo",
+        "en": "Slide's answer",
+        "de": "Antwort der Folie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Q1 : présence des protéines",
+         "en": "Q1: presence of proteins",
+         "de": "F1: Vorhandensein der Proteine"
+        },
+        {
+         "fr": "A, C, E — BLCAP seulement en colonne 2 ; pRb et Rb1 en quantités égales ; une IP anti-Rb aurait détecté Rb en colonne 1 (Rb endogène présente dans les HeLa)",
+         "en": "A, C, E — BLCAP only in lane 2; pRb and Rb1 in equal amounts; an anti-Rb IP would have detected Rb in lane 1 (endogenous Rb present in HeLa)",
+         "de": "A, C, E — BLCAP nur in Spur 2; pRb und Rb1 in gleicher Menge; eine Anti-Rb-IP hätte Rb in Spur 1 nachgewiesen (endogenes Rb in HeLa)"
+        }
+       ],
+       [
+        {
+         "fr": "Q2 : interactions",
+         "en": "Q2: interactions",
+         "de": "F2: Interaktionen"
+        },
+        {
+         "fr": "B — BLCAP interagit avec Rb1 et pRb (et c'est la protéine, pas le gène, qui interagit)",
+         "en": "B — BLCAP interacts with Rb1 and pRb (and it is the protein, not the gene, that interacts)",
+         "de": "B — BLCAP interagiert mit Rb1 und pRb (und es ist das Protein, nicht das Gen, das interagiert)"
+        }
+       ],
+       [
+        {
+         "fr": "Q3 : BLCAP bon candidat anti-tumoral ?",
+         "en": "Q3: BLCAP a good anti-tumour candidate?",
+         "de": "F3: BLCAP guter Antitumor-Kandidat?"
+        },
+        {
+         "fr": "oui, à nuancer : elle lie Rb (effet anti-tumoral) mais aussi pRb, qui ne permet pas la mort des cellules cancéreuses",
+         "en": "yes, with nuance: it binds Rb (anti-tumour effect) but also pRb, which does not allow cancer-cell death",
+         "de": "ja, mit Einschränkung: Es bindet Rb (Antitumorwirkung), aber auch pRb, das den Krebszelltod nicht ermöglicht"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Q1C (« pRb et Rb1 sont présentes en quantité égale », compté vrai) et Q1D (« plus présentes que BLCAP », compté faux) supposent qu'on compare l'intensité de bandes révélées par des anticorps DIFFÉRENTS. Un WB étant semi-quantitatif et chaque Ac ayant sa propre affinité, ces comparaisons entre protéines différentes ne sont pas fiables : on ne compare que la même protéine entre colonnes.",
+       "en": "⚠ Q1C ('pRb and Rb1 are present in equal amounts', counted true) and Q1D ('more present than BLCAP', counted false) assume comparing intensities of bands revealed by DIFFERENT antibodies. As a WB is semi-quantitative and each Ab has its own affinity, such comparisons between different proteins are not reliable: only the same protein can be compared between lanes.",
+       "de": "⚠ F1C („pRb und Rb1 sind in gleicher Menge vorhanden“, als richtig gewertet) und F1D („stärker vorhanden als BLCAP“, als falsch gewertet) setzen voraus, dass man Bandenintensitäten vergleicht, die mit VERSCHIEDENEN Antikörpern sichtbar gemacht wurden. Da der WB semiquantitativ ist und jeder Ak eine eigene Affinität hat, sind solche Vergleiche zwischen verschiedenen Proteinen nicht verlässlich: Man vergleicht nur dasselbe Protein zwischen Spuren."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercices de la diapo et applications",
+     "en": "Slide exercises and applications",
+     "de": "Übungen der Folie und Anwendungen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Exercice",
+        "en": "Exercise",
+        "de": "Übung"
+       },
+       {
+        "fr": "Réponses",
+        "en": "Answers",
+        "de": "Lösung"
+       },
+       {
+        "fr": "Points clés",
+        "en": "Key points",
+        "de": "Kernpunkte"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Q1 glucides et lipides",
+         "en": "Q1 carbohydrates and lipids",
+         "de": "F1 Kohlenhydrate und Lipide"
+        },
+        {
+         "fr": "B, C, E",
+         "en": "B, C, E",
+         "de": "B, C, E"
+        },
+        {
+         "fr": "A : un ose n'est pas hydrolysable ; D : tête hydrophile, queue hydrophobe",
+         "en": "A: an ose is not hydrolysable; D: hydrophilic head, hydrophobic tail",
+         "de": "A: eine Ose ist nicht hydrolysierbar; D: hydrophiler Kopf, hydrophober Schwanz"
+        }
+       ],
+       [
+        {
+         "fr": "Q2 composition d'un AA",
+         "en": "Q2 composition of an AA",
+         "de": "F2 Aufbau einer AS"
+        },
+        {
+         "fr": "A, B, E",
+         "en": "A, B, E",
+         "de": "A, B, E"
+        },
+        {
+         "fr": "pas de « groupement OH » propre à tous les AA, pas d'acide gras",
+         "en": "no 'OH group' common to all AA, no fatty acid",
+         "de": "keine allen AS gemeinsame „OH-Gruppe“, keine Fettsäure"
+        }
+       ],
+       [
+        {
+         "fr": "Q3 structure des protéines",
+         "en": "Q3 protein structure",
+         "de": "F3 Proteinstruktur"
+        },
+        {
+         "fr": "A, D",
+         "en": "A, D",
+         "de": "A, D"
+        },
+        {
+         "fr": "secondaire/tertiaire inversées dans B et C ; E = liaison hydrogène",
+         "en": "secondary/tertiary swapped in B and C; E = hydrogen bond",
+         "de": "sekundär/tertiär in B und C vertauscht; E = Wasserstoffbrücke"
+        }
+       ],
+       [
+        {
+         "fr": "Q4 méthodes d'étude",
+         "en": "Q4 study methods",
+         "de": "F4 Untersuchungsmethoden"
+        },
+        {
+         "fr": "A, D",
+         "en": "A, D",
+         "de": "A, D"
+        },
+        {
+         "fr": "SDS-PAGE ne détecte pas ; IP sans champ électrique ; dénaturant ≠ casse tout",
+         "en": "SDS-PAGE does not detect; IP without electric field; denaturant ≠ breaks everything",
+         "de": "SDS-PAGE weist nicht nach; IP ohne elektrisches Feld; Denaturierungsmittel ≠ bricht alles"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La diapo termine sur deux applications de la biochimie : l'immunofluorescence (protéines repérées par des Ac fluorescents dans les cellules) et l'immunohistochimie (protéines repérées dans des coupes de tissus).",
+       "en": "The slide ends with two applications of biochemistry: immunofluorescence (proteins located by fluorescent Ab in cells) and immunohistochemistry (proteins located in tissue sections).",
+       "de": "Die Folie endet mit zwei Anwendungen der Biochemie: Immunfluoreszenz (Proteine in Zellen mit fluoreszierenden Ak lokalisiert) und Immunhistochemie (Proteine in Gewebeschnitten lokalisiert)."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Oses non hydrolysables (aldoses, cétoses) ; osides hydrolysables (holosides, hétérosides).",
+    "en": "Oses non-hydrolysable (aldoses, ketoses); osides hydrolysable (holosides, heterosides).",
+    "de": "Osen nicht hydrolysierbar (Aldosen, Ketosen); Oside hydrolysierbar (Holoside, Heteroside)."
+   },
+   {
+    "fr": "Série D/L : OH du dernier carbone asymétrique à droite = D, à gauche = L.",
+    "en": "D/L series: OH of the last asymmetric carbon on the right = D, on the left = L.",
+    "de": "D/L-Reihe: OH am letzten asymmetrischen C rechts = D, links = L."
+   },
+   {
+    "fr": "Glycémie à jeun 0,70–1,10 g/L ; insuline des cellules β ; type 1 = auto-immun, type 2 = insulinorésistance (≈ 90 %).",
+    "en": "Fasting glucose 0.70–1.10 g/L; insulin from β cells; type 1 = autoimmune, type 2 = insulin resistance (≈ 90 %).",
+    "de": "Nüchternblutzucker 0,70–1,10 g/L; Insulin aus β-Zellen; Typ 1 = autoimmun, Typ 2 = Insulinresistenz (≈ 90 %)."
+   },
+   {
+    "fr": "Lipides amphiphiles : tête hydrophile, queue hydrophobe → micelles, liposomes, bicouches.",
+    "en": "Amphiphilic lipids: hydrophilic head, hydrophobic tail → micelles, liposomes, bilayers.",
+    "de": "Amphiphile Lipide: hydrophiler Kopf, hydrophober Schwanz → Mizellen, Liposomen, Doppelschichten."
+   },
+   {
+    "fr": "Acide gras : 4–24 C, –COOH, surtout estérifié ; saturé / mono- / poly-insaturé.",
+    "en": "Fatty acid: 4–24 C, –COOH, mostly esterified; saturated / mono- / polyunsaturated.",
+    "de": "Fettsäure: 4–24 C, –COOH, meist verestert; gesättigt / einfach / mehrfach ungesättigt."
+   },
+   {
+    "fr": "AA = amine + carboxyle + R ; classés par nature de R et par polarité.",
+    "en": "AA = amine + carboxyl + R; classed by nature of R and by polarity.",
+    "de": "AS = Amin + Carboxyl + R; eingeteilt nach Art von R und nach Polarität."
+   },
+   {
+    "fr": "Peptide < 100 AA < protéine ; 4 niveaux : primaire, secondaire (local), tertiaire (1 chaîne), quaternaire (plusieurs chaînes).",
+    "en": "Peptide < 100 AA < protein; 4 levels: primary, secondary (local), tertiary (1 chain), quaternary (several chains).",
+    "de": "Peptid < 100 AS < Protein; 4 Ebenen: primär, sekundär (lokal), tertiär (1 Kette), quartär (mehrere Ketten)."
+   },
+   {
+    "fr": "Liaisons covalentes : peptidique, disulfure ; non covalentes : hydrogène, ionique, hydrophobe.",
+    "en": "Covalent bonds: peptide, disulfide; non-covalent: hydrogen, ionic, hydrophobic.",
+    "de": "Kovalente Bindungen: Peptid, Disulfid; nichtkovalent: Wasserstoff, ionisch, hydrophob."
+   },
+   {
+    "fr": "SDS-PAGE sépare selon la taille mais ne détecte pas une protéine précise (→ Western blot).",
+    "en": "SDS-PAGE separates by size but does not detect a specific protein (→ Western blot).",
+    "de": "SDS-PAGE trennt nach Größe, weist aber kein bestimmtes Protein nach (→ Western Blot)."
+   },
+   {
+    "fr": "Monoclonal = 1 épitope ; polyclonal = plusieurs ; IP native = partenaires ; WB semi-quantitatif.",
+    "en": "Monoclonal = 1 epitope; polyclonal = several; native IP = partners; WB semi-quantitative.",
+    "de": "Monoklonal = 1 Epitop; polyklonal = mehrere; native IP = Partner; WB semiquantitativ."
+   },
+   {
+    "fr": "BLCAP co-immunoprécipite Rb1 et pRb : elle interagit avec les deux formes.",
+    "en": "BLCAP co-immunoprecipitates Rb1 and pRb: it interacts with both forms.",
+    "de": "BLCAP ko-immunpräzipitiert Rb1 und pRb: Es interagiert mit beiden Formen."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Lipides — sphingomyéline",
+    "claim": {
+     "fr": "La sphingomyéline « constitue 30 % de la membrane plasmique » ; sa perte caractérise la sclérose en plaques.",
+     "en": "Sphingomyelin 'makes up 30 % of the plasma membrane'; its loss characterises multiple sclerosis.",
+     "de": "Sphingomyelin „macht 30 % der Plasmamembran aus“; sein Verlust kennzeichnet die MS."
+    },
+    "fix": {
+     "fr": "Proportion variable (souvent ~10–20 % des lipides membranaires) ; la SEP est une démyélinisation inflammatoire (perte de la gaine de myéline).",
+     "en": "Variable proportion (often ~10–20 % of membrane lipids); MS is inflammatory demyelination (loss of the myelin sheath).",
+     "de": "Variabler Anteil (oft ~10–20 % der Membranlipide); MS ist eine entzündliche Demyelinisierung (Verlust der Myelinscheide)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Structure des protéines",
+    "claim": {
+     "fr": "Domaine = « démarcation structurale visible à l'œil nu ».",
+     "en": "Domain = 'structural demarcation visible to the naked eye'.",
+     "de": "Domäne = „mit bloßem Auge sichtbare strukturelle Abgrenzung“."
+    },
+    "fix": {
+     "fr": "Un domaine est une région compacte, à repliement autonome, d'une chaîne ; rien n'est visible à l'œil nu.",
+     "en": "A domain is a compact, autonomously folding region of a chain; nothing is visible to the naked eye.",
+     "de": "Eine Domäne ist ein kompakter, eigenständig faltender Bereich einer Kette; nichts ist mit bloßem Auge sichtbar."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Tableau des liaisons — « Ne pas confondre »",
+    "claim": {
+     "fr": "Réducteur : « on casse toutes les liaisons (faibles et fortes) ».",
+     "en": "Reducing agent: 'breaks all bonds (weak and strong)'.",
+     "de": "Reduktionsmittel: „bricht alle Bindungen (schwache und starke)“."
+    },
+    "fix": {
+     "fr": "Un réducteur (DTT, β-mercaptoéthanol) ne coupe que les ponts disulfures ; les liaisons peptidiques restent intactes.",
+     "en": "A reducing agent (DTT, β-mercaptoethanol) only cuts disulfide bridges; peptide bonds stay intact.",
+     "de": "Ein Reduktionsmittel (DTT, β-Mercaptoethanol) spaltet nur Disulfidbrücken; Peptidbindungen bleiben intakt."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Tableau des liaisons",
+    "claim": {
+     "fr": "SDS = « détergent hydrophobe ».",
+     "en": "SDS = 'hydrophobic detergent'.",
+     "de": "SDS = „hydrophobes Detergens“."
+    },
+    "fix": {
+     "fr": "Détergent amphiphile anionique.",
+     "en": "Anionic amphiphilic detergent.",
+     "de": "Anionisches amphiphiles Detergens."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Anticorps et antigènes",
+    "claim": {
+     "fr": "Les Ac sont « l'assemblage de 2 protéines spécifiques » ; « toutes les protéines sont des Ag ».",
+     "en": "Ab are 'the assembly of 2 specific proteins'; 'all proteins are Ag'.",
+     "de": "Ak sind „der Zusammenschluss von 2 spezifischen Proteinen“; „alle Proteine sind Ag“."
+    },
+    "fix": {
+     "fr": "Un Ac (IgG) = 4 chaînes (2 lourdes + 2 légères) ; une protéine est potentiellement antigénique.",
+     "en": "An Ab (IgG) = 4 chains (2 heavy + 2 light); a protein is potentially antigenic.",
+     "de": "Ein Ak (IgG) = 4 Ketten (2 schwere + 2 leichte); ein Protein ist potenziell antigen."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Schéma du Western blot",
+    "claim": {
+     "fr": "Étapes : « 1) Électrophorèse 2) Immunoprécipitation 3) Ac secondaires ».",
+     "en": "Steps: '1) Electrophoresis 2) Immunoprecipitation 3) Secondary Ab'.",
+     "de": "Schritte: „1) Elektrophorese 2) Immunpräzipitation 3) Sekundär-Ak“."
+    },
+    "fix": {
+     "fr": "Étape 2 = transfert sur membrane ; l'IP n'est pas une étape du WB.",
+     "en": "Step 2 = transfer to membrane; IP is not a WB step.",
+     "de": "Schritt 2 = Transfer auf Membran; die IP ist kein WB-Schritt."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Exemple BLCAP, Q1C/Q1D",
+    "claim": {
+     "fr": "« pRb et Rb1 en quantité égale » (vrai) ; « plus présentes que BLCAP » (faux).",
+     "en": "'pRb and Rb1 in equal amounts' (true); 'more present than BLCAP' (false).",
+     "de": "„pRb und Rb1 in gleicher Menge“ (richtig); „stärker vorhanden als BLCAP“ (falsch)."
+    },
+    "fix": {
+     "fr": "Comparer des bandes révélées par des Ac différents n'est pas fiable (WB semi-quantitatif, affinités différentes) : ces items ne sont pas décidables.",
+     "en": "Comparing bands revealed by different Ab is not reliable (semi-quantitative WB, different affinities): these items cannot be decided.",
+     "de": "Banden verschiedener Ak zu vergleichen ist nicht verlässlich (semiquantitativer WB, unterschiedliche Affinitäten): diese Items sind nicht entscheidbar."
+    },
+    "kind": "key"
+   },
+   {
+    "where": "Acides gras",
+    "claim": {
+     "fr": "Les acides gras « ont un nombre pair de carbones ».",
+     "en": "Fatty acids 'have an even number of carbons'.",
+     "de": "Fettsäuren „haben eine gerade Anzahl von C-Atomen“."
+    },
+    "fix": {
+     "fr": "Le plus souvent pair ; des acides gras à nombre impair existent en petite quantité.",
+     "en": "Usually even; odd-chain fatty acids exist in small amounts.",
+     "de": "Meist gerade; ungeradzahlige Fettsäuren kommen in geringen Mengen vor."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
  "items": [
   {
    "chapter": {

@@ -66,12 +66,1780 @@
    "de": "Abbau: Ubiquitinierung (E1 ×2, E2 ≈35, E3 ≈600, E4), dann zytosolisches 26S-Proteasom; ERAD für ER-Proteine (Dislocons, HRD1, p97)."
   },
   {
-   "fr": "Hsp70 dans le cancer : abondante, anti-apoptotique, inhibe la sénescence, corrélée à l’agressivité ; cible d’inhibiteurs et d’anticorps (épitope TDK).",
-   "en": "Hsp70 in cancer: abundant, anti-apoptotic, inhibits senescence, correlates with aggressiveness; target of inhibitors and antibodies (TDK epitope).",
-   "de": "Hsp70 bei Krebs: reichlich, antiapoptotisch, hemmt Seneszenz, korreliert mit Aggressivität; Ziel von Inhibitoren und Antikörpern (TDK-Epitop)."
+   "fr": "Hsp70 dans le cancer : abondante, anti-apoptotique, inhibe la sénescence, corrélée à l’agressivité ; cible d’inhibiteurs et d’anticorps (épitope TKD).",
+   "en": "Hsp70 in cancer: abundant, anti-apoptotic, inhibits senescence, correlates with aggressiveness; target of inhibitors and antibodies (TKD epitope).",
+   "de": "Hsp70 bei Krebs: reichlich, antiapoptotisch, hemmt Seneszenz, korreliert mit Aggressivität; Ziel von Inhibitoren und Antikörpern (TKD-Epitop)."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Correction du poly Repliement : méthodes, réponses et pièges",
+   "en": "Folding booklet correction: methods, answers and traps",
+   "de": "Korrektur des Faltungsheftes: Methoden, Antworten und Fallen"
+  },
+  "intro": {
+   "fr": "Ce chapitre exploite la correction des 35 QCM sur le repliement. Il montre comment reconstruire des réponses fiables à partir des justifications (l’export est désordonné), puis enseigne les méthodes qui reviennent : propositions négatives, mots absolus, chiffres, états d’affinité, compartiments et chaînes d’événements. Il signale aussi les affirmations inexactes de la correction.",
+   "en": "This chapter uses the correction of the 35 folding QCMs. It shows how to rebuild reliable answers from the justifications (the export is out of order), then teaches the recurring methods: negative statements, absolute words, numbers, affinity states, compartments and chains of events. It also flags the correction’s inaccurate statements.",
+   "de": "Dieses Kapitel nutzt die Korrektur der 35 Faltungs-QCMs. Es zeigt, wie man aus den Begründungen verlässliche Antworten rekonstruiert (der Export ist ungeordnet), und lehrt die wiederkehrenden Methoden: verneinte Aussagen, absolute Wörter, Zahlen, Affinitätszustände, Kompartimente und Ereignisketten. Außerdem markiert es ungenaue Aussagen der Korrektur."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Lire cette correction : reconstruire les réponses",
+     "en": "Reading this correction: rebuilding the answers",
+     "de": "Diese Korrektur lesen: Antworten rekonstruieren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La correction donne, pour chaque proposition, une phrase de justification puis une ligne « Réponses vraies ». Dans l’export du fichier, les blocs sont mélangés : une ligne « Réponses vraies » se retrouve souvent sous une autre question. La méthode sûre est donc de reconstruire chaque réponse à partir des justifications, proposition par proposition.",
+       "en": "For each statement the correction gives a justification sentence, then a ‘True answers’ line. In the exported file the blocks are shuffled: a ‘True answers’ line often ends up under another question. The safe method is therefore to rebuild each answer from the justifications, statement by statement.",
+       "de": "Die Korrektur gibt zu jeder Aussage einen Begründungssatz und dann eine Zeile „Richtige Antworten“. Im exportierten File sind die Blöcke durcheinander: Eine solche Zeile steht oft unter einer anderen Frage. Sicher ist daher, jede Antwort Aussage für Aussage aus den Begründungen zu rekonstruieren."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Reconstruire une réponse",
+       "en": "Rebuilding an answer",
+       "de": "Eine Antwort rekonstruieren"
+      },
+      "steps": [
+       {
+        "fr": "Lire la justification de chaque item (A à E)",
+        "en": "Read the justification of each item (A to E)",
+        "de": "Begründung jedes Items (A bis E) lesen"
+       },
+       {
+        "fr": "Si elle répète l’item à l’affirmatif → item vrai",
+        "en": "If it repeats the item in the affirmative → item true",
+        "de": "Wiederholt sie das Item bejahend → richtig"
+       },
+       {
+        "fr": "Si elle le contredit ou le corrige → item faux",
+        "en": "If it contradicts or corrects it → item false",
+        "de": "Widerspricht oder korrigiert sie es → falsch"
+       },
+       {
+        "fr": "Comparer avec la ligne « Réponses vraies » la plus proche",
+        "en": "Compare with the nearest ‘True answers’ line",
+        "de": "Mit der nächsten Zeile „Richtige Antworten“ vergleichen"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Question",
+        "en": "Question",
+        "de": "Frage"
+       },
+       {
+        "fr": "Réponses vraies (reconstruites)",
+        "en": "True answers (rebuilt)",
+        "de": "Richtige Antworten (rekonstruiert)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "A, B, D",
+         "en": "A, B, D",
+         "de": "A, B, D"
+        }
+       ],
+       [
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "B, E",
+         "en": "B, E",
+         "de": "B, E"
+        }
+       ],
+       [
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "D",
+         "en": "D",
+         "de": "D"
+        }
+       ],
+       [
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "A, B, C, E",
+         "en": "A, B, C, E",
+         "de": "A, B, C, E"
+        }
+       ],
+       [
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "B, C, E",
+         "en": "B, C, E",
+         "de": "B, C, E"
+        }
+       ],
+       [
+        {
+         "fr": "6",
+         "en": "6",
+         "de": "6"
+        },
+        {
+         "fr": "A, B",
+         "en": "A, B",
+         "de": "A, B"
+        }
+       ],
+       [
+        {
+         "fr": "7",
+         "en": "7",
+         "de": "7"
+        },
+        {
+         "fr": "E",
+         "en": "E",
+         "de": "E"
+        }
+       ],
+       [
+        {
+         "fr": "8",
+         "en": "8",
+         "de": "8"
+        },
+        {
+         "fr": "B, C, D, E",
+         "en": "B, C, D, E",
+         "de": "B, C, D, E"
+        }
+       ],
+       [
+        {
+         "fr": "9",
+         "en": "9",
+         "de": "9"
+        },
+        {
+         "fr": "D, E",
+         "en": "D, E",
+         "de": "D, E"
+        }
+       ],
+       [
+        {
+         "fr": "10",
+         "en": "10",
+         "de": "10"
+        },
+        {
+         "fr": "E",
+         "en": "E",
+         "de": "E"
+        }
+       ],
+       [
+        {
+         "fr": "11",
+         "en": "11",
+         "de": "11"
+        },
+        {
+         "fr": "B, C, D, E",
+         "en": "B, C, D, E",
+         "de": "B, C, D, E"
+        }
+       ],
+       [
+        {
+         "fr": "12",
+         "en": "12",
+         "de": "12"
+        },
+        {
+         "fr": "A, B, E",
+         "en": "A, B, E",
+         "de": "A, B, E"
+        }
+       ],
+       [
+        {
+         "fr": "13",
+         "en": "13",
+         "de": "13"
+        },
+        {
+         "fr": "C, E",
+         "en": "C, E",
+         "de": "C, E"
+        }
+       ],
+       [
+        {
+         "fr": "14",
+         "en": "14",
+         "de": "14"
+        },
+        {
+         "fr": "A, C, D",
+         "en": "A, C, D",
+         "de": "A, C, D"
+        }
+       ],
+       [
+        {
+         "fr": "15",
+         "en": "15",
+         "de": "15"
+        },
+        {
+         "fr": "C",
+         "en": "C",
+         "de": "C"
+        }
+       ],
+       [
+        {
+         "fr": "16",
+         "en": "16",
+         "de": "16"
+        },
+        {
+         "fr": "A, C, D",
+         "en": "A, C, D",
+         "de": "A, C, D"
+        }
+       ],
+       [
+        {
+         "fr": "17",
+         "en": "17",
+         "de": "17"
+        },
+        {
+         "fr": "B, C",
+         "en": "B, C",
+         "de": "B, C"
+        }
+       ],
+       [
+        {
+         "fr": "18",
+         "en": "18",
+         "de": "18"
+        },
+        {
+         "fr": "A, C, D, E",
+         "en": "A, C, D, E",
+         "de": "A, C, D, E"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Question",
+        "en": "Question",
+        "de": "Frage"
+       },
+       {
+        "fr": "Réponses vraies (reconstruites)",
+        "en": "True answers (rebuilt)",
+        "de": "Richtige Antworten (rekonstruiert)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "19",
+         "en": "19",
+         "de": "19"
+        },
+        {
+         "fr": "A, D, E",
+         "en": "A, D, E",
+         "de": "A, D, E"
+        }
+       ],
+       [
+        {
+         "fr": "20",
+         "en": "20",
+         "de": "20"
+        },
+        {
+         "fr": "B, D",
+         "en": "B, D",
+         "de": "B, D"
+        }
+       ],
+       [
+        {
+         "fr": "21",
+         "en": "21",
+         "de": "21"
+        },
+        {
+         "fr": "A, B, C, E",
+         "en": "A, B, C, E",
+         "de": "A, B, C, E"
+        }
+       ],
+       [
+        {
+         "fr": "22",
+         "en": "22",
+         "de": "22"
+        },
+        {
+         "fr": "B, C, D, E",
+         "en": "B, C, D, E",
+         "de": "B, C, D, E"
+        }
+       ],
+       [
+        {
+         "fr": "23",
+         "en": "23",
+         "de": "23"
+        },
+        {
+         "fr": "C",
+         "en": "C",
+         "de": "C"
+        }
+       ],
+       [
+        {
+         "fr": "24",
+         "en": "24",
+         "de": "24"
+        },
+        {
+         "fr": "A, B, E",
+         "en": "A, B, E",
+         "de": "A, B, E"
+        }
+       ],
+       [
+        {
+         "fr": "25",
+         "en": "25",
+         "de": "25"
+        },
+        {
+         "fr": "C, D",
+         "en": "C, D",
+         "de": "C, D"
+        }
+       ],
+       [
+        {
+         "fr": "26",
+         "en": "26",
+         "de": "26"
+        },
+        {
+         "fr": "B, C, D",
+         "en": "B, C, D",
+         "de": "B, C, D"
+        }
+       ],
+       [
+        {
+         "fr": "27",
+         "en": "27",
+         "de": "27"
+        },
+        {
+         "fr": "C, D",
+         "en": "C, D",
+         "de": "C, D"
+        }
+       ],
+       [
+        {
+         "fr": "28",
+         "en": "28",
+         "de": "28"
+        },
+        {
+         "fr": "B, C, D, E",
+         "en": "B, C, D, E",
+         "de": "B, C, D, E"
+        }
+       ],
+       [
+        {
+         "fr": "29",
+         "en": "29",
+         "de": "29"
+        },
+        {
+         "fr": "B",
+         "en": "B",
+         "de": "B"
+        }
+       ],
+       [
+        {
+         "fr": "30",
+         "en": "30",
+         "de": "30"
+        },
+        {
+         "fr": "A, B, C, E",
+         "en": "A, B, C, E",
+         "de": "A, B, C, E"
+        }
+       ],
+       [
+        {
+         "fr": "31",
+         "en": "31",
+         "de": "31"
+        },
+        {
+         "fr": "B, E",
+         "en": "B, E",
+         "de": "B, E"
+        }
+       ],
+       [
+        {
+         "fr": "32",
+         "en": "32",
+         "de": "32"
+        },
+        {
+         "fr": "C",
+         "en": "C",
+         "de": "C"
+        }
+       ],
+       [
+        {
+         "fr": "33",
+         "en": "33",
+         "de": "33"
+        },
+        {
+         "fr": "B, C, D, E",
+         "en": "B, C, D, E",
+         "de": "B, C, D, E"
+        }
+       ],
+       [
+        {
+         "fr": "34",
+         "en": "34",
+         "de": "34"
+        },
+        {
+         "fr": "A, B, E",
+         "en": "A, B, E",
+         "de": "A, B, E"
+        }
+       ],
+       [
+        {
+         "fr": "35",
+         "en": "35",
+         "de": "35"
+        },
+        {
+         "fr": "B",
+         "en": "B",
+         "de": "B"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Exemple de décalage : sous la question 7 apparaît « Réponses vraies : B, C, D et E » ; c’est la réponse de la question 8. Les justifications de la question 7 donnent seulement E vrai.",
+       "en": "Example of a shift: under question 7 appears ‘True answers: B, C, D and E’; that is the answer to question 8. The justifications of question 7 give only E as true.",
+       "de": "Beispiel einer Verschiebung: Unter Frage 7 steht „Richtige Antworten: B, C, D und E“; das ist die Antwort zu Frage 8. Die Begründungen zu Frage 7 ergeben nur E als richtig."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Méthode 1 : les propositions négatives",
+     "en": "Method 1: negative statements",
+     "de": "Methode 1: verneinte Aussagen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Près de la moitié des propositions sont écrites avec « ne … pas ». La correction les justifie toujours en réécrivant la phrase à l’affirmatif. Pour ne pas se tromper : enlevez la négation, jugez la phrase, puis inversez.",
+       "en": "Nearly half of the statements are written with ‘not’. The correction always justifies them by rewriting the sentence in the affirmative. To avoid mistakes: remove the negation, judge the sentence, then invert.",
+       "de": "Fast die Hälfte der Aussagen ist verneint. Die Korrektur begründet sie stets, indem sie den Satz bejahend umschreibt. Um Fehler zu vermeiden: Verneinung entfernen, Satz beurteilen, dann umkehren."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Proposition (négative)",
+        "en": "Statement (negative)",
+        "de": "Aussage (verneint)"
+       },
+       {
+        "fr": "Phrase affirmative",
+        "en": "Affirmative sentence",
+        "de": "Bejahter Satz"
+       },
+       {
+        "fr": "Verdict",
+        "en": "Verdict",
+        "de": "Urteil"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Q13A : Hsp90 n’a pas une masse de 81 à 99 kDa",
+         "en": "Q13A: Hsp90 does not have a mass of 81 to 99 kDa",
+         "de": "Q13A: Hsp90 hat keine Masse von 81 bis 99 kDa"
+        },
+        {
+         "fr": "Hsp90 pèse 81 à 99 kDa : vrai",
+         "en": "Hsp90 weighs 81 to 99 kDa: true",
+         "de": "Hsp90 wiegt 81 bis 99 kDa: richtig"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        }
+       ],
+       [
+        {
+         "fr": "Q17A : HSF ne se fixe pas aux HSE en trimères",
+         "en": "Q17A: HSF does not bind HSEs as trimers",
+         "de": "Q17A: HSF bindet nicht als Trimer an HSE"
+        },
+        {
+         "fr": "HSF se fixe en trimère : vrai",
+         "en": "HSF binds as a trimer: true",
+         "de": "HSF bindet als Trimer: richtig"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        }
+       ],
+       [
+        {
+         "fr": "Q29E : des déubiquitinases n’élaguent pas les ubiquitines",
+         "en": "Q29E: deubiquitinases do not trim ubiquitins",
+         "de": "Q29E: Deubiquitinasen kürzen keine Ubiquitine"
+        },
+        {
+         "fr": "Elles élaguent : vrai",
+         "en": "They trim: true",
+         "de": "Sie kürzen: richtig"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        }
+       ],
+       [
+        {
+         "fr": "Q35A : un nano-carrier n’aide pas le siRNA à franchir la membrane",
+         "en": "Q35A: a nano-carrier does not help siRNA cross the membrane",
+         "de": "Q35A: ein Nano-Carrier hilft der siRNA nicht durch die Membran"
+        },
+        {
+         "fr": "Il aide : vrai",
+         "en": "It helps: true",
+         "de": "Er hilft: richtig"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Dans ce poly, presque toutes les propositions négatives sont fausses : c’est un indice, pas une règle. Vérifiez toujours avec le cours.",
+       "en": "In this booklet almost all negative statements are false: it is a hint, not a rule. Always check with the course.",
+       "de": "In diesem Heft sind fast alle verneinten Aussagen falsch: ein Hinweis, keine Regel. Immer mit dem Kurs prüfen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Méthode 2 : les mots absolus",
+     "en": "Method 2: absolute words",
+     "de": "Methode 2: absolute Wörter"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les mots « toujours », « jamais », « uniquement », « seuls », « aucun » rendent une proposition très fragile : un seul contre-exemple suffit à la rendre fausse. Dans cette correction, ils sont tous faux.",
+       "en": "The words ‘always’, ‘never’, ‘only’, ‘solely’, ‘none’ make a statement very fragile: a single counter-example makes it false. In this correction they are all false.",
+       "de": "Die Wörter „immer“, „nie“, „nur“, „allein“, „kein“ machen eine Aussage sehr anfällig: Ein Gegenbeispiel genügt. In dieser Korrektur sind sie alle falsch."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Proposition absolue",
+        "en": "Absolute statement",
+        "de": "Absolute Aussage"
+       },
+       {
+        "fr": "Contre-exemple de la correction",
+        "en": "Counter-example from the correction",
+        "de": "Gegenbeispiel aus der Korrektur"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "La dénaturation est toujours réversible (Q7B)",
+         "en": "Denaturation is always reversible (Q7B)",
+         "de": "Denaturierung ist immer reversibel (Q7B)"
+        },
+        {
+         "fr": "Elle peut être irréversible",
+         "en": "It can be irreversible",
+         "de": "Sie kann irreversibel sein"
+        }
+       ],
+       [
+        {
+         "fr": "Les intermédiaires sont toujours instables (Q6E)",
+         "en": "Intermediates are always unstable (Q6E)",
+         "de": "Zwischenstufen sind immer instabil (Q6E)"
+        },
+        {
+         "fr": "Certains sont stables et forment des agrégats",
+         "en": "Some are stable and form aggregates",
+         "de": "Manche sind stabil und bilden Aggregate"
+        }
+       ],
+       [
+        {
+         "fr": "Le repliement par GroEL est toujours garanti (Q23E)",
+         "en": "Folding by GroEL is always guaranteed (Q23E)",
+         "de": "Faltung durch GroEL ist immer garantiert (Q23E)"
+        },
+        {
+         "fr": "Favorisé, mais un échec reste possible",
+         "en": "Favoured, but failure remains possible",
+         "de": "Begünstigt, aber Misserfolg möglich"
+        }
+       ],
+       [
+        {
+         "fr": "Seuls les lysosomes font la protéolyse (Q25A)",
+         "en": "Only lysosomes perform proteolysis (Q25A)",
+         "de": "Nur Lysosomen betreiben Proteolyse (Q25A)"
+        },
+        {
+         "fr": "Le protéasome aussi",
+         "en": "The proteasome too",
+         "de": "Auch das Proteasom"
+        }
+       ],
+       [
+        {
+         "fr": "Le RE n’est jamais saturé (Q25B)",
+         "en": "The ER is never saturated (Q25B)",
+         "de": "Das ER ist nie überlastet (Q25B)"
+        },
+        {
+         "fr": "Il est rapidement saturé",
+         "en": "It is quickly saturated",
+         "de": "Es ist schnell überlastet"
+        }
+       ],
+       [
+        {
+         "fr": "Les Hsp ne sont exprimées qu’après un stress (Q11A)",
+         "en": "Hsps are expressed only after stress (Q11A)",
+         "de": "Hsp werden nur nach Stress exprimiert (Q11A)"
+        },
+        {
+         "fr": "Les constitutives sont permanentes",
+         "en": "Constitutive ones are permanent",
+         "de": "Konstitutive sind dauerhaft"
+        }
+       ],
+       [
+        {
+         "fr": "Le repliement est uniquement lié au hasard (Q5D)",
+         "en": "Folding is due only to chance (Q5D)",
+         "de": "Faltung beruht nur auf Zufall (Q5D)"
+        },
+        {
+         "fr": "Il suit des chemins privilégiés",
+         "en": "It follows preferred pathways",
+         "de": "Sie folgt bevorzugten Wegen"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Méthode 3 : les chiffres à connaître",
+     "en": "Method 3: numbers to know",
+     "de": "Methode 3: wichtige Zahlen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Beaucoup d’items changent un seul chiffre. Apprenez-les par groupes et vérifiez l’unité.",
+       "en": "Many items change a single number. Learn them in groups and check the unit.",
+       "de": "Viele Items ändern nur eine Zahl. Lernen Sie sie in Gruppen und prüfen Sie die Einheit."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Thème",
+        "en": "Theme",
+        "de": "Thema"
+       },
+       {
+        "fr": "Valeur correcte",
+        "en": "Correct value",
+        "de": "Richtiger Wert"
+       },
+       {
+        "fr": "Valeur piège",
+        "en": "Trap value",
+        "de": "Fallenwert"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "ΔG de repliement",
+         "en": "Folding ΔG",
+         "de": "Faltungs-ΔG"
+        },
+        {
+         "fr": "20–40 kJ/mol",
+         "en": "20–40 kJ/mol",
+         "de": "20–40 kJ/mol"
+        },
+        {
+         "fr": "plusieurs centaines de kJ/mol",
+         "en": "several hundred kJ/mol",
+         "de": "mehrere hundert kJ/mol"
+        }
+       ],
+       [
+        {
+         "fr": "Structure tertiaire",
+         "en": "Tertiary structure",
+         "de": "Tertiärstruktur"
+        },
+        {
+         "fr": "ms à s",
+         "en": "ms to s",
+         "de": "ms bis s"
+        },
+        {
+         "fr": "plusieurs heures",
+         "en": "several hours",
+         "de": "mehrere Stunden"
+        }
+       ],
+       [
+        {
+         "fr": "Hélice / brin β",
+         "en": "Helix / β-strand",
+         "de": "Helix / β-Strang"
+        },
+        {
+         "fr": "0,1–1 µs / 1–10 µs",
+         "en": "0,1–1 µs / 1–10 µs",
+         "de": "0,1–1 µs / 1–10 µs"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        }
+       ],
+       [
+        {
+         "fr": "Bactéries : TF / DnaK / GroEL",
+         "en": "Bacteria: TF / DnaK / GroEL",
+         "de": "Bakterien: TF / DnaK / GroEL"
+        },
+        {
+         "fr": "70 % / 20 % / 10 %",
+         "en": "70 % / 20 % / 10 %",
+         "de": "70 % / 20 % / 10 %"
+        },
+        {
+         "fr": "« 70 % ne se replient pas rapidement »",
+         "en": "‘70% do not fold rapidly’",
+         "de": "„70 % falten sich nicht schnell“"
+        }
+       ],
+       [
+        {
+         "fr": "Protéines mal conformées après stress",
+         "en": "Misfolded proteins after stress",
+         "de": "Fehlgefaltete Proteine nach Stress"
+        },
+        {
+         "fr": "30–40 %",
+         "en": "30–40 %",
+         "de": "30–40 %"
+        },
+        {
+         "fr": "< 1 %",
+         "en": "< 1%",
+         "de": "< 1 %"
+        }
+       ],
+       [
+        {
+         "fr": "E1 / E2 / E3",
+         "en": "E1 / E2 / E3",
+         "de": "E1 / E2 / E3"
+        },
+        {
+         "fr": "2 / ≈ 35 / ≈ 600",
+         "en": "2 / ≈ 35 / ≈ 600",
+         "de": "2 / ≈ 35 / ≈ 600"
+        },
+        {
+         "fr": "600 E2",
+         "en": "600 E2",
+         "de": "600 E2"
+        }
+       ],
+       [
+        {
+         "fr": "GroEL / GroES",
+         "en": "GroEL / GroES",
+         "de": "GroEL / GroES"
+        },
+        {
+         "fr": "14 (2 × 7) / 7",
+         "en": "14 (2 × 7) / 7",
+         "de": "14 (2 × 7) / 7"
+        },
+        {
+         "fr": "GroES = 14",
+         "en": "GroES = 14",
+         "de": "GroES = 14"
+        }
+       ],
+       [
+        {
+         "fr": "Hsp90",
+         "en": "Hsp90",
+         "de": "Hsp90"
+        },
+        {
+         "fr": "81–99 kDa",
+         "en": "81–99 kDa",
+         "de": "81–99 kDa"
+        },
+        {
+         "fr": "< 35 kDa",
+         "en": "< 35 kDa",
+         "de": "< 35 kDa"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Nombre d’enzymes de l’ubiquitinylation chez l’homme",
+       "en": "Number of ubiquitination enzymes in humans",
+       "de": "Zahl der Ubiquitinierungsenzyme beim Menschen"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "E1",
+         "en": "E1",
+         "de": "E1"
+        },
+        "value": 2,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "E2",
+         "en": "E2",
+         "de": "E2"
+        },
+        "value": 35,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "E3",
+         "en": "E3",
+         "de": "E3"
+        },
+        "value": 600,
+        "unit": ""
+       }
+      ],
+      "log": true
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Méthode 4 : les états d’affinité (Hsp70, ATCase…)",
+     "en": "Method 4: affinity states (Hsp70, etc.)",
+     "de": "Methode 4: Affinitätszustände (Hsp70 usw.)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les items sur Hsp70 testent une seule règle, déclinée de plusieurs façons : avec l’ATP, Hsp70 a peu d’affinité pour le substrat ; avec l’ADP, elle le tient fort. Hsp40 fait passer de l’état ATP à l’état ADP (hydrolyse) ; NEF fait repasser à l’état ATP (départ de l’ADP).",
+       "en": "Items on Hsp70 test a single rule, phrased several ways: with ATP, Hsp70 has low affinity for the substrate; with ADP it holds it tightly. Hsp40 drives the switch from the ATP to the ADP state (hydrolysis); NEF switches back to the ATP state (ADP leaves).",
+       "de": "Die Items zu Hsp70 prüfen eine einzige Regel in mehreren Varianten: Mit ATP hat Hsp70 geringe Affinität zum Substrat, mit ADP hält es fest. Hsp40 bewirkt den Wechsel vom ATP- in den ADP-Zustand (Hydrolyse); NEF schaltet zurück (ADP geht)."
+      }
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Raisonner sur le cycle Hsp70",
+       "en": "Reasoning on the Hsp70 cycle",
+       "de": "Am Hsp70-Zyklus denken"
+      },
+      "steps": [
+       {
+        "fr": "État ATP : affinité faible",
+        "en": "ATP state: low affinity",
+        "de": "ATP-Zustand: geringe Affinität"
+       },
+       {
+        "fr": "Hsp40 + substrat → hydrolyse",
+        "en": "Hsp40 + substrate → hydrolysis",
+        "de": "Hsp40 + Substrat → Hydrolyse"
+       },
+       {
+        "fr": "État ADP : affinité forte, substrat tenu",
+        "en": "ADP state: high affinity, substrate held",
+        "de": "ADP-Zustand: hohe Affinität, Substrat gehalten"
+       },
+       {
+        "fr": "NEF (GrpE) : l’ADP part",
+        "en": "NEF (GrpE): ADP leaves",
+        "de": "NEF (GrpE): ADP geht"
+       },
+       {
+        "fr": "Nouvel ATP : substrat et NEF libérés",
+        "en": "New ATP: substrate and NEF released",
+        "de": "Neues ATP: Substrat und NEF frei"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Item",
+        "en": "Item",
+        "de": "Item"
+       },
+       {
+        "fr": "Verdict",
+        "en": "Verdict",
+        "de": "Urteil"
+       },
+       {
+        "fr": "Raisonnement",
+        "en": "Reasoning",
+        "de": "Begründung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Q19C : DnaK-ADP a une faible affinité",
+         "en": "Q19C: DnaK-ADP has low affinity",
+         "de": "Q19C: DnaK-ADP hat geringe Affinität"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        },
+        {
+         "fr": "ADP = forte affinité",
+         "en": "ADP = high affinity",
+         "de": "ADP = hohe Affinität"
+        }
+       ],
+       [
+        {
+         "fr": "Q20A : la fixation d’ATP stabilise le complexe",
+         "en": "Q20A: ATP binding stabilises the complex",
+         "de": "Q20A: ATP-Bindung stabilisiert den Komplex"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        },
+        {
+         "fr": "L’ATP libère substrat et NEF",
+         "en": "ATP releases substrate and NEF",
+         "de": "ATP setzt Substrat und NEF frei"
+        }
+       ],
+       [
+        {
+         "fr": "Q19B : DnaJ ne favorise pas l’hydrolyse",
+         "en": "Q19B: DnaJ does not promote hydrolysis",
+         "de": "Q19B: DnaJ fördert die Hydrolyse nicht"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        },
+        {
+         "fr": "DnaJ (Hsp40) la favorise",
+         "en": "DnaJ (Hsp40) promotes it",
+         "de": "DnaJ (Hsp40) fördert sie"
+        }
+       ],
+       [
+        {
+         "fr": "Q20E : Hsp40 ne se fixe pas à la protéine mal repliée",
+         "en": "Q20E: Hsp40 does not bind the misfolded protein",
+         "de": "Q20E: Hsp40 bindet das fehlgefaltete Protein nicht"
+        },
+        {
+         "fr": "FAUX",
+         "en": "FALSE",
+         "de": "FALSCH"
+        },
+        {
+         "fr": "Hsp40 la fixe et la présente à Hsp70",
+         "en": "Hsp40 binds it and presents it to Hsp70",
+         "de": "Hsp40 bindet und präsentiert es Hsp70"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Méthode 5 : où se passe quoi ?",
+     "en": "Method 5: where does what happen?",
+     "de": "Methode 5: Was passiert wo?"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Plusieurs items changent seulement un compartiment. Placez chaque acteur dans la cellule avant de répondre.",
+       "en": "Several items change only a compartment. Place each player in the cell before answering.",
+       "de": "Mehrere Items ändern nur ein Kompartiment. Ordnen Sie jeden Akteur in der Zelle ein, bevor Sie antworten."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Carte des compartiments du repliement et de la dégradation",
+       "en": "Map of folding and degradation compartments",
+       "de": "Karte der Faltungs- und Abbaukompartimente"
+      },
+      "svg": "<svg viewBox=\"0 0 600 340\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"10\" y=\"10\" width=\"580\" height=\"300\" rx=\"40\"/><rect class=\"s\" fill=\"none\" x=\"10\" y=\"10\" width=\"580\" height=\"300\" rx=\"40\" stroke-width=\"2\"/><ellipse class=\"f1\" cx=\"130\" cy=\"110\" rx=\"95\" ry=\"65\"/><path class=\"f2\" d=\"M 250 60 Q 300 40 350 60 Q 400 80 450 60 L 450 100 Q 400 120 350 100 Q 300 80 250 100 Z\"/><ellipse class=\"f3\" cx=\"470\" cy=\"230\" rx=\"90\" ry=\"45\"/><circle class=\"f2\" cx=\"140\" cy=\"250\" r=\"32\" opacity=\"0.6\"/><text class=\"t\" x=\"130\" y=\"95\" text-anchor=\"middle\" font-size=\"13\" data-k=\"nuc\"></text><text class=\"tm\" x=\"130\" y=\"115\" text-anchor=\"middle\" font-size=\"12\" data-k=\"nuc2\"></text><text class=\"tm\" x=\"130\" y=\"132\" text-anchor=\"middle\" font-size=\"12\" data-k=\"nuc3\"></text><text class=\"t\" x=\"350\" y=\"35\" text-anchor=\"middle\" font-size=\"13\" data-k=\"er\"></text><text class=\"tm\" x=\"350\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" data-k=\"er2\"></text><text class=\"tm\" x=\"350\" y=\"146\" text-anchor=\"middle\" font-size=\"12\" data-k=\"er3\"></text><text class=\"t\" x=\"470\" y=\"225\" text-anchor=\"middle\" font-size=\"13\" data-k=\"mito\"></text><text class=\"tm\" x=\"470\" y=\"243\" text-anchor=\"middle\" font-size=\"12\" data-k=\"mito2\"></text><text class=\"t\" x=\"140\" y=\"255\" text-anchor=\"middle\" font-size=\"12\" data-k=\"lyso\"></text><text class=\"t\" x=\"265\" y=\"200\" text-anchor=\"middle\" font-size=\"13\" data-k=\"cyto\"></text><text class=\"tm\" x=\"265\" y=\"218\" text-anchor=\"middle\" font-size=\"12\" data-k=\"cyto2\"></text><text class=\"tm\" x=\"265\" y=\"234\" text-anchor=\"middle\" font-size=\"12\" data-k=\"cyto3\"></text><text class=\"tm\" x=\"300\" y=\"330\" text-anchor=\"middle\" font-size=\"12\" data-k=\"cap\"></text></svg>",
+      "labels": {
+       "nuc": {
+        "fr": "Noyau",
+        "en": "Nucleus",
+        "de": "Zellkern"
+       },
+       "nuc2": {
+        "fr": "HSF actif sur les HSE",
+        "en": "active HSF on HSEs",
+        "de": "aktives HSF an HSE"
+       },
+       "nuc3": {
+        "fr": "Hsp100",
+        "en": "Hsp100",
+        "de": "Hsp100"
+       },
+       "er": {
+        "fr": "RE (lumière)",
+        "en": "ER (lumen)",
+        "de": "ER (Lumen)"
+       },
+       "er2": {
+        "fr": "repliement, PDI, PPI, Hsp90",
+        "en": "folding, PDI, PPI, Hsp90",
+        "de": "Faltung, PDI, PPI, Hsp90"
+       },
+       "er3": {
+        "fr": "pas de dégradation ; vite saturé",
+        "en": "no degradation; quickly saturated",
+        "de": "kein Abbau; schnell überlastet"
+       },
+       "mito": {
+        "fr": "Mitochondrie",
+        "en": "Mitochondrion",
+        "de": "Mitochondrium"
+       },
+       "mito2": {
+        "fr": "Hsp60/Hsp10, Hsp100",
+        "en": "Hsp60/Hsp10, Hsp100",
+        "de": "Hsp60/Hsp10, Hsp100"
+       },
+       "lyso": {
+        "fr": "lysosome",
+        "en": "lysosome",
+        "de": "Lysosom"
+       },
+       "cyto": {
+        "fr": "Cytosol",
+        "en": "Cytosol",
+        "de": "Zytosol"
+       },
+       "cyto2": {
+        "fr": "TRiC/CCT, Hsp70, Hsp90, Hsp100",
+        "en": "TRiC/CCT, Hsp70, Hsp90, Hsp100",
+        "de": "TRiC/CCT, Hsp70, Hsp90, Hsp100"
+       },
+       "cyto3": {
+        "fr": "protéasome 26S, BAG6, p97",
+        "en": "26S proteasome, BAG6, p97",
+        "de": "26S-Proteasom, BAG6, p97"
+       },
+       "cap": {
+        "fr": "bactérie : GroEL/GroES dans le cytosol, pas de lysosome",
+        "en": "bacterium: GroEL/GroES in the cytosol, no lysosome",
+        "de": "Bakterium: GroEL/GroES im Zytosol, kein Lysosom"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Pièges de lieu : TRiC/CCT « dans le noyau » (non, cytosol) ; protéasome « dans la lumière du RE » (non, cytosol) ; GroES/L « dans le RE » (non : cytosol bactérien, mitochondrie) ; PPI/PDI « hors du RE » (non, lumière du RE).",
+       "en": "Location traps: TRiC/CCT ‘in the nucleus’ (no, cytosol); proteasome ‘in the ER lumen’ (no, cytosol); GroES/L ‘in the ER’ (no: bacterial cytosol, mitochondrion); PPI/PDI ‘outside the ER’ (no, ER lumen).",
+       "de": "Ortsfallen: TRiC/CCT „im Kern“ (nein, Zytosol); Proteasom „im ER-Lumen“ (nein, Zytosol); GroES/L „im ER“ (nein: bakterielles Zytosol, Mitochondrium); PPI/PDI „außerhalb des ER“ (nein, ER-Lumen)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Méthode 6 : suivre une chaîne d’événements",
+     "en": "Method 6: following a chain of events",
+     "de": "Methode 6: einer Ereigniskette folgen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour HSF, ERAD ou BAG6, la correction suit un ordre logique. Si vous connaissez l’ordre, chaque proposition se vérifie en la situant dans la chaîne : qui agit, sur quoi, et avec quelle énergie (ATP).",
+       "en": "For HSF, ERAD or BAG6, the correction follows a logical order. If you know the order, each statement can be checked by placing it in the chain: who acts, on what, and with what energy (ATP).",
+       "de": "Bei HSF, ERAD oder BAG6 folgt die Korrektur einer logischen Reihenfolge. Kennt man sie, prüft man jede Aussage, indem man sie in die Kette einordnet: wer wirkt, worauf, mit welcher Energie (ATP)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Exemple travaillé : ERAD (Q28–Q29)",
+       "en": "Worked example: ERAD (Q28–Q29)",
+       "de": "Durchgerechnetes Beispiel: ERAD (Q28–Q29)"
+      },
+      "steps": [
+       {
+        "fr": "Lectines OS-9/XTP3-B : oligosaccharide dé-mannosylé (Q28E vrai)",
+        "en": "OS-9/XTP3-B lectins: de-mannosylated oligosaccharide (Q28E true)",
+        "de": "Lektine OS-9/XTP3-B: demannosyliertes Oligosaccharid (Q28E richtig)"
+       },
+       {
+        "fr": "Dislocon : rétro-translocation (Q28C vrai)",
+        "en": "Dislocon: retro-translocation (Q28C true)",
+        "de": "Dislokon: Retrotranslokation (Q28C richtig)"
+       },
+       {
+        "fr": "HRD1 = E3 ligase, pas kinase (Q28A faux)",
+        "en": "HRD1 = E3 ligase, not a kinase (Q28A false)",
+        "de": "HRD1 = E3-Ligase, keine Kinase (Q28A falsch)"
+       },
+       {
+        "fr": "p97 = ATPase, pas protéase ; l’hydrolyse d’ATP extrait la protéine (Q29A, C faux)",
+        "en": "p97 = ATPase, not protease; ATP hydrolysis extracts the protein (Q29A, C false)",
+        "de": "p97 = ATPase, keine Protease; ATP-Hydrolyse zieht das Protein heraus (Q29A, C falsch)"
+       },
+       {
+        "fr": "Déubiquitinases puis protéasome 26S à ATPases (Q29D, E faux)",
+        "en": "Deubiquitinases then ATPase-driven 26S proteasome (Q29D, E false)",
+        "de": "Deubiquitinasen, dann 26S-Proteasom mit ATPasen (Q29D, E falsch)"
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Exemple travaillé : HSF (Q17–Q18)",
+       "en": "Worked example: HSF (Q17–Q18)",
+       "de": "Durchgerechnetes Beispiel: HSF (Q17–Q18)"
+      },
+      "steps": [
+       {
+        "fr": "Repos : Hsp70 liée à HSF (Q17E faux)",
+        "en": "Rest: Hsp70 bound to HSF (Q17E false)",
+        "de": "Ruhe: Hsp70 an HSF gebunden (Q17E falsch)"
+       },
+       {
+        "fr": "Stress : Hsp70 part vers les protéines mal repliées (Q17D faux, Q18D vrai)",
+        "en": "Stress: Hsp70 leaves for misfolded proteins (Q17D false, Q18D true)",
+        "de": "Stress: Hsp70 wandert zu fehlgefalteten Proteinen (Q17D falsch, Q18D richtig)"
+       },
+       {
+        "fr": "NLS démasqués, HSF trimère phosphorylé sur HSE nGAAn (Q18C, E ; Q17B, C vrais)",
+        "en": "NLS unmasked, phosphorylated HSF trimer on nGAAn HSEs (Q18C, E; Q17B, C true)",
+        "de": "NLS frei, phosphoryliertes HSF-Trimer an nGAAn-HSE (Q18C, E; Q17B, C richtig)"
+       },
+       {
+        "fr": "Hsp70 entre, refixe HSF, ressort (Q18A vrai, Q18B faux)",
+        "en": "Hsp70 enters, rebinds HSF, exits (Q18A true, Q18B false)",
+        "de": "Hsp70 tritt ein, bindet HSF, tritt aus (Q18A richtig, Q18B falsch)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Méthode 7 : raisonner en thermodynamique et cinétique",
+     "en": "Method 7: reasoning with thermodynamics and kinetics",
+     "de": "Methode 7: thermodynamisch und kinetisch denken"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour Q3–Q5, raisonnez avec ΔG = ΔH − TΔS. Tout ce qui crée des liaisons (ΔH < 0) ou libère de l’eau (ΔS de l’eau > 0) favorise le repliement ; tout ce qui ordonne la chaîne (ΔS de la chaîne < 0) le défavorise. Le bilan est faible, d’où la flexibilité.",
+       "en": "For Q3–Q5, reason with ΔG = ΔH − TΔS. Anything that creates bonds (ΔH < 0) or releases water (water ΔS > 0) favours folding; anything that orders the chain (chain ΔS < 0) disfavours it. The balance is small, hence flexibility.",
+       "de": "Bei Q3–Q5 mit ΔG = ΔH − TΔS argumentieren. Alles, was Bindungen bildet (ΔH < 0) oder Wasser freisetzt (ΔS des Wassers > 0), begünstigt die Faltung; alles, was die Kette ordnet (ΔS der Kette < 0), benachteiligt sie. Die Bilanz ist klein, daher die Flexibilität."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ΔG = ΔH − TΔS",
+      "where": [
+       {
+        "sym": "ΔH < 0",
+        "text": {
+         "fr": "liaisons faibles formées → favorable",
+         "en": "weak bonds formed → favourable",
+         "de": "schwache Bindungen gebildet → günstig"
+        }
+       },
+       {
+        "sym": "ΔS(eau) > 0",
+        "text": {
+         "fr": "eau libérée du cœur hydrophobe → favorable",
+         "en": "water released from the hydrophobic core → favourable",
+         "de": "Wasser aus dem hydrophoben Kern frei → günstig"
+        }
+       },
+       {
+        "sym": "ΔS(chaîne) < 0",
+        "text": {
+         "fr": "chaîne ordonnée → défavorable",
+         "en": "chain ordered → unfavourable",
+         "de": "Kette geordnet → ungünstig"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Bilan : ΔG ≈ −20 à −40 kJ/mol (Q4 : A, B, C, E vrais ; D faux).",
+       "en": "Result: ΔG ≈ −20 to −40 kJ/mol (Q4: A, B, C, E true; D false).",
+       "de": "Ergebnis: ΔG ≈ −20 bis −40 kJ/mol (Q4: A, B, C, E richtig; D falsch)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Q4E est piégeuse par sa formulation : « l’augmentation du degré d’ordre est défavorable au repliement » est VRAIE (coût entropique), même si le repliement a lieu.",
+       "en": "Q4E is tricky in its wording: ‘the increase in order is unfavourable to folding’ is TRUE (entropic cost), even though folding happens.",
+       "de": "Q4E ist tückisch formuliert: „Die Zunahme der Ordnung ist für die Faltung ungünstig“ ist RICHTIG (Entropiekosten), obwohl die Faltung stattfindet."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Pièges récurrents de la correction",
+     "en": "Recurring traps in the correction",
+     "de": "Wiederkehrende Fallen der Korrektur"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Confusion",
+        "en": "Confusion",
+        "de": "Verwechslung"
+       },
+       {
+        "fr": "Bonne réponse",
+        "en": "Correct answer",
+        "de": "Richtige Antwort"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Nobel d’Anfinsen",
+         "en": "Anfinsen’s Nobel",
+         "de": "Anfinsens Nobelpreis"
+        },
+        {
+         "fr": "Chimie (pas Médecine)",
+         "en": "Chemistry (not Medicine)",
+         "de": "Chemie (nicht Medizin)"
+        }
+       ],
+       [
+        {
+         "fr": "PPI ↔ PDI",
+         "en": "PPI ↔ PDI",
+         "de": "PPI ↔ PDI"
+        },
+        {
+         "fr": "PPI : X-Pro cis/trans ; PDI : ponts disulfures",
+         "en": "PPI: X-Pro cis/trans; PDI: disulfide bridges",
+         "de": "PPI: X-Pro cis/trans; PDI: Disulfidbrücken"
+        }
+       ],
+       [
+        {
+         "fr": "Salinité qui dénature",
+         "en": "Salinity that denatures",
+         "de": "Denaturierende Salzkonzentration"
+        },
+        {
+         "fr": "Élevée (pas faible)",
+         "en": "High (not low)",
+         "de": "Hoch (nicht niedrig)"
+        }
+       ],
+       [
+        {
+         "fr": "Cibles des chaperons",
+         "en": "Targets of chaperones",
+         "de": "Ziele der Chaperone"
+        },
+        {
+         "fr": "Ni natives, ni totalement dépliées",
+         "en": "Neither native nor fully unfolded",
+         "de": "Weder nativ noch völlig entfaltet"
+        }
+       ],
+       [
+        {
+         "fr": "Destination de la protéine ubiquitinylée",
+         "en": "Destination of the ubiquitinated protein",
+         "de": "Ziel des ubiquitinierten Proteins"
+        },
+        {
+         "fr": "Protéasome 26S via RPN13 (pas lysosome)",
+         "en": "26S proteasome via RPN13 (not lysosome)",
+         "de": "26S-Proteasom über RPN13 (nicht Lysosom)"
+        }
+       ],
+       [
+        {
+         "fr": "PES",
+         "en": "PES",
+         "de": "PES"
+        },
+        {
+         "fr": "Domaine C-terminal d’Hsp70",
+         "en": "C-terminal domain of Hsp70",
+         "de": "C-terminale Domäne von Hsp70"
+        }
+       ],
+       [
+        {
+         "fr": "MDSC",
+         "en": "MDSC",
+         "de": "MDSC"
+        },
+        {
+         "fr": "Immunosuppressives (pas stimulantes)",
+         "en": "Immunosuppressive (not stimulating)",
+         "de": "Immunsuppressiv (nicht stimulierend)"
+        }
+       ],
+       [
+        {
+         "fr": "Hsp70 et sénescence oncogénique",
+         "en": "Hsp70 and oncogene-induced senescence",
+         "de": "Hsp70 und onkogeninduzierte Seneszenz"
+        },
+        {
+         "fr": "L’inhibe (pas favorise)",
+         "en": "Inhibits it (does not promote)",
+         "de": "Hemmt sie (fördert nicht)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Retenez la logique « effet cage » : GroES (7 sous-unités) ferme la cavité de GroEL (2 couronnes de 7) ; domaine apical = substrat + GroES ; domaine équatorial = ATP.",
+       "en": "Remember the ‘cage effect’ logic: GroES (7 subunits) closes the cavity of GroEL (2 rings of 7); apical domain = substrate + GroES; equatorial domain = ATP.",
+       "de": "Merken Sie die „Käfigeffekt“-Logik: GroES (7 Untereinheiten) schließt den Hohlraum von GroEL (2 Ringe zu 7); apikale Domäne = Substrat + GroES; äquatoriale Domäne = ATP."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Ce que la correction affirme à tort ou de façon approximative",
+     "en": "What the correction states wrongly or loosely",
+     "de": "Was die Korrektur falsch oder ungenau sagt"
+    },
+    "blocks": [
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Q28A : la correction écrit « HRD1 (= gp78) est une E3 ubiquitine ligase » ; en réalité HRD1 et gp78 sont deux E3 ligases distinctes du RE (toutes deux impliquées dans ERAD). La réponse (faux : ce n’est pas une kinase) reste juste.",
+       "en": "⚠ Q28A: the correction writes ‘HRD1 (= gp78) is an E3 ubiquitin ligase’; in reality HRD1 and gp78 are two distinct ER E3 ligases (both involved in ERAD). The answer (false: it is not a kinase) stays correct.",
+       "de": "⚠ Q28A: Die Korrektur schreibt „HRD1 (= gp78) ist eine E3-Ubiquitin-Ligase“; tatsächlich sind HRD1 und gp78 zwei verschiedene ER-E3-Ligasen (beide an ERAD beteiligt). Die Antwort (falsch: keine Kinase) bleibt richtig."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Q34A : « épitope TDK » ; le peptide de surface d’Hsp70 s’appelle TKD.",
+       "en": "⚠ Q34A: ‘TDK epitope’; the Hsp70 surface peptide is called TKD.",
+       "de": "⚠ Q34A: „TDK-Epitop“; das Hsp70-Oberflächenpeptid heißt TKD."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Q31D : la justification dit que « toutes les altérations de l’ubiquitination sont liées à des pathologies sévères » ; c’est exagéré (beaucoup sont graves, pas toutes). L’item reste faux.",
+       "en": "⚠ Q31D: the justification says ‘all alterations of ubiquitination are linked to severe diseases’; this is exaggerated (many are serious, not all). The item stays false.",
+       "de": "⚠ Q31D: Die Begründung sagt, „alle Störungen der Ubiquitinierung sind mit schweren Krankheiten verbunden“; das ist übertrieben (viele, nicht alle). Das Item bleibt falsch."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Q10E (Horwich 1989), Q23A/C (rôle de l’hydrolyse de l’ATP dans GroEL), Q14 (holdases = Hsp70), Q8D (hypoxie) et Q5B (10¹¹ ans) suivent des formulations simplifiées du cours : voir la liste d’errata. Pour l’examen, la réponse attendue est celle du cours.",
+       "en": "⚠ Q10E (Horwich 1989), Q23A/C (role of ATP hydrolysis in GroEL), Q14 (holdases = Hsp70), Q8D (hypoxia) and Q5B (10¹¹ years) follow simplified course wording: see the errata list. For the exam the expected answer is the course’s.",
+       "de": "⚠ Q10E (Horwich 1989), Q23A/C (Rolle der ATP-Hydrolyse bei GroEL), Q14 (Holdasen = Hsp70), Q8D (Hypoxie) und Q5B (10¹¹ Jahre) folgen vereinfachten Kursformulierungen: siehe Errata. In der Prüfung zählt die Kursantwort."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Question",
+        "en": "Question",
+        "de": "Frage"
+       },
+       {
+        "fr": "Ligne « Réponses vraies » mal placée dans l’export",
+        "en": "Misplaced ‘True answers’ line in the export",
+        "de": "Falsch platzierte Zeile „Richtige Antworten“ im Export"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Q7 / Q8",
+         "en": "Q7 / Q8",
+         "de": "Q7 / Q8"
+        },
+        {
+         "fr": "« B, C, D et E » sous Q7 = réponse de Q8",
+         "en": "‘B, C, D and E’ under Q7 = answer of Q8",
+         "de": "„B, C, D und E“ unter Q7 = Antwort zu Q8"
+        }
+       ],
+       [
+        {
+         "fr": "Q10 / Q12",
+         "en": "Q10 / Q12",
+         "de": "Q10 / Q12"
+        },
+        {
+         "fr": "« E » sous Q12 = réponse de Q10",
+         "en": "‘E’ under Q12 = answer of Q10",
+         "de": "„E“ unter Q12 = Antwort zu Q10"
+        }
+       ],
+       [
+        {
+         "fr": "Q12 / Q14",
+         "en": "Q12 / Q14",
+         "de": "Q12 / Q14"
+        },
+        {
+         "fr": "« A, B et E » sous Q14 = réponse de Q12",
+         "en": "‘A, B and E’ under Q14 = answer of Q12",
+         "de": "„A, B und E“ unter Q14 = Antwort zu Q12"
+        }
+       ],
+       [
+        {
+         "fr": "Q34 / Q35",
+         "en": "Q34 / Q35",
+         "de": "Q34 / Q35"
+        },
+        {
+         "fr": "« B » placé avant la fin de Q34 = réponse de Q35",
+         "en": "‘B’ placed before the end of Q34 = answer of Q35",
+         "de": "„B“ vor dem Ende von Q34 = Antwort zu Q35"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "L’export de la correction est mélangé : reconstruisez chaque réponse à partir des justifications.",
+    "en": "The correction export is shuffled: rebuild each answer from the justifications.",
+    "de": "Der Korrektur-Export ist durcheinander: Jede Antwort aus den Begründungen rekonstruieren."
+   },
+   {
+    "fr": "Proposition négative : enlever la négation, juger, inverser.",
+    "en": "Negative statement: remove the negation, judge, invert.",
+    "de": "Verneinte Aussage: Verneinung entfernen, beurteilen, umkehren."
+   },
+   {
+    "fr": "« Toujours, jamais, seuls, uniquement » : toutes fausses dans ce poly.",
+    "en": "‘Always, never, only, solely’: all false in this booklet.",
+    "de": "„Immer, nie, nur, allein“: in diesem Heft alle falsch."
+   },
+   {
+    "fr": "Chiffres : ΔG −20 à −40 kJ/mol ; 70/20/10 % ; E1 2, E2 ≈ 35, E3 ≈ 600 ; 30–40 % mal repliées après stress ; GroEL 2 × 7, GroES 7.",
+    "en": "Numbers: ΔG −20 to −40 kJ/mol; 70/20/10%; E1 2, E2 ≈ 35, E3 ≈ 600; 30–40% misfolded after stress; GroEL 2 × 7, GroES 7.",
+    "de": "Zahlen: ΔG −20 bis −40 kJ/mol; 70/20/10 %; E1 2, E2 ≈ 35, E3 ≈ 600; 30–40 % fehlgefaltet nach Stress; GroEL 2 × 7, GroES 7."
+   },
+   {
+    "fr": "Hsp70 : ATP = lâche, ADP = tient ; Hsp40 → hydrolyse ; NEF → départ de l’ADP.",
+    "en": "Hsp70: ATP = lets go, ADP = holds; Hsp40 → hydrolysis; NEF → ADP leaves.",
+    "de": "Hsp70: ATP = loslassen, ADP = halten; Hsp40 → Hydrolyse; NEF → ADP geht."
+   },
+   {
+    "fr": "Lieux : RE = repliement (PDI, PPI) ; protéasome, TRiC, BAG6, p97 = cytosol ; Hsp60/10 = mitochondrie.",
+    "en": "Places: ER = folding (PDI, PPI); proteasome, TRiC, BAG6, p97 = cytosol; Hsp60/10 = mitochondrion.",
+    "de": "Orte: ER = Faltung (PDI, PPI); Proteasom, TRiC, BAG6, p97 = Zytosol; Hsp60/10 = Mitochondrium."
+   },
+   {
+    "fr": "ERAD : reconnaissance → dislocon → E3 (HRD1) → p97 (ATP) → déubiquitinases → protéasome 26S.",
+    "en": "ERAD: recognition → dislocon → E3 (HRD1) → p97 (ATP) → deubiquitinases → 26S proteasome.",
+    "de": "ERAD: Erkennung → Dislokon → E3 (HRD1) → p97 (ATP) → Deubiquitinasen → 26S-Proteasom."
+   },
+   {
+    "fr": "HSF : repos lié à Hsp70 → stress, libération, NLS, trimère phosphorylé sur HSE → Hsp70 le refixe.",
+    "en": "HSF: bound to Hsp70 at rest → stress, release, NLS, phosphorylated trimer on HSE → Hsp70 rebinds it.",
+    "de": "HSF: in Ruhe an Hsp70 → Stress, Freisetzung, NLS, phosphoryliertes Trimer an HSE → Hsp70 bindet es wieder."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Export de la correction (Q7/Q8, Q10/Q12, Q12/Q14, Q34/Q35…)",
+    "claim": {
+     "fr": "Lignes « Réponses vraies » placées sous la mauvaise question.",
+     "en": "‘True answers’ lines placed under the wrong question.",
+     "de": "Zeilen „Richtige Antworten“ unter der falschen Frage."
+    },
+    "fix": {
+     "fr": "Les réponses ont été reconstruites à partir des justifications de chaque item.",
+     "en": "Answers were rebuilt from each item’s justification.",
+     "de": "Die Antworten wurden aus den Begründungen jedes Items rekonstruiert."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Q28A",
+    "claim": {
+     "fr": "HRD1 (= gp78) est une E3 ubiquitine ligase.",
+     "en": "HRD1 (= gp78) is an E3 ubiquitin ligase.",
+     "de": "HRD1 (= gp78) ist eine E3-Ubiquitin-Ligase."
+    },
+    "fix": {
+     "fr": "HRD1 et gp78 sont deux E3 ligases distinctes du RE, toutes deux impliquées dans ERAD.",
+     "en": "HRD1 and gp78 are two distinct ER E3 ligases, both involved in ERAD.",
+     "de": "HRD1 und gp78 sind zwei verschiedene ER-E3-Ligasen, beide an ERAD beteiligt."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Q34A",
+    "claim": {
+     "fr": "Des anticorps anti-Hsp70 ciblent l’épitope TDK.",
+     "en": "Anti-Hsp70 antibodies target the TDK epitope.",
+     "de": "Anti-Hsp70-Antikörper zielen auf das TDK-Epitop."
+    },
+    "fix": {
+     "fr": "L’épitope s’appelle TKD.",
+     "en": "The epitope is called TKD.",
+     "de": "Das Epitop heißt TKD."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Q31D",
+    "claim": {
+     "fr": "Toutes les altérations de l’ubiquitination sont liées à des pathologies sévères.",
+     "en": "All alterations of ubiquitination are linked to severe diseases.",
+     "de": "Alle Störungen der Ubiquitinierung sind mit schweren Krankheiten verbunden."
+    },
+    "fix": {
+     "fr": "Généralisation excessive : de nombreuses altérations sont pathologiques, pas toutes sévères.",
+     "en": "Over-generalisation: many alterations are pathological, not all severe.",
+     "de": "Übertrieben: viele Störungen sind krankhaft, nicht alle schwer."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Q10E",
+    "claim": {
+     "fr": "Les chaperons ont été découverts par Horwich en 1989.",
+     "en": "Chaperones were discovered by Horwich in 1989.",
+     "de": "Chaperone wurden 1989 von Horwich entdeckt."
+    },
+    "fix": {
+     "fr": "Concept dû à Laskey (1978) et Ellis (1987) ; Horwich et Hartl (1989) : rôle de Hsp60 mitochondriale.",
+     "en": "Concept due to Laskey (1978) and Ellis (1987); Horwich and Hartl (1989): role of mitochondrial Hsp60.",
+     "de": "Konzept von Laskey (1978) und Ellis (1987); Horwich und Hartl (1989): Rolle von mitochondrialem Hsp60."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Q23A/C",
+    "claim": {
+     "fr": "L’hydrolyse de l’ATP masque les séquences hydrophobes.",
+     "en": "ATP hydrolysis masks the hydrophobic sequences.",
+     "de": "ATP-Hydrolyse verbirgt die hydrophoben Sequenzen."
+    },
+    "fix": {
+     "fr": "La fixation de l’ATP puis de GroES enfouit les sites hydrophobes ; l’hydrolyse règle la durée et la libération.",
+     "en": "ATP then GroES binding bury the hydrophobic sites; hydrolysis sets timing and release.",
+     "de": "ATP- und GroES-Bindung verbergen die hydrophoben Stellen; Hydrolyse steuert Dauer und Freisetzung."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Q8D",
+    "claim": {
+     "fr": "Une baisse de la concentration en oxygène dénature les protéines.",
+     "en": "A drop in oxygen concentration denatures proteins.",
+     "de": "Sauerstoffabfall denaturiert Proteine."
+    },
+    "fix": {
+     "fr": "Hypoxie = stress cellulaire favorisant le mauvais repliement, pas un dénaturant physico-chimique.",
+     "en": "Hypoxia = cellular stress promoting misfolding, not a physicochemical denaturant.",
+     "de": "Hypoxie = zellulärer Stress, der Fehlfaltung fördert, kein physikochemisches Denaturierungsmittel."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Q14C/D",
+    "claim": {
+     "fr": "Holdases = Hsp70/DnaK ; foldases = chaperonines.",
+     "en": "Holdases = Hsp70/DnaK; foldases = chaperonins.",
+     "de": "Holdasen = Hsp70/DnaK; Foldasen = Chaperonine."
+    },
+    "fix": {
+     "fr": "Terminologie variable ; « holdase » désigne souvent les petites Hsp ATP-indépendantes.",
+     "en": "Terminology varies; ‘holdase’ often means ATP-independent small Hsps.",
+     "de": "Begriffe variieren; „Holdase“ meint oft ATP-unabhängige kleine Hsp."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Q5B",
+    "claim": {
+     "fr": "10¹¹ années pour un repliement au hasard (100 AA).",
+     "en": "10¹¹ years for random folding (100 AA).",
+     "de": "10¹¹ Jahre für zufällige Faltung (100 AS)."
+    },
+    "fix": {
+     "fr": "Valeur dépendante des hypothèses (souvent ≈ 10²⁷ ans) ; l’idée clé est l’impossibilité d’une recherche au hasard.",
+     "en": "Value depends on assumptions (often ≈ 10²⁷ years); the key idea is that a random search is impossible.",
+     "de": "Wert hängt von Annahmen ab (oft ≈ 10²⁷ Jahre); entscheidend ist, dass Zufallssuche unmöglich ist."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
  "items": [
   {
    "chapter": {

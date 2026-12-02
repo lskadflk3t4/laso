@@ -71,7 +71,3118 @@
    "de": "Sekundär aktiver Transport: Symporter (gleiche Richtung) und Antiporter (entgegengesetzt) nutzen den vom primären erzeugten Gradienten."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "La membrane plasmique : composition, architecture et transports",
+   "en": "The plasma membrane: composition, architecture and transport",
+   "de": "Die Plasmamembran: Zusammensetzung, Architektur und Transport"
+  },
+  "intro": {
+   "fr": "La membrane plasmique est la frontière de la cellule : une bicouche de lipides dans laquelle sont insérées des protéines et sur laquelle sont accrochés des sucres. Ce chapitre décrit ses constituants, son organisation asymétrique et fluide, puis la façon dont les petites molécules la traversent sans mouvement de membrane : diffusion simple, canaux, transporteurs et pompes. Ces notions reviennent dans presque tous les chapitres suivants.",
+   "en": "The plasma membrane is the cell’s frontier: a lipid bilayer with inserted proteins and attached sugars. This chapter describes its components, its asymmetric and fluid organisation, then how small molecules cross it without membrane movement: simple diffusion, channels, carriers and pumps. These notions come back in almost every following chapter.",
+   "de": "Die Plasmamembran ist die Grenze der Zelle: eine Lipiddoppelschicht mit eingelagerten Proteinen und angehängten Zuckern. Dieses Kapitel beschreibt ihre Bestandteile, ihren asymmetrischen und fluiden Aufbau und wie kleine Moleküle sie ohne Membranbewegung durchqueren: einfache Diffusion, Kanäle, Transporter und Pumpen. Diese Begriffe kehren in fast allen folgenden Kapiteln wieder."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "1. Introduction : structure et fonctions de la membrane plasmique",
+     "en": "1. Introduction: structure and functions of the plasma membrane",
+     "de": "1. Einführung: Aufbau und Funktionen der Plasmamembran"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une cellule contient plusieurs membranes biologiques : la membrane plasmique, qui délimite la cellule, et les membranes des organites (noyau, RE, Golgi…), qui délimitent des compartiments à fonction spécifique. La membrane plasmique sépare le milieu extracellulaire (hors de la cellule) du milieu intracellulaire (dans la cellule).",
+       "en": "A cell contains several biological membranes: the plasma membrane, which bounds the cell, and organelle membranes (nucleus, ER, Golgi…), which bound compartments with specific functions. The plasma membrane separates the extracellular medium (outside the cell) from the intracellular medium (inside the cell).",
+       "de": "Eine Zelle enthält mehrere biologische Membranen: die Plasmamembran, die die Zelle begrenzt, und die Organellmembranen (Kern, ER, Golgi…), die Kompartimente mit eigener Funktion begrenzen. Die Plasmamembran trennt den Extrazellulärraum vom Intrazellulärraum."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Ce chapitre concerne la membrane PLASMIQUE : ses propriétés ne sont pas forcément valables pour les autres membranes.",
+       "en": "This chapter is about the PLASMA membrane: its properties do not necessarily apply to other membranes.",
+       "de": "Dieses Kapitel betrifft die PLASMAmembran: Ihre Eigenschaften gelten nicht unbedingt für andere Membranen."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La membrane plasmique est une bicouche lipidique stable qui sépare deux milieux liquides : le milieu extracellulaire et le cytosol. Des protéines y sont insérées (récepteurs, transporteurs, enzymes, molécules d’adhérence).",
+       "en": "The plasma membrane is a stable lipid bilayer separating two liquid media: the extracellular medium and the cytosol. Proteins are inserted in it (receptors, transporters, enzymes, adhesion molecules).",
+       "de": "Die Plasmamembran ist eine stabile Lipiddoppelschicht, die zwei flüssige Medien trennt: den Extrazellulärraum und das Zytosol. In sie sind Proteine eingelagert (Rezeptoren, Transporter, Enzyme, Adhäsionsmoleküle)."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Quatre propriétés de la membrane plasmique",
+       "en": "Four properties of the plasma membrane",
+       "de": "Vier Eigenschaften der Plasmamembran"
+      },
+      "root": {
+       "fr": "Membrane plasmique",
+       "en": "Plasma membrane",
+       "de": "Plasmamembran"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Bicouche lipidique stable",
+         "en": "Stable lipid bilayer",
+         "de": "Stabile Lipiddoppelschicht"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Sépare milieu extracellulaire et cytosol",
+           "en": "Separates extracellular medium and cytosol",
+           "de": "Trennt Extrazellulärraum und Zytosol"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Asymétrique",
+         "en": "Asymmetric",
+         "de": "Asymmetrisch"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Molécules différentes sur chaque face",
+           "en": "Different molecules on each face",
+           "de": "Unterschiedliche Moleküle auf jeder Seite"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Composition non homogène",
+         "en": "Non-homogeneous composition",
+         "de": "Inhomogene Zusammensetzung"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Molécules réparties dans des zones précises",
+           "en": "Molecules located in precise zones",
+           "de": "Moleküle in bestimmten Zonen verteilt"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Continuité transitoire avec l’endomembrane",
+         "en": "Transient continuity with the endomembrane system",
+         "de": "Vorübergehende Kontinuität mit dem Endomembransystem"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Fusion de vésicules de transport",
+           "en": "Fusion of transport vesicles",
+           "de": "Fusion von Transportvesikeln"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2. Composition chimique de la membrane",
+     "en": "2. Chemical composition of the membrane",
+     "de": "2. Chemische Zusammensetzung der Membran"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La membrane plasmique contient trois familles de molécules. Les pourcentages sont exprimés en poids sec, c’est-à-dire le poids de la membrane déshydratée. La quantité de protéines varie beaucoup d’un type cellulaire à l’autre, selon les fonctions de la cellule.",
+       "en": "The plasma membrane contains three families of molecules. Percentages are expressed as dry weight, i.e. the weight of the dehydrated membrane. The amount of protein varies a lot between cell types, depending on the cell’s functions.",
+       "de": "Die Plasmamembran enthält drei Molekülfamilien. Die Prozentangaben beziehen sich auf das Trockengewicht der entwässerten Membran. Der Proteinanteil schwankt stark je nach Zelltyp und dessen Funktionen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Constituant",
+        "en": "Component",
+        "de": "Bestandteil"
+       },
+       {
+        "fr": "% du poids sec",
+        "en": "% of dry weight",
+        "de": "% des Trockengewichts"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Lipides",
+         "en": "Lipids",
+         "de": "Lipide"
+        },
+        {
+         "fr": "30–50 %",
+         "en": "30–50 %",
+         "de": "30–50 %"
+        },
+        {
+         "fr": "Phospholipides, cholestérol",
+         "en": "Phospholipids, cholesterol",
+         "de": "Phospholipide, Cholesterin"
+        }
+       ],
+       [
+        {
+         "fr": "Protéines",
+         "en": "Proteins",
+         "de": "Proteine"
+        },
+        {
+         "fr": "20–70 %",
+         "en": "20–70 %",
+         "de": "20–70 %"
+        },
+        {
+         "fr": "Récepteurs, transporteurs, enzymes, adhérence",
+         "en": "Receptors, transporters, enzymes, adhesion",
+         "de": "Rezeptoren, Transporter, Enzyme, Adhäsion"
+        }
+       ],
+       [
+        {
+         "fr": "Glucides",
+         "en": "Carbohydrates",
+         "de": "Kohlenhydrate"
+        },
+        {
+         "fr": "≈ 10 %",
+         "en": "≈ 10 %",
+         "de": "≈ 10 %"
+        },
+        {
+         "fr": "Chaînes d’oligosaccharides (glycoprotéines, glycolipides)",
+         "en": "Oligosaccharide chains (glycoproteins, glycolipids)",
+         "de": "Oligosaccharidketten (Glykoproteine, Glykolipide)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "En nombre, les lipides sont bien plus abondants : environ 50 molécules de lipide pour 1 molécule de protéine. Mais une protéine pèse beaucoup plus lourd qu’un lipide (poids moléculaire bien plus élevé) : c’est pourquoi les protéines pèsent autant dans le poids de la membrane.",
+       "en": "By number, lipids are far more abundant: about 50 lipid molecules per protein molecule. But a protein weighs much more than a lipid (much higher molecular weight): that is why proteins weigh so much in the membrane’s weight.",
+       "de": "Der Anzahl nach sind Lipide weit häufiger: etwa 50 Lipidmoleküle pro Proteinmolekül. Ein Protein ist aber viel schwerer als ein Lipid (viel höheres Molekulargewicht) – deshalb tragen Proteine so stark zum Membrangewicht bei."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Nombre de molécules dans la membrane (ordre de grandeur)",
+       "en": "Number of molecules in the membrane (order of magnitude)",
+       "de": "Anzahl der Moleküle in der Membran (Größenordnung)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Lipides",
+         "en": "Lipids",
+         "de": "Lipide"
+        },
+        "value": 50,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Protéines",
+         "en": "Proteins",
+         "de": "Proteine"
+        },
+        "value": 1,
+        "unit": ""
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les lipides sont amphiphiles : ils ont une extrémité polaire (hydrophile, qui aime l’eau) et une extrémité apolaire (hydrophobe, qui fuit l’eau). Il en existe plusieurs types, dont les proportions varient selon le type de cellule.",
+       "en": "Lipids are amphiphilic: they have a polar end (hydrophilic, water-loving) and a non-polar end (hydrophobic, water-avoiding). There are several types, whose proportions vary with cell type.",
+       "de": "Lipide sind amphiphil: Sie haben ein polares (hydrophiles, wasserliebendes) und ein unpolares (hydrophobes, wassermeidendes) Ende. Es gibt mehrere Typen, deren Anteile je nach Zelltyp variieren."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "« Les lipides sont des molécules exclusivement hydrophobes » : faux, ils sont amphiphiles.",
+       "en": "'Lipids are exclusively hydrophobic molecules': false, they are amphiphilic.",
+       "de": "„Lipide sind ausschließlich hydrophobe Moleküle“: falsch, sie sind amphiphil."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "3. Les glycérophospholipides",
+     "en": "3. Glycerophospholipids",
+     "de": "3. Glycerophospholipide"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les glycérophospholipides (ou phosphoglycérides) dérivent du glycérol. Ce sont les lipides membranaires les plus abondants : 40 à 60 % des lipides de la membrane.",
+       "en": "Glycerophospholipids (or phosphoglycerides) derive from glycerol. They are the most abundant membrane lipids: 40 to 60% of membrane lipids.",
+       "de": "Glycerophospholipide (Phosphoglyceride) leiten sich vom Glycerin ab. Sie sind die häufigsten Membranlipide: 40 bis 60 % der Membranlipide."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Partie hydrophile (tête), tournée vers l’extérieur de la membrane : un glycérol + un dérivé alcool lié par un acide phosphorique. On ajoute « phosphatidyl » devant le nom de l’alcool : choline → phosphatidylcholine.",
+        "en": "Hydrophilic part (head), facing the outside of the membrane: a glycerol + an alcohol derivative linked through a phosphoric acid. 'Phosphatidyl' is added before the alcohol’s name: choline → phosphatidylcholine.",
+        "de": "Hydrophiler Teil (Kopf), zur Außenseite der Membran: ein Glycerin + ein Alkoholderivat, über eine Phosphorsäure gebunden. Vor den Alkoholnamen setzt man „Phosphatidyl“: Cholin → Phosphatidylcholin."
+       },
+       {
+        "fr": "Partie hydrophobe (queue) : deux longues chaînes d’acides gras, tournées vers l’intérieur de la membrane.",
+        "en": "Hydrophobic part (tail): two long fatty-acid chains, facing the inside of the membrane.",
+        "de": "Hydrophober Teil (Schwanz): zwei lange Fettsäureketten, zum Membraninneren gerichtet."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Un glycérophospholipide et son auto-assemblage en bicouche",
+       "en": "A glycerophospholipid and its self-assembly into a bilayer",
+       "de": "Ein Glycerophospholipid und seine Selbstorganisation zur Doppelschicht"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle class=\"f2\" cx=\"110\" cy=\"40\" r=\"20\"/>\n<rect class=\"f1\" x=\"90\" y=\"70\" width=\"40\" height=\"22\" rx=\"4\"/>\n<rect class=\"fl\" x=\"85\" y=\"100\" width=\"50\" height=\"26\" rx=\"4\"/>\n<path class=\"s\" d=\"M95 126 v20 l6 10 l-6 10 l6 10 l-6 10 l6 10 l-6 10 v20 M125 126 v20 l-6 10 l6 10 l-6 10 l6 10 l-6 10 l6 10 v20\" fill=\"none\" stroke-width=\"2\"/>\n<line class=\"s\" x1=\"110\" y1=\"60\" x2=\"110\" y2=\"70\" stroke-width=\"2\"/><line class=\"s\" x1=\"110\" y1=\"92\" x2=\"110\" y2=\"100\" stroke-width=\"2\"/>\n<text class=\"t\" x=\"145\" y=\"45\" font-size=\"12\" data-k=\"alc\"></text>\n<text class=\"t\" x=\"145\" y=\"86\" font-size=\"12\" data-k=\"pho\"></text>\n<text class=\"t\" x=\"145\" y=\"118\" font-size=\"12\" data-k=\"gly\"></text>\n<text class=\"t\" x=\"145\" y=\"190\" font-size=\"12\" data-k=\"ag\"></text>\n<line class=\"s\" x1=\"20\" y1=\"20\" x2=\"20\" y2=\"125\" stroke-width=\"2\"/><line class=\"s\" x1=\"20\" y1=\"130\" x2=\"20\" y2=\"250\" stroke-width=\"2\"/>\n<text class=\"tm\" x=\"28\" y=\"75\" font-size=\"11\" data-k=\"hphil\"></text>\n<text class=\"tm\" x=\"28\" y=\"195\" font-size=\"11\" data-k=\"hphob\"></text>\n<circle class=\"f2\" cx=\"420\" cy=\"70\" r=\"14\"/><circle class=\"f2\" cx=\"470\" cy=\"70\" r=\"14\"/><circle class=\"f2\" cx=\"520\" cy=\"70\" r=\"14\"/>\n<circle class=\"f2\" cx=\"420\" cy=\"190\" r=\"14\"/><circle class=\"f2\" cx=\"470\" cy=\"190\" r=\"14\"/><circle class=\"f2\" cx=\"520\" cy=\"190\" r=\"14\"/>\n<path class=\"s\" d=\"M415 84 v35 M425 84 v35 M465 84 v35 M475 84 v35 M515 84 v35 M525 84 v35 M415 141 v35 M425 141 v35 M465 141 v35 M475 141 v35 M515 141 v35 M525 141 v35\" stroke-width=\"1.5\"/>\n<text class=\"t\" x=\"470\" y=\"35\" font-size=\"12\" text-anchor=\"middle\" data-k=\"water\"></text>\n<text class=\"t\" x=\"470\" y=\"235\" font-size=\"12\" text-anchor=\"middle\" data-k=\"water\"></text>\n<text class=\"tm\" x=\"470\" y=\"134\" font-size=\"11\" text-anchor=\"middle\" data-k=\"core\"></text>\n</svg>",
+      "labels": {
+       "alc": {
+        "fr": "Alcool (choline, éthanolamine, sérine…)",
+        "en": "Alcohol (choline, ethanolamine, serine…)",
+        "de": "Alkohol (Cholin, Ethanolamin, Serin…)"
+       },
+       "pho": {
+        "fr": "Phosphate",
+        "en": "Phosphate",
+        "de": "Phosphat"
+       },
+       "gly": {
+        "fr": "Glycérol",
+        "en": "Glycerol",
+        "de": "Glycerin"
+       },
+       "ag": {
+        "fr": "2 acides gras",
+        "en": "2 fatty acids",
+        "de": "2 Fettsäuren"
+       },
+       "hphil": {
+        "fr": "hydrophile",
+        "en": "hydrophilic",
+        "de": "hydrophil"
+       },
+       "hphob": {
+        "fr": "hydrophobe",
+        "en": "hydrophobic",
+        "de": "hydrophob"
+       },
+       "water": {
+        "fr": "Eau",
+        "en": "Water",
+        "de": "Wasser"
+       },
+       "core": {
+        "fr": "cœur hydrophobe",
+        "en": "hydrophobic core",
+        "de": "hydrophober Kern"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Glycérophospholipide",
+        "en": "Glycerophospholipid",
+        "de": "Glycerophospholipid"
+       },
+       {
+        "fr": "Alcool",
+        "en": "Alcohol",
+        "de": "Alkohol"
+       },
+       {
+        "fr": "Charge de la tête",
+        "en": "Head charge",
+        "de": "Ladung des Kopfes"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Phosphatidylcholine (PC)",
+         "en": "Phosphatidylcholine (PC)",
+         "de": "Phosphatidylcholin (PC)"
+        },
+        {
+         "fr": "Choline",
+         "en": "Choline",
+         "de": "Cholin"
+        },
+        {
+         "fr": "Neutre",
+         "en": "Neutral",
+         "de": "Neutral"
+        }
+       ],
+       [
+        {
+         "fr": "Phosphatidyléthanolamine (PE)",
+         "en": "Phosphatidylethanolamine (PE)",
+         "de": "Phosphatidylethanolamin (PE)"
+        },
+        {
+         "fr": "Éthanolamine",
+         "en": "Ethanolamine",
+         "de": "Ethanolamin"
+        },
+        {
+         "fr": "Neutre",
+         "en": "Neutral",
+         "de": "Neutral"
+        }
+       ],
+       [
+        {
+         "fr": "Phosphatidylsérine (PS)",
+         "en": "Phosphatidylserine (PS)",
+         "de": "Phosphatidylserin (PS)"
+        },
+        {
+         "fr": "Sérine",
+         "en": "Serine",
+         "de": "Serin"
+        },
+        {
+         "fr": "Négative",
+         "en": "Negative",
+         "de": "Negativ"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Grâce à leur nature amphiphile, ces lipides forment spontanément une bicouche dans l’eau : c’est la forme la plus stable. Les queues hydrophobes, insolubles, se regroupent pour s’abriter de l’eau, et les têtes hydrophiles restent exposées à l’eau. Cette bicouche peut se refermer sur elle-même : elle forme alors un compartiment. C’est la charpente de toutes les membranes biologiques, dans laquelle d’autres molécules s’insèrent.",
+       "en": "Because they are amphiphilic, these lipids spontaneously form a bilayer in water: it is the most stable arrangement. The insoluble hydrophobic tails cluster to hide from water, and the hydrophilic heads stay exposed to water. This bilayer can close on itself, forming a compartment. It is the framework of all biological membranes, into which other molecules insert.",
+       "de": "Wegen ihrer Amphiphilie bilden diese Lipide in Wasser spontan eine Doppelschicht – die stabilste Anordnung. Die unlöslichen hydrophoben Schwänze lagern sich zusammen, um sich vor Wasser zu schützen, die hydrophilen Köpfe bleiben dem Wasser zugewandt. Die Doppelschicht kann sich zu einem Kompartiment schließen. Sie ist das Gerüst aller biologischen Membranen, in das sich andere Moleküle einlagern."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Auto-assemblage",
+       "en": "Self-assembly",
+       "de": "Selbstorganisation"
+      },
+      "steps": [
+       {
+        "fr": "Lipides amphiphiles dans l’eau",
+        "en": "Amphiphilic lipids in water",
+        "de": "Amphiphile Lipide in Wasser"
+       },
+       {
+        "fr": "Queues regroupées à l’abri de l’eau",
+        "en": "Tails clustered away from water",
+        "de": "Schwänze vom Wasser abgeschirmt"
+       },
+       {
+        "fr": "Bicouche",
+        "en": "Bilayer",
+        "de": "Doppelschicht"
+       },
+       {
+        "fr": "Auto-fermeture → compartiment",
+        "en": "Self-closure → compartment",
+        "de": "Selbstschließung → Kompartiment"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "4. Les lipides dérivés de la sphingosine",
+     "en": "4. Sphingosine-derived lipids",
+     "de": "4. Von Sphingosin abgeleitete Lipide"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les sphingophospholipides et les sphingoglycolipides ont la même base : la céramide, formée d’une sphingosine liée à un acide gras. Ils se distinguent par ce qui est accroché à la céramide.",
+       "en": "Sphingophospholipids and sphingoglycolipids share the same base: ceramide, made of a sphingosine linked to a fatty acid. They differ in what is attached to the ceramide.",
+       "de": "Sphingophospholipide und Sphingoglykolipide haben dieselbe Basis: das Ceramid aus Sphingosin und einer Fettsäure. Sie unterscheiden sich darin, was an das Ceramid gebunden ist."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Céramide = sphingosine + acide gras",
+      "where": [
+       {
+        "sym": "Sphingophospholipide",
+        "text": {
+         "fr": "céramide + alcool aminé + acide phosphorique",
+         "en": "ceramide + amino alcohol + phosphoric acid",
+         "de": "Ceramid + Aminoalkohol + Phosphorsäure"
+        }
+       },
+       {
+        "sym": "Sphingoglycolipide",
+        "text": {
+         "fr": "céramide + mono- ou oligosaccharides",
+         "en": "ceramide + mono- or oligosaccharides",
+         "de": "Ceramid + Mono- oder Oligosaccharide"
+        }
+       }
+      ]
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Famille des sphingolipides",
+       "en": "The sphingolipid family",
+       "de": "Familie der Sphingolipide"
+      },
+      "root": {
+       "fr": "Céramide (sphingosine + acide gras)",
+       "en": "Ceramide (sphingosine + fatty acid)",
+       "de": "Ceramid (Sphingosin + Fettsäure)"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Sphingophospholipides",
+         "en": "Sphingophospholipids",
+         "de": "Sphingophospholipide"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Sphingomyéline (alcool aminé = choline) : gaine de myéline",
+           "en": "Sphingomyelin (amino alcohol = choline): myelin sheath",
+           "de": "Sphingomyelin (Aminoalkohol = Cholin): Myelinscheide"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Sphingoglycolipides",
+         "en": "Sphingoglycolipids",
+         "de": "Sphingoglykolipide"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Gangliosides : oses + acide sialique",
+           "en": "Gangliosides: sugars + sialic acid",
+           "de": "Ganglioside: Zucker + Sialinsäure"
+          }
+         },
+         {
+          "label": {
+           "fr": "Cérébrosides : oses",
+           "en": "Cerebrosides: sugars",
+           "de": "Cerebroside: Zucker"
+          }
+         },
+         {
+          "label": {
+           "fr": "Sulfatides : oses sulfatés",
+           "en": "Sulfatides: sulfated sugars",
+           "de": "Sulfatide: sulfatierte Zucker"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La sphingomyéline entre notamment dans la composition de la gaine de myéline qui entoure l’axone des neurones. Les sphingoglycolipides sont importants dans la communication entre cellules et dans la transmission du signal.",
+       "en": "Sphingomyelin is notably part of the myelin sheath around the axons of neurons. Sphingoglycolipids are important in communication between cells and in signal transmission.",
+       "de": "Sphingomyelin ist vor allem Bestandteil der Myelinscheide um die Axone der Neurone. Sphingoglykolipide sind wichtig für die Kommunikation zwischen Zellen und die Signalübertragung."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Ganglioside = cérébroside + acide sialique ; sulfatide = cérébroside sulfaté. Il n’y a pas de phosphate dans les sphingoglycolipides.",
+       "en": "Ganglioside = cerebroside + sialic acid; sulfatide = sulfated cerebroside. There is no phosphate in sphingoglycolipids.",
+       "de": "Gangliosid = Cerebrosid + Sialinsäure; Sulfatid = sulfatiertes Cerebrosid. Sphingoglykolipide enthalten kein Phosphat."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "5. Le cholestérol",
+     "en": "5. Cholesterol",
+     "de": "5. Cholesterin"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le cholestérol est un lipide stéroïde qui s’insère dans les membranes, entre les phospholipides. Il représente environ 25 % des lipides membranaires. Sa partie hydrophile est sa tête hydroxyle (–OH) ; sa partie hydrophobe comprend les cycles stéroïdiens et une chaîne latérale.",
+       "en": "Cholesterol is a steroid lipid that inserts into membranes, between the phospholipids. It makes up about 25% of membrane lipids. Its hydrophilic part is its hydroxyl head (–OH); its hydrophobic part comprises the steroid rings and a side chain.",
+       "de": "Cholesterin ist ein Steroidlipid, das sich zwischen die Phospholipide der Membran einlagert. Es macht etwa 25 % der Membranlipide aus. Sein hydrophiler Teil ist die Hydroxylgruppe (–OH); sein hydrophober Teil umfasst die Steroidringe und eine Seitenkette."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Structure schématique du cholestérol",
+       "en": "Schematic structure of cholesterol",
+       "de": "Schematischer Aufbau des Cholesterins"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle class=\"f2\" cx=\"60\" cy=\"100\" r=\"14\"/>\n<polygon class=\"f1\" points=\"85,100 100,80 125,80 140,100 125,120 100,120\" opacity=\"0.8\"/>\n<polygon class=\"f1\" points=\"140,100 155,80 180,80 195,100 180,120 155,120\" opacity=\"0.8\"/>\n<polygon class=\"f1\" points=\"195,100 210,80 235,80 250,100 235,120 210,120\" opacity=\"0.8\"/>\n<polygon class=\"f1\" points=\"250,100 262,82 285,82 295,100 285,118 262,118\" opacity=\"0.8\"/>\n<path class=\"s\" d=\"M295 100 l20 -12 l20 12 l20 -12 l20 12 l20 -12\" fill=\"none\" stroke-width=\"2.5\"/>\n<line class=\"s\" x1=\"74\" y1=\"100\" x2=\"85\" y2=\"100\" stroke-width=\"2\"/>\n<text class=\"t\" x=\"60\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" data-k=\"oh\"></text>\n<text class=\"t\" x=\"190\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cyc\"></text>\n<text class=\"t\" x=\"365\" y=\"70\" font-size=\"12\" text-anchor=\"middle\" data-k=\"chain\"></text>\n<line class=\"s\" x1=\"50\" y1=\"170\" x2=\"80\" y2=\"170\" stroke-width=\"3\"/>\n<line class=\"s\" x1=\"90\" y1=\"170\" x2=\"420\" y2=\"170\" stroke-width=\"3\" stroke-dasharray=\"8 4\"/>\n<text class=\"tm\" x=\"65\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" data-k=\"phil\"></text>\n<text class=\"tm\" x=\"255\" y=\"190\" font-size=\"11\" text-anchor=\"middle\" data-k=\"phob\"></text>\n</svg>",
+      "labels": {
+       "oh": {
+        "fr": "Tête –OH",
+        "en": "–OH head",
+        "de": "–OH-Kopf"
+       },
+       "cyc": {
+        "fr": "4 cycles stéroïdiens (rigides)",
+        "en": "4 steroid rings (rigid)",
+        "de": "4 Steroidringe (starr)"
+       },
+       "chain": {
+        "fr": "Chaîne hydrocarbonée",
+        "en": "Hydrocarbon chain",
+        "de": "Kohlenwasserstoffkette"
+       },
+       "phil": {
+        "fr": "hydrophile",
+        "en": "hydrophilic",
+        "de": "hydrophil"
+       },
+       "phob": {
+        "fr": "hydrophobe",
+        "en": "hydrophobic",
+        "de": "hydrophob"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le cholestérol contrôle la fluidité et la perméabilité de la membrane. Quand sa quantité augmente, ses cycles rigides gênent les mouvements des chaînes d’acides gras voisines (encombrement) : la membrane devient moins fluide et moins perméable.",
+       "en": "Cholesterol controls the fluidity and permeability of the membrane. When its amount increases, its rigid rings hinder the movements of neighbouring fatty-acid chains (crowding): the membrane becomes less fluid and less permeable.",
+       "de": "Cholesterin steuert Fluidität und Permeabilität der Membran. Steigt sein Anteil, behindern seine starren Ringe die Bewegung benachbarter Fettsäureketten (Platzbedarf): Die Membran wird weniger fluide und weniger durchlässig."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Effet du cholestérol",
+       "en": "Effect of cholesterol",
+       "de": "Wirkung des Cholesterins"
+      },
+      "steps": [
+       {
+        "fr": "↑ cholestérol",
+        "en": "↑ cholesterol",
+        "de": "↑ Cholesterin"
+       },
+       {
+        "fr": "Chaînes d’acides gras gênées",
+        "en": "Fatty-acid chains hindered",
+        "de": "Fettsäureketten behindert"
+       },
+       {
+        "fr": "↓ fluidité",
+        "en": "↓ fluidity",
+        "de": "↓ Fluidität"
+       },
+       {
+        "fr": "↓ perméabilité",
+        "en": "↓ permeability",
+        "de": "↓ Permeabilität"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours dit que la partie hydrophobe du cholestérol contient « une chaîne d’acides gras ». En réalité, le cholestérol ne contient aucun acide gras : il porte une courte chaîne hydrocarbonée latérale (8 carbones).",
+       "en": "⚠ The course says the hydrophobic part of cholesterol contains 'a fatty-acid chain'. In reality cholesterol contains no fatty acid: it carries a short hydrocarbon side chain (8 carbons).",
+       "de": "⚠ Der Kurs sagt, der hydrophobe Teil des Cholesterins enthalte „eine Fettsäurekette“. Tatsächlich enthält Cholesterin keine Fettsäure, sondern eine kurze Kohlenwasserstoff-Seitenkette (8 Kohlenstoffe)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Nuance utile : à basse température, le cholestérol empêche au contraire les chaînes de se figer. Il agit comme un « tampon » de fluidité ; dans le cadre du cours, retenez : plus de cholestérol = moins fluide.",
+       "en": "Useful nuance: at low temperature, cholesterol instead prevents the chains from freezing. It acts as a fluidity 'buffer'; for the course, remember: more cholesterol = less fluid.",
+       "de": "Nützliche Nuance: Bei niedriger Temperatur verhindert Cholesterin umgekehrt das Erstarren der Ketten. Es wirkt als Fluiditäts-„Puffer“; für den Kurs gilt: mehr Cholesterin = weniger fluide."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "6. Association des protéines à la membrane",
+     "en": "6. How proteins associate with the membrane",
+     "de": "6. Anlagerung von Proteinen an die Membran"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les protéines de la membrane plasmique s’y associent de différentes façons. Le cours distingue quatre modes d’association.",
+       "en": "Plasma membrane proteins associate with it in different ways. The course distinguishes four modes of association.",
+       "de": "Die Proteine der Plasmamembran sind auf verschiedene Weise mit ihr verbunden. Der Kurs unterscheidet vier Arten."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Protéines intégrales : transmembranaires, elles traversent la bicouche.",
+        "en": "Integral proteins: transmembrane, they cross the bilayer.",
+        "de": "Integrale Proteine: transmembranär, sie durchqueren die Doppelschicht."
+       },
+       {
+        "fr": "Protéines associées par une hélice α amphipathique (= amphiphile), en épingle à cheveux, insérée dans un seul feuillet.",
+        "en": "Proteins associated via an amphipathic (= amphiphilic) α-helix, in a hairpin, inserted in one leaflet only.",
+        "de": "Proteine, die über eine amphipathische (= amphiphile) α-Helix haarnadelförmig in nur einer Schicht verankert sind."
+       },
+       {
+        "fr": "Protéines périphériques, cytosoliques ou extracellulaires : liées indirectement à la membrane, par exemple par une autre protéine.",
+        "en": "Peripheral proteins, cytosolic or extracellular: bound indirectly to the membrane, e.g. through another protein.",
+        "de": "Periphere Proteine, zytosolisch oder extrazellulär: indirekt an die Membran gebunden, z. B. über ein anderes Protein."
+       },
+       {
+        "fr": "Protéines ancrées par un ou plusieurs acides gras, ou par une ancre GPI (glycosylphosphatidylinositol).",
+        "en": "Proteins anchored by one or more fatty acids, or by a GPI anchor (glycosylphosphatidylinositol).",
+        "de": "Proteine, die über eine oder mehrere Fettsäuren oder einen GPI-Anker (Glykosylphosphatidylinositol) verankert sind."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Modes d’association des protéines à la bicouche",
+       "en": "Modes of protein association with the bilayer",
+       "de": "Arten der Proteinanlagerung an die Doppelschicht"
+      },
+      "svg": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect class=\"fl\" x=\"10\" y=\"80\" width=\"580\" height=\"60\"/>\n<line class=\"s\" x1=\"10\" y1=\"80\" x2=\"590\" y2=\"80\" stroke-width=\"2\"/><line class=\"s\" x1=\"10\" y1=\"140\" x2=\"590\" y2=\"140\" stroke-width=\"2\"/>\n<rect class=\"f1\" x=\"45\" y=\"55\" width=\"40\" height=\"110\" rx=\"10\"/>\n<path class=\"f3\" d=\"M170 140 q-5 -40 15 -40 q20 0 15 40 z\"/>\n<rect class=\"f2\" x=\"275\" y=\"145\" width=\"50\" height=\"35\" rx=\"8\"/>\n<rect class=\"f1\" x=\"255\" y=\"70\" width=\"22\" height=\"80\" rx=\"6\"/>\n<ellipse class=\"f3\" cx=\"420\" cy=\"45\" rx=\"30\" ry=\"20\"/>\n<path class=\"s\" d=\"M420 65 v15 M420 80 l-6 12 l6 12 l-6 12\" fill=\"none\" stroke-width=\"2\"/>\n<rect class=\"f2\" x=\"510\" y=\"40\" width=\"50\" height=\"40\" rx=\"8\"/>\n<text class=\"t\" x=\"65\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"int\"></text>\n<text class=\"t\" x=\"170\" y=\"188\" font-size=\"12\" text-anchor=\"middle\" data-k=\"hel\"></text>\n<text class=\"t\" x=\"300\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" data-k=\"peri\"></text>\n<text class=\"t\" x=\"420\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"gpi\"></text>\n<text class=\"t\" x=\"535\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" data-k=\"ext\"></text>\n<text class=\"tm\" x=\"15\" y=\"30\" font-size=\"12\" data-k=\"out\"></text>\n<text class=\"tm\" x=\"15\" y=\"215\" font-size=\"12\" data-k=\"in\"></text>\n</svg>",
+      "labels": {
+       "int": {
+        "fr": "Intégrale",
+        "en": "Integral",
+        "de": "Integral"
+       },
+       "hel": {
+        "fr": "Hélice α amphipathique",
+        "en": "Amphipathic α-helix",
+        "de": "Amphipathische α-Helix"
+       },
+       "peri": {
+        "fr": "Périphérique (via une protéine)",
+        "en": "Peripheral (via a protein)",
+        "de": "Peripher (über ein Protein)"
+       },
+       "gpi": {
+        "fr": "Ancre lipidique (GPI)",
+        "en": "Lipid anchor (GPI)",
+        "de": "Lipidanker (GPI)"
+       },
+       "ext": {
+        "fr": "Périphérique externe",
+        "en": "External peripheral",
+        "de": "Peripher außen"
+       },
+       "out": {
+        "fr": "Extracellulaire",
+        "en": "Extracellular",
+        "de": "Extrazellulär"
+       },
+       "in": {
+        "fr": "Cytosol",
+        "en": "Cytosol",
+        "de": "Zytosol"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On peut aussi classer les protéines membranaires selon leur structure moléculaire : sans ou avec hélice(s) α ou feuillets β antiparallèles ; transmembranaires ou non ; si transmembranaires, à un seul ou à plusieurs domaines transmembranaires ; orientation dans le plan de la membrane ou perpendiculaire à elle.",
+       "en": "Membrane proteins can also be classified by molecular structure: with or without α-helix(es) or antiparallel β-sheets; transmembrane or not; if transmembrane, with one or several transmembrane domains; oriented in the plane of the membrane or perpendicular to it.",
+       "de": "Membranproteine lassen sich auch nach ihrer Molekülstruktur einteilen: mit oder ohne α-Helix(en) bzw. antiparallele β-Faltblätter; transmembranär oder nicht; falls transmembranär, mit einer oder mehreren Transmembrandomänen; Ausrichtung in der Membranebene oder senkrecht dazu."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours présente le GPI comme un ancrage « par un acide gras ». Le GPI est en réalité un glycolipide (glycosylphosphatidylinositol) dont les chaînes d’acides gras s’insèrent dans le feuillet externe ; il est distinct de l’acylation simple par un acide gras (myristoylation, palmitoylation).",
+       "en": "⚠ The course presents GPI as anchoring 'by a fatty acid'. GPI is actually a glycolipid (glycosylphosphatidylinositol) whose fatty-acid chains insert into the outer leaflet; it is distinct from simple acylation by a fatty acid (myristoylation, palmitoylation).",
+       "de": "⚠ Der Kurs stellt GPI als Verankerung „über eine Fettsäure“ dar. GPI ist eigentlich ein Glykolipid (Glykosylphosphatidylinositol), dessen Fettsäureketten in die äußere Schicht eintauchen; das unterscheidet sich von der einfachen Acylierung (Myristoylierung, Palmitoylierung)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "7. Fonctions des protéines membranaires",
+     "en": "7. Functions of membrane proteins",
+     "de": "7. Funktionen der Membranproteine"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La fonction d’une protéine membranaire dépend de son mode d’association à la membrane et de sa localisation : une protéine qui traverse la membrane peut agir des deux côtés, une protéine d’une seule face n’agit que de ce côté.",
+       "en": "The function of a membrane protein depends on how it associates with the membrane and where it is: a protein crossing the membrane can act on both sides, a protein on one face acts only on that side.",
+       "de": "Die Funktion eines Membranproteins hängt von seiner Anlagerungsart und seiner Lage ab: Ein durchgehendes Protein kann auf beiden Seiten wirken, ein Protein einer Seite nur dort."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Localisation",
+        "en": "Location",
+        "de": "Lage"
+       },
+       {
+        "fr": "Fonctionne…",
+        "en": "Works…",
+        "de": "Wirkt…"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Transmembranaire (domaine extra- et intracellulaire)",
+         "en": "Transmembrane (extra- and intracellular domain)",
+         "de": "Transmembranär (extra- und intrazelluläre Domäne)"
+        },
+        {
+         "fr": "Des deux côtés",
+         "en": "On both sides",
+         "de": "Auf beiden Seiten"
+        },
+        {
+         "fr": "Transporteur (passage de molécules), récepteur (signal extérieur → intérieur), molécule d’adhérence (cellule–cellule, cellule–MEC), enzyme",
+         "en": "Transporter (passage of molecules), receptor (signal outside → inside), adhesion molecule (cell–cell, cell–ECM), enzyme",
+         "de": "Transporter (Stoffdurchtritt), Rezeptor (Signal außen → innen), Adhäsionsmolekül (Zelle–Zelle, Zelle–EZM), Enzym"
+        }
+       ],
+       [
+        {
+         "fr": "Face cytosolique",
+         "en": "Cytosolic face",
+         "de": "Zytosolische Seite"
+        },
+        {
+         "fr": "Côté cytosol seulement",
+         "en": "Cytosol side only",
+         "de": "Nur zytosolisch"
+        },
+        {
+         "fr": "Petites protéines G (relais de signalisation), protéines kinases (phosphorylent d’autres protéines)",
+         "en": "Small G proteins (signalling relays), protein kinases (phosphorylate other proteins)",
+         "de": "Kleine G-Proteine (Signalrelais), Proteinkinasen (phosphorylieren andere Proteine)"
+        }
+       ],
+       [
+        {
+         "fr": "Face externe",
+         "en": "External face",
+         "de": "Außenseite"
+        },
+        {
+         "fr": "Côté extracellulaire seulement",
+         "en": "Extracellular side only",
+         "de": "Nur extrazellulär"
+        },
+        {
+         "fr": "Protéines d’adhérence (glycoprotéines extracellulaires)",
+         "en": "Adhesion proteins (extracellular glycoproteins)",
+         "de": "Adhäsionsproteine (extrazelluläre Glykoproteine)"
+        }
+       ],
+       [
+        {
+         "fr": "Associée à une autre protéine membranaire",
+         "en": "Bound to another membrane protein",
+         "de": "An ein anderes Membranprotein gebunden"
+        },
+        {
+         "fr": "Une seule face",
+         "en": "One face only",
+         "de": "Nur eine Seite"
+        },
+        {
+         "fr": "Clathrine (cytosolique, transport vésiculaire) ; laminine (extracellulaire, MEC)",
+         "en": "Clathrin (cytosolic, vesicular transport); laminin (extracellular, ECM)",
+         "de": "Clathrin (zytosolisch, Vesikeltransport); Laminin (extrazellulär, EZM)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Exemple : un récepteur transmembranaire transmet un signal",
+       "en": "Example: a transmembrane receptor passes on a signal",
+       "de": "Beispiel: Ein Transmembranrezeptor leitet ein Signal weiter"
+      },
+      "steps": [
+       {
+        "fr": "Ligand fixé côté extracellulaire",
+        "en": "Ligand bound on the extracellular side",
+        "de": "Ligand außen gebunden"
+       },
+       {
+        "fr": "Récepteur activé",
+        "en": "Receptor activated",
+        "de": "Rezeptor aktiviert"
+       },
+       {
+        "fr": "Petite protéine G activée (face cytosolique)",
+        "en": "Small G protein activated (cytosolic face)",
+        "de": "Kleines G-Protein aktiviert (zytosolisch)"
+       },
+       {
+        "fr": "Effecteur → réponse cellulaire",
+        "en": "Effector → cell response",
+        "de": "Effektor → Zellantwort"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "8. Les glucides membranaires",
+     "en": "8. Membrane carbohydrates",
+     "de": "8. Membrankohlenhydrate"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les glucides de la membrane forment des chaînes d’oligosaccharides (plusieurs oses) hétérogènes (des sucres différents liés entre eux). Ils sont fixés par glycosylation soit sur des protéines (glycoprotéines), soit sur des lipides (glycolipides) ; environ 5 % des lipides sont glycosylés.",
+       "en": "Membrane carbohydrates form heterogeneous oligosaccharide chains (several sugars of different kinds linked together). They are attached by glycosylation either to proteins (glycoproteins) or to lipids (glycolipids); about 5% of lipids are glycosylated.",
+       "de": "Membrankohlenhydrate bilden heterogene Oligosaccharidketten (mehrere verschiedene, verknüpfte Zucker). Sie sind durch Glykosylierung an Proteine (Glykoproteine) oder Lipide (Glykolipide) gebunden; etwa 5 % der Lipide sind glykosyliert."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ces glucides ne sont JAMAIS tournés vers le cytoplasme : ils sont toujours sur la face extracellulaire. L’ensemble des glucides forme un manteau à la surface de la cellule : le glycocalyx.",
+       "en": "These carbohydrates NEVER face the cytoplasm: they are always on the extracellular face. Together they form a coat on the cell surface: the glycocalyx.",
+       "de": "Diese Kohlenhydrate zeigen NIE zum Zytoplasma: Sie liegen immer auf der Außenseite. Zusammen bilden sie einen Mantel an der Zelloberfläche: die Glykokalyx."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Le glycocalyx : sucres uniquement sur la face externe",
+       "en": "The glycocalyx: sugars only on the outer face",
+       "de": "Die Glykokalyx: Zucker nur auf der Außenseite"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect class=\"fl\" x=\"10\" y=\"100\" width=\"580\" height=\"50\"/>\n<line class=\"s\" x1=\"10\" y1=\"100\" x2=\"590\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"10\" y1=\"150\" x2=\"590\" y2=\"150\" stroke-width=\"2\"/>\n<rect class=\"f1\" x=\"90\" y=\"80\" width=\"30\" height=\"90\" rx=\"8\"/>\n<path class=\"s\" d=\"M105 80 v-15 l-10 -12 M105 65 l10 -12 l0 -14 M115 53 l10 -8\" fill=\"none\" stroke-width=\"2\"/>\n<circle class=\"f2\" cx=\"95\" cy=\"50\" r=\"6\"/><circle class=\"f2\" cx=\"115\" cy=\"38\" r=\"6\"/><circle class=\"f2\" cx=\"127\" cy=\"44\" r=\"6\"/><circle class=\"f3\" cx=\"105\" cy=\"62\" r=\"6\"/>\n<path class=\"s\" d=\"M300 100 v-25 l-8 -12 M300 75 l8 -12\" fill=\"none\" stroke-width=\"2\"/>\n<circle class=\"f2\" cx=\"292\" cy=\"60\" r=\"6\"/><circle class=\"f3\" cx=\"308\" cy=\"60\" r=\"6\"/>\n<rect class=\"f1\" x=\"430\" y=\"80\" width=\"30\" height=\"90\" rx=\"8\"/>\n<path class=\"s\" d=\"M445 80 v-30 M445 60 l12 -10\" fill=\"none\" stroke-width=\"2\"/>\n<circle class=\"f2\" cx=\"445\" cy=\"45\" r=\"6\"/><circle class=\"f3\" cx=\"460\" cy=\"48\" r=\"6\"/>\n<text class=\"t\" x=\"105\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"gp\"></text>\n<text class=\"t\" x=\"300\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"gl\"></text>\n<text class=\"t\" x=\"445\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"gp\"></text>\n<text class=\"t\" x=\"560\" y=\"40\" font-size=\"12\" text-anchor=\"end\" data-k=\"cal\"></text>\n<text class=\"tm\" x=\"15\" y=\"130\" font-size=\"11\" data-k=\"mem\"></text>\n</svg>",
+      "labels": {
+       "gp": {
+        "fr": "Glycoprotéine",
+        "en": "Glycoprotein",
+        "de": "Glykoprotein"
+       },
+       "gl": {
+        "fr": "Glycolipide",
+        "en": "Glycolipid",
+        "de": "Glykolipid"
+       },
+       "cal": {
+        "fr": "Glycocalyx (extracellulaire)",
+        "en": "Glycocalyx (extracellular)",
+        "de": "Glykokalyx (extrazellulär)"
+       },
+       "mem": {
+        "fr": "Bicouche",
+        "en": "Bilayer",
+        "de": "Doppelschicht"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Piège très fréquent : « les glucides membranaires sont tournés vers le cytoplasme » est toujours FAUX.",
+       "en": "Very common trap: 'membrane carbohydrates face the cytoplasm' is always FALSE.",
+       "de": "Sehr häufige Falle: „Membrankohlenhydrate zeigen zum Zytoplasma“ ist immer FALSCH."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "9. Architecture : asymétrie et mosaïque fluide",
+     "en": "9. Architecture: asymmetry and fluid mosaic",
+     "de": "9. Architektur: Asymmetrie und flüssiges Mosaik"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La membrane plasmique est asymétrique : les deux feuillets n’ont pas la même composition lipidique et protéique. Par exemple, les glycoprotéines et glycolipides ne sont que sur le feuillet externe.",
+       "en": "The plasma membrane is asymmetric: the two leaflets do not have the same lipid and protein composition. For example, glycoproteins and glycolipids are only on the outer leaflet.",
+       "de": "Die Plasmamembran ist asymmetrisch: Die beiden Schichten haben unterschiedliche Lipid- und Proteinzusammensetzung. Glykoproteine und Glykolipide liegen z. B. nur in der äußeren Schicht."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ce n’est pas une structure figée. Selon le modèle de la mosaïque fluide, les molécules sont ordonnées les unes par rapport aux autres, mais elles bougent sans arrêt les unes par rapport aux autres : la membrane est dynamique et fluide.",
+       "en": "It is not a rigid structure. According to the fluid mosaic model, molecules are ordered relative to one another, yet they constantly move relative to one another: the membrane is dynamic and fluid.",
+       "de": "Sie ist keine starre Struktur. Nach dem Flüssig-Mosaik-Modell sind die Moleküle zueinander geordnet, bewegen sich aber ständig relativ zueinander: Die Membran ist dynamisch und fluide."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Facteur de fluidité",
+        "en": "Fluidity factor",
+        "de": "Fluiditätsfaktor"
+       },
+       {
+        "fr": "Effet",
+        "en": "Effect",
+        "de": "Wirkung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Température",
+         "en": "Temperature",
+         "de": "Temperatur"
+        },
+        {
+         "fr": "↑ température → mouvements accélérés → ↑ fluidité",
+         "en": "↑ temperature → faster movements → ↑ fluidity",
+         "de": "↑ Temperatur → schnellere Bewegungen → ↑ Fluidität"
+        }
+       ],
+       [
+        {
+         "fr": "Quantité de cholestérol",
+         "en": "Amount of cholesterol",
+         "de": "Cholesteringehalt"
+        },
+        {
+         "fr": "↑ cholestérol → ↑ rigidité → ↓ fluidité",
+         "en": "↑ cholesterol → ↑ rigidity → ↓ fluidity",
+         "de": "↑ Cholesterin → ↑ Starrheit → ↓ Fluidität"
+        }
+       ],
+       [
+        {
+         "fr": "Nature des phospholipides",
+         "en": "Nature of the phospholipids",
+         "de": "Art der Phospholipide"
+        },
+        {
+         "fr": "Composition des chaînes (longueur, insaturations) : chaînes courtes ou insaturées → plus fluide",
+         "en": "Chain composition (length, unsaturation): short or unsaturated chains → more fluid",
+         "de": "Kettenzusammensetzung (Länge, Doppelbindungen): kurze oder ungesättigte Ketten → fluider"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "« Une structure stable et donc figée » : faux. Stable (elle ne se défait pas) ne veut pas dire figée (ses molécules bougent).",
+       "en": "'A stable and therefore rigid structure': false. Stable (it does not fall apart) does not mean rigid (its molecules move).",
+       "de": "„Eine stabile und daher starre Struktur“: falsch. Stabil (zerfällt nicht) heißt nicht starr (die Moleküle bewegen sich)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "10. Mouvements des lipides",
+     "en": "10. Lipid movements",
+     "de": "10. Lipidbewegungen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Chaque molécule lipidique peut diffuser librement dans la membrane : les constituants bougent en permanence. Le cours décrit trois mouvements des lipides.",
+       "en": "Each lipid molecule can diffuse freely within the membrane: components move all the time. The course describes three lipid movements.",
+       "de": "Jedes Lipidmolekül kann frei in der Membran diffundieren: Die Bestandteile sind ständig in Bewegung. Der Kurs beschreibt drei Lipidbewegungen."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Les trois mouvements d’un phospholipide",
+       "en": "The three movements of a phospholipid",
+       "de": "Die drei Bewegungen eines Phospholipids"
+      },
+      "svg": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect class=\"fl\" x=\"10\" y=\"60\" width=\"580\" height=\"100\"/>\n<circle class=\"f1\" cx=\"80\" cy=\"75\" r=\"12\"/><circle class=\"f1\" cx=\"120\" cy=\"75\" r=\"12\"/>\n<path class=\"s\" d=\"M60 75 h-25 M45 68 l-10 7 l10 7 M140 75 h25 M155 68 l10 7 l-10 7\" fill=\"none\" stroke-width=\"2\"/>\n<circle class=\"f1\" cx=\"300\" cy=\"75\" r=\"12\"/>\n<path class=\"s\" d=\"M280 55 a25 12 0 1 0 40 0\" fill=\"none\" stroke-width=\"2\"/><path class=\"s\" d=\"M320 55 l-2 -8 M320 55 l-8 -2\" stroke-width=\"2\"/>\n<circle class=\"f1\" cx=\"480\" cy=\"75\" r=\"12\"/><circle class=\"f3\" cx=\"500\" cy=\"145\" r=\"12\"/>\n<path class=\"s\" d=\"M455 85 q-25 35 20 60\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"5 3\"/><path class=\"s\" d=\"M475 145 l-10 -2 M475 145 l-4 -9\" stroke-width=\"2\"/>\n<text class=\"t\" x=\"100\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"lat\"></text>\n<text class=\"t\" x=\"300\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"rot\"></text>\n<text class=\"t\" x=\"490\" y=\"190\" font-size=\"12\" text-anchor=\"middle\" data-k=\"ff\"></text>\n<text class=\"tm\" x=\"100\" y=\"210\" font-size=\"11\" text-anchor=\"middle\" data-k=\"fast\"></text>\n<text class=\"tm\" x=\"300\" y=\"210\" font-size=\"11\" text-anchor=\"middle\" data-k=\"vfast\"></text>\n<text class=\"tm\" x=\"490\" y=\"210\" font-size=\"11\" text-anchor=\"middle\" data-k=\"rare\"></text>\n<text class=\"tm\" x=\"15\" y=\"45\" font-size=\"11\" data-k=\"out\"></text>\n</svg>",
+      "labels": {
+       "lat": {
+        "fr": "Diffusion latérale",
+        "en": "Lateral diffusion",
+        "de": "Laterale Diffusion"
+       },
+       "rot": {
+        "fr": "Rotation sur place",
+        "en": "Rotation on the spot",
+        "de": "Rotation an Ort und Stelle"
+       },
+       "ff": {
+        "fr": "Flip-flop (changement de feuillet)",
+        "en": "Flip-flop (leaflet change)",
+        "de": "Flip-Flop (Schichtwechsel)"
+       },
+       "fast": {
+        "fr": "rapide",
+        "en": "fast",
+        "de": "schnell"
+       },
+       "vfast": {
+        "fr": "très fréquente",
+        "en": "very frequent",
+        "de": "sehr häufig"
+       },
+       "rare": {
+        "fr": "rare, enzymes nécessaires",
+        "en": "rare, needs enzymes",
+        "de": "selten, Enzyme nötig"
+       },
+       "out": {
+        "fr": "Feuillet externe",
+        "en": "Outer leaflet",
+        "de": "Äußere Schicht"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mouvement",
+        "en": "Movement",
+        "de": "Bewegung"
+       },
+       {
+        "fr": "Description",
+        "en": "Description",
+        "de": "Beschreibung"
+       },
+       {
+        "fr": "Fréquence",
+        "en": "Frequency",
+        "de": "Häufigkeit"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Diffusion latérale",
+         "en": "Lateral diffusion",
+         "de": "Laterale Diffusion"
+        },
+        {
+         "fr": "Déplacement dans le plan du même feuillet",
+         "en": "Movement in the plane of the same leaflet",
+         "de": "Bewegung in der Ebene derselben Schicht"
+        },
+        {
+         "fr": "Rapide",
+         "en": "Fast",
+         "de": "Schnell"
+        }
+       ],
+       [
+        {
+         "fr": "Rotation",
+         "en": "Rotation",
+         "de": "Rotation"
+        },
+        {
+         "fr": "Le lipide tourne sur lui-même",
+         "en": "The lipid spins on itself",
+         "de": "Das Lipid dreht sich um sich selbst"
+        },
+        {
+         "fr": "Très fréquente",
+         "en": "Very frequent",
+         "de": "Sehr häufig"
+        }
+       ],
+       [
+        {
+         "fr": "Flip-flop",
+         "en": "Flip-flop",
+         "de": "Flip-Flop"
+        },
+        {
+         "fr": "Passage d’un feuillet à l’autre",
+         "en": "Passage from one leaflet to the other",
+         "de": "Wechsel von einer Schicht in die andere"
+        },
+        {
+         "fr": "Rare : nécessite des protéines enzymatiques spécialisées, différentes selon le phospholipide",
+         "en": "Rare: needs specialised enzymatic proteins, different for each phospholipid",
+         "de": "Selten: braucht spezialisierte Enzymproteine, je nach Phospholipid verschieden"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours présente le flip-flop parmi les mouvements « spontanés » des lipides, puis dit qu’il nécessite des enzymes spécialisées. Les deux se concilient ainsi : le flip-flop spontané est extrêmement lent ; en pratique il est catalysé par des flippases, floppases et scramblases, qui créent et entretiennent l’asymétrie.",
+       "en": "⚠ The course lists flip-flop among 'spontaneous' lipid movements, then says it needs specialised enzymes. The two are reconciled as follows: spontaneous flip-flop is extremely slow; in practice it is catalysed by flippases, floppases and scramblases, which create and maintain asymmetry.",
+       "de": "⚠ Der Kurs zählt Flip-Flop zu den „spontanen“ Lipidbewegungen und sagt dann, er brauche spezialisierte Enzyme. Auflösung: Spontaner Flip-Flop ist extrem langsam; praktisch wird er von Flippasen, Floppasen und Scramblasen katalysiert, die die Asymmetrie aufbauen und erhalten."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "11. Mouvements des protéines",
+     "en": "11. Protein movements",
+     "de": "11. Proteinbewegungen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les protéines n’ont que deux mouvements possibles : la diffusion latérale, limitée par leur grande taille, et la rotation sur place. Elles ne font JAMAIS de flip-flop.",
+       "en": "Proteins have only two possible movements: lateral diffusion, limited by their large size, and rotation on the spot. They NEVER flip-flop.",
+       "de": "Proteine haben nur zwei mögliche Bewegungen: laterale Diffusion (durch ihre Größe begrenzt) und Rotation an Ort und Stelle. Sie machen NIE Flip-Flop."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "De plus, leurs mouvements sont souvent limités, car elles sont liées à autre chose :",
+       "en": "Moreover, their movements are often limited because they are bound to something else:",
+       "de": "Außerdem sind ihre Bewegungen oft eingeschränkt, weil sie an etwas gebunden sind:"
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Ce qui freine les protéines membranaires",
+       "en": "What restrains membrane proteins",
+       "de": "Was Membranproteine festhält"
+      },
+      "root": {
+       "fr": "Protéine membranaire",
+       "en": "Membrane protein",
+       "de": "Membranprotein"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Cytosquelette",
+         "en": "Cytoskeleton",
+         "de": "Zytoskelett"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Ancrage via des protéines cytosoliques",
+           "en": "Anchoring via cytosolic proteins",
+           "de": "Verankerung über zytosolische Proteine"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Matrice extracellulaire",
+         "en": "Extracellular matrix",
+         "de": "Extrazelluläre Matrix"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Molécules d’adhérence SAM (ex. lame basale)",
+           "en": "SAM adhesion molecules (e.g. basal lamina)",
+           "de": "SAM-Adhäsionsmoleküle (z. B. Basallamina)"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Protéines de même type",
+         "en": "Proteins of the same type",
+         "de": "Gleichartige Proteine"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Domaines fonctionnels spécifiques",
+           "en": "Specific functional domains",
+           "de": "Spezifische Funktionsdomänen"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Protéines de la cellule voisine",
+         "en": "Proteins of the neighbouring cell",
+         "de": "Proteine der Nachbarzelle"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "CAM, jonctions serrées",
+           "en": "CAMs, tight junctions",
+           "de": "CAMs, Tight Junctions"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Face de la cellule épithéliale",
+        "en": "Face of the epithelial cell",
+        "de": "Seite der Epithelzelle"
+       },
+       {
+        "fr": "Ce qui limite les protéines",
+        "en": "What restricts proteins",
+        "de": "Was die Proteine einschränkt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Basale",
+         "en": "Basal",
+         "de": "Basal"
+        },
+        {
+         "fr": "Interaction avec la MEC (lame basale) par des SAM",
+         "en": "Interaction with the ECM (basal lamina) via SAMs",
+         "de": "Wechselwirkung mit der EZM (Basallamina) über SAMs"
+        }
+       ],
+       [
+        {
+         "fr": "Latérale",
+         "en": "Lateral",
+         "de": "Lateral"
+        },
+        {
+         "fr": "CAM entre cellules voisines + jonctions serrées",
+         "en": "CAMs between neighbouring cells + tight junctions",
+         "de": "CAMs zwischen Nachbarzellen + Tight Junctions"
+        }
+       ],
+       [
+        {
+         "fr": "Apicale",
+         "en": "Apical",
+         "de": "Apikal"
+        },
+        {
+         "fr": "Domaines fonctionnels (protéines de même type groupées)",
+         "en": "Functional domains (same-type proteins grouped)",
+         "de": "Funktionsdomänen (gleichartige Proteine gruppiert)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "SAM = Substrate Adhesion Molecules (cellule → substrat, la matrice) ; CAM = Cell Adhesion Molecules (cellule → cellule).",
+       "en": "SAM = Substrate Adhesion Molecules (cell → substrate, the matrix); CAM = Cell Adhesion Molecules (cell → cell).",
+       "de": "SAM = Substrate Adhesion Molecules (Zelle → Substrat, die Matrix); CAM = Cell Adhesion Molecules (Zelle → Zelle)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "12. Les grands rôles de la membrane plasmique",
+     "en": "12. Main roles of the plasma membrane",
+     "de": "12. Hauptaufgaben der Plasmamembran"
+    },
+    "blocks": [
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Rôles majeurs (conclusion de la partie II)",
+       "en": "Main roles (conclusion of part II)",
+       "de": "Hauptaufgaben (Fazit von Teil II)"
+      },
+      "root": {
+       "fr": "Membrane plasmique",
+       "en": "Plasma membrane",
+       "de": "Plasmamembran"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Compartimentation",
+         "en": "Compartmentalisation",
+         "de": "Kompartimentierung"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Sépare intérieur et extérieur",
+           "en": "Separates inside and outside",
+           "de": "Trennt innen und außen"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Barrière à perméabilité sélective",
+         "en": "Selectively permeable barrier",
+         "de": "Selektiv permeable Barriere"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Passage via canaux et transporteurs spécifiques",
+           "en": "Passage through specific channels and carriers",
+           "de": "Durchtritt über spezifische Kanäle und Transporter"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Communication",
+         "en": "Communication",
+         "de": "Kommunikation"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Signaux chimiques → récepteurs → transduction du signal",
+           "en": "Chemical signals → receptors → signal transduction",
+           "de": "Chemische Signale → Rezeptoren → Signaltransduktion"
+          }
+         },
+         {
+          "label": {
+           "fr": "Adhérence (cellules, MEC) → transduction mécano-chimique",
+           "en": "Adhesion (cells, ECM) → mechano-chemical transduction",
+           "de": "Adhäsion (Zellen, EZM) → mechano-chemische Transduktion"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Mouvement cellulaire",
+         "en": "Cell movement",
+         "de": "Zellbewegung"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Avec le cytosquelette : pseudopodes, endo- et exocytose",
+           "en": "With the cytoskeleton: pseudopodia, endo- and exocytosis",
+           "de": "Mit dem Zytoskelett: Pseudopodien, Endo- und Exozytose"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Transport de molécules",
+         "en": "Transport of molecules",
+         "de": "Stofftransport"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Avec mouvement membranaire : endocytose, exocytose",
+           "en": "With membrane movement: endocytosis, exocytosis",
+           "de": "Mit Membranbewegung: Endozytose, Exozytose"
+          }
+         },
+         {
+          "label": {
+           "fr": "Sans mouvement membranaire : transporteurs, pompes",
+           "en": "Without membrane movement: carriers, pumps",
+           "de": "Ohne Membranbewegung: Transporter, Pumpen"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un pseudopode est une excroissance de la cellule nécessaire à son déplacement. La communication par signaux chimiques va d’une ou plusieurs cellules sources vers une ou plusieurs cellules cibles, qui doivent posséder des récepteurs.",
+       "en": "A pseudopod is a cell protrusion needed for its movement. Communication by chemical signals goes from one or more source cells to one or more target cells, which must carry receptors.",
+       "de": "Ein Pseudopodium ist ein Zellfortsatz, der für die Fortbewegung nötig ist. Kommunikation über chemische Signale verläuft von einer oder mehreren Quellzellen zu einer oder mehreren Zielzellen, die Rezeptoren besitzen müssen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "13. Transport sans mouvement membranaire : perméabilité sélective",
+     "en": "13. Transport without membrane movement: selective permeability",
+     "de": "13. Transport ohne Membranbewegung: selektive Permeabilität"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Il existe deux grands types de transport à travers la membrane : 1) le transport sans mouvement de la membrane, à l’échelle moléculaire, pour les petites molécules (ions, gaz, micromolécules) ; 2) le transport avec mouvements membranaires (endocytose, exocytose), pour les macromolécules, vu dans un autre cours.",
+       "en": "There are two main types of transport across the membrane: 1) transport without membrane movement, at the molecular scale, for small molecules (ions, gases, micromolecules); 2) transport with membrane movements (endocytosis, exocytosis), for macromolecules, covered in another lecture.",
+       "de": "Es gibt zwei große Transportarten durch die Membran: 1) Transport ohne Membranbewegung, auf molekularer Ebene, für kleine Moleküle (Ionen, Gase, Mikromoleküle); 2) Transport mit Membranbewegung (Endozytose, Exozytose) für Makromoleküle – Thema eines anderen Kapitels."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le transport sans mouvement membranaire peut être passif ou actif, et se faire par simple diffusion à travers la bicouche ou grâce à des protéines de transport.",
+       "en": "Transport without membrane movement can be passive or active, and occur by simple diffusion through the bilayer or via transport proteins.",
+       "de": "Transport ohne Membranbewegung kann passiv oder aktiv sein und durch einfache Diffusion durch die Doppelschicht oder über Transportproteine erfolgen."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La perméabilité sélective (ou relative) est la capacité de différentes molécules à traverser plus ou moins facilement la bicouche selon leurs propriétés chimiques, sans protéine de transport. Le cœur de la bicouche étant hydrophobe, les molécules hydrophobes et les petites molécules passent le mieux. Les ions et les molécules polaires non chargées, grosses ou petites, passent peu ou pas : ils ont besoin de protéines de transport.",
+       "en": "Selective (or relative) permeability is the ability of different molecules to cross the bilayer more or less easily depending on their chemical properties, without a transport protein. Since the bilayer core is hydrophobic, hydrophobic and small molecules pass best. Ions and uncharged polar molecules, large or small, pass little or not at all: they need transport proteins.",
+       "de": "Selektive (relative) Permeabilität ist die Fähigkeit verschiedener Moleküle, die Doppelschicht je nach chemischen Eigenschaften mehr oder weniger leicht ohne Transportprotein zu durchqueren. Da der Kern hydrophob ist, passieren hydrophobe und kleine Moleküle am besten. Ionen und ungeladene polare Moleküle, groß oder klein, kaum oder gar nicht: Sie brauchen Transportproteine."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Qui traverse la bicouche seule ?",
+       "en": "What crosses the bare bilayer?",
+       "de": "Was passiert die reine Doppelschicht?"
+      },
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect class=\"fl\" x=\"10\" y=\"95\" width=\"580\" height=\"50\"/>\n<line class=\"s\" x1=\"10\" y1=\"95\" x2=\"590\" y2=\"95\" stroke-width=\"2\"/><line class=\"s\" x1=\"10\" y1=\"145\" x2=\"590\" y2=\"145\" stroke-width=\"2\"/>\n<line class=\"s\" x1=\"70\" y1=\"46\" x2=\"70\" y2=\"200\" stroke-width=\"2.5\"/><polygon class=\"f3\" points=\"64,190 76,190 70,200\"/>\n<line class=\"s\" x1=\"190\" y1=\"46\" x2=\"190\" y2=\"200\" stroke-width=\"2.5\"/><polygon class=\"f3\" points=\"184,190 196,190 190,200\"/>\n<line class=\"s\" x1=\"310\" y1=\"46\" x2=\"310\" y2=\"105\" stroke-width=\"2.5\"/>\n<line class=\"s\" x1=\"430\" y1=\"46\" x2=\"430\" y2=\"98\" stroke-width=\"2.5\"/>\n<line class=\"s\" x1=\"545\" y1=\"46\" x2=\"545\" y2=\"95\" stroke-width=\"2.5\"/>\n<line class=\"s\" x1=\"295\" y1=\"110\" x2=\"325\" y2=\"110\" stroke-width=\"3\"/><line class=\"s\" x1=\"415\" y1=\"103\" x2=\"445\" y2=\"103\" stroke-width=\"3\"/><line class=\"s\" x1=\"530\" y1=\"98\" x2=\"560\" y2=\"98\" stroke-width=\"3\"/>\n<text class=\"t\" x=\"70\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" data-k=\"gas\"></text>\n<text class=\"t\" x=\"190\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" data-k=\"hyd\"></text>\n<text class=\"t\" x=\"310\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" data-k=\"pol\"></text>\n<text class=\"t\" x=\"430\" y=\"36\" font-size=\"12\" text-anchor=\"middle\" data-k=\"big\"></text>\n<text class=\"t\" x=\"545\" y=\"18\" font-size=\"12\" text-anchor=\"middle\" data-k=\"ion\"></text>\n<text class=\"tm\" x=\"130\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" data-k=\"pass\"></text>\n<text class=\"tm\" x=\"430\" y=\"222\" font-size=\"11\" text-anchor=\"middle\" data-k=\"block\"></text>\n</svg>",
+      "labels": {
+       "gas": {
+        "fr": "Gaz (O₂, CO₂)",
+        "en": "Gases (O₂, CO₂)",
+        "de": "Gase (O₂, CO₂)"
+       },
+       "hyd": {
+        "fr": "Petites hydrophobes",
+        "en": "Small hydrophobic",
+        "de": "Kleine hydrophobe"
+       },
+       "pol": {
+        "fr": "Polaires non chargées",
+        "en": "Uncharged polar",
+        "de": "Ungeladene polare"
+       },
+       "big": {
+        "fr": "Grosses molécules",
+        "en": "Large molecules",
+        "de": "Große Moleküle"
+       },
+       "ion": {
+        "fr": "Ions (Na⁺, K⁺…)",
+        "en": "Ions (Na⁺, K⁺…)",
+        "de": "Ionen (Na⁺, K⁺…)"
+       },
+       "pass": {
+        "fr": "passent : diffusion simple",
+        "en": "cross: simple diffusion",
+        "de": "passieren: einfache Diffusion"
+       },
+       "block": {
+        "fr": "peu ou pas : besoin de protéines",
+        "en": "little or not: need proteins",
+        "de": "kaum/nicht: brauchen Proteine"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Plus une molécule est petite et hydrophobe, plus elle traverse facilement la bicouche.",
+       "en": "The smaller and more hydrophobic a molecule, the more easily it crosses the bilayer.",
+       "de": "Je kleiner und hydrophober ein Molekül, desto leichter durchquert es die Doppelschicht."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "14. Transport passif et transport actif",
+     "en": "14. Passive and active transport",
+     "de": "14. Passiver und aktiver Transport"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une molécule a tendance à migrer selon son gradient de concentration, c’est-à-dire du milieu où elle est le plus concentrée vers le milieu où elle l’est le moins. Pour un ion, il faut aussi tenir compte de sa charge : on parle de gradient électrochimique.",
+       "en": "A molecule tends to move down its concentration gradient, i.e. from where it is most concentrated to where it is least concentrated. For an ion, its charge also matters: one speaks of the electrochemical gradient.",
+       "de": "Ein Molekül wandert tendenziell entlang seines Konzentrationsgradienten, also vom Ort höherer zur niedrigeren Konzentration. Bei Ionen zählt auch die Ladung: Man spricht vom elektrochemischen Gradienten."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Merkmal"
+       },
+       {
+        "fr": "Transport passif",
+        "en": "Passive transport",
+        "de": "Passiver Transport"
+       },
+       {
+        "fr": "Transport actif",
+        "en": "Active transport",
+        "de": "Aktiver Transport"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Sens",
+         "en": "Direction",
+         "de": "Richtung"
+        },
+        {
+         "fr": "Dans le sens du gradient",
+         "en": "Down the gradient",
+         "de": "Mit dem Gradienten"
+        },
+        {
+         "fr": "Contre le gradient",
+         "en": "Against the gradient",
+         "de": "Gegen den Gradienten"
+        }
+       ],
+       [
+        {
+         "fr": "Énergie",
+         "en": "Energy",
+         "de": "Energie"
+        },
+        {
+         "fr": "Aucune (spontané)",
+         "en": "None (spontaneous)",
+         "de": "Keine (spontan)"
+        },
+        {
+         "fr": "Nécessaire (non spontané)",
+         "en": "Required (not spontaneous)",
+         "de": "Nötig (nicht spontan)"
+        }
+       ],
+       [
+        {
+         "fr": "Protéine ?",
+         "en": "Protein?",
+         "de": "Protein?"
+        },
+        {
+         "fr": "Non (diffusion simple) ou oui : canal / transporteur (diffusion facilitée)",
+         "en": "No (simple diffusion) or yes: channel / carrier (facilitated diffusion)",
+         "de": "Nein (einfache Diffusion) oder ja: Kanal / Transporter (erleichterte Diffusion)"
+        },
+        {
+         "fr": "Toujours une protéine de transport",
+         "en": "Always a transport protein",
+         "de": "Immer ein Transportprotein"
+        }
+       ],
+       [
+        {
+         "fr": "Effet",
+         "en": "Effect",
+         "de": "Wirkung"
+        },
+        {
+         "fr": "Dissipe le gradient",
+         "en": "Dissipates the gradient",
+         "de": "Baut den Gradienten ab"
+        },
+        {
+         "fr": "Crée un gradient",
+         "en": "Creates a gradient",
+         "de": "Baut einen Gradienten auf"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Classification des transports sans mouvement membranaire",
+       "en": "Classification of transport without membrane movement",
+       "de": "Einteilung des Transports ohne Membranbewegung"
+      },
+      "root": {
+       "fr": "Transport",
+       "en": "Transport",
+       "de": "Transport"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Passif",
+         "en": "Passive",
+         "de": "Passiv"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Diffusion simple (sans protéine)",
+           "en": "Simple diffusion (no protein)",
+           "de": "Einfache Diffusion (ohne Protein)"
+          }
+         },
+         {
+          "label": {
+           "fr": "Diffusion facilitée : canaux",
+           "en": "Facilitated diffusion: channels",
+           "de": "Erleichterte Diffusion: Kanäle"
+          }
+         },
+         {
+          "label": {
+           "fr": "Diffusion facilitée : transporteurs (GLUT)",
+           "en": "Facilitated diffusion: carriers (GLUT)",
+           "de": "Erleichterte Diffusion: Transporter (GLUT)"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Actif",
+         "en": "Active",
+         "de": "Aktiv"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Primaire : ATP (pompes ATPases, ABC)",
+           "en": "Primary: ATP (ATPase pumps, ABC)",
+           "de": "Primär: ATP (ATPase-Pumpen, ABC)"
+          }
+         },
+         {
+          "label": {
+           "fr": "Secondaire : gradient (symports, antiports)",
+           "en": "Secondary: gradient (symporters, antiporters)",
+           "de": "Sekundär: Gradient (Symporter, Antiporter)"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "« Le transport passif nécessite de l’énergie » : faux. Et « le transport passif nécessite un mouvement membranaire » : faux aussi ; ni le passif ni l’actif par protéines ne déforment la membrane.",
+       "en": "'Passive transport needs energy': false. And 'passive transport needs membrane movement': false too; neither passive nor active protein-mediated transport deforms the membrane.",
+       "de": "„Passiver Transport braucht Energie“: falsch. Und „passiver Transport braucht Membranbewegung“: ebenfalls falsch; weder passiver noch aktiver proteinvermittelter Transport verformt die Membran."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "15. Protéines de transport : transporteurs et canaux",
+     "en": "15. Transport proteins: carriers and channels",
+     "de": "15. Transportproteine: Transporter und Kanäle"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les protéines de transport sont spécifiques d’une ou de plusieurs molécules. Il en existe deux grandes catégories.",
+       "en": "Transport proteins are specific for one or more molecules. There are two main categories.",
+       "de": "Transportproteine sind für ein oder mehrere Moleküle spezifisch. Es gibt zwei Hauptgruppen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Merkmal"
+       },
+       {
+        "fr": "Transporteurs (perméases)",
+        "en": "Carriers (permeases)",
+        "de": "Transporter (Permeasen)"
+       },
+       {
+        "fr": "Canaux (pores protéiques)",
+        "en": "Channels (protein pores)",
+        "de": "Kanäle (Proteinporen)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Mécanisme",
+         "en": "Mechanism",
+         "de": "Mechanismus"
+        },
+        {
+         "fr": "Le soluté se fixe, la protéine change de conformation et le fait passer",
+         "en": "The solute binds, the protein changes conformation and moves it across",
+         "de": "Der gelöste Stoff bindet, das Protein ändert seine Konformation und schleust ihn durch"
+        },
+        {
+         "fr": "Pore : les molécules passent sans fixation",
+         "en": "Pore: molecules pass without binding",
+         "de": "Pore: Moleküle passieren ohne Bindung"
+        }
+       ],
+       [
+        {
+         "fr": "Saturable ?",
+         "en": "Saturable?",
+         "de": "Sättigbar?"
+        },
+        {
+         "fr": "Oui : à forte concentration, plus de place libre",
+         "en": "Yes: at high concentration, no free site left",
+         "de": "Ja: bei hoher Konzentration keine freien Plätze"
+        },
+        {
+         "fr": "Non (selon le cours) : passage si rapide que la place se libère sans cesse",
+         "en": "No (per the course): passage so fast that space keeps freeing up",
+         "de": "Nein (laut Kurs): Durchtritt so schnell, dass ständig Platz frei wird"
+        }
+       ],
+       [
+        {
+         "fr": "Type de transport",
+         "en": "Type of transport",
+         "de": "Transportart"
+        },
+        {
+         "fr": "Passif ou actif",
+         "en": "Passive or active",
+         "de": "Passiv oder aktiv"
+        },
+        {
+         "fr": "Toujours passif",
+         "en": "Always passive",
+         "de": "Immer passiv"
+        }
+       ],
+       [
+        {
+         "fr": "Exemples",
+         "en": "Examples",
+         "de": "Beispiele"
+        },
+        {
+         "fr": "GLUT, transporteurs d’acides aminés, pompes, symports, antiports",
+         "en": "GLUT, amino-acid carriers, pumps, symporters, antiporters",
+         "de": "GLUT, Aminosäuretransporter, Pumpen, Symporter, Antiporter"
+        },
+        {
+         "fr": "Canaux ioniques, aquaporines",
+         "en": "Ion channels, aquaporins",
+         "de": "Ionenkanäle, Aquaporine"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Canal = toujours passif. Transporteur = passif OU actif. Un item « les canaux font partie du transport actif » est faux.",
+       "en": "Channel = always passive. Carrier = passive OR active. An item 'channels belong to active transport' is false.",
+       "de": "Kanal = immer passiv. Transporter = passiv ODER aktiv. Die Aussage „Kanäle gehören zum aktiven Transport“ ist falsch."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours dit que les canaux « ne changent pas de conformation et sont toujours ouverts », puis qu’ils régulent le flux « par ouverture / fermeture ». La 2e version est la bonne : la plupart des canaux sont des canaux à porte (gated), qui changent de conformation pour s’ouvrir ou se fermer ; ce qui les distingue des transporteurs, c’est qu’une fois ouverts ils laissent passer les ions sans les fixer un par un.",
+       "en": "⚠ The course says channels 'do not change conformation and are always open', then that they regulate flow 'by opening / closing'. The second version is right: most channels are gated and change conformation to open or close; what distinguishes them from carriers is that once open they let ions through without binding them one by one.",
+       "de": "⚠ Der Kurs sagt, Kanäle „ändern ihre Konformation nicht und sind immer offen“, dann, sie regulieren den Fluss „durch Öffnen/Schließen“. Die zweite Version stimmt: Die meisten Kanäle sind gesteuert (gated) und ändern zum Öffnen/Schließen ihre Konformation; von Transportern unterscheidet sie, dass sie geöffnet Ionen durchlassen, ohne sie einzeln zu binden."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "16. Les canaux ioniques",
+     "en": "16. Ion channels",
+     "de": "16. Ionenkanäle"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les canaux sont très sélectifs. Ils règlent le flux d’ions en s’ouvrant ou en se fermant ; une fois ouverts, les ions passent dans le sens de leur gradient électrochimique. On distingue deux types de canaux selon le stimulus qui les ouvre.",
+       "en": "Channels are highly selective. They regulate ion flow by opening or closing; once open, ions flow down their electrochemical gradient. There are two types of channels, depending on the stimulus that opens them.",
+       "de": "Kanäle sind sehr selektiv. Sie regeln den Ionenfluss durch Öffnen und Schließen; geöffnet fließen die Ionen entlang ihres elektrochemischen Gradienten. Man unterscheidet zwei Typen nach dem öffnenden Reiz."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Typ"
+       },
+       {
+        "fr": "Stimulus d’ouverture",
+        "en": "Opening stimulus",
+        "de": "Öffnungsreiz"
+       },
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Voltage-dépendant (potentiel-dépendant)",
+         "en": "Voltage-gated",
+         "de": "Spannungsgesteuert"
+        },
+        {
+         "fr": "Modification du potentiel de membrane",
+         "en": "Change in membrane potential",
+         "de": "Änderung des Membranpotenzials"
+        },
+        {
+         "fr": "Canaux Na⁺, Ca²⁺ (entrent), K⁺ (sort)",
+         "en": "Na⁺, Ca²⁺ channels (enter), K⁺ (exits)",
+         "de": "Na⁺-, Ca²⁺-Kanäle (Einstrom), K⁺ (Ausstrom)"
+        }
+       ],
+       [
+        {
+         "fr": "Ligand-dépendant",
+         "en": "Ligand-gated",
+         "de": "Ligandengesteuert"
+        },
+        {
+         "fr": "Fixation d’un ligand côté intra- ou extracellulaire",
+         "en": "Binding of a ligand on the intra- or extracellular side",
+         "de": "Bindung eines Liganden innen oder außen"
+        },
+        {
+         "fr": "Récepteur nicotinique de l’acétylcholine (exemple standard)",
+         "en": "Nicotinic acetylcholine receptor (standard example)",
+         "de": "Nikotinischer Acetylcholinrezeptor (Standardbeispiel)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Gradients ioniques typiques (concentration extérieure / intérieure)",
+       "en": "Typical ion gradients (outside / inside concentration)",
+       "de": "Typische Ionengradienten (Konzentration außen / innen)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Na⁺ : ≈ 10 × plus concentré dehors → entre",
+         "en": "Na⁺: ≈ 10 × more concentrated outside → enters",
+         "de": "Na⁺: außen ≈ 10 × konzentrierter → strömt ein"
+        },
+        "value": 10,
+        "unit": "×"
+       },
+       {
+        "label": {
+         "fr": "K⁺ : 10–30 × plus concentré dedans → sort",
+         "en": "K⁺: 10–30 × more concentrated inside → exits",
+         "de": "K⁺: innen 10–30 × konzentrierter → strömt aus"
+        },
+        "value": 30,
+        "unit": "×"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le Na⁺ et le Ca²⁺ entrent dans la cellule quand leurs canaux s’ouvrent, car ils sont plus concentrés à l’extérieur ; le K⁺ fait l’inverse et sort.",
+       "en": "Na⁺ and Ca²⁺ enter the cell when their channels open, because they are more concentrated outside; K⁺ does the opposite and leaves.",
+       "de": "Na⁺ und Ca²⁺ strömen bei Kanalöffnung ein, weil sie außen konzentrierter sind; K⁺ macht das Gegenteil und strömt aus."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours donne « la protéine G » comme exemple de canal ligand-dépendant. Une protéine G n’est pas un canal : c’est un relais intracellulaire des récepteurs couplés aux protéines G. Exemple correct : le récepteur nicotinique de l’acétylcholine. Le cours écrit aussi que l’ouverture « dépend du gradient électrochimique » : c’est le stimulus (voltage, ligand) qui ouvre ; le gradient fixe seulement le sens du flux.",
+       "en": "⚠ The course gives 'the G protein' as an example of a ligand-gated channel. A G protein is not a channel: it is an intracellular relay of G-protein-coupled receptors. Correct example: the nicotinic acetylcholine receptor. The course also writes that opening 'depends on the electrochemical gradient': the stimulus (voltage, ligand) opens the channel; the gradient only sets the direction of flow.",
+       "de": "⚠ Der Kurs nennt „das G-Protein“ als Beispiel eines ligandengesteuerten Kanals. Ein G-Protein ist kein Kanal, sondern ein intrazelluläres Relais G-Protein-gekoppelter Rezeptoren. Richtiges Beispiel: nikotinischer Acetylcholinrezeptor. Zudem heißt es, das Öffnen „hänge vom elektrochemischen Gradienten ab“: Der Reiz (Spannung, Ligand) öffnet; der Gradient bestimmt nur die Flussrichtung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "17. Transport passif par transporteurs : GLUT et aquaporines",
+     "en": "17. Passive carrier transport: GLUT and aquaporins",
+     "de": "17. Passiver Transport über Transporter: GLUT und Aquaporine"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les acides aminés et le glucose entrent et sortent des cellules par des transporteurs. Le transport passif du glucose est assuré par les GLUT, qui le font entrer dans la cellule selon son gradient de concentration.",
+       "en": "Amino acids and glucose enter and leave cells through carriers. Passive glucose transport is carried out by GLUTs, which bring it into the cell down its concentration gradient.",
+       "de": "Aminosäuren und Glucose gelangen über Transporter in die Zellen und hinaus. Der passive Glucosetransport erfolgt über GLUT, die Glucose entlang ihres Konzentrationsgradienten in die Zelle bringen."
+      }
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Cycle d’un transporteur GLUT",
+       "en": "Cycle of a GLUT carrier",
+       "de": "Zyklus eines GLUT-Transporters"
+      },
+      "steps": [
+       {
+        "fr": "Le glucose se fixe sur GLUT, côté le plus concentré",
+        "en": "Glucose binds GLUT on the more concentrated side",
+        "de": "Glucose bindet an GLUT auf der konzentrierteren Seite"
+       },
+       {
+        "fr": "GLUT change de conformation",
+        "en": "GLUT changes conformation",
+        "de": "GLUT ändert seine Konformation"
+       },
+       {
+        "fr": "Le glucose est libéré dans le cytosol",
+        "en": "Glucose is released into the cytosol",
+        "de": "Glucose wird ins Zytosol freigesetzt"
+       },
+       {
+        "fr": "GLUT reprend sa conformation initiale",
+        "en": "GLUT returns to its initial conformation",
+        "de": "GLUT kehrt in die Ausgangskonformation zurück"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le nombre de transporteurs à la membrane peut varier très vite, ce qui change la perméabilité de la membrane à une substance : beaucoup de transporteurs = membrane très perméable, peu de transporteurs = membrane peu perméable. Exemple : l’insuline, hormone hypoglycémiante, augmente le nombre de GLUT4 à la membrane ; le glucose entre dans les cellules et la glycémie baisse.",
+       "en": "The number of carriers in the membrane can change very quickly, which changes the membrane’s permeability to a substance: many carriers = very permeable membrane, few carriers = poorly permeable membrane. Example: insulin, a blood-glucose-lowering hormone, increases the number of GLUT4 in the membrane; glucose enters cells and blood glucose falls.",
+       "de": "Die Zahl der Transporter in der Membran kann sich sehr schnell ändern und damit die Permeabilität für einen Stoff: viele Transporter = sehr durchlässig, wenige = kaum durchlässig. Beispiel: Insulin, ein blutzuckersenkendes Hormon, erhöht die Zahl der GLUT4 in der Membran; Glucose strömt in die Zellen, der Blutzucker sinkt."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Insuline et GLUT4",
+       "en": "Insulin and GLUT4",
+       "de": "Insulin und GLUT4"
+      },
+      "steps": [
+       {
+        "fr": "Hyperglycémie",
+        "en": "Hyperglycaemia",
+        "de": "Hyperglykämie"
+       },
+       {
+        "fr": "Sécrétion d’insuline",
+        "en": "Insulin secretion",
+        "de": "Insulinausschüttung"
+       },
+       {
+        "fr": "↑ GLUT4 à la membrane",
+        "en": "↑ GLUT4 in the membrane",
+        "de": "↑ GLUT4 in der Membran"
+       },
+       {
+        "fr": "Entrée du glucose dans les cellules",
+        "en": "Glucose enters cells",
+        "de": "Glucose strömt in die Zellen"
+       },
+       {
+        "fr": "↓ glycémie",
+        "en": "↓ blood glucose",
+        "de": "↓ Blutzucker"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les aquaporines sont des protéines transmembranaires présentes partout dans l’organisme ; elles transportent sélectivement l’eau, de façon passive, et rien d’autre (pas d’ions).",
+       "en": "Aquaporins are transmembrane proteins present throughout the body; they selectively transport water, passively, and nothing else (no ions).",
+       "de": "Aquaporine sind im ganzen Körper vorkommende Transmembranproteine; sie transportieren selektiv und passiv Wasser und sonst nichts (keine Ionen)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours qualifie les GLUT de « transporteurs hypoglycémiants ». Un GLUT ne fait que suivre le gradient, dans un sens ou dans l’autre (le foie libère du glucose par GLUT2) ; c’est l’insuline, en augmentant le nombre de GLUT4, qui est hypoglycémiante.",
+       "en": "⚠ The course calls GLUTs 'blood-glucose-lowering transporters'. A GLUT simply follows the gradient, in either direction (the liver releases glucose through GLUT2); it is insulin, by increasing GLUT4 numbers, that lowers blood glucose.",
+       "de": "⚠ Der Kurs nennt GLUT „blutzuckersenkende Transporter“. Ein GLUT folgt nur dem Gradienten, in beide Richtungen (die Leber gibt Glucose über GLUT2 ab); blutzuckersenkend ist Insulin, das die Zahl der GLUT4 erhöht."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "18. Transport actif primaire : les pompes",
+     "en": "18. Primary active transport: pumps",
+     "de": "18. Primär aktiver Transport: Pumpen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le transport actif va contre le gradient de concentration : il n’est pas spontané et demande de l’énergie. Il a trois propriétés : il est saturable par le substrat transporté, il produit un gradient de concentration, et il dépend de l’énergie. On en distingue deux types selon la source d’énergie : primaire et secondaire.",
+       "en": "Active transport goes against the concentration gradient: it is not spontaneous and needs energy. It has three properties: it is saturable by the transported substrate, it produces a concentration gradient, and it depends on energy. There are two types depending on the energy source: primary and secondary.",
+       "de": "Aktiver Transport erfolgt gegen den Konzentrationsgradienten: Er ist nicht spontan und braucht Energie. Er hat drei Eigenschaften: sättigbar durch das Substrat, erzeugt einen Konzentrationsgradienten, energieabhängig. Nach der Energiequelle unterscheidet man primär und sekundär."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le transport actif primaire (direct) utilise l’énergie de l’hydrolyse de l’ATP. Il fait intervenir deux familles de protéines transmembranaires.",
+       "en": "Primary (direct) active transport uses the energy of ATP hydrolysis. It involves two families of transmembrane proteins.",
+       "de": "Primär (direkt) aktiver Transport nutzt die Energie der ATP-Hydrolyse. Daran sind zwei Familien von Transmembranproteinen beteiligt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Famille",
+        "en": "Family",
+        "de": "Familie"
+       },
+       {
+        "fr": "Caractéristiques",
+        "en": "Features",
+        "de": "Merkmale"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Pompes ATPases de type P",
+         "en": "P-type ATPase pumps",
+         "de": "P-Typ-ATPase-Pumpen"
+        },
+        {
+         "fr": "Enzymes transmembranaires phosphorylées lors de l’hydrolyse d’un ATP (ex. Na⁺/K⁺-ATPase)",
+         "en": "Transmembrane enzymes phosphorylated during hydrolysis of one ATP (e.g. Na⁺/K⁺-ATPase)",
+         "de": "Transmembranenzyme, die bei der Hydrolyse eines ATP phosphoryliert werden (z. B. Na⁺/K⁺-ATPase)"
+        }
+       ],
+       [
+        {
+         "fr": "Transporteurs ABC (ATP-Binding Cassette)",
+         "en": "ABC transporters (ATP-Binding Cassette)",
+         "de": "ABC-Transporter (ATP-Binding Cassette)"
+        },
+        {
+         "fr": "Protéines transmembranaires à activité enzymatique, qui fixent et hydrolysent l’ATP pour transporter de petites molécules",
+         "en": "Transmembrane proteins with enzymatic activity that bind and hydrolyse ATP to transport small molecules",
+         "de": "Transmembranproteine mit Enzymaktivität, die ATP binden und hydrolysieren, um kleine Moleküle zu transportieren"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "La pompe Na⁺/K⁺-ATPase",
+       "en": "The Na⁺/K⁺-ATPase pump",
+       "de": "Die Na⁺/K⁺-ATPase"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le K⁺ est 10 à 30 fois plus concentré dans la cellule qu’à l’extérieur, et c’est l’inverse pour le Na⁺. Le gradient chimique pousse donc le K⁺ à sortir et le Na⁺ à entrer. La pompe fait exactement l’inverse, contre ces gradients.",
+       "en": "K⁺ is 10 to 30 times more concentrated inside the cell than outside, and the reverse is true for Na⁺. The chemical gradient therefore pushes K⁺ out and Na⁺ in. The pump does exactly the opposite, against these gradients.",
+       "de": "K⁺ ist in der Zelle 10- bis 30-mal konzentrierter als außen, bei Na⁺ ist es umgekehrt. Der chemische Gradient treibt also K⁺ hinaus und Na⁺ hinein. Die Pumpe tut genau das Gegenteil, gegen diese Gradienten."
+      }
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Cycle de la pompe Na⁺/K⁺-ATPase",
+       "en": "Cycle of the Na⁺/K⁺-ATPase pump",
+       "de": "Zyklus der Na⁺/K⁺-ATPase"
+      },
+      "steps": [
+       {
+        "fr": "Fixation de 3 Na⁺ côté intracellulaire",
+        "en": "Binding of 3 Na⁺ on the intracellular side",
+        "de": "Bindung von 3 Na⁺ auf der Innenseite"
+       },
+       {
+        "fr": "Phosphorylation côté cytoplasmique (ATP → ADP)",
+        "en": "Phosphorylation on the cytoplasmic side (ATP → ADP)",
+        "de": "Phosphorylierung auf der zytoplasmatischen Seite (ATP → ADP)"
+       },
+       {
+        "fr": "Changement de conformation : 3 Na⁺ libérés dehors",
+        "en": "Conformational change: 3 Na⁺ released outside",
+        "de": "Konformationsänderung: 3 Na⁺ nach außen abgegeben"
+       },
+       {
+        "fr": "Fixation de 2 K⁺ côté extracellulaire",
+        "en": "Binding of 2 K⁺ on the extracellular side",
+        "de": "Bindung von 2 K⁺ auf der Außenseite"
+       },
+       {
+        "fr": "Déphosphorylation, changement de conformation : 2 K⁺ entrent",
+        "en": "Dephosphorylation, conformational change: 2 K⁺ enter",
+        "de": "Dephosphorylierung, Konformationsänderung: 2 K⁺ strömen ein"
+       },
+       {
+        "fr": "Retour à la conformation initiale",
+        "en": "Return to the initial conformation",
+        "de": "Rückkehr zur Ausgangskonformation"
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "Bilan par cycle : 3 Na⁺ sortent − 2 K⁺ entrent = 1 charge + nette sortie (pour 1 ATP)",
+      "where": [
+       {
+        "sym": "Na⁺",
+        "text": {
+         "fr": "ions sodium, expulsés",
+         "en": "sodium ions, pumped out",
+         "de": "Natriumionen, hinausgepumpt"
+        }
+       },
+       {
+        "sym": "K⁺",
+        "text": {
+         "fr": "ions potassium, importés",
+         "en": "potassium ions, pumped in",
+         "de": "Kaliumionen, hineingepumpt"
+        }
+       }
+      ],
+      "note": {
+       "fr": "La pompe est électrogène : elle crée un courant qui participe au potentiel de membrane (≈ −70 mV, intérieur négatif).",
+       "en": "The pump is electrogenic: it creates a current that contributes to the membrane potential (≈ −70 mV, inside negative).",
+       "de": "Die Pumpe ist elektrogen: Sie erzeugt einen Strom, der zum Membranpotenzial beiträgt (≈ −70 mV, innen negativ)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ce transport crée donc un gradient de concentration des ions et participe au potentiel de membrane d’environ −70 mV : il y a plus de charges négatives côté cytosol. Il permet à la cellule de garder un milieu intérieur différent du milieu extérieur.",
+       "en": "This transport therefore creates an ion concentration gradient and contributes to the membrane potential of about −70 mV: there are more negative charges on the cytosol side. It lets the cell keep an internal medium different from the external one.",
+       "de": "Dieser Transport erzeugt also einen Ionenkonzentrationsgradienten und trägt zum Membranpotenzial von etwa −70 mV bei: Auf der Zytosolseite überwiegen negative Ladungen. So bleibt das Zellinnere vom Außenmilieu verschieden."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours présente les ATPases de type P comme « spécifiques à la membrane plasmique » et cite le glucose et les acides aminés comme substrats des transporteurs ABC. Des ATPases P existent aussi dans d’autres membranes (ex. pompe Ca²⁺ SERCA du réticulum) ; chez l’Homme, les ABC transportent surtout lipides, médicaments, ions et peptides, pas le glucose (importé par GLUT et SGLT). Enfin, le −70 mV est surtout dû à la fuite de K⁺ par les canaux, la pompe y contribuant directement pour une petite part.",
+       "en": "⚠ The course presents P-type ATPases as 'specific to the plasma membrane' and cites glucose and amino acids as ABC transporter substrates. P-type ATPases also exist in other membranes (e.g. the SERCA Ca²⁺ pump of the reticulum); in humans, ABC transporters mainly carry lipids, drugs, ions and peptides, not glucose (imported by GLUT and SGLT). Finally, the −70 mV is mainly due to K⁺ leak through channels, the pump contributing directly only a small part.",
+       "de": "⚠ Der Kurs stellt P-Typ-ATPasen als „spezifisch für die Plasmamembran“ dar und nennt Glucose und Aminosäuren als ABC-Substrate. P-ATPasen gibt es auch in anderen Membranen (z. B. SERCA-Ca²⁺-Pumpe des Retikulums); beim Menschen transportieren ABC-Transporter vor allem Lipide, Arzneistoffe, Ionen und Peptide, nicht Glucose (Aufnahme über GLUT und SGLT). Die −70 mV beruhen vor allem auf dem K⁺-Leckstrom; die Pumpe trägt direkt nur wenig bei."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "19. Transport actif secondaire : symports et antiports",
+     "en": "19. Secondary active transport: symporters and antiporters",
+     "de": "19. Sekundär aktiver Transport: Symporter und Antiporter"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le transport actif secondaire (couplé) utilise le gradient créé par le transport actif primaire. Un ion (souvent le Na⁺) redescend son gradient électrochimique ; l’énergie libérée sert à faire passer une autre molécule contre son propre gradient.",
+       "en": "Secondary (coupled) active transport uses the gradient created by primary active transport. An ion (often Na⁺) flows back down its electrochemical gradient; the energy released is used to move another molecule against its own gradient.",
+       "de": "Sekundär (gekoppelt) aktiver Transport nutzt den durch den primär aktiven Transport erzeugten Gradienten. Ein Ion (oft Na⁺) fließt entlang seines elektrochemischen Gradienten zurück; die freigesetzte Energie bewegt ein anderes Molekül gegen dessen eigenen Gradienten."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Symport et antiport couplés au gradient de Na⁺",
+       "en": "Symport and antiport coupled to the Na⁺ gradient",
+       "de": "Symport und Antiport, gekoppelt an den Na⁺-Gradienten"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect class=\"fl\" x=\"10\" y=\"90\" width=\"580\" height=\"60\"/>\n<rect class=\"f1\" x=\"110\" y=\"80\" width=\"60\" height=\"80\" rx=\"12\"/>\n<rect class=\"f3\" x=\"410\" y=\"80\" width=\"60\" height=\"80\" rx=\"12\"/>\n<line class=\"s\" x1=\"125\" y1=\"40\" x2=\"125\" y2=\"200\" stroke-width=\"2.5\"/><polygon class=\"f3\" points=\"119,190 131,190 125,200\"/>\n<line class=\"s\" x1=\"155\" y1=\"40\" x2=\"155\" y2=\"200\" stroke-width=\"2.5\"/><polygon class=\"f3\" points=\"149,190 161,190 155,200\"/>\n<line class=\"s\" x1=\"425\" y1=\"40\" x2=\"425\" y2=\"200\" stroke-width=\"2.5\"/><polygon class=\"f3\" points=\"419,190 431,190 425,200\"/>\n<line class=\"s\" x1=\"455\" y1=\"200\" x2=\"455\" y2=\"40\" stroke-width=\"2.5\"/><polygon class=\"f3\" points=\"449,50 461,50 455,40\"/>\n<text class=\"t\" x=\"118\" y=\"32\" font-size=\"12\" text-anchor=\"end\">Na⁺</text>\n<text class=\"t\" x=\"162\" y=\"32\" font-size=\"12\" data-k=\"glc\"></text>\n<text class=\"t\" x=\"418\" y=\"32\" font-size=\"12\" text-anchor=\"end\">Na⁺</text>\n<text class=\"t\" x=\"465\" y=\"192\" font-size=\"12\">H⁺</text>\n<text class=\"t\" x=\"140\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" data-k=\"sym\"></text>\n<text class=\"t\" x=\"440\" y=\"232\" font-size=\"13\" text-anchor=\"middle\" data-k=\"anti\"></text>\n<text class=\"tm\" x=\"15\" y=\"80\" font-size=\"11\" data-k=\"out\"></text>\n<text class=\"tm\" x=\"15\" y=\"170\" font-size=\"11\" data-k=\"in\"></text>\n<text class=\"tm\" x=\"300\" y=\"125\" font-size=\"11\" text-anchor=\"middle\" data-k=\"grad\"></text>\n</svg>",
+      "labels": {
+       "glc": {
+        "fr": "Glucose",
+        "en": "Glucose",
+        "de": "Glucose"
+       },
+       "sym": {
+        "fr": "Symport (même sens)",
+        "en": "Symport (same direction)",
+        "de": "Symport (gleiche Richtung)"
+       },
+       "anti": {
+        "fr": "Antiport (sens opposés)",
+        "en": "Antiport (opposite directions)",
+        "de": "Antiport (Gegenrichtung)"
+       },
+       "out": {
+        "fr": "Extérieur : Na⁺ élevé",
+        "en": "Outside: high Na⁺",
+        "de": "Außen: viel Na⁺"
+       },
+       "in": {
+        "fr": "Cytosol : Na⁺ bas",
+        "en": "Cytosol: low Na⁺",
+        "de": "Zytosol: wenig Na⁺"
+       },
+       "grad": {
+        "fr": "Na⁺ descend son gradient",
+        "en": "Na⁺ flows down its gradient",
+        "de": "Na⁺ fließt mit seinem Gradienten"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Protéine",
+        "en": "Protein",
+        "de": "Protein"
+       },
+       {
+        "fr": "Sens des 2 molécules",
+        "en": "Direction of the 2 molecules",
+        "de": "Richtung der 2 Moleküle"
+       },
+       {
+        "fr": "Exemple / rôle",
+        "en": "Example / role",
+        "de": "Beispiel / Rolle"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Symport (cotransporteur)",
+         "en": "Symporter (cotransporter)",
+         "de": "Symporter (Kotransporter)"
+        },
+        {
+         "fr": "Même sens ; l’une selon son gradient, l’autre contre",
+         "en": "Same direction; one down its gradient, the other against",
+         "de": "Gleiche Richtung; eines mit, das andere gegen seinen Gradienten"
+        },
+        {
+         "fr": "Symport Na⁺/glucose : le Na⁺ sorti par la pompe rentre et entraîne le glucose",
+         "en": "Na⁺/glucose symport: Na⁺ pumped out comes back in and drags glucose",
+         "de": "Na⁺/Glucose-Symport: das hinausgepumpte Na⁺ strömt zurück und nimmt Glucose mit"
+        }
+       ],
+       [
+        {
+         "fr": "Antiport (échangeur)",
+         "en": "Antiporter (exchanger)",
+         "de": "Antiporter (Austauscher)"
+        },
+        {
+         "fr": "Sens opposés ; l’une selon son gradient, l’autre contre",
+         "en": "Opposite directions; one down its gradient, the other against",
+         "de": "Gegenrichtung; eines mit, das andere gegen seinen Gradienten"
+        },
+        {
+         "fr": "Échangeurs Na⁺/H⁺ : contrôle du pH cytosolique ; électroneutre si même charge échangée dans les deux sens",
+         "en": "Na⁺/H⁺ exchangers: control of cytosolic pH; electroneutral if the same charge is exchanged both ways",
+         "de": "Na⁺/H⁺-Austauscher: Regulation des zytosolischen pH; elektroneutral bei gleicher Ladung in beide Richtungen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Du primaire au secondaire",
+       "en": "From primary to secondary",
+       "de": "Von primär zu sekundär"
+      },
+      "steps": [
+       {
+        "fr": "ATP hydrolysé par la pompe Na⁺/K⁺",
+        "en": "ATP hydrolysed by the Na⁺/K⁺ pump",
+        "de": "ATP-Hydrolyse durch die Na⁺/K⁺-Pumpe"
+       },
+       {
+        "fr": "Gradient de Na⁺ (dehors > dedans)",
+        "en": "Na⁺ gradient (outside > inside)",
+        "de": "Na⁺-Gradient (außen > innen)"
+       },
+       {
+        "fr": "Na⁺ rentre par un symport ou un antiport",
+        "en": "Na⁺ re-enters through a symporter or antiporter",
+        "de": "Na⁺ strömt über Symporter oder Antiporter zurück"
+       },
+       {
+        "fr": "Glucose / H⁺ déplacés contre leur gradient",
+        "en": "Glucose / H⁺ moved against their gradient",
+        "de": "Glucose / H⁺ gegen ihren Gradienten bewegt"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "20. Tableau récapitulatif des transports sans mouvement membranaire",
+     "en": "20. Summary table of transport without membrane movement",
+     "de": "20. Übersicht: Transport ohne Membranbewegung"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Art"
+       },
+       {
+        "fr": "Gradient",
+        "en": "Gradient",
+        "de": "Gradient"
+       },
+       {
+        "fr": "Énergie",
+        "en": "Energy",
+        "de": "Energie"
+       },
+       {
+        "fr": "Protéine",
+        "en": "Protein",
+        "de": "Protein"
+       },
+       {
+        "fr": "Saturable",
+        "en": "Saturable",
+        "de": "Sättigbar"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Diffusion simple",
+         "en": "Simple diffusion",
+         "de": "Einfache Diffusion"
+        },
+        {
+         "fr": "Selon",
+         "en": "Down",
+         "de": "Mit"
+        },
+        {
+         "fr": "Non",
+         "en": "No",
+         "de": "Nein"
+        },
+        {
+         "fr": "Aucune",
+         "en": "None",
+         "de": "Keines"
+        },
+        {
+         "fr": "Non",
+         "en": "No",
+         "de": "Nein"
+        },
+        {
+         "fr": "O₂, CO₂, petites molécules hydrophobes",
+         "en": "O₂, CO₂, small hydrophobic molecules",
+         "de": "O₂, CO₂, kleine hydrophobe Moleküle"
+        }
+       ],
+       [
+        {
+         "fr": "Diffusion facilitée par canal",
+         "en": "Facilitated diffusion, channel",
+         "de": "Erleichterte Diffusion, Kanal"
+        },
+        {
+         "fr": "Selon",
+         "en": "Down",
+         "de": "Mit"
+        },
+        {
+         "fr": "Non",
+         "en": "No",
+         "de": "Nein"
+        },
+        {
+         "fr": "Canal",
+         "en": "Channel",
+         "de": "Kanal"
+        },
+        {
+         "fr": "Non",
+         "en": "No",
+         "de": "Nein"
+        },
+        {
+         "fr": "Canaux Na⁺, K⁺, Ca²⁺ ; aquaporines",
+         "en": "Na⁺, K⁺, Ca²⁺ channels; aquaporins",
+         "de": "Na⁺-, K⁺-, Ca²⁺-Kanäle; Aquaporine"
+        }
+       ],
+       [
+        {
+         "fr": "Diffusion facilitée par transporteur",
+         "en": "Facilitated diffusion, carrier",
+         "de": "Erleichterte Diffusion, Transporter"
+        },
+        {
+         "fr": "Selon",
+         "en": "Down",
+         "de": "Mit"
+        },
+        {
+         "fr": "Non",
+         "en": "No",
+         "de": "Nein"
+        },
+        {
+         "fr": "Transporteur",
+         "en": "Carrier",
+         "de": "Transporter"
+        },
+        {
+         "fr": "Oui",
+         "en": "Yes",
+         "de": "Ja"
+        },
+        {
+         "fr": "GLUT, transporteurs d’acides aminés",
+         "en": "GLUT, amino-acid carriers",
+         "de": "GLUT, Aminosäuretransporter"
+        }
+       ],
+       [
+        {
+         "fr": "Actif primaire",
+         "en": "Primary active",
+         "de": "Primär aktiv"
+        },
+        {
+         "fr": "Contre",
+         "en": "Against",
+         "de": "Gegen"
+        },
+        {
+         "fr": "ATP",
+         "en": "ATP",
+         "de": "ATP"
+        },
+        {
+         "fr": "Pompe ATPase, ABC",
+         "en": "ATPase pump, ABC",
+         "de": "ATPase-Pumpe, ABC"
+        },
+        {
+         "fr": "Oui",
+         "en": "Yes",
+         "de": "Ja"
+        },
+        {
+         "fr": "Na⁺/K⁺-ATPase",
+         "en": "Na⁺/K⁺-ATPase",
+         "de": "Na⁺/K⁺-ATPase"
+        }
+       ],
+       [
+        {
+         "fr": "Actif secondaire",
+         "en": "Secondary active",
+         "de": "Sekundär aktiv"
+        },
+        {
+         "fr": "Contre (pour l’une)",
+         "en": "Against (for one)",
+         "de": "Gegen (für eines)"
+        },
+        {
+         "fr": "Gradient ionique",
+         "en": "Ion gradient",
+         "de": "Ionengradient"
+        },
+        {
+         "fr": "Symport, antiport",
+         "en": "Symporter, antiporter",
+         "de": "Symporter, Antiporter"
+        },
+        {
+         "fr": "Oui",
+         "en": "Yes",
+         "de": "Ja"
+        },
+        {
+         "fr": "Na⁺/glucose ; Na⁺/H⁺",
+         "en": "Na⁺/glucose; Na⁺/H⁺",
+         "de": "Na⁺/Glucose; Na⁺/H⁺"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "21. QCM d’entraînement : méthode et pièges",
+     "en": "21. Practice MCQs: method and traps",
+     "de": "21. Übungs-MCQs: Methode und Fallen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les 5 QCM de la fiche testent la composition de la membrane, son architecture et les transports. Méthode : pour chaque item de transport, se poser trois questions dans l’ordre : 1) Y a-t-il un mouvement de membrane (vésicules) ? 2) Le transport va-t-il selon ou contre le gradient ? 3) Passe-t-il par un canal ou par un transporteur ? Les réponses suffisent à classer l’item.",
+       "en": "The 5 MCQs of the sheet test membrane composition, architecture and transport. Method: for each transport item, ask three questions in order: 1) Is there membrane movement (vesicles)? 2) Does transport go down or against the gradient? 3) Does it use a channel or a carrier? The answers are enough to classify the item.",
+       "de": "Die 5 MCQs des Blattes prüfen Membranzusammensetzung, Architektur und Transport. Methode: Bei jeder Transportaussage drei Fragen der Reihe nach stellen: 1) Gibt es Membranbewegung (Vesikel)? 2) Geht der Transport mit oder gegen den Gradienten? 3) Über Kanal oder Transporter? Die Antworten genügen zur Einordnung."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Arbre de décision pour un transport",
+       "en": "Decision path for a transport",
+       "de": "Entscheidungsweg für einen Transport"
+      },
+      "steps": [
+       {
+        "fr": "Macromolécule ? → vésicules (endo/exocytose)",
+        "en": "Macromolecule? → vesicles (endo/exocytosis)",
+        "de": "Makromolekül? → Vesikel (Endo-/Exozytose)"
+       },
+       {
+        "fr": "Sinon : selon le gradient ? → passif",
+        "en": "Otherwise: down the gradient? → passive",
+        "de": "Sonst: mit dem Gradienten? → passiv"
+       },
+       {
+        "fr": "Passif sans protéine → diffusion simple",
+        "en": "Passive without protein → simple diffusion",
+        "de": "Passiv ohne Protein → einfache Diffusion"
+       },
+       {
+        "fr": "Passif avec canal/transporteur → diffusion facilitée",
+        "en": "Passive with channel/carrier → facilitated diffusion",
+        "de": "Passiv mit Kanal/Transporter → erleichterte Diffusion"
+       },
+       {
+        "fr": "Contre le gradient : ATP direct → primaire ; gradient ionique → secondaire",
+        "en": "Against the gradient: direct ATP → primary; ion gradient → secondary",
+        "de": "Gegen den Gradienten: direktes ATP → primär; Ionengradient → sekundär"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Item piège",
+        "en": "Trap item",
+        "de": "Fallen-Aussage"
+       },
+       {
+        "fr": "Pourquoi",
+        "en": "Why",
+        "de": "Warum"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Lipides « exclusivement hydrophobes »",
+         "en": "Lipids 'exclusively hydrophobic'",
+         "de": "Lipide „ausschließlich hydrophob“"
+        },
+        {
+         "fr": "Faux : amphiphiles",
+         "en": "False: amphiphilic",
+         "de": "Falsch: amphiphil"
+        }
+       ],
+       [
+        {
+         "fr": "Glucides « vers le cytoplasme »",
+         "en": "Carbohydrates 'facing the cytoplasm'",
+         "de": "Kohlenhydrate „zum Zytoplasma“"
+        },
+        {
+         "fr": "Faux : toujours extracellulaires",
+         "en": "False: always extracellular",
+         "de": "Falsch: immer extrazellulär"
+        }
+       ],
+       [
+        {
+         "fr": "Flip-flop « des lipides et des protéines »",
+         "en": "Flip-flop 'of lipids and proteins'",
+         "de": "Flip-Flop „von Lipiden und Proteinen“"
+        },
+        {
+         "fr": "Faux : lipides seulement",
+         "en": "False: lipids only",
+         "de": "Falsch: nur Lipide"
+        }
+       ],
+       [
+        {
+         "fr": "Aquaporines « eau et ions »",
+         "en": "Aquaporins 'water and ions'",
+         "de": "Aquaporine „Wasser und Ionen“"
+        },
+        {
+         "fr": "Faux : eau seulement",
+         "en": "False: water only",
+         "de": "Falsch: nur Wasser"
+        }
+       ],
+       [
+        {
+         "fr": "GLUT « transport actif »",
+         "en": "GLUT 'active transport'",
+         "de": "GLUT „aktiver Transport“"
+        },
+        {
+         "fr": "Faux : passif",
+         "en": "False: passive",
+         "de": "Falsch: passiv"
+        }
+       ],
+       [
+        {
+         "fr": "Transport actif « non saturable »",
+         "en": "Active transport 'not saturable'",
+         "de": "Aktiver Transport „nicht sättigbar“"
+        },
+        {
+         "fr": "Faux : saturable",
+         "en": "False: saturable",
+         "de": "Falsch: sättigbar"
+        }
+       ],
+       [
+        {
+         "fr": "Insuline « diminue GLUT4 »",
+         "en": "Insulin 'decreases GLUT4'",
+         "de": "Insulin „senkt GLUT4“"
+        },
+        {
+         "fr": "Faux : augmente",
+         "en": "False: increases",
+         "de": "Falsch: erhöht"
+        }
+       ],
+       [
+        {
+         "fr": "Transport vésiculaire « petites molécules »",
+         "en": "Vesicular transport 'small molecules'",
+         "de": "Vesikeltransport „kleine Moleküle“"
+        },
+        {
+         "fr": "Faux : macromolécules",
+         "en": "False: macromolecules",
+         "de": "Falsch: Makromoleküle"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Réponses officielles : Q1 B, D, E ; Q2 A, D ; Q3 B, D ; Q4 C, D, E ; Q5 B, E.",
+       "en": "Official answers: Q1 B, D, E; Q2 A, D; Q3 B, D; Q4 C, D, E; Q5 B, E.",
+       "de": "Offizielle Lösungen: F1 B, D, E; F2 A, D; F3 B, D; F4 C, D, E; F5 B, E."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Trois formulations de la correction sont fausses telles qu’écrites. Q1E : les gangliosides y sont appelés « phospholipides », alors que ce sont des sphingoglycolipides sans phosphate. Q3B : « une protéine emprunte un canal » ; les canaux laissent passer des ions ou de petites molécules, jamais des protéines (lire « molécule »). Q4C : « les ions ne passent pas au travers de la membrane » est compté VRAI ; c’est seulement vrai pour la bicouche lipidique seule, car les ions traversent par canaux et pompes.",
+       "en": "⚠ Three phrasings in the correction are wrong as written. Q1E: gangliosides are called 'phospholipids', whereas they are sphingoglycolipids with no phosphate. Q3B: 'a protein uses a channel'; channels pass ions or small molecules, never proteins (read 'molecule'). Q4C: 'ions do not cross the membrane' is scored TRUE; that holds only for the bare lipid bilayer, since ions cross through channels and pumps.",
+       "de": "⚠ Drei Formulierungen der Korrektur sind so falsch. F1E: Ganglioside werden „Phospholipide“ genannt, sind aber Sphingoglykolipide ohne Phosphat. F3B: „ein Protein nutzt einen Kanal“; Kanäle lassen Ionen oder kleine Moleküle durch, nie Proteine (lies „Molekül“). F4C: „Ionen passieren die Membran nicht“ gilt als RICHTIG; das stimmt nur für die reine Lipiddoppelschicht, denn Ionen passieren über Kanäle und Pumpen."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Membrane plasmique = bicouche lipidique stable, asymétrique, de composition non homogène, fluide (mosaïque fluide).",
+    "en": "Plasma membrane = stable, asymmetric, non-homogeneous, fluid lipid bilayer (fluid mosaic).",
+    "de": "Plasmamembran = stabile, asymmetrische, inhomogene, fluide Lipiddoppelschicht (flüssiges Mosaik)."
+   },
+   {
+    "fr": "Poids sec : lipides 30–50 %, protéines 20–70 %, glucides ≈ 10 % ; ≈ 50 lipides pour 1 protéine.",
+    "en": "Dry weight: lipids 30–50%, proteins 20–70%, carbohydrates ≈ 10%; ≈ 50 lipids per protein.",
+    "de": "Trockengewicht: Lipide 30–50 %, Proteine 20–70 %, Kohlenhydrate ≈ 10 %; ≈ 50 Lipide pro Protein."
+   },
+   {
+    "fr": "Lipides amphiphiles ; glycérophospholipides majoritaires (PC, PE neutres ; PS négative) ; auto-assemblage en bicouche fermée.",
+    "en": "Amphiphilic lipids; glycerophospholipids predominate (PC, PE neutral; PS negative); self-assembly into a closed bilayer.",
+    "de": "Amphiphile Lipide; Glycerophospholipide überwiegen (PC, PE neutral; PS negativ); Selbstorganisation zur geschlossenen Doppelschicht."
+   },
+   {
+    "fr": "Céramide = sphingosine + acide gras ; sphingomyéline (myéline) ; gangliosides (+ oses + acide sialique), cérébrosides, sulfatides.",
+    "en": "Ceramide = sphingosine + fatty acid; sphingomyelin (myelin); gangliosides (+ sugars + sialic acid), cerebrosides, sulfatides.",
+    "de": "Ceramid = Sphingosin + Fettsäure; Sphingomyelin (Myelin); Ganglioside (+ Zucker + Sialinsäure), Cerebroside, Sulfatide."
+   },
+   {
+    "fr": "Cholestérol ≈ 25 % des lipides ; plus il y en a, moins la membrane est fluide et perméable.",
+    "en": "Cholesterol ≈ 25% of lipids; the more there is, the less fluid and permeable the membrane.",
+    "de": "Cholesterin ≈ 25 % der Lipide; je mehr, desto weniger fluide und durchlässig die Membran."
+   },
+   {
+    "fr": "Protéines : intégrales, hélice amphipathique, périphériques, ancrées (acides gras, GPI) ; seules les transmembranaires agissent des deux côtés.",
+    "en": "Proteins: integral, amphipathic helix, peripheral, anchored (fatty acids, GPI); only transmembrane ones act on both sides.",
+    "de": "Proteine: integral, amphipathische Helix, peripher, verankert (Fettsäuren, GPI); nur transmembranäre wirken beidseitig."
+   },
+   {
+    "fr": "Glucides toujours extracellulaires (glycocalyx).",
+    "en": "Carbohydrates always extracellular (glycocalyx).",
+    "de": "Kohlenhydrate immer extrazellulär (Glykokalyx)."
+   },
+   {
+    "fr": "Fluidité : température, cholestérol, nature des phospholipides ; lipides : latéral, rotation, flip-flop (rare, enzymes) ; protéines : latéral + rotation, jamais flip-flop.",
+    "en": "Fluidity: temperature, cholesterol, phospholipid type; lipids: lateral, rotation, flip-flop (rare, enzymes); proteins: lateral + rotation, never flip-flop.",
+    "de": "Fluidität: Temperatur, Cholesterin, Phospholipidart; Lipide: lateral, Rotation, Flip-Flop (selten, Enzyme); Proteine: lateral + Rotation, nie Flip-Flop."
+   },
+   {
+    "fr": "Petit + hydrophobe = traverse la bicouche ; ions et molécules polaires ont besoin de protéines.",
+    "en": "Small + hydrophobic = crosses the bilayer; ions and polar molecules need proteins.",
+    "de": "Klein + hydrophob = passiert die Doppelschicht; Ionen und polare Moleküle brauchen Proteine."
+   },
+   {
+    "fr": "Passif = selon le gradient, sans énergie ; actif = contre le gradient, énergie, toujours une protéine, saturable.",
+    "en": "Passive = down the gradient, no energy; active = against the gradient, energy, always a protein, saturable.",
+    "de": "Passiv = mit dem Gradienten, ohne Energie; aktiv = gegen den Gradienten, Energie, immer ein Protein, sättigbar."
+   },
+   {
+    "fr": "Canaux : toujours passifs, non saturables, voltage- ou ligand-dépendants ; transporteurs : saturables, passifs ou actifs.",
+    "en": "Channels: always passive, non-saturable, voltage- or ligand-gated; carriers: saturable, passive or active.",
+    "de": "Kanäle: immer passiv, nicht sättigbar, spannungs- oder ligandengesteuert; Transporter: sättigbar, passiv oder aktiv."
+   },
+   {
+    "fr": "GLUT = passif ; insuline ↑ GLUT4 → ↓ glycémie ; aquaporines = eau seulement.",
+    "en": "GLUT = passive; insulin ↑ GLUT4 → ↓ blood glucose; aquaporins = water only.",
+    "de": "GLUT = passiv; Insulin ↑ GLUT4 → ↓ Blutzucker; Aquaporine = nur Wasser."
+   },
+   {
+    "fr": "Na⁺/K⁺-ATPase : 3 Na⁺ dehors, 2 K⁺ dedans par ATP ; électrogène ; potentiel ≈ −70 mV.",
+    "en": "Na⁺/K⁺-ATPase: 3 Na⁺ out, 2 K⁺ in per ATP; electrogenic; potential ≈ −70 mV.",
+    "de": "Na⁺/K⁺-ATPase: 3 Na⁺ hinaus, 2 K⁺ hinein pro ATP; elektrogen; Potenzial ≈ −70 mV."
+   },
+   {
+    "fr": "Secondaire : symport (même sens, ex. Na⁺/glucose), antiport (sens opposés, ex. Na⁺/H⁺, pH).",
+    "en": "Secondary: symport (same direction, e.g. Na⁺/glucose), antiport (opposite directions, e.g. Na⁺/H⁺, pH).",
+    "de": "Sekundär: Symport (gleiche Richtung, z. B. Na⁺/Glucose), Antiport (Gegenrichtung, z. B. Na⁺/H⁺, pH)."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§I.C Cholestérol",
+    "claim": {
+     "fr": "La partie hydrophobe du cholestérol est constituée de cycles stéroïdiens et d’une chaîne d’acides gras.",
+     "en": "The hydrophobic part of cholesterol consists of steroid rings and a fatty-acid chain.",
+     "de": "Der hydrophobe Teil des Cholesterins besteht aus Steroidringen und einer Fettsäurekette."
+    },
+    "fix": {
+     "fr": "Le cholestérol ne contient pas d’acide gras : il porte une chaîne latérale hydrocarbonée (8 C).",
+     "en": "Cholesterol contains no fatty acid: it carries a hydrocarbon side chain (8 C).",
+     "de": "Cholesterin enthält keine Fettsäure, sondern eine Kohlenwasserstoff-Seitenkette (8 C)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§I.C Cholestérol",
+    "claim": {
+     "fr": "Plus de cholestérol → membrane moins fluide.",
+     "en": "More cholesterol → less fluid membrane.",
+     "de": "Mehr Cholesterin → weniger fluide Membran."
+    },
+    "fix": {
+     "fr": "Vrai à température physiologique, mais le cholestérol est un tampon : à basse température il empêche la membrane de se figer.",
+     "en": "True at physiological temperature, but cholesterol is a buffer: at low temperature it prevents the membrane from freezing.",
+     "de": "Bei Körpertemperatur richtig, aber Cholesterin puffert: Bei Kälte verhindert es das Erstarren der Membran."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§I.D Association",
+    "claim": {
+     "fr": "Protéines ancrées par un ou plusieurs acides gras, comme le GPI.",
+     "en": "Proteins anchored by one or more fatty acids, such as GPI.",
+     "de": "Über eine oder mehrere Fettsäuren verankerte Proteine, wie GPI."
+    },
+    "fix": {
+     "fr": "Le GPI est une ancre glycolipidique (glycosylphosphatidylinositol), distincte de l’acylation simple par un acide gras.",
+     "en": "GPI is a glycolipid anchor (glycosylphosphatidylinositol), distinct from simple fatty-acid acylation.",
+     "de": "GPI ist ein Glykolipidanker (Glykosylphosphatidylinositol), verschieden von einfacher Fettsäure-Acylierung."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§II.A Mouvements des lipides",
+    "claim": {
+     "fr": "Le flip-flop est un des 3 mouvements spontanés des lipides… puis : il nécessite des enzymes spécialisées.",
+     "en": "Flip-flop is one of the 3 spontaneous lipid movements… then: it needs specialised enzymes.",
+     "de": "Flip-Flop ist eine der 3 spontanen Lipidbewegungen… dann: Er braucht spezialisierte Enzyme."
+    },
+    "fix": {
+     "fr": "Contradiction : le flip-flop spontané est extrêmement lent ; il est en pratique catalysé (flippases, floppases, scramblases).",
+     "en": "Contradiction: spontaneous flip-flop is extremely slow; in practice it is catalysed (flippases, floppases, scramblases).",
+     "de": "Widerspruch: Spontaner Flip-Flop ist extrem langsam; praktisch wird er katalysiert (Flippasen, Floppasen, Scramblasen)."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§IV Protéines de transport",
+    "claim": {
+     "fr": "Les canaux ne changent pas de conformation et sont toujours ouverts.",
+     "en": "Channels do not change conformation and are always open.",
+     "de": "Kanäle ändern ihre Konformation nicht und sind immer offen."
+    },
+    "fix": {
+     "fr": "Contredit le §IV.A (ouverture/fermeture). La plupart des canaux sont à porte et changent de conformation pour s’ouvrir ou se fermer.",
+     "en": "Contradicts §IV.A (opening/closing). Most channels are gated and change conformation to open or close.",
+     "de": "Widerspricht §IV.A (Öffnen/Schließen). Die meisten Kanäle sind gesteuert und ändern dazu ihre Konformation."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§IV.A Canaux",
+    "claim": {
+     "fr": "L’ouverture/fermeture des canaux dépend du gradient électrochimique.",
+     "en": "Channel opening/closing depends on the electrochemical gradient.",
+     "de": "Öffnen/Schließen der Kanäle hängt vom elektrochemischen Gradienten ab."
+    },
+    "fix": {
+     "fr": "L’ouverture dépend d’un stimulus (voltage, ligand) ; le gradient détermine seulement le sens et la force du flux.",
+     "en": "Opening depends on a stimulus (voltage, ligand); the gradient only sets the direction and driving force of flow.",
+     "de": "Das Öffnen hängt von einem Reiz ab (Spannung, Ligand); der Gradient bestimmt nur Richtung und Triebkraft des Flusses."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§IV.A Canaux ligand-dépendants",
+    "claim": {
+     "fr": "Exemple de canal ligand-dépendant : la protéine G.",
+     "en": "Example of a ligand-gated channel: the G protein.",
+     "de": "Beispiel eines ligandengesteuerten Kanals: das G-Protein."
+    },
+    "fix": {
+     "fr": "Une protéine G n’est pas un canal. Exemple correct : récepteur nicotinique de l’acétylcholine (ou récepteur GABA-A).",
+     "en": "A G protein is not a channel. Correct example: nicotinic acetylcholine receptor (or GABA-A receptor).",
+     "de": "Ein G-Protein ist kein Kanal. Richtiges Beispiel: nikotinischer Acetylcholinrezeptor (oder GABA-A-Rezeptor)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§IV.B.a GLUT",
+    "claim": {
+     "fr": "Les GLUT sont hypoglycémiants.",
+     "en": "GLUTs are blood-glucose-lowering.",
+     "de": "GLUT sind blutzuckersenkend."
+    },
+    "fix": {
+     "fr": "Les GLUT suivent le gradient dans les deux sens (GLUT2 hépatique libère du glucose) ; c’est l’insuline qui est hypoglycémiante.",
+     "en": "GLUTs follow the gradient in both directions (hepatic GLUT2 releases glucose); insulin is what lowers blood glucose.",
+     "de": "GLUT folgen dem Gradienten in beide Richtungen (hepatisches GLUT2 gibt Glucose ab); blutzuckersenkend ist Insulin."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§IV.C.a Transport actif primaire",
+    "claim": {
+     "fr": "Pompes ATPases de type P spécifiques à la membrane plasmique ; transporteurs ABC pour acides aminés et glucose.",
+     "en": "P-type ATPase pumps specific to the plasma membrane; ABC transporters for amino acids and glucose.",
+     "de": "P-Typ-ATPasen spezifisch für die Plasmamembran; ABC-Transporter für Aminosäuren und Glucose."
+    },
+    "fix": {
+     "fr": "Des ATPases P existent aussi dans le RE (SERCA). Chez l’Homme, les ABC transportent surtout lipides, médicaments, ions, peptides ; le glucose passe par GLUT/SGLT.",
+     "en": "P-type ATPases also exist in the ER (SERCA). In humans, ABC transporters mainly carry lipids, drugs, ions, peptides; glucose uses GLUT/SGLT.",
+     "de": "P-ATPasen gibt es auch im ER (SERCA). Beim Menschen transportieren ABC-Transporter vor allem Lipide, Arzneistoffe, Ionen, Peptide; Glucose nutzt GLUT/SGLT."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§IV.C.b Potentiel de membrane",
+    "claim": {
+     "fr": "La pompe Na⁺/K⁺ crée le potentiel de membrane d’environ −70 mV.",
+     "en": "The Na⁺/K⁺ pump creates the membrane potential of about −70 mV.",
+     "de": "Die Na⁺/K⁺-Pumpe erzeugt das Membranpotenzial von etwa −70 mV."
+    },
+    "fix": {
+     "fr": "La pompe crée les gradients, mais le potentiel de repos vient surtout de la fuite de K⁺ par les canaux ; la contribution électrogène directe de la pompe est faible.",
+     "en": "The pump creates the gradients, but the resting potential comes mainly from K⁺ leak through channels; the pump’s direct electrogenic contribution is small.",
+     "de": "Die Pumpe erzeugt die Gradienten, das Ruhepotenzial stammt aber vor allem vom K⁺-Leckstrom; der direkte elektrogene Beitrag der Pumpe ist gering."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "QCM 1E (correction)",
+    "claim": {
+     "fr": "Les gangliosides sont des phospholipides composés de céramide, oses et acide sialique.",
+     "en": "Gangliosides are phospholipids made of ceramide, sugars and sialic acid.",
+     "de": "Ganglioside sind Phospholipide aus Ceramid, Zuckern und Sialinsäure."
+    },
+    "fix": {
+     "fr": "Ce sont des sphingoglycolipides, sans phosphate (l’énoncé disait d’ailleurs « sphingolipides »).",
+     "en": "They are sphingoglycolipids with no phosphate (the question itself said 'sphingolipids').",
+     "de": "Es sind Sphingoglykolipide ohne Phosphat (die Frage selbst sagte „Sphingolipide“)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "QCM 3B (énoncé + correction)",
+    "claim": {
+     "fr": "« Une protéine emprunte un canal, on parle alors de diffusion facilitée » : VRAI.",
+     "en": "'A protein uses a channel, this is facilitated diffusion': TRUE.",
+     "de": "„Ein Protein nutzt einen Kanal, man spricht von erleichterter Diffusion“: RICHTIG."
+    },
+    "fix": {
+     "fr": "Les canaux laissent passer ions et petites molécules, jamais des protéines ; l’item n’est juste qu’en lisant « molécule ».",
+     "en": "Channels pass ions and small molecules, never proteins; the item is only right if read as 'molecule'.",
+     "de": "Kanäle lassen Ionen und kleine Moleküle durch, nie Proteine; die Aussage stimmt nur mit „Molekül“."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "QCM 4C (correction)",
+    "claim": {
+     "fr": "« Les ions ne passent pas au travers de la membrane plasmique » : VRAI.",
+     "en": "'Ions do not cross the plasma membrane': TRUE.",
+     "de": "„Ionen passieren die Plasmamembran nicht“: RICHTIG."
+    },
+    "fix": {
+     "fr": "Faux tel qu’écrit : les ions traversent par canaux, pompes et transporteurs ; seule la bicouche lipidique seule leur est imperméable.",
+     "en": "False as written: ions cross through channels, pumps and carriers; only the bare lipid bilayer is impermeable to them.",
+     "de": "So falsch: Ionen passieren über Kanäle, Pumpen und Transporter; nur die reine Lipiddoppelschicht ist undurchlässig."
+    },
+    "kind": "key"
+   },
+   {
+    "where": "QCM 4E (correction)",
+    "claim": {
+     "fr": "Le transport actif secondaire fait passer « une protéine » contre son gradient.",
+     "en": "Secondary active transport moves 'a protein' against its gradient.",
+     "de": "Sekundär aktiver Transport bewegt „ein Protein“ gegen seinen Gradienten."
+    },
+    "fix": {
+     "fr": "Il s’agit de petites molécules ou d’ions (glucose, H⁺…), pas de protéines.",
+     "en": "It moves small molecules or ions (glucose, H⁺…), not proteins.",
+     "de": "Es geht um kleine Moleküle oder Ionen (Glucose, H⁺…), nicht um Proteine."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
  "items": [
   {
    "id": "b12-0041",
@@ -84,9 +3195,9 @@
    "level": 1,
    "source": "poly",
    "explain": {
-    "fr": "Réponses B, D et E. Pièges : lipides amphiphiles (pas exclusivement hydrophobes) et glucides toujours extracellulaires.",
-    "en": "Answers B, D and E. Traps: lipids are amphiphilic (not only hydrophobic) and carbohydrates are always extracellular.",
-    "de": "Antworten B, D und E. Fallen: Lipide sind amphiphil (nicht nur hydrophob), Kohlenhydrate liegen immer extrazellulär."
+    "fr": "Réponses B, D et E. Pièges : lipides amphiphiles (pas exclusivement hydrophobes) et glucides toujours extracellulaires. ⚠ La correction officielle appelle les gangliosides des « phospholipides » ; en réalité ce sont des sphingoglycolipides, sans groupement phosphate.",
+    "en": "Answers B, D and E. Traps: lipids are amphiphilic (not only hydrophobic) and carbohydrates are always extracellular. ⚠ The official correction calls gangliosides 'phospholipids'; in reality they are sphingoglycolipids, with no phosphate group.",
+    "de": "Antworten B, D und E. Fallen: Lipide sind amphiphil (nicht nur hydrophob), Kohlenhydrate liegen immer extrazellulär. ⚠ Die offizielle Korrektur nennt Ganglioside „Phospholipide“; tatsächlich sind es Sphingoglykolipide ohne Phosphatgruppe."
    },
    "stem": {
     "fr": "Concernant la composition de la membrane plasmique :",
@@ -243,9 +3354,9 @@
    "level": 2,
    "source": "poly",
    "explain": {
-    "fr": "Réponses B et D. Le transport passif ne consomme pas d'énergie ; les petites molécules passent sans mouvement membranaire, les macromolécules par vésicules.",
-    "en": "Answers B and D. Passive transport uses no energy; small molecules cross without membrane movement, macromolecules via vesicles.",
-    "de": "Antworten B und D. Passiver Transport verbraucht keine Energie; kleine Moleküle passieren ohne Membranbewegung, Makromoleküle über Vesikel."
+    "fr": "Réponses B et D. Le transport passif ne consomme pas d'énergie ; les petites molécules passent sans mouvement membranaire, les macromolécules par vésicules. ⚠ Le cours (item B) dit « une protéine emprunte un canal » ; en réalité les canaux laissent passer des ions ou de petites molécules (eau), jamais des protéines : l'item a été reformulé avec « molécule ».",
+    "en": "Answers B and D. Passive transport uses no energy; small molecules cross without membrane movement, macromolecules via vesicles. ⚠ The course (item B) says 'a protein uses a channel'; in reality channels let ions or small molecules (water) through, never proteins: the item was reworded with 'molecule'.",
+    "de": "Antworten B und D. Passiver Transport verbraucht keine Energie; kleine Moleküle passieren ohne Membranbewegung, Makromoleküle über Vesikel. ⚠ Der Kurs (Item B) sagt „ein Protein nutzt einen Kanal“; tatsächlich lassen Kanäle Ionen oder kleine Moleküle (Wasser) durch, nie Proteine: Das Item wurde mit „Molekül“ umformuliert."
    },
    "stem": {
     "fr": "Concernant les transports membranaires :",
@@ -322,9 +3433,9 @@
    "level": 2,
    "source": "poly",
    "explain": {
-    "fr": "Réponses C, D et E. GLUT est passif ; le transport actif est saturable ; la pompe Na⁺/K⁺ crée le gradient utilisé par les symports et antiports.",
-    "en": "Answers C, D and E. GLUT is passive; active transport is saturable; the Na⁺/K⁺ pump builds the gradient used by symporters and antiporters.",
-    "de": "Antworten C, D und E. GLUT ist passiv; aktiver Transport ist sättigbar; die Na⁺/K⁺-Pumpe baut den Gradienten für Sym- und Antiporter auf."
+    "fr": "Réponses C, D et E. GLUT est passif ; le transport actif est saturable ; la pompe Na⁺/K⁺ crée le gradient utilisé par les symports et antiports. ⚠ Le cours compte vrai « les ions ne passent pas au travers de la membrane plasmique » ; en réalité les ions traversent bien la membrane via canaux, pompes et transporteurs : c'est seulement la bicouche lipidique seule qu'ils ne franchissent pas (d'où la précision ajoutée).",
+    "en": "Answers C, D and E. GLUT is passive; active transport is saturable; the Na⁺/K⁺ pump builds the gradient used by symporters and antiporters. ⚠ The course scores 'ions do not cross the plasma membrane' as true; in reality ions do cross the membrane through channels, pumps and carriers: only the bare lipid bilayer is impermeable to them (hence the added precision).",
+    "de": "Antworten C, D und E. GLUT ist passiv; aktiver Transport ist sättigbar; die Na⁺/K⁺-Pumpe baut den Gradienten für Sym- und Antiporter auf. ⚠ Der Kurs wertet „Ionen passieren die Plasmamembran nicht“ als richtig; tatsächlich passieren Ionen die Membran über Kanäle, Pumpen und Transporter – nur die reine Lipiddoppelschicht ist für sie undurchlässig (daher der Zusatz)."
    },
    "stem": {
     "fr": "Concernant les transports membranaires :",
