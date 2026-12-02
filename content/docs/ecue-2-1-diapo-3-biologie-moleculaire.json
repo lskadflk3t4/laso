@@ -11,9 +11,9 @@
  },
  "keypoints": [
   {
-   "fr": "Génome = ensemble des gènes ; caryotype = ensemble des chromosomes classés par paires ; allèles = 2 copies d’un gène.",
-   "en": "Genome = all genes; karyotype = all chromosomes in pairs; alleles = 2 copies of a gene.",
-   "de": "Genom = alle Gene; Karyotyp = alle Chromosomen in Paaren; Allele = 2 Kopien eines Gens."
+   "fr": "Génome = ensemble de l'ADN d'une espèce (gènes et ADN non codant) ; caryotype = ensemble des chromosomes classés par paires ; allèles = 2 copies d'un gène.",
+   "en": "Genome = all the DNA of a species (genes and non-coding DNA); karyotype = set of chromosomes arranged in pairs; alleles = 2 copies of a gene.",
+   "de": "Genom = gesamte DNA einer Art (Gene und nichtcodierende DNA); Karyotyp = paarweise geordnete Chromosomen; Allele = 2 Kopien eines Gens."
   },
   {
    "fr": "Nucléotide = base + ose + phosphate ; A–T et G–C par liaisons hydrogène ; brins antiparallèles.",
@@ -41,9 +41,9 @@
    "de": "Spleißen: entfernt Introns (nichtcodierend), behält Exons; alternatives Spleißen möglich."
   },
   {
-   "fr": "Traduction : codon de 3 nucléotides = 1 AA ; start AUG ; STOP UAG, UAA, UGA ; ribosome sites E, P, A.",
-   "en": "Translation: 3-nucleotide codon = 1 aa; start AUG; stop UAG, UAA, UGA; ribosome sites E, P, A.",
-   "de": "Translation: Codon aus 3 Nukleotiden = 1 AS; Start AUG; Stopp UAG, UAA, UGA; Ribosomenstellen E, P, A."
+   "fr": "Traduction : codon de 3 nucléotides ; chaque codon sens = 1 AA ; start AUG ; STOP UAG, UAA, UGA ; ribosome sites E, P, A.",
+   "en": "Translation: 3-nucleotide codon; each sense codon = 1 AA; start AUG; STOP UAG, UAA, UGA; ribosome sites E, P, A.",
+   "de": "Translation: Codon aus 3 Nukleotiden; jedes Sinncodon = 1 AS; Start AUG; STOPP UAG, UAA, UGA; Ribosomenstellen E, P, A."
   },
   {
    "fr": "Applications : thérapie génique, vaccins, clonage, agriculture, industrie alimentaire.",
@@ -51,7 +51,1230 @@
    "de": "Anwendungen: Gentherapie, Impfstoffe, Klonierung, Landwirtschaft, Lebensmittelindustrie."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "ECUE 2.1 — Biologie moléculaire",
+   "en": "ECUE 2.1 — Molecular biology",
+   "de": "ECUE 2.1 — Molekularbiologie"
+  },
+  "intro": {
+   "fr": "Ce chapitre suit le chemin de l'information génétique : de l'organisation du génome en chromosomes et gènes, à la structure de l'ADN, puis aux trois grands processus — réplication, transcription (avec l'épissage) et traduction. Il se termine par les applications de la biologie moléculaire et les exercices de la diapo. Ce sont les bases indispensables pour la génétique, la biologie cellulaire et la pharmacologie.",
+   "en": "This chapter follows the path of genetic information: from the organisation of the genome into chromosomes and genes, to DNA structure, then to the three major processes — replication, transcription (with splicing) and translation. It ends with the applications of molecular biology and the slide's exercises. These are essential foundations for genetics, cell biology and pharmacology.",
+   "de": "Dieses Kapitel folgt dem Weg der Erbinformation: von der Organisation des Genoms in Chromosomen und Gene über die DNA-Struktur zu den drei großen Prozessen — Replikation, Transkription (mit Spleißen) und Translation. Es endet mit den Anwendungen der Molekularbiologie und den Übungen der Folie. Das sind unverzichtbare Grundlagen für Genetik, Zellbiologie und Pharmakologie."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Génome, chromosomes, gènes et allèles",
+     "en": "Genome, chromosomes, genes and alleles",
+     "de": "Genom, Chromosomen, Gene und Allele"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le génome est l'ensemble de l'information génétique d'une espèce, portée par les chromosomes. Le caryotype est l'ensemble des chromosomes d'une cellule, classés par paires. Un gène est une très petite portion d'ADN d'un chromosome, qui porte l'information pour une protéine particulière.",
+       "en": "The genome is the whole genetic information of a species, carried by the chromosomes. The karyotype is the set of chromosomes of a cell, arranged in pairs. A gene is a very small portion of a chromosome's DNA, carrying the information for a particular protein.",
+       "de": "Das Genom ist die gesamte Erbinformation einer Art, getragen von den Chromosomen. Der Karyotyp ist die Gesamtheit der Chromosomen einer Zelle, paarweise geordnet. Ein Gen ist ein sehr kleiner DNA-Abschnitt eines Chromosoms, der die Information für ein bestimmtes Protein trägt."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Comme les chromosomes, chaque gène est présent en deux copies dans nos cellules : une d'origine paternelle, une d'origine maternelle. Ces deux versions s'appellent des allèles. Deux allèles identiques : homozygote ; deux allèles différents : hétérozygote.",
+       "en": "Like chromosomes, each gene is present in two copies in our cells: one of paternal origin, one of maternal origin. These two versions are called alleles. Two identical alleles: homozygous; two different alleles: heterozygous.",
+       "de": "Wie die Chromosomen liegt jedes Gen in unseren Zellen in zwei Kopien vor: eine väterlichen, eine mütterlichen Ursprungs. Diese beiden Versionen heißen Allele. Zwei gleiche Allele: homozygot; zwei verschiedene: heterozygot."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Du plus petit au plus grand (ordre de l'exercice)",
+       "en": "From smallest to largest (exercise order)",
+       "de": "Vom Kleinsten zum Größten (Reihenfolge der Übung)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "base azotée",
+         "en": "nitrogenous base",
+         "de": "Nukleobase"
+        },
+        "value": 1,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "« acide nucléique » (= nucléotide)",
+         "en": "'nucleic acid' (= nucleotide)",
+         "de": "„Nukleinsäure“ (= Nukleotid)"
+        },
+        "value": 2,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "gène",
+         "en": "gene",
+         "de": "Gen"
+        },
+        "value": 3,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "chromatide",
+         "en": "chromatid",
+         "de": "Chromatide"
+        },
+        "value": 4,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "chromosome",
+         "en": "chromosome",
+         "de": "Chromosom"
+        },
+        "value": 5,
+        "unit": ""
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo dit « génome = ensemble des gènes » ; c'est l'ensemble de l'ADN, y compris l'ADN non codant (chez l'Homme, les séquences codantes ne représentent que quelques % du génome). Elle dit aussi que les deux allèles sont « le plus souvent différents » : pour la plupart des gènes, on porte au contraire deux allèles identiques ; l'hétérozygotie concerne une minorité de positions.",
+       "en": "⚠ The slide says 'genome = all the genes'; it is all the DNA, including non-coding DNA (in humans, coding sequences are only a few % of the genome). It also says the two alleles are 'most often different': for most genes one actually carries two identical alleles; heterozygosity concerns a minority of positions.",
+       "de": "⚠ Die Folie sagt „Genom = Gesamtheit der Gene“; es ist die gesamte DNA, einschließlich nichtcodierender DNA (beim Menschen machen codierende Sequenzen nur wenige % des Genoms aus). Sie sagt auch, die beiden Allele seien „meist verschieden“: Bei den meisten Genen trägt man im Gegenteil zwei gleiche Allele; Heterozygotie betrifft eine Minderheit der Positionen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans l'exercice de classement, « acide nucléique » est placé entre la base et le gène. Un gène est lui-même une portion d'acide nucléique (l'ADN) : le terme attendu est en réalité « nucléotide ».",
+       "en": "⚠ In the ranking exercise, 'nucleic acid' is placed between the base and the gene. A gene is itself a portion of nucleic acid (DNA): the intended term is actually 'nucleotide'.",
+       "de": "⚠ In der Ordnungsübung steht „Nukleinsäure“ zwischen Base und Gen. Ein Gen ist selbst ein Abschnitt einer Nukleinsäure (DNA): gemeint ist eigentlich „Nukleotid“."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les acides nucléiques",
+     "en": "Nucleic acids",
+     "de": "Nukleinsäuren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le nucléotide est l'élément de base des acides nucléiques : une base azotée (purine ou pyrimidine) + un ose + un phosphate. Les oses et phosphates forment le squelette ; les bases s'associent de façon complémentaire grâce à des liaisons hydrogène.",
+       "en": "The nucleotide is the building block of nucleic acids: a nitrogenous base (purine or pyrimidine) + a sugar + a phosphate. Sugars and phosphates form the backbone; bases pair complementarily through hydrogen bonds.",
+       "de": "Das Nukleotid ist der Grundbaustein der Nukleinsäuren: eine Nukleobase (Purin oder Pyrimidin) + ein Zucker + ein Phosphat. Zucker und Phosphate bilden das Rückgrat; die Basen paaren sich komplementär über Wasserstoffbrücken."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Famille",
+        "en": "Family",
+        "de": "Familie"
+       },
+       {
+        "fr": "Bases",
+        "en": "Bases",
+        "de": "Basen"
+       },
+       {
+        "fr": "Appariement dans l'ADN",
+        "en": "Pairing in DNA",
+        "de": "Paarung in der DNA"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Purines (2 cycles)",
+         "en": "Purines (2 rings)",
+         "de": "Purine (2 Ringe)"
+        },
+        {
+         "fr": "adénine (A), guanine (G)",
+         "en": "adenine (A), guanine (G)",
+         "de": "Adenin (A), Guanin (G)"
+        },
+        {
+         "fr": "A–T (2 liaisons H) ; G–C (3 liaisons H)",
+         "en": "A–T (2 H bonds); G–C (3 H bonds)",
+         "de": "A–T (2 H-Brücken); G–C (3 H-Brücken)"
+        }
+       ],
+       [
+        {
+         "fr": "Pyrimidines (1 cycle)",
+         "en": "Pyrimidines (1 ring)",
+         "de": "Pyrimidine (1 Ring)"
+        },
+        {
+         "fr": "cytosine (C), thymine (T) ; uracile (U) dans l'ARN",
+         "en": "cytosine (C), thymine (T); uracil (U) in RNA",
+         "de": "Cytosin (C), Thymin (T); Uracil (U) in RNA"
+        },
+        {
+         "fr": "une purine face à une pyrimidine",
+         "en": "a purine opposite a pyrimidine",
+         "de": "ein Purin gegenüber einem Pyrimidin"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "La double hélice : appariement et antiparallélisme",
+       "en": "The double helix: pairing and antiparallel strands",
+       "de": "Die Doppelhelix: Paarung und Antiparallelität"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"f2\" x=\"90\" y=\"40\" width=\"26\" height=\"220\" rx=\"6\"/><rect class=\"f2\" x=\"484\" y=\"40\" width=\"26\" height=\"220\" rx=\"6\"/><rect class=\"f1\" x=\"116\" y=\"50\" width=\"170\" height=\"26\"/><text class=\"t\" x=\"140\" y=\"68\" font-size=\"15\">A</text><rect class=\"f3\" x=\"354\" y=\"50\" width=\"130\" height=\"26\"/><text class=\"t\" x=\"455\" y=\"68\" font-size=\"15\">T</text><text class=\"tm\" x=\"300\" y=\"68\" text-anchor=\"middle\" font-size=\"13\">||</text><rect class=\"f1\" x=\"116\" y=\"100\" width=\"170\" height=\"26\"/><text class=\"t\" x=\"140\" y=\"118\" font-size=\"15\">G</text><rect class=\"f3\" x=\"354\" y=\"100\" width=\"130\" height=\"26\"/><text class=\"t\" x=\"455\" y=\"118\" font-size=\"15\">C</text><text class=\"tm\" x=\"300\" y=\"118\" text-anchor=\"middle\" font-size=\"13\">|||</text><rect class=\"f3\" x=\"116\" y=\"150\" width=\"130\" height=\"26\"/><text class=\"t\" x=\"140\" y=\"168\" font-size=\"15\">T</text><rect class=\"f1\" x=\"314\" y=\"150\" width=\"170\" height=\"26\"/><text class=\"t\" x=\"455\" y=\"168\" font-size=\"15\">A</text><text class=\"tm\" x=\"300\" y=\"168\" text-anchor=\"middle\" font-size=\"13\">||</text><rect class=\"f3\" x=\"116\" y=\"200\" width=\"130\" height=\"26\"/><text class=\"t\" x=\"140\" y=\"218\" font-size=\"15\">C</text><rect class=\"f1\" x=\"314\" y=\"200\" width=\"170\" height=\"26\"/><text class=\"t\" x=\"455\" y=\"218\" font-size=\"15\">G</text><text class=\"tm\" x=\"300\" y=\"218\" text-anchor=\"middle\" font-size=\"13\">|||</text><text class=\"t\" x=\"103\" y=\"30\" text-anchor=\"middle\" font-size=\"13\">5′</text><text class=\"t\" x=\"103\" y=\"285\" text-anchor=\"middle\" font-size=\"13\">3′</text><text class=\"t\" x=\"497\" y=\"30\" text-anchor=\"middle\" font-size=\"13\">3′</text><text class=\"t\" x=\"497\" y=\"285\" text-anchor=\"middle\" font-size=\"13\">5′</text><text class=\"tm\" x=\"300\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" data-k=\"bb\"></text><text class=\"tm\" x=\"300\" y=\"295\" text-anchor=\"middle\" font-size=\"12\" data-k=\"h\"></text></svg>",
+      "labels": {
+       "bb": {
+        "fr": "squelette ose-phosphate",
+        "en": "sugar-phosphate backbone",
+        "de": "Zucker-Phosphat-Rückgrat"
+       },
+       "h": {
+        "fr": "|| = 2 liaisons H (A–T) ; ||| = 3 liaisons H (G–C)",
+        "en": "|| = 2 H bonds (A–T); ||| = 3 H bonds (G–C)",
+        "de": "|| = 2 H-Brücken (A–T); ||| = 3 H-Brücken (G–C)"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'appariement des bases permet aux deux brins d'ADN de former une double hélice. Les deux brins sont antiparallèles : l'un est orienté 5′→3′, l'autre 3′→5′.",
+       "en": "Base pairing lets the two DNA strands form a double helix. The two strands are antiparallel: one runs 5′→3′, the other 3′→5′.",
+       "de": "Die Basenpaarung lässt die beiden DNA-Stränge eine Doppelhelix bilden. Die beiden Stränge sind antiparallel: einer verläuft 5′→3′, der andere 3′→5′."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo décrit un « squelette d'oses (des riboses) ». Dans l'ADN, l'ose est le DÉSOXYRIBOSE (pas d'OH en 2′) ; le ribose est l'ose de l'ARN.",
+       "en": "⚠ The slide describes a 'sugar backbone (riboses)'. In DNA, the sugar is DEOXYRIBOSE (no OH at 2′); ribose is the sugar of RNA.",
+       "de": "⚠ Die Folie beschreibt ein „Zuckerrückgrat (Ribosen)“. In der DNA ist der Zucker DESOXYRIBOSE (kein OH an 2′); Ribose ist der Zucker der RNA."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "De l'ADN à la protéine",
+     "en": "From DNA to protein",
+     "de": "Von der DNA zum Protein"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Le flux de l'information génétique",
+       "en": "The flow of genetic information",
+       "de": "Der Fluss der Erbinformation"
+      },
+      "steps": [
+       {
+        "fr": "ADN",
+        "en": "DNA",
+        "de": "DNA"
+       },
+       {
+        "fr": "Transcription (dans le noyau)",
+        "en": "Transcription (in the nucleus)",
+        "de": "Transkription (im Zellkern)"
+       },
+       {
+        "fr": "ARN messager",
+        "en": "Messenger RNA",
+        "de": "Boten-RNA"
+       },
+       {
+        "fr": "Traduction (dans le cytoplasme)",
+        "en": "Translation (in the cytoplasm)",
+        "de": "Translation (im Zytoplasma)"
+       },
+       {
+        "fr": "Protéine (chaîne d'acides aminés)",
+        "en": "Protein (chain of amino acids)",
+        "de": "Protein (Aminosäurekette)"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Processus",
+        "en": "Process",
+        "de": "Prozess"
+       },
+       {
+        "fr": "Matrice → produit",
+        "en": "Template → product",
+        "de": "Matrize → Produkt"
+       },
+       {
+        "fr": "Enzyme / machine",
+        "en": "Enzyme / machine",
+        "de": "Enzym / Maschine"
+       },
+       {
+        "fr": "Lieu (eucaryote)",
+        "en": "Location (eukaryote)",
+        "de": "Ort (Eukaryot)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Réplication",
+         "en": "Replication",
+         "de": "Replikation"
+        },
+        {
+         "fr": "ADN → ADN",
+         "en": "DNA → DNA",
+         "de": "DNA → DNA"
+        },
+        {
+         "fr": "ADN polymérases",
+         "en": "DNA polymerases",
+         "de": "DNA-Polymerasen"
+        },
+        {
+         "fr": "noyau, interphase",
+         "en": "nucleus, interphase",
+         "de": "Zellkern, Interphase"
+        }
+       ],
+       [
+        {
+         "fr": "Transcription",
+         "en": "Transcription",
+         "de": "Transkription"
+        },
+        {
+         "fr": "ADN → ARN",
+         "en": "DNA → RNA",
+         "de": "DNA → RNA"
+        },
+        {
+         "fr": "ARN polymérase",
+         "en": "RNA polymerase",
+         "de": "RNA-Polymerase"
+        },
+        {
+         "fr": "noyau",
+         "en": "nucleus",
+         "de": "Zellkern"
+        }
+       ],
+       [
+        {
+         "fr": "Traduction",
+         "en": "Translation",
+         "de": "Translation"
+        },
+        {
+         "fr": "ARNm → protéine",
+         "en": "mRNA → protein",
+         "de": "mRNA → Protein"
+        },
+        {
+         "fr": "ribosome + ARNt",
+         "en": "ribosome + tRNA",
+         "de": "Ribosom + tRNA"
+        },
+        {
+         "fr": "cytoplasme",
+         "en": "cytoplasm",
+         "de": "Zytoplasma"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Exercice Q1A : « la réplication permet le passage de l'ADN à l'ARN » → FAUX (c'est la transcription). Q1E : « RNA polymérase » pour la réplication → FAUX (ADN polymérase).",
+       "en": "Exercise Q1A: 'replication converts DNA into RNA' → FALSE (that is transcription). Q1E: 'RNA polymerase' for replication → FALSE (DNA polymerase).",
+       "de": "Übung F1A: „die Replikation macht aus DNA RNA“ → FALSCH (das ist die Transkription). F1E: „RNA-Polymerase“ für die Replikation → FALSCH (DNA-Polymerase)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La réplication",
+     "en": "Replication",
+     "de": "Die Replikation"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La mitose divise une cellule mère en deux cellules filles identiques, qui partagent la même information génétique : la cellule mère a donc dû répliquer (dupliquer) son ADN à l'identique. Chez les eucaryotes, cette duplication a lieu dans le noyau, pendant l'interphase, avant la mitose. Elle est semi-conservative : chaque nouvelle molécule garde un brin ancien et un brin neuf.",
+       "en": "Mitosis divides a mother cell into two identical daughter cells sharing the same genetic information: the mother cell must therefore have replicated (duplicated) its DNA exactly. In eukaryotes this duplication takes place in the nucleus, during interphase, before mitosis. It is semi-conservative: each new molecule keeps one old strand and one new strand.",
+       "de": "Die Mitose teilt eine Mutterzelle in zwei identische Tochterzellen mit derselben Erbinformation: Die Mutterzelle muss ihre DNA also exakt repliziert (verdoppelt) haben. Bei Eukaryoten erfolgt diese Verdopplung im Zellkern während der Interphase, vor der Mitose. Sie ist semikonservativ: Jedes neue Molekül behält einen alten und einen neuen Strang."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les 4 étapes (selon la diapo)",
+       "en": "The 4 steps (per the slide)",
+       "de": "Die 4 Schritte (laut Folie)"
+      },
+      "steps": [
+       {
+        "fr": "Initiation : création d'origines de réplication (ouvertures entre les 2 brins)",
+        "en": "Initiation: creation of replication origins (openings between the 2 strands)",
+        "de": "Initiation: Bildung von Replikationsursprüngen (Öffnungen zwischen den 2 Strängen)"
+       },
+       {
+        "fr": "Dénaturation : séparation des deux brins",
+        "en": "Denaturation: separation of the two strands",
+        "de": "Denaturierung: Trennung der beiden Stränge"
+       },
+       {
+        "fr": "Élongation : les ADN polymérases synthétisent les brins neufs (5′→3′)",
+        "en": "Elongation: DNA polymerases synthesise the new strands (5′→3′)",
+        "de": "Elongation: DNA-Polymerasen synthetisieren die neuen Stränge (5′→3′)"
+       },
+       {
+        "fr": "Maturation : élimination des amorces et liaison des fragments",
+        "en": "Maturation: primer removal and joining of fragments",
+        "de": "Reifung: Entfernen der Primer und Verknüpfen der Fragmente"
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "La fourche de réplication",
+       "en": "The replication fork",
+       "de": "Die Replikationsgabel"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"40\" y1=\"135\" x2=\"250\" y2=\"135\" stroke-width=\"5\"/><line class=\"s\" x1=\"40\" y1=\"145\" x2=\"250\" y2=\"145\" stroke-width=\"5\"/><line class=\"s\" x1=\"250\" y1=\"135\" x2=\"540\" y2=\"60\" stroke-width=\"4\"/><line class=\"s\" x1=\"250\" y1=\"145\" x2=\"540\" y2=\"220\" stroke-width=\"4\"/><line class=\"s\" x1=\"270\" y1=\"148\" x2=\"520\" y2=\"85\" stroke-width=\"3\" opacity=\"0.5\"/><polygon class=\"f3\" points=\"270,148 286,136 290,150\"/><line class=\"s\" x1=\"300\" y1=\"168\" x2=\"360\" y2=\"183\" stroke-width=\"3\" opacity=\"0.5\"/><line class=\"s\" x1=\"390\" y1=\"191\" x2=\"450\" y2=\"206\" stroke-width=\"3\" opacity=\"0.5\"/><line class=\"s\" x1=\"470\" y1=\"211\" x2=\"525\" y2=\"225\" stroke-width=\"3\" opacity=\"0.5\"/><circle class=\"f1\" cx=\"252\" cy=\"140\" r=\"16\"/><text class=\"t\" x=\"20\" y=\"125\" font-size=\"13\" data-k=\"par\"></text><text class=\"tm\" x=\"150\" y=\"100\" font-size=\"12\" data-k=\"hel\"></text><text class=\"tm\" x=\"400\" y=\"60\" font-size=\"12\" data-k=\"lead\"></text><text class=\"tm\" x=\"330\" y=\"250\" font-size=\"12\" data-k=\"lag\"></text><text class=\"tm\" x=\"20\" y=\"270\" font-size=\"12\" data-k=\"rule\"></text></svg>",
+      "labels": {
+       "par": {
+        "fr": "ADN parental",
+        "en": "parental DNA",
+        "de": "Eltern-DNA"
+       },
+       "hel": {
+        "fr": "ouverture (hélicase)",
+        "en": "opening (helicase)",
+        "de": "Öffnung (Helikase)"
+       },
+       "lead": {
+        "fr": "brin synthétisé en continu",
+        "en": "continuously synthesised strand",
+        "de": "kontinuierlich synthetisierter Strang"
+       },
+       "lag": {
+        "fr": "brin discontinu : fragments à relier",
+        "en": "discontinuous strand: fragments to join",
+        "de": "diskontinuierlicher Strang: Fragmente verknüpfen"
+       },
+       "rule": {
+        "fr": "règle : les ADN polymérases ne synthétisent que dans le sens 5′→3′",
+        "en": "rule: DNA polymerases only synthesise 5′→3′",
+        "de": "Regel: DNA-Polymerasen synthetisieren nur 5′→3′"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo définit la dénaturation comme une « linéarisation des brins ». Il s'agit en réalité de la SÉPARATION des deux brins (rupture des liaisons hydrogène entre bases, par l'hélicase), pas d'une linéarisation.",
+       "en": "⚠ The slide defines denaturation as 'linearisation of the strands'. It is actually the SEPARATION of the two strands (breaking hydrogen bonds between bases, by helicase), not a linearisation.",
+       "de": "⚠ Die Folie definiert die Denaturierung als „Linearisierung der Stränge“. Tatsächlich ist es die TRENNUNG der beiden Stränge (Brechen der Wasserstoffbrücken zwischen den Basen durch die Helikase), keine Linearisierung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La transcription",
+     "en": "Transcription",
+     "de": "Die Transkription"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les 4 étapes (selon la diapo)",
+       "en": "The 4 steps (per the slide)",
+       "de": "Die 4 Schritte (laut Folie)"
+      },
+      "steps": [
+       {
+        "fr": "Initiation : des facteurs de transcription se fixent sur le promoteur (boîte TATA) et recrutent l'ARN polymérase",
+        "en": "Initiation: transcription factors bind the promoter (TATA box) and recruit RNA polymerase",
+        "de": "Initiation: Transkriptionsfaktoren binden den Promotor (TATA-Box) und rekrutieren die RNA-Polymerase"
+       },
+       {
+        "fr": "Élongation : synthèse de l'ARN dans le sens 5′→3′ sur l'ADN ouvert",
+        "en": "Elongation: RNA synthesis 5′→3′ on the opened DNA",
+        "de": "Elongation: RNA-Synthese 5′→3′ an der geöffneten DNA"
+       },
+       {
+        "fr": "Maturation : coiffe en 5′ + épissage",
+        "en": "Maturation: 5′ cap + splicing",
+        "de": "Reifung: 5′-Cap + Spleißen"
+       },
+       {
+        "fr": "Terminaison : clivage de l'ARN + polyadénylation en 3′",
+        "en": "Termination: RNA cleavage + 3′ polyadenylation",
+        "de": "Termination: Spaltung der RNA + 3′-Polyadenylierung"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le brin d'ADN copié (brin matrice) est lu de 3′ en 5′ ; l'ARN produit a donc la même séquence que l'autre brin, le brin codant (sens), avec U à la place de T. L'ARN obtenu est simple brin. Chez l'Homme, l'ARN polymérase qui transcrit les gènes codant des protéines est l'ARN polymérase II.",
+       "en": "The DNA strand copied (template strand) is read 3′ to 5′; the RNA produced therefore has the same sequence as the other strand, the coding (sense) strand, with U instead of T. The RNA obtained is single-stranded. In humans, the RNA polymerase transcribing protein-coding genes is RNA polymerase II.",
+       "de": "Der kopierte DNA-Strang (Matrizenstrang) wird 3′→5′ gelesen; die entstehende RNA hat daher dieselbe Sequenz wie der andere, codierende (Sinn-)Strang, mit U statt T. Die erhaltene RNA ist einzelsträngig. Beim Menschen transkribiert die RNA-Polymerase II die proteincodierenden Gene."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Brin",
+        "en": "Strand",
+        "de": "Strang"
+       },
+       {
+        "fr": "Rôle",
+        "en": "Role",
+        "de": "Rolle"
+       },
+       {
+        "fr": "Lien avec l'ARNm",
+        "en": "Relation to mRNA",
+        "de": "Bezug zur mRNA"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Brin matrice (antisens, transcrit)",
+         "en": "Template strand (antisense, transcribed)",
+         "de": "Matrizenstrang (Antisinn, transkribiert)"
+        },
+        {
+         "fr": "lu 3′→5′ par l'ARN polymérase",
+         "en": "read 3′→5′ by RNA polymerase",
+         "de": "von der RNA-Polymerase 3′→5′ gelesen"
+        },
+        {
+         "fr": "complémentaire",
+         "en": "complementary",
+         "de": "komplementär"
+        }
+       ],
+       [
+        {
+         "fr": "Brin codant (sens)",
+         "en": "Coding strand (sense)",
+         "de": "Codierender Strang (Sinn)"
+        },
+        {
+         "fr": "non copié",
+         "en": "not copied",
+         "de": "nicht kopiert"
+        },
+        {
+         "fr": "même séquence (T → U)",
+         "en": "same sequence (T → U)",
+         "de": "gleiche Sequenz (T → U)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo place la maturation avant la terminaison et parle d'une « coiffe de méthyle ». La coiffe est une 7-méthylguanosine ajoutée en 5′ dès le début de la synthèse ; l'épissage se déroule en grande partie pendant la transcription ; clivage et polyadénylation forment la maturation de l'extrémité 3′. Le découpage en « 4 étapes » est donc une simplification.",
+       "en": "⚠ The slide places maturation before termination and speaks of a 'methyl cap'. The cap is a 7-methylguanosine added at the 5′ end as soon as synthesis starts; splicing largely occurs during transcription; cleavage and polyadenylation form 3′-end processing. The '4 steps' division is therefore a simplification.",
+       "de": "⚠ Die Folie stellt die Reifung vor die Termination und spricht von einer „Methyl-Kappe“. Die Kappe ist ein 7-Methylguanosin, das bereits zu Beginn der Synthese am 5′-Ende angefügt wird; das Spleißen erfolgt großteils während der Transkription; Spaltung und Polyadenylierung bilden die 3′-End-Prozessierung. Die Einteilung in „4 Schritte“ ist also eine Vereinfachung."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Exercice Q2B : « la transcription a pour modèle le brin sens (lu de 5′ en 3′) » → FAUX : la matrice est le brin antisens, lu 3′→5′. Q2E : ARN « double brin » → FAUX. Q2A : « avant la réplication et après la traduction » → FAUX.",
+       "en": "Exercise Q2B: 'transcription uses the sense strand (read 5′ to 3′) as template' → FALSE: the template is the antisense strand, read 3′→5′. Q2E: 'double-stranded' RNA → FALSE. Q2A: 'before replication and after translation' → FALSE.",
+       "de": "Übung F2B: „die Transkription nutzt den Sinnstrang (5′→3′ gelesen) als Matrize“ → FALSCH: die Matrize ist der Antisinnstrang, 3′→5′ gelesen. F2E: „doppelsträngige“ RNA → FALSCH. F2A: „vor der Replikation und nach der Translation“ → FALSCH."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L'épissage",
+     "en": "Splicing",
+     "de": "Das Spleißen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'ARN pré-messager contient des exons (séquences conservées dans l'ARNm, codantes) et des introns (séquences non codantes, situées entre deux exons). L'épissage élimine les introns et raboute les exons. Il existe plusieurs formes d'épissage : parfois des exons sont aussi retirés (épissage alternatif), ce qui permet à un même gène de produire plusieurs protéines.",
+       "en": "Pre-messenger RNA contains exons (sequences kept in the mRNA, coding) and introns (non-coding sequences, located between two exons). Splicing removes the introns and joins the exons. There are several forms of splicing: sometimes exons are removed too (alternative splicing), allowing one gene to produce several proteins.",
+       "de": "Die Prä-mRNA enthält Exons (in der mRNA erhaltene, codierende Sequenzen) und Introns (nichtcodierende Sequenzen zwischen zwei Exons). Das Spleißen entfernt die Introns und verbindet die Exons. Es gibt mehrere Spleißformen: Manchmal werden auch Exons entfernt (alternatives Spleißen), sodass ein Gen mehrere Proteine liefern kann."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Épissage constitutif et alternatif",
+       "en": "Constitutive and alternative splicing",
+       "de": "Konstitutives und alternatives Spleißen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"f1\" x=\"40\" y=\"40\" width=\"60\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"70\" y=\"59\" text-anchor=\"middle\" font-size=\"13\">E1</text><rect class=\"f1\" x=\"150\" y=\"40\" width=\"60\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"180\" y=\"59\" text-anchor=\"middle\" font-size=\"13\">E2</text><rect class=\"f1\" x=\"260\" y=\"40\" width=\"60\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"290\" y=\"59\" text-anchor=\"middle\" font-size=\"13\">E3</text><rect class=\"f1\" x=\"370\" y=\"40\" width=\"60\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"400\" y=\"59\" text-anchor=\"middle\" font-size=\"13\">E4</text><rect class=\"f1\" x=\"480\" y=\"40\" width=\"60\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"510\" y=\"59\" text-anchor=\"middle\" font-size=\"13\">E5</text><line class=\"s\" x1=\"100\" y1=\"54\" x2=\"150\" y2=\"54\" stroke-width=\"3\"/><line class=\"s\" x1=\"210\" y1=\"54\" x2=\"260\" y2=\"54\" stroke-width=\"3\"/><line class=\"s\" x1=\"320\" y1=\"54\" x2=\"370\" y2=\"54\" stroke-width=\"3\"/><line class=\"s\" x1=\"430\" y1=\"54\" x2=\"480\" y2=\"54\" stroke-width=\"3\"/><text class=\"tm\" x=\"125\" y=\"90\" text-anchor=\"middle\" font-size=\"12\" data-k=\"intron\"></text><rect class=\"f1\" x=\"40\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"66\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E1</text><rect class=\"f1\" x=\"96\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"122\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E2</text><rect class=\"f1\" x=\"152\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"178\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E3</text><rect class=\"f1\" x=\"208\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"234\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E4</text><rect class=\"f1\" x=\"264\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"290\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E5</text><rect class=\"f1\" x=\"370\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"396\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E1</text><rect class=\"f1\" x=\"426\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"452\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E2</text><rect class=\"f1\" x=\"482\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"508\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E4</text><rect class=\"f1\" x=\"538\" y=\"150\" width=\"52\" height=\"28\" rx=\"4\"/><text class=\"t\" x=\"564\" y=\"169\" text-anchor=\"middle\" font-size=\"13\">E5</text><line class=\"s\" x1=\"300\" y1=\"80\" x2=\"178\" y2=\"140\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"80\" x2=\"474\" y2=\"140\" stroke-width=\"2\"/><text class=\"t\" x=\"178\" y=\"215\" text-anchor=\"middle\" font-size=\"13\" data-k=\"const\"></text><text class=\"t\" x=\"474\" y=\"215\" text-anchor=\"middle\" font-size=\"13\" data-k=\"alt\"></text><text class=\"tm\" x=\"178\" y=\"240\" text-anchor=\"middle\" font-size=\"12\" data-k=\"pa\"></text><text class=\"tm\" x=\"474\" y=\"240\" text-anchor=\"middle\" font-size=\"12\" data-k=\"pb\"></text><text class=\"tm\" x=\"300\" y=\"280\" text-anchor=\"middle\" font-size=\"12\" data-k=\"pre\"></text></svg>",
+      "labels": {
+       "intron": {
+        "fr": "intron",
+        "en": "intron",
+        "de": "Intron"
+       },
+       "const": {
+        "fr": "constitutif",
+        "en": "constitutive",
+        "de": "konstitutiv"
+       },
+       "alt": {
+        "fr": "alternatif (exon 3 retiré)",
+        "en": "alternative (exon 3 removed)",
+        "de": "alternativ (Exon 3 entfernt)"
+       },
+       "pa": {
+        "fr": "→ protéine A",
+        "en": "→ protein A",
+        "de": "→ Protein A"
+       },
+       "pb": {
+        "fr": "→ protéine B",
+        "en": "→ protein B",
+        "de": "→ Protein B"
+       },
+       "pre": {
+        "fr": "en haut : ARN pré-messager (exons E1–E5 séparés par des introns)",
+        "en": "top: pre-mRNA (exons E1–E5 separated by introns)",
+        "de": "oben: Prä-mRNA (Exons E1–E5, durch Introns getrennt)"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Élément du gène",
+        "en": "Gene element",
+        "de": "Genelement"
+       },
+       {
+        "fr": "Définition (texte à trous)",
+        "en": "Definition (fill-in exercise)",
+        "de": "Definition (Lückentext)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Promoteur",
+         "en": "Promoter",
+         "de": "Promotor"
+        },
+        {
+         "fr": "région d'ADN en amont (5′) qui recrute les facteurs de transcription",
+         "en": "upstream (5′) DNA region recruiting transcription factors",
+         "de": "stromaufwärts (5′) gelegene DNA-Region, die Transkriptionsfaktoren rekrutiert"
+        }
+       ],
+       [
+        {
+         "fr": "Exons",
+         "en": "Exons",
+         "de": "Exons"
+        },
+        {
+         "fr": "parties du gène qui « résistent » à l'épissage et seront présentes sur l'ARNm",
+         "en": "parts of the gene that 'survive' splicing and are present in the mRNA",
+         "de": "Genabschnitte, die das Spleißen „überstehen“ und in der mRNA vorhanden sind"
+        }
+       ],
+       [
+        {
+         "fr": "Introns",
+         "en": "Introns",
+         "de": "Introns"
+        },
+        {
+         "fr": "situés entre deux exons, excisés lors de l'épissage",
+         "en": "located between two exons, excised during splicing",
+         "de": "zwischen zwei Exons, beim Spleißen entfernt"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Le récapitulatif de la diapo rappelle que l'ARNm mature garde aussi les régions non traduites 5′UTR et 3′UTR (exoniques), en plus de la séquence codante entre AUG et le codon stop.",
+       "en": "The slide's recap reminds that mature mRNA also keeps the untranslated 5′UTR and 3′UTR regions (exonic), in addition to the coding sequence between AUG and the stop codon.",
+       "de": "Die Zusammenfassung der Folie erinnert daran, dass die reife mRNA neben der codierenden Sequenz zwischen AUG und Stoppcodon auch die untranslatierten Regionen 5′UTR und 3′UTR (exonisch) behält."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La traduction",
+     "en": "Translation",
+     "de": "Die Translation"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La traduction fait passer de l'ARNm à la protéine grâce au code génétique : 3 nucléotides forment un codon, et chaque codon sens correspond à un acide aminé. Les ARN de transfert (ARNt) portent l'acide aminé et reconnaissent le codon par leur anticodon complémentaire, au sein du ribosome.",
+       "en": "Translation converts mRNA into protein using the genetic code: 3 nucleotides form a codon, and each sense codon corresponds to one amino acid. Transfer RNAs (tRNAs) carry the amino acid and recognise the codon through their complementary anticodon, inside the ribosome.",
+       "de": "Die Translation übersetzt die mRNA mithilfe des genetischen Codes in ein Protein: 3 Nukleotide bilden ein Codon, und jedes Sinncodon entspricht einer Aminosäure. Transfer-RNAs (tRNAs) tragen die Aminosäure und erkennen das Codon über ihr komplementäres Anticodon im Ribosom."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les 3 étapes",
+       "en": "The 3 steps",
+       "de": "Die 3 Schritte"
+      },
+      "steps": [
+       {
+        "fr": "Initiation : repérage du codon initiateur AUG et recrutement du ribosome",
+        "en": "Initiation: locating the AUG start codon and recruiting the ribosome",
+        "de": "Initiation: Auffinden des Startcodons AUG und Rekrutierung des Ribosoms"
+       },
+       {
+        "fr": "Élongation : les 3 sites du ribosome (A, P, E) permettent de lire l'ARNm et d'assembler les AA",
+        "en": "Elongation: the ribosome's 3 sites (A, P, E) read the mRNA and assemble the AA",
+        "de": "Elongation: die 3 Ribosomenstellen (A, P, E) lesen die mRNA und verknüpfen die AS"
+       },
+       {
+        "fr": "Terminaison : un codon STOP (UAA, UAG, UGA) met fin à la traduction",
+        "en": "Termination: a STOP codon (UAA, UAG, UGA) ends translation",
+        "de": "Termination: ein STOPP-Codon (UAA, UAG, UGA) beendet die Translation"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Codon",
+        "en": "Codon",
+        "de": "Codon"
+       },
+       {
+        "fr": "AUG",
+        "en": "AUG",
+        "de": "AUG"
+       },
+       {
+        "fr": "GGU",
+        "en": "GGU",
+        "de": "GGU"
+       },
+       {
+        "fr": "AAU",
+        "en": "AAU",
+        "de": "AAU"
+       },
+       {
+        "fr": "GCA",
+        "en": "GCA",
+        "de": "GCA"
+       },
+       {
+        "fr": "AUG",
+        "en": "AUG",
+        "de": "AUG"
+       },
+       {
+        "fr": "UAG",
+        "en": "UAG",
+        "de": "UAG"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Acide aminé",
+         "en": "Amino acid",
+         "de": "Aminosäure"
+        },
+        {
+         "fr": "Met (début)",
+         "en": "Met (start)",
+         "de": "Met (Start)"
+        },
+        {
+         "fr": "Gly",
+         "en": "Gly",
+         "de": "Gly"
+        },
+        {
+         "fr": "Asn",
+         "en": "Asn",
+         "de": "Asn"
+        },
+        {
+         "fr": "Ala",
+         "en": "Ala",
+         "de": "Ala"
+        },
+        {
+         "fr": "Met",
+         "en": "Met",
+         "de": "Met"
+        },
+        {
+         "fr": "STOP",
+         "en": "STOP",
+         "de": "STOPP"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Exemple du récapitulatif : l'ARNm AUG GGU AAU GCA AUG UAG donne Met-Gly-Asn-Ala-Met puis s'arrête. Le 2ᵉ AUG, interne, code simplement une méthionine.",
+       "en": "Example from the recap: the mRNA AUG GGU AAU GCA AUG UAG gives Met-Gly-Asn-Ala-Met and then stops. The 2nd, internal AUG simply codes methionine.",
+       "de": "Beispiel aus der Zusammenfassung: Die mRNA AUG GGU AAU GCA AUG UAG ergibt Met-Gly-Asn-Ala-Met und stoppt dann. Das 2., interne AUG codiert einfach Methionin."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ « 1 codon = 1 acide aminé » est une simplification : les 3 codons stop ne codent aucun acide aminé, et le code est dégénéré (61 codons sens pour 20 AA : plusieurs codons pour un même AA).",
+       "en": "⚠ '1 codon = 1 amino acid' is a simplification: the 3 stop codons code no amino acid, and the code is degenerate (61 sense codons for 20 AA: several codons for the same AA).",
+       "de": "⚠ „1 Codon = 1 Aminosäure“ ist eine Vereinfachung: Die 3 Stoppcodons codieren keine Aminosäure, und der Code ist degeneriert (61 Sinncodons für 20 AS: mehrere Codons für dieselbe AS)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "À quoi sert la biologie moléculaire ?",
+     "en": "What is molecular biology used for?",
+     "de": "Wozu dient die Molekularbiologie?"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Domaine",
+        "en": "Field",
+        "de": "Bereich"
+       },
+       {
+        "fr": "Application présentée",
+        "en": "Application presented",
+        "de": "Vorgestellte Anwendung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Thérapie génique",
+         "en": "Gene therapy",
+         "de": "Gentherapie"
+        },
+        {
+         "fr": "comprendre les maladies congénitales et héréditaires ; inhiber l'expression d'un gène (certains cancers) ou insérer un gène",
+         "en": "understand congenital and hereditary diseases; inhibit a gene's expression (some cancers) or insert a gene",
+         "de": "angeborene und erbliche Krankheiten verstehen; Genexpression hemmen (manche Krebsarten) oder ein Gen einfügen"
+        }
+       ],
+       [
+        {
+         "fr": "Vaccins",
+         "en": "Vaccines",
+         "de": "Impfstoffe"
+        },
+        {
+         "fr": "produire par génie génétique les antigènes (ou l'ARNm qui les code) qui déclenchent la réponse immunitaire",
+         "en": "produce by genetic engineering the antigens (or the mRNA encoding them) that trigger the immune response",
+         "de": "die Antigene (oder die sie codierende mRNA), die die Immunantwort auslösen, gentechnisch herstellen"
+        }
+       ],
+       [
+        {
+         "fr": "Industrie alimentaire",
+         "en": "Food industry",
+         "de": "Lebensmittelindustrie"
+        },
+        {
+         "fr": "saveurs, arômes, vitamines",
+         "en": "flavours, aromas, vitamins",
+         "de": "Geschmacksstoffe, Aromen, Vitamine"
+        }
+       ],
+       [
+        {
+         "fr": "Clonage génétique",
+         "en": "Gene cloning",
+         "de": "Genklonierung"
+        },
+        {
+         "fr": "obtenir de nombreuses copies d'un gène pour l'étudier, repérer les gènes nuisibles, développer des traitements",
+         "en": "obtain many copies of a gene to study it, find harmful genes, develop treatments",
+         "de": "viele Kopien eines Gens gewinnen, um es zu untersuchen, schädliche Gene finden, Therapien entwickeln"
+        }
+       ],
+       [
+        {
+         "fr": "Agriculture",
+         "en": "Agriculture",
+         "de": "Landwirtschaft"
+        },
+        {
+         "fr": "cultures génétiquement modifiées plus résistantes, à reproduction plus rapide",
+         "en": "genetically modified crops that are more resistant, reproduce faster",
+         "de": "gentechnisch veränderte, widerstandsfähigere, schneller vermehrbare Pflanzen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La diapo dit que pour fabriquer des vaccins « les anticorps efficaces contre le pathogène sont multipliés par biologie moléculaire ». Un vaccin ne contient pas d'anticorps : il apporte un antigène (protéine recombinante, pathogène atténué/inactivé, ou ARNm codant l'antigène) pour que l'organisme fabrique lui-même ses anticorps. Produire des anticorps relève des anticorps monoclonaux thérapeutiques (immunisation passive).",
+       "en": "⚠ The slide says that to make vaccines 'the antibodies effective against the pathogen are multiplied by molecular biology'. A vaccine does not contain antibodies: it provides an antigen (recombinant protein, attenuated/inactivated pathogen, or mRNA encoding the antigen) so that the body makes its own antibodies. Producing antibodies is the field of therapeutic monoclonal antibodies (passive immunisation).",
+       "de": "⚠ Die Folie sagt, für Impfstoffe würden „die gegen den Erreger wirksamen Antikörper molekularbiologisch vermehrt“. Ein Impfstoff enthält keine Antikörper: Er liefert ein Antigen (rekombinantes Protein, abgeschwächter/inaktivierter Erreger oder antigencodierende mRNA), damit der Körper selbst Antikörper bildet. Antikörper herzustellen gehört zu den therapeutischen monoklonalen Antikörpern (passive Immunisierung)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercices corrigés",
+     "en": "Corrected exercises",
+     "de": "Korrigierte Übungen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Exercice",
+        "en": "Exercise",
+        "de": "Übung"
+       },
+       {
+        "fr": "Réponse",
+        "en": "Answer",
+        "de": "Lösung"
+       },
+       {
+        "fr": "Raison",
+        "en": "Reason",
+        "de": "Begründung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Q1 réplication chez l'Homme",
+         "en": "Q1 replication in humans",
+         "de": "F1 Replikation beim Menschen"
+        },
+        {
+         "fr": "B, C, D",
+         "en": "B, C, D",
+         "de": "B, C, D"
+        },
+        {
+         "fr": "duplication de l'ADN, dans le noyau, semi-conservative ; A = transcription ; E = ADN (pas ARN) polymérase",
+         "en": "DNA duplication, in the nucleus, semi-conservative; A = transcription; E = DNA (not RNA) polymerase",
+         "de": "DNA-Verdopplung, im Zellkern, semikonservativ; A = Transkription; E = DNA- (nicht RNA-)Polymerase"
+        }
+       ],
+       [
+        {
+         "fr": "Q2 transcription et épissage",
+         "en": "Q2 transcription and splicing",
+         "de": "F2 Transkription und Spleißen"
+        },
+        {
+         "fr": "C",
+         "en": "C",
+         "de": "C"
+        },
+        {
+         "fr": "l'épissage élimine les introns ; A, B, E faux ; D voir erratum",
+         "en": "splicing removes introns; A, B, E false; D see erratum",
+         "de": "Spleißen entfernt Introns; A, B, E falsch; D siehe Erratum"
+        }
+       ],
+       [
+        {
+         "fr": "Texte à trous",
+         "en": "Fill-in text",
+         "de": "Lückentext"
+        },
+        {
+         "fr": "promoteur, exons, introns",
+         "en": "promoter, exons, introns",
+         "de": "Promotor, Exons, Introns"
+        },
+        {
+         "fr": "structure d'un gène codant",
+         "en": "structure of a coding gene",
+         "de": "Aufbau eines codierenden Gens"
+        }
+       ],
+       [
+        {
+         "fr": "Classement",
+         "en": "Ranking",
+         "de": "Ordnung"
+        },
+        {
+         "fr": "base azotée < acide nucléique < gène < chromatide < chromosome",
+         "en": "nitrogenous base < nucleic acid < gene < chromatid < chromosome",
+         "de": "Nukleobase < Nukleinsäure < Gen < Chromatide < Chromosom"
+        },
+        {
+         "fr": "« acide nucléique » à comprendre comme nucléotide",
+         "en": "'nucleic acid' to be read as nucleotide",
+         "de": "„Nukleinsäure“ als Nukleotid zu verstehen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Q2D (« l'épissage se fait après la transcription ») est comptée fausse. Or la diapo elle-même range l'épissage dans la maturation, qui suit la synthèse de l'ARN. En réalité l'épissage est surtout co-transcriptionnel (il commence pendant la transcription) et se termine après : l'item est ambigu, la clé discutable.",
+       "en": "⚠ Q2D ('splicing takes place after transcription') is counted false. Yet the slide itself places splicing in maturation, which follows RNA synthesis. In reality splicing is mostly co-transcriptional (it starts during transcription) and finishes afterwards: the item is ambiguous, the key debatable.",
+       "de": "⚠ F2D („das Spleißen erfolgt nach der Transkription“) gilt als falsch. Die Folie selbst ordnet das Spleißen aber der Reifung zu, die auf die RNA-Synthese folgt. Tatsächlich ist das Spleißen überwiegend kotranskriptionell (es beginnt während der Transkription) und endet danach: Das Item ist mehrdeutig, die Lösung fraglich."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Génome (tout l'ADN) → chromosomes (caryotype, par paires) → gènes (2 allèles, paternel et maternel).",
+    "en": "Genome (all DNA) → chromosomes (karyotype, in pairs) → genes (2 alleles, paternal and maternal).",
+    "de": "Genom (gesamte DNA) → Chromosomen (Karyotyp, paarweise) → Gene (2 Allele, väterlich und mütterlich)."
+   },
+   {
+    "fr": "Nucléotide = base + ose (désoxyribose dans l'ADN, ribose dans l'ARN) + phosphate.",
+    "en": "Nucleotide = base + sugar (deoxyribose in DNA, ribose in RNA) + phosphate.",
+    "de": "Nukleotid = Base + Zucker (Desoxyribose in DNA, Ribose in RNA) + Phosphat."
+   },
+   {
+    "fr": "A–T (2 liaisons H), G–C (3) ; brins antiparallèles 5′→3′ / 3′→5′.",
+    "en": "A–T (2 H bonds), G–C (3); antiparallel strands 5′→3′ / 3′→5′.",
+    "de": "A–T (2 H-Brücken), G–C (3); antiparallele Stränge 5′→3′ / 3′→5′."
+   },
+   {
+    "fr": "ADN → (transcription, noyau) → ARNm → (traduction, cytoplasme) → protéine.",
+    "en": "DNA → (transcription, nucleus) → mRNA → (translation, cytoplasm) → protein.",
+    "de": "DNA → (Transkription, Zellkern) → mRNA → (Translation, Zytoplasma) → Protein."
+   },
+   {
+    "fr": "Réplication : noyau, interphase, semi-conservative ; initiation, dénaturation, élongation, maturation ; polymérases 5′→3′.",
+    "en": "Replication: nucleus, interphase, semi-conservative; initiation, denaturation, elongation, maturation; polymerases 5′→3′.",
+    "de": "Replikation: Zellkern, Interphase, semikonservativ; Initiation, Denaturierung, Elongation, Reifung; Polymerasen 5′→3′."
+   },
+   {
+    "fr": "Transcription : promoteur (TATA) + facteurs → ARN pol ; ARN 5′→3′ simple brin ; coiffe 5′, épissage, poly(A) 3′.",
+    "en": "Transcription: promoter (TATA) + factors → RNA pol; single-stranded RNA 5′→3′; 5′ cap, splicing, 3′ poly(A).",
+    "de": "Transkription: Promotor (TATA) + Faktoren → RNA-Pol; einzelsträngige RNA 5′→3′; 5′-Kappe, Spleißen, 3′-Poly(A)."
+   },
+   {
+    "fr": "Matrice = brin antisens lu 3′→5′ ; l'ARNm a la séquence du brin codant (U au lieu de T).",
+    "en": "Template = antisense strand read 3′→5′; mRNA has the coding strand's sequence (U instead of T).",
+    "de": "Matrize = Antisinnstrang, 3′→5′ gelesen; die mRNA hat die Sequenz des codierenden Strangs (U statt T)."
+   },
+   {
+    "fr": "Épissage : retire les introns ; alternatif → plusieurs protéines par gène.",
+    "en": "Splicing: removes introns; alternative → several proteins per gene.",
+    "de": "Spleißen: entfernt Introns; alternativ → mehrere Proteine pro Gen."
+   },
+   {
+    "fr": "Traduction : codon = 3 nt ; AUG = départ (Met) ; UAA, UAG, UGA = stop ; sites A, P, E du ribosome.",
+    "en": "Translation: codon = 3 nt; AUG = start (Met); UAA, UAG, UGA = stop; ribosome A, P, E sites.",
+    "de": "Translation: Codon = 3 nt; AUG = Start (Met); UAA, UAG, UGA = Stopp; Ribosomenstellen A, P, E."
+   },
+   {
+    "fr": "Applications : thérapie génique, vaccins (antigènes, pas anticorps), alimentation, clonage, agriculture.",
+    "en": "Applications: gene therapy, vaccines (antigens, not antibodies), food, cloning, agriculture.",
+    "de": "Anwendungen: Gentherapie, Impfstoffe (Antigene, keine Antikörper), Lebensmittel, Klonierung, Landwirtschaft."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Génome",
+    "claim": {
+     "fr": "« Génome = ensemble des gènes d'une espèce ».",
+     "en": "'Genome = all the genes of a species'.",
+     "de": "„Genom = Gesamtheit der Gene einer Art“."
+    },
+    "fix": {
+     "fr": "Le génome est l'ensemble de l'ADN, y compris l'ADN non codant (majoritaire chez l'Homme).",
+     "en": "The genome is all the DNA, including non-coding DNA (the majority in humans).",
+     "de": "Das Genom ist die gesamte DNA, einschließlich nichtcodierender DNA (beim Menschen die Mehrheit)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Allèles",
+    "claim": {
+     "fr": "Les deux allèles sont « le plus souvent différents ».",
+     "en": "The two alleles are 'most often different'.",
+     "de": "Die beiden Allele sind „meist verschieden“."
+    },
+    "fix": {
+     "fr": "Pour la majorité des gènes, les deux allèles sont identiques (homozygotie) ; l'hétérozygotie est minoritaire.",
+     "en": "For most genes, both alleles are identical (homozygosity); heterozygosity is the minority.",
+     "de": "Bei den meisten Genen sind beide Allele gleich (Homozygotie); Heterozygotie ist die Minderheit."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Acides nucléiques",
+    "claim": {
+     "fr": "Squelette « d'oses (des riboses) » pour l'ADN.",
+     "en": "'Sugar (ribose)' backbone for DNA.",
+     "de": "„Zucker- (Ribose-)“Rückgrat der DNA."
+    },
+    "fix": {
+     "fr": "L'ADN contient du désoxyribose ; le ribose est l'ose de l'ARN.",
+     "en": "DNA contains deoxyribose; ribose is the sugar of RNA.",
+     "de": "DNA enthält Desoxyribose; Ribose ist der Zucker der RNA."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Réplication",
+    "claim": {
+     "fr": "Dénaturation = « linéarisation des brins ».",
+     "en": "Denaturation = 'linearisation of the strands'.",
+     "de": "Denaturierung = „Linearisierung der Stränge“."
+    },
+    "fix": {
+     "fr": "Séparation des deux brins (rupture des liaisons hydrogène par l'hélicase).",
+     "en": "Separation of the two strands (helicase breaks hydrogen bonds).",
+     "de": "Trennung der beiden Stränge (Helikase bricht Wasserstoffbrücken)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Transcription",
+    "claim": {
+     "fr": "Maturation (coiffe « de méthyle » + épissage) avant la terminaison.",
+     "en": "Maturation ('methyl' cap + splicing) before termination.",
+     "de": "Reifung („Methyl“-Kappe + Spleißen) vor der Termination."
+    },
+    "fix": {
+     "fr": "Coiffe = 7-méthylguanosine ajoutée en début de synthèse ; épissage surtout co-transcriptionnel ; clivage + poly(A) = maturation de l'extrémité 3′.",
+     "en": "Cap = 7-methylguanosine added at the start of synthesis; splicing mostly co-transcriptional; cleavage + poly(A) = 3′-end processing.",
+     "de": "Kappe = 7-Methylguanosin zu Beginn der Synthese; Spleißen überwiegend kotranskriptionell; Spaltung + Poly(A) = 3′-End-Prozessierung."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Traduction",
+    "claim": {
+     "fr": "« 1 codon = 1 acide aminé ».",
+     "en": "'1 codon = 1 amino acid'.",
+     "de": "„1 Codon = 1 Aminosäure“."
+    },
+    "fix": {
+     "fr": "Les 3 codons stop ne codent aucun AA ; le code est dégénéré (61 codons sens pour 20 AA).",
+     "en": "The 3 stop codons code no AA; the code is degenerate (61 sense codons for 20 AA).",
+     "de": "Die 3 Stoppcodons codieren keine AS; der Code ist degeneriert (61 Sinncodons für 20 AS)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Applications — vaccins",
+    "claim": {
+     "fr": "Pour les vaccins, « les anticorps efficaces contre le pathogène sont multipliés ».",
+     "en": "For vaccines, 'antibodies effective against the pathogen are multiplied'.",
+     "de": "Für Impfstoffe werden „wirksame Antikörper gegen den Erreger vermehrt“."
+    },
+    "fix": {
+     "fr": "Un vaccin apporte un antigène (ou un ARNm qui le code) ; c'est l'organisme qui produit les anticorps.",
+     "en": "A vaccine provides an antigen (or an mRNA encoding it); the body produces the antibodies.",
+     "de": "Ein Impfstoff liefert ein Antigen (oder eine es codierende mRNA); der Körper bildet die Antikörper."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Exercice de classement",
+    "claim": {
+     "fr": "Ordre « base azotée < acide nucléique < gène ».",
+     "en": "Order 'nitrogenous base < nucleic acid < gene'.",
+     "de": "Reihenfolge „Nukleobase < Nukleinsäure < Gen“."
+    },
+    "fix": {
+     "fr": "Un gène est une portion d'acide nucléique : le terme attendu est « nucléotide ».",
+     "en": "A gene is a portion of nucleic acid: the intended term is 'nucleotide'.",
+     "de": "Ein Gen ist ein Abschnitt einer Nukleinsäure: gemeint ist „Nukleotid“."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Exercice Q2D",
+    "claim": {
+     "fr": "« L'épissage se fait après la transcription » : faux.",
+     "en": "'Splicing takes place after transcription': false.",
+     "de": "„Das Spleißen erfolgt nach der Transkription“: falsch."
+    },
+    "fix": {
+     "fr": "Ambigu : l'épissage est surtout co-transcriptionnel mais la diapo le range dans la maturation après la synthèse ; clé discutable.",
+     "en": "Ambiguous: splicing is mostly co-transcriptional but the slide places it in maturation after synthesis; debatable key.",
+     "de": "Mehrdeutig: Spleißen ist überwiegend kotranskriptionell, die Folie ordnet es aber der Reifung nach der Synthese zu; fragliche Lösung."
+    },
+    "kind": "key"
+   }
+  ]
+ },
  "items": [
   {
    "chapter": {
@@ -194,9 +1417,9 @@
      "de": "Richtig."
     },
     {
-     "fr": "Faux selon la correction : l’épissage fait partie de la maturation, étape de la transcription.",
-     "en": "False per the key: splicing is part of maturation, a step of transcription.",
-     "de": "Falsch laut Lösung: Spleißen gehört zur Reifung, einem Schritt der Transkription."
+     "fr": "Faux selon la correction. ⚠ Discutable : l'épissage commence pendant la transcription (co-transcriptionnel) mais se termine après ; la diapo le range dans la maturation.",
+     "en": "False per the key. ⚠ Debatable: splicing starts during transcription (co-transcriptional) but finishes afterwards; the slide places it in maturation.",
+     "de": "Falsch laut Lösung. ⚠ Fraglich: Das Spleißen beginnt während der Transkription (kotranskriptionell), endet aber danach; die Folie ordnet es der Reifung zu."
     },
     {
      "fr": "Faux : l’ARNm est simple brin.",
@@ -205,9 +1428,9 @@
     }
    ],
    "explain": {
-    "fr": "Réponse : C.",
-    "en": "Answer: C.",
-    "de": "Antwort: C."
+    "fr": "Réponse : C. ⚠ L'item D est ambigu ; la clé officielle (C seule) est retenue.",
+    "en": "Answer: C. ⚠ Item D is ambiguous; the official key (C only) is kept.",
+    "de": "Antwort: C. ⚠ Item D ist mehrdeutig; die offizielle Lösung (nur C) wird beibehalten."
    },
    "id": "b11-0126"
   },
@@ -291,9 +1514,9 @@
      "de": "Stickstoffbase"
     },
     {
-     "fr": "Acide nucléique",
-     "en": "Nucleic acid",
-     "de": "Nukleinsäure"
+     "fr": "Nucléotide (« acide nucléique » dans la diapo)",
+     "en": "Nucleotide ('nucleic acid' in the slide)",
+     "de": "Nukleotid („Nukleinsäure“ auf der Folie)"
     },
     {
      "fr": "Gène",
@@ -312,9 +1535,9 @@
     }
    ],
    "explain": {
-    "fr": "Réponse de la diapo : base azotée < acide nucléique < gène < chromatide < chromosome.",
-    "en": "Slide answer: nitrogenous base < nucleic acid < gene < chromatid < chromosome.",
-    "de": "Lösung der Folien: Stickstoffbase < Nukleinsäure < Gen < Chromatid < Chromosom."
+    "fr": "Réponse de la diapo : base azotée < acide nucléique < gène < chromatide < chromosome. ⚠ Un gène est lui-même une portion d'acide nucléique : le terme attendu en 2ᵉ position est « nucléotide ».",
+    "en": "Slide answer: nitrogenous base < nucleic acid < gene < chromatid < chromosome. ⚠ A gene is itself a portion of nucleic acid: the intended 2nd term is 'nucleotide'.",
+    "de": "Lösung der Folie: Stickstoffbase < Nukleinsäure < Gen < Chromatid < Chromosom. ⚠ Ein Gen ist selbst ein Nukleinsäureabschnitt: gemeint ist an 2. Stelle „Nukleotid“."
    },
    "id": "b11-0128"
   },
@@ -340,9 +1563,9 @@
       "de": "Genom"
      },
      "right": {
-      "fr": "Ensemble des gènes d’une espèce, porté par les chromosomes",
-      "en": "All the genes of a species, carried by chromosomes",
-      "de": "Gesamtheit der Gene einer Art, auf Chromosomen"
+      "fr": "Ensemble de l'ADN (information génétique) d'une espèce, porté par les chromosomes",
+      "en": "All the DNA (genetic information) of a species, carried by chromosomes",
+      "de": "Gesamte DNA (Erbinformation) einer Art, auf den Chromosomen"
      }
     },
     {
@@ -383,9 +1606,9 @@
     }
    ],
    "explain": {
-    "fr": "Chaque gène est présent en deux copies (allèles), le plus souvent différentes ; identiques = homozygote.",
-    "en": "Each gene is present in two copies (alleles), usually different; identical = homozygous.",
-    "de": "Jedes Gen liegt in zwei Kopien (Allelen) vor, meist verschieden; gleich = homozygot."
+    "fr": "Chaque gène est présent en deux copies (allèles), d'origine paternelle et maternelle ; identiques = homozygote, différentes = hétérozygote. ⚠ La diapo dit « génome = ensemble des gènes » (il inclut l'ADN non codant) et « allèles le plus souvent différents » (pour la plupart des gènes, ils sont identiques).",
+    "en": "Each gene is present in two copies (alleles), paternal and maternal; identical = homozygous, different = heterozygous. ⚠ The slide says 'genome = all the genes' (it includes non-coding DNA) and 'alleles usually different' (for most genes they are identical).",
+    "de": "Jedes Gen liegt in zwei Kopien (Allelen) vor, väterlich und mütterlich; gleich = homozygot, verschieden = heterozygot. ⚠ Die Folie sagt „Genom = Gesamtheit der Gene“ (es umfasst nichtcodierende DNA) und „Allele meist verschieden“ (bei den meisten Genen sind sie gleich)."
    },
    "id": "b11-0129"
   },
@@ -512,9 +1735,9 @@
      "de": "Initiation: Bildung von Replikationsursprüngen"
     },
     {
-     "fr": "Dénaturation : séparation/linéarisation des brins",
-     "en": "Denaturation: strand separation",
-     "de": "Denaturierung: Strangtrennung"
+     "fr": "Dénaturation : séparation des deux brins",
+     "en": "Denaturation: separation of the two strands",
+     "de": "Denaturierung: Trennung der beiden Stränge"
     },
     {
      "fr": "Élongation : action des ADN polymérases",
@@ -528,9 +1751,9 @@
     }
    ],
    "explain": {
-    "fr": "Les ADN polymérases synthétisent l’ADN dans le sens 5’→3’.",
-    "en": "DNA polymerases synthesise DNA in the 5’→3’ direction.",
-    "de": "DNA-Polymerasen synthetisieren DNA in 5’→3’-Richtung."
+    "fr": "Les ADN polymérases synthétisent l’ADN dans le sens 5’→3’. ⚠ La diapo parle de « linéarisation des brins » : il s'agit de leur séparation (rupture des liaisons H par l'hélicase).",
+    "en": "DNA polymerases synthesise DNA in the 5’→3’ direction. ⚠ The slide speaks of 'linearisation of the strands': it is their separation (helicase breaks H bonds).",
+    "de": "DNA-Polymerasen synthetisieren DNA in 5’→3’-Richtung. ⚠ Die Folie spricht von „Linearisierung der Stränge“: gemeint ist ihre Trennung (Helikase bricht H-Brücken)."
    },
    "id": "b11-0132"
   },
@@ -593,9 +1816,9 @@
     }
    ],
    "explain": {
-    "fr": "Ordre de la diapo : initiation, élongation, maturation, terminaison.",
-    "en": "Slide order: initiation, elongation, maturation, termination.",
-    "de": "Reihenfolge der Folien: Initiation, Elongation, Reifung, Termination."
+    "fr": "Ordre de la diapo : initiation, élongation, maturation, terminaison. ⚠ Découpage simplifié : la coiffe (7-méthylguanosine) est ajoutée dès le début, l'épissage est surtout co-transcriptionnel, et clivage + polyadénylation constituent la maturation de l'extrémité 3′.",
+    "en": "Slide order: initiation, elongation, maturation, termination. ⚠ Simplified division: the cap (7-methylguanosine) is added from the start, splicing is mostly co-transcriptional, and cleavage + polyadenylation make up 3′-end processing.",
+    "de": "Reihenfolge der Folien: Initiation, Elongation, Reifung, Termination. ⚠ Vereinfachte Einteilung: Die Kappe (7-Methylguanosin) wird gleich zu Beginn angefügt, das Spleißen ist überwiegend kotranskriptionell, und Spaltung + Polyadenylierung bilden die 3′-End-Prozessierung."
    },
    "id": "b11-0134"
   },
@@ -695,9 +1918,9 @@
    },
    "options": [
     {
-     "fr": "Un codon est formé de 3 nucléotides et correspond à un acide aminé",
-     "en": "A codon is 3 nucleotides and corresponds to one amino acid",
-     "de": "Ein Codon besteht aus 3 Nukleotiden und entspricht einer Aminosäure"
+     "fr": "Un codon est formé de 3 nucléotides ; chaque codon sens correspond à un acide aminé",
+     "en": "A codon is 3 nucleotides; each sense codon corresponds to one amino acid",
+     "de": "Ein Codon besteht aus 3 Nukleotiden; jedes Sinncodon entspricht einer Aminosäure"
     },
     {
      "fr": "Le codon initiateur est AUG",
@@ -728,9 +1951,9 @@
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : les codons STOP, eux, ne codent aucun acide aminé ; plusieurs codons peuvent coder le même AA.",
+     "en": "True: STOP codons code no amino acid; several codons can code the same AA.",
+     "de": "Richtig: STOPP-Codons codieren keine Aminosäure; mehrere Codons können dieselbe AS codieren."
     },
     {
      "fr": "Vrai.",
@@ -823,9 +2046,9 @@
       "de": "Impfstoffe"
      },
      "right": {
-      "fr": "Multiplier les anticorps efficaces contre un pathogène",
-      "en": "Multiply antibodies effective against a pathogen",
-      "de": "Wirksame Antikörper gegen einen Erreger vermehren"
+      "fr": "Produire l'antigène (ou l'ARNm qui le code) qui déclenche la production d'anticorps",
+      "en": "Produce the antigen (or the mRNA encoding it) that triggers antibody production",
+      "de": "Das Antigen (oder die es codierende mRNA) herstellen, das die Antikörperbildung auslöst"
      }
     },
     {
@@ -866,9 +2089,9 @@
     }
    ],
    "explain": {
-    "fr": "Exemples d’applications listés à la fin de la diapo.",
-    "en": "Application examples listed at the end of the slides.",
-    "de": "Anwendungsbeispiele am Ende der Folien."
+    "fr": "Exemples d'applications listés à la fin de la diapo. ⚠ La diapo dit que pour les vaccins « les anticorps efficaces sont multipliés » : un vaccin apporte un antigène, c'est l'organisme qui fabrique les anticorps.",
+    "en": "Application examples listed at the end of the slides. ⚠ The slide says that for vaccines 'effective antibodies are multiplied': a vaccine provides an antigen, the body makes the antibodies.",
+    "de": "Anwendungsbeispiele am Ende der Folien. ⚠ Die Folie sagt, für Impfstoffe würden „wirksame Antikörper vermehrt“: Ein Impfstoff liefert ein Antigen, der Körper bildet die Antikörper."
    },
    "id": "b11-0138"
   }

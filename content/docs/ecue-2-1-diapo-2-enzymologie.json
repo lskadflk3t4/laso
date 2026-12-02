@@ -51,7 +51,1223 @@
    "de": "Irreversible Inhibitoren (kovalent, Suizid) vs. reversible: kompetitiv (Km ↑), nichtkompetitiv (Vmax ↓), unkompetitiv (Km ↓ und Vmax ↓)."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "ECUE 2.1 — Enzymologie",
+   "en": "ECUE 2.1 — Enzymology",
+   "de": "ECUE 2.1 — Enzymologie"
+  },
+  "intro": {
+   "fr": "Les enzymes accélèrent presque toutes les réactions du vivant. Ce chapitre explique comment elles agissent (site actif, énergie d'activation), comment on mesure leur vitesse (courbes primaire et secondaire, modèle de Michaelis-Menten, représentation de Lineweaver-Burk) et comment des inhibiteurs les ralentissent. Ces notions servent ensuite en métabolisme et en pharmacologie, où beaucoup de médicaments sont des inhibiteurs enzymatiques.",
+   "en": "Enzymes speed up almost every reaction in living things. This chapter explains how they act (active site, activation energy), how their rate is measured (primary and secondary curves, Michaelis–Menten model, Lineweaver–Burk plot) and how inhibitors slow them down. These notions are used later in metabolism and pharmacology, where many drugs are enzyme inhibitors.",
+   "de": "Enzyme beschleunigen fast alle Reaktionen des Lebens. Dieses Kapitel erklärt, wie sie wirken (aktives Zentrum, Aktivierungsenergie), wie man ihre Geschwindigkeit misst (Primär- und Sekundärkurve, Michaelis-Menten-Modell, Lineweaver-Burk-Darstellung) und wie Inhibitoren sie bremsen. Diese Begriffe braucht man später im Stoffwechsel und in der Pharmakologie, wo viele Arzneimittel Enzyminhibitoren sind."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Les enzymes : notions de base",
+     "en": "Enzymes: basic notions",
+     "de": "Enzyme: Grundbegriffe"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une enzyme est un catalyseur biologique : elle accélère une réaction chimique. Elle a un grand pouvoir catalytique, une grande spécificité (de substrat, de réaction, de produits) et une activité régulable. Elle fixe son substrat sur un site actif, par des liaisons faibles, forme un complexe enzyme-substrat (ES), puis libère le produit.",
+       "en": "An enzyme is a biological catalyst: it speeds up a chemical reaction. It has great catalytic power, high specificity (for substrate, reaction, products) and a regulatable activity. It binds its substrate at an active site through weak bonds, forms an enzyme-substrate complex (ES), then releases the product.",
+       "de": "Ein Enzym ist ein biologischer Katalysator: Es beschleunigt eine chemische Reaktion. Es hat große katalytische Kraft, hohe Spezifität (für Substrat, Reaktion, Produkte) und eine regulierbare Aktivität. Es bindet sein Substrat im aktiven Zentrum über schwache Bindungen, bildet einen Enzym-Substrat-Komplex (ES) und setzt dann das Produkt frei."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Une réaction enzymatique",
+       "en": "An enzymatic reaction",
+       "de": "Eine enzymatische Reaktion"
+      },
+      "steps": [
+       {
+        "fr": "Enzyme + substrat",
+        "en": "Enzyme + substrate",
+        "de": "Enzym + Substrat"
+       },
+       {
+        "fr": "Complexe ES (liaisons faibles au site actif ; liaisons du substrat mises sous tension)",
+        "en": "ES complex (weak bonds at the active site; substrate bonds put under strain)",
+        "de": "ES-Komplex (schwache Bindungen im aktiven Zentrum; Substratbindungen unter Spannung)"
+       },
+       {
+        "fr": "Transformation en produit(s)",
+        "en": "Conversion into product(s)",
+        "de": "Umwandlung in Produkt(e)"
+       },
+       {
+        "fr": "Enzyme libérée, intacte, réutilisable",
+        "en": "Enzyme released, intact, reusable",
+        "de": "Enzym freigesetzt, unverändert, wiederverwendbar"
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "L'enzyme abaisse l'énergie d'activation, pas l'équilibre",
+       "en": "The enzyme lowers activation energy, not the equilibrium",
+       "de": "Das Enzym senkt die Aktivierungsenergie, nicht das Gleichgewicht"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"260\" x2=\"560\" y2=\"260\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"260\" x2=\"60\" y2=\"20\" stroke-width=\"2\"/><path class=\"s\" d=\"M80 170 C180 170 220 40 300 40 C380 40 420 210 540 210\" stroke-width=\"2.5\" fill=\"none\"/><path class=\"s\" d=\"M80 170 C180 170 230 110 300 110 C370 110 420 210 540 210\" stroke-width=\"2.5\" fill=\"none\" stroke-dasharray=\"7 5\"/><line class=\"s\" x1=\"300\" y1=\"40\" x2=\"300\" y2=\"170\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line class=\"s\" x1=\"80\" y1=\"170\" x2=\"300\" y2=\"170\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><text class=\"tm\" x=\"80\" y=\"195\" font-size=\"12\" data-k=\"s\"></text><text class=\"tm\" x=\"500\" y=\"235\" font-size=\"12\" data-k=\"p\"></text><text class=\"tm\" x=\"310\" y=\"34\" font-size=\"12\" data-k=\"no\"></text><text class=\"tm\" x=\"310\" y=\"104\" font-size=\"12\" data-k=\"yes\"></text><text class=\"tm\" x=\"560\" y=\"285\" text-anchor=\"end\" font-size=\"12\" data-k=\"dg\"></text><text class=\"t\" x=\"20\" y=\"16\" font-size=\"13\" data-k=\"e\"></text></svg>",
+      "labels": {
+       "s": {
+        "fr": "substrat",
+        "en": "substrate",
+        "de": "Substrat"
+       },
+       "p": {
+        "fr": "produit",
+        "en": "product",
+        "de": "Produkt"
+       },
+       "no": {
+        "fr": "sans enzyme",
+        "en": "without enzyme",
+        "de": "ohne Enzym"
+       },
+       "yes": {
+        "fr": "avec enzyme (Ea plus faible)",
+        "en": "with enzyme (lower Ea)",
+        "de": "mit Enzym (niedrigere Ea)"
+       },
+       "dg": {
+        "fr": "ΔG de la réaction : inchangé",
+        "en": "reaction ΔG: unchanged",
+        "de": "ΔG der Reaktion: unverändert"
+       },
+       "e": {
+        "fr": "énergie",
+        "en": "energy",
+        "de": "Energie"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Une enzyme ne modifie PAS l'équilibre de la réaction : elle permet seulement de l'atteindre plus vite, en diminuant l'énergie d'activation.",
+       "en": "An enzyme does NOT change the reaction equilibrium: it only lets it be reached faster, by lowering the activation energy.",
+       "de": "Ein Enzym verändert das Reaktionsgleichgewicht NICHT: Es lässt es nur schneller erreichen, indem es die Aktivierungsenergie senkt."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le code d'une enzyme (numéro EC) commence par sa classe ; il existe 7 classes, qui indiquent le type de réaction catalysée : oxydoréductases, transférases, hydrolases, lyases, isomérases, ligases et translocases.",
+       "en": "An enzyme's code (EC number) starts with its class; there are 7 classes, indicating the type of reaction catalysed: oxidoreductases, transferases, hydrolases, lyases, isomerases, ligases and translocases.",
+       "de": "Der Code eines Enzyms (EC-Nummer) beginnt mit seiner Klasse; es gibt 7 Klassen, die den katalysierten Reaktionstyp angeben: Oxidoreduktasen, Transferasen, Hydrolasen, Lyasen, Isomerasen, Ligasen und Translokasen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Réactions cataboliques et anaboliques",
+     "en": "Catabolic and anabolic reactions",
+     "de": "Katabole und anabole Reaktionen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Aspect",
+        "en": "Aspect",
+        "de": "Aspekt"
+       },
+       {
+        "fr": "Catabolisme",
+        "en": "Catabolism",
+        "de": "Katabolismus"
+       },
+       {
+        "fr": "Anabolisme (biosynthèse)",
+        "en": "Anabolism (biosynthesis)",
+        "de": "Anabolismus (Biosynthese)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Sens",
+         "en": "Direction",
+         "de": "Richtung"
+        },
+        {
+         "fr": "macromolécules → petites molécules (ex. protéines → AA)",
+         "en": "macromolecules → small molecules (e.g. proteins → AA)",
+         "de": "Makromoleküle → kleine Moleküle (z. B. Proteine → AS)"
+        },
+        {
+         "fr": "petites molécules → macromolécules",
+         "en": "small molecules → macromolecules",
+         "de": "kleine Moleküle → Makromoleküle"
+        }
+       ],
+       [
+        {
+         "fr": "Énergie",
+         "en": "Energy",
+         "de": "Energie"
+        },
+        {
+         "fr": "libérée",
+         "en": "released",
+         "de": "freigesetzt"
+        },
+        {
+         "fr": "consommée (ATP)",
+         "en": "consumed (ATP)",
+         "de": "verbraucht (ATP)"
+        }
+       ],
+       [
+        {
+         "fr": "Action de l'enzyme",
+         "en": "Enzyme action",
+         "de": "Enzymwirkung"
+        },
+        {
+         "fr": "rompt des liaisons → produits qui se séparent de l'enzyme",
+         "en": "breaks bonds → products that leave the enzyme",
+         "de": "bricht Bindungen → Produkte lösen sich vom Enzym"
+        },
+        {
+         "fr": "construit des liaisons à partir des constituants",
+         "en": "builds bonds from building blocks",
+         "de": "knüpft Bindungen aus Bausteinen"
+        }
+       ],
+       [
+        {
+         "fr": "Exemples",
+         "en": "Examples",
+         "de": "Beispiele"
+        },
+        {
+         "fr": "digestion : amylases (glucides), protéases (protéines), lipases (lipides)",
+         "en": "digestion: amylases (carbohydrates), proteases (proteins), lipases (lipids)",
+         "de": "Verdauung: Amylasen (Kohlenhydrate), Proteasen (Proteine), Lipasen (Lipide)"
+        },
+        {
+         "fr": "ARN polymérase (transcription), ADN polymérase (+ ADN hélicase) pour la synthèse de l'ADN",
+         "en": "RNA polymerase (transcription), DNA polymerase (+ DNA helicase) for DNA synthesis",
+         "de": "RNA-Polymerase (Transkription), DNA-Polymerase (+ DNA-Helikase) für die DNA-Synthese"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La digestion est l'exemple type de catabolisme : les cellules ne peuvent pas absorber les molécules complexes, il faut d'abord les découper.",
+       "en": "Digestion is the typical example of catabolism: cells cannot absorb complex molecules, so these must first be broken down.",
+       "de": "Die Verdauung ist das typische Beispiel für Katabolismus: Zellen können komplexe Moleküle nicht aufnehmen, sie müssen erst zerlegt werden."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans la diapo, protéases et lipases apparaissent juste sous les exemples anaboliques : ce sont des enzymes CATABOLIQUES (comme les amylases). Et l'ADN hélicase n'assemble rien : elle sépare les deux brins d'ADN (elle consomme de l'ATP) pour permettre à l'ADN polymérase de synthétiser.",
+       "en": "⚠ In the slide, proteases and lipases appear right under the anabolic examples: they are CATABOLIC enzymes (like amylases). And DNA helicase assembles nothing: it separates the two DNA strands (consuming ATP) so that DNA polymerase can synthesise.",
+       "de": "⚠ In der Folie stehen Proteasen und Lipasen direkt unter den anabolen Beispielen: Es sind KATABOLE Enzyme (wie Amylasen). Und die DNA-Helikase baut nichts zusammen: Sie trennt die beiden DNA-Stränge (unter ATP-Verbrauch), damit die DNA-Polymerase synthetisieren kann."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Deux modèles de reconnaissance du substrat",
+     "en": "Two models of substrate recognition",
+     "de": "Zwei Modelle der Substraterkennung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'adaptation du substrat au site actif s'explique par deux modèles. Le modèle clé-serrure (« puzzle ») suppose un site actif rigide, déjà complémentaire du substrat. L'ajustement induit (« pâte à modeler ») suppose que le site actif change de forme au contact du substrat pour l'envelopper.",
+       "en": "The fit of the substrate to the active site is explained by two models. The lock-and-key model ('puzzle') assumes a rigid active site already complementary to the substrate. Induced fit ('modelling clay') assumes the active site changes shape on contact with the substrate to wrap around it.",
+       "de": "Die Passung des Substrats zum aktiven Zentrum wird durch zwei Modelle erklärt. Das Schlüssel-Schloss-Modell („Puzzle“) nimmt ein starres, bereits komplementäres aktives Zentrum an. Die induzierte Passform („Knetmasse“) nimmt an, dass das aktive Zentrum bei Kontakt mit dem Substrat seine Form ändert und es umschließt."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Clé-serrure vs ajustement induit",
+       "en": "Lock-and-key vs induced fit",
+       "de": "Schlüssel-Schloss vs. induzierte Passform"
+      },
+      "svg": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"f1\" d=\"M40 200 L40 110 L90 110 L90 150 L130 150 L130 110 L180 110 L180 200 Z\"/><path class=\"f3\" d=\"M92 70 L92 148 L128 148 L128 70 Z\"/><path class=\"f1\" d=\"M330 200 L330 110 L380 110 Q385 150 400 150 L430 150 Q445 150 450 110 L500 110 L500 200 Z\"/><ellipse class=\"f3\" cx=\"415\" cy=\"80\" rx=\"26\" ry=\"34\"/><line class=\"s\" x1=\"415\" y1=\"120\" x2=\"415\" y2=\"140\" stroke-width=\"2\"/><polygon class=\"f2\" points=\"408,135 422,135 415,146\"/><text class=\"t\" x=\"110\" y=\"230\" text-anchor=\"middle\" font-size=\"14\" data-k=\"a\"></text><text class=\"t\" x=\"415\" y=\"230\" text-anchor=\"middle\" font-size=\"14\" data-k=\"b\"></text><text class=\"tm\" x=\"200\" y=\"90\" font-size=\"12\" data-k=\"a2\"></text><text class=\"tm\" x=\"300\" y=\"25\" font-size=\"12\" data-k=\"b2\"></text></svg>",
+      "labels": {
+       "a": {
+        "fr": "(A) clé-serrure",
+        "en": "(A) lock and key",
+        "de": "(A) Schlüssel-Schloss"
+       },
+       "b": {
+        "fr": "(B) ajustement induit",
+        "en": "(B) induced fit",
+        "de": "(B) induzierte Passform"
+       },
+       "a2": {
+        "fr": "formes déjà complémentaires",
+        "en": "shapes already complementary",
+        "de": "Formen bereits komplementär"
+       },
+       "b2": {
+        "fr": "le site se déforme autour du substrat",
+        "en": "the site reshapes around the substrate",
+        "de": "das Zentrum verformt sich um das Substrat"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le modèle de Michaelis et Menten",
+     "en": "The Michaelis–Menten model",
+     "de": "Das Michaelis-Menten-Modell"
+    },
+    "blocks": [
+     {
+      "t": "formula",
+      "expr": "E + S ⇌ ES → E + P   (k₁, k₋₁ ; k₂)",
+      "where": [
+       {
+        "sym": "k₁",
+        "text": {
+         "fr": "formation de ES",
+         "en": "formation of ES",
+         "de": "Bildung von ES"
+        }
+       },
+       {
+        "sym": "k₋₁",
+        "text": {
+         "fr": "dissociation de ES en E + S",
+         "en": "dissociation of ES into E + S",
+         "de": "Dissoziation von ES in E + S"
+        }
+       },
+       {
+        "sym": "k₂",
+        "text": {
+         "fr": "transformation de ES en E + P",
+         "en": "conversion of ES into E + P",
+         "de": "Umwandlung von ES in E + P"
+        }
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "Vi = Vmax · [S] / (Km + [S])",
+      "where": [
+       {
+        "sym": "Vi",
+        "text": {
+         "fr": "vitesse initiale",
+         "en": "initial rate",
+         "de": "Anfangsgeschwindigkeit"
+        }
+       },
+       {
+        "sym": "Vmax",
+        "text": {
+         "fr": "vitesse initiale maximale : toutes les enzymes sont sous forme ES",
+         "en": "maximal initial rate: all enzyme molecules are in ES form",
+         "de": "maximale Anfangsgeschwindigkeit: alle Enzymmoleküle liegen als ES vor"
+        }
+       },
+       {
+        "sym": "Km",
+        "text": {
+         "fr": "[S] donnant Vmax/2 : la moitié des sites actifs sont occupés",
+         "en": "[S] giving Vmax/2: half of the active sites are occupied",
+         "de": "[S], bei der Vmax/2 erreicht wird: die Hälfte der aktiven Zentren ist besetzt"
+        }
+       },
+       {
+        "sym": "[S]",
+        "text": {
+         "fr": "concentration en substrat",
+         "en": "substrate concentration",
+         "de": "Substratkonzentration"
+        }
+       }
+      ],
+      "note": {
+       "fr": "L'équation permet de calculer la vitesse initiale à partir de Vmax, Km et [S]. Si [S] = Km, alors Vi = Vmax/2.",
+       "en": "The equation gives the initial rate from Vmax, Km and [S]. If [S] = Km, then Vi = Vmax/2.",
+       "de": "Die Gleichung liefert die Anfangsgeschwindigkeit aus Vmax, Km und [S]. Ist [S] = Km, dann Vi = Vmax/2."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "La courbe secondaire : Vi en fonction de [S]",
+       "en": "The secondary curve: Vi versus [S]",
+       "de": "Die Sekundärkurve: Vi gegen [S]"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"70\" y1=\"250\" x2=\"560\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"70\" y1=\"250\" x2=\"70\" y2=\"30\" stroke-width=\"2\"/><path class=\"s\" d=\"M70 250 L80 216 L90 192 L100 174 L110 160 L120 149 L130 140 L140 132 L150 126 L160 121 L170 116 L180 112 L190 108 L200 105 L210 102 L220 99 L230 97 L240 95 L250 93 L260 91 L270 89 L280 88 L290 86 L300 85 L310 84 L320 83 L330 82 L340 81 L350 80 L360 79 L370 78 L380 77 L390 77 L400 76 L410 75 L420 75 L430 74 L440 73 L450 73 L460 72 L470 72 L480 71 L490 71 L500 70 L510 70 L520 70 L530 69 L540 69 L550 69 L560 68\" stroke-width=\"2.5\" fill=\"none\"/><line class=\"s\" x1=\"70\" y1=\"50\" x2=\"560\" y2=\"50\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"70\" y1=\"150\" x2=\"119\" y2=\"150\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"119\" y1=\"150\" x2=\"119\" y2=\"250\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><text class=\"t\" x=\"30\" y=\"55\" font-size=\"13\">Vmax</text><text class=\"t\" x=\"12\" y=\"155\" font-size=\"13\">Vmax/2</text><text class=\"t\" x=\"119\" y=\"270\" text-anchor=\"middle\" font-size=\"13\">Km</text><text class=\"t\" x=\"560\" y=\"275\" text-anchor=\"end\" font-size=\"13\">[S]</text><text class=\"t\" x=\"75\" y=\"22\" font-size=\"13\">Vi</text><text class=\"tm\" x=\"300\" y=\"40\" font-size=\"12\" data-k=\"sat\"></text></svg>",
+      "labels": {
+       "sat": {
+        "fr": "plateau = saturation de l'enzyme par le substrat",
+        "en": "plateau = enzyme saturated with substrate",
+        "de": "Plateau = Sättigung des Enzyms mit Substrat"
+       }
+      },
+      "caption": {
+       "fr": "Courbe hyperbolique : on y lit Vmax (plateau) et Km (abscisse de Vmax/2).",
+       "en": "Hyperbolic curve: Vmax (plateau) and Km (x value at Vmax/2) are read on it.",
+       "de": "Hyperbolische Kurve: Man liest Vmax (Plateau) und Km (x-Wert bei Vmax/2) ab."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Km est une concentration (même unité que [S]) ; un Km faible signifie qu'on atteint Vmax/2 avec peu de substrat, donc une forte affinité apparente.",
+       "en": "Km is a concentration (same unit as [S]); a low Km means Vmax/2 is reached with little substrate, hence high apparent affinity.",
+       "de": "Km ist eine Konzentration (gleiche Einheit wie [S]); ein niedriger Km bedeutet, dass Vmax/2 mit wenig Substrat erreicht wird, also hohe scheinbare Affinität."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La courbe primaire et les phases de la réaction",
+     "en": "The primary curve and the reaction phases",
+     "de": "Die Primärkurve und die Reaktionsphasen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La courbe primaire suit l'apparition du produit (ou la disparition du substrat) au cours du temps, pour une concentration initiale en substrat donnée. La vitesse initiale est la pente de la tangente à l'origine. Le plateau final correspond à l'équilibre de la réaction et à l'épuisement du substrat.",
+       "en": "The primary curve follows product appearance (or substrate disappearance) over time, for a given initial substrate concentration. The initial rate is the slope of the tangent at the origin. The final plateau corresponds to reaction equilibrium and substrate depletion.",
+       "de": "Die Primärkurve verfolgt die Produktbildung (oder den Substratverbrauch) über die Zeit bei gegebener Anfangssubstratkonzentration. Die Anfangsgeschwindigkeit ist die Steigung der Tangente im Ursprung. Das Endplateau entspricht dem Reaktionsgleichgewicht und der Substraterschöpfung."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "[P] en fonction du temps : 4 phases",
+       "en": "[P] versus time: 4 phases",
+       "de": "[P] gegen die Zeit: 4 Phasen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"560\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"30\" stroke-width=\"2\"/><path class=\"s\" d=\"M60 250 Q75 248 90 236 L260 110 Q330 64 420 60 L560 60\" stroke-width=\"2.5\" fill=\"none\"/><line class=\"s\" x1=\"60\" y1=\"258\" x2=\"300\" y2=\"80\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"95\" y1=\"40\" x2=\"95\" y2=\"250\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><line class=\"s\" x1=\"260\" y1=\"40\" x2=\"260\" y2=\"250\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><line class=\"s\" x1=\"420\" y1=\"40\" x2=\"420\" y2=\"250\" stroke-width=\"1\" stroke-dasharray=\"2 4\"/><text class=\"t\" x=\"78\" y=\"275\" text-anchor=\"middle\" font-size=\"14\">1</text><text class=\"t\" x=\"178\" y=\"275\" text-anchor=\"middle\" font-size=\"14\">2</text><text class=\"t\" x=\"340\" y=\"275\" text-anchor=\"middle\" font-size=\"14\">3</text><text class=\"t\" x=\"490\" y=\"275\" text-anchor=\"middle\" font-size=\"14\">4</text><text class=\"t\" x=\"560\" y=\"295\" text-anchor=\"end\" font-size=\"13\" data-k=\"t\"></text><text class=\"t\" x=\"65\" y=\"22\" font-size=\"13\">[P]</text><text class=\"tm\" x=\"110\" y=\"150\" font-size=\"12\" data-k=\"tan\"></text><text class=\"tm\" x=\"430\" y=\"50\" font-size=\"12\" data-k=\"eq\"></text></svg>",
+      "labels": {
+       "t": {
+        "fr": "temps",
+        "en": "time",
+        "de": "Zeit"
+       },
+       "tan": {
+        "fr": "tangente à l'origine = Vi",
+        "en": "tangent at origin = Vi",
+        "de": "Tangente im Ursprung = Vi"
+       },
+       "eq": {
+        "fr": "plateau = équilibre",
+        "en": "plateau = equilibrium",
+        "de": "Plateau = Gleichgewicht"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Phase pré-stationnaire : on ajoute le substrat à l'enzyme, ES se forme.",
+        "en": "Pre-steady-state phase: substrate is added to the enzyme, ES forms.",
+        "de": "Prä-stationäre Phase: Substrat wird zum Enzym gegeben, ES bildet sich."
+       },
+       {
+        "fr": "Phase stationnaire : formation régulière de produit, presque linéaire ; c'est là qu'on mesure Vi et qu'on établit l'équation de Michaelis-Menten.",
+        "en": "Steady-state phase: steady, almost linear product formation; this is where Vi is measured and the Michaelis–Menten equation is derived.",
+        "de": "Stationäre Phase: gleichmäßige, fast lineare Produktbildung; hier misst man Vi und leitet die Michaelis-Menten-Gleichung ab."
+       },
+       {
+        "fr": "Phase post-stationnaire : l'apparition du produit ralentit ; la réaction inverse (k₋₂) commence.",
+        "en": "Post-steady-state phase: product appearance slows; the reverse reaction (k₋₂) starts.",
+        "de": "Post-stationäre Phase: die Produktbildung verlangsamt sich; die Rückreaktion (k₋₂) beginnt."
+       },
+       {
+        "fr": "Plateau = équilibre : substrat épuisé, équilibre entre les deux sens de réaction.",
+        "en": "Plateau = equilibrium: substrate depleted, balance between both reaction directions.",
+        "de": "Plateau = Gleichgewicht: Substrat erschöpft, Gleichgewicht zwischen beiden Reaktionsrichtungen."
+       }
+      ],
+      "ordered": true
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Courbe",
+        "en": "Curve",
+        "de": "Kurve"
+       },
+       {
+        "fr": "Axes",
+        "en": "Axes",
+        "de": "Achsen"
+       },
+       {
+        "fr": "Plateau signifie",
+        "en": "Plateau means",
+        "de": "Plateau bedeutet"
+       },
+       {
+        "fr": "Sert à",
+        "en": "Used for",
+        "de": "Dient zu"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Primaire",
+         "en": "Primary",
+         "de": "Primär"
+        },
+        {
+         "fr": "[P] vs temps",
+         "en": "[P] vs time",
+         "de": "[P] gegen Zeit"
+        },
+        {
+         "fr": "équilibre, substrat épuisé",
+         "en": "equilibrium, substrate depleted",
+         "de": "Gleichgewicht, Substrat erschöpft"
+        },
+        {
+         "fr": "mesurer Vi (une [S] donnée)",
+         "en": "measuring Vi (one given [S])",
+         "de": "Vi messen (bei einer [S])"
+        }
+       ],
+       [
+        {
+         "fr": "Secondaire",
+         "en": "Secondary",
+         "de": "Sekundär"
+        },
+        {
+         "fr": "Vi vs [S]",
+         "en": "Vi vs [S]",
+         "de": "Vi gegen [S]"
+        },
+        {
+         "fr": "enzyme saturée",
+         "en": "enzyme saturated",
+         "de": "Enzym gesättigt"
+        },
+        {
+         "fr": "déterminer Vmax et Km",
+         "en": "determining Vmax and Km",
+         "de": "Vmax und Km bestimmen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Ne pas confondre les deux plateaux : primaire = équilibre / épuisement du substrat ; secondaire = saturation de l'enzyme.",
+       "en": "Do not confuse the two plateaus: primary = equilibrium / substrate depletion; secondary = enzyme saturation.",
+       "de": "Die beiden Plateaus nicht verwechseln: primär = Gleichgewicht / Substraterschöpfung; sekundär = Enzymsättigung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La représentation de Lineweaver et Burk",
+     "en": "The Lineweaver–Burk plot",
+     "de": "Die Lineweaver-Burk-Darstellung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "C'est la représentation en double inverse de la courbe secondaire : 1/Vi en ordonnée, 1/[S] en abscisse. L'hyperbole devient une droite, ce qui permet de déterminer plus facilement et plus précisément Km et Vmax.",
+       "en": "This is the double-reciprocal plot of the secondary curve: 1/Vi on the y axis, 1/[S] on the x axis. The hyperbola becomes a straight line, making Km and Vmax easier and more precise to determine.",
+       "de": "Das ist die doppelt-reziproke Darstellung der Sekundärkurve: 1/Vi auf der y-Achse, 1/[S] auf der x-Achse. Die Hyperbel wird zur Geraden, sodass Km und Vmax leichter und genauer bestimmt werden können."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "1/Vi = (Km/Vmax) · 1/[S] + 1/Vmax",
+      "where": [
+       {
+        "sym": "Km/Vmax",
+        "text": {
+         "fr": "pente de la droite",
+         "en": "slope of the line",
+         "de": "Steigung der Geraden"
+        }
+       },
+       {
+        "sym": "1/Vmax",
+        "text": {
+         "fr": "ordonnée à l'origine (1/[S] = 0)",
+         "en": "y-intercept (1/[S] = 0)",
+         "de": "y-Achsenabschnitt (1/[S] = 0)"
+        }
+       },
+       {
+        "sym": "−1/Km",
+        "text": {
+         "fr": "abscisse à l'origine (1/Vi = 0)",
+         "en": "x-intercept (1/Vi = 0)",
+         "de": "x-Achsenabschnitt (1/Vi = 0)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Équation d'une droite y = ax + b.",
+       "en": "Equation of a line y = ax + b.",
+       "de": "Geradengleichung y = ax + b."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Lire Km et Vmax sur le graphe",
+       "en": "Reading Km and Vmax on the plot",
+       "de": "Km und Vmax am Diagramm ablesen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"40\" y1=\"230\" x2=\"560\" y2=\"230\" stroke-width=\"2\"/><line class=\"s\" x1=\"220\" y1=\"270\" x2=\"220\" y2=\"20\" stroke-width=\"2\"/><line class=\"s\" x1=\"120\" y1=\"230\" x2=\"540\" y2=\"60\" stroke-width=\"2.5\"/><circle class=\"f3\" cx=\"220\" cy=\"189\" r=\"6\"/><circle class=\"f3\" cx=\"120\" cy=\"230\" r=\"6\"/><text class=\"t\" x=\"230\" y=\"200\" font-size=\"13\">1/Vmax</text><text class=\"t\" x=\"80\" y=\"255\" font-size=\"13\">−1/Km</text><text class=\"t\" x=\"560\" y=\"250\" text-anchor=\"end\" font-size=\"13\">1/[S]</text><text class=\"t\" x=\"228\" y=\"20\" font-size=\"13\">1/Vi</text><text class=\"tm\" x=\"400\" y=\"160\" font-size=\"12\" data-k=\"slope\"></text></svg>",
+      "labels": {
+       "slope": {
+        "fr": "pente = Km/Vmax",
+        "en": "slope = Km/Vmax",
+        "de": "Steigung = Km/Vmax"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple d'application (valeurs d'exercice)",
+       "en": "Application example (exercise values)",
+       "de": "Anwendungsbeispiel (Übungswerte)"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "La droite coupe l'axe des ordonnées à 0,02 (min/µM) : 1/Vmax = 0,02 → Vmax = 1/0,02 = 50 µM/min.",
+        "en": "The line crosses the y axis at 0.02 (min/µM): 1/Vmax = 0.02 → Vmax = 1/0.02 = 50 µM/min.",
+        "de": "Die Gerade schneidet die y-Achse bei 0,02 (min/µM): 1/Vmax = 0,02 → Vmax = 1/0,02 = 50 µM/min."
+       },
+       {
+        "fr": "Elle coupe l'axe des abscisses à −0,5 µM⁻¹ : −1/Km = −0,5 → Km = 2 µM.",
+        "en": "It crosses the x axis at −0.5 µM⁻¹: −1/Km = −0.5 → Km = 2 µM.",
+        "de": "Sie schneidet die x-Achse bei −0,5 µM⁻¹: −1/Km = −0,5 → Km = 2 µM."
+       }
+      ],
+      "ordered": true
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Sur le graphe on lit 1/Vmax et −1/Km, pas Vmax et Km : il faut toujours inverser (et changer le signe pour Km).",
+       "en": "On the plot you read 1/Vmax and −1/Km, not Vmax and Km: always take the reciprocal (and change the sign for Km).",
+       "de": "Am Diagramm liest man 1/Vmax und −1/Km ab, nicht Vmax und Km: immer den Kehrwert bilden (und bei Km das Vorzeichen ändern)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Inhibition enzymatique",
+     "en": "Enzyme inhibition",
+     "de": "Enzymhemmung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un inhibiteur est une molécule qui ralentit la réaction enzymatique.",
+       "en": "An inhibitor is a molecule that slows down the enzymatic reaction.",
+       "de": "Ein Inhibitor ist ein Molekül, das die enzymatische Reaktion verlangsamt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Aspect",
+        "en": "Aspect",
+        "de": "Aspekt"
+       },
+       {
+        "fr": "Irréversibles",
+        "en": "Irreversible",
+        "de": "Irreversibel"
+       },
+       {
+        "fr": "Réversibles",
+        "en": "Reversible",
+        "de": "Reversibel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Liaison à l'enzyme",
+         "en": "Binding to enzyme",
+         "de": "Bindung an das Enzym"
+        },
+        {
+         "fr": "covalente",
+         "en": "covalent",
+         "de": "kovalent"
+        },
+        {
+         "fr": "faible",
+         "en": "weak",
+         "de": "schwach"
+        }
+       ],
+       [
+        {
+         "fr": "Conséquence",
+         "en": "Consequence",
+         "de": "Folge"
+        },
+        {
+         "fr": "enzyme inactivée définitivement",
+         "en": "enzyme permanently inactivated",
+         "de": "Enzym dauerhaft inaktiviert"
+        },
+        {
+         "fr": "inhibition levable",
+         "en": "inhibition can be lifted",
+         "de": "Hemmung aufhebbar"
+        }
+       ],
+       [
+        {
+         "fr": "Exemples",
+         "en": "Examples",
+         "de": "Beispiele"
+        },
+        {
+         "fr": "inhibiteurs suicides",
+         "en": "suicide inhibitors",
+         "de": "Suizidinhibitoren"
+        },
+        {
+         "fr": "3 types : compétitif, non compétitif, incompétitif",
+         "en": "3 types: competitive, non-competitive, uncompetitive",
+         "de": "3 Typen: kompetitiv, nichtkompetitiv, unkompetitiv"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Typ"
+       },
+       {
+        "fr": "Se fixe sur",
+        "en": "Binds to",
+        "de": "Bindet an"
+       },
+       {
+        "fr": "Km",
+        "en": "Km",
+        "de": "Km"
+       },
+       {
+        "fr": "Vmax",
+        "en": "Vmax",
+        "de": "Vmax"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Compétitif",
+         "en": "Competitive",
+         "de": "Kompetitiv"
+        },
+        {
+         "fr": "l'enzyme libre uniquement (site actif)",
+         "en": "free enzyme only (active site)",
+         "de": "nur freies Enzym (aktives Zentrum)"
+        },
+        {
+         "fr": "augmente (affinité apparente diminuée)",
+         "en": "increases (apparent affinity decreased)",
+         "de": "steigt (scheinbare Affinität sinkt)"
+        },
+        {
+         "fr": "inchangée",
+         "en": "unchanged",
+         "de": "unverändert"
+        }
+       ],
+       [
+        {
+         "fr": "Non compétitif",
+         "en": "Non-competitive",
+         "de": "Nichtkompetitiv"
+        },
+        {
+         "fr": "l'enzyme libre ou le complexe ES",
+         "en": "free enzyme or ES complex",
+         "de": "freies Enzym oder ES-Komplex"
+        },
+        {
+         "fr": "inchangé",
+         "en": "unchanged",
+         "de": "unverändert"
+        },
+        {
+         "fr": "diminue",
+         "en": "decreases",
+         "de": "sinkt"
+        }
+       ],
+       [
+        {
+         "fr": "Incompétitif",
+         "en": "Uncompetitive",
+         "de": "Unkompetitiv"
+        },
+        {
+         "fr": "le complexe ES uniquement",
+         "en": "ES complex only",
+         "de": "nur ES-Komplex"
+        },
+        {
+         "fr": "diminue",
+         "en": "decreases",
+         "de": "sinkt"
+        },
+        {
+         "fr": "diminue",
+         "en": "decreases",
+         "de": "sinkt"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Les trois inhibitions en Lineweaver-Burk",
+       "en": "The three inhibitions in Lineweaver–Burk",
+       "de": "Die drei Hemmtypen in Lineweaver-Burk"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"10\" y1=\"200\" x2=\"190\" y2=\"200\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"70\" y1=\"230\" x2=\"70\" y2=\"40\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"10\" y1=\"200\" x2=\"185\" y2=\"112\" stroke-width=\"2\"/><line class=\"s\" x1=\"40\" y1=\"200\" x2=\"185\" y2=\"55\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"210\" y1=\"200\" x2=\"390\" y2=\"200\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"270\" y1=\"230\" x2=\"270\" y2=\"40\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"240\" y1=\"200\" x2=\"385\" y2=\"127\" stroke-width=\"2\"/><line class=\"s\" x1=\"240\" y1=\"200\" x2=\"385\" y2=\"70\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"410\" y1=\"200\" x2=\"590\" y2=\"200\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"470\" y1=\"230\" x2=\"470\" y2=\"40\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"410\" y1=\"200\" x2=\"585\" y2=\"112\" stroke-width=\"2\"/><line class=\"s\" x1=\"410\" y1=\"170\" x2=\"585\" y2=\"82\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text class=\"t\" x=\"100\" y=\"255\" text-anchor=\"middle\" font-size=\"13\" data-k=\"c\"></text><text class=\"t\" x=\"300\" y=\"255\" text-anchor=\"middle\" font-size=\"13\" data-k=\"n\"></text><text class=\"t\" x=\"500\" y=\"255\" text-anchor=\"middle\" font-size=\"13\" data-k=\"u\"></text><text class=\"tm\" x=\"100\" y=\"274\" text-anchor=\"middle\" font-size=\"11\" data-k=\"c2\"></text><text class=\"tm\" x=\"300\" y=\"274\" text-anchor=\"middle\" font-size=\"11\" data-k=\"n2\"></text><text class=\"tm\" x=\"500\" y=\"274\" text-anchor=\"middle\" font-size=\"11\" data-k=\"u2\"></text><text class=\"tm\" x=\"300\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" data-k=\"leg\"></text></svg>",
+      "labels": {
+       "c": {
+        "fr": "compétitive",
+        "en": "competitive",
+        "de": "kompetitiv"
+       },
+       "n": {
+        "fr": "non compétitive",
+        "en": "non-competitive",
+        "de": "nichtkompetitiv"
+       },
+       "u": {
+        "fr": "incompétitive",
+        "en": "uncompetitive",
+        "de": "unkompetitiv"
+       },
+       "c2": {
+        "fr": "sécantes sur l'axe y",
+        "en": "meet on the y axis",
+        "de": "Schnitt auf der y-Achse"
+       },
+       "n2": {
+        "fr": "sécantes sur l'axe x",
+        "en": "meet on the x axis",
+        "de": "Schnitt auf der x-Achse"
+       },
+       "u2": {
+        "fr": "droites parallèles",
+        "en": "parallel lines",
+        "de": "parallele Geraden"
+       },
+       "leg": {
+        "fr": "trait plein : sans inhibiteur ; pointillé : avec inhibiteur",
+        "en": "solid: no inhibitor; dashed: with inhibitor",
+        "de": "durchgezogen: ohne Inhibitor; gestrichelt: mit Inhibitor"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Inhibition compétitive : un excès de substrat la lève (le substrat déplace l'inhibiteur du site actif) ; Vmax reste atteignable.",
+       "en": "Competitive inhibition: excess substrate lifts it (substrate displaces the inhibitor from the active site); Vmax remains reachable.",
+       "de": "Kompetitive Hemmung: Substratüberschuss hebt sie auf (das Substrat verdrängt den Inhibitor aus dem aktiven Zentrum); Vmax bleibt erreichbar."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le tableau de la diapo justifie la baisse de Vmax du non compétitif par une « moins bonne fixation du substrat » : c'est contradictoire avec un Km inchangé. En réalité, le substrat se fixe aussi bien, mais les complexes ESI ne produisent rien : c'est comme s'il y avait moins d'enzyme active. Pour l'incompétitif, « E essaie de faire plus de complexes ES » est une image : l'inhibiteur retire des ES (en formant ESI), ce qui déplace l'équilibre E + S ⇌ ES vers ES et fait baisser le Km apparent.",
+       "en": "⚠ The slide's table explains the non-competitive Vmax decrease by 'poorer substrate binding': this contradicts an unchanged Km. In reality the substrate binds just as well, but ESI complexes produce nothing: it is as if there were less active enzyme. For the uncompetitive case, 'E tries to make more ES complexes' is a metaphor: the inhibitor removes ES (forming ESI), shifting the E + S ⇌ ES equilibrium towards ES and lowering the apparent Km.",
+       "de": "⚠ Die Folientabelle begründet die sinkende Vmax der nichtkompetitiven Hemmung mit „schlechterer Substratbindung“: Das widerspricht einem unveränderten Km. Tatsächlich bindet das Substrat genauso gut, aber ESI-Komplexe bilden nichts: Es ist, als gäbe es weniger aktives Enzym. Bei der unkompetitiven Hemmung ist „E versucht, mehr ES-Komplexe zu bilden“ ein Bild: Der Inhibitor entzieht ES (durch ESI-Bildung), was das Gleichgewicht E + S ⇌ ES zu ES verschiebt und den scheinbaren Km senkt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Exercices corrigés",
+     "en": "Corrected exercises",
+     "de": "Korrigierte Übungen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Item",
+        "en": "Item",
+        "de": "Item"
+       },
+       {
+        "fr": "V/F",
+        "en": "T/F",
+        "de": "R/F"
+       },
+       {
+        "fr": "Pourquoi",
+        "en": "Why",
+        "de": "Warum"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Q1A : l'enzyme ne modifie pas l'équilibre, elle l'atteint plus vite",
+         "en": "Q1A: the enzyme does not change the equilibrium, it reaches it faster",
+         "de": "F1A: das Enzym ändert das Gleichgewicht nicht, erreicht es schneller"
+        },
+        {
+         "fr": "V",
+         "en": "T",
+         "de": "R"
+        },
+        {
+         "fr": "baisse de l'énergie d'activation seulement",
+         "en": "lowers activation energy only",
+         "de": "senkt nur die Aktivierungsenergie"
+        }
+       ],
+       [
+        {
+         "fr": "Q1B : fixation covalente d'un ou plusieurs substrats",
+         "en": "Q1B: covalent binding of one or more substrates",
+         "de": "F1B: kovalente Bindung eines oder mehrerer Substrate"
+        },
+        {
+         "fr": "F",
+         "en": "F",
+         "de": "F"
+        },
+        {
+         "fr": "selon le cours, fixation par liaisons faibles (voir erratum)",
+         "en": "per course, binding by weak bonds (see erratum)",
+         "de": "laut Kurs Bindung über schwache Bindungen (siehe Erratum)"
+        }
+       ],
+       [
+        {
+         "fr": "Q1C : réactions catalysées irréversibles",
+         "en": "Q1C: catalysed reactions irreversible",
+         "de": "F1C: katalysierte Reaktionen irreversibel"
+        },
+        {
+         "fr": "F",
+         "en": "F",
+         "de": "F"
+        },
+        {
+         "fr": "l'enzyme accélère les deux sens ; l'équilibre est atteint",
+         "en": "the enzyme speeds up both directions; equilibrium is reached",
+         "de": "das Enzym beschleunigt beide Richtungen; das Gleichgewicht wird erreicht"
+        }
+       ],
+       [
+        {
+         "fr": "Q1D : pouvoir catalytique supérieur aux catalyseurs chimiques",
+         "en": "Q1D: catalytic power higher than chemical catalysts",
+         "de": "F1D: höhere katalytische Kraft als chemische Katalysatoren"
+        },
+        {
+         "fr": "V",
+         "en": "T",
+         "de": "R"
+        },
+        {
+         "fr": "grand pouvoir catalytique",
+         "en": "great catalytic power",
+         "de": "große katalytische Kraft"
+        }
+       ],
+       [
+        {
+         "fr": "Q1E : Lineweaver-Burk coupe y en 1/Vmax et x en −1/Km",
+         "en": "Q1E: Lineweaver–Burk crosses y at 1/Vmax and x at −1/Km",
+         "de": "F1E: Lineweaver-Burk schneidet y bei 1/Vmax und x bei −1/Km"
+        },
+        {
+         "fr": "V",
+         "en": "T",
+         "de": "R"
+        },
+        {
+         "fr": "équation de droite",
+         "en": "line equation",
+         "de": "Geradengleichung"
+        }
+       ],
+       [
+        {
+         "fr": "Q2A : inhibition compétitive levée par excès de substrat",
+         "en": "Q2A: competitive inhibition lifted by excess substrate",
+         "de": "F2A: kompetitive Hemmung durch Substratüberschuss aufgehoben"
+        },
+        {
+         "fr": "V",
+         "en": "T",
+         "de": "R"
+        },
+        {
+         "fr": "compétition pour le site actif",
+         "en": "competition for the active site",
+         "de": "Konkurrenz um das aktive Zentrum"
+        }
+       ],
+       [
+        {
+         "fr": "Q2B : l'incompétitif se fixe sur l'enzyme libre",
+         "en": "Q2B: uncompetitive binds free enzyme",
+         "de": "F2B: unkompetitiv bindet freies Enzym"
+        },
+        {
+         "fr": "F",
+         "en": "F",
+         "de": "F"
+        },
+        {
+         "fr": "uniquement sur ES",
+         "en": "ES only",
+         "de": "nur an ES"
+        }
+       ],
+       [
+        {
+         "fr": "Q2C : le non compétitif se fixe sur E et sur ES",
+         "en": "Q2C: non-competitive binds E and ES",
+         "de": "F2C: nichtkompetitiv bindet E und ES"
+        },
+        {
+         "fr": "V",
+         "en": "T",
+         "de": "R"
+        },
+        {
+         "fr": "cf. tableau",
+         "en": "see table",
+         "de": "siehe Tabelle"
+        }
+       ],
+       [
+        {
+         "fr": "Q2D : le compétitif augmente Vmax",
+         "en": "Q2D: competitive increases Vmax",
+         "de": "F2D: kompetitiv erhöht Vmax"
+        },
+        {
+         "fr": "F",
+         "en": "F",
+         "de": "F"
+        },
+        {
+         "fr": "Vmax inchangée, Km augmente",
+         "en": "Vmax unchanged, Km increases",
+         "de": "Vmax unverändert, Km steigt"
+        }
+       ],
+       [
+        {
+         "fr": "Q2E : l'incompétitif modifie Km et Vmax",
+         "en": "Q2E: uncompetitive changes Km and Vmax",
+         "de": "F2E: unkompetitiv ändert Km und Vmax"
+        },
+        {
+         "fr": "V",
+         "en": "T",
+         "de": "R"
+        },
+        {
+         "fr": "les deux diminuent",
+         "en": "both decrease",
+         "de": "beide sinken"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Q1B est notée fausse car le cours dit que le substrat se fixe par liaisons faibles. C'est vrai pour le complexe ES initial, mais de nombreuses enzymes forment un intermédiaire covalent transitoire avec leur substrat (catalyse covalente, ex. acyl-enzyme des protéases à sérine). La réponse attendue reste « faux » dans le cadre de ce cours.",
+       "en": "⚠ Q1B is marked false because the course says the substrate binds through weak bonds. That is true for the initial ES complex, but many enzymes form a transient covalent intermediate with their substrate (covalent catalysis, e.g. the acyl-enzyme of serine proteases). The expected answer remains 'false' within this course.",
+       "de": "⚠ F1B gilt als falsch, weil der Kurs sagt, das Substrat binde über schwache Bindungen. Das stimmt für den anfänglichen ES-Komplex, aber viele Enzyme bilden ein vorübergehendes kovalentes Zwischenprodukt mit ihrem Substrat (kovalente Katalyse, z. B. das Acyl-Enzym der Serinproteasen). Die erwartete Antwort bleibt in diesem Kurs „falsch“."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Enzyme = catalyseur biologique, spécifique, régulable ; site actif, liaisons faibles, complexe ES.",
+    "en": "Enzyme = biological catalyst, specific, regulatable; active site, weak bonds, ES complex.",
+    "de": "Enzym = biologischer Katalysator, spezifisch, regulierbar; aktives Zentrum, schwache Bindungen, ES-Komplex."
+   },
+   {
+    "fr": "Elle abaisse l'énergie d'activation sans modifier l'équilibre ni le ΔG.",
+    "en": "It lowers the activation energy without changing equilibrium or ΔG.",
+    "de": "Es senkt die Aktivierungsenergie, ohne Gleichgewicht oder ΔG zu ändern."
+   },
+   {
+    "fr": "7 classes d'enzymes (EC) selon le type de réaction.",
+    "en": "7 enzyme classes (EC) by reaction type.",
+    "de": "7 Enzymklassen (EC) nach Reaktionstyp."
+   },
+   {
+    "fr": "Catabolisme : dégrade et libère de l'énergie (amylases, protéases, lipases) ; anabolisme : synthétise avec de l'ATP (polymérases).",
+    "en": "Catabolism: breaks down and releases energy (amylases, proteases, lipases); anabolism: synthesises using ATP (polymerases).",
+    "de": "Katabolismus: baut ab und setzt Energie frei (Amylasen, Proteasen, Lipasen); Anabolismus: synthetisiert mit ATP (Polymerasen)."
+   },
+   {
+    "fr": "Clé-serrure (rigide) vs ajustement induit (le site se déforme).",
+    "en": "Lock and key (rigid) vs induced fit (the site reshapes).",
+    "de": "Schlüssel-Schloss (starr) vs. induzierte Passform (das Zentrum verformt sich)."
+   },
+   {
+    "fr": "Vi = Vmax·[S]/(Km + [S]) ; Vmax = toutes les enzymes en ES ; Km = [S] à Vmax/2.",
+    "en": "Vi = Vmax·[S]/(Km + [S]); Vmax = all enzyme as ES; Km = [S] at Vmax/2.",
+    "de": "Vi = Vmax·[S]/(Km + [S]); Vmax = gesamtes Enzym als ES; Km = [S] bei Vmax/2."
+   },
+   {
+    "fr": "Courbe primaire [P]/temps (plateau = équilibre) ; secondaire Vi/[S] (plateau = saturation).",
+    "en": "Primary curve [P]/time (plateau = equilibrium); secondary Vi/[S] (plateau = saturation).",
+    "de": "Primärkurve [P]/Zeit (Plateau = Gleichgewicht); Sekundärkurve Vi/[S] (Plateau = Sättigung)."
+   },
+   {
+    "fr": "4 phases : pré-stationnaire, stationnaire (Vi, MM), post-stationnaire (réaction inverse), équilibre.",
+    "en": "4 phases: pre-steady-state, steady-state (Vi, MM), post-steady-state (reverse reaction), equilibrium.",
+    "de": "4 Phasen: prä-stationär, stationär (Vi, MM), post-stationär (Rückreaktion), Gleichgewicht."
+   },
+   {
+    "fr": "Lineweaver-Burk : 1/Vi vs 1/[S], ordonnée 1/Vmax, abscisse −1/Km, pente Km/Vmax.",
+    "en": "Lineweaver–Burk: 1/Vi vs 1/[S], y-intercept 1/Vmax, x-intercept −1/Km, slope Km/Vmax.",
+    "de": "Lineweaver-Burk: 1/Vi gegen 1/[S], y-Achsenabschnitt 1/Vmax, x-Achsenabschnitt −1/Km, Steigung Km/Vmax."
+   },
+   {
+    "fr": "Compétitif : Km ↑, Vmax = ; non compétitif : Km =, Vmax ↓ ; incompétitif : Km ↓, Vmax ↓.",
+    "en": "Competitive: Km ↑, Vmax =; non-competitive: Km =, Vmax ↓; uncompetitive: Km ↓, Vmax ↓.",
+    "de": "Kompetitiv: Km ↑, Vmax =; nichtkompetitiv: Km =, Vmax ↓; unkompetitiv: Km ↓, Vmax ↓."
+   },
+   {
+    "fr": "Irréversible = covalent, définitif (inhibiteurs suicides) ; réversible = liaisons faibles, levable.",
+    "en": "Irreversible = covalent, permanent (suicide inhibitors); reversible = weak bonds, can be lifted.",
+    "de": "Irreversibel = kovalent, dauerhaft (Suizidinhibitoren); reversibel = schwache Bindungen, aufhebbar."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Tableau des inhibiteurs — non compétitif",
+    "claim": {
+     "fr": "Vmax diminue à cause d'une « moins bonne fixation du substrat ».",
+     "en": "Vmax decreases because of 'poorer substrate binding'.",
+     "de": "Vmax sinkt wegen „schlechterer Substratbindung“."
+    },
+    "fix": {
+     "fr": "Km inchangé = fixation du substrat inchangée ; Vmax baisse car les complexes ESI sont inactifs (moins d'enzyme active).",
+     "en": "Unchanged Km = unchanged substrate binding; Vmax drops because ESI complexes are inactive (less active enzyme).",
+     "de": "Unveränderter Km = unveränderte Substratbindung; Vmax sinkt, weil ESI-Komplexe inaktiv sind (weniger aktives Enzym)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Tableau des inhibiteurs — incompétitif",
+    "claim": {
+     "fr": "Km diminue car « E essaie de faire + de complexes ES ».",
+     "en": "Km decreases because 'E tries to make more ES complexes'.",
+     "de": "Km sinkt, weil „E versucht, mehr ES-Komplexe zu bilden“."
+    },
+    "fix": {
+     "fr": "L'inhibiteur retire des ES en formant ESI, ce qui déplace l'équilibre E + S ⇌ ES vers ES : le Km apparent baisse.",
+     "en": "The inhibitor removes ES by forming ESI, shifting the E + S ⇌ ES equilibrium towards ES: the apparent Km falls.",
+     "de": "Der Inhibitor entzieht ES durch ESI-Bildung, was das Gleichgewicht E + S ⇌ ES zu ES verschiebt: der scheinbare Km sinkt."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Exemples d'enzymes",
+    "claim": {
+     "fr": "Protéases et lipases listées sous les exemples anaboliques ; ADN hélicase présentée comme enzyme de synthèse.",
+     "en": "Proteases and lipases listed under the anabolic examples; DNA helicase presented as a synthesis enzyme.",
+     "de": "Proteasen und Lipasen unter den anabolen Beispielen; DNA-Helikase als Syntheseenzym dargestellt."
+    },
+    "fix": {
+     "fr": "Protéases et lipases sont cataboliques ; l'hélicase sépare les brins, c'est l'ADN polymérase qui synthétise.",
+     "en": "Proteases and lipases are catabolic; helicase separates the strands, DNA polymerase synthesises.",
+     "de": "Proteasen und Lipasen sind katabol; die Helikase trennt die Stränge, die DNA-Polymerase synthetisiert."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Exercice Q1B",
+    "claim": {
+     "fr": "« Une enzyme peut fixer un ou plusieurs substrats de manière covalente » : faux.",
+     "en": "'An enzyme can bind one or more substrates covalently': false.",
+     "de": "„Ein Enzym kann ein oder mehrere Substrate kovalent binden“: falsch."
+    },
+    "fix": {
+     "fr": "Discutable : la catalyse covalente (intermédiaire enzyme-substrat covalent transitoire) existe chez de nombreuses enzymes.",
+     "en": "Debatable: covalent catalysis (transient covalent enzyme-substrate intermediate) exists in many enzymes.",
+     "de": "Fraglich: Kovalente Katalyse (vorübergehendes kovalentes Enzym-Substrat-Intermediat) gibt es bei vielen Enzymen."
+    },
+    "kind": "key"
+   }
+  ]
+ },
  "items": [
   {
    "chapter": {
@@ -127,9 +1343,9 @@
     }
    ],
    "explain": {
-    "fr": "Réponses : A, D et E.",
-    "en": "Answers: A, D and E.",
-    "de": "Antworten: A, D und E."
+    "fr": "Réponses : A, D et E. ⚠ B est faux dans le cadre du cours (fixation par liaisons faibles), mais de nombreuses enzymes forment un intermédiaire covalent transitoire avec leur substrat (catalyse covalente, ex. protéases à sérine).",
+    "en": "Answers: A, D and E. ⚠ B is false within the course (binding through weak bonds), but many enzymes form a transient covalent intermediate with their substrate (covalent catalysis, e.g. serine proteases).",
+    "de": "Antworten: A, D und E. ⚠ B ist im Rahmen des Kurses falsch (Bindung über schwache Bindungen), aber viele Enzyme bilden ein vorübergehendes kovalentes Intermediat mit ihrem Substrat (kovalente Katalyse, z. B. Serinproteasen)."
    },
    "id": "b11-0108"
   },
@@ -418,9 +1634,9 @@
     }
    ],
    "explain": {
-    "fr": "Catabolisme : dégradation libérant de l’énergie (ex. digestion) ; anabolisme = biosynthèse consommant de l’ATP.",
-    "en": "Catabolism: breakdown releasing energy (e.g. digestion); anabolism = biosynthesis using ATP.",
-    "de": "Katabolismus: Abbau mit Energiefreisetzung (z. B. Verdauung); Anabolismus = Biosynthese unter ATP-Verbrauch."
+    "fr": "Catabolisme : dégradation libérant de l’énergie (ex. digestion) ; anabolisme = biosynthèse consommant de l’ATP. ⚠ Selon la diapo ; l'hélicase ne synthétise rien, elle sépare les brins pour l'ADN polymérase.",
+    "en": "Catabolism: breakdown releasing energy (e.g. digestion); anabolism = biosynthesis using ATP. ⚠ Per the slide; helicase synthesises nothing, it separates the strands for DNA polymerase.",
+    "de": "Katabolismus: Abbau mit Energiefreisetzung (z. B. Verdauung); Anabolismus = Biosynthese unter ATP-Verbrauch. ⚠ Laut Folie; die Helikase synthetisiert nichts, sie trennt die Stränge für die DNA-Polymerase."
    },
    "id": "b11-0113"
   },

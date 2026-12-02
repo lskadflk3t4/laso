@@ -81,7 +81,1189 @@
    "de": "Meta-Anaphase: freies CENP-E → Bub1 → Mad1 → Mad2 hemmt APC/C → Metaphase-Arrest, verhindert Aneuploidien."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Introduction au cycle cellulaire",
+   "en": "Introduction to the cell cycle",
+   "de": "Einführung in den Zellzyklus"
+  },
+  "intro": {
+   "fr": "Ce chapitre décrit les phases du cycle cellulaire (G1, S, G2, mitose), les complexes cycline-CDK qui les enclenchent et les trois points de contrôle qui stoppent le cycle en cas d'anomalie. Comprendre ces mécanismes explique pourquoi leur dérèglement mène au cancer.",
+   "en": "This chapter describes the phases of the cell cycle (G1, S, G2, mitosis), the cyclin-CDK complexes that trigger them and the three checkpoints that stop the cycle when something is wrong. Understanding these mechanisms explains why their failure leads to cancer.",
+   "de": "Dieses Kapitel beschreibt die Phasen des Zellzyklus (G1, S, G2, Mitose), die Cyclin-CDK-Komplexe, die sie auslösen, und die drei Kontrollpunkte, die den Zyklus bei Anomalien stoppen. Das Verständnis dieser Mechanismen erklärt, warum ihr Versagen zu Krebs führt."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "1. Introduction : rôle et durée du cycle",
+     "en": "1. Introduction: role and duration of the cycle",
+     "de": "1. Einführung: Rolle und Dauer des Zyklus"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le cycle cellulaire est un ensemble de phénomènes régulés et complexes, impliquant des centaines de protéines, qui synchronisent la réplication de l'ADN et la division de la cellule par mitose. Il sert au développement de l'organisme et au renouvellement permanent de la plupart des tissus (ex. cellules sanguines, épithéliums). Certaines cellules ne se renouvellent pas, comme les neurones (à quelques exceptions près).",
+       "en": "The cell cycle is a set of regulated, complex events, involving hundreds of proteins, that synchronise DNA replication and cell division by mitosis. It serves development of the organism and the constant renewal of most tissues (e.g. blood cells, epithelia). Some cells do not renew, such as neurons (with a few exceptions).",
+       "de": "Der Zellzyklus ist eine Gesamtheit regulierter, komplexer Vorgänge mit Hunderten Proteinen, die DNA-Replikation und Zellteilung durch Mitose synchronisieren. Er dient der Entwicklung des Organismus und der ständigen Erneuerung der meisten Gewebe (z. B. Blutzellen, Epithelien). Manche Zellen erneuern sich nicht, etwa Neuronen (mit wenigen Ausnahmen)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type cellulaire",
+        "en": "Cell type",
+        "de": "Zelltyp"
+       },
+       {
+        "fr": "Durée du cycle",
+        "en": "Cycle length",
+        "de": "Zyklusdauer"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Cellules sanguines de la moelle osseuse",
+         "en": "Bone-marrow blood cells",
+         "de": "Blutzellen des Knochenmarks"
+        },
+        {
+         "fr": "< 24 h",
+         "en": "< 24 h",
+         "de": "< 24 h"
+        }
+       ],
+       [
+        {
+         "fr": "Cellules épithéliales de la peau",
+         "en": "Skin epithelial cells",
+         "de": "Epithelzellen der Haut"
+        },
+        {
+         "fr": "5–6 jours",
+         "en": "5–6 days",
+         "de": "5–6 Tage"
+        }
+       ],
+       [
+        {
+         "fr": "Cellules hépatiques",
+         "en": "Liver cells",
+         "de": "Leberzellen"
+        },
+        {
+         "fr": "Quelques mois",
+         "en": "A few months",
+         "de": "Einige Monate"
+        }
+       ],
+       [
+        {
+         "fr": "Cellules cancéreuses",
+         "en": "Cancer cells",
+         "de": "Krebszellen"
+        },
+        {
+         "fr": "< 24 h (selon le cours)",
+         "en": "< 24 h (per the course)",
+         "de": "< 24 h (laut Kurs)"
+        }
+       ],
+       [
+        {
+         "fr": "Neurones",
+         "en": "Neurons",
+         "de": "Neuronen"
+        },
+        {
+         "fr": "Ne se divisent pas (G0)",
+         "en": "Do not divide (G0)",
+         "de": "Teilen sich nicht (G0)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Durée du cycle (heures, échelle log ; « quelques mois » ≈ 3 mois)",
+       "en": "Cycle length (hours, log scale; 'a few months' ≈ 3 months)",
+       "de": "Zyklusdauer (Stunden, log; „einige Monate“ ≈ 3 Monate)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Moelle osseuse",
+         "en": "Bone marrow",
+         "de": "Knochenmark"
+        },
+        "value": 24,
+        "unit": "h"
+       },
+       {
+        "label": {
+         "fr": "Peau",
+         "en": "Skin",
+         "de": "Haut"
+        },
+        "value": 132,
+        "unit": "h"
+       },
+       {
+        "label": {
+         "fr": "Foie",
+         "en": "Liver",
+         "de": "Leber"
+        },
+        "value": 2160,
+        "unit": "h"
+       }
+      ],
+      "log": true
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les cellules cancéreuses perdent leur capacité de régulation et se divisent de façon autonome : une prolifération anarchique s'installe à cause d'anomalies du fonctionnement du cycle.",
+       "en": "Cancer cells lose their regulation and divide autonomously: anarchic proliferation sets in because of defects in the cycle machinery.",
+       "de": "Krebszellen verlieren ihre Regulation und teilen sich autonom: anarchische Proliferation durch Störungen des Zyklus."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le cours donne « < 24 h » pour les cellules cancéreuses : leur cycle n'est pas forcément plus court que celui des cellules normales ; ce qui les définit est la perte des contrôles (pas d'arrêt en G0, points de contrôle défaillants).",
+       "en": "The course gives '< 24 h' for cancer cells: their cycle is not necessarily shorter than that of normal cells; what defines them is loss of control (no G0 arrest, faulty checkpoints).",
+       "de": "Der Kurs nennt „< 24 h“ für Krebszellen: ihr Zyklus ist nicht unbedingt kürzer als der normaler Zellen; kennzeichnend ist der Kontrollverlust (kein G0-Arrest, defekte Kontrollpunkte)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "1.a Les phases de l'interphase : G1, G0, S, G2",
+     "en": "1.a Interphase phases: G1, G0, S, G2",
+     "de": "1.a Phasen der Interphase: G1, G0, S, G2"
+    },
+    "blocks": [
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Le cycle cellulaire (cellules HeLa)",
+       "en": "The cell cycle (HeLa cells)",
+       "de": "Der Zellzyklus (HeLa-Zellen)"
+      },
+      "steps": [
+       {
+        "fr": "G1 (8 h) : décision ; 23 paires de chromosomes à 1 chromatide, décondensés",
+        "en": "G1 (8 h): decision; 23 pairs of chromosomes with 1 chromatid, decondensed",
+        "de": "G1 (8 h): Entscheidung; 23 Chromosomenpaare mit 1 Chromatide, dekondensiert"
+       },
+       {
+        "fr": "S (6 h) : réplication semi-conservative → 2 chromatides",
+        "en": "S (6 h): semi-conservative replication → 2 chromatids",
+        "de": "S (6 h): semikonservative Replikation → 2 Chromatiden"
+       },
+       {
+        "fr": "G2 (5 h) : préparation à la mitose ; chromosomes bichromatidiens décondensés",
+        "en": "G2 (5 h): preparation for mitosis; two-chromatid chromosomes, decondensed",
+        "de": "G2 (5 h): Vorbereitung der Mitose; Zwei-Chromatid-Chromosomen, dekondensiert"
+       },
+       {
+        "fr": "M (1 h) : mitose → 2 cellules filles",
+        "en": "M (1 h): mitosis → 2 daughter cells",
+        "de": "M (1 h): Mitose → 2 Tochterzellen"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "G1 est la phase de décision : soit la cellule entre de façon irréversible dans le cycle en déclenchant la phase S, soit elle passe en G0 (arrêt du cycle, cellule quiescente). G0 peut être transitoire ou irréversible (cellules hautement différenciées, ex. neurones). En phase S, la réplication est semi-conservative : chaque brin ancien sert de matrice au nouveau brin.",
+       "en": "G1 is the decision phase: either the cell irreversibly enters the cycle by triggering S phase, or it goes into G0 (cycle arrest, quiescent cell). G0 may be transient or irreversible (highly differentiated cells, e.g. neurons). In S phase, replication is semi-conservative: each old strand templates a new strand.",
+       "de": "G1 ist die Entscheidungsphase: entweder tritt die Zelle durch Start der S-Phase irreversibel in den Zyklus ein, oder sie geht in G0 (Zyklusarrest, ruhende Zelle). G0 kann vorübergehend oder irreversibel sein (hochdifferenzierte Zellen, z. B. Neuronen). In der S-Phase ist die Replikation semikonservativ: jeder alte Strang dient als Matrize."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Quantité d'ADN au cours d'un cycle de cellule HeLa",
+       "en": "DNA content during a HeLa cell cycle",
+       "de": "DNA-Gehalt während eines HeLa-Zellzyklus"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"575\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"60\" stroke-width=\"2\"/><rect class=\"fl\" x=\"260\" y=\"70\" width=\"150\" height=\"180\" opacity=\"0.6\"/><rect class=\"fl\" x=\"535\" y=\"70\" width=\"25\" height=\"180\"/><polyline class=\"s\" points=\"60,220 260,220 410,100 535,100 547.5,100 560,220\" fill=\"none\" stroke-width=\"4\"/><line class=\"s\" x1=\"55\" y1=\"100\" x2=\"65\" y2=\"100\" stroke-width=\"2\"/><line class=\"s\" x1=\"55\" y1=\"220\" x2=\"65\" y2=\"220\" stroke-width=\"2\"/><text class=\"t\" x=\"160\" y=\"205\" font-size=\"13\" text-anchor=\"middle\">G1</text><text class=\"t\" x=\"335\" y=\"160\" font-size=\"13\" text-anchor=\"middle\">S</text><text class=\"t\" x=\"472.5\" y=\"90\" font-size=\"13\" text-anchor=\"middle\">G2</text><text class=\"t\" x=\"547.5\" y=\"90\" font-size=\"13\" text-anchor=\"middle\">M</text><text class=\"t\" x=\"45\" y=\"104\" font-size=\"13\" text-anchor=\"end\">2</text><text class=\"t\" x=\"45\" y=\"224\" font-size=\"13\" text-anchor=\"end\">1</text><text class=\"t\" x=\"260\" y=\"268\" font-size=\"13\" text-anchor=\"middle\">8</text><text class=\"t\" x=\"410\" y=\"268\" font-size=\"13\" text-anchor=\"middle\">14</text><text class=\"t\" x=\"535\" y=\"268\" font-size=\"13\" text-anchor=\"middle\">19</text><text class=\"t\" x=\"60\" y=\"268\" font-size=\"13\" text-anchor=\"middle\">0</text><text class=\"tm\" x=\"320\" y=\"290\" font-size=\"12\" text-anchor=\"middle\" data-k=\"time\"></text><text class=\"tm\" x=\"70\" y=\"45\" font-size=\"12\" text-anchor=\"start\" data-k=\"dna\"></text></svg>",
+      "labels": {
+       "time": {
+        "fr": "temps (heures)",
+        "en": "time (hours)",
+        "de": "Zeit (Stunden)"
+       },
+       "dna": {
+        "fr": "quantité d'ADN (unité arbitraire)",
+        "en": "DNA amount (arbitrary units)",
+        "de": "DNA-Menge (willkürliche Einheit)"
+       }
+      },
+      "caption": {
+       "fr": "G1 = 8 h (1 chromatide par chromosome), S = 6 h (la quantité d'ADN double), G2 = 5 h (2 chromatides), M = 1 h (retour à 1 dans chaque cellule fille).",
+       "en": "G1 = 8 h (1 chromatid per chromosome), S = 6 h (DNA amount doubles), G2 = 5 h (2 chromatids), M = 1 h (back to 1 in each daughter cell).",
+       "de": "G1 = 8 h (1 Chromatide pro Chromosom), S = 6 h (DNA-Menge verdoppelt sich), G2 = 5 h (2 Chromatiden), M = 1 h (zurück auf 1 in jeder Tochterzelle)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "8 h (G1) + 6 h (S) + 5 h (G2) + 1 h (M) = 20 h",
+      "where": [
+       {
+        "sym": "G1, S, G2, M",
+        "text": {
+         "fr": "durées des phases dans les cellules HeLa",
+         "en": "phase lengths in HeLa cells",
+         "de": "Phasendauern in HeLa-Zellen"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le cours affirme que la durée de la phase S est « caractéristique de chaque espèce quel que soit le type cellulaire », car toutes les cellules ont la même quantité d'ADN : c'est une simplification ; la durée de S varie (ex. cellules embryonnaires précoces à phase S très courte, nombre d'origines actives variable).",
+       "en": "The course states that S-phase length is 'characteristic of each species whatever the cell type', since all cells have the same DNA amount: this is a simplification; S length varies (e.g. early embryonic cells with a very short S phase, variable number of active origins).",
+       "de": "Der Kurs behauptet, die Dauer der S-Phase sei „artspezifisch unabhängig vom Zelltyp“, da alle Zellen gleich viel DNA haben: das ist vereinfacht; die S-Dauer variiert (z. B. sehr kurze S-Phase in frühen Embryonalzellen, variable Zahl aktiver Origins)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "1.b La mitose",
+     "en": "1.b Mitosis",
+     "de": "1.b Die Mitose"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La mitose divise la cellule mère en deux cellules filles identiques entre elles et à la cellule mère ; elle dure environ 1 h. Son déclenchement exige la réplication préalable de l'ADN en phase S. À ne pas confondre avec la méiose, division des cellules germinales qui réduit de moitié le nombre de chromosomes pour produire les gamètes (cellules filles différentes de la cellule mère).",
+       "en": "Mitosis divides the mother cell into two daughter cells identical to each other and to the mother; it lasts about 1 h. It requires prior DNA replication in S phase. Not to be confused with meiosis, division of germ cells that halves the chromosome number to make gametes (daughters differ from the mother).",
+       "de": "Die Mitose teilt die Mutterzelle in zwei untereinander und mit der Mutter identische Tochterzellen; sie dauert etwa 1 h. Sie setzt die vorherige DNA-Replikation in der S-Phase voraus. Nicht verwechseln mit der Meiose, der Teilung von Keimzellen, die die Chromosomenzahl zur Gametenbildung halbiert (Töchter verschieden von der Mutter)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les phases de la mitose",
+       "en": "Phases of mitosis",
+       "de": "Phasen der Mitose"
+      },
+      "steps": [
+       {
+        "fr": "Prophase : condensation de la chromatine (phosphorylation des histones), fragilisation de l'enveloppe, raccourcissement des microtubules, dépolymérisation des filaments intermédiaires",
+        "en": "Prophase: chromatin condensation (histone phosphorylation), envelope weakening, microtubule shortening, intermediate-filament depolymerisation",
+        "de": "Prophase: Chromatinkondensation (Histonphosphorylierung), Schwächung der Hülle, Verkürzung der Mikrotubuli, Depolymerisation der Intermediärfilamente"
+       },
+       {
+        "fr": "Prométaphase : rupture de l'enveloppe nucléaire, chromosomes déplacés vers l'équateur par le cytosquelette",
+        "en": "Prometaphase: nuclear envelope breakdown, chromosomes moved to the equator by the cytoskeleton",
+        "de": "Prometaphase: Zerfall der Kernhülle, Chromosomen durch das Zytoskelett zum Äquator bewegt"
+       },
+       {
+        "fr": "Métaphase : chromosomes alignés, condensés au maximum, en plaque métaphasique",
+        "en": "Metaphase: chromosomes aligned, maximally condensed, in the metaphase plate",
+        "de": "Metaphase: Chromosomen maximal kondensiert in der Metaphaseplatte"
+       },
+       {
+        "fr": "Anaphase : séparation des chromatides sœurs au centromère, migration aux pôles, sillon de division",
+        "en": "Anaphase: sister chromatids separate at the centromere, move to poles, cleavage furrow",
+        "de": "Anaphase: Trennung der Schwesterchromatiden am Zentromer, Wanderung zu den Polen, Teilungsfurche"
+       },
+       {
+        "fr": "Télophase : reconstruction de l'enveloppe, décondensation, début de la cytodiérèse",
+        "en": "Telophase: envelope rebuilt, decondensation, start of cytokinesis",
+        "de": "Telophase: Neubildung der Hülle, Dekondensation, Beginn der Zytokinese"
+       },
+       {
+        "fr": "Cytodiérèse : étranglement du cytoplasme au sillon → séparation des cellules filles",
+        "en": "Cytokinesis: cytoplasm pinched at the furrow → daughter cells separate",
+        "de": "Zytokinese: Einschnürung an der Furche → Trennung der Tochterzellen"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "La prométaphase (prémétaphase) compte comme une phase : l'anaphase est donc la 4e phase. Le sillon de division apparaît en anaphase, pas en prophase.",
+       "en": "Prometaphase counts as a phase: anaphase is therefore the 4th phase. The cleavage furrow appears in anaphase, not prophase.",
+       "de": "Die Prometaphase zählt als Phase: die Anaphase ist also die 4. Phase. Die Teilungsfurche erscheint in der Anaphase, nicht in der Prophase."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2. Régulation du cycle : les protéines synchronisatrices",
+     "en": "2. Cycle regulation: the synchronising proteins",
+     "de": "2. Zyklusregulation: die synchronisierenden Proteine"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux familles de protéines régulent le cycle. Les protéines synchronisatrices (cyclines + kinases dépendantes des cyclines, CDK) enclenchent les phases de façon coordonnée. Les protéines des points de contrôle bloquent la progression si des anomalies sont détectées, pour éviter une transmission anormale du patrimoine génétique.",
+       "en": "Two protein families regulate the cycle. Synchronising proteins (cyclins + cyclin-dependent kinases, CDKs) trigger the phases in a coordinated way. Checkpoint proteins block progression if anomalies are detected, to prevent abnormal transmission of the genome.",
+       "de": "Zwei Proteinfamilien regulieren den Zyklus. Synchronisierende Proteine (Cycline + cyclinabhängige Kinasen, CDKs) lösen die Phasen koordiniert aus. Kontrollpunktproteine blockieren das Fortschreiten bei Anomalien, um eine fehlerhafte Weitergabe des Erbguts zu verhindern."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une cycline s'associe à une CDK : le complexe reste inactif jusqu'à son activation par la CAK (kinase activatrice des CDK). Chaque complexe est spécifique d'une phase. Les kinases phosphorylent leurs cibles sur des acides aminés précis (Thr, Tyr, Ser), ce qui active ou inhibe la protéine modifiée.",
+       "en": "A cyclin binds a CDK: the complex stays inactive until activated by CAK (CDK-activating kinase). Each complex is specific to one phase. Kinases phosphorylate their targets on specific amino acids (Thr, Tyr, Ser), which activates or inhibits the modified protein.",
+       "de": "Ein Cyclin bindet eine CDK: der Komplex bleibt inaktiv, bis CAK (CDK-aktivierende Kinase) ihn aktiviert. Jeder Komplex ist phasenspezifisch. Kinasen phosphorylieren ihre Ziele an bestimmten Aminosäuren (Thr, Tyr, Ser), was das Protein aktiviert oder hemmt."
+      }
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Les quatre complexes cycline-CDK",
+       "en": "The four cyclin-CDK complexes",
+       "de": "Die vier Cyclin-CDK-Komplexe"
+      },
+      "steps": [
+       {
+        "fr": "Cycline D-CDK4/6 : phase G1",
+        "en": "Cyclin D-CDK4/6: G1 phase",
+        "de": "Cyclin D-CDK4/6: G1-Phase"
+       },
+       {
+        "fr": "Cycline E-CDK2 : transition G1-S",
+        "en": "Cyclin E-CDK2: G1-S transition",
+        "de": "Cyclin E-CDK2: G1-S-Übergang"
+       },
+       {
+        "fr": "Cycline A-CDK2 : phase S",
+        "en": "Cyclin A-CDK2: S phase",
+        "de": "Cyclin A-CDK2: S-Phase"
+       },
+       {
+        "fr": "Cycline B-CDK1 = MPF : transition G2-M",
+        "en": "Cyclin B-CDK1 = MPF: G2-M transition",
+        "de": "Cyclin B-CDK1 = MPF: G2-M-Übergang"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "« Le complexe cycline-CDK est actif dès sa formation » : FAUX (il faut la CAK). « La phosphorylation active toujours » : FAUX (active OU inhibe).",
+       "en": "'The cyclin-CDK complex is active as soon as it forms': FALSE (CAK is needed). 'Phosphorylation always activates': FALSE (activates OR inhibits).",
+       "de": "„Der Cyclin-CDK-Komplex ist sofort aktiv“: FALSCH (CAK nötig). „Phosphorylierung aktiviert immer“: FALSCH (aktiviert ODER hemmt)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2.b Entrée en phase G1",
+     "en": "2.b Entry into G1",
+     "de": "2.b Eintritt in G1"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'entrée en G1 est déclenchée par la fixation d'un facteur de croissance sur un récepteur membranaire, qui déclenche une cascade de phosphorylations jusqu'au noyau. Le schéma récapitulatif du cours prend l'exemple de l'EGF.",
+       "en": "Entry into G1 is triggered by a growth factor binding a membrane receptor, which starts a phosphorylation cascade up to the nucleus. The course summary diagram uses EGF as the example.",
+       "de": "Der Eintritt in G1 wird durch Bindung eines Wachstumsfaktors an einen Membranrezeptor ausgelöst, was eine Phosphorylierungskaskade bis zum Kern startet. Das Übersichtsschema des Kurses nimmt EGF als Beispiel."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Cascade du facteur de croissance (schéma récapitulatif)",
+       "en": "Growth-factor cascade (summary diagram)",
+       "de": "Wachstumsfaktor-Kaskade (Übersichtsschema)"
+      },
+      "steps": [
+       {
+        "fr": "EGF → récepteur tyrosine kinase : dimérisation et autophosphorylation",
+        "en": "EGF → receptor tyrosine kinase: dimerisation and autophosphorylation",
+        "de": "EGF → Rezeptortyrosinkinase: Dimerisierung und Autophosphorylierung"
+       },
+       {
+        "fr": "Recrutement de Grb-2/SOS",
+        "en": "Recruitment of Grb-2/SOS",
+        "de": "Rekrutierung von Grb-2/SOS"
+       },
+       {
+        "fr": "Ras-GTP",
+        "en": "Ras-GTP",
+        "de": "Ras-GTP"
+       },
+       {
+        "fr": "Recrutement et activation de Raf-1",
+        "en": "Recruitment and activation of Raf-1",
+        "de": "Rekrutierung und Aktivierung von Raf-1"
+       },
+       {
+        "fr": "Phosphorylation de MEK puis d'ERK",
+        "en": "Phosphorylation of MEK then ERK",
+        "de": "Phosphorylierung von MEK, dann ERK"
+       },
+       {
+        "fr": "Expression des gènes de G1, dont cycline D-CDK4/6",
+        "en": "Expression of G1 genes, including cyclin D-CDK4/6",
+        "de": "Expression der G1-Gene, darunter Cyclin D-CDK4/6"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'ordre de division ne doit pas persister : il est limité dans le temps. Il est arrêté par trois mécanismes : la protéine GAP, qui active l'hydrolyse du GTP de RAS en GDP (retour au repos dès la transmission du signal) ; l'internalisation des récepteurs membranaires du facteur de croissance ; la déphosphorylation des kinases par des phosphatases.",
+       "en": "The division order must not persist: it is time-limited. It is stopped by three mechanisms: the GAP protein, which activates hydrolysis of RAS's GTP to GDP (return to rest once the signal is passed on); internalisation of the growth-factor membrane receptors; dephosphorylation of the kinases by phosphatases.",
+       "de": "Der Teilungsbefehl darf nicht andauern: er ist zeitlich begrenzt. Drei Mechanismen beenden ihn: das GAP-Protein, das die Hydrolyse des RAS-GTP zu GDP aktiviert (Ruhezustand nach Signalweitergabe); die Internalisierung der Wachstumsfaktorrezeptoren; die Dephosphorylierung der Kinasen durch Phosphatasen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "La GAP n'échange pas GDP → GTP (c'est le rôle du GEF, ici SOS) : elle stimule l'hydrolyse du GTP et éteint RAS.",
+       "en": "GAP does not exchange GDP → GTP (that is the GEF's job, here SOS): it stimulates GTP hydrolysis and switches RAS off.",
+       "de": "GAP tauscht nicht GDP → GTP (das macht der GEF, hier SOS): es stimuliert die GTP-Hydrolyse und schaltet RAS ab."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2.c Transition G1-S et 2.d phase S",
+     "en": "2.c G1-S transition and 2.d S phase",
+     "de": "2.c G1-S-Übergang und 2.d S-Phase"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Transition G1-S",
+       "en": "G1-S transition",
+       "de": "G1-S-Übergang"
+      },
+      "steps": [
+       {
+        "fr": "En G1, accumulation de cycline D-CDK4/6 (réponse au facteur de croissance)",
+        "en": "In G1, cyclin D-CDK4/6 accumulates (response to growth factor)",
+        "de": "In G1 sammelt sich Cyclin D-CDK4/6 an (Antwort auf Wachstumsfaktor)"
+       },
+       {
+        "fr": "Rb, fixée aux gènes de phase S, recrute un inhibiteur de la transcription (HDAC) : phase S impossible",
+        "en": "Rb, bound to S-phase genes, recruits a transcription inhibitor (HDAC): S phase impossible",
+        "de": "Rb, an S-Phase-Gene gebunden, rekrutiert einen Transkriptionshemmer (HDAC): S-Phase unmöglich"
+       },
+       {
+        "fr": "D-CDK4/6 entre dans le noyau et phosphoryle Rb",
+        "en": "D-CDK4/6 enters the nucleus and phosphorylates Rb",
+        "de": "D-CDK4/6 gelangt in den Kern und phosphoryliert Rb"
+       },
+       {
+        "fr": "Rb phosphorylée se dissocie ; un activateur (HAT) se fixe au site d'initiation",
+        "en": "Phosphorylated Rb dissociates; an activator (HAT) binds the initiation site",
+        "de": "Phosphoryliertes Rb löst sich; ein Aktivator (HAT) bindet an die Startstelle"
+       },
+       {
+        "fr": "Synthèse des protéines de phase S (hélicase, polymérase, histones…), dont E-CDK2",
+        "en": "Synthesis of S-phase proteins (helicase, polymerase, histones…), including E-CDK2",
+        "de": "Synthese der S-Phase-Proteine (Helikase, Polymerase, Histone…), darunter E-CDK2"
+       },
+       {
+        "fr": "Accumulation d'E-CDK2 jusqu'au seuil de non-retour : phase S lancée irréversiblement",
+        "en": "E-CDK2 accumulates to the point of no return: S phase launched irreversibly",
+        "de": "E-CDK2 erreicht die Schwelle ohne Rückkehr: S-Phase irreversibel gestartet"
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Phase S : une seule réplication par cycle",
+       "en": "S phase: only one replication per cycle",
+       "de": "S-Phase: nur eine Replikation pro Zyklus"
+      },
+      "steps": [
+       {
+        "fr": "Cycline E-CDK2 phosphoryle les complexes de pré-réplication (pré-réplisomes) aux origines",
+        "en": "Cyclin E-CDK2 phosphorylates pre-replication complexes (pre-replisomes) at origins",
+        "de": "Cyclin E-CDK2 phosphoryliert Präreplikationskomplexe (Präreplisomen) an den Origins"
+       },
+       {
+        "fr": "Ouverture des bulles de réplication : début de la réplication",
+        "en": "Replication bubbles open: replication starts",
+        "de": "Replikationsblasen öffnen sich: Replikation beginnt"
+       },
+       {
+        "fr": "Cycline A-CDK2 dissocie les complexes de pré-réplication : progression des fourches",
+        "en": "Cyclin A-CDK2 dissociates pre-replication complexes: forks progress",
+        "de": "Cyclin A-CDK2 löst Präreplikationskomplexe: Gabeln schreiten voran"
+       },
+       {
+        "fr": "Impossible de reformer des pré-réplisomes : pas de seconde réplication dans le même cycle",
+        "en": "Pre-replisomes cannot re-form: no second replication in the same cycle",
+        "de": "Präreplisomen können sich nicht neu bilden: keine zweite Replikation im selben Zyklus"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Simplification du cours : Rb ne se fixe pas directement aux gènes, elle séquestre le facteur de transcription E2F ; la HAT (histone acétyltransférase) est un co-activateur qui acétyle les histones, ce n'est pas elle qui « active la transcription » seule.",
+       "en": "Course simplification: Rb does not bind genes directly, it sequesters the transcription factor E2F; HAT (histone acetyltransferase) is a co-activator that acetylates histones, it does not 'activate transcription' on its own.",
+       "de": "Vereinfachung des Kurses: Rb bindet nicht direkt an Gene, sondern hält den Transkriptionsfaktor E2F fest; HAT (Histon-Acetyltransferase) ist ein Koaktivator, der Histone acetyliert, und „aktiviert die Transkription“ nicht allein."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2.e Transition G2-M : activation du MPF",
+     "en": "2.e G2-M transition: activating MPF",
+     "de": "2.e G2-M-Übergang: Aktivierung des MPF"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le pré-MPF, formé en G2, est le complexe cycline B-CDK1 dont la CDK1 est triplement phosphorylée (inactive). En fin de G2, quand la cellule est prête, la kinase PLK1 (POLO kinase) est activée.",
+       "en": "Pre-MPF, formed in G2, is the cyclin B-CDK1 complex whose CDK1 is triply phosphorylated (inactive). At the end of G2, when the cell is ready, the kinase PLK1 (POLO kinase) is activated.",
+       "de": "Das in G2 gebildete Prä-MPF ist der Cyclin B-CDK1-Komplex mit dreifach phosphorylierter (inaktiver) CDK1. Am Ende von G2, wenn die Zelle bereit ist, wird die Kinase PLK1 (POLO-Kinase) aktiviert."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Activation du MPF",
+       "en": "MPF activation",
+       "de": "MPF-Aktivierung"
+      },
+      "steps": [
+       {
+        "fr": "PLK1 activée en fin de G2",
+        "en": "PLK1 activated at the end of G2",
+        "de": "PLK1 am Ende von G2 aktiviert"
+       },
+       {
+        "fr": "PLK1 phosphoryle CDC25C (phosphatase cytoplasmique) sur la Ser198",
+        "en": "PLK1 phosphorylates CDC25C (cytoplasmic phosphatase) on Ser198",
+        "de": "PLK1 phosphoryliert CDC25C (zytoplasmatische Phosphatase) an Ser198"
+       },
+       {
+        "fr": "CDC25C phosphorylée migre et s'accumule dans le noyau",
+        "en": "Phosphorylated CDC25C migrates and accumulates in the nucleus",
+        "de": "Phosphorylierte CDC25C wandert in den Kern und reichert sich an"
+       },
+       {
+        "fr": "CDC25C déphosphoryle deux fois le pré-MPF",
+        "en": "CDC25C dephosphorylates pre-MPF twice",
+        "de": "CDC25C dephosphoryliert das Prä-MPF zweimal"
+       },
+       {
+        "fr": "MPF actif : phosphorylation de multiples cibles → entrée en mitose",
+        "en": "Active MPF: phosphorylates many targets → entry into mitosis",
+        "de": "Aktives MPF: phosphoryliert viele Ziele → Eintritt in die Mitose"
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Du pré-MPF au MPF actif",
+       "en": "From pre-MPF to active MPF",
+       "de": "Vom Prä-MPF zum aktiven MPF"
+      },
+      "svg": "<svg viewBox=\"0 0 600 270\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse class=\"f1\" cx=\"150\" cy=\"150\" rx=\"80\" ry=\"55\"/><ellipse class=\"f2\" cx=\"150\" cy=\"80\" rx=\"60\" ry=\"22\"/><circle class=\"f3\" cx=\"95\" cy=\"120\" r=\"14\"/><circle class=\"f3\" cx=\"125\" cy=\"112\" r=\"14\"/><circle class=\"f3\" cx=\"200\" cy=\"195\" r=\"14\"/><ellipse class=\"f1\" cx=\"450\" cy=\"150\" rx=\"80\" ry=\"55\"/><ellipse class=\"f2\" cx=\"450\" cy=\"80\" rx=\"60\" ry=\"22\"/><circle class=\"f3\" cx=\"500\" cy=\"195\" r=\"14\"/><line class=\"s\" x1=\"240\" y1=\"150\" x2=\"360\" y2=\"150\" stroke-width=\"3\"/><polygon class=\"f3\" points=\"360,150 351.7,153.5 351.7,146.5\"/><text class=\"t\" x=\"95\" y=\"124\" font-size=\"12\" text-anchor=\"middle\">P</text><text class=\"t\" x=\"125\" y=\"116\" font-size=\"12\" text-anchor=\"middle\">P</text><text class=\"t\" x=\"200\" y=\"199\" font-size=\"12\" text-anchor=\"middle\">P</text><text class=\"t\" x=\"500\" y=\"199\" font-size=\"12\" text-anchor=\"middle\">P</text><text class=\"t\" x=\"150\" y=\"84\" font-size=\"13\" text-anchor=\"middle\">B</text><text class=\"t\" x=\"450\" y=\"84\" font-size=\"13\" text-anchor=\"middle\">B</text><text class=\"t\" x=\"150\" y=\"160\" font-size=\"13\" text-anchor=\"middle\">CDK1</text><text class=\"t\" x=\"450\" y=\"160\" font-size=\"13\" text-anchor=\"middle\">CDK1</text><text class=\"t\" x=\"150\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" data-k=\"pre\"></text><text class=\"t\" x=\"450\" y=\"240\" font-size=\"12\" text-anchor=\"middle\" data-k=\"mpf\"></text><text class=\"tm\" x=\"300\" y=\"135\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cdc\"></text><text class=\"tm\" x=\"110\" y=\"30\" font-size=\"11\" text-anchor=\"middle\" data-k=\"inh\"></text><text class=\"tm\" x=\"250\" y=\"220\" font-size=\"11\" text-anchor=\"middle\" data-k=\"act\"></text></svg>",
+      "labels": {
+       "pre": {
+        "fr": "pré-MPF inactif (3 phosphates)",
+        "en": "inactive pre-MPF (3 phosphates)",
+        "de": "inaktives Prä-MPF (3 Phosphate)"
+       },
+       "mpf": {
+        "fr": "MPF actif → mitose",
+        "en": "active MPF → mitosis",
+        "de": "aktives MPF → Mitose"
+       },
+       "cdc": {
+        "fr": "CDC25C retire 2 P",
+        "en": "CDC25C removes 2 P",
+        "de": "CDC25C entfernt 2 P"
+       },
+       "inh": {
+        "fr": "Thr14, Tyr15 : inhibiteurs",
+        "en": "Thr14, Tyr15: inhibitory",
+        "de": "Thr14, Tyr15: hemmend"
+       },
+       "act": {
+        "fr": "Thr161 : activateur (CAK)",
+        "en": "Thr161: activating (CAK)",
+        "de": "Thr161: aktivierend (CAK)"
+       }
+      },
+      "caption": {
+       "fr": "Positions des phosphates (connaissance standard) : CDC25C retire les deux phosphates inhibiteurs et garde le phosphate activateur posé par la CAK.",
+       "en": "Phosphate positions (standard knowledge): CDC25C removes the two inhibitory phosphates and keeps the activating phosphate added by CAK.",
+       "de": "Phosphatpositionen (Standardwissen): CDC25C entfernt die zwei hemmenden Phosphate und belässt das von CAK gesetzte aktivierende Phosphat."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "CDC25C est une phosphatase (elle retire des phosphates), pas une kinase. Elle active le MPF en le déphosphorylant.",
+       "en": "CDC25C is a phosphatase (it removes phosphates), not a kinase. It activates MPF by dephosphorylating it.",
+       "de": "CDC25C ist eine Phosphatase (entfernt Phosphate), keine Kinase. Sie aktiviert das MPF durch Dephosphorylierung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2.f Transition métaphase-anaphase (hors programme)",
+     "en": "2.f Metaphase-anaphase transition (not examinable)",
+     "de": "2.f Metaphase-Anaphase-Übergang (nicht prüfungsrelevant)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En métaphase, les chromosomes bichromatidiens sont alignés à l'équateur. Leurs chromatides sont reliées au centromère par les cohésines. La séparase, enzyme qui clive les cohésines, est bloquée en métaphase par la sécurine. APC/C est un complexe multiprotéique activable par phosphorylation qui ubiquitinyle des protéines et les adresse au protéasome.",
+       "en": "In metaphase, two-chromatid chromosomes are aligned at the equator. Their chromatids are held together at the centromere by cohesins. Separase, the enzyme that cleaves cohesins, is blocked in metaphase by securin. APC/C is a multiprotein complex activated by phosphorylation that ubiquitinates proteins and sends them to the proteasome.",
+       "de": "In der Metaphase liegen die Zwei-Chromatid-Chromosomen am Äquator. Ihre Chromatiden werden am Zentromer durch Cohesine zusammengehalten. Separase, das Cohesin spaltende Enzym, wird in der Metaphase durch Securin blockiert. APC/C ist ein durch Phosphorylierung aktivierbarer Multiproteinkomplex, der Proteine ubiquitiniert und zum Proteasom schickt."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Déclenchement de l'anaphase",
+       "en": "Triggering anaphase",
+       "de": "Auslösung der Anaphase"
+      },
+      "steps": [
+       {
+        "fr": "Le MPF phosphoryle APC/C",
+        "en": "MPF phosphorylates APC/C",
+        "de": "MPF phosphoryliert APC/C"
+       },
+       {
+        "fr": "APC/C(-Cdc20) ubiquitinyle la sécurine",
+        "en": "APC/C(-Cdc20) ubiquitinates securin",
+        "de": "APC/C(-Cdc20) ubiquitiniert Securin"
+       },
+       {
+        "fr": "Dégradation de la sécurine par le protéasome",
+        "en": "Securin degraded by the proteasome",
+        "de": "Abbau des Securins im Proteasom"
+       },
+       {
+        "fr": "La séparase libérée clive les cohésines",
+        "en": "Released separase cleaves cohesins",
+        "de": "Freigesetzte Separase spaltet Cohesine"
+       },
+       {
+        "fr": "Séparation des chromatides sœurs : début de l'anaphase",
+        "en": "Sister chromatids separate: anaphase begins",
+        "de": "Trennung der Schwesterchromatiden: Beginn der Anaphase"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "3. Les points de contrôle : généralités",
+     "en": "3. Checkpoints: overview",
+     "de": "3. Kontrollpunkte: Überblick"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La régulation passe par un contrôle de qualité à trois moments précis du cycle. Ces points de contrôle vérifient l'absence d'erreur pouvant produire des cellules aberrantes, potentiellement cancéreuses. Une anomalie bloque le cycle avec deux issues possibles.",
+       "en": "Regulation involves quality control at three precise moments of the cycle. These checkpoints verify the absence of errors that could produce aberrant, potentially cancerous cells. An anomaly blocks the cycle, with two possible outcomes.",
+       "de": "Die Regulation umfasst Qualitätskontrollen an drei genauen Zeitpunkten des Zyklus. Diese Kontrollpunkte prüfen auf Fehler, die abnorme, potenziell krebsartige Zellen erzeugen könnten. Eine Anomalie blockiert den Zyklus mit zwei möglichen Ausgängen."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Points de contrôle et issues",
+       "en": "Checkpoints and outcomes",
+       "de": "Kontrollpunkte und Ausgänge"
+      },
+      "root": {
+       "fr": "Anomalie détectée → blocage du cycle",
+       "en": "Anomaly detected → cycle blocked",
+       "de": "Anomalie erkannt → Zyklus blockiert"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Où ?",
+         "en": "Where?",
+         "de": "Wo?"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Transition G1-S",
+           "en": "G1-S transition",
+           "de": "G1-S-Übergang"
+          }
+         },
+         {
+          "label": {
+           "fr": "Transition G2-M",
+           "en": "G2-M transition",
+           "de": "G2-M-Übergang"
+          }
+         },
+         {
+          "label": {
+           "fr": "Transition méta-anaphase",
+           "en": "Metaphase-anaphase transition",
+           "de": "Metaphase-Anaphase-Übergang"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Issue",
+         "en": "Outcome",
+         "de": "Ausgang"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Correction possible → reprise du cycle",
+           "en": "Correction possible → cycle resumes",
+           "de": "Korrektur möglich → Zyklus geht weiter"
+          }
+         },
+         {
+          "label": {
+           "fr": "Réparation impossible → apoptose",
+           "en": "Repair impossible → apoptosis",
+           "de": "Reparatur unmöglich → Apoptose"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "« Une anomalie conduit toujours à l'apoptose » : FAUX (d'abord tentative de correction).",
+       "en": "'An anomaly always leads to apoptosis': FALSE (correction is attempted first).",
+       "de": "„Eine Anomalie führt immer zur Apoptose“: FALSCH (zuerst Korrekturversuch)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "3.a Point de contrôle G1-S : ATM, p53, p21",
+     "en": "3.a G1-S checkpoint: ATM, p53, p21",
+     "de": "3.a G1-S-Kontrollpunkt: ATM, p53, p21"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Situation",
+        "en": "Situation",
+        "de": "Situation"
+       },
+       {
+        "fr": "ATM",
+        "en": "ATM",
+        "de": "ATM"
+       },
+       {
+        "fr": "p53",
+        "en": "p53",
+        "de": "p53"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Normale",
+         "en": "Normal",
+         "de": "Normal"
+        },
+        {
+         "fr": "Ser/Thr kinase dormante, dimère dans le noyau",
+         "en": "Dormant Ser/Thr kinase, dimer in the nucleus",
+         "de": "Ruhende Ser/Thr-Kinase, Dimer im Kern"
+        },
+        {
+         "fr": "Liée à MDM2 (E3 ubiquitine ligase) hors du noyau → dégradée par le protéasome, concentration faible",
+         "en": "Bound to MDM2 (E3 ubiquitin ligase) outside the nucleus → degraded by the proteasome, low level",
+         "de": "An MDM2 (E3-Ubiquitinligase) außerhalb des Kerns gebunden → im Proteasom abgebaut, niedrige Konzentration"
+        }
+       ],
+       [
+        {
+         "fr": "Cassure double brin",
+         "en": "Double-strand break",
+         "de": "Doppelstrangbruch"
+        },
+        {
+         "fr": "Autophosphorylation → monomères actifs ; phosphoryle MDM2 et p53",
+         "en": "Autophosphorylation → active monomers; phosphorylates MDM2 and p53",
+         "de": "Autophosphorylierung → aktive Monomere; phosphoryliert MDM2 und p53"
+        },
+        {
+         "fr": "Libérée de MDM2, NLS exposé → noyau → transcription de p21",
+         "en": "Released from MDM2, NLS exposed → nucleus → p21 transcription",
+         "de": "Von MDM2 gelöst, NLS frei → Kern → Transkription von p21"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Réponse à une cassure double brin",
+       "en": "Response to a double-strand break",
+       "de": "Antwort auf einen Doppelstrangbruch"
+      },
+      "steps": [
+       {
+        "fr": "Cassure double brin de l'ADN",
+        "en": "DNA double-strand break",
+        "de": "DNA-Doppelstrangbruch"
+       },
+       {
+        "fr": "ATM s'autophosphoryle, le dimère se dissocie",
+        "en": "ATM autophosphorylates, the dimer dissociates",
+        "de": "ATM autophosphoryliert sich, das Dimer zerfällt"
+       },
+       {
+        "fr": "ATM phosphoryle MDM2 et p53 → dissociation du complexe",
+        "en": "ATM phosphorylates MDM2 and p53 → complex dissociates",
+        "de": "ATM phosphoryliert MDM2 und p53 → Komplex zerfällt"
+       },
+       {
+        "fr": "p53 expose son signal de localisation nucléaire (SLN) et entre dans le noyau",
+        "en": "p53 exposes its nuclear localisation signal (NLS) and enters the nucleus",
+        "de": "p53 legt sein Kernlokalisationssignal (NLS) frei und gelangt in den Kern"
+       },
+       {
+        "fr": "p53 (facteur de transcription) active le gène WAF-1 → p21",
+        "en": "p53 (transcription factor) activates the WAF-1 gene → p21",
+        "de": "p53 (Transkriptionsfaktor) aktiviert das Gen WAF-1 → p21"
+       },
+       {
+        "fr": "p21 inhibe les complexes cycline-CDK (blocage) et participe à la réparation",
+        "en": "p21 inhibits cyclin-CDK complexes (arrest) and helps repair",
+        "de": "p21 hemmt Cyclin-CDK-Komplexe (Arrest) und hilft bei der Reparatur"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le cours dit qu'ATM activé « passe dans le cytoplasme » et que p53 est « maintenue hors du noyau » : simplification ; ATM agit surtout dans le noyau sur la chromatine lésée, et p53 fait la navette noyau-cytoplasme, MDM2 l'ubiquitinylant aussi dans le noyau.",
+       "en": "The course says activated ATM 'moves to the cytoplasm' and that p53 is 'kept out of the nucleus': simplification; ATM acts mainly in the nucleus on damaged chromatin, and p53 shuttles between nucleus and cytoplasm, MDM2 also ubiquitinating it in the nucleus.",
+       "de": "Der Kurs sagt, aktiviertes ATM „wandere ins Zytoplasma“ und p53 werde „außerhalb des Kerns gehalten“: vereinfacht; ATM wirkt vor allem im Kern am geschädigten Chromatin, p53 pendelt zwischen Kern und Zytoplasma, und MDM2 ubiquitiniert es auch im Kern."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "3.b Point de contrôle G2-M",
+     "en": "3.b G2-M checkpoint",
+     "de": "3.b G2-M-Kontrollpunkt"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En situation normale : PLK1 phosphoryle CDC25C sur la Ser198 → CDC25C migre dans le noyau → déphosphoryle B-CDK1 → MPF actif → début de la mitose. Trois situations activent ce deuxième point de contrôle.",
+       "en": "Normal situation: PLK1 phosphorylates CDC25C on Ser198 → CDC25C migrates into the nucleus → dephosphorylates B-CDK1 → active MPF → mitosis starts. Three situations activate this second checkpoint.",
+       "de": "Normalfall: PLK1 phosphoryliert CDC25C an Ser198 → CDC25C wandert in den Kern → dephosphoryliert B-CDK1 → aktives MPF → Mitosebeginn. Drei Situationen aktivieren diesen zweiten Kontrollpunkt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Situation anormale",
+        "en": "Abnormal situation",
+        "de": "Abnorme Situation"
+       },
+       {
+        "fr": "Mécanisme de blocage",
+        "en": "Blocking mechanism",
+        "de": "Blockademechanismus"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "1. Réplication incomplète de l'ADN",
+         "en": "1. Incomplete DNA replication",
+         "de": "1. Unvollständige DNA-Replikation"
+        },
+        {
+         "fr": "ATR activée phosphoryle Chk1 (noyau) → Chk1 passe dans le cytoplasme → phosphoryle CDC25C sur la Ser216 → liaison à 14-3-3 → CDC25C ne migre pas dans le noyau",
+         "en": "Activated ATR phosphorylates Chk1 (nucleus) → Chk1 moves to the cytoplasm → phosphorylates CDC25C on Ser216 → binding to 14-3-3 → CDC25C does not enter the nucleus",
+         "de": "Aktiviertes ATR phosphoryliert Chk1 (Kern) → Chk1 ins Zytoplasma → phosphoryliert CDC25C an Ser216 → Bindung an 14-3-3 → CDC25C gelangt nicht in den Kern"
+        }
+       ],
+       [
+        {
+         "fr": "2. Maturation anormale des centrosomes",
+         "en": "2. Abnormal centrosome maturation",
+         "de": "2. Abnorme Zentrosomenreifung"
+        },
+        {
+         "fr": "PLK1 non activée → CDC25C non phosphorylée → pas d'activation du MPF",
+         "en": "PLK1 not activated → CDC25C not phosphorylated → no MPF activation",
+         "de": "PLK1 nicht aktiviert → CDC25C nicht phosphoryliert → keine MPF-Aktivierung"
+        }
+       ],
+       [
+        {
+         "fr": "3. Cassure de l'ADN",
+         "en": "3. DNA break",
+         "de": "3. DNA-Bruch"
+        },
+        {
+         "fr": "Comme en G1-S : ATM phosphoryle p53 → synthèse de p21 → blocage",
+         "en": "As in G1-S: ATM phosphorylates p53 → p21 synthesis → arrest",
+         "de": "Wie bei G1-S: ATM phosphoryliert p53 → p21-Synthese → Arrest"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "198 = « go » (PLK1, mitose) ; 216 = « stop » (Chk1, 14-3-3).",
+       "en": "198 = 'go' (PLK1, mitosis); 216 = 'stop' (Chk1, 14-3-3).",
+       "de": "198 = „los“ (PLK1, Mitose); 216 = „stopp“ (Chk1, 14-3-3)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "3.c Point de contrôle méta-anaphase (hors programme)",
+     "en": "3.c Metaphase-anaphase checkpoint (not examinable)",
+     "de": "3.c Metaphase-Anaphase-Kontrollpunkt (nicht prüfungsrelevant)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En situation normale, les chromosomes sont fixés aux microtubules grâce aux CENP-E des kinétochores (points d'ancrage au niveau des centromères), et APC/C-Cdc20 ubiquitinyle la sécurine : dégradation de la sécurine, activation de la séparase, dégradation des cohésines, séparation des chromatides sœurs, début de l'anaphase.",
+       "en": "Normally, chromosomes are attached to microtubules via CENP-E at the kinetochores (anchor points at the centromeres), and APC/C-Cdc20 ubiquitinates securin: securin degraded, separase activated, cohesins degraded, sister chromatids separate, anaphase begins.",
+       "de": "Normalerweise sind die Chromosomen über CENP-E an den Kinetochoren (Ankerpunkte an den Zentromeren) an Mikrotubuli gebunden, und APC/C-Cdc20 ubiquitiniert Securin: Securin-Abbau, Separase-Aktivierung, Cohesin-Abbau, Trennung der Schwesterchromatiden, Anaphasebeginn."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Fuseau anormal : chromosome non fixé",
+       "en": "Abnormal spindle: unattached chromosome",
+       "de": "Abnormale Spindel: nicht gebundenes Chromosom"
+      },
+      "steps": [
+       {
+        "fr": "CENP-E non lié aux microtubules",
+        "en": "CENP-E not bound to microtubules",
+        "de": "CENP-E nicht an Mikrotubuli gebunden"
+       },
+       {
+        "fr": "CENP-E interagit avec Bub1",
+        "en": "CENP-E interacts with Bub1",
+        "de": "CENP-E interagiert mit Bub1"
+       },
+       {
+        "fr": "Bub1 active Mad1, qui active Mad2",
+        "en": "Bub1 activates Mad1, which activates Mad2",
+        "de": "Bub1 aktiviert Mad1, das Mad2 aktiviert"
+       },
+       {
+        "fr": "Mad2 inhibe APC/C",
+        "en": "Mad2 inhibits APC/C",
+        "de": "Mad2 hemmt APC/C"
+       },
+       {
+        "fr": "Sécurine non dégradée, cohésines intactes",
+        "en": "Securin not degraded, cohesins intact",
+        "de": "Securin nicht abgebaut, Cohesine intakt"
+       },
+       {
+        "fr": "Blocage en métaphase : prévention des aneuploïdies",
+        "en": "Arrest in metaphase: prevents aneuploidy",
+        "de": "Arrest in der Metaphase: verhindert Aneuploidie"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Le blocage a lieu en métaphase (pas en anaphase) ; Mad2 inhibe (n'active pas) APC/C.",
+       "en": "The arrest is in metaphase (not anaphase); Mad2 inhibits (does not activate) APC/C.",
+       "de": "Der Arrest erfolgt in der Metaphase (nicht Anaphase); Mad2 hemmt (aktiviert nicht) APC/C."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Le cycle synchronise réplication de l'ADN et mitose ; il sert au développement et au renouvellement des tissus (neurones : G0 irréversible).",
+    "en": "The cycle synchronises DNA replication and mitosis; it serves development and tissue renewal (neurons: irreversible G0).",
+    "de": "Der Zyklus synchronisiert DNA-Replikation und Mitose; er dient Entwicklung und Gewebeerneuerung (Neuronen: irreversibles G0)."
+   },
+   {
+    "fr": "Durée variable : moelle < 24 h, peau 5–6 j, foie quelques mois ; HeLa : G1 8 h, S 6 h, G2 5 h, M 1 h.",
+    "en": "Variable length: marrow < 24 h, skin 5–6 d, liver months; HeLa: G1 8 h, S 6 h, G2 5 h, M 1 h.",
+    "de": "Variable Dauer: Knochenmark < 24 h, Haut 5–6 T, Leber Monate; HeLa: G1 8 h, S 6 h, G2 5 h, M 1 h."
+   },
+   {
+    "fr": "G1 = décision (S ou G0) ; S = réplication semi-conservative ; G2 = préparation ; mitose = 2 cellules identiques (≠ méiose).",
+    "en": "G1 = decision (S or G0); S = semi-conservative replication; G2 = preparation; mitosis = 2 identical cells (≠ meiosis).",
+    "de": "G1 = Entscheidung (S oder G0); S = semikonservative Replikation; G2 = Vorbereitung; Mitose = 2 identische Zellen (≠ Meiose)."
+   },
+   {
+    "fr": "Mitose : prophase, prométaphase, métaphase, anaphase, télophase, cytodiérèse.",
+    "en": "Mitosis: prophase, prometaphase, metaphase, anaphase, telophase, cytokinesis.",
+    "de": "Mitose: Prophase, Prometaphase, Metaphase, Anaphase, Telophase, Zytokinese."
+   },
+   {
+    "fr": "Cyclines + CDK activées par la CAK : D-CDK4/6 (G1), E-CDK2 (G1/S), A-CDK2 (S), B-CDK1 = MPF (G2/M).",
+    "en": "Cyclins + CDKs activated by CAK: D-CDK4/6 (G1), E-CDK2 (G1/S), A-CDK2 (S), B-CDK1 = MPF (G2/M).",
+    "de": "Cycline + CDKs, durch CAK aktiviert: D-CDK4/6 (G1), E-CDK2 (G1/S), A-CDK2 (S), B-CDK1 = MPF (G2/M)."
+   },
+   {
+    "fr": "Entrée en G1 : facteur de croissance → RTK → Ras → Raf → MEK → ERK ; arrêt par GAP, internalisation des récepteurs, phosphatases.",
+    "en": "G1 entry: growth factor → RTK → Ras → Raf → MEK → ERK; stopped by GAP, receptor internalisation, phosphatases.",
+    "de": "G1-Eintritt: Wachstumsfaktor → RTK → Ras → Raf → MEK → ERK; gestoppt durch GAP, Rezeptorinternalisierung, Phosphatasen."
+   },
+   {
+    "fr": "G1-S : D-CDK4/6 phosphoryle Rb → HDAC remplacée par HAT → E-CDK2 → phase S irréversible ; A-CDK2 empêche une 2e réplication.",
+    "en": "G1-S: D-CDK4/6 phosphorylates Rb → HDAC replaced by HAT → E-CDK2 → irreversible S phase; A-CDK2 prevents a 2nd replication.",
+    "de": "G1-S: D-CDK4/6 phosphoryliert Rb → HDAC durch HAT ersetzt → E-CDK2 → irreversible S-Phase; A-CDK2 verhindert eine 2. Replikation."
+   },
+   {
+    "fr": "G2-M : PLK1 → CDC25C (Ser198) → noyau → retire 2 phosphates du pré-MPF → MPF actif.",
+    "en": "G2-M: PLK1 → CDC25C (Ser198) → nucleus → removes 2 phosphates from pre-MPF → active MPF.",
+    "de": "G2-M: PLK1 → CDC25C (Ser198) → Kern → entfernt 2 Phosphate vom Prä-MPF → aktives MPF."
+   },
+   {
+    "fr": "Méta-anaphase : APC/C dégrade la sécurine → la séparase clive les cohésines.",
+    "en": "Meta-anaphase: APC/C degrades securin → separase cleaves cohesins.",
+    "de": "Meta-Anaphase: APC/C baut Securin ab → Separase spaltet Cohesine."
+   },
+   {
+    "fr": "3 points de contrôle (G1-S, G2-M, méta-anaphase) : correction ou apoptose.",
+    "en": "3 checkpoints (G1-S, G2-M, meta-anaphase): correction or apoptosis.",
+    "de": "3 Kontrollpunkte (G1-S, G2-M, Meta-Anaphase): Korrektur oder Apoptose."
+   },
+   {
+    "fr": "G1-S : ATM → p53 (libérée de MDM2) → p21 inhibe les cyclines-CDK.",
+    "en": "G1-S: ATM → p53 (freed from MDM2) → p21 inhibits cyclin-CDKs.",
+    "de": "G1-S: ATM → p53 (von MDM2 befreit) → p21 hemmt Cyclin-CDKs."
+   },
+   {
+    "fr": "G2-M : ATR → Chk1 → CDC25C Ser216 + 14-3-3 ; centrosomes anormaux → pas de PLK1 ; cassure → p53/p21.",
+    "en": "G2-M: ATR → Chk1 → CDC25C Ser216 + 14-3-3; abnormal centrosomes → no PLK1; break → p53/p21.",
+    "de": "G2-M: ATR → Chk1 → CDC25C Ser216 + 14-3-3; abnorme Zentrosomen → kein PLK1; Bruch → p53/p21."
+   },
+   {
+    "fr": "Fuseau : CENP-E libre → Bub1 → Mad1 → Mad2 inhibe APC/C → blocage en métaphase, prévient les aneuploïdies.",
+    "en": "Spindle: free CENP-E → Bub1 → Mad1 → Mad2 inhibits APC/C → metaphase arrest, prevents aneuploidy.",
+    "de": "Spindel: freies CENP-E → Bub1 → Mad1 → Mad2 hemmt APC/C → Metaphase-Arrest, verhindert Aneuploidie."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§1.a Phase S",
+    "claim": {
+     "fr": "Durée de S « caractéristique de chaque espèce quel que soit le type cellulaire ».",
+     "en": "S length 'characteristic of each species whatever the cell type'.",
+     "de": "S-Dauer „artspezifisch, unabhängig vom Zelltyp“."
+    },
+    "fix": {
+     "fr": "Simplification : la durée de S varie selon le type cellulaire et le stade (embryon précoce).",
+     "en": "Simplification: S length varies with cell type and stage (early embryo).",
+     "de": "Vereinfachung: die S-Dauer variiert mit Zelltyp und Stadium (früher Embryo)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§1 Introduction",
+    "claim": {
+     "fr": "Cellules cancéreuses : cycle < 24 h.",
+     "en": "Cancer cells: cycle < 24 h.",
+     "de": "Krebszellen: Zyklus < 24 h."
+    },
+    "fix": {
+     "fr": "Le cycle des cellules cancéreuses n'est pas forcément plus court ; c'est la perte de contrôle qui les caractérise.",
+     "en": "Cancer-cell cycles are not necessarily shorter; loss of control is what characterises them.",
+     "de": "Krebszellzyklen sind nicht unbedingt kürzer; kennzeichnend ist der Kontrollverlust."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§3.a",
+    "claim": {
+     "fr": "ATM activé « passe dans le cytoplasme » ; p53 « maintenue hors du noyau » par MDM2.",
+     "en": "Activated ATM 'moves to the cytoplasm'; p53 'kept out of the nucleus' by MDM2.",
+     "de": "Aktiviertes ATM „wandert ins Zytoplasma“; p53 von MDM2 „außerhalb des Kerns gehalten“."
+    },
+    "fix": {
+     "fr": "ATM agit surtout dans le noyau ; p53 fait la navette et MDM2 agit aussi dans le noyau.",
+     "en": "ATM acts mainly in the nucleus; p53 shuttles and MDM2 also acts in the nucleus.",
+     "de": "ATM wirkt vor allem im Kern; p53 pendelt, und MDM2 wirkt auch im Kern."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§2.c",
+    "claim": {
+     "fr": "Rb « fixée aux gènes » ; HAT = « activateur de la transcription ».",
+     "en": "Rb 'bound to genes'; HAT = 'transcription activator'.",
+     "de": "Rb „an Gene gebunden“; HAT = „Transkriptionsaktivator“."
+    },
+    "fix": {
+     "fr": "Rb séquestre le facteur E2F ; la HAT est un co-activateur qui acétyle les histones.",
+     "en": "Rb sequesters the factor E2F; HAT is a co-activator that acetylates histones.",
+     "de": "Rb hält den Faktor E2F fest; HAT ist ein Koaktivator, der Histone acetyliert."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
  "items": [
   {
    "id": "b14-0112",

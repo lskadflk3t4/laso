@@ -56,9 +56,9 @@
    "de": "SDS-PAGE: SDS (denaturiert, negative Ladung), DTT/β-Mercaptoethanol (reduziert Disulfidbrücken), Bromphenolblau (Laufmittelfront); unspezifische Färbung (Coomassie, Silbernitrat)."
   },
   {
-   "fr": "Séquençage : fragmentation (trypsine après Lys/Arg, chymotrypsine après aromatiques, CNBr après Met) puis méthode d’Edman (PITC, N-ter libre, ~50 AA max).",
-   "en": "Sequencing: fragmentation (trypsin after Lys/Arg, chymotrypsin after aromatics, CNBr after Met) then Edman method (PITC, free N-terminus, ~50 aa max).",
-   "de": "Sequenzierung: Fragmentierung (Trypsin nach Lys/Arg, Chymotrypsin nach Aromaten, BrCN nach Met), dann Edman-Abbau (PITC, freies N-Ende, max. ~50 AS)."
+   "fr": "Séquençage : fragmentation (trypsine après Lys/Arg, chymotrypsine après aromatiques, CNBr après Met) puis méthode d'Edman (PITC, N-ter libre, quelques dizaines d'AA au plus).",
+   "en": "Sequencing: fragmentation (trypsin after Lys/Arg, chymotrypsin after aromatics, CNBr after Met) then Edman degradation (PITC, free N-terminus, a few dozen AA at most).",
+   "de": "Sequenzierung: Fragmentierung (Trypsin nach Lys/Arg, Chymotrypsin nach Aromaten, BrCN nach Met), dann Edman-Abbau (PITC, freies N-Ende, höchstens einige Dutzend AS)."
   },
   {
    "fr": "Anticorps monoclonaux (hybridome) : un seul épitope ; polyclonaux (sérum) : plusieurs épitopes.",
@@ -2999,15 +2999,16 @@
     }
    ],
    "correct": [
+    0,
     1,
     3,
     4
    ],
    "why": [
     {
-     "fr": "Faux selon la justification de la correction : la séparation se fait en fonction de la masse moléculaire seulement.",
-     "en": "False according to the correction's justification: separation is by molecular mass only.",
-     "de": "Falsch laut Begründung der Korrektur: Die Trennung erfolgt nur nach der Molekülmasse."
+     "fr": "Vrai : en SDS-PAGE, la séparation se fait selon la taille, c'est-à-dire la masse moléculaire (même phrase notée VRAI au QCM 5A).",
+     "en": "True: in SDS-PAGE separation is by size, i.e. molecular mass (the same sentence is marked TRUE in MCQ 5A).",
+     "de": "Richtig: Bei der SDS-PAGE erfolgt die Trennung nach Größe, also nach Molekülmasse (derselbe Satz gilt in MC 5A als RICHTIG)."
     },
     {
      "fr": "Vrai : absorbance UV due aux acides aminés aromatiques, ou réactif coloré (ex. Bradford).",
@@ -3031,9 +3032,9 @@
     }
    ],
    "explain": {
-    "fr": "B, D et E sont vraies. La correction affiche « A, B, D et E » mais justifie A comme FAUX ; la clé est reconstruite à partir des justifications.",
-    "en": "B, D and E are true. The correction lists 'A, B, D and E' but justifies A as FALSE; the key is rebuilt from the justifications.",
-    "de": "B, D und E sind richtig. Die Korrektur nennt „A, B, D und E“, begründet A aber als FALSCH; der Schlüssel folgt den Begründungen."
+    "fr": "Réponses exactes : A, B, D et E (clé officielle). ⚠ La correction écrit « FAUX – séparation selon la masse moléculaire seulement » pour A tout en comptant A juste : cette mention est une erreur, A est vrai (taille ≈ masse en SDS-PAGE).",
+    "en": "Correct answers: A, B, D and E (official key). ⚠ The key writes 'FALSE – separation by molecular mass only' for A while counting A as correct: that label is an error, A is true (size ≈ mass in SDS-PAGE).",
+    "de": "Richtige Antworten: A, B, D und E (offizielle Lösung). ⚠ Die Lösung schreibt bei A „FALSCH – Trennung nur nach Molekülmasse“, zählt A aber als richtig: Diese Angabe ist ein Fehler, A ist richtig (Größe ≈ Masse bei SDS-PAGE)."
    },
    "id": "b11-0001"
   },
@@ -3430,9 +3431,9 @@
     }
    ],
    "explain": {
-    "fr": "Réponses exactes : C, D et E.",
-    "en": "Correct: C, D and E.",
-    "de": "Richtig: C, D und E."
+    "fr": "Réponses exactes : C, D et E. ⚠ « Toutes les protéines sont des antigènes » est la formule du cours ; plus exactement, une protéine est potentiellement antigénique (les protéines du soi sont normalement tolérées).",
+    "en": "Correct: C, D and E. ⚠ 'All proteins are antigens' is the course's wording; more precisely, a protein is potentially antigenic (self proteins are normally tolerated).",
+    "de": "Richtig: C, D und E. ⚠ „Alle Proteine sind Antigene“ ist die Kursformulierung; genauer ist ein Protein potenziell antigen (körpereigene Proteine werden normalerweise toleriert)."
    },
    "id": "b11-0006"
   },
@@ -3510,9 +3511,9 @@
     }
    ],
    "explain": {
-    "fr": "Réponses exactes : A, D et E.",
-    "en": "Correct: A, D and E.",
-    "de": "Richtig: A, D und E."
+    "fr": "Réponses exactes : A, D et E. ⚠ Le cours appelle « direct » l'ELISA en sandwich ; dans l'usage courant, l'ELISA direct = antigène fixé + Ac primaire directement couplé à l'enzyme. À l'examen, suivre la définition du cours. Et l'IHC détecte des antigènes dans les tissus (la correction dit à tort « des immunoglobulines »).",
+    "en": "Correct: A, D and E. ⚠ The course calls the sandwich ELISA 'direct'; in common usage, direct ELISA = coated antigen + primary Ab directly coupled to the enzyme. In the exam, follow the course definition. And IHC detects antigens in tissues (the key wrongly says 'immunoglobulins').",
+    "de": "Richtig: A, D und E. ⚠ Der Kurs nennt den Sandwich-ELISA „direkt“; üblicherweise bedeutet direkter ELISA = fixiertes Antigen + direkt enzymgekoppelter Primär-Ak. In der Prüfung der Kursdefinition folgen. Und die IHC weist Antigene in Geweben nach (die Lösung sagt fälschlich „Immunglobuline“)."
    },
    "id": "b11-0007"
   },
@@ -5008,9 +5009,9 @@
     }
    ],
    "explain": {
-    "fr": "Edman : PITC sur N-ter libre, coupure et lecture cycle par cycle, limité à ~50 acides aminés.",
-    "en": "Edman: PITC on free N-terminus, cleavage and reading cycle by cycle, limited to ~50 amino acids.",
-    "de": "Edman: PITC am freien N-Ende, Abspaltung und Ablesen Zyklus für Zyklus, begrenzt auf ~50 Aminosäuren."
+    "fr": "Edman : PITC sur N-ter libre, coupure et lecture cycle par cycle, limité à ~50 acides aminés. ⚠ Le cours dit « 50 premiers AA », la correction du QCM 1 « une trentaine » : en pratique quelques dizaines de résidus selon le rendement.",
+    "en": "Edman: PITC on free N-terminus, cleavage and reading cycle by cycle, limited to ~50 amino acids. ⚠ The course says 'first 50 AA', the key to MCQ 1 'about thirty': in practice a few dozen residues depending on yield.",
+    "de": "Edman: PITC am freien N-Ende, Abspaltung und Ablesen Zyklus für Zyklus, begrenzt auf ~50 Aminosäuren. ⚠ Der Kurs sagt „erste 50 AS“, die Lösung zu MC 1 „etwa dreißig“: praktisch einige Dutzend Reste je nach Ausbeute."
    },
    "id": "b11-0033"
   },
@@ -5030,9 +5031,9 @@
    },
    "options": [
     {
-     "fr": "Les anticorps ont une structure tertiaire en « Y »",
-     "en": "Antibodies have a Y-shaped tertiary structure",
-     "de": "Antikörper haben eine Y-förmige Tertiärstruktur"
+     "fr": "Les anticorps ont une forme en « Y »",
+     "en": "Antibodies are Y-shaped",
+     "de": "Antikörper sind Y-förmig"
     },
     {
      "fr": "On peut produire des anticorps dirigés contre d’autres anticorps",
@@ -5062,9 +5063,9 @@
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : forme en Y due à l'assemblage de 4 chaînes (2 lourdes + 2 légères), donc une structure quaternaire.",
+     "en": "True: Y shape due to the assembly of 4 chains (2 heavy + 2 light), hence a quaternary structure.",
+     "de": "Richtig: Y-Form durch Zusammenlagerung von 4 Ketten (2 schwere + 2 leichte), also eine Quartärstruktur."
     },
     {
      "fr": "Vrai : les anticorps sont des protéines donc des antigènes.",
@@ -5088,9 +5089,9 @@
     }
    ],
    "explain": {
-    "fr": "Monoclonal = un épitope (hybridome) ; polyclonal = mélange contre plusieurs épitopes (sérum).",
-    "en": "Monoclonal = one epitope (hybridoma); polyclonal = mixture against several epitopes (serum).",
-    "de": "Monoklonal = ein Epitop (Hybridom); polyklonal = Gemisch gegen mehrere Epitope (Serum)."
+    "fr": "Monoclonal = un épitope (hybridome) ; polyclonal = mélange contre plusieurs épitopes (sérum). ⚠ La fiche parle d'une « structure tertiaire en Y » ; en réalité, la forme en Y d'un anticorps (4 chaînes) est une structure quaternaire.",
+    "en": "Monoclonal = one epitope (hybridoma); polyclonal = mixture against several epitopes (serum). ⚠ The sheet speaks of a 'Y-shaped tertiary structure'; in fact an antibody's Y shape (4 chains) is a quaternary structure.",
+    "de": "Monoklonal = ein Epitop (Hybridom); polyklonal = Gemisch gegen mehrere Epitope (Serum). ⚠ Das Skript spricht von einer „Y-förmigen Tertiärstruktur“; tatsächlich ist die Y-Form eines Antikörpers (4 Ketten) eine Quartärstruktur."
    },
    "id": "b11-0034"
   },
@@ -5114,9 +5115,9 @@
     "de": "Eine an der Oberfläche eines Antigens (gefaltetes Protein) exponierte Determinante, die spezifisch von einem Antikörper erkannt wird."
    },
    "explain": {
-    "fr": "Toutes les protéines sont des antigènes et exposent des épitopes selon leur repliement.",
-    "en": "All proteins are antigens and expose epitopes depending on their folding.",
-    "de": "Alle Proteine sind Antigene und zeigen je nach Faltung Epitope."
+    "fr": "Toutes les protéines sont des antigènes et exposent des épitopes selon leur repliement. ⚠ Simplification du cours : une protéine est potentiellement antigénique.",
+    "en": "All proteins are antigens and expose epitopes depending on their folding. ⚠ Course simplification: a protein is potentially antigenic.",
+    "de": "Alle Proteine sind Antigene und zeigen je nach Faltung Epitope. ⚠ Vereinfachung des Kurses: Ein Protein ist potenziell antigen."
    },
    "id": "b11-0035"
   },
