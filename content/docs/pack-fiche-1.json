@@ -76,7 +76,4036 @@
    "de": "Evidenzstufen: randomisierte Studien (1, A) > Kohorte (2, B) > Fall-Kontroll (3, C) > Querschnitt (4, C)."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Santé publique – Épidémiologie analytique : études, biais, mesures d’association et causalité",
+   "en": "Public health – Analytical epidemiology: studies, biases, measures of association and causality",
+   "de": "Public Health – Analytische Epidemiologie: Studien, Bias, Assoziationsmaße und Kausalität"
+  },
+  "intro": {
+   "fr": "Ce chapitre explique comment l’épidémiologie analytique cherche les causes des maladies à partir d’observations. Tu y apprends à reconnaître et comparer les études transversales, cas-témoins et de cohorte, à calculer et lire un odds ratio ou un risque relatif, à repérer les biais et à ne pas confondre association et causalité. Ces notions sont la base de la lecture critique d’articles médicaux.",
+   "en": "This chapter explains how analytical epidemiology looks for the causes of diseases from observations. You learn to recognise and compare cross-sectional, case-control and cohort studies, to calculate and read an odds ratio or relative risk, to spot biases and not to confuse association with causality. These notions are the basis of critical reading of medical papers.",
+   "de": "Dieses Kapitel erklärt, wie die analytische Epidemiologie aus Beobachtungen die Ursachen von Krankheiten sucht. Du lernst, Querschnitts-, Fall-Kontroll- und Kohortenstudien zu erkennen und zu vergleichen, eine Odds Ratio oder ein relatives Risiko zu berechnen und zu lesen, Bias zu erkennen und Assoziation nicht mit Kausalität zu verwechseln. Diese Begriffe sind die Grundlage für das kritische Lesen medizinischer Artikel."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Capsule 1 – A) L’épidémiologie : définitions et utilité",
+     "en": "Capsule 1 – A) Epidemiology: definitions and uses",
+     "de": "Kapsel 1 – A) Epidemiologie: Definitionen und Nutzen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ce chapitre (notion 2 du programme de santé publique) a quatre objectifs : situer l’épidémiologie analytique, connaître les études transversales, cas-témoins et de cohorte (principes, avantages, limites), interpréter leurs mesures d’association en repérant les biais, et distinguer association statistique et causalité.",
+       "en": "This chapter (topic 2 of the public-health syllabus) has four goals: place analytical epidemiology, know cross-sectional, case-control and cohort studies (principles, strengths, limits), interpret their measures of association while spotting biases, and tell statistical association from causality.",
+       "de": "Dieses Kapitel (Thema 2 des Public-Health-Programms) hat vier Ziele: die analytische Epidemiologie einordnen, Querschnitts-, Fall-Kontroll- und Kohortenstudien kennen (Prinzip, Stärken, Grenzen), ihre Assoziationsmaße interpretieren und dabei Verzerrungen erkennen sowie statistische Assoziation von Kausalität unterscheiden."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Médecine clinique",
+        "en": "Clinical medicine",
+        "de": "Klinische Medizin"
+       },
+       {
+        "fr": "Épidémiologie",
+        "en": "Epidemiology",
+        "de": "Epidemiologie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Un individu malade",
+         "en": "One sick individual",
+         "de": "Ein kranker Mensch"
+        },
+        {
+         "fr": "Des groupes de malades ET de non-malades",
+         "en": "Groups of sick AND non-sick people",
+         "de": "Gruppen von Kranken UND Nicht-Kranken"
+        }
+       ],
+       [
+        {
+         "fr": "Diagnostic, traitement, suivi du patient",
+         "en": "Diagnosis, treatment, follow-up of the patient",
+         "de": "Diagnose, Behandlung, Verlaufskontrolle"
+        },
+        {
+         "fr": "Distribution des maladies et leurs déterminants dans la population",
+         "en": "Distribution of diseases and their determinants in the population",
+         "de": "Verteilung der Krankheiten und ihrer Determinanten in der Bevölkerung"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’OMS définit l’épidémiologie comme l’étude de la distribution des maladies et des invalidités dans les populations humaines, ainsi que des facteurs qui influencent cette distribution. Elle répond à : qui est touché, où, quand et pourquoi ? Le dictionnaire Le Robert insiste davantage sur les relations entre maladies et facteurs de risque.",
+       "en": "The WHO defines epidemiology as the study of the distribution of diseases and disabilities in human populations and of the factors that influence this distribution. It answers: who is affected, where, when and why? The Le Robert dictionary puts more weight on the relations between diseases and risk factors.",
+       "de": "Die WHO definiert Epidemiologie als Untersuchung der Verteilung von Krankheiten und Behinderungen in menschlichen Populationen sowie der Faktoren, die diese Verteilung beeinflussen. Sie beantwortet: Wer ist betroffen, wo, wann und warum? Das Wörterbuch Le Robert betont stärker die Beziehungen zwischen Krankheiten und Risikofaktoren."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple : l’étude des liens tabac – cancer du poumon a révélé un facteur de risque majeur et a orienté les politiques de santé publique (interdiction de fumer dans les lieux publics, hausse du prix du paquet, interdictions publicitaires).",
+       "en": "Example: studying the link between tobacco and lung cancer revealed a major risk factor and shaped public-health policy (smoking bans in public places, higher cigarette prices, advertising bans).",
+       "de": "Beispiel: Die Untersuchung des Zusammenhangs Tabak – Lungenkrebs deckte einen wichtigen Risikofaktor auf und prägte die Gesundheitspolitik (Rauchverbot in öffentlichen Räumen, höhere Zigarettenpreise, Werbeverbote)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "À quoi sert l’épidémiologie : la démarche",
+       "en": "What epidemiology is for: the sequence",
+       "de": "Wozu Epidemiologie dient: der Ablauf"
+      },
+      "steps": [
+       {
+        "fr": "Détecter un problème sanitaire (ex. hausse des cas)",
+        "en": "Detect a health problem (e.g. rising case numbers)",
+        "de": "Ein Gesundheitsproblem erkennen (z. B. steigende Fallzahlen)"
+       },
+       {
+        "fr": "Estimer son importance et son impact → études observationnelles descriptives",
+        "en": "Estimate its size and impact → descriptive observational studies",
+        "de": "Ausmaß und Auswirkung schätzen → deskriptive Beobachtungsstudien"
+       },
+       {
+        "fr": "Chercher causes et déterminants → études observationnelles analytiques",
+        "en": "Search for causes and determinants → analytical observational studies",
+        "de": "Ursachen und Determinanten suchen → analytische Beobachtungsstudien"
+       },
+       {
+        "fr": "Tester prévention ou traitement → études interventionnelles",
+        "en": "Test prevention or treatment → interventional studies",
+        "de": "Prävention oder Behandlung testen → Interventionsstudien"
+       }
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "COVID-19 : détecter le problème et ses variations dans le temps et l’espace, comprendre les facteurs de risque (sujets âgés, obèses), puis prévenir (confinements, puis vaccination).",
+        "en": "COVID-19: detect the problem and its variation over time and place, understand risk factors (elderly, obese people), then prevent (lockdowns, then vaccination).",
+        "de": "COVID-19: das Problem und seine zeitliche und räumliche Variation erkennen, Risikofaktoren verstehen (Ältere, Adipöse), dann vorbeugen (Lockdowns, dann Impfung)."
+       },
+       {
+        "fr": "Vagues de chaleur (la première grande en France en 2003) : surmortalité détectée aux urgences, identification des personnes âgées vivant seules comme plus exposées, puis prévention (hydratation).",
+        "en": "Heat waves (the first major one in France in 2003): excess mortality detected in emergency departments, elderly people living alone identified as more exposed, then prevention (hydration).",
+        "de": "Hitzewellen (die erste große in Frankreich 2003): Übersterblichkeit in Notaufnahmen erkannt, allein lebende Ältere als stärker exponiert identifiziert, dann Prävention (Flüssigkeitszufuhr)."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 1 – B) L’épidémiologie analytique et l’association exposition–maladie",
+     "en": "Capsule 1 – B) Analytical epidemiology and the exposure–disease association",
+     "de": "Kapsel 1 – B) Analytische Epidemiologie und die Assoziation Exposition–Krankheit"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’épidémiologie descriptive mesure et cartographie la fréquence et la répartition des maladies. L’épidémiologie analytique, elle, cherche les causes ou déterminants des maladies et des états de santé : elle estime des associations entre des expositions (facteurs de risque) et des résultats de santé.",
+       "en": "Descriptive epidemiology measures and maps the frequency and distribution of diseases. Analytical epidemiology looks for the causes or determinants of diseases and health states: it estimates associations between exposures (risk factors) and health outcomes.",
+       "de": "Die deskriptive Epidemiologie misst und kartiert Häufigkeit und Verteilung von Krankheiten. Die analytische Epidemiologie sucht Ursachen oder Determinanten von Krankheiten und Gesundheitszuständen: Sie schätzt Assoziationen zwischen Expositionen (Risikofaktoren) und Gesundheitsergebnissen."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Méthode 1 : des schémas d’études observationnelles (transversales, cas-témoins, de cohorte).",
+        "en": "Method 1: observational study designs (cross-sectional, case-control, cohort).",
+        "de": "Methode 1: beobachtende Studiendesigns (Querschnitt, Fall-Kontroll, Kohorte)."
+       },
+       {
+        "fr": "Méthode 2 : des analyses statistiques pour contrôler les biais et les facteurs de confusion.",
+        "en": "Method 2: statistical analyses to control biases and confounders.",
+        "de": "Methode 2: statistische Analysen zur Kontrolle von Bias und Störfaktoren."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Schéma de l’association exposition → maladie (d’après le Pr Duclos)",
+       "en": "Diagram of the exposure → disease association (after Prof. Duclos)",
+       "de": "Schema der Assoziation Exposition → Krankheit (nach Prof. Duclos)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect class=\"f2\" x=\"30\" y=\"115\" width=\"160\" height=\"50\" rx=\"10\"/>\n<rect class=\"f2\" x=\"410\" y=\"115\" width=\"160\" height=\"50\" rx=\"10\"/>\n<line class=\"s\" x1=\"190\" y1=\"140\" x2=\"405\" y2=\"140\" stroke-width=\"3\"/><polygon class=\"f1\" points=\"405,140 396,145 396,135\"/>\n<rect class=\"fl\" x=\"220\" y=\"15\" width=\"160\" height=\"44\" rx=\"8\"/>\n<rect class=\"fl\" x=\"220\" y=\"222\" width=\"160\" height=\"44\" rx=\"8\"/>\n<line class=\"s\" x1=\"260\" y1=\"59\" x2=\"140\" y2=\"112\" stroke-width=\"1.5\"/><polygon class=\"f1\" points=\"140,112 146,104 150,113\"/>\n<line class=\"s\" x1=\"340\" y1=\"59\" x2=\"460\" y2=\"112\" stroke-width=\"1.5\"/><polygon class=\"f1\" points=\"460,112 450,113 454,104\"/>\n<line class=\"s\" x1=\"260\" y1=\"222\" x2=\"140\" y2=\"168\" stroke-width=\"1.5\"/><polygon class=\"f1\" points=\"140,168 150,167 146,176\"/>\n<line class=\"s\" x1=\"340\" y1=\"222\" x2=\"460\" y2=\"168\" stroke-width=\"1.5\"/><polygon class=\"f1\" points=\"460,168 454,176 450,167\"/>\n<line class=\"s\" x1=\"300\" y1=\"59\" x2=\"300\" y2=\"222\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/>\n<circle class=\"f3\" cx=\"540\" cy=\"60\" r=\"24\"/>\n<line class=\"s\" x1=\"530\" y1=\"84\" x2=\"505\" y2=\"112\" stroke-width=\"1.5\"/><polygon class=\"f1\" points=\"505,112 507,102 515,109\"/>\n<text class=\"t\" x=\"110\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" data-k=\"e\"></text>\n<text class=\"t\" x=\"490\" y=\"145\" font-size=\"14\" text-anchor=\"middle\" data-k=\"m\"></text>\n<text class=\"t\" x=\"300\" y=\"42\" font-size=\"13\" text-anchor=\"middle\" data-k=\"x1\"></text>\n<text class=\"t\" x=\"300\" y=\"249\" font-size=\"13\" text-anchor=\"middle\" data-k=\"x2\"></text>\n<text class=\"t\" x=\"540\" y=\"65\" font-size=\"14\" text-anchor=\"middle\">H</text>\n<text class=\"tm\" x=\"308\" y=\"200\" font-size=\"12\" data-k=\"int\"></text>\n<text class=\"tm\" x=\"245\" y=\"132\" font-size=\"12\" text-anchor=\"middle\" data-k=\"q\"></text>\n</svg>",
+      "labels": {
+       "e": {
+        "fr": "Exposition E (t0)",
+        "en": "Exposure E (t0)",
+        "de": "Exposition E (t0)"
+       },
+       "m": {
+        "fr": "Maladie M (t1)",
+        "en": "Disease M (t1)",
+        "de": "Krankheit M (t1)"
+       },
+       "x1": {
+        "fr": "Facteur de confusion X1",
+        "en": "Confounder X1",
+        "de": "Störfaktor X1"
+       },
+       "x2": {
+        "fr": "Facteur de confusion X2",
+        "en": "Confounder X2",
+        "de": "Störfaktor X2"
+       },
+       "int": {
+        "fr": "interaction (pointillés)",
+        "en": "interaction (dotted)",
+        "de": "Interaktion (gestrichelt)"
+       },
+       "q": {
+        "fr": "effet direct ?",
+        "en": "direct effect?",
+        "de": "direkte Wirkung?"
+       }
+      },
+      "caption": {
+       "fr": "E précède M dans le temps. X1, X2 agissent sur E et M ; H = hasard.",
+       "en": "E comes before M in time. X1, X2 act on both E and M; H = chance.",
+       "de": "E geht M zeitlich voraus. X1, X2 wirken auf E und M; H = Zufall."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Facteurs de confusion (X1, X2) : variables qui influencent À LA FOIS l’exposition et la maladie. Ex. : le tabac quand on étudie alcool → cancer du poumon.",
+        "en": "Confounders (X1, X2): variables that influence BOTH exposure and disease. E.g. tobacco when studying alcohol → lung cancer.",
+        "de": "Störfaktoren (X1, X2): Variablen, die SOWOHL Exposition als auch Krankheit beeinflussen. Z. B. Tabak bei der Untersuchung Alkohol → Lungenkrebs."
+       },
+       {
+        "fr": "Interactions (flèches en pointillés) : effets combinés de plusieurs facteurs qui peuvent amplifier ou atténuer l’association E–M.",
+        "en": "Interactions (dotted arrows): combined effects of several factors that can amplify or weaken the E–M association.",
+        "de": "Interaktionen (gestrichelte Pfeile): kombinierte Effekte mehrerer Faktoren, die die E–M-Assoziation verstärken oder abschwächen können."
+       },
+       {
+        "fr": "Hasard (H) : ce qu’on ne connaît pas encore, ou qu’on connaît sans savoir le mesurer (erreurs d’interprétation, fluctuations aléatoires).",
+        "en": "Chance (H): what we do not know yet, or know but cannot measure (interpretation errors, random fluctuations).",
+        "de": "Zufall (H): was man noch nicht kennt oder kennt, aber nicht messen kann (Interpretationsfehler, zufällige Schwankungen)."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours définit les interactions comme « les effets combinés de plusieurs facteurs de confusion ». En réalité, une interaction (modification d’effet) signifie que l’effet de E sur M varie selon le niveau d’un troisième facteur ; c’est une notion distincte de la confusion.",
+       "en": "⚠ The course defines interactions as “the combined effects of several confounders”. Actually an interaction (effect modification) means that the effect of E on M varies with the level of a third factor; it is a different notion from confounding.",
+       "de": "⚠ Der Kurs definiert Interaktionen als „kombinierte Effekte mehrerer Störfaktoren“. Tatsächlich bedeutet Interaktion (Effektmodifikation), dass die Wirkung von E auf M je nach Ausprägung eines dritten Faktors variiert; das ist etwas anderes als Confounding."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Établir une relation causale directe E → M est particulièrement complexe : il faut contrôler biais et interactions par un schéma d’étude et une analyse adaptés.",
+       "en": "Establishing a direct causal relationship E → M is particularly complex: biases and interactions must be controlled by a suitable study design and analysis.",
+       "de": "Eine direkte kausale Beziehung E → M nachzuweisen ist besonders schwierig: Bias und Interaktionen müssen durch ein geeignetes Studiendesign und eine passende Analyse kontrolliert werden."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 1 – C) Les schémas d’études épidémiologiques",
+     "en": "Capsule 1 – C) Epidemiological study designs",
+     "de": "Kapsel 1 – C) Epidemiologische Studiendesigns"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un schéma d’étude est le « plan d’architecte » de l’étude : on le conçoit avant tout le reste. Il existe 2 grandes catégories : les études observationnelles (on observe sans modifier le cours des choses) et les études interventionnelles (on met en place une intervention et on évalue son impact et son efficacité).",
+       "en": "A study design is the “architect’s plan” of the study: it is drawn up before anything else. There are 2 broad categories: observational studies (we observe without changing the course of events) and interventional studies (we set up an intervention and evaluate its impact and efficacy).",
+       "de": "Ein Studiendesign ist der „Bauplan“ der Studie: Es wird vor allem anderen entworfen. Es gibt 2 große Kategorien: Beobachtungsstudien (man beobachtet, ohne den Lauf der Dinge zu verändern) und Interventionsstudien (man führt eine Intervention durch und bewertet Wirkung und Wirksamkeit)."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Classification des schémas d’études",
+       "en": "Classification of study designs",
+       "de": "Einteilung der Studiendesigns"
+      },
+      "root": {
+       "fr": "Études épidémiologiques",
+       "en": "Epidemiological studies",
+       "de": "Epidemiologische Studien"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Observationnelles : on observe sans modifier",
+         "en": "Observational: observe without changing",
+         "de": "Beobachtend: beobachten ohne Eingriff"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Descriptives : fréquence (transversale → prévalence ; longitudinale → incidence)",
+           "en": "Descriptive: frequency (cross-sectional → prevalence; longitudinal → incidence)",
+           "de": "Deskriptiv: Häufigkeit (Querschnitt → Prävalenz; longitudinal → Inzidenz)"
+          }
+         },
+         {
+          "label": {
+           "fr": "Analytiques = étiologiques : facteurs de risque, causes ; transversales ou longitudinales (rétrospectives / prospectives)",
+           "en": "Analytical = aetiological: risk factors, causes; cross-sectional or longitudinal (retrospective / prospective)",
+           "de": "Analytisch = ätiologisch: Risikofaktoren, Ursachen; Querschnitt oder longitudinal (retrospektiv / prospektiv)"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Interventionnelles : on modifie le cours des choses",
+         "en": "Interventional: change the course of events",
+         "de": "Interventionell: Lauf der Dinge verändern"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Évaluer l’impact et l’efficacité d’une intervention",
+           "en": "Evaluate the impact and efficacy of an intervention",
+           "de": "Wirkung und Wirksamkeit einer Intervention bewerten"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Choisir le schéma d’étude",
+       "en": "Choosing the study design",
+       "de": "Das Studiendesign wählen"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Option → schéma",
+        "en": "Option → design",
+        "de": "Option → Design"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Objectif poursuivi",
+         "en": "Aim",
+         "de": "Ziel"
+        },
+        {
+         "fr": "Proposer des hypothèses → descriptive ; tester une hypothèse → analytique ou interventionnelle",
+         "en": "Propose hypotheses → descriptive; test a hypothesis → analytical or interventional",
+         "de": "Hypothesen aufstellen → deskriptiv; Hypothese prüfen → analytisch oder interventionell"
+        }
+       ],
+       [
+        {
+         "fr": "Approche de l’investigateur",
+         "en": "Investigator’s approach",
+         "de": "Vorgehen des Untersuchers"
+        },
+        {
+         "fr": "Observation en population → observationnelle ; exposition contrôlée par l’investigateur → interventionnelle",
+         "en": "Observation in the population → observational; exposure controlled by the investigator → interventional",
+         "de": "Beobachtung in der Bevölkerung → beobachtend; vom Untersucher kontrollierte Exposition → interventionell"
+        }
+       ],
+       [
+        {
+         "fr": "Durée de suivi",
+         "en": "Follow-up duration",
+         "de": "Beobachtungsdauer"
+        },
+        {
+         "fr": "Ponctuelle → transversale ; période étendue → longitudinale",
+         "en": "One point in time → cross-sectional; extended period → longitudinal",
+         "de": "Punktuell → Querschnitt; längerer Zeitraum → longitudinal"
+        }
+       ],
+       [
+        {
+         "fr": "Recueil",
+         "en": "Data collection",
+         "de": "Erhebung"
+        },
+        {
+         "fr": "Inclusion des sujets et collecte des données : prospective ou rétrospective",
+         "en": "Inclusion of subjects and data collection: prospective or retrospective",
+         "de": "Einschluss der Probanden und Datenerhebung: prospektiv oder retrospektiv"
+        }
+       ],
+       [
+        {
+         "fr": "Population étudiée",
+         "en": "Population studied",
+         "de": "Untersuchte Population"
+        },
+        {
+         "fr": "Exhaustive (toute la population) ou échantillon représentatif (souvent privilégié)",
+         "en": "Exhaustive (whole population) or representative sample (often preferred)",
+         "de": "Vollerhebung (ganze Population) oder repräsentative Stichprobe (oft bevorzugt)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Étude transversale",
+        "en": "Cross-sectional study",
+        "de": "Querschnittsstudie"
+       },
+       {
+        "fr": "Étude longitudinale",
+        "en": "Longitudinal study",
+        "de": "Longitudinalstudie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Définition",
+         "en": "Definition",
+         "de": "Definition"
+        },
+        {
+         "fr": "Phénomène présent au moment de l’étude : image instantanée, une « coupe » à un moment précis",
+         "en": "Phenomenon present at the time of the study: a snapshot, a “slice” at one precise moment",
+         "de": "Zum Studienzeitpunkt vorhandenes Phänomen: Momentaufnahme, ein „Schnitt“ zu einem Zeitpunkt"
+        },
+        {
+         "fr": "Suivi de l’évolution d’une maladie ou d’un facteur de risque dans une même population au cours du temps à partir d’une date précise",
+         "en": "Follow-up of a disease or risk factor in the same population over time from a given date",
+         "de": "Verfolgung einer Krankheit oder eines Risikofaktors in derselben Population über die Zeit ab einem bestimmten Datum"
+        }
+       ],
+       [
+        {
+         "fr": "Organisation",
+         "en": "Organisation",
+         "de": "Organisation"
+        },
+        {
+         "fr": "Facile",
+         "en": "Easy",
+         "de": "Einfach"
+        },
+        {
+         "fr": "Difficile",
+         "en": "Difficult",
+         "de": "Schwierig"
+        }
+       ],
+       [
+        {
+         "fr": "Durée de suivi",
+         "en": "Follow-up",
+         "de": "Beobachtungsdauer"
+        },
+        {
+         "fr": "Ponctuelle",
+         "en": "One point in time",
+         "de": "Punktuell"
+        },
+        {
+         "fr": "Période",
+         "en": "Period",
+         "de": "Zeitraum"
+        }
+       ],
+       [
+        {
+         "fr": "Coût",
+         "en": "Cost",
+         "de": "Kosten"
+        },
+        {
+         "fr": "Réduit",
+         "en": "Low",
+         "de": "Gering"
+        },
+        {
+         "fr": "Important",
+         "en": "High",
+         "de": "Hoch"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Transversale",
+        "en": "Cross-sectional",
+        "de": "Querschnitt"
+       },
+       {
+        "fr": "Cas-témoins (longitudinale)",
+        "en": "Case-control (longitudinal)",
+        "de": "Fall-Kontroll (longitudinal)"
+       },
+       {
+        "fr": "Cohorte (longitudinale)",
+        "en": "Cohort (longitudinal)",
+        "de": "Kohorte (longitudinal)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Objectif",
+         "en": "Aim",
+         "de": "Ziel"
+        },
+        {
+         "fr": "Facteurs de risque, prévalence",
+         "en": "Risk factors, prevalence",
+         "de": "Risikofaktoren, Prävalenz"
+        },
+        {
+         "fr": "Facteurs de risque",
+         "en": "Risk factors",
+         "de": "Risikofaktoren"
+        },
+        {
+         "fr": "Facteurs de risque, incidence",
+         "en": "Risk factors, incidence",
+         "de": "Risikofaktoren, Inzidenz"
+        }
+       ],
+       [
+        {
+         "fr": "Population",
+         "en": "Population",
+         "de": "Population"
+        },
+        {
+         "fr": "Échantillon unique",
+         "en": "Single sample",
+         "de": "Eine Stichprobe"
+        },
+        {
+         "fr": "Cas et témoins",
+         "en": "Cases and controls",
+         "de": "Fälle und Kontrollen"
+        },
+        {
+         "fr": "Exposés vs non-exposés",
+         "en": "Exposed vs unexposed",
+         "de": "Exponierte vs. Nicht-Exponierte"
+        }
+       ],
+       [
+        {
+         "fr": "Temporalité",
+         "en": "Timing",
+         "de": "Zeitbezug"
+        },
+        {
+         "fr": "Instantané",
+         "en": "Snapshot",
+         "de": "Momentaufnahme"
+        },
+        {
+         "fr": "Rétrospectif",
+         "en": "Retrospective",
+         "de": "Retrospektiv"
+        },
+        {
+         "fr": "Prospectif ou rétrospectif",
+         "en": "Prospective or retrospective",
+         "de": "Prospektiv oder retrospektiv"
+        }
+       ],
+       [
+        {
+         "fr": "Coût et durée",
+         "en": "Cost and duration",
+         "de": "Kosten und Dauer"
+        },
+        {
+         "fr": "Faible",
+         "en": "Low",
+         "de": "Gering"
+        },
+        {
+         "fr": "Moyen",
+         "en": "Medium",
+         "de": "Mittel"
+        },
+        {
+         "fr": "Élevé",
+         "en": "High",
+         "de": "Hoch"
+        }
+       ],
+       [
+        {
+         "fr": "Niveau de preuve",
+         "en": "Level of evidence",
+         "de": "Evidenzniveau"
+        },
+        {
+         "fr": "Faible",
+         "en": "Low",
+         "de": "Niedrig"
+        },
+        {
+         "fr": "Moyen",
+         "en": "Medium",
+         "de": "Mittel"
+        },
+        {
+         "fr": "Élevé",
+         "en": "High",
+         "de": "Hoch"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Le choix dépend de la question de recherche, des ressources disponibles et du niveau de preuve souhaité.",
+       "en": "The choice depends on the research question, the resources available and the level of evidence wanted.",
+       "de": "Die Wahl hängt von der Forschungsfrage, den verfügbaren Ressourcen und dem gewünschten Evidenzniveau ab."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 1 – C5) La population étudiée",
+     "en": "Capsule 1 – C5) The population studied",
+     "de": "Kapsel 1 – C5) Die untersuchte Population"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Population cible : le groupe plus large auquel on veut extrapoler (généraliser) les résultats.",
+        "en": "Target population: the wider group to which we want to extrapolate (generalise) the results.",
+        "de": "Zielpopulation: die größere Gruppe, auf die man die Ergebnisse übertragen (verallgemeinern) will."
+       },
+       {
+        "fr": "Population source : le groupe réel dans lequel on prélève l’échantillon ; en général un sous-ensemble de la population cible qu’on espère représentatif.",
+        "en": "Source population: the real group from which the sample is drawn; usually a subset of the target population, hopefully representative.",
+        "de": "Quellpopulation: die reale Gruppe, aus der die Stichprobe gezogen wird; meist eine Teilmenge der Zielpopulation, die hoffentlich repräsentativ ist."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Population cible ⊃ population source ⊃ échantillon analysé",
+       "en": "Target population ⊃ source population ⊃ analysed sample",
+       "de": "Zielpopulation ⊃ Quellpopulation ⊃ analysierte Stichprobe"
+      },
+      "svg": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\">\n<ellipse class=\"fl\" cx=\"300\" cy=\"125\" rx=\"280\" ry=\"115\"/>\n<ellipse class=\"f2\" cx=\"330\" cy=\"135\" rx=\"180\" ry=\"80\" opacity=\"0.8\"/>\n<ellipse class=\"f3\" cx=\"360\" cy=\"145\" rx=\"70\" ry=\"38\"/>\n<text class=\"t\" x=\"70\" y=\"70\" font-size=\"14\" data-k=\"cible\"></text>\n<text class=\"t\" x=\"200\" y=\"100\" font-size=\"14\" data-k=\"source\"></text>\n<text class=\"t\" x=\"360\" y=\"150\" font-size=\"13\" text-anchor=\"middle\" data-k=\"ech\"></text>\n<text class=\"tm\" x=\"40\" y=\"200\" font-size=\"12\" data-k=\"ex\"></text>\n</svg>",
+      "labels": {
+       "cible": {
+        "fr": "Population cible",
+        "en": "Target population",
+        "de": "Zielpopulation"
+       },
+       "source": {
+        "fr": "Population source",
+        "en": "Source population",
+        "de": "Quellpopulation"
+       },
+       "ech": {
+        "fr": "Échantillon",
+        "en": "Sample",
+        "de": "Stichprobe"
+       },
+       "ex": {
+        "fr": "Ex. : femmes ménopausées → après critères de sélection → tirage au sort",
+        "en": "E.g. postmenopausal women → after selection criteria → random draw",
+        "de": "Z. B. postmenopausale Frauen → nach Auswahlkriterien → Zufallsauswahl"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple (fracture ostéoporotique) : la population cible pourrait être les femmes ménopausées. Les critères de sélection excluent ensuite les femmes jeunes, celles ayant un cancer ou une fracture traumatique (accident de la voie publique)… Si les critères d’inclusion et de non-inclusion sont trop restrictifs (une seule catégorie socioprofessionnelle, une seule région), les résultats ne pourront plus être généralisés à la population cible.",
+       "en": "Example (osteoporotic fracture): the target population could be postmenopausal women. Selection criteria then exclude young women, women with cancer or with a traumatic fracture (road accident)… If inclusion and non-inclusion criteria are too restrictive (one socio-professional category, one region), results can no longer be generalised to the target population.",
+       "de": "Beispiel (osteoporotische Fraktur): Zielpopulation könnten postmenopausale Frauen sein. Auswahlkriterien schließen dann junge Frauen, Frauen mit Krebs oder traumatischer Fraktur (Verkehrsunfall) aus … Sind Ein- und Ausschlusskriterien zu streng (nur eine Berufsgruppe, nur eine Region), lassen sich die Ergebnisse nicht mehr auf die Zielpopulation verallgemeinern."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La population finalement analysée doit être représentative de la population source. Deux approches : l’étude exhaustive (tous les individus de la population source) ou l’étude par échantillonnage (idéalement un tirage au sort dans la population source).",
+       "en": "The population finally analysed must be representative of the source population. Two approaches: the exhaustive study (every individual of the source population) or the sample study (ideally a random draw from the source population).",
+       "de": "Die letztlich analysierte Population muss für die Quellpopulation repräsentativ sein. Zwei Ansätze: Vollerhebung (alle Personen der Quellpopulation) oder Stichprobenstudie (idealerweise Zufallsauswahl aus der Quellpopulation)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Étude exhaustive",
+        "en": "Exhaustive study",
+        "de": "Vollerhebung"
+       },
+       {
+        "fr": "Étude par échantillon",
+        "en": "Sample study",
+        "de": "Stichprobenstudie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Représentativité",
+         "en": "Representativeness",
+         "de": "Repräsentativität"
+        },
+        {
+         "fr": "Parfaite",
+         "en": "Perfect",
+         "de": "Vollkommen"
+        },
+        {
+         "fr": "Attention aux biais",
+         "en": "Beware of bias",
+         "de": "Vorsicht vor Bias"
+        }
+       ],
+       [
+        {
+         "fr": "Taille de la population source",
+         "en": "Size of source population",
+         "de": "Größe der Quellpopulation"
+        },
+        {
+         "fr": "Petite",
+         "en": "Small",
+         "de": "Klein"
+        },
+        {
+         "fr": "Grande",
+         "en": "Large",
+         "de": "Groß"
+        }
+       ],
+       [
+        {
+         "fr": "Organisation",
+         "en": "Organisation",
+         "de": "Organisation"
+        },
+        {
+         "fr": "Difficile",
+         "en": "Difficult",
+         "de": "Schwierig"
+        },
+        {
+         "fr": "Plus facile",
+         "en": "Easier",
+         "de": "Einfacher"
+        }
+       ],
+       [
+        {
+         "fr": "Coût",
+         "en": "Cost",
+         "de": "Kosten"
+        },
+        {
+         "fr": "Important",
+         "en": "High",
+         "de": "Hoch"
+        },
+        {
+         "fr": "Réduit",
+         "en": "Low",
+         "de": "Gering"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 1 – D) Comment réaliser une étude analytique ?",
+     "en": "Capsule 1 – D) How to carry out an analytical study",
+     "de": "Kapsel 1 – D) Wie führt man eine analytische Studie durch?"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les 5 étapes d’une étude analytique",
+       "en": "The 5 steps of an analytical study",
+       "de": "Die 5 Schritte einer analytischen Studie"
+      },
+      "steps": [
+       {
+        "fr": "1. Formuler une question et identifier l’objectif (clair, pertinent, précis)",
+        "en": "1. Ask a question and identify the aim (clear, relevant, precise)",
+        "de": "1. Frage formulieren und Ziel festlegen (klar, relevant, präzise)"
+       },
+       {
+        "fr": "2. Définir la méthodologie : type d’étude et population",
+        "en": "2. Define the methods: study type and population",
+        "de": "2. Methodik festlegen: Studientyp und Population"
+       },
+       {
+        "fr": "3. Collecter les données : expositions, résultats de santé, facteurs de confusion (comportements, traitements, environnement…)",
+        "en": "3. Collect data: exposures, health outcomes, confounders (behaviours, treatments, environment…)",
+        "de": "3. Daten erheben: Expositionen, Gesundheitsergebnisse, Störfaktoren (Verhalten, Behandlungen, Umwelt …)"
+       },
+       {
+        "fr": "4. Analyser statistiquement le lien exposition – état de santé",
+        "en": "4. Statistically analyse the exposure – health link",
+        "de": "4. Den Zusammenhang Exposition – Gesundheit statistisch analysieren"
+       },
+       {
+        "fr": "5. Interpréter les résultats en tenant compte des biais potentiels",
+        "en": "5. Interpret the results taking potential biases into account",
+        "de": "5. Ergebnisse unter Berücksichtigung möglicher Bias interpretieren"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Item classique : « on interprète les résultats avant de collecter les facteurs de confusion » → FAUX. Les facteurs de confusion se recueillent à l’étape 3, l’interprétation tenant compte des biais est la dernière étape.",
+       "en": "Classic item: “results are interpreted before collecting confounders” → FALSE. Confounders are collected at step 3; interpretation accounting for bias is the last step.",
+       "de": "Klassisches Item: „Man interpretiert die Ergebnisse, bevor man Störfaktoren erhebt“ → FALSCH. Störfaktoren werden in Schritt 3 erhoben; die Interpretation unter Berücksichtigung von Bias ist der letzte Schritt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 2 – L’étude transversale",
+     "en": "Capsule 2 – The cross-sectional study",
+     "de": "Kapsel 2 – Die Querschnittsstudie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Définition : étude sur une population dans laquelle on recueille des informations une seule fois. C’est une photographie à un instant précis, sans suivi dans le temps. On inclut tous les sujets présents au moment de l’enquête, sans distinction préalable sur leur santé ou leur exposition, et on recueille simultanément 2 informations : l’exposition à un facteur et la présence ou non de la maladie.",
+       "en": "Definition: a study of a population in which information is collected only once. It is a snapshot at a precise moment, with no follow-up over time. All subjects present at the time of the survey are included, without prior selection on health or exposure, and 2 pieces of information are collected simultaneously: exposure to a factor and presence or absence of the disease.",
+       "de": "Definition: Studie an einer Population, in der Informationen nur einmal erhoben werden. Eine Momentaufnahme ohne zeitliche Nachbeobachtung. Eingeschlossen werden alle zum Erhebungszeitpunkt anwesenden Personen, ohne vorherige Auswahl nach Gesundheit oder Exposition, und es werden gleichzeitig 2 Informationen erhoben: Exposition gegenüber einem Faktor und Vorhandensein der Krankheit."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Étude transversale : une seule mesure, au présent",
+       "en": "Cross-sectional study: a single measurement, in the present",
+       "de": "Querschnittsstudie: eine einzige Messung, in der Gegenwart"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"30\" y1=\"150\" x2=\"575\" y2=\"150\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"575,150 566,155 566,145\"/>\n<line class=\"s\" x1=\"300\" y1=\"40\" x2=\"300\" y2=\"160\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<text class=\"tm\" x=\"120\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"past\"></text>\n<text class=\"tm\" x=\"300\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"now\"></text>\n<text class=\"tm\" x=\"480\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"fut\"></text><rect class=\"f3\" x=\"285\" y=\"50\" width=\"30\" height=\"90\" rx=\"6\"/>\n<text class=\"t\" x=\"330\" y=\"80\" font-size=\"13\" data-k=\"a\"></text>\n<text class=\"t\" x=\"330\" y=\"105\" font-size=\"13\" data-k=\"b\"></text></svg>",
+      "labels": {
+       "past": {
+        "fr": "Passé",
+        "en": "Past",
+        "de": "Vergangenheit"
+       },
+       "now": {
+        "fr": "Présent = début d’étude",
+        "en": "Present = study start",
+        "de": "Gegenwart = Studienbeginn"
+       },
+       "fut": {
+        "fr": "Futur",
+        "en": "Future",
+        "de": "Zukunft"
+       },
+       "a": {
+        "fr": "Exposition ?",
+        "en": "Exposure?",
+        "de": "Exposition?"
+       },
+       "b": {
+        "fr": "Maladie ?",
+        "en": "Disease?",
+        "de": "Krankheit?"
+       }
+      },
+      "caption": {
+       "fr": "E et M recueillies en même temps : pas de temporalité.",
+       "en": "E and M collected at the same time: no time sequence.",
+       "de": "E und M gleichzeitig erhoben: keine zeitliche Abfolge."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Intérêt : explorer des associations potentielles entre une exposition et une maladie, et générer des hypothèses pour des études plus approfondies (longitudinales). On compare exposés et non-exposés pour voir si la maladie y est plus fréquente.",
+       "en": "Purpose: explore potential associations between an exposure and a disease, and generate hypotheses for more in-depth (longitudinal) studies. Exposed and unexposed people are compared to see whether the disease is more frequent among the exposed.",
+       "de": "Zweck: mögliche Assoziationen zwischen einer Exposition und einer Krankheit erkunden und Hypothesen für vertiefte (longitudinale) Studien erzeugen. Man vergleicht Exponierte und Nicht-Exponierte, ob die Krankheit bei Exponierten häufiger ist."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Prévalence = nombre de malades présents / population totale étudiée (à un instant donné)",
+      "where": [],
+      "note": {
+       "fr": "Indicateur clé de l’étude transversale.",
+       "en": "Key indicator of the cross-sectional study.",
+       "de": "Schlüsselindikator der Querschnittsstudie."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple : activité physique et obésité (5000 adultes, questionnaire auto-administré)",
+       "en": "Example: physical activity and obesity (5000 adults, self-administered questionnaire)",
+       "de": "Beispiel: körperliche Aktivität und Adipositas (5000 Erwachsene, Selbstausfüller-Fragebogen)"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Obèse (M+), IMC ≥ 30 kg/m²",
+        "en": "Obese (D+), BMI ≥ 30 kg/m²",
+        "de": "Adipös (K+), BMI ≥ 30 kg/m²"
+       },
+       {
+        "fr": "Non obèse (M−)",
+        "en": "Not obese (D−)",
+        "de": "Nicht adipös (K−)"
+       },
+       {
+        "fr": "Total",
+        "en": "Total",
+        "de": "Gesamt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Manque d’activité (< 150 min/semaine) E+",
+         "en": "Lack of activity (< 150 min/week) E+",
+         "de": "Bewegungsmangel (< 150 min/Woche) E+"
+        },
+        {
+         "fr": "500",
+         "en": "500",
+         "de": "500"
+        },
+        {
+         "fr": "1500",
+         "en": "1500",
+         "de": "1500"
+        },
+        {
+         "fr": "2000",
+         "en": "2000",
+         "de": "2000"
+        }
+       ],
+       [
+        {
+         "fr": "Activité suffisante E−",
+         "en": "Sufficient activity E−",
+         "de": "Ausreichende Aktivität E−"
+        },
+        {
+         "fr": "300",
+         "en": "300",
+         "de": "300"
+        },
+        {
+         "fr": "2700",
+         "en": "2700",
+         "de": "2700"
+        },
+        {
+         "fr": "3000",
+         "en": "3000",
+         "de": "3000"
+        }
+       ],
+       [
+        {
+         "fr": "Total",
+         "en": "Total",
+         "de": "Gesamt"
+        },
+        {
+         "fr": "800",
+         "en": "800",
+         "de": "800"
+        },
+        {
+         "fr": "4200",
+         "en": "4200",
+         "de": "4200"
+        },
+        {
+         "fr": "5000",
+         "en": "5000",
+         "de": "5000"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Prévalence de l’obésité = 800 / 5000 = 16 %.",
+        "en": "Prevalence of obesity = 800 / 5000 = 16%.",
+        "de": "Prävalenz der Adipositas = 800 / 5000 = 16 %."
+       },
+       {
+        "fr": "OR = (500 × 2700) / (1500 × 300) = 1 350 000 / 450 000 = 3,0 : les personnes insuffisamment actives seraient plus souvent obèses.",
+        "en": "OR = (500 × 2700) / (1500 × 300) = 1,350,000 / 450,000 = 3.0: insufficiently active people would more often be obese.",
+        "de": "OR = (500 × 2700) / (1500 × 300) = 1.350.000 / 450.000 = 3,0: unzureichend Aktive wären häufiger adipös."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Causalité inverse : est-ce l’inactivité qui entraîne l’obésité, ou l’obésité qui réduit l’activité ? Une étude transversale ne peut pas le dire ; seules des études longitudinales montrent que l’exposition a précédé la maladie.",
+       "en": "Reverse causality: does inactivity cause obesity, or does obesity reduce activity? A cross-sectional study cannot tell; only longitudinal studies show that exposure came before disease.",
+       "de": "Umgekehrte Kausalität: Führt Bewegungsmangel zu Adipositas oder senkt Adipositas die Aktivität? Eine Querschnittsstudie kann das nicht klären; nur Longitudinalstudien zeigen, dass die Exposition der Krankheit vorausging."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le tableau du cours écrit « Obèse (IMC ≥ 30) » et « Non obèse (IMC ≤ 30) » : un IMC de 30 serait dans les deux colonnes. Il faut lire « non obèse : IMC < 30 ».",
+       "en": "⚠ The course table writes “Obese (BMI ≥ 30)” and “Not obese (BMI ≤ 30)”: a BMI of 30 would fall in both columns. Read “not obese: BMI < 30”.",
+       "de": "⚠ Die Kurstabelle schreibt „adipös (BMI ≥ 30)“ und „nicht adipös (BMI ≤ 30)“: Ein BMI von 30 fiele in beide Spalten. Richtig: „nicht adipös: BMI < 30“."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Avantages",
+        "en": "Strengths",
+        "de": "Stärken"
+       },
+       {
+        "fr": "Limites",
+        "en": "Limits",
+        "de": "Grenzen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Facile à mettre en œuvre",
+         "en": "Easy to carry out",
+         "de": "Leicht durchzuführen"
+        },
+        {
+         "fr": "Pas de prise en compte de la temporalité ; causalité inverse",
+         "en": "Time sequence not taken into account; reverse causality",
+         "de": "Zeitliche Abfolge unberücksichtigt; umgekehrte Kausalität"
+        }
+       ],
+       [
+        {
+         "fr": "Rapide et peu coûteuse",
+         "en": "Fast and cheap",
+         "de": "Schnell und kostengünstig"
+        },
+        {
+         "fr": "Faible niveau de preuve ; représentativité de l’échantillon à établir",
+         "en": "Low level of evidence; sample representativeness to be established",
+         "de": "Niedriges Evidenzniveau; Repräsentativität der Stichprobe nachzuweisen"
+        }
+       ],
+       [
+        {
+         "fr": "Permet d’estimer la prévalence",
+         "en": "Estimates prevalence",
+         "de": "Schätzt die Prävalenz"
+        },
+        {
+         "fr": "Ne permet pas d’estimer l’incidence",
+         "en": "Cannot estimate incidence",
+         "de": "Kann keine Inzidenz schätzen"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 3 – L’étude cas-témoins",
+     "en": "Capsule 3 – The case-control study",
+     "de": "Kapsel 3 – Die Fall-Kontroll-Studie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Définition : étude sur une population dans laquelle on recueille a posteriori des informations sur l’exposition passée à un ou plusieurs facteurs. On part du présent (malades = cas, non-malades = témoins), on interroge les participants et on analyse leurs données rétrospectivement pour savoir s’ils ont été exposés avant l’apparition de la maladie, puis on compare la fréquence d’exposition entre cas et témoins.",
+       "en": "Definition: a study of a population in which information on past exposure to one or more factors is collected retrospectively. We start from the present (sick = cases, non-sick = controls), question participants and analyse their data retrospectively to know whether they were exposed before disease onset, then compare exposure frequency between cases and controls.",
+       "de": "Definition: Studie an einer Population, in der nachträglich Informationen über frühere Exposition gegenüber einem oder mehreren Faktoren erhoben werden. Man startet in der Gegenwart (Kranke = Fälle, Nicht-Kranke = Kontrollen), befragt die Teilnehmer, analysiert ihre Daten rückblickend, ob sie vor Krankheitsbeginn exponiert waren, und vergleicht die Expositionshäufigkeit zwischen Fällen und Kontrollen."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Étude cas-témoins : on part de la maladie et on remonte vers l’exposition",
+       "en": "Case-control study: start from disease and look back to exposure",
+       "de": "Fall-Kontroll-Studie: von der Krankheit zurück zur Exposition"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"30\" y1=\"150\" x2=\"575\" y2=\"150\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"575,150 566,155 566,145\"/>\n<line class=\"s\" x1=\"300\" y1=\"40\" x2=\"300\" y2=\"160\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<text class=\"tm\" x=\"120\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"past\"></text>\n<text class=\"tm\" x=\"300\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"now\"></text>\n<text class=\"tm\" x=\"480\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"fut\"></text><rect class=\"f2\" x=\"310\" y=\"50\" width=\"120\" height=\"34\" rx=\"6\"/>\n<rect class=\"fl\" x=\"310\" y=\"96\" width=\"120\" height=\"34\" rx=\"6\"/>\n<line class=\"s\" x1=\"305\" y1=\"67\" x2=\"120\" y2=\"67\" stroke-width=\"2.5\"/><polygon class=\"f1\" points=\"120,67 129,62 129,72\"/>\n<line class=\"s\" x1=\"305\" y1=\"113\" x2=\"120\" y2=\"113\" stroke-width=\"2.5\"/><polygon class=\"f1\" points=\"120,113 129,108 129,118\"/>\n<text class=\"t\" x=\"370\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" data-k=\"a\"></text>\n<text class=\"t\" x=\"370\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" data-k=\"b\"></text>\n<text class=\"tm\" x=\"200\" y=\"60\" font-size=\"12\" text-anchor=\"middle\" data-k=\"c\"></text></svg>",
+      "labels": {
+       "past": {
+        "fr": "Passé",
+        "en": "Past",
+        "de": "Vergangenheit"
+       },
+       "now": {
+        "fr": "Présent = début d’étude",
+        "en": "Present = study start",
+        "de": "Gegenwart = Studienbeginn"
+       },
+       "fut": {
+        "fr": "Futur",
+        "en": "Future",
+        "de": "Zukunft"
+       },
+       "a": {
+        "fr": "Cas (M+)",
+        "en": "Cases (D+)",
+        "de": "Fälle (K+)"
+       },
+       "b": {
+        "fr": "Témoins (M−)",
+        "en": "Controls (D−)",
+        "de": "Kontrollen (K−)"
+       },
+       "c": {
+        "fr": "exposés ? (E+ / E−)",
+        "en": "exposed? (E+ / E−)",
+        "de": "exponiert? (E+ / E−)"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Indications : idéale pour une maladie rare ou une longue durée d’exposition avant la maladie (ex. lymphomes et herbicides ; cancer de la vessie et goudron chez les travailleurs de l’aluminium). Elle permet aussi d’explorer plusieurs hypothèses avant une cohorte. La mesure d’association est l’odds ratio (rapport de cotes), mesure indirecte, alors que la cohorte donne directement un risque relatif.",
+       "en": "Indications: ideal for a rare disease or a long exposure period before disease (e.g. lymphomas and herbicides; bladder cancer and tar in aluminium workers). It also allows several hypotheses to be explored before a cohort. The measure of association is the odds ratio, an indirect measure, whereas the cohort directly gives a relative risk.",
+       "de": "Indikationen: ideal bei seltener Krankheit oder langer Expositionsdauer vor der Krankheit (z. B. Lymphome und Herbizide; Blasenkrebs und Teer bei Aluminiumarbeitern). Sie erlaubt auch, mehrere Hypothesen vor einer Kohorte zu prüfen. Assoziationsmaß ist die Odds Ratio, ein indirektes Maß, während die Kohorte direkt ein relatives Risiko liefert."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Sélection des cas et des témoins",
+       "en": "Selecting cases and controls",
+       "de": "Auswahl von Fällen und Kontrollen"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Cas : atteints de la maladie, avec un diagnostic précis et standardisé. Piège : ne disposer que de cas prévalents (et non incidents) → biais de survie sélective (seuls les survivants sont étudiés, ex. cancers, maladies congénitales). De plus, les comportements des cas ont pu changer après le diagnostic.",
+        "en": "Cases: have the disease, with a precise, standardised diagnosis. Trap: having only prevalent (not incident) cases → selective survival bias (only survivors are studied, e.g. cancers, congenital diseases). Also, cases’ behaviour may have changed after diagnosis.",
+        "de": "Fälle: haben die Krankheit, mit präziser, standardisierter Diagnose. Falle: nur prävalente (statt inzidente) Fälle → selektiver Überlebensbias (nur Überlebende untersucht, z. B. Krebs, angeborene Krankheiten). Zudem kann sich das Verhalten der Fälle nach der Diagnose geändert haben."
+       },
+       {
+        "fr": "Témoins : indemnes de la maladie mais issus de la même population que les cas ; appariés aux cas (âge, sexe, autres facteurs de risque connus) pour éviter les biais de confusion. Idée : des individus qui auraient été des cas s’ils avaient développé la maladie.",
+        "en": "Controls: free of the disease but from the same population as the cases; matched to cases (age, sex, other known risk factors) to avoid confounding. Idea: individuals who would have been cases had they developed the disease.",
+        "de": "Kontrollen: frei von der Krankheit, aber aus derselben Population wie die Fälle; nach Alter, Geschlecht und anderen bekannten Risikofaktoren gematcht, um Confounding zu vermeiden. Idee: Personen, die Fälle wären, wenn sie erkrankt wären."
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple : café et infarctus du myocarde (400 personnes, consommation de café sur 20 ans)",
+       "en": "Example: coffee and myocardial infarction (400 people, coffee intake over 20 years)",
+       "de": "Beispiel: Kaffee und Herzinfarkt (400 Personen, Kaffeekonsum über 20 Jahre)"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Infarctus (M+)",
+        "en": "Infarction (D+)",
+        "de": "Infarkt (K+)"
+       },
+       {
+        "fr": "Pas d’infarctus (M−)",
+        "en": "No infarction (D−)",
+        "de": "Kein Infarkt (K−)"
+       },
+       {
+        "fr": "Total",
+        "en": "Total",
+        "de": "Gesamt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Café (E+)",
+         "en": "Coffee (E+)",
+         "de": "Kaffee (E+)"
+        },
+        {
+         "fr": "120",
+         "en": "120",
+         "de": "120"
+        },
+        {
+         "fr": "80",
+         "en": "80",
+         "de": "80"
+        },
+        {
+         "fr": "200",
+         "en": "200",
+         "de": "200"
+        }
+       ],
+       [
+        {
+         "fr": "Pas de café (E−)",
+         "en": "No coffee (E−)",
+         "de": "Kein Kaffee (E−)"
+        },
+        {
+         "fr": "80",
+         "en": "80",
+         "de": "80"
+        },
+        {
+         "fr": "120",
+         "en": "120",
+         "de": "120"
+        },
+        {
+         "fr": "200",
+         "en": "200",
+         "de": "200"
+        }
+       ],
+       [
+        {
+         "fr": "Total",
+         "en": "Total",
+         "de": "Gesamt"
+        },
+        {
+         "fr": "200",
+         "en": "200",
+         "de": "200"
+        },
+        {
+         "fr": "200",
+         "en": "200",
+         "de": "200"
+        },
+        {
+         "fr": "400",
+         "en": "400",
+         "de": "400"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le nombre de cas et de témoins est fixé par l’investigateur : la prévalence dans l’échantillon n’est pas celle de la population source. On résume donc le lien par un OR, pas par un RR. OR = (120 × 120) / (80 × 80) = 14 400 / 6 400 = 2,25 : les consommateurs de café auraient plus d’infarctus.",
+       "en": "The numbers of cases and controls are fixed by the investigator: prevalence in the sample is not that of the source population. The link is therefore summarised by an OR, not an RR. OR = (120 × 120) / (80 × 80) = 14,400 / 6,400 = 2.25: coffee drinkers would have more infarctions.",
+       "de": "Die Zahl der Fälle und Kontrollen legt der Untersucher fest: Die Prävalenz in der Stichprobe ist nicht die der Quellpopulation. Der Zusammenhang wird daher durch eine OR, nicht durch ein RR beschrieben. OR = (120 × 120) / (80 × 80) = 14.400 / 6.400 = 2,25: Kaffeetrinker hätten häufiger Infarkte."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours conclut « une personne consommant du café aurait plus d’infarctus ». En réalité un OR > 1 traduit une association, à confirmer par l’IC95 % et à discuter (biais, confusion) avant toute conclusion causale.",
+       "en": "⚠ The course concludes “a coffee drinker would have more infarctions”. Actually an OR > 1 shows an association, to be confirmed by the 95% CI and discussed (bias, confounding) before any causal conclusion.",
+       "de": "⚠ Der Kurs folgert „wer Kaffee trinkt, hätte mehr Infarkte“. Tatsächlich zeigt eine OR > 1 eine Assoziation, die durch das 95-%-KI bestätigt und (Bias, Confounding) diskutiert werden muss, bevor man kausal schließt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Avantages",
+        "en": "Strengths",
+        "de": "Stärken"
+       },
+       {
+        "fr": "Limites",
+        "en": "Limits",
+        "de": "Grenzen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Facile et peu coûteuse",
+         "en": "Easy and cheap",
+         "de": "Einfach und kostengünstig"
+        },
+        {
+         "fr": "Recueil rétrospectif : biais de classement (mémorisation)",
+         "en": "Retrospective collection: classification (recall) bias",
+         "de": "Retrospektive Erhebung: Klassifikationsbias (Erinnerung)"
+        }
+       ],
+       [
+        {
+         "fr": "Rapide ; durée indépendante du délai d’apparition de la maladie",
+         "en": "Fast; duration independent of disease latency",
+         "de": "Schnell; Dauer unabhängig von der Latenz"
+        },
+        {
+         "fr": "Difficile de constituer des témoins comparables : biais de sélection",
+         "en": "Hard to build comparable controls: selection bias",
+         "de": "Vergleichbare Kontrollen schwer zu finden: Selektionsbias"
+        }
+       ],
+       [
+        {
+         "fr": "Nombre de sujets relativement petit",
+         "en": "Relatively few subjects",
+         "de": "Relativ wenige Probanden"
+        },
+        {
+         "fr": "N’estime ni prévalence ni incidence",
+         "en": "Estimates neither prevalence nor incidence",
+         "de": "Schätzt weder Prävalenz noch Inzidenz"
+        }
+       ],
+       [
+        {
+         "fr": "Plusieurs expositions étudiables pour une même maladie",
+         "en": "Several exposures can be studied for one disease",
+         "de": "Mehrere Expositionen für eine Krankheit untersuchbar"
+        },
+        {
+         "fr": "Limitée à une maladie",
+         "en": "Limited to one disease",
+         "de": "Auf eine Krankheit beschränkt"
+        }
+       ],
+       [
+        {
+         "fr": "Idéale pour maladie rare et/ou longue latence",
+         "en": "Ideal for rare disease and/or long latency",
+         "de": "Ideal bei seltener Krankheit und/oder langer Latenz"
+        },
+        {
+         "fr": "Peu adaptée aux expositions rares",
+         "en": "Poorly suited to rare exposures",
+         "de": "Wenig geeignet für seltene Expositionen"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 4 – A) L’étude de cohorte",
+     "en": "Capsule 4 – A) The cohort study",
+     "de": "Kapsel 4 – A) Die Kohortenstudie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Définition : étude sur une population dans laquelle on recueille au cours du temps des informations sur la survenue d’une ou plusieurs maladies. On constitue un groupe exposé (ex. à un produit toxique) et un groupe non exposé, puis on les suit pour observer l’apparition de la maladie.",
+       "en": "Definition: a study of a population in which information on the occurrence of one or more diseases is collected over time. An exposed group (e.g. to a toxic product) and an unexposed group are formed, then followed to observe disease onset.",
+       "de": "Definition: Studie an einer Population, in der im Zeitverlauf Informationen über das Auftreten einer oder mehrerer Krankheiten erhoben werden. Man bildet eine exponierte Gruppe (z. B. gegenüber einem Giftstoff) und eine nicht exponierte Gruppe und beobachtet beide auf das Auftreten der Krankheit."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Cohorte : on part de l’exposition et on suit vers le futur",
+       "en": "Cohort: start from exposure and follow into the future",
+       "de": "Kohorte: von der Exposition ausgehend in die Zukunft verfolgen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"30\" y1=\"150\" x2=\"575\" y2=\"150\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"575,150 566,155 566,145\"/>\n<line class=\"s\" x1=\"300\" y1=\"40\" x2=\"300\" y2=\"160\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<text class=\"tm\" x=\"120\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"past\"></text>\n<text class=\"tm\" x=\"300\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"now\"></text>\n<text class=\"tm\" x=\"480\" y=\"180\" font-size=\"13\" text-anchor=\"middle\" data-k=\"fut\"></text><rect class=\"f2\" x=\"150\" y=\"50\" width=\"142\" height=\"34\" rx=\"6\"/>\n<rect class=\"fl\" x=\"150\" y=\"96\" width=\"142\" height=\"34\" rx=\"6\"/>\n<line class=\"s\" x1=\"295\" y1=\"67\" x2=\"480\" y2=\"67\" stroke-width=\"2.5\"/><polygon class=\"f1\" points=\"480,67 471,72 471,62\"/>\n<line class=\"s\" x1=\"295\" y1=\"113\" x2=\"480\" y2=\"113\" stroke-width=\"2.5\"/><polygon class=\"f1\" points=\"480,113 471,118 471,108\"/>\n<text class=\"t\" x=\"221\" y=\"72\" font-size=\"13\" text-anchor=\"middle\" data-k=\"a\"></text>\n<text class=\"t\" x=\"221\" y=\"118\" font-size=\"13\" text-anchor=\"middle\" data-k=\"b\"></text>\n<text class=\"tm\" x=\"490\" y=\"72\" font-size=\"12\" data-k=\"c\"></text>\n<text class=\"tm\" x=\"490\" y=\"118\" font-size=\"12\" data-k=\"c\"></text></svg>",
+      "labels": {
+       "past": {
+        "fr": "Passé",
+        "en": "Past",
+        "de": "Vergangenheit"
+       },
+       "now": {
+        "fr": "Présent = début d’étude",
+        "en": "Present = study start",
+        "de": "Gegenwart = Studienbeginn"
+       },
+       "fut": {
+        "fr": "Futur",
+        "en": "Future",
+        "de": "Zukunft"
+       },
+       "a": {
+        "fr": "Exposés (E+)",
+        "en": "Exposed (E+)",
+        "de": "Exponierte (E+)"
+       },
+       "b": {
+        "fr": "Non exposés (E−)",
+        "en": "Unexposed (E−)",
+        "de": "Nicht-Exponierte (E−)"
+       },
+       "c": {
+        "fr": "M+ / M− ?",
+        "en": "D+ / D−?",
+        "de": "K+ / K−?"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Elle mesure directement l’incidence (nouveaux cas) dans chaque groupe.",
+        "en": "It directly measures incidence (new cases) in each group.",
+        "de": "Sie misst direkt die Inzidenz (Neuerkrankungen) in jeder Gruppe."
+       },
+       {
+        "fr": "L’exposition est mesurée avant la maladie : pas de biais de mémorisation, mesure rigoureuse du risque.",
+        "en": "Exposure is measured before disease: no recall bias, rigorous risk measurement.",
+        "de": "Die Exposition wird vor der Krankheit gemessen: kein Erinnerungsbias, genaue Risikomessung."
+       },
+       {
+        "fr": "Limite majeure : perdus de vue et mortalité expérimentale.",
+        "en": "Major limit: loss to follow-up and experimental mortality.",
+        "de": "Hauptgrenze: Lost to follow-up und experimentelle Mortalität."
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "Incidence = nombre de nouveaux cas / nombre total d’individus suivis (sur une période)",
+      "where": [],
+      "note": {
+       "fr": "Les sujets suivis comptent au dénominateur qu’ils deviennent malades ou non.",
+       "en": "Subjects followed count in the denominator whether or not they become ill.",
+       "de": "Alle Beobachteten zählen im Nenner, ob sie erkranken oder nicht."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple : tabac et cancer du poumon (1000 fumeurs, 1000 non-fumeurs, 10 ans)",
+       "en": "Example: tobacco and lung cancer (1000 smokers, 1000 non-smokers, 10 years)",
+       "de": "Beispiel: Tabak und Lungenkrebs (1000 Raucher, 1000 Nichtraucher, 10 Jahre)"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Cancer (M+)",
+        "en": "Cancer (D+)",
+        "de": "Krebs (K+)"
+       },
+       {
+        "fr": "Pas de cancer (M−)",
+        "en": "No cancer (D−)",
+        "de": "Kein Krebs (K−)"
+       },
+       {
+        "fr": "Total",
+        "en": "Total",
+        "de": "Gesamt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Fumeurs (E+)",
+         "en": "Smokers (E+)",
+         "de": "Raucher (E+)"
+        },
+        {
+         "fr": "80",
+         "en": "80",
+         "de": "80"
+        },
+        {
+         "fr": "920",
+         "en": "920",
+         "de": "920"
+        },
+        {
+         "fr": "1000",
+         "en": "1000",
+         "de": "1000"
+        }
+       ],
+       [
+        {
+         "fr": "Non-fumeurs (E−)",
+         "en": "Non-smokers (E−)",
+         "de": "Nichtraucher (E−)"
+        },
+        {
+         "fr": "20",
+         "en": "20",
+         "de": "20"
+        },
+        {
+         "fr": "980",
+         "en": "980",
+         "de": "980"
+        },
+        {
+         "fr": "1000",
+         "en": "1000",
+         "de": "1000"
+        }
+       ],
+       [
+        {
+         "fr": "Total",
+         "en": "Total",
+         "de": "Gesamt"
+        },
+        {
+         "fr": "100",
+         "en": "100",
+         "de": "100"
+        },
+        {
+         "fr": "1900",
+         "en": "1900",
+         "de": "1900"
+        },
+        {
+         "fr": "2000",
+         "en": "2000",
+         "de": "2000"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "RR = incidence chez les exposés / incidence chez les non-exposés = (80/1000) / (20/1000) = 4,0 : les fumeurs ont 4 fois plus de risque de développer un cancer du poumon.",
+       "en": "RR = incidence in exposed / incidence in unexposed = (80/1000) / (20/1000) = 4.0: smokers have 4 times the risk of developing lung cancer.",
+       "de": "RR = Inzidenz bei Exponierten / Inzidenz bei Nicht-Exponierten = (80/1000) / (20/1000) = 4,0: Raucher haben ein 4-fach höheres Lungenkrebsrisiko."
+      }
+     },
+     {
+      "t": "timeline",
+      "title": {
+       "fr": "Cohortes célèbres",
+       "en": "Famous cohorts",
+       "de": "Berühmte Kohorten"
+      },
+      "events": [
+       {
+        "date": "1948/49",
+        "text": {
+         "fr": "Framingham (USA) : facteurs de risque cardiovasculaires",
+         "en": "Framingham (USA): cardiovascular risk factors",
+         "de": "Framingham (USA): kardiovaskuläre Risikofaktoren"
+        }
+       },
+       {
+        "date": "1951",
+        "text": {
+         "fr": "British Doctors’ Study (UK) : tabac et cancer du poumon",
+         "en": "British Doctors’ Study (UK): tobacco and lung cancer",
+         "de": "British Doctors’ Study (UK): Tabak und Lungenkrebs"
+        }
+       },
+       {
+        "date": "1967",
+        "text": {
+         "fr": "Étude prospective parisienne (France, cardiovasculaire) ; Whitehall I (UK, fonctionnaires)",
+         "en": "Paris Prospective Study (France, cardiovascular); Whitehall I (UK, civil servants)",
+         "de": "Pariser prospektive Studie (Frankreich, kardiovaskulär); Whitehall I (UK, Beamte)"
+        }
+       },
+       {
+        "date": "1976",
+        "text": {
+         "fr": "Nurses’ Health Study (USA) : pathologies chroniques",
+         "en": "Nurses’ Health Study (USA): chronic diseases",
+         "de": "Nurses’ Health Study (USA): chronische Krankheiten"
+        }
+       },
+       {
+        "date": "1982",
+        "text": {
+         "fr": "Physicians’ Health Study (USA) : pathologies chroniques",
+         "en": "Physicians’ Health Study (USA): chronic diseases",
+         "de": "Physicians’ Health Study (USA): chronische Krankheiten"
+        }
+       },
+       {
+        "date": "1985",
+        "text": {
+         "fr": "Whitehall II (UK) : inégalités sociales de santé",
+         "en": "Whitehall II (UK): social inequalities in health",
+         "de": "Whitehall II (UK): soziale Ungleichheit in der Gesundheit"
+        }
+       },
+       {
+        "date": "1989",
+        "text": {
+         "fr": "GAZEL (France) : salariés EDF/GDF, effet du travail sur la santé",
+         "en": "GAZEL (France): EDF/GDF employees, effect of work on health",
+         "de": "GAZEL (Frankreich): EDF/GDF-Beschäftigte, Wirkung der Arbeit auf die Gesundheit"
+        }
+       }
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Méga-cohortes généralistes et cohortes de femmes (milliers de personnes)",
+       "en": "General mega-cohorts and women’s cohorts (thousands of people)",
+       "de": "Allgemeine Mega-Kohorten und Frauenkohorten (Tausend Personen)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "All of Us (USA)",
+         "en": "All of Us (USA)",
+         "de": "All of Us (USA)"
+        },
+        "value": 1000,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "Million Women Study (UK)",
+         "en": "Million Women Study (UK)",
+         "de": "Million Women Study (UK)"
+        },
+        "value": 1000,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "UK Biobank",
+         "en": "UK Biobank",
+         "de": "UK Biobank"
+        },
+        "value": 500,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "EPIC (Europe)",
+         "en": "EPIC (Europe)",
+         "de": "EPIC (Europa)"
+        },
+        "value": 500,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "LifeGene (Suède)",
+         "en": "LifeGene (Sweden)",
+         "de": "LifeGene (Schweden)"
+        },
+        "value": 500,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "Constances (France)",
+         "en": "Constances (France)",
+         "de": "Constances (Frankreich)"
+        },
+        "value": 200,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "NAKO (Allemagne) / CONOR (Norvège)",
+         "en": "NAKO (Germany) / CONOR (Norway)",
+         "de": "NAKO (Deutschland) / CONOR (Norwegen)"
+        },
+        "value": 200,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "LifeLines (Pays-Bas)",
+         "en": "LifeLines (Netherlands)",
+         "de": "LifeLines (Niederlande)"
+        },
+        "value": 150,
+        "unit": "k"
+       },
+       {
+        "label": {
+         "fr": "E3N (France, femmes)",
+         "en": "E3N (France, women)",
+         "de": "E3N (Frankreich, Frauen)"
+        },
+        "value": 100,
+        "unit": "k"
+       }
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Cohortes de naissance : suivre dès la naissance pour comprendre les facteurs précoces (Birth Cohort UK, Epipage France).",
+        "en": "Birth cohorts: followed from birth to understand early factors (UK Birth Cohort, Epipage France).",
+        "de": "Geburtskohorten: ab Geburt verfolgt, um frühe Faktoren zu verstehen (UK Birth Cohort, Epipage Frankreich)."
+       },
+       {
+        "fr": "Cohortes cliniques en France : CKD-REIN, COMPARE, Hepather…",
+        "en": "Clinical cohorts in France: CKD-REIN, COMPARE, Hepather…",
+        "de": "Klinische Kohorten in Frankreich: CKD-REIN, COMPARE, Hepather …"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours date Framingham de 1949 ; la Framingham Heart Study a en réalité débuté en 1948. Il écrit aussi « CDK-rein » pour la cohorte CKD-REIN (Chronic Kidney Disease).",
+       "en": "⚠ The course dates Framingham to 1949; the Framingham Heart Study actually began in 1948. It also writes “CDK-rein” for the CKD-REIN cohort (Chronic Kidney Disease).",
+       "de": "⚠ Der Kurs datiert Framingham auf 1949; die Framingham Heart Study begann tatsächlich 1948. Außerdem schreibt er „CDK-rein“ für die Kohorte CKD-REIN (Chronic Kidney Disease)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Avantages",
+        "en": "Strengths",
+        "de": "Stärken"
+       },
+       {
+        "fr": "Limites",
+        "en": "Limits",
+        "de": "Grenzen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Adaptée aux expositions rares",
+         "en": "Suited to rare exposures",
+         "de": "Geeignet für seltene Expositionen"
+        },
+        {
+         "fr": "Perdus de vue, biais de non-participation",
+         "en": "Loss to follow-up, non-participation bias",
+         "de": "Lost to follow-up, Nicht-Teilnahme-Bias"
+        }
+       ],
+       [
+        {
+         "fr": "Étudie la séquence temporelle exposition → maladie",
+         "en": "Studies the time sequence exposure → disease",
+         "de": "Untersucht die zeitliche Abfolge Exposition → Krankheit"
+        },
+        {
+         "fr": "Non-exposés difficilement comparables aux exposés : biais de confusion",
+         "en": "Unexposed hard to make comparable to exposed: confounding",
+         "de": "Nicht-Exponierte schwer vergleichbar: Confounding"
+        }
+       ],
+       [
+        {
+         "fr": "Estime l’incidence et le risque relatif",
+         "en": "Estimates incidence and relative risk",
+         "de": "Schätzt Inzidenz und relatives Risiko"
+        },
+        {
+         "fr": "Difficile, longue et coûteuse",
+         "en": "Difficult, long and costly",
+         "de": "Schwierig, lang und teuer"
+        }
+       ],
+       [
+        {
+         "fr": "Associations avec plusieurs maladies",
+         "en": "Associations with several diseases",
+         "de": "Assoziationen mit mehreren Krankheiten"
+        },
+        {
+         "fr": "Limitée à une exposition",
+         "en": "Limited to one exposure",
+         "de": "Auf eine Exposition beschränkt"
+        }
+       ],
+       [
+        {
+         "fr": "Recueil prospectif",
+         "en": "Prospective data collection",
+         "de": "Prospektive Erhebung"
+        },
+        {
+         "fr": "Peu adaptée aux maladies rares",
+         "en": "Poorly suited to rare diseases",
+         "de": "Wenig geeignet für seltene Krankheiten"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 4 – B, C) Cohorte prospective ou historique ; cas-témoins ou cohorte ?",
+     "en": "Capsule 4 – B, C) Prospective or historical cohort; case-control or cohort?",
+     "de": "Kapsel 4 – B, C) Prospektive oder historische Kohorte; Fall-Kontroll oder Kohorte?"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Cohorte prospective : on classe la population selon l’exposition, puis on la suit dans le temps. Le suivi débute à la date de mise en place de l’enquête. Bonne relation temporelle, mais très longue et coûteuse.",
+        "en": "Prospective cohort: the population is classified by exposure, then followed over time. Follow-up starts on the date the survey is set up. Good time sequence, but very long and costly.",
+        "de": "Prospektive Kohorte: Die Population wird nach Exposition eingeteilt und dann im Zeitverlauf beobachtet. Die Nachbeobachtung beginnt mit dem Start der Erhebung. Gute zeitliche Abfolge, aber sehr lang und teuer."
+       },
+       {
+        "fr": "Cohorte rétrospective (historique) : utilise des données déjà existantes (archives médicales…) pour reconstruire l’histoire des sujets ; elle est définie dans le passé et le suivi se termine à la date du recueil. Plus rapide et moins coûteuse, mais limitée par la qualité et la disponibilité des données.",
+        "en": "Retrospective (historical) cohort: uses existing data (medical records…) to reconstruct the subjects’ history; it is defined in the past and follow-up ends on the date of data collection. Faster and cheaper, but limited by data quality and availability.",
+        "de": "Retrospektive (historische) Kohorte: nutzt vorhandene Daten (Krankenakten …), um die Geschichte der Probanden zu rekonstruieren; sie ist in der Vergangenheit definiert und die Nachbeobachtung endet mit dem Erhebungsdatum. Schneller und günstiger, aber durch Datenqualität und -verfügbarkeit begrenzt."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Exemple prématurité et handicap à 5 ans : enquête démarrée en 2015",
+       "en": "Example prematurity and disability at age 5: survey started in 2015",
+       "de": "Beispiel Frühgeburt und Behinderung mit 5 Jahren: Erhebung 2015 gestartet"
+      },
+      "svg": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"30\" y1=\"185\" x2=\"575\" y2=\"185\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"575,185 566,190 566,180\"/>\n<line class=\"s\" x1=\"120\" y1=\"178\" x2=\"120\" y2=\"192\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"30\" x2=\"300\" y2=\"192\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line class=\"s\" x1=\"480\" y1=\"178\" x2=\"480\" y2=\"192\" stroke-width=\"2\"/>\n<text class=\"tm\" x=\"120\" y=\"208\" font-size=\"13\" text-anchor=\"middle\">2010</text>\n<text class=\"tm\" x=\"300\" y=\"208\" font-size=\"13\" text-anchor=\"middle\">2015</text>\n<text class=\"tm\" x=\"480\" y=\"208\" font-size=\"13\" text-anchor=\"middle\">2020</text>\n<line class=\"s\" x1=\"300\" y1=\"70\" x2=\"475\" y2=\"70\" stroke-width=\"4\"/><polygon class=\"f1\" points=\"475,70 466,75 466,65\"/>\n<line class=\"s\" x1=\"120\" y1=\"135\" x2=\"295\" y2=\"135\" stroke-width=\"4\"/><polygon class=\"f1\" points=\"295,135 286,140 286,130\"/>\n<text class=\"t\" x=\"310\" y=\"60\" font-size=\"13\" data-k=\"p\"></text>\n<text class=\"t\" x=\"130\" y=\"123\" font-size=\"13\" data-k=\"r\"></text>\n<text class=\"tm\" x=\"310\" y=\"40\" font-size=\"12\" data-k=\"now\"></text>\n</svg>",
+      "labels": {
+       "p": {
+        "fr": "Prospective (suivi)",
+        "en": "Prospective (follow-up)",
+        "de": "Prospektiv (Verlauf)"
+       },
+       "r": {
+        "fr": "Rétrospective (dossiers)",
+        "en": "Retrospective (records)",
+        "de": "Retrospektiv (Akten)"
+       },
+       "now": {
+        "fr": "Début de l’enquête",
+        "en": "Survey start",
+        "de": "Beginn der Erhebung"
+       }
+      },
+      "caption": {
+       "fr": "Prospective : enfants prématurés nés en 2015, suivis jusqu’en 2020 sans savoir qui aura un handicap. Rétrospective : enfants nés en 2010 (5 ans en 2015) ; on regarde s’ils étaient prématurés et s’ils ont un handicap en 2015.",
+       "en": "Prospective: premature children born in 2015, followed to 2020 without knowing who will have a disability. Retrospective: children born in 2010 (aged 5 in 2015); we check whether they were premature and whether they have a disability in 2015.",
+       "de": "Prospektiv: 2015 geborene Frühgeborene, bis 2020 verfolgt, ohne zu wissen, wer eine Behinderung entwickelt. Retrospektiv: 2010 geborene Kinder (5 Jahre in 2015); man prüft, ob sie frühgeboren waren und 2015 eine Behinderung haben."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours oppose « cas-témoins rétrospectifs » et « cohorte à recueil prospectif » dans sa définition, puis décrit des cohortes rétrospectives. Une cohorte peut être prospective OU rétrospective ; ce qui la définit est l’inclusion selon l’exposition.",
+       "en": "⚠ The course contrasts “retrospective case-control” with “cohort with prospective collection” in its definition, then describes retrospective cohorts. A cohort can be prospective OR retrospective; what defines it is inclusion by exposure.",
+       "de": "⚠ Der Kurs stellt in seiner Definition „retrospektive Fall-Kontroll-Studie“ und „Kohorte mit prospektiver Erhebung“ gegenüber und beschreibt dann retrospektive Kohorten. Eine Kohorte kann prospektiv ODER retrospektiv sein; definierend ist der Einschluss nach Exposition."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Cas-témoins",
+        "en": "Case-control",
+        "de": "Fall-Kontroll"
+       },
+       {
+        "fr": "Cohorte",
+        "en": "Cohort",
+        "de": "Kohorte"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Définition",
+         "en": "Definition",
+         "de": "Definition"
+        },
+        {
+         "fr": "Comparer malades (cas) et non-malades (témoins) pour identifier une exposition passée",
+         "en": "Compare sick (cases) and non-sick (controls) to identify a past exposure",
+         "de": "Kranke (Fälle) und Nicht-Kranke (Kontrollen) vergleichen, um eine frühere Exposition zu finden"
+        },
+        {
+         "fr": "Suivre un groupe exposé et un non exposé pour observer la survenue d’une maladie",
+         "en": "Follow an exposed and an unexposed group to observe disease onset",
+         "de": "Exponierte und Nicht-Exponierte verfolgen, um Krankheitsauftreten zu beobachten"
+        }
+       ],
+       [
+        {
+         "fr": "But",
+         "en": "Aim",
+         "de": "Ziel"
+        },
+        {
+         "fr": "Identifier a posteriori un ou plusieurs facteurs de risque",
+         "en": "Identify one or more risk factors retrospectively",
+         "de": "Nachträglich einen oder mehrere Risikofaktoren finden"
+        },
+        {
+         "fr": "Étudier l’influence d’une exposition sur une ou plusieurs maladies",
+         "en": "Study the influence of an exposure on one or more diseases",
+         "de": "Einfluss einer Exposition auf eine oder mehrere Krankheiten untersuchen"
+        }
+       ],
+       [
+        {
+         "fr": "Recueil",
+         "en": "Collection",
+         "de": "Erhebung"
+        },
+        {
+         "fr": "Rétrospectif",
+         "en": "Retrospective",
+         "de": "Retrospektiv"
+        },
+        {
+         "fr": "Prospectif ou rétrospectif",
+         "en": "Prospective or retrospective",
+         "de": "Prospektiv oder retrospektiv"
+        }
+       ],
+       [
+        {
+         "fr": "Inclusion",
+         "en": "Inclusion",
+         "de": "Einschluss"
+        },
+        {
+         "fr": "Selon la maladie (présente = cas, absente = témoins)",
+         "en": "By disease (present = cases, absent = controls)",
+         "de": "Nach Krankheit (vorhanden = Fälle, fehlend = Kontrollen)"
+        },
+        {
+         "fr": "Selon l’exposition (exposés / non exposés)",
+         "en": "By exposure (exposed / unexposed)",
+         "de": "Nach Exposition (exponiert / nicht exponiert)"
+        }
+       ],
+       [
+        {
+         "fr": "Exposition étudiée",
+         "en": "Exposure studied",
+         "de": "Untersuchte Exposition"
+        },
+        {
+         "fr": "Fréquente, plusieurs à la fois",
+         "en": "Frequent, several at once",
+         "de": "Häufig, mehrere gleichzeitig"
+        },
+        {
+         "fr": "Rare, une seule à la fois",
+         "en": "Rare, one at a time",
+         "de": "Selten, jeweils eine"
+        }
+       ],
+       [
+        {
+         "fr": "Maladie étudiée",
+         "en": "Disease studied",
+         "de": "Untersuchte Krankheit"
+        },
+        {
+         "fr": "Rare, une seule à la fois",
+         "en": "Rare, one at a time",
+         "de": "Selten, jeweils eine"
+        },
+        {
+         "fr": "Fréquente, plusieurs à la fois",
+         "en": "Frequent, several at once",
+         "de": "Häufig, mehrere gleichzeitig"
+        }
+       ],
+       [
+        {
+         "fr": "Délai de survenue",
+         "en": "Latency",
+         "de": "Latenz"
+        },
+        {
+         "fr": "Long",
+         "en": "Long",
+         "de": "Lang"
+        },
+        {
+         "fr": "Court",
+         "en": "Short",
+         "de": "Kurz"
+        }
+       ],
+       [
+        {
+         "fr": "Nombre de sujets",
+         "en": "Number of subjects",
+         "de": "Probandenzahl"
+        },
+        {
+         "fr": "Moindre",
+         "en": "Smaller",
+         "de": "Geringer"
+        },
+        {
+         "fr": "Important",
+         "en": "Large",
+         "de": "Groß"
+        }
+       ],
+       [
+        {
+         "fr": "Risque de biais",
+         "en": "Risk of bias",
+         "de": "Bias-Risiko"
+        },
+        {
+         "fr": "Fort (sélection, mémoire, choix des témoins)",
+         "en": "High (selection, recall, choice of controls)",
+         "de": "Hoch (Selektion, Erinnerung, Kontrollwahl)"
+        },
+        {
+         "fr": "Faible (mais perdus de vue / mortalité expérimentale +++)",
+         "en": "Low (but loss to follow-up / experimental mortality +++)",
+         "de": "Gering (aber Lost to follow-up / experimentelle Mortalität +++)"
+        }
+       ],
+       [
+        {
+         "fr": "Mise en œuvre ; coût",
+         "en": "Implementation; cost",
+         "de": "Durchführung; Kosten"
+        },
+        {
+         "fr": "Rapide, facile ; modeste",
+         "en": "Fast, easy; modest",
+         "de": "Schnell, einfach; gering"
+        },
+        {
+         "fr": "Difficile, longue ; élevé",
+         "en": "Difficult, long; high",
+         "de": "Schwierig, lang; hoch"
+        }
+       ],
+       [
+        {
+         "fr": "Mesure d’association",
+         "en": "Measure of association",
+         "de": "Assoziationsmaß"
+        },
+        {
+         "fr": "Odds ratio (OR)",
+         "en": "Odds ratio (OR)",
+         "de": "Odds Ratio (OR)"
+        },
+        {
+         "fr": "Risque relatif (RR)",
+         "en": "Relative risk (RR)",
+         "de": "Relatives Risiko (RR)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Cas-témoins : on part de la Maladie (rare) et on remonte vers l’exposition → OR. Cohorte : on part de l’Exposition (rare) et on avance vers la maladie → RR.",
+       "en": "Case-control: start from the Disease (rare) and go back to exposure → OR. Cohort: start from the Exposure (rare) and move forward to disease → RR.",
+       "de": "Fall-Kontroll: von der Krankheit (selten) zurück zur Exposition → OR. Kohorte: von der Exposition (selten) vorwärts zur Krankheit → RR."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 5 – A) La notion de biais",
+     "en": "Capsule 5 – A) The notion of bias",
+     "de": "Kapsel 5 – A) Der Begriff Bias"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un biais est une erreur systématique, commise lors de la conception de l’étude ou de l’analyse de ses résultats, qui entraîne une estimation incorrecte de l’association exposition – maladie. Contrairement aux erreurs aléatoires, qui se compensent quand l’échantillon grandit, un biais ne disparaît pas avec l’effectif : il fausse les résultats même sur de très grands échantillons.",
+       "en": "A bias is a systematic error, made when designing the study or analysing its results, that leads to an incorrect estimate of the exposure – disease association. Unlike random errors, which cancel out as the sample grows, a bias does not disappear with sample size: it distorts results even in very large samples.",
+       "de": "Ein Bias ist ein systematischer Fehler bei Planung oder Auswertung einer Studie, der zu einer falschen Schätzung der Assoziation Exposition – Krankheit führt. Anders als zufällige Fehler, die sich mit wachsender Stichprobe ausgleichen, verschwindet ein Bias nicht mit der Stichprobengröße: Er verzerrt die Ergebnisse auch bei sehr großen Stichproben."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Conséquences : un biais peut masquer une association réelle, la renforcer ou en créer une de toutes pièces ; il fausse l’interprétation et remet en question les résultats.",
+       "en": "Consequences: a bias can hide a real association, strengthen it or create one out of nothing; it distorts interpretation and calls the results into question.",
+       "de": "Folgen: Ein Bias kann eine echte Assoziation verdecken, verstärken oder eine aus dem Nichts erzeugen; er verfälscht die Interpretation und stellt die Ergebnisse infrage."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Les trois grands types de biais",
+       "en": "The three main types of bias",
+       "de": "Die drei Hauptarten von Bias"
+      },
+      "root": {
+       "fr": "Biais",
+       "en": "Bias",
+       "de": "Bias"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Sélection : échantillonnage non représentatif",
+         "en": "Selection: non-representative sampling",
+         "de": "Selektion: nicht repräsentative Stichprobe"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Erreur a priori (conception) → difficile à corriger a posteriori",
+           "en": "A priori error (design) → hard to correct afterwards",
+           "de": "Fehler a priori (Planung) → nachträglich schwer korrigierbar"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Classement (information) : mauvaise mesure de E et/ou M",
+         "en": "Classification (information): mismeasurement of E and/or D",
+         "de": "Klassifikation (Information): Fehlmessung von E und/oder K"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Ex. sous-déclaration du tabac ; difficile à corriger a posteriori",
+           "en": "E.g. under-reporting of smoking; hard to correct afterwards",
+           "de": "Z. B. Untertreibung des Rauchens; nachträglich schwer korrigierbar"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Confusion : facteur externe lié à E et à M",
+         "en": "Confounding: external factor linked to E and D",
+         "de": "Confounding: externer Faktor, mit E und K verknüpft"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "« Nature des choses » → corrigeable a posteriori s’il est identifié et mesuré",
+           "en": "“Nature of things” → correctable afterwards if identified and measured",
+           "de": "„Natur der Dinge“ → nachträglich korrigierbar, wenn erkannt und gemessen"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "« Augmenter la taille de l’échantillon supprime les biais » → FAUX : cela réduit l’erreur aléatoire, pas l’erreur systématique.",
+       "en": "“Increasing sample size removes bias” → FALSE: it reduces random error, not systematic error.",
+       "de": "„Eine größere Stichprobe beseitigt Bias“ → FALSCH: Sie verringert den Zufallsfehler, nicht den systematischen Fehler."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 5 – B) Le biais de sélection",
+     "en": "Capsule 5 – B) Selection bias",
+     "de": "Kapsel 5 – B) Selektionsbias"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Erreur systématique due à un échantillonnage non représentatif : l’échantillon conduit à sous- ou surestimer la mesure d’association dans la population. Il peut survenir à deux moments.",
+       "en": "Systematic error due to non-representative sampling: the sample leads to under- or overestimating the measure of association in the population. It can arise at two moments.",
+       "de": "Systematischer Fehler durch nicht repräsentative Stichprobe: Die Stichprobe führt zur Unter- oder Überschätzung des Assoziationsmaßes in der Population. Er kann zu zwei Zeitpunkten auftreten."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Moment",
+        "en": "Moment",
+        "de": "Zeitpunkt"
+       },
+       {
+        "fr": "Principe",
+        "en": "Principle",
+        "de": "Prinzip"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Constitution initiale de l’échantillon (lié à E ou M)",
+         "en": "Initial sample constitution (linked to E or D)",
+         "de": "Bildung der Stichprobe (mit E oder K verknüpft)"
+        },
+        {
+         "fr": "L’association chez les inclus diffère de celle des sujets éligibles non inclus",
+         "en": "The association among those included differs from that among eligible non-included subjects",
+         "de": "Die Assoziation bei Eingeschlossenen unterscheidet sich von der bei geeigneten Nicht-Eingeschlossenen"
+        },
+        {
+         "fr": "Survie sélective des cas prévalents (cas-témoins, cancer) ; healthy worker effect des exposés (cohorte de travailleurs) ; non-réponse non aléatoire et inégale entre groupes",
+         "en": "Selective survival of prevalent cases (case-control, cancer); healthy worker effect in the exposed (worker cohort); non-random, unequal non-response between groups",
+         "de": "Selektives Überleben prävalenter Fälle (Fall-Kontroll, Krebs); Healthy-Worker-Effekt bei Exponierten (Arbeiterkohorte); nicht zufällige, ungleiche Nichtantwort zwischen Gruppen"
+        }
+       ],
+       [
+        {
+         "fr": "Suivi dans le temps : attrition (lié à E ou M)",
+         "en": "Follow-up over time: attrition (linked to E or D)",
+         "de": "Nachbeobachtung: Attrition (mit E oder K verknüpft)"
+        },
+        {
+         "fr": "L’association chez les sujets encore suivis diffère de celle des sujets plus suivis",
+         "en": "The association among those still followed differs from that among those lost",
+         "de": "Die Assoziation bei noch Beobachteten unterscheidet sich von der bei nicht mehr Beobachteten"
+        },
+        {
+         "fr": "Perdus de vue non aléatoires et inégaux entre groupes",
+         "en": "Non-random, unequal loss to follow-up between groups",
+         "de": "Nicht zufälliger, ungleicher Lost to follow-up zwischen Gruppen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple 1 – sélection initiale : pesticides et maladie de Parkinson (cas-témoins)",
+       "en": "Example 1 – initial selection: pesticides and Parkinson’s disease (case-control)",
+       "de": "Beispiel 1 – initiale Selektion: Pestizide und Parkinson (Fall-Kontroll)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Cas recrutés en neurologie hospitalière ; témoins issus d’une base de volontaires sains, moins exposés que la population générale. Exposition : 70 % des cas, 40 % des témoins → OR biaisé = (0,70/0,30) / (0,40/0,60) = 2,33 / 0,667 = 3,5. Avec des témoins représentatifs (50 % exposés) → OR réel = 2,33 / 1 = 2,3. Conséquence : surestimation de l’association.",
+       "en": "Cases recruited in hospital neurology; controls from a database of healthy volunteers, less exposed than the general population. Exposure: 70% of cases, 40% of controls → biased OR = (0.70/0.30) / (0.40/0.60) = 2.33 / 0.667 = 3.5. With representative controls (50% exposed) → true OR = 2.33 / 1 = 2.3. Consequence: overestimation of the association.",
+       "de": "Fälle aus der Krankenhausneurologie; Kontrollen aus einer Datenbank gesunder Freiwilliger, weniger exponiert als die Allgemeinbevölkerung. Exposition: 70 % der Fälle, 40 % der Kontrollen → verzerrte OR = (0,70/0,30) / (0,40/0,60) = 2,33 / 0,667 = 3,5. Mit repräsentativen Kontrollen (50 % exponiert) → wahre OR = 2,33 / 1 = 2,3. Folge: Überschätzung der Assoziation."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple 2 – attrition : diabète et infarctus (cohorte de 10 000 patients)",
+       "en": "Example 2 – attrition: diabetes and infarction (cohort of 10,000 patients)",
+       "de": "Beispiel 2 – Attrition: Diabetes und Infarkt (Kohorte von 10.000 Patienten)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Sans attrition : 600 infarctus chez 5000 diabétiques (12 %) et 300 chez 5000 non-diabétiques (6 %) → RR réel = 12/6 = 2,0. Avec perte de 30 % des diabétiques les plus à risque : 300 infarctus chez les 3500 restants (8,6 %) → RR biaisé = 8,6/6 ≈ 1,4. Conséquence : sous-estimation du RR.",
+       "en": "Without attrition: 600 infarctions in 5000 diabetics (12%) and 300 in 5000 non-diabetics (6%) → true RR = 12/6 = 2.0. With loss of 30% of the highest-risk diabetics: 300 infarctions among the remaining 3500 (8.6%) → biased RR = 8.6/6 ≈ 1.4. Consequence: underestimation of the RR.",
+       "de": "Ohne Attrition: 600 Infarkte bei 5000 Diabetikern (12 %) und 300 bei 5000 Nicht-Diabetikern (6 %) → wahres RR = 12/6 = 2,0. Bei Verlust von 30 % der Diabetiker mit höchstem Risiko: 300 Infarkte bei den verbleibenden 3500 (8,6 %) → verzerrtes RR = 8,6/6 ≈ 1,4. Folge: Unterschätzung des RR."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Effet des biais de sélection sur la mesure d’association",
+       "en": "Effect of selection bias on the measure of association",
+       "de": "Wirkung von Selektionsbias auf das Assoziationsmaß"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Parkinson : OR réel",
+         "en": "Parkinson: true OR",
+         "de": "Parkinson: wahre OR"
+        },
+        "value": 2.3,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Parkinson : OR biaisé (témoins volontaires)",
+         "en": "Parkinson: biased OR (volunteer controls)",
+         "de": "Parkinson: verzerrte OR (freiwillige Kontrollen)"
+        },
+        "value": 3.5,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Diabète : RR réel",
+         "en": "Diabetes: true RR",
+         "de": "Diabetes: wahres RR"
+        },
+        "value": 2.0,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Diabète : RR biaisé (attrition)",
+         "en": "Diabetes: biased RR (attrition)",
+         "de": "Diabetes: verzerrtes RR (Attrition)"
+        },
+        "value": 1.4,
+        "unit": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 5 – C) Le biais de classement",
+     "en": "Capsule 5 – C) Classification (misclassification) bias",
+     "de": "Kapsel 5 – C) Klassifikationsbias"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Erreur systématique dans la mesure de l’exposition ou de la maladie. Deux types selon que l’erreur diffère ou non entre les groupes comparés.",
+       "en": "Systematic error in measuring exposure or disease. Two types, depending on whether the error differs between the groups compared.",
+       "de": "Systematischer Fehler bei der Messung von Exposition oder Krankheit. Zwei Typen, je nachdem, ob sich der Fehler zwischen den verglichenen Gruppen unterscheidet."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Différentiel",
+        "en": "Differential",
+        "de": "Differenziell"
+       },
+       {
+        "fr": "Non différentiel",
+        "en": "Non-differential",
+        "de": "Nicht differenziell"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Cas-témoins",
+         "en": "Case-control",
+         "de": "Fall-Kontroll"
+        },
+        {
+         "fr": "Erreur de mesure de l’EXPOSITION différente chez malades et non-malades",
+         "en": "EXPOSURE measurement error differs between cases and non-cases",
+         "de": "Messfehler der EXPOSITION unterscheidet sich zwischen Kranken und Nicht-Kranken"
+        },
+        {
+         "fr": "Même erreur sur l’exposition chez malades et non-malades",
+         "en": "Same exposure error in cases and non-cases",
+         "de": "Gleicher Expositionsfehler bei Kranken und Nicht-Kranken"
+        }
+       ],
+       [
+        {
+         "fr": "Cohorte",
+         "en": "Cohort",
+         "de": "Kohorte"
+        },
+        {
+         "fr": "Erreur de mesure de la MALADIE différente chez exposés et non-exposés",
+         "en": "DISEASE measurement error differs between exposed and unexposed",
+         "de": "Messfehler der KRANKHEIT unterscheidet sich zwischen Exponierten und Nicht-Exponierten"
+        },
+        {
+         "fr": "Même erreur sur la maladie chez exposés et non-exposés",
+         "en": "Same disease error in exposed and unexposed",
+         "de": "Gleicher Krankheitsfehler bei Exponierten und Nicht-Exponierten"
+        }
+       ],
+       [
+        {
+         "fr": "Effet (selon le cours)",
+         "en": "Effect (per the course)",
+         "de": "Wirkung (laut Kurs)"
+        },
+        {
+         "fr": "Surestimation : OR/RR s’éloigne de 1",
+         "en": "Overestimation: OR/RR moves away from 1",
+         "de": "Überschätzung: OR/RR entfernt sich von 1"
+        },
+        {
+         "fr": "Sous-estimation : OR/RR tend vers 1 (dilution)",
+         "en": "Underestimation: OR/RR tends towards 1 (dilution)",
+         "de": "Unterschätzung: OR/RR strebt gegen 1 (Verdünnung)"
+        }
+       ],
+       [
+        {
+         "fr": "Risque",
+         "en": "Risk",
+         "de": "Risiko"
+        },
+        {
+         "fr": "Conclure à une relation qui n’existe pas",
+         "en": "Concluding a relationship that does not exist",
+         "de": "Eine nicht existierende Beziehung finden"
+        },
+        {
+         "fr": "Ne pas voir une relation qui existe réellement",
+         "en": "Missing a relationship that really exists",
+         "de": "Eine wirklich bestehende Beziehung übersehen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours écrit, pour l’erreur différentielle : « risque d’objectiver une relation maladie-exposition alors qu’elle existe réellement ». Il faut lire « alors qu’elle n’existe pas ». De plus, le cours présente l’erreur différentielle comme toujours surestimante ; en réalité elle peut biaiser dans les deux sens (seul le biais non différentiel d’une exposition binaire tire toujours vers 1).",
+       "en": "⚠ For differential error the course writes: “risk of showing a disease-exposure relationship while it really exists”. Read “while it does not exist”. Moreover the course presents differential error as always overestimating; in reality it can bias in either direction (only non-differential misclassification of a binary exposure always pulls towards 1).",
+       "de": "⚠ Für den differenziellen Fehler schreibt der Kurs: „Risiko, eine Krankheits-Expositions-Beziehung zu finden, obwohl sie wirklich existiert“. Gemeint ist „obwohl sie nicht existiert“. Zudem stellt der Kurs den differenziellen Fehler als stets überschätzend dar; tatsächlich kann er in beide Richtungen verzerren (nur nicht differenzielle Fehlklassifikation einer binären Exposition zieht immer gegen 1)."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple différentiel : biais de mémorisation (tabac et cancer du poumon, cas-témoins)",
+       "en": "Differential example: recall bias (tobacco and lung cancer, case-control)",
+       "de": "Differenzielles Beispiel: Erinnerungsbias (Tabak und Lungenkrebs, Fall-Kontroll)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les malades se souviennent mieux de leur tabagisme que les témoins sains : on surestime l’exposition des cas et on sous-estime celle des témoins. Réalité : 80 % des cas et 40 % des témoins exposés → OR = (0,8/0,2) / (0,4/0,6) = 4 / 0,667 = 6,0. Biaisé : 90 % des cas et 35 % des témoins → OR = (0,9/0,1) / (0,35/0,65) = 9 / 0,538 ≈ 16,7. Conséquence : surestimation de l’association.",
+       "en": "Patients remember their smoking better than healthy controls: cases’ exposure is overestimated and controls’ underestimated. Reality: 80% of cases and 40% of controls exposed → OR = (0.8/0.2) / (0.4/0.6) = 4 / 0.667 = 6.0. Biased: 90% of cases and 35% of controls → OR = (0.9/0.1) / (0.35/0.65) = 9 / 0.538 ≈ 16.7. Consequence: overestimation of the association.",
+       "de": "Kranke erinnern sich besser an ihr Rauchen als gesunde Kontrollen: Die Exposition der Fälle wird über-, die der Kontrollen unterschätzt. Realität: 80 % der Fälle und 40 % der Kontrollen exponiert → OR = (0,8/0,2) / (0,4/0,6) = 4 / 0,667 = 6,0. Verzerrt: 90 % der Fälle und 35 % der Kontrollen → OR = (0,9/0,1) / (0,35/0,65) = 9 / 0,538 ≈ 16,7. Folge: Überschätzung der Assoziation."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours donne OR biaisé = 10,5 ; avec 90 % et 35 % d’exposés, le calcul donne ≈ 16,7. La conclusion (surestimation) reste juste.",
+       "en": "⚠ The course gives biased OR = 10.5; with 90% and 35% exposed, the calculation gives ≈ 16.7. The conclusion (overestimation) still holds.",
+       "de": "⚠ Der Kurs nennt verzerrte OR = 10,5; mit 90 % und 35 % Exponierten ergibt die Rechnung ≈ 16,7. Die Schlussfolgerung (Überschätzung) bleibt richtig."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple non différentiel : pesticides et Alzheimer, questionnaire imprécis",
+       "en": "Non-differential example: pesticides and Alzheimer’s, imprecise questionnaire",
+       "de": "Nicht differenzielles Beispiel: Pestizide und Alzheimer, ungenauer Fragebogen"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’erreur touche autant exposés et non-exposés : elle réduit la différence entre groupes. Réalité : incidence 12 % vs 6 % → RR = 2,0. Biaisé : 10 % vs 5,8 % → RR ≈ 1,7. Conséquence : sous-estimation par dilution.",
+       "en": "The error affects exposed and unexposed alike: it reduces the difference between groups. Reality: incidence 12% vs 6% → RR = 2.0. Biased: 10% vs 5.8% → RR ≈ 1.7. Consequence: underestimation by dilution.",
+       "de": "Der Fehler betrifft Exponierte und Nicht-Exponierte gleich: Er verringert den Gruppenunterschied. Realität: Inzidenz 12 % vs. 6 % → RR = 2,0. Verzerrt: 10 % vs. 5,8 % → RR ≈ 1,7. Folge: Unterschätzung durch Verdünnung."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Biais de classement : valeurs réelles et biaisées",
+       "en": "Misclassification: true and biased values",
+       "de": "Fehlklassifikation: wahre und verzerrte Werte"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Tabac : OR réel",
+         "en": "Tobacco: true OR",
+         "de": "Tabak: wahre OR"
+        },
+        "value": 6.0,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Tabac : OR biaisé (calcul exact)",
+         "en": "Tobacco: biased OR (exact calculation)",
+         "de": "Tabak: verzerrte OR (exakte Rechnung)"
+        },
+        "value": 16.7,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Alzheimer : RR réel",
+         "en": "Alzheimer: true RR",
+         "de": "Alzheimer: wahres RR"
+        },
+        "value": 2.0,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Alzheimer : RR biaisé",
+         "en": "Alzheimer: biased RR",
+         "de": "Alzheimer: verzerrtes RR"
+        },
+        "value": 1.7,
+        "unit": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 5 – D, E) Le biais de confusion et la minimisation des biais",
+     "en": "Capsule 5 – D, E) Confounding bias and minimising bias",
+     "de": "Kapsel 5 – D, E) Confounding und Minimierung von Bias"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le biais de confusion est une distorsion de l’association réelle E – M expliquée, au moins en partie, par un facteur externe. Un facteur de confusion (âge, sexe, niveau socio-économique…) est lié à la fois à l’exposition (plus ou moins fréquent chez les exposés) et à la maladie (plus ou moins fréquent chez les malades). Il sous- ou surestime la force de l’association.",
+       "en": "Confounding is a distortion of the true E – D association explained, at least in part, by an external factor. A confounder (age, sex, socio-economic level…) is linked both to exposure (more or less frequent among the exposed) and to disease (more or less frequent among the sick). It under- or overestimates the strength of the association.",
+       "de": "Confounding ist eine Verzerrung der wahren E – K-Assoziation, die zumindest teilweise durch einen externen Faktor erklärt wird. Ein Störfaktor (Alter, Geschlecht, sozioökonomischer Status …) ist sowohl mit der Exposition (bei Exponierten mehr oder weniger häufig) als auch mit der Krankheit (bei Kranken mehr oder weniger häufig) verknüpft. Er unter- oder überschätzt die Stärke der Assoziation."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Exemple 1 : le tabac confond l’association alcool – cancer du poumon",
+       "en": "Example 1: tobacco confounds the alcohol – lung cancer association",
+       "de": "Beispiel 1: Tabak verzerrt die Assoziation Alkohol – Lungenkrebs"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\">\n<rect class=\"f2\" x=\"20\" y=\"30\" width=\"170\" height=\"50\" rx=\"10\"/>\n<rect class=\"f2\" x=\"410\" y=\"30\" width=\"170\" height=\"50\" rx=\"10\"/>\n<rect class=\"f3\" x=\"215\" y=\"165\" width=\"170\" height=\"50\" rx=\"10\"/>\n<line class=\"s\" x1=\"190\" y1=\"55\" x2=\"405\" y2=\"55\" stroke-width=\"2.5\" stroke-dasharray=\"7 5\"/><polygon class=\"f1\" points=\"405,55 396,60 396,50\"/>\n<line class=\"s\" x1=\"250\" y1=\"165\" x2=\"130\" y2=\"85\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"130,85 140,86 135,94\"/>\n<line class=\"s\" x1=\"350\" y1=\"165\" x2=\"470\" y2=\"85\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"470,85 465,94 460,86\"/>\n<text class=\"t\" x=\"105\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" data-k=\"e\"></text>\n<text class=\"t\" x=\"495\" y=\"60\" font-size=\"14\" text-anchor=\"middle\" data-k=\"m\"></text>\n<text class=\"t\" x=\"300\" y=\"195\" font-size=\"14\" text-anchor=\"middle\" data-k=\"c\"></text>\n<text class=\"tm\" x=\"298\" y=\"45\" font-size=\"12\" text-anchor=\"middle\" data-k=\"app\"></text>\n<text class=\"tm\" x=\"160\" y=\"140\" font-size=\"12\" text-anchor=\"end\" data-k=\"l1\"></text>\n<text class=\"tm\" x=\"440\" y=\"140\" font-size=\"12\" data-k=\"l2\"></text>\n</svg>",
+      "labels": {
+       "e": {
+        "fr": "Alcool (E)",
+        "en": "Alcohol (E)",
+        "de": "Alkohol (E)"
+       },
+       "m": {
+        "fr": "Cancer du poumon (M)",
+        "en": "Lung cancer (D)",
+        "de": "Lungenkrebs (K)"
+       },
+       "c": {
+        "fr": "Tabac (confusion)",
+        "en": "Tobacco (confounder)",
+        "de": "Tabak (Störfaktor)"
+       },
+       "app": {
+        "fr": "association apparente",
+        "en": "apparent association",
+        "de": "scheinbare Assoziation"
+       },
+       "l1": {
+        "fr": "les buveurs fument plus",
+        "en": "drinkers smoke more",
+        "de": "Trinker rauchen mehr"
+       },
+       "l2": {
+        "fr": "cause directe",
+        "en": "direct cause",
+        "de": "direkte Ursache"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Conséquences potentielles : biaise les comparaisons d’incidence ou de prévalence ; masque ou explique, totalement ou partiellement, une association.",
+        "en": "Potential consequences: biases comparisons of incidence or prevalence; hides or explains an association, fully or partly.",
+        "de": "Mögliche Folgen: verzerrt Vergleiche von Inzidenz oder Prävalenz; verdeckt oder erklärt eine Assoziation ganz oder teilweise."
+       },
+       {
+        "fr": "Exemple 1 : sans tenir compte du tabac, on conclurait à tort que l’alcool est un facteur de risque du cancer du poumon.",
+        "en": "Example 1: ignoring tobacco, one would wrongly conclude that alcohol is a risk factor for lung cancer.",
+        "de": "Beispiel 1: Ohne Berücksichtigung des Tabaks würde man fälschlich Alkohol als Risikofaktor für Lungenkrebs ansehen."
+       },
+       {
+        "fr": "Exemple 2 : tabac et infarctus. RR brut = 2,25 ; après stratification sur le sexe : RR ≈ 1,1 chez les hommes et ≈ 3,3 chez les femmes. Le sexe est lié au tabac et à l’infarctus : il faut stratifier ou ajuster sur le sexe.",
+        "en": "Example 2: smoking and infarction. Crude RR = 2.25; after stratifying by sex: RR ≈ 1.1 in men and ≈ 3.3 in women. Sex is linked to smoking and infarction: stratify or adjust for sex.",
+        "de": "Beispiel 2: Rauchen und Infarkt. Rohes RR = 2,25; nach Stratifizierung nach Geschlecht: RR ≈ 1,1 bei Männern und ≈ 3,3 bei Frauen. Geschlecht ist mit Rauchen und Infarkt verknüpft: nach Geschlecht stratifizieren oder adjustieren."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours présente l’exemple 2 comme une pure confusion et dit qu’on « risque de surestimer l’effet du tabac ». Des RR aussi différents selon le sexe (1,1 vs 3,3) traduisent surtout une interaction (modification d’effet) : le RR brut sous-estime l’effet chez les femmes et le surestime chez les hommes ; on présente alors des résultats par strate.",
+       "en": "⚠ The course presents example 2 as pure confounding and says one “risks overestimating the effect of smoking”. RRs this different by sex (1.1 vs 3.3) mainly reflect an interaction (effect modification): the crude RR underestimates the effect in women and overestimates it in men; results are then reported by stratum.",
+       "de": "⚠ Der Kurs stellt Beispiel 2 als reines Confounding dar und sagt, man „riskiere, die Wirkung des Rauchens zu überschätzen“. So unterschiedliche RR nach Geschlecht (1,1 vs. 3,3) sprechen vor allem für eine Interaktion (Effektmodifikation): Das rohe RR unterschätzt die Wirkung bei Frauen und überschätzt sie bei Männern; man berichtet dann stratumspezifisch."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Minimiser les biais",
+       "en": "Minimising bias",
+       "de": "Bias minimieren"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Biais",
+        "en": "Bias",
+        "de": "Bias"
+       },
+       {
+        "fr": "Moyens",
+        "en": "Means",
+        "de": "Mittel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Sélection",
+         "en": "Selection",
+         "de": "Selektion"
+        },
+        {
+         "fr": "Soumettre les groupes comparés au même phénomène de sélection (cas et témoins recrutés selon des critères similaires)",
+         "en": "Submit the compared groups to the same selection process (cases and controls recruited by similar criteria)",
+         "de": "Die verglichenen Gruppen demselben Auswahlprozess unterwerfen (Fälle und Kontrollen nach ähnlichen Kriterien rekrutieren)"
+        }
+       ],
+       [
+        {
+         "fr": "Classement",
+         "en": "Classification",
+         "de": "Klassifikation"
+        },
+        {
+         "fr": "Groupes comparables (coopération, mémoire, suivi médical) ; évaluation à l’aveugle de E ou M ; collecte standardisée ; définitions précises de E et M",
+         "en": "Comparable groups (cooperation, memory, medical follow-up); blinded assessment of E or D; standardised collection; precise definitions of E and D",
+         "de": "Vergleichbare Gruppen (Kooperation, Gedächtnis, ärztliche Betreuung); verblindete Erfassung von E oder K; standardisierte Erhebung; präzise Definitionen von E und K"
+        }
+       ],
+       [
+        {
+         "fr": "Confusion",
+         "en": "Confounding",
+         "de": "Confounding"
+        },
+        {
+         "fr": "Identifier et recueillir les facteurs potentiels ; restreindre l’inclusion (population homogène) ; apparier ; stratifier ; modèles multivariés ajustés",
+         "en": "Identify and collect potential confounders; restrict inclusion (homogeneous population); match; stratify; adjusted multivariable models",
+         "de": "Mögliche Störfaktoren erkennen und erheben; Einschluss beschränken (homogene Population); matchen; stratifizieren; adjustierte multivariable Modelle"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 6 – A) Odds ratio et risque relatif",
+     "en": "Capsule 6 – A) Odds ratio and relative risk",
+     "de": "Kapsel 6 – A) Odds Ratio und relatives Risiko"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les rapports de risques mesurent la force de l’association entre une exposition et une maladie et indiquent la possibilité d’un lien causal : un facteur augmente-t-il ou diminue-t-il le risque de maladie ?",
+       "en": "Risk ratios measure the strength of the association between an exposure and a disease and indicate a possible causal link: does a factor increase or decrease the risk of disease?",
+       "de": "Risikoverhältnisse messen die Stärke der Assoziation zwischen Exposition und Krankheit und deuten auf einen möglichen kausalen Zusammenhang hin: Erhöht oder senkt ein Faktor das Krankheitsrisiko?"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Malades M+",
+        "en": "Sick D+",
+        "de": "Kranke K+"
+       },
+       {
+        "fr": "Non-malades M−",
+        "en": "Non-sick D−",
+        "de": "Nicht-Kranke K−"
+       },
+       {
+        "fr": "Total",
+        "en": "Total",
+        "de": "Gesamt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Exposés E+",
+         "en": "Exposed E+",
+         "de": "Exponierte E+"
+        },
+        {
+         "fr": "a",
+         "en": "a",
+         "de": "a"
+        },
+        {
+         "fr": "b",
+         "en": "b",
+         "de": "b"
+        },
+        {
+         "fr": "E1 = a + b",
+         "en": "E1 = a + b",
+         "de": "E1 = a + b"
+        }
+       ],
+       [
+        {
+         "fr": "Non-exposés E−",
+         "en": "Unexposed E−",
+         "de": "Nicht-Exponierte E−"
+        },
+        {
+         "fr": "c",
+         "en": "c",
+         "de": "c"
+        },
+        {
+         "fr": "d",
+         "en": "d",
+         "de": "d"
+        },
+        {
+         "fr": "E0 = c + d",
+         "en": "E0 = c + d",
+         "de": "E0 = c + d"
+        }
+       ],
+       [
+        {
+         "fr": "Total",
+         "en": "Total",
+         "de": "Gesamt"
+        },
+        {
+         "fr": "M1",
+         "en": "M1",
+         "de": "M1"
+        },
+        {
+         "fr": "M0",
+         "en": "M0",
+         "de": "M0"
+        },
+        {
+         "fr": "N",
+         "en": "N",
+         "de": "N"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "OR = (a/b) / (c/d) = (a × d) / (b × c)        RR = (a/E1) / (c/E0)",
+      "where": [
+       {
+        "sym": "OR",
+        "text": {
+         "fr": "odds ratio = rapport de cotes (cas-témoins)",
+         "en": "odds ratio (case-control)",
+         "de": "Odds Ratio = Chancenverhältnis (Fall-Kontroll)"
+        }
+       },
+       {
+        "sym": "RR",
+        "text": {
+         "fr": "risque relatif = incidence E+ / incidence E− (cohorte)",
+         "en": "relative risk = incidence E+ / incidence E− (cohort)",
+         "de": "relatives Risiko = Inzidenz E+ / Inzidenz E− (Kohorte)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Valeur",
+        "en": "Value",
+        "de": "Wert"
+       },
+       {
+        "fr": "Interprétation",
+        "en": "Interpretation",
+        "de": "Interpretation"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "OR ou RR = 1",
+         "en": "OR or RR = 1",
+         "de": "OR oder RR = 1"
+        },
+        {
+         "fr": "Aucun rôle étiologique : pas d’association",
+         "en": "No aetiological role: no association",
+         "de": "Keine ätiologische Rolle: keine Assoziation"
+        }
+       ],
+       [
+        {
+         "fr": "OR ou RR > 1",
+         "en": "OR or RR > 1",
+         "de": "OR oder RR > 1"
+        },
+        {
+         "fr": "Facteur de risque (augmente la probabilité de maladie)",
+         "en": "Risk factor (increases the probability of disease)",
+         "de": "Risikofaktor (erhöht die Krankheitswahrscheinlichkeit)"
+        }
+       ],
+       [
+        {
+         "fr": "OR ou RR < 1",
+         "en": "OR or RR < 1",
+         "de": "OR oder RR < 1"
+        },
+        {
+         "fr": "Facteur protecteur (diminue la probabilité ; plus rare)",
+         "en": "Protective factor (decreases the probability; rarer)",
+         "de": "Schutzfaktor (senkt die Wahrscheinlichkeit; seltener)"
+        }
+       ],
+       [
+        {
+         "fr": "IC95 % n’incluant pas 1",
+         "en": "95% CI not including 1",
+         "de": "95-%-KI ohne die 1"
+        },
+        {
+         "fr": "Différence significative → on interprète l’ampleur",
+         "en": "Significant difference → interpret the magnitude",
+         "de": "Signifikanter Unterschied → Ausmaß interpretieren"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Lire un intervalle de confiance à 95 %",
+       "en": "Reading a 95% confidence interval",
+       "de": "Ein 95-%-Konfidenzintervall lesen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"40\" y1=\"190\" x2=\"560\" y2=\"190\" stroke-width=\"1.5\"/>\n<line class=\"s\" x1=\"130\" y1=\"20\" x2=\"130\" y2=\"195\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<text class=\"tm\" x=\"40\" y=\"212\" font-size=\"13\" text-anchor=\"middle\">0</text>\n<text class=\"tm\" x=\"130\" y=\"212\" font-size=\"13\" text-anchor=\"middle\">1</text>\n<text class=\"tm\" x=\"220\" y=\"212\" font-size=\"13\" text-anchor=\"middle\">2</text>\n<text class=\"tm\" x=\"310\" y=\"212\" font-size=\"13\" text-anchor=\"middle\">3</text>\n<text class=\"tm\" x=\"400\" y=\"212\" font-size=\"13\" text-anchor=\"middle\">4</text>\n<text class=\"tm\" x=\"490\" y=\"212\" font-size=\"13\" text-anchor=\"middle\">5</text>\n<line class=\"s\" x1=\"149\" y1=\"55\" x2=\"476\" y2=\"55\" stroke-width=\"3\"/><circle class=\"f1\" cx=\"258\" cy=\"55\" r=\"7\"/>\n<line class=\"s\" x1=\"112\" y1=\"110\" x2=\"476\" y2=\"110\" stroke-width=\"3\"/><circle class=\"f2\" cx=\"258\" cy=\"110\" r=\"7\"/>\n<line class=\"s\" x1=\"67\" y1=\"165\" x2=\"112\" y2=\"165\" stroke-width=\"3\"/><circle class=\"f3\" cx=\"90\" cy=\"165\" r=\"7\"/>\n<text class=\"t\" x=\"150\" y=\"40\" font-size=\"12\" data-k=\"a\"></text>\n<text class=\"t\" x=\"150\" y=\"95\" font-size=\"12\" data-k=\"b\"></text>\n<text class=\"t\" x=\"145\" y=\"170\" font-size=\"12\" data-k=\"c\"></text>\n</svg>",
+      "labels": {
+       "a": {
+        "fr": "RR 2,42, IC [1,21–4,85] : significatif",
+        "en": "RR 2.42, CI [1.21–4.85]: significant",
+        "de": "RR 2,42, KI [1,21–4,85]: signifikant"
+       },
+       "b": {
+        "fr": "RR 2,42, IC [0,8–4,85] : contient 1, non significatif",
+        "en": "RR 2.42, CI [0.8–4.85]: contains 1, not significant",
+        "de": "RR 2,42, KI [0,8–4,85]: enthält 1, nicht signifikant"
+       },
+       "c": {
+        "fr": "IC < 1 : protecteur",
+        "en": "CI < 1: protective",
+        "de": "KI < 1: protektiv"
+       }
+      },
+      "caption": {
+       "fr": "Point = RR estimé ; trait = IC95 %. Seul l’intervalle qui ne croise pas la ligne 1 est significatif.",
+       "en": "Dot = estimated RR; bar = 95% CI. Only an interval that does not cross the line at 1 is significant.",
+       "de": "Punkt = geschätztes RR; Balken = 95-%-KI. Nur ein Intervall, das die Linie bei 1 nicht schneidet, ist signifikant."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple : tabac et cancer de la vessie",
+       "en": "Example: tobacco and bladder cancer",
+       "de": "Beispiel: Tabak und Blasenkrebs"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Malades",
+        "en": "Sick",
+        "de": "Kranke"
+       },
+       {
+        "fr": "Non-malades",
+        "en": "Non-sick",
+        "de": "Nicht-Kranke"
+       },
+       {
+        "fr": "Total",
+        "en": "Total",
+        "de": "Gesamt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Exposés",
+         "en": "Exposed",
+         "de": "Exponierte"
+        },
+        {
+         "fr": "26",
+         "en": "26",
+         "de": "26"
+        },
+        {
+         "fr": "528",
+         "en": "528",
+         "de": "528"
+        },
+        {
+         "fr": "554",
+         "en": "554",
+         "de": "554"
+        }
+       ],
+       [
+        {
+         "fr": "Non-exposés",
+         "en": "Unexposed",
+         "de": "Nicht-Exponierte"
+        },
+        {
+         "fr": "11",
+         "en": "11",
+         "de": "11"
+        },
+        {
+         "fr": "555",
+         "en": "555",
+         "de": "555"
+        },
+        {
+         "fr": "566",
+         "en": "566",
+         "de": "566"
+        }
+       ],
+       [
+        {
+         "fr": "Total",
+         "en": "Total",
+         "de": "Gesamt"
+        },
+        {
+         "fr": "37",
+         "en": "37",
+         "de": "37"
+        },
+        {
+         "fr": "1083",
+         "en": "1083",
+         "de": "1083"
+        },
+        {
+         "fr": "1120",
+         "en": "1120",
+         "de": "1120"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "OR = (26 × 555) / (528 × 11) = 14 430 / 5 808 ≈ 2,48.",
+        "en": "OR = (26 × 555) / (528 × 11) = 14,430 / 5,808 ≈ 2.48.",
+        "de": "OR = (26 × 555) / (528 × 11) = 14.430 / 5.808 ≈ 2,48."
+       },
+       {
+        "fr": "RR = (26/554) / (11/566) ≈ 0,0469 / 0,0194 ≈ 2,41 (le cours arrondit à 2,42), IC95 % = [1,21 – 4,85].",
+        "en": "RR = (26/554) / (11/566) ≈ 0.0469 / 0.0194 ≈ 2.41 (the course rounds to 2.42), 95% CI = [1.21 – 4.85].",
+        "de": "RR = (26/554) / (11/566) ≈ 0,0469 / 0,0194 ≈ 2,41 (der Kurs rundet auf 2,42), 95-%-KI = [1,21 – 4,85]."
+       },
+       {
+        "fr": "L’IC ne contient pas 1 : RR significativement > 1, le tabac est un facteur de risque potentiel ; risque ≈ 2,4 fois plus élevé chez les fumeurs. Si l’IC contenait 1, le résultat serait compatible avec le hasard : pas de conclusion d’association significative.",
+        "en": "The CI does not contain 1: RR significantly > 1, tobacco is a potential risk factor; risk ≈ 2.4 times higher in smokers. If the CI contained 1, the result would be compatible with chance: no significant association can be concluded.",
+        "de": "Das KI enthält die 1 nicht: RR signifikant > 1, Tabak ist ein möglicher Risikofaktor; Risiko bei Rauchern ≈ 2,4-fach erhöht. Enthielte das KI die 1, wäre das Ergebnis mit Zufall vereinbar: keine signifikante Assoziation."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le RR ne s’estime que dans les études de cohorte. En cas-témoins, l’OR surestime le risque (il est plus éloigné de 1 que le RR), mais OR ≈ RR quand la maladie est rare (prévalence < 10 %).",
+       "en": "The RR can only be estimated in cohort studies. In case-control studies the OR overestimates the risk (it is further from 1 than the RR), but OR ≈ RR when the disease is rare (prevalence < 10%).",
+       "de": "Das RR lässt sich nur in Kohortenstudien schätzen. In Fall-Kontroll-Studien überschätzt die OR das Risiko (sie liegt weiter von 1 entfernt als das RR), aber OR ≈ RR bei seltener Krankheit (Prävalenz < 10 %)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours définit l’IC95 % comme « l’intervalle dans lequel il y a 95 % de chances de trouver la vraie valeur du RR » (et le QCM 5E le compte vrai). En toute rigueur, c’est la méthode de calcul qui, répétée sur de nombreux échantillons, produit des intervalles contenant la vraie valeur dans 95 % des cas.",
+       "en": "⚠ The course defines the 95% CI as “the interval with a 95% chance of containing the true RR” (and MCQ 5E scores it true). Strictly, it is the calculation method that, repeated over many samples, produces intervals containing the true value 95% of the time.",
+       "de": "⚠ Der Kurs definiert das 95-%-KI als „Intervall, in dem mit 95 % Wahrscheinlichkeit der wahre RR liegt“ (MC 5E wertet das als richtig). Streng genommen liefert das Berechnungsverfahren bei vielen Wiederholungen in 95 % der Fälle Intervalle, die den wahren Wert enthalten."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 6 – B) Impact de santé publique",
+     "en": "Capsule 6 – B) Public-health impact",
+     "de": "Kapsel 6 – B) Public-Health-Wirkung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un RR = 3 signifie qu’un sujet exposé a un risque 3 fois plus élevé d’être malade qu’un non-exposé, mais il ne dit pas combien de cas l’exposition provoque dans la population. D’autres indicateurs mesurent cet impact.",
+       "en": "An RR = 3 means an exposed subject has 3 times the risk of being ill compared with an unexposed one, but it does not say how many cases the exposure causes in the population. Other indicators measure this impact.",
+       "de": "Ein RR = 3 bedeutet, dass ein Exponierter ein 3-fach höheres Erkrankungsrisiko hat als ein Nicht-Exponierter, sagt aber nicht, wie viele Fälle die Exposition in der Bevölkerung verursacht. Andere Kennzahlen messen diese Wirkung."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "p = E1 / N ;  R(E+) = a / E1 ;  R(E−) = c / E0 ;  DR = R(E+) − R(E−)",
+      "where": [
+       {
+        "sym": "p",
+        "text": {
+         "fr": "prévalence de l’exposition dans la population",
+         "en": "prevalence of exposure in the population",
+         "de": "Expositionsprävalenz in der Bevölkerung"
+        }
+       },
+       {
+        "sym": "R(E+), R(E−)",
+        "text": {
+         "fr": "risque (incidence) de maladie chez les exposés / non-exposés",
+         "en": "risk (incidence) of disease in exposed / unexposed",
+         "de": "Krankheitsrisiko (Inzidenz) bei Exponierten / Nicht-Exponierten"
+        }
+       },
+       {
+        "sym": "DR",
+        "text": {
+         "fr": "différence de risque : différence absolue d’incidence",
+         "en": "risk difference: absolute difference in incidence",
+         "de": "Risikodifferenz: absoluter Inzidenzunterschied"
+        }
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "FE = (RR − 1) / RR        FA = p(RR − 1) / [1 + p(RR − 1)]",
+      "where": [
+       {
+        "sym": "FE",
+        "text": {
+         "fr": "fraction étiologique : part de la maladie des EXPOSÉS réellement due à l’exposition",
+         "en": "aetiological fraction: share of disease among the EXPOSED really due to exposure",
+         "de": "ätiologische Fraktion: Anteil der Krankheit bei EXPONIERTEN, der wirklich auf die Exposition zurückgeht"
+        }
+       },
+       {
+        "sym": "FA",
+        "text": {
+         "fr": "fraction attribuable : part des cas de TOUTE la population évitables si on supprimait le facteur",
+         "en": "attributable fraction: share of cases in the WHOLE population avoidable by removing the factor",
+         "de": "attributable Fraktion: Anteil der Fälle der GESAMTEN Bevölkerung, der ohne den Faktor vermeidbar wäre"
+        }
+       }
+      ],
+      "note": {
+       "fr": "La FA dépend de la prévalence de l’exposition p ; la FE n’en dépend pas.",
+       "en": "AF depends on exposure prevalence p; EF does not.",
+       "de": "Die AF hängt von der Expositionsprävalenz p ab; die EF nicht."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Exemple : traitement et mort subite",
+       "en": "Example: treatment and sudden death",
+       "de": "Beispiel: Behandlung und plötzlicher Tod"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "—",
+        "en": "—",
+        "de": "—"
+       },
+       {
+        "fr": "Mort subite",
+        "en": "Sudden death",
+        "de": "Plötzlicher Tod"
+       },
+       {
+        "fr": "Vivant",
+        "en": "Alive",
+        "de": "Lebend"
+       },
+       {
+        "fr": "Total",
+        "en": "Total",
+        "de": "Gesamt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Exposé au traitement",
+         "en": "Exposed to treatment",
+         "de": "Behandelt"
+        },
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "996",
+         "en": "996",
+         "de": "996"
+        },
+        {
+         "fr": "1 000",
+         "en": "1,000",
+         "de": "1.000"
+        }
+       ],
+       [
+        {
+         "fr": "Non exposé",
+         "en": "Unexposed",
+         "de": "Nicht behandelt"
+        },
+        {
+         "fr": "1 332",
+         "en": "1,332",
+         "de": "1.332"
+        },
+        {
+         "fr": "997 668",
+         "en": "997,668",
+         "de": "997.668"
+        },
+        {
+         "fr": "999 000",
+         "en": "999,000",
+         "de": "999.000"
+        }
+       ],
+       [
+        {
+         "fr": "Total",
+         "en": "Total",
+         "de": "Gesamt"
+        },
+        {
+         "fr": "1 336",
+         "en": "1,336",
+         "de": "1.336"
+        },
+        {
+         "fr": "998 664",
+         "en": "998,664",
+         "de": "998.664"
+        },
+        {
+         "fr": "1 000 000",
+         "en": "1,000,000",
+         "de": "1.000.000"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "R(E+) = 4/1000 = 0,4 % ; R(E−) = 1332/999 000 ≈ 0,133 % ; p = 1000/10⁶ = 0,1 %.",
+        "en": "R(E+) = 4/1000 = 0.4%; R(E−) = 1332/999,000 ≈ 0.133%; p = 1000/10⁶ = 0.1%.",
+        "de": "R(E+) = 4/1000 = 0,4 %; R(E−) = 1332/999.000 ≈ 0,133 %; p = 1000/10⁶ = 0,1 %."
+       },
+       {
+        "fr": "RR = 0,4 / 0,1333 = 3,00 ; OR = (4 × 997 668)/(996 × 1 332) ≈ 3,01 ; DR = 0,4 − 0,133 ≈ 0,27 %.",
+        "en": "RR = 0.4 / 0.1333 = 3.00; OR = (4 × 997,668)/(996 × 1,332) ≈ 3.01; RD = 0.4 − 0.133 ≈ 0.27%.",
+        "de": "RR = 0,4 / 0,1333 = 3,00; OR = (4 × 997.668)/(996 × 1.332) ≈ 3,01; RD = 0,4 − 0,133 ≈ 0,27 %."
+       },
+       {
+        "fr": "FE = (3 − 1)/3 ≈ 0,67 : environ 2/3 des morts subites des sujets traités sont attribuables au traitement.",
+        "en": "EF = (3 − 1)/3 ≈ 0.67: about 2/3 of sudden deaths in treated subjects are attributable to treatment.",
+        "de": "EF = (3 − 1)/3 ≈ 0,67: etwa 2/3 der plötzlichen Todesfälle bei Behandelten sind der Behandlung zuzuschreiben."
+       },
+       {
+        "fr": "FA = 0,001 × 2 / (1 + 0,002) ≈ 0,20 % : environ 2 morts subites sur 1000 survenant dans la population sont attribuables au traitement (exposition rare → faible impact populationnel).",
+        "en": "AF = 0.001 × 2 / (1 + 0.002) ≈ 0.20%: about 2 of every 1000 sudden deaths in the population are attributable to the treatment (rare exposure → small population impact).",
+        "de": "AF = 0,001 × 2 / (1 + 0,002) ≈ 0,20 %: etwa 2 von 1000 plötzlichen Todesfällen in der Bevölkerung sind der Behandlung zuzuschreiben (seltene Exposition → geringe Bevölkerungswirkung)."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours donne RR = 3,08, d’où FE = 0,68 et FA = 0,21 %. Le calcul exact donne RR = 0,4 % / 0,1333 % = 3,00, FE ≈ 0,67 et FA ≈ 0,20 %. (L’OR = 3,01 du cours est juste.)",
+       "en": "⚠ The course gives RR = 3.08, hence EF = 0.68 and AF = 0.21%. The exact calculation gives RR = 0.4% / 0.1333% = 3.00, EF ≈ 0.67 and AF ≈ 0.20%. (The course’s OR = 3.01 is correct.)",
+       "de": "⚠ Der Kurs nennt RR = 3,08 und daher EF = 0,68 und AF = 0,21 %. Exakt ergibt sich RR = 0,4 % / 0,1333 % = 3,00, EF ≈ 0,67 und AF ≈ 0,20 %. (Die OR = 3,01 des Kurses stimmt.)"
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 6 – C) Causalité en épidémiologie",
+     "en": "Capsule 6 – C) Causality in epidemiology",
+     "de": "Kapsel 6 – C) Kausalität in der Epidemiologie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La causalité est l’étude du lien entre une exposition et la survenue d’une maladie. Un facteur est « causal » si une modification de sa fréquence entraîne une modification de la fréquence de la maladie.",
+       "en": "Causality is the study of the link between an exposure and the occurrence of a disease. A factor is “causal” if a change in its frequency leads to a change in the frequency of the disease.",
+       "de": "Kausalität ist die Untersuchung des Zusammenhangs zwischen einer Exposition und dem Auftreten einer Krankheit. Ein Faktor ist „kausal“, wenn eine Änderung seiner Häufigkeit eine Änderung der Krankheitshäufigkeit bewirkt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Situation",
+        "en": "Situation",
+        "de": "Situation"
+       },
+       {
+        "fr": "Ce qu’on peut conclure",
+        "en": "What can be concluded",
+        "de": "Was man folgern kann"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Expérimentation (essai randomisé)",
+         "en": "Experiment (randomised trial)",
+         "de": "Experiment (randomisierte Studie)"
+        },
+        {
+         "fr": "En théorie, seul l’essai randomisé permet d’affirmer la causalité : le tirage au sort « garantit » la comparabilité des groupes. Souvent impossible éthiquement pour des expositions toxiques ou environnementales.",
+         "en": "In theory only the randomised trial can establish causality: randomisation “guarantees” comparable groups. Often ethically impossible for toxic or environmental exposures.",
+         "de": "Theoretisch kann nur die randomisierte Studie Kausalität belegen: Randomisierung „garantiert“ vergleichbare Gruppen. Bei toxischen oder Umweltexpositionen oft ethisch unmöglich."
+        }
+       ],
+       [
+        {
+         "fr": "Observation",
+         "en": "Observation",
+         "de": "Beobachtung"
+        },
+        {
+         "fr": "On ne peut pas tirer au sort l’exposition (tabac, amiante) : pas de conclusion causale directe, mais des arguments si RR/OR fort et biais principaux contrôlés.",
+         "en": "Exposure cannot be randomised (tobacco, asbestos): no direct causal conclusion, but arguments if RR/OR strong and main biases controlled.",
+         "de": "Die Exposition kann nicht randomisiert werden (Tabak, Asbest): kein direkter Kausalschluss, aber Argumente, wenn RR/OR stark und Hauptbias kontrolliert sind."
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Une association statistiquement significative (p < 0,05) ne signifie pas causalité : elle peut être due à un biais ou au hasard. Exemple : consommation de glaces et noyades sont associées… à cause d’un facteur commun, la météo estivale.",
+       "en": "A statistically significant association (p < 0.05) does not mean causality: it may be due to bias or chance. Example: ice-cream consumption and drownings are associated… because of a common factor, summer weather.",
+       "de": "Eine statistisch signifikante Assoziation (p < 0,05) bedeutet keine Kausalität: Sie kann auf Bias oder Zufall beruhen. Beispiel: Eiskonsum und Ertrinken sind assoziiert … wegen eines gemeinsamen Faktors, des Sommerwetters."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Condition nécessaire : une association statistique entre exposition et maladie. On s’appuie ensuite sur un faisceau d’arguments internes et externes à l’étude.",
+       "en": "Necessary condition: a statistical association between exposure and disease. One then relies on a body of arguments internal and external to the study.",
+       "de": "Notwendige Bedingung: eine statistische Assoziation zwischen Exposition und Krankheit. Danach stützt man sich auf ein Bündel studieninterner und -externer Argumente."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critères internes à l’étude",
+        "en": "Criteria internal to the study",
+        "de": "Studieninterne Kriterien"
+       },
+       {
+        "fr": "Critères externes à l’étude",
+        "en": "Criteria external to the study",
+        "de": "Studienexterne Kriterien"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "1) Temporalité : l’exposition précède la maladie",
+         "en": "1) Temporality: exposure precedes disease",
+         "de": "1) Zeitliche Abfolge: Exposition vor Krankheit"
+        },
+        {
+         "fr": "1) Stabilité / reproductibilité (autres schémas, populations, périodes)",
+         "en": "1) Stability / reproducibility (other designs, populations, periods)",
+         "de": "1) Stabilität / Reproduzierbarkeit (andere Designs, Populationen, Zeiträume)"
+        }
+       ],
+       [
+        {
+         "fr": "2) Force de l’association (RR ou OR élevé, 3–4)",
+         "en": "2) Strength of association (high RR or OR, 3–4)",
+         "de": "2) Stärke der Assoziation (hohes RR oder OR, 3–4)"
+        },
+        {
+         "fr": "2) Plausibilité biologique : mécanisme physiopathologique connu",
+         "en": "2) Biological plausibility: known pathophysiological mechanism",
+         "de": "2) Biologische Plausibilität: bekannter pathophysiologischer Mechanismus"
+        }
+       ],
+       [
+        {
+         "fr": "3) Relation dose-effet : plus exposé = risque plus élevé",
+         "en": "3) Dose–response: more exposure = higher risk",
+         "de": "3) Dosis-Wirkung: mehr Exposition = höheres Risiko"
+        },
+        {
+         "fr": "3) Cohérence avec les connaissances (in vitro, animal, homme)",
+         "en": "3) Coherence with knowledge (in vitro, animal, human)",
+         "de": "3) Kohärenz mit dem Wissen (in vitro, Tier, Mensch)"
+        }
+       ],
+       [
+        {
+         "fr": "4) Spécificité : exposition présente chez (presque) tous les malades – rarement présente",
+         "en": "4) Specificity: exposure present in (almost) all cases – rarely met",
+         "de": "4) Spezifität: Exposition bei (fast) allen Kranken – selten erfüllt"
+        },
+        {
+         "fr": "4) Données expérimentales (randomisation contrôlant l’exposition)",
+         "en": "4) Experimental data (randomisation controlling exposure)",
+         "de": "4) Experimentelle Daten (Randomisierung der Exposition)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Pièges QCM : « la cohérence biologique est un critère interne » → FAUX (externe) ; « la spécificité est souvent retrouvée » → FAUX (rarement) ; « la temporalité exige que E précède M » → VRAI.",
+       "en": "MCQ traps: “biological coherence is an internal criterion” → FALSE (external); “specificity is often found” → FALSE (rarely); “temporality requires E to precede D” → TRUE.",
+       "de": "MC-Fallen: „biologische Kohärenz ist ein internes Kriterium“ → FALSCH (extern); „Spezifität findet man oft“ → FALSCH (selten); „zeitliche Abfolge verlangt, dass E vor K liegt“ → RICHTIG."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Capsule 6 – D, E, F) Niveaux de preuve, qualité de la preuve et conclusion",
+     "en": "Capsule 6 – D, E, F) Levels of evidence, quality of evidence and conclusion",
+     "de": "Kapsel 6 – D, E, F) Evidenzniveaus, Evidenzqualität und Fazit"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Grade de recommandation",
+        "en": "Grade of recommendation",
+        "de": "Empfehlungsgrad"
+       },
+       {
+        "fr": "Niveau de preuve",
+        "en": "Level of evidence",
+        "de": "Evidenzniveau"
+       },
+       {
+        "fr": "Schéma d’étude",
+        "en": "Study design",
+        "de": "Studiendesign"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "A = preuve scientifique établie",
+         "en": "A = established scientific evidence",
+         "de": "A = gesicherte wissenschaftliche Evidenz"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "Grand essai randomisé ; méta-analyse d’essais randomisés",
+         "en": "Large randomised trial; meta-analysis of randomised trials",
+         "de": "Große randomisierte Studie; Metaanalyse randomisierter Studien"
+        }
+       ],
+       [
+        {
+         "fr": "B = présomption scientifique",
+         "en": "B = scientific presumption",
+         "de": "B = wissenschaftliche Vermutung"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "Petit essai randomisé ; cohorte exposés / non-exposés",
+         "en": "Small randomised trial; exposed / unexposed cohort",
+         "de": "Kleine randomisierte Studie; Kohorte Exponierte / Nicht-Exponierte"
+        }
+       ],
+       [
+        {
+         "fr": "C = faible niveau de preuve",
+         "en": "C = low level of evidence",
+         "de": "C = geringe Evidenz"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "Études cas-témoins",
+         "en": "Case-control studies",
+         "de": "Fall-Kontroll-Studien"
+        }
+       ],
+       [
+        {
+         "fr": "C = faible niveau de preuve",
+         "en": "C = low level of evidence",
+         "de": "C = geringe Evidenz"
+        },
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "Études transversales",
+         "en": "Cross-sectional studies",
+         "de": "Querschnittsstudien"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Qualité de la preuve",
+        "en": "Quality of evidence",
+        "de": "Evidenzqualität"
+       },
+       {
+        "fr": "Confiance dans l’effet estimé",
+        "en": "Confidence in the estimated effect",
+        "de": "Vertrauen in den geschätzten Effekt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Élevée",
+         "en": "High",
+         "de": "Hoch"
+        },
+        {
+         "fr": "Il est peu probable que davantage de recherche change notre confiance",
+         "en": "Further research is unlikely to change our confidence",
+         "de": "Weitere Forschung wird unser Vertrauen wahrscheinlich nicht ändern"
+        }
+       ],
+       [
+        {
+         "fr": "Modérée",
+         "en": "Moderate",
+         "de": "Moderat"
+        },
+        {
+         "fr": "Il est probable que davantage de recherche ait un impact important et puisse changer l’estimation",
+         "en": "Further research is likely to have an important impact and may change the estimate",
+         "de": "Weitere Forschung hat wahrscheinlich wichtigen Einfluss und kann die Schätzung ändern"
+        }
+       ],
+       [
+        {
+         "fr": "Basse",
+         "en": "Low",
+         "de": "Niedrig"
+        },
+        {
+         "fr": "Il est très probable que davantage de recherche ait un impact important et change l’estimation",
+         "en": "Further research is very likely to have an important impact and change the estimate",
+         "de": "Weitere Forschung hat sehr wahrscheinlich wichtigen Einfluss und ändert die Schätzung"
+        }
+       ],
+       [
+        {
+         "fr": "Très basse",
+         "en": "Very low",
+         "de": "Sehr niedrig"
+        },
+        {
+         "fr": "Notre confiance dans l’effet estimé est très incertaine",
+         "en": "Our confidence in the estimated effect is very uncertain",
+         "de": "Unser Vertrauen in den geschätzten Effekt ist sehr unsicher"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "L’épidémiologie analytique fait comprendre les causes des maladies par l’observation.",
+        "en": "Analytical epidemiology explains the causes of diseases through observation.",
+        "de": "Die analytische Epidemiologie erklärt Krankheitsursachen durch Beobachtung."
+       },
+       {
+        "fr": "Le type d’étude (transversale, cas-témoins, cohorte) détermine le niveau de preuve.",
+        "en": "The study type (cross-sectional, case-control, cohort) determines the level of evidence.",
+        "de": "Der Studientyp (Querschnitt, Fall-Kontroll, Kohorte) bestimmt das Evidenzniveau."
+       },
+       {
+        "fr": "Il faut considérer la séquence temporelle des phénomènes et se méfier des biais.",
+        "en": "The time sequence of events must be considered and biases watched for.",
+        "de": "Die zeitliche Abfolge ist zu beachten und vor Bias ist zu warnen."
+       },
+       {
+        "fr": "Différents indicateurs quantifient l’association ; association ne signifie pas causalité.",
+        "en": "Different indicators quantify association; association does not mean causality.",
+        "de": "Verschiedene Kennzahlen quantifizieren die Assoziation; Assoziation bedeutet keine Kausalität."
+       },
+       {
+        "fr": "Référence citée : Bouyer J. et al., Épidémiologie, principes et méthodes quantitatives, Inserm, 2009.",
+        "en": "Reference cited: Bouyer J. et al., Épidémiologie, principes et méthodes quantitatives, Inserm, 2009.",
+        "de": "Zitierte Referenz: Bouyer J. et al., Épidémiologie, principes et méthodes quantitatives, Inserm, 2009."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "QCM d’entraînement : méthodes et pièges",
+     "en": "Practice MCQs: methods and traps",
+     "de": "Übungs-MC: Methoden und Fallen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les 5 QCM de fin de fiche testent les définitions, pas le calcul. La méthode : pour chaque item, repérer le mot qui « bascule » (seulement, toujours, jamais, interne/externe, l’inverse d’une formule) et le confronter à la définition exacte.",
+       "en": "The 5 end-of-sheet MCQs test definitions, not calculation. Method: for each item, find the word that “tips” it (only, always, never, internal/external, an inverted formula) and check it against the exact definition.",
+       "de": "Die 5 MC am Ende testen Definitionen, nicht Rechnungen. Methode: In jedem Item das „kippende“ Wort finden (nur, immer, nie, intern/extern, umgekehrte Formel) und mit der genauen Definition abgleichen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Notion testée",
+        "en": "Notion tested",
+        "de": "Getestete Notion"
+       },
+       {
+        "fr": "Formulation piège",
+        "en": "Trap wording",
+        "de": "Fallen-Formulierung"
+       },
+       {
+        "fr": "Correction",
+        "en": "Correction",
+        "de": "Korrektur"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Épidémiologie analytique (Q1)",
+         "en": "Analytical epidemiology (Q1)",
+         "de": "Analytische Epidemiologie (F1)"
+        },
+        {
+         "fr": "« décrit la répartition des maladies » ; « ne s’intéresse qu’aux essais randomisés »",
+         "en": "“describes the distribution of diseases”; “only deals with randomised trials”",
+         "de": "„beschreibt die Verteilung der Krankheiten“; „befasst sich nur mit randomisierten Studien“"
+        },
+        {
+         "fr": "FAUX : c’est la descriptive ; les essais sont interventionnels. VRAI : cherche les causes, repose sur études observationnelles + statistiques (B, C)",
+         "en": "FALSE: that is descriptive; trials are interventional. TRUE: seeks causes, relies on observational studies + statistics (B, C)",
+         "de": "FALSCH: das ist deskriptiv; Studien sind interventionell. RICHTIG: sucht Ursachen, beruht auf Beobachtungsstudien + Statistik (B, C)"
+        }
+       ],
+       [
+        {
+         "fr": "Facteur de confusion (Q1E)",
+         "en": "Confounder (Q1E)",
+         "de": "Störfaktor (F1E)"
+        },
+        {
+         "fr": "« n’influence que la maladie »",
+         "en": "“only influences the disease”",
+         "de": "„beeinflusst nur die Krankheit“"
+        },
+        {
+         "fr": "FAUX : influence la maladie ET l’exposition",
+         "en": "FALSE: influences disease AND exposure",
+         "de": "FALSCH: beeinflusst Krankheit UND Exposition"
+        }
+       ],
+       [
+        {
+         "fr": "Prévalence / incidence (Q2)",
+         "en": "Prevalence / incidence (Q2)",
+         "de": "Prävalenz / Inzidenz (F2)"
+        },
+        {
+         "fr": "« population totale / nombre de malades »",
+         "en": "“total population / number of sick”",
+         "de": "„Gesamtbevölkerung / Zahl der Kranken“"
+        },
+        {
+         "fr": "FAUX : malades / population ; incidence = nouveaux cas / sujets suivis (A, B, D, E vrais)",
+         "en": "FALSE: sick / population; incidence = new cases / subjects followed (A, B, D, E true)",
+         "de": "FALSCH: Kranke / Bevölkerung; Inzidenz = Neuerkrankungen / Beobachtete (A, B, D, E richtig)"
+        }
+       ],
+       [
+        {
+         "fr": "Cas-témoins et cohorte (Q3)",
+         "en": "Case-control and cohort (Q3)",
+         "de": "Fall-Kontroll und Kohorte (F3)"
+        },
+        {
+         "fr": "« cas-témoins prospectif » ; « cohorte = une seule personne » ; « cohorte prospective commence au début de la maladie »",
+         "en": "“prospective case-control”; “cohort = one person”; “prospective cohort starts at disease onset”",
+         "de": "„prospektive Fall-Kontroll-Studie“; „Kohorte = eine Person“; „prospektive Kohorte beginnt bei Krankheitsbeginn“"
+        },
+        {
+         "fr": "FAUX ×3 ; VRAI : témoins = non-malades ; prospectif = coûteux (A, E)",
+         "en": "FALSE ×3; TRUE: controls = non-sick; prospective = costly (A, E)",
+         "de": "FALSCH ×3; RICHTIG: Kontrollen = Nicht-Kranke; prospektiv = teuer (A, E)"
+        }
+       ],
+       [
+        {
+         "fr": "Causalité (Q4)",
+         "en": "Causality (Q4)",
+         "de": "Kausalität (F4)"
+        },
+        {
+         "fr": "« association significative prouve la causalité » ; « cohérence biologique = critère interne » ; « spécificité souvent retrouvée »",
+         "en": "“significant association proves causality”; “biological coherence = internal criterion”; “specificity often found”",
+         "de": "„signifikante Assoziation beweist Kausalität“; „biologische Kohärenz = intern“; „Spezifität oft gefunden“"
+        },
+        {
+         "fr": "FAUX ×3 ; VRAI : temporalité, dose-effet (B, C)",
+         "en": "FALSE ×3; TRUE: temporality, dose–response (B, C)",
+         "de": "FALSCH ×3; RICHTIG: zeitliche Abfolge, Dosis-Wirkung (B, C)"
+        }
+       ],
+       [
+        {
+         "fr": "Mesures d’association (Q5)",
+         "en": "Measures of association (Q5)",
+         "de": "Assoziationsmaße (F5)"
+        },
+        {
+         "fr": "« FA indépendante de la prévalence de l’exposition » ; « l’OR ne peut jamais être un RR »",
+         "en": "“AF independent of exposure prevalence”; “the OR can never be read as an RR”",
+         "de": "„AF unabhängig von der Expositionsprävalenz“; „OR nie als RR lesbar“"
+        },
+        {
+         "fr": "FAUX : FA dépend de p ; OR ≈ RR si maladie rare. VRAI : OR = 1 pas d’association, définition du RR, IC95 % (A, C, E)",
+         "en": "FALSE: AF depends on p; OR ≈ RR if rare disease. TRUE: OR = 1 no association, RR definition, 95% CI (A, C, E)",
+         "de": "FALSCH: AF hängt von p ab; OR ≈ RR bei seltener Krankheit. RICHTIG: OR = 1 keine Assoziation, RR-Definition, 95-%-KI (A, C, E)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Méthode de calcul de l’OR à partir de pourcentages d’exposés : OR = [p_cas/(1 − p_cas)] / [p_témoins/(1 − p_témoins)]. Ex. 70 % vs 40 % → (0,7/0,3)/(0,4/0,6) = 3,5.",
+       "en": "Method for the OR from percentages exposed: OR = [p_cases/(1 − p_cases)] / [p_controls/(1 − p_controls)]. E.g. 70% vs 40% → (0.7/0.3)/(0.4/0.6) = 3.5.",
+       "de": "Methode für die OR aus Expositionsanteilen: OR = [p_Fälle/(1 − p_Fälle)] / [p_Kontrollen/(1 − p_Kontrollen)]. Z. B. 70 % vs. 40 % → (0,7/0,3)/(0,4/0,6) = 3,5."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Épidémiologie = étude de la distribution des maladies dans les populations et de leurs déterminants ; descriptive (fréquence) vs analytique (causes).",
+    "en": "Epidemiology = study of the distribution of diseases in populations and their determinants; descriptive (frequency) vs analytical (causes).",
+    "de": "Epidemiologie = Untersuchung der Verteilung von Krankheiten in Populationen und ihrer Determinanten; deskriptiv (Häufigkeit) vs. analytisch (Ursachen)."
+   },
+   {
+    "fr": "Observationnelle = on observe sans intervenir ; interventionnelle = on modifie le cours des choses et on évalue.",
+    "en": "Observational = observe without intervening; interventional = change the course of events and evaluate.",
+    "de": "Beobachtend = beobachten ohne Eingriff; interventionell = Lauf der Dinge ändern und bewerten."
+   },
+   {
+    "fr": "Transversale : une seule mesure, prévalence, rapide, faible preuve, causalité inverse possible.",
+    "en": "Cross-sectional: single measurement, prevalence, fast, low evidence, reverse causality possible.",
+    "de": "Querschnitt: eine Messung, Prävalenz, schnell, geringe Evidenz, umgekehrte Kausalität möglich."
+   },
+   {
+    "fr": "Cas-témoins : inclusion selon la maladie, recueil rétrospectif, OR, idéale pour maladies rares / longue latence ; biais de mémorisation et de sélection.",
+    "en": "Case-control: inclusion by disease, retrospective collection, OR, ideal for rare diseases / long latency; recall and selection bias.",
+    "de": "Fall-Kontroll: Einschluss nach Krankheit, retrospektiv, OR, ideal bei seltenen Krankheiten / langer Latenz; Erinnerungs- und Selektionsbias."
+   },
+   {
+    "fr": "Cohorte : inclusion selon l’exposition, prospective ou historique, incidence et RR, idéale pour expositions rares ; longue, coûteuse, perdus de vue.",
+    "en": "Cohort: inclusion by exposure, prospective or historical, incidence and RR, ideal for rare exposures; long, costly, losses to follow-up.",
+    "de": "Kohorte: Einschluss nach Exposition, prospektiv oder historisch, Inzidenz und RR, ideal bei seltenen Expositionen; lang, teuer, Lost to follow-up."
+   },
+   {
+    "fr": "Prévalence = malades présents / population ; incidence = nouveaux cas / sujets suivis.",
+    "en": "Prevalence = existing cases / population; incidence = new cases / subjects followed.",
+    "de": "Prävalenz = vorhandene Kranke / Bevölkerung; Inzidenz = Neuerkrankungen / Beobachtete."
+   },
+   {
+    "fr": "OR = ad/bc ; RR = [a/(a+b)] / [c/(c+d)] ; OR ≈ RR si maladie rare (< 10 %).",
+    "en": "OR = ad/bc; RR = [a/(a+b)] / [c/(c+d)]; OR ≈ RR if disease rare (< 10%).",
+    "de": "OR = ad/bc; RR = [a/(a+b)] / [c/(c+d)]; OR ≈ RR bei seltener Krankheit (< 10 %)."
+   },
+   {
+    "fr": "Significatif si l’IC95 % n’inclut pas 1 ; > 1 facteur de risque, < 1 facteur protecteur.",
+    "en": "Significant if the 95% CI excludes 1; > 1 risk factor, < 1 protective factor.",
+    "de": "Signifikant, wenn das 95-%-KI die 1 nicht enthält; > 1 Risikofaktor, < 1 Schutzfaktor."
+   },
+   {
+    "fr": "Biais = erreur systématique, ne diminue pas avec l’effectif : sélection, classement (différentiel / non différentiel → vers 1), confusion (corrigeable a posteriori).",
+    "en": "Bias = systematic error, not reduced by sample size: selection, classification (differential / non-differential → towards 1), confounding (correctable afterwards).",
+    "de": "Bias = systematischer Fehler, sinkt nicht mit der Stichprobengröße: Selektion, Klassifikation (differenziell / nicht differenziell → gegen 1), Confounding (nachträglich korrigierbar)."
+   },
+   {
+    "fr": "Facteur de confusion : lié à la fois à E et à M ; on le contrôle par restriction, appariement, stratification, ajustement.",
+    "en": "Confounder: linked to both E and D; controlled by restriction, matching, stratification, adjustment.",
+    "de": "Störfaktor: mit E und K verknüpft; Kontrolle durch Restriktion, Matching, Stratifizierung, Adjustierung."
+   },
+   {
+    "fr": "FE = (RR − 1)/RR (chez les exposés) ; FA = p(RR − 1)/[1 + p(RR − 1)] (population, dépend de p).",
+    "en": "EF = (RR − 1)/RR (in the exposed); AF = p(RR − 1)/[1 + p(RR − 1)] (population, depends on p).",
+    "de": "EF = (RR − 1)/RR (bei Exponierten); AF = p(RR − 1)/[1 + p(RR − 1)] (Bevölkerung, hängt von p ab)."
+   },
+   {
+    "fr": "Association ≠ causalité ; critères internes (temporalité, force, dose-effet, spécificité) et externes (reproductibilité, plausibilité, cohérence, expérimentation).",
+    "en": "Association ≠ causality; internal criteria (temporality, strength, dose–response, specificity) and external (reproducibility, plausibility, coherence, experiment).",
+    "de": "Assoziation ≠ Kausalität; interne Kriterien (zeitliche Abfolge, Stärke, Dosis-Wirkung, Spezifität) und externe (Reproduzierbarkeit, Plausibilität, Kohärenz, Experiment)."
+   },
+   {
+    "fr": "Niveau de preuve : A (grands essais, méta-analyses) > B (petits essais, cohortes) > C (cas-témoins, transversales).",
+    "en": "Level of evidence: A (large trials, meta-analyses) > B (small trials, cohorts) > C (case-control, cross-sectional).",
+    "de": "Evidenzniveau: A (große Studien, Metaanalysen) > B (kleine Studien, Kohorten) > C (Fall-Kontroll, Querschnitt)."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Capsule 1 B2 – interactions",
+    "claim": {
+     "fr": "Les interactions sont « les effets combinés de plusieurs facteurs de confusion ».",
+     "en": "Interactions are “the combined effects of several confounders”.",
+     "de": "Interaktionen sind „kombinierte Effekte mehrerer Störfaktoren“."
+    },
+    "fix": {
+     "fr": "Une interaction (modification d’effet) = l’effet de E sur M varie selon un 3e facteur ; notion distincte de la confusion.",
+     "en": "An interaction (effect modification) = the effect of E on D varies with a 3rd factor; distinct from confounding.",
+     "de": "Interaktion (Effektmodifikation) = die Wirkung von E auf K variiert mit einem 3. Faktor; verschieden von Confounding."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Capsule 2 A3 – tableau obésité",
+    "claim": {
+     "fr": "Obèse : IMC ≥ 30 ; non obèse : IMC ≤ 30.",
+     "en": "Obese: BMI ≥ 30; not obese: BMI ≤ 30.",
+     "de": "Adipös: BMI ≥ 30; nicht adipös: BMI ≤ 30."
+    },
+    "fix": {
+     "fr": "Les classes se chevauchent : non obèse = IMC < 30.",
+     "en": "The classes overlap: not obese = BMI < 30.",
+     "de": "Die Klassen überschneiden sich: nicht adipös = BMI < 30."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Capsule 3 C – interprétation de l’OR",
+    "claim": {
+     "fr": "OR = 2,25 : « une personne consommant du café aurait plus d’infarctus ».",
+     "en": "OR = 2.25: “a coffee drinker would have more infarctions”.",
+     "de": "OR = 2,25: „wer Kaffee trinkt, hätte mehr Infarkte“."
+    },
+    "fix": {
+     "fr": "Un OR > 1 indique une association, à confirmer par l’IC95 % et à discuter (biais, confusion) ; ce n’est pas une preuve causale.",
+     "en": "An OR > 1 indicates an association, to be confirmed by the 95% CI and discussed (bias, confounding); not causal proof.",
+     "de": "Eine OR > 1 zeigt eine Assoziation, durch das 95-%-KI zu bestätigen und zu diskutieren (Bias, Confounding); kein Kausalbeweis."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Capsule 4 A1 vs B",
+    "claim": {
+     "fr": "Contrairement aux cas-témoins rétrospectifs, la cohorte « suit un recueil prospectif ».",
+     "en": "Unlike retrospective case-control studies, a cohort “follows a prospective collection”.",
+     "de": "Anders als retrospektive Fall-Kontroll-Studien „folgt die Kohorte einer prospektiven Erhebung“."
+    },
+    "fix": {
+     "fr": "Le cours décrit ensuite des cohortes rétrospectives : une cohorte peut être prospective ou historique ; elle se définit par l’inclusion selon l’exposition.",
+     "en": "The course then describes retrospective cohorts: a cohort can be prospective or historical; it is defined by inclusion by exposure.",
+     "de": "Der Kurs beschreibt dann retrospektive Kohorten: Eine Kohorte kann prospektiv oder historisch sein; definierend ist der Einschluss nach Exposition."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Capsule 4 A4 – cohortes célèbres",
+    "claim": {
+     "fr": "Framingham (USA, 1949) ; « CDK-rein ».",
+     "en": "Framingham (USA, 1949); “CDK-rein”.",
+     "de": "Framingham (USA, 1949); „CDK-rein“."
+    },
+    "fix": {
+     "fr": "La Framingham Heart Study a débuté en 1948 ; la cohorte s’appelle CKD-REIN.",
+     "en": "The Framingham Heart Study began in 1948; the cohort is called CKD-REIN.",
+     "de": "Die Framingham Heart Study begann 1948; die Kohorte heißt CKD-REIN."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Capsule 5 C1 – erreurs différentielles",
+    "claim": {
+     "fr": "Erreur différentielle : « risque d’objectiver une relation alors qu’elle existe réellement » ; toujours surestimation.",
+     "en": "Differential error: “risk of showing a relationship while it really exists”; always overestimation.",
+     "de": "Differenzieller Fehler: „Risiko, eine Beziehung zu finden, obwohl sie wirklich existiert“; immer Überschätzung."
+    },
+    "fix": {
+     "fr": "Il faut lire « alors qu’elle n’existe pas » ; et une erreur différentielle peut biaiser dans les deux sens.",
+     "en": "Read “while it does not exist”; and differential error can bias in either direction.",
+     "de": "Gemeint ist „obwohl sie nicht existiert“; und differenzieller Fehler kann in beide Richtungen verzerren."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Capsule 5 C2 – biais de mémorisation",
+    "claim": {
+     "fr": "90 % des cas et 35 % des témoins exposés → OR biaisé = 10,5.",
+     "en": "90% of cases and 35% of controls exposed → biased OR = 10.5.",
+     "de": "90 % der Fälle und 35 % der Kontrollen exponiert → verzerrte OR = 10,5."
+    },
+    "fix": {
+     "fr": "(0,9/0,1)/(0,35/0,65) ≈ 16,7.",
+     "en": "(0.9/0.1)/(0.35/0.65) ≈ 16.7.",
+     "de": "(0,9/0,1)/(0,35/0,65) ≈ 16,7."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Capsule 5 D2 – exemple 2 (sexe)",
+    "claim": {
+     "fr": "RR brut 2,25, RR 1,1 (hommes) et 3,3 (femmes) : confusion par le sexe, risque de surestimer l’effet du tabac.",
+     "en": "Crude RR 2.25, RR 1.1 (men) and 3.3 (women): confounding by sex, risk of overestimating the effect of smoking.",
+     "de": "Rohes RR 2,25, RR 1,1 (Männer) und 3,3 (Frauen): Confounding durch Geschlecht, Gefahr der Überschätzung."
+    },
+    "fix": {
+     "fr": "Des RR de strates aussi différents traduisent surtout une interaction (modification d’effet) ; le RR brut sous-estime l’effet chez les femmes.",
+     "en": "Stratum RRs this different mainly reflect an interaction (effect modification); the crude RR underestimates the effect in women.",
+     "de": "So unterschiedliche Strata-RR sprechen vor allem für Interaktion (Effektmodifikation); das rohe RR unterschätzt die Wirkung bei Frauen."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Capsule 6 A2 – exemple vessie",
+    "claim": {
+     "fr": "RR = (26/554)/(11/566) = 2,42.",
+     "en": "RR = (26/554)/(11/566) = 2.42.",
+     "de": "RR = (26/554)/(11/566) = 2,42."
+    },
+    "fix": {
+     "fr": "Le calcul donne 2,415 ≈ 2,41 (arrondi).",
+     "en": "The calculation gives 2.415 ≈ 2.41 (rounding).",
+     "de": "Die Rechnung ergibt 2,415 ≈ 2,41 (Rundung)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Capsule 6 A2 et QCM 5E – IC95 %",
+    "claim": {
+     "fr": "IC95 % = intervalle où il y a 95 % de chances de trouver la vraie valeur du RR (compté vrai).",
+     "en": "95% CI = interval with a 95% chance of containing the true RR (scored true).",
+     "de": "95-%-KI = Intervall mit 95 % Wahrscheinlichkeit für den wahren RR (als richtig gewertet)."
+    },
+    "fix": {
+     "fr": "En toute rigueur, la méthode produit des intervalles contenant la vraie valeur dans 95 % des répétitions.",
+     "en": "Strictly, the method produces intervals containing the true value in 95% of repetitions.",
+     "de": "Streng genommen liefert das Verfahren in 95 % der Wiederholungen Intervalle mit dem wahren Wert."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Capsule 6 B – exemple mort subite",
+    "claim": {
+     "fr": "RR = 3,08 ; FE = 0,68 ; FA = 0,21 %.",
+     "en": "RR = 3.08; EF = 0.68; AF = 0.21%.",
+     "de": "RR = 3,08; EF = 0,68; AF = 0,21 %."
+    },
+    "fix": {
+     "fr": "0,4 % / 0,1333 % = 3,00 ; FE ≈ 0,67 ; FA ≈ 0,20 % (l’OR = 3,01 est juste).",
+     "en": "0.4% / 0.1333% = 3.00; EF ≈ 0.67; AF ≈ 0.20% (the OR = 3.01 is correct).",
+     "de": "0,4 % / 0,1333 % = 3,00; EF ≈ 0,67; AF ≈ 0,20 % (OR = 3,01 stimmt)."
+    },
+    "kind": "error"
+   }
+  ]
+ },
  "items": [
   {
    "id": "b05-0001",
@@ -1330,9 +5359,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Autres : Constances (France, 200k), UK Biobank (500k), Epipage (naissances).",
-    "en": "Others: Constances (France, 200k), UK Biobank (500k), Epipage (births).",
-    "de": "Weitere: Constances (Frankreich, 200k), UK Biobank (500k), Epipage (Geburten)."
+    "fr": "Autres : Constances (France, 200k), UK Biobank (500k), Epipage (naissances). ⚠ Le cours date Framingham de 1949 ; l’étude a en réalité débuté en 1948.",
+    "en": "Others: Constances (France, 200k), UK Biobank (500k), Epipage (births). ⚠ The course dates Framingham to 1949; the study actually started in 1948.",
+    "de": "Weitere: Constances (Frankreich, 200k), UK Biobank (500k), Epipage (Geburten). ⚠ Der Kurs datiert Framingham auf 1949; die Studie begann tatsächlich 1948."
    },
    "prompt": {
     "fr": "Associez chaque cohorte célèbre à son thème.",
@@ -1578,81 +5607,81 @@
     "de": "Fall-Kontroll: schnell, günstig, starker Bias. Kohorte: lang, teuer, wenig Bias (Loss to follow-up)."
    },
    "prompt": {
-    "fr": "Cas-témoins ou cohorte : associez chaque caractéristique.",
-    "en": "Case-control or cohort: match each feature.",
-    "de": "Fall-Kontroll oder Kohorte: Ordnen Sie jedes Merkmal zu."
+    "fr": "Cas-témoins ou cohorte : associez chaque caractéristique à sa réponse.",
+    "en": "Case-control or cohort: match each feature with its answer.",
+    "de": "Fall-Kontroll oder Kohorte: Ordnen Sie jedes Merkmal seiner Antwort zu."
    },
    "pairs": [
     {
      "left": {
-      "fr": "Inclusion selon la maladie",
-      "en": "Inclusion according to disease",
-      "de": "Einschluss nach Krankheit"
+      "fr": "Cas-témoins : inclusion des sujets",
+      "en": "Case-control: inclusion of subjects",
+      "de": "Fall-Kontroll: Einschluss der Probanden"
      },
      "right": {
-      "fr": "Cas-témoins",
-      "en": "Case-control",
-      "de": "Fall-Kontroll"
+      "fr": "Selon la maladie (cas / témoins)",
+      "en": "According to disease (cases / controls)",
+      "de": "Nach Krankheit (Fälle / Kontrollen)"
      }
     },
     {
      "left": {
-      "fr": "Inclusion selon l’exposition",
-      "en": "Inclusion according to exposure",
-      "de": "Einschluss nach Exposition"
+      "fr": "Cohorte : inclusion des sujets",
+      "en": "Cohort: inclusion of subjects",
+      "de": "Kohorte: Einschluss der Probanden"
      },
      "right": {
-      "fr": "Cohorte",
-      "en": "Cohort",
-      "de": "Kohorte"
+      "fr": "Selon l’exposition (exposés / non exposés)",
+      "en": "According to exposure (exposed / unexposed)",
+      "de": "Nach Exposition (Exponierte / Nicht-Exponierte)"
      }
     },
     {
      "left": {
-      "fr": "Mesure d’association : odds ratio",
-      "en": "Measure of association: odds ratio",
-      "de": "Assoziationsmaß: Odds Ratio"
+      "fr": "Cas-témoins : mesure d’association",
+      "en": "Case-control: measure of association",
+      "de": "Fall-Kontroll: Assoziationsmaß"
      },
      "right": {
-      "fr": "Cas-témoins",
-      "en": "Case-control",
-      "de": "Fall-Kontroll"
+      "fr": "Odds ratio (OR)",
+      "en": "Odds ratio (OR)",
+      "de": "Odds Ratio (OR)"
      }
     },
     {
      "left": {
-      "fr": "Mesure d’association : risque relatif",
-      "en": "Measure of association: relative risk",
-      "de": "Assoziationsmaß: relatives Risiko"
+      "fr": "Cohorte : mesure d’association",
+      "en": "Cohort: measure of association",
+      "de": "Kohorte: Assoziationsmaß"
      },
      "right": {
-      "fr": "Cohorte",
-      "en": "Cohort",
-      "de": "Kohorte"
+      "fr": "Risque relatif (RR)",
+      "en": "Relative risk (RR)",
+      "de": "Relatives Risiko (RR)"
      }
     },
     {
      "left": {
-      "fr": "Maladie rare, délai d’apparition long",
+      "fr": "Cas-témoins : situation idéale",
+      "en": "Case-control: ideal situation",
+      "de": "Fall-Kontroll: ideale Situation"
+     },
+     "right": {
+      "fr": "Maladie rare, long délai d’apparition",
       "en": "Rare disease, long latency",
       "de": "Seltene Krankheit, lange Latenz"
-     },
-     "right": {
-      "fr": "Cas-témoins",
-      "en": "Case-control",
-      "de": "Fall-Kontroll"
      }
     },
     {
      "left": {
-      "fr": "Exposition rare, une seule à la fois",
-      "en": "Rare exposure, one at a time",
-      "de": "Seltene Exposition, nur eine"
+      "fr": "Cohorte : situation idéale",
+      "en": "Cohort: ideal situation",
+      "de": "Kohorte: ideale Situation"
      },
      "right": {
-      "fr": "Cohorte",
-      "en": "Cohort",
-      "de": "Kohorte"
+      "fr": "Exposition rare, une seule à la fois",
+      "en": "Rare exposure, one at a time",
+      "de": "Seltene Exposition, jeweils nur eine"
      }
     }
    ]
@@ -1967,9 +5996,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Différentiel → s’éloigne de 1 ; non différentiel → tend vers 1. (Le poly écrit « alors qu’elle existe réellement » pour le différentiel : il faut lire « alors qu’elle n’existe pas ».)",
-    "en": "Differential → away from 1; non-differential → towards 1. (The handout says “while it really exists” for differential bias: read “while it does not exist”.)",
-    "de": "Differenziell → weg von 1; nicht differenziell → gegen 1. (Das Skript schreibt beim differenziellen Bias „obwohl sie wirklich existiert“: gemeint ist „obwohl sie nicht existiert“.)"
+    "fr": "Différentiel → s’éloigne de 1 (selon le cours) ; non différentiel → tend vers 1. ⚠ Le cours dit qu’un biais différentiel risque d’objectiver une relation « alors qu’elle existe réellement » ; il faut lire « alors qu’elle n’existe pas ». ⚠ Le cours présente aussi le biais différentiel comme toujours surestimant ; en réalité il peut surestimer ou sous-estimer l’association.",
+    "en": "Differential → away from 1 (per the course); non-differential → towards 1. ⚠ The course says differential bias risks showing a relationship “while it really exists”; read “while it does not exist”. ⚠ The course also presents differential bias as always overestimating; in reality it can over- or underestimate the association.",
+    "de": "Differenziell → weg von 1 (laut Kurs); nicht differenziell → gegen 1. ⚠ Der Kurs sagt, differenzieller Bias riskiere eine Beziehung zu zeigen, „obwohl sie wirklich existiert“; gemeint ist „obwohl sie nicht existiert“. ⚠ Der Kurs stellt differenziellen Bias zudem als stets überschätzend dar; tatsächlich kann er die Assoziation über- oder unterschätzen."
    },
    "stem": {
     "fr": "Biais de classement différentiel vs non différentiel : quelle(s) proposition(s) est (sont) exacte(s) ?",
@@ -2015,9 +6044,9 @@
      "de": "Richtig: z. B. Erinnerungsbias."
     },
     {
-     "fr": "Vrai : selon le cours.",
-     "en": "True: according to the course.",
-     "de": "Richtig: laut Kurs."
+     "fr": "Vrai selon le cours (mais en réalité il peut biaiser dans les deux sens).",
+     "en": "True according to the course (but in reality it can bias in either direction).",
+     "de": "Richtig laut Kurs (in Wirklichkeit kann er in beide Richtungen verzerren)."
     },
     {
      "fr": "Vrai : sous-estimation de l’association.",
@@ -2047,9 +6076,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Avec le biais de mémorisation (90 % des cas, 35 % des témoins), l’OR biaisé vaut (0,90/0,10)/(0,35/0,65) ≈ 16,7 : surestimation. Le poly indique 10,5, valeur erronée.",
-    "en": "With recall bias (90% of cases, 35% of controls), the biased OR is (0.90/0.10)/(0.35/0.65) ≈ 16.7: overestimation. The handout states 10.5, which is wrong.",
-    "de": "Mit Erinnerungsbias (90 % der Fälle, 35 % der Kontrollen) ist die verzerrte OR (0,90/0,10)/(0,35/0,65) ≈ 16,7: Überschätzung. Das Skript gibt fälschlich 10,5 an."
+    "fr": "Avec le biais de mémorisation (90 % des cas, 35 % des témoins), l’OR biaisé vaut (0,90/0,10)/(0,35/0,65) ≈ 16,7 : surestimation. ⚠ Le cours dit OR biaisé = 10,5 ; en réalité le calcul donne ≈ 16,7 (la conclusion « surestimation » reste juste).",
+    "en": "With recall bias (90% of cases, 35% of controls), the biased OR is (0.90/0.10)/(0.35/0.65) ≈ 16.7: overestimation. ⚠ The course says biased OR = 10.5; in reality the calculation gives ≈ 16.7 (the conclusion “overestimation” still holds).",
+    "de": "Mit Erinnerungsbias (90 % der Fälle, 35 % der Kontrollen) beträgt die verzerrte OR (0,90/0,10)/(0,35/0,65) ≈ 16,7: Überschätzung. ⚠ Der Kurs nennt verzerrte OR = 10,5; tatsächlich ergibt die Rechnung ≈ 16,7 (die Schlussfolgerung „Überschätzung“ bleibt richtig)."
    },
    "prompt": {
     "fr": "Cas-témoins tabac / cancer du poumon : en réalité 80 % des cas et 40 % des témoins sont exposés. Calculez l’OR réel.",
@@ -2098,9 +6127,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Il faut stratifier ou ajuster les modèles sur le facteur de confusion (ex. le sexe).",
-    "en": "One must stratify or adjust models for the confounder (e.g. sex).",
-    "de": "Man muss nach dem Störfaktor stratifizieren oder adjustieren (z. B. Geschlecht)."
+    "fr": "Il faut stratifier ou ajuster les modèles sur le facteur de confusion (ex. le sexe). ⚠ Le cours présente l’exemple tabac/infarctus comme une confusion ; des RR aussi différents selon le sexe (1,1 vs 3,3) traduisent surtout une interaction (modification d’effet) par le sexe.",
+    "en": "One must stratify or adjust models for the confounder (e.g. sex). ⚠ The course presents the smoking/MI example as confounding; RRs this different by sex (1.1 vs 3.3) mainly reflect an interaction (effect modification) by sex.",
+    "de": "Man muss nach dem Störfaktor stratifizieren oder adjustieren (z. B. Geschlecht). ⚠ Der Kurs stellt das Beispiel Rauchen/Infarkt als Confounding dar; so unterschiedliche RR nach Geschlecht (1,1 vs. 3,3) sprechen vor allem für eine Interaktion (Effektmodifikation) durch das Geschlecht."
    },
    "stem": {
     "fr": "Concernant le biais de confusion, quelle(s) proposition(s) est (sont) exacte(s) ?",
@@ -2356,9 +6385,9 @@
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "RR = (26/554)/(11/566) = 0,0469/0,0194 ≈ 2,42 (IC95 % [1,21 – 4,85]).",
-    "en": "RR = (26/554)/(11/566) = 0.0469/0.0194 ≈ 2.42 (95% CI [1.21 – 4.85]).",
-    "de": "RR = (26/554)/(11/566) = 0,0469/0,0194 ≈ 2,42 (95%-KI [1,21 – 4,85])."
+    "fr": "RR = (26/554)/(11/566) = 0,04693/0,01943 ≈ 2,41 (le cours arrondit à 2,42 ; IC95 % [1,21 – 4,85]).",
+    "en": "RR = (26/554)/(11/566) = 0.04693/0.01943 ≈ 2.41 (the course rounds to 2.42; 95% CI [1.21 – 4.85]).",
+    "de": "RR = (26/554)/(11/566) = 0,04693/0,01943 ≈ 2,41 (der Kurs rundet auf 2,42; 95-%-KI [1,21 – 4,85])."
    }
   },
   {
@@ -2443,9 +6472,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le poly donne RR = 3,08 ; le calcul exact donne 3,00 (l’OR vaut ≈ 3,01). DR = 0,27 %.",
-    "en": "The handout gives RR = 3.08; the exact calculation gives 3.00 (OR ≈ 3.01). RD = 0.27%.",
-    "de": "Das Skript nennt RR = 3,08; die exakte Rechnung ergibt 3,00 (OR ≈ 3,01). RD = 0,27 %."
+    "fr": "⚠ Le cours dit RR = 3,08 ; en réalité 0,4 % / 0,1333 % = 3,00 (l’OR vaut ≈ 3,01, légèrement > RR). DR = 0,4 − 0,133 ≈ 0,27 %.",
+    "en": "⚠ The course says RR = 3.08; in reality 0.4% / 0.1333% = 3.00 (the OR is ≈ 3.01, slightly > RR). RD = 0.4 − 0.133 ≈ 0.27%.",
+    "de": "⚠ Der Kurs nennt RR = 3,08; tatsächlich 0,4 % / 0,1333 % = 3,00 (die OR beträgt ≈ 3,01, etwas > RR). RD = 0,4 − 0,133 ≈ 0,27 %."
    },
    "prompt": {
     "fr": "Traitement / mort subite : exposés 4 décès sur 1000 ; non exposés 1332 sur 999 000. Calculez le RR.",
@@ -2472,9 +6501,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Environ 2 morts subites sur 1000 dans la population sont attribuables au traitement : la FA dépend de la prévalence de l’exposition. FE ≈ (3−1)/3 ≈ 0,67.",
-    "en": "About 2 sudden deaths in 1000 in the population are attributable to the treatment: AF depends on exposure prevalence. EF ≈ (3−1)/3 ≈ 0.67.",
-    "de": "Etwa 2 von 1000 plötzlichen Todesfällen in der Bevölkerung sind der Behandlung zuzuschreiben: AF hängt von der Expositionsprävalenz ab. EF ≈ (3−1)/3 ≈ 0,67."
+    "fr": "Environ 2 morts subites sur 1000 survenant dans la population sont attribuables au traitement : la FA dépend de la prévalence de l’exposition. FE = (3 − 1)/3 ≈ 0,67. ⚠ Le cours donne FE = 0,68 et FA = 0,21 % car il part d’un RR erroné de 3,08 ; avec RR = 3,00 : FE ≈ 0,67 et FA ≈ 0,20 %.",
+    "en": "About 2 of every 1000 sudden deaths occurring in the population are attributable to the treatment: the AF depends on exposure prevalence. EF = (3 − 1)/3 ≈ 0.67. ⚠ The course gives EF = 0.68 and AF = 0.21% because it starts from a wrong RR of 3.08; with RR = 3.00: EF ≈ 0.67 and AF ≈ 0.20%.",
+    "de": "Etwa 2 von 1000 in der Bevölkerung auftretenden plötzlichen Todesfällen sind der Behandlung zuzuschreiben: Der AF hängt von der Expositionsprävalenz ab. EF = (3 − 1)/3 ≈ 0,67. ⚠ Der Kurs gibt EF = 0,68 und AF = 0,21 % an, weil er von einem falschen RR von 3,08 ausgeht; mit RR = 3,00: EF ≈ 0,67 und AF ≈ 0,20 %."
    },
    "prompt": {
     "fr": "Même exemple : RR ≈ 3 et prévalence de l’exposition p = 0,1 %. Calculez la fraction attribuable FA (en %).",
@@ -2581,86 +6610,86 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Interne aussi : spécificité (rarement présente). Externe aussi : données expérimentales (randomisation).",
-    "en": "Also internal: specificity (rarely present). Also external: experimental data (randomisation).",
-    "de": "Ebenfalls intern: Spezifität (selten). Ebenfalls extern: experimentelle Daten (Randomisierung)."
+    "fr": "Critères internes : temporalité, force, dose-effet, spécificité. Critères externes : reproductibilité, plausibilité biologique, cohérence avec les connaissances, données expérimentales (randomisation). Condition nécessaire : une association statistique.",
+    "en": "Internal criteria: temporality, strength, dose–response, specificity. External criteria: reproducibility, biological plausibility, coherence with knowledge, experimental data (randomisation). Necessary condition: a statistical association.",
+    "de": "Interne Kriterien: zeitliche Abfolge, Stärke, Dosis-Wirkung, Spezifität. Externe Kriterien: Reproduzierbarkeit, biologische Plausibilität, Kohärenz mit dem Wissen, experimentelle Daten (Randomisierung). Notwendige Bedingung: eine statistische Assoziation."
    },
    "prompt": {
-    "fr": "Classez chaque critère de causalité : interne ou externe à l’étude.",
-    "en": "Classify each causality criterion: internal or external to the study.",
-    "de": "Ordnen Sie jedes Kausalitätskriterium zu: intern oder extern zur Studie."
+    "fr": "Associez chaque critère de causalité (interne ou externe à l’étude) à sa signification.",
+    "en": "Match each causality criterion (internal or external to the study) with its meaning.",
+    "de": "Ordnen Sie jedes Kausalitätskriterium (studienintern oder -extern) seiner Bedeutung zu."
    },
    "pairs": [
     {
      "left": {
-      "fr": "Temporalité (E précède M)",
-      "en": "Temporality (E precedes M)",
-      "de": "Zeitlichkeit (E vor M)"
+      "fr": "Temporalité (interne)",
+      "en": "Temporality (internal)",
+      "de": "Zeitliche Abfolge (intern)"
      },
      "right": {
-      "fr": "Interne",
-      "en": "Internal",
-      "de": "Intern"
+      "fr": "L’exposition précède la maladie",
+      "en": "Exposure precedes disease",
+      "de": "Die Exposition geht der Krankheit voraus"
      }
     },
     {
      "left": {
-      "fr": "Relation dose-effet",
-      "en": "Dose-response relationship",
-      "de": "Dosis-Wirkungs-Beziehung"
+      "fr": "Force de l’association (interne)",
+      "en": "Strength of association (internal)",
+      "de": "Stärke der Assoziation (intern)"
      },
      "right": {
-      "fr": "Interne",
-      "en": "Internal",
-      "de": "Intern"
+      "fr": "RR ou OR élevé (3–4)",
+      "en": "High RR or OR (3–4)",
+      "de": "Hohes RR oder OR (3–4)"
      }
     },
     {
      "left": {
-      "fr": "Force de l’association (RR ou OR 3-4)",
-      "en": "Strength of association (RR or OR 3-4)",
-      "de": "Stärke der Assoziation (RR oder OR 3-4)"
+      "fr": "Relation dose-effet (interne)",
+      "en": "Dose–response relationship (internal)",
+      "de": "Dosis-Wirkungs-Beziehung (intern)"
      },
      "right": {
-      "fr": "Interne",
-      "en": "Internal",
-      "de": "Intern"
+      "fr": "Les plus exposés ont un risque plus élevé",
+      "en": "The more exposed have a higher risk",
+      "de": "Stärker Exponierte haben ein höheres Risiko"
      }
     },
     {
      "left": {
-      "fr": "Plausibilité biologique",
-      "en": "Biological plausibility",
-      "de": "Biologische Plausibilität"
+      "fr": "Spécificité (interne)",
+      "en": "Specificity (internal)",
+      "de": "Spezifität (intern)"
      },
      "right": {
-      "fr": "Externe",
-      "en": "External",
-      "de": "Extern"
+      "fr": "Exposition présente chez (presque) tous les malades – rarement vérifiée",
+      "en": "Exposure present in (almost) all cases – rarely met",
+      "de": "Exposition bei (fast) allen Kranken vorhanden – selten erfüllt"
      }
     },
     {
      "left": {
-      "fr": "Reproductibilité de l’association",
-      "en": "Reproducibility of the association",
-      "de": "Reproduzierbarkeit der Assoziation"
+      "fr": "Plausibilité biologique (externe)",
+      "en": "Biological plausibility (external)",
+      "de": "Biologische Plausibilität (extern)"
      },
      "right": {
-      "fr": "Externe",
-      "en": "External",
-      "de": "Extern"
+      "fr": "Mécanisme physiopathologique connu",
+      "en": "Known pathophysiological mechanism",
+      "de": "Bekannter pathophysiologischer Mechanismus"
      }
     },
     {
      "left": {
-      "fr": "Cohérence avec les connaissances scientifiques",
-      "en": "Consistency with scientific knowledge",
-      "de": "Kohärenz mit wissenschaftlichem Wissen"
+      "fr": "Stabilité / reproductibilité (externe)",
+      "en": "Stability / reproducibility (external)",
+      "de": "Stabilität / Reproduzierbarkeit (extern)"
      },
      "right": {
-      "fr": "Externe",
-      "en": "External",
-      "de": "Extern"
+      "fr": "Retrouvée avec d’autres schémas, populations ou périodes",
+      "en": "Found with other designs, populations or periods",
+      "de": "Mit anderen Designs, Populationen oder Zeiträumen gefunden"
      }
     }
    ]
@@ -3081,9 +7110,9 @@
    "level": 2,
    "source": "poly",
    "explain": {
-    "fr": "Réponses exactes : A, C et E.",
-    "en": "Correct answers: A, C and E.",
-    "de": "Richtige Antworten: A, C und E."
+    "fr": "Réponses exactes : A, C et E. ⚠ Le cours définit l’IC95 % comme l’intervalle ayant 95 % de chances de contenir la vraie valeur ; en toute rigueur, c’est la méthode qui, répétée, produit des intervalles contenant la vraie valeur dans 95 % des cas (item compté vrai selon le cours).",
+    "en": "Correct answers: A, C and E. ⚠ The course defines the 95% CI as the interval with a 95% chance of containing the true value; strictly, it is the method that, if repeated, yields intervals containing the true value 95% of the time (item scored true per the course).",
+    "de": "Richtige Antworten: A, C und E. ⚠ Der Kurs definiert das 95-%-KI als Intervall, das mit 95 % Wahrscheinlichkeit den wahren Wert enthält; streng genommen liefert das Verfahren bei Wiederholung in 95 % der Fälle Intervalle, die den wahren Wert enthalten (Item laut Kurs richtig)."
    },
    "stem": {
     "fr": "Concernant les mesures d’association, laquelle (lesquelles) de ces propositions est (sont) exacte(s) ?",

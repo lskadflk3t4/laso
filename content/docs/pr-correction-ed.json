@@ -61,7 +61,2551 @@
    "de": "Säure-Base-Reaktion vollständig bei ΔpKa > 1; dann weitere Reaktionen ausschließen."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Correction de l'ED de chimie : solutions détaillées et pièges",
+   "en": "Chemistry tutorial key: detailed solutions and traps",
+   "de": "Korrektur der Chemieübung: ausführliche Lösungen und Fallen"
+  },
+  "intro": {
+   "fr": "Ce chapitre suit la correction de l'ED de chimie de pré-rentrée, question par question, pour montrer la démarche attendue : configurations électroniques et exceptions, hybridation dans un système conjugué, aromaticité, R/S en Fischer, loi de Hess, Le Chatelier et calculs de pH avec tableaux d'avancement. Il signale aussi les erreurs et incohérences de la correction, notamment dans la partie thermodynamique.",
+   "en": "This chapter follows the key of the pre-term chemistry tutorial question by question to show the expected reasoning: electron configurations and exceptions, hybridisation in a conjugated system, aromaticity, R/S in Fischer, Hess's law, Le Chatelier and pH calculations with progress tables. It also flags the errors and inconsistencies of the key, especially in the thermodynamics part.",
+   "de": "Dieses Kapitel folgt der Korrektur der Vorkurs-Chemieübung Frage für Frage und zeigt das erwartete Vorgehen: Elektronenkonfigurationen und Ausnahmen, Hybridisierung im konjugierten System, Aromatizität, R/S in Fischer, Satz von Hess, Le Chatelier und pH-Rechnungen mit Fortschrittstabellen. Es weist auch auf Fehler und Widersprüche der Korrektur hin, besonders im Thermodynamik-Teil."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Lire la correction : correspondance avec le sujet",
+     "en": "Reading the key: matching it to the paper",
+     "de": "Die Korrektur lesen: Zuordnung zur Aufgabe"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La correction de l'ED de chimie détaille chaque réponse, avec des conseils de méthode. Sa numérotation ne suit pas toujours celle du sujet : certaines questions sont découpées, d'autres inversées, et une question (acide-base Q5) n'existe que dans la correction.",
+       "en": "The chemistry tutorial key details every answer, with method tips. Its numbering does not always follow the paper: some questions are split, others swapped, and one question (acid–base Q5) exists only in the key.",
+       "de": "Die Korrektur der Chemieübung erklärt jede Antwort mit Methodentipps. Ihre Nummerierung folgt nicht immer der Aufgabe: Manche Fragen sind aufgeteilt, andere vertauscht, und eine Frage (Säure-Base F5) gibt es nur in der Korrektur."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Partie",
+        "en": "Part",
+        "de": "Teil"
+       },
+       {
+        "fr": "Sujet",
+        "en": "Paper",
+        "de": "Aufgabe"
+       },
+       {
+        "fr": "Correction",
+        "en": "Key",
+        "de": "Korrektur"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Atomistique",
+         "en": "Atomic structure",
+         "de": "Atombau"
+        },
+        {
+         "fr": "Q3 A (cases du F) + Q3 B (nombres quantiques)",
+         "en": "Q3 A (F boxes) + Q3 B (quantum numbers)",
+         "de": "F3 A (F-Kästchen) + F3 B (Quantenzahlen)"
+        },
+        {
+         "fr": "Q3 et Q4",
+         "en": "Q3 and Q4",
+         "de": "F3 und F4"
+        }
+       ],
+       [
+        {
+         "fr": "Liaisons",
+         "en": "Bonding",
+         "de": "Bindung"
+        },
+        {
+         "fr": "Q4 A–B (mésomérie), Q4 C–D (aromaticité)",
+         "en": "Q4 A–B (resonance), Q4 C–D (aromaticity)",
+         "de": "F4 A–B (Mesomerie), F4 C–D (Aromatizität)"
+        },
+        {
+         "fr": "Q4 = aromaticité, Q5 = mésomérie",
+         "en": "Q4 = aromaticity, Q5 = resonance",
+         "de": "F4 = Aromatizität, F5 = Mesomerie"
+        }
+       ],
+       [
+        {
+         "fr": "Thermodynamique",
+         "en": "Thermodynamics",
+         "de": "Thermodynamik"
+        },
+        {
+         "fr": "Q4 A–B (50 °C)",
+         "en": "Q4 A–B (50 °C)",
+         "de": "F4 A–B (50 °C)"
+        },
+        {
+         "fr": "Q4 (Le Chatelier) et Q5 (ΔrG)",
+         "en": "Q4 (Le Chatelier) and Q5 (ΔrG)",
+         "de": "F4 (Le Chatelier) und F5 (ΔrG)"
+        }
+       ],
+       [
+        {
+         "fr": "Acide-base",
+         "en": "Acid–base",
+         "de": "Säure-Base"
+        },
+        {
+         "fr": "Q1 à Q4",
+         "en": "Q1 to Q4",
+         "de": "F1 bis F4"
+        },
+        {
+         "fr": "Q1 à Q4 + Q5 supplémentaire",
+         "en": "Q1 to Q4 + extra Q5",
+         "de": "F1 bis F4 + zusätzliche F5"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "La correction contient aussi des schémas (cases quantiques, formes mésomères, tableaux d'avancement) illisibles dans l'export : ce chapitre les reconstruit à partir du texte.",
+       "en": "The key also contains diagrams (quantum boxes, resonance forms, progress tables) that are unreadable in the export: this chapter rebuilds them from the text.",
+       "de": "Die Korrektur enthält auch Schemata (Quantenkästchen, Grenzformeln, Fortschrittstabellen), die im Export unlesbar sind: Dieses Kapitel rekonstruiert sie aus dem Text."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Atomistique Q1 – Les trois règles, version correction",
+     "en": "Atomic structure Q1 – The three rules, as in the key",
+     "de": "Atombau F1 – Die drei Regeln laut Korrektur"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Pauli : il n'existe pas deux électrons dans le même état quantique ; dans une case, deux électrons appariés se distinguent par leurs spins opposés (+½ et −½).",
+        "en": "Pauli: no two electrons share the same quantum state; in one box, two paired electrons differ by opposite spins (+½ and −½).",
+        "de": "Pauli: Keine zwei Elektronen haben denselben Quantenzustand; in einem Kästchen unterscheiden sich zwei gepaarte Elektronen durch entgegengesetzte Spins (+½ und −½)."
+       },
+       {
+        "fr": "Klechkowski : les sous-couches ont une énergie croissante avec n + l, puis, à n + l égal, avec n ; les électrons occupent d'abord les sous-couches de plus basse énergie (4s avant 3d, 5s avant 4d). Deux outils : calculer n + l dans un tableau, ou tracer le diagramme en diagonales.",
+        "en": "Klechkowski: subshell energy increases with n + l, then, for equal n + l, with n; electrons first occupy the lowest-energy subshells (4s before 3d, 5s before 4d). Two tools: compute n + l in a table, or draw the diagonal diagram.",
+        "de": "Klechkowski: Die Energie der Unterschalen steigt mit n + l, bei gleichem n + l mit n; Elektronen besetzen zuerst die energieärmsten Unterschalen (4s vor 3d, 5s vor 4d). Zwei Werkzeuge: n + l in einer Tabelle berechnen oder das Diagonalschema zeichnen."
+       },
+       {
+        "fr": "Hund : on occupe un maximum de cases de même énergie avec des électrons célibataires de même spin avant d'apparier.",
+        "en": "Hund: occupy as many equal-energy boxes as possible with unpaired electrons of the same spin before pairing.",
+        "de": "Hund: möglichst viele gleichenergetische Kästchen mit ungepaarten Elektronen gleichen Spins besetzen, bevor gepaart wird."
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Sous-couche",
+        "en": "Subshell",
+        "de": "Unterschale"
+       },
+       {
+        "fr": "n",
+        "en": "n",
+        "de": "n"
+       },
+       {
+        "fr": "l",
+        "en": "l",
+        "de": "l"
+       },
+       {
+        "fr": "n + l",
+        "en": "n + l",
+        "de": "n + l"
+       },
+       {
+        "fr": "Rang",
+        "en": "Rank",
+        "de": "Rang"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "3p",
+         "en": "3p",
+         "de": "3p"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "1er",
+         "en": "1st",
+         "de": "1."
+        }
+       ],
+       [
+        {
+         "fr": "4s",
+         "en": "4s",
+         "de": "4s"
+        },
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "2e (n plus grand)",
+         "en": "2nd (larger n)",
+         "de": "2. (größeres n)"
+        }
+       ],
+       [
+        {
+         "fr": "3d",
+         "en": "3d",
+         "de": "3d"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "3e",
+         "en": "3rd",
+         "de": "3."
+        }
+       ],
+       [
+        {
+         "fr": "4p",
+         "en": "4p",
+         "de": "4p"
+        },
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "4e",
+         "en": "4th",
+         "de": "4."
+        }
+       ],
+       [
+        {
+         "fr": "5s",
+         "en": "5s",
+         "de": "5s"
+        },
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "5",
+         "en": "5",
+         "de": "5"
+        },
+        {
+         "fr": "5e",
+         "en": "5th",
+         "de": "5."
+        }
+       ]
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Règle de Hund : trois électrons dans une sous-couche p",
+       "en": "Hund's rule: three electrons in a p subshell",
+       "de": "Hundsche Regel: drei Elektronen in einer p-Unterschale"
+      },
+      "svg": "<svg viewBox=\"0 0 600 150\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"s\" x=\"60\" y=\"40\" width=\"120\" height=\"40\" fill=\"none\"/><line class=\"s\" x1=\"100\" y1=\"40\" x2=\"100\" y2=\"80\"/><line class=\"s\" x1=\"140\" y1=\"40\" x2=\"140\" y2=\"80\"/><text class=\"t\" x=\"80\" y=\"67\" font-size=\"17\" text-anchor=\"middle\">↑</text><text class=\"t\" x=\"120\" y=\"67\" font-size=\"17\" text-anchor=\"middle\">↑</text><text class=\"t\" x=\"160\" y=\"67\" font-size=\"17\" text-anchor=\"middle\">↑</text><rect class=\"s\" x=\"360\" y=\"40\" width=\"120\" height=\"40\" fill=\"none\"/><line class=\"s\" x1=\"400\" y1=\"40\" x2=\"400\" y2=\"80\"/><line class=\"s\" x1=\"440\" y1=\"40\" x2=\"440\" y2=\"80\"/><text class=\"t\" x=\"380\" y=\"67\" font-size=\"17\" text-anchor=\"middle\">↑↓</text><text class=\"t\" x=\"420\" y=\"67\" font-size=\"17\" text-anchor=\"middle\">↑</text><text class=\"t\" x=\"120\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" data-k=\"ok\"></text><text class=\"t\" x=\"420\" y=\"110\" font-size=\"13\" text-anchor=\"middle\" data-k=\"no\"></text><text class=\"tm\" x=\"300\" y=\"65\" font-size=\"13\" text-anchor=\"middle\">p³</text></svg>",
+      "labels": {
+       "ok": {
+        "fr": "correct : 1 électron par case, spins parallèles",
+        "en": "correct: 1 electron per box, parallel spins",
+        "de": "richtig: 1 Elektron pro Kästchen, parallele Spins"
+       },
+       "no": {
+        "fr": "faux : appariement prématuré",
+        "en": "wrong: premature pairing",
+        "de": "falsch: vorzeitige Paarung"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Hund : « une personne par chambre avant de faire des colocations ».",
+       "en": "Hund: 'one person per room before flat-sharing'.",
+       "de": "Hund: „erst jeder ein Einzelzimmer, dann WG“."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Atomistique Q2 – Sc, Cu, Cu²⁺ pas à pas",
+     "en": "Atomic structure Q2 – Sc, Cu, Cu²⁺ step by step",
+     "de": "Atombau F2 – Sc, Cu, Cu²⁺ Schritt für Schritt"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode de la correction",
+       "en": "The key's method",
+       "de": "Methode der Korrektur"
+      },
+      "steps": [
+       {
+        "fr": "Z → nombre d'électrons (atome neutre)",
+        "en": "Z → number of electrons (neutral atom)",
+        "de": "Z → Elektronenzahl (neutrales Atom)"
+       },
+       {
+        "fr": "Remplir selon Klechkowski",
+        "en": "Fill according to Klechkowski",
+        "de": "Nach Klechkowski füllen"
+       },
+       {
+        "fr": "Repérer le gaz rare précédent (Ar = 18 e⁻)",
+        "en": "Find the preceding noble gas (Ar = 18 e⁻)",
+        "de": "Vorangehendes Edelgas finden (Ar = 18 e⁻)"
+       },
+       {
+        "fr": "Écrire [Ar] + électrons restants",
+        "en": "Write [Ar] + remaining electrons",
+        "de": "[Ar] + restliche Elektronen schreiben"
+       },
+       {
+        "fr": "Vérifier les exceptions (Cr, Cu)",
+        "en": "Check exceptions (Cr, Cu)",
+        "de": "Ausnahmen prüfen (Cr, Cu)"
+       }
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Sc (Z = 21) : 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹ = [Ar] 4s² 3d¹ (18 + 3 électrons).",
+        "en": "Sc (Z = 21): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹ = [Ar] 4s² 3d¹ (18 + 3 electrons).",
+        "de": "Sc (Z = 21): 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹ = [Ar] 4s² 3d¹ (18 + 3 Elektronen)."
+       },
+       {
+        "fr": "Cu (Z = 29) : la règle donnerait [Ar] 4s² 3d⁹, mais le cuivre est une exception : [Ar] 4s¹ 3d¹⁰, car une sous-couche 3d pleine est plus stable. Même logique pour le chrome : [Ar] 4s¹ 3d⁵ (3d à demi remplie).",
+        "en": "Cu (Z = 29): the rule would give [Ar] 4s² 3d⁹, but copper is an exception: [Ar] 4s¹ 3d¹⁰, because a full 3d subshell is more stable. Same logic for chromium: [Ar] 4s¹ 3d⁵ (half-filled 3d).",
+        "de": "Cu (Z = 29): Die Regel ergäbe [Ar] 4s² 3d⁹, Kupfer ist aber eine Ausnahme: [Ar] 4s¹ 3d¹⁰, da eine volle 3d-Unterschale stabiler ist. Gleiche Logik bei Chrom: [Ar] 4s¹ 3d⁵ (halbvolle 3d)."
+       },
+       {
+        "fr": "Cu²⁺ : on retire 2 électrons de la sous-couche la plus EXTERNE (4s, puis 3d), pas les derniers placés : [Ar] 3d⁹ 4s⁰.",
+        "en": "Cu²⁺: remove 2 electrons from the OUTERMOST subshell (4s, then 3d), not the last ones placed: [Ar] 3d⁹ 4s⁰.",
+        "de": "Cu²⁺: 2 Elektronen aus der ÄUSSERSTEN Unterschale entfernen (4s, dann 3d), nicht die zuletzt platzierten: [Ar] 3d⁹ 4s⁰."
+       }
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Nombre d'électrons",
+       "en": "Number of electrons",
+       "de": "Elektronenzahl"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Ar (gaz rare)",
+         "en": "Ar (noble gas)",
+         "de": "Ar (Edelgas)"
+        },
+        "value": 18,
+        "unit": "e⁻"
+       },
+       {
+        "label": {
+         "fr": "Sc",
+         "en": "Sc",
+         "de": "Sc"
+        },
+        "value": 21,
+        "unit": "e⁻"
+       },
+       {
+        "label": {
+         "fr": "Cu²⁺",
+         "en": "Cu²⁺",
+         "de": "Cu²⁺"
+        },
+        "value": 27,
+        "unit": "e⁻"
+       },
+       {
+        "label": {
+         "fr": "Cu",
+         "en": "Cu",
+         "de": "Cu"
+        },
+        "value": 29,
+        "unit": "e⁻"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction dit que le cuivre fait partie « des 2 exceptions à la règle de Klechkowski ». Ce sont les 2 exceptions à connaître au programme ; il en existe d'autres (Mo, Ag, Au, Pd…).",
+       "en": "⚠ The key says copper is one of 'the 2 exceptions to Klechkowski's rule'. They are the 2 exceptions to know for the exam; others exist (Mo, Ag, Au, Pd…).",
+       "de": "⚠ Die Korrektur sagt, Kupfer sei eine der „2 Ausnahmen der Klechkowski-Regel“. Es sind die 2 prüfungsrelevanten Ausnahmen; es gibt weitere (Mo, Ag, Au, Pd…)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Atomistique Q3–Q4 – Fluor et nombres quantiques",
+     "en": "Atomic structure Q3–Q4 – Fluorine and quantum numbers",
+     "de": "Atombau F3–F4 – Fluor und Quantenzahlen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Fluor : 1s² 2s² 2p⁵. On dessine une case par orbitale et une ligne par sous-couche (1s, 2s, puis trois cases 2p), et on remplit avec Pauli + Klechkowski + Hund : 1s ↑↓, 2s ↑↓, 2p ↑↓ ↑↓ ↑. Si tes cases ne ressemblent pas à cela, reprends le cours.",
+       "en": "Fluorine: 1s² 2s² 2p⁵. Draw one box per orbital and one row per subshell (1s, 2s, then three 2p boxes), and fill with Pauli + Klechkowski + Hund: 1s ↑↓, 2s ↑↓, 2p ↑↓ ↑↓ ↑. If your boxes look different, go back to the course.",
+       "de": "Fluor: 1s² 2s² 2p⁵. Ein Kästchen pro Orbital, eine Zeile pro Unterschale (1s, 2s, dann drei 2p-Kästchen) zeichnen und mit Pauli + Klechkowski + Hund füllen: 1s ↑↓, 2s ↑↓, 2p ↑↓ ↑↓ ↑. Sehen deine Kästchen anders aus, den Kurs wiederholen."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Les orbitales de la couche n = 2",
+       "en": "The orbitals of shell n = 2",
+       "de": "Die Orbitale der Schale n = 2"
+      },
+      "root": {
+       "fr": "n = 2 (couche L)",
+       "en": "n = 2 (L shell)",
+       "de": "n = 2 (L-Schale)"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "l = 0 → 2s",
+         "en": "l = 0 → 2s",
+         "de": "l = 0 → 2s"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "m = 0 : 1 OA",
+           "en": "m = 0: 1 AO",
+           "de": "m = 0: 1 AO"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "l = 1 → 2p",
+         "en": "l = 1 → 2p",
+         "de": "l = 1 → 2p"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "m = −1",
+           "en": "m = −1",
+           "de": "m = −1"
+          }
+         },
+         {
+          "label": {
+           "fr": "m = 0",
+           "en": "m = 0",
+           "de": "m = 0"
+          }
+         },
+         {
+          "label": {
+           "fr": "m = +1",
+           "en": "m = +1",
+           "de": "m = +1"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "n (principal) : la couche, le volume des orbitales ; à chaque couche correspond une énergie Eₙ.",
+        "en": "n (principal): the shell, orbital volume; each shell has an energy Eₙ.",
+        "de": "n (Haupt-): die Schale, Orbitalvolumen; jede Schale hat eine Energie Eₙ."
+       },
+       {
+        "fr": "l (secondaire) : la sous-couche et la forme, 0 ≤ l ≤ n − 1 (0 = s, 1 = p, 2 = d…).",
+        "en": "l (secondary): subshell and shape, 0 ≤ l ≤ n − 1 (0 = s, 1 = p, 2 = d…).",
+        "de": "l (Neben-): Unterschale und Form, 0 ≤ l ≤ n − 1 (0 = s, 1 = p, 2 = d…)."
+       },
+       {
+        "fr": "m (magnétique) : l'orientation, −l ≤ m ≤ +l ; le nombre de valeurs de m = nombre d'OA de la sous-couche.",
+        "en": "m (magnetic): orientation, −l ≤ m ≤ +l; number of m values = number of AOs in the subshell.",
+        "de": "m (magnetische): Orientierung, −l ≤ m ≤ +l; Zahl der m-Werte = Zahl der AO der Unterschale."
+       },
+       {
+        "fr": "s (spin) : +½ ou −½, caractéristique intrinsèque de l'électron ; n, l, m décrivent l'orbitale (extrinsèques).",
+        "en": "s (spin): +½ or −½, intrinsic to the electron; n, l, m describe the orbital (extrinsic).",
+        "de": "s (Spin): +½ oder −½, dem Elektron eigen; n, l, m beschreiben das Orbital (extrinsisch)."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction écrit que n « correspond au nombre de couches » et l « au nombre de sous-couches ». Plus exactement, n est le NUMÉRO de la couche et l désigne le TYPE de sous-couche ; une couche n contient n sous-couches.",
+       "en": "⚠ The key writes that n 'is the number of shells' and l 'the number of subshells'. More exactly, n is the shell's INDEX and l the subshell TYPE; shell n contains n subshells.",
+       "de": "⚠ Die Korrektur schreibt, n „entspreche der Zahl der Schalen“ und l „der Zahl der Unterschalen“. Genauer ist n die NUMMER der Schale und l der TYP der Unterschale; Schale n enthält n Unterschalen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Liaisons Q1 – OA, OM, VSEPR et hybridation : les réponses",
+     "en": "Bonding Q1 – AOs, MOs, VSEPR and hybridisation: the answers",
+     "de": "Bindung F1 – AO, MO, VSEPR und Hybridisierung: die Antworten"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "OA : volume où l'on a 95 % de chances de trouver l'électron ; au plus 2 électrons (spins + et −) ; elle existe même vide.",
+        "en": "AO: volume with a 95 % chance of finding the electron; at most 2 electrons (spins + and −); it exists even when empty.",
+        "de": "AO: Volumen mit 95 % Aufenthaltswahrscheinlichkeit; höchstens 2 Elektronen (Spins + und −); existiert auch leer."
+       },
+       {
+        "fr": "OM : dans la théorie de Lewis, deux atomes mettent en commun leurs électrons de valence ; deux OA qui se rencontrent créent deux OM, une liante et une antiliante. OM σ = squelette ; OM π orthogonales aux σ, en plus dans les liaisons multiples. Les OM existent avec ou sans électrons.",
+        "en": "MO: in Lewis theory, two atoms share valence electrons; two AOs that meet create two MOs, one bonding and one antibonding. σ MOs = skeleton; π MOs orthogonal to σ, added in multiple bonds. MOs exist with or without electrons.",
+        "de": "MO: Nach Lewis teilen zwei Atome Valenzelektronen; zwei sich treffende AO bilden zwei MO, ein bindendes und ein antibindendes. σ-MO = Gerüst; π-MO orthogonal zu σ, zusätzlich bei Mehrfachbindungen. MO existieren mit oder ohne Elektronen."
+       },
+       {
+        "fr": "VSEPR : détermine la géométrie (d'une molécule ou d'une partie) par répulsion des doublets ; modèle ALₙEₘ : n voisins + m DNL → géométrie.",
+        "en": "VSEPR: determines geometry (of a molecule or part of it) by electron-pair repulsion; ALₙEₘ model: n neighbours + m lone pairs → geometry.",
+        "de": "VSEPR: bestimmt die Geometrie (eines Moleküls oder Teils) durch Elektronenpaarabstoßung; Modell ALₙEₘ: n Nachbarn + m freie Paare → Geometrie."
+       },
+       {
+        "fr": "Hybridation : combinaison linéaire de n OA → n OA hybrides identiques (forme, taille, énergie) ; concept géométrique qui stabilise la molécule (moins de répulsion, meilleure orientation des OA).",
+        "en": "Hybridisation: linear combination of n AOs → n identical hybrid AOs (shape, size, energy); a geometric concept that stabilises the molecule (less repulsion, better AO orientation).",
+        "de": "Hybridisierung: Linearkombination von n AO → n identische Hybrid-AO (Form, Größe, Energie); geometrisches Konzept, das das Molekül stabilisiert (weniger Abstoßung, bessere AO-Ausrichtung)."
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Exemple du méthane CH₄",
+       "en": "Example: methane CH₄",
+       "de": "Beispiel Methan CH₄"
+      },
+      "steps": [
+       {
+        "fr": "C : [He] 2s² 2p² ; OA 2s sphérique, 3 OA 2p perpendiculaires",
+        "en": "C: [He] 2s² 2p²; spherical 2s AO, 3 perpendicular 2p AOs",
+        "de": "C: [He] 2s² 2p²; kugelförmiges 2s-AO, 3 senkrechte 2p-AO"
+       },
+       {
+        "fr": "Mais CH₄ : 4 liaisons C–H strictement équivalentes",
+        "en": "But CH₄: 4 strictly equivalent C–H bonds",
+        "de": "Aber CH₄: 4 völlig gleichwertige C–H-Bindungen"
+       },
+       {
+        "fr": "1 OA s + 3 OA p se mélangent",
+        "en": "1 s AO + 3 p AOs mix",
+        "de": "1 s-AO + 3 p-AO mischen sich"
+       },
+       {
+        "fr": "→ 4 OA sp³ identiques, en tétraèdre",
+        "en": "→ 4 identical sp³ AOs, tetrahedral",
+        "de": "→ 4 identische sp³-AO, tetraedrisch"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Les profs ne demandent pas d'expliquer physiquement l'hybridation, seulement son intérêt et ses applications. Retiens qu'une OA est un volume : l'hybridation paraît alors moins mystérieuse.",
+       "en": "Teachers do not ask you to explain hybridisation physically, only its purpose and uses. Remember an AO is a volume: hybridisation then seems less mysterious.",
+       "de": "Die Dozenten verlangen keine physikalische Erklärung der Hybridisierung, nur Zweck und Anwendung. Merke: Ein AO ist ein Volumen – dann wirkt Hybridisierung weniger rätselhaft."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction définit l'OA comme « un volume » et les OM σ comme « le squelette de l'atome ». En réalité une OA est une fonction d'onde (le volume à 95 % n'en est que la représentation), et les OM σ forment le squelette de la MOLÉCULE.",
+       "en": "⚠ The key defines the AO as 'a volume' and σ MOs as 'the skeleton of the atom'. In reality an AO is a wave function (the 95 % volume is only its representation), and σ MOs form the skeleton of the MOLECULE.",
+       "de": "⚠ Die Korrektur definiert das AO als „Volumen“ und σ-MO als „Gerüst des Atoms“. Tatsächlich ist ein AO eine Wellenfunktion (das 95-%-Volumen nur ihre Darstellung), und σ-MO bilden das Gerüst des MOLEKÜLS."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Liaisons Q2 – Hybridation des atomes de la caféine",
+     "en": "Bonding Q2 – Hybridisation of caffeine's atoms",
+     "de": "Bindung F2 – Hybridisierung der Koffeinatome"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "On lit Z dans le tableau périodique : O (Z = 8, 2e période) 1s² 2s² 2p⁴ ; N (Z = 7) 1s² 2s² 2p³. On redessine ensuite les DNL qui n'apparaissent pas toujours (2 par O, 1 par N) et on vérifie l'octet : un atome qui ne le respecte pas signale souvent un DNL oublié.",
+       "en": "Read Z in the periodic table: O (Z = 8, period 2) 1s² 2s² 2p⁴; N (Z = 7) 1s² 2s² 2p³. Then redraw the lone pairs that are not always shown (2 per O, 1 per N) and check the octet: an atom that breaks it often signals a forgotten lone pair.",
+       "de": "Z im Periodensystem ablesen: O (Z = 8, 2. Periode) 1s² 2s² 2p⁴; N (Z = 7) 1s² 2s² 2p³. Dann die nicht immer gezeigten freien Paare ergänzen (2 pro O, 1 pro N) und das Oktett prüfen: Ein Atom, das es verletzt, deutet oft auf ein vergessenes Paar."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Atome",
+        "en": "Atom",
+        "de": "Atom"
+       },
+       {
+        "fr": "n (voisins)",
+        "en": "n (neighbours)",
+        "de": "n (Nachbarn)"
+       },
+       {
+        "fr": "m (DNL)",
+        "en": "m (lone pairs)",
+        "de": "m (freie Paare)"
+       },
+       {
+        "fr": "DNL délocalisable ?",
+        "en": "Delocalisable lone pair?",
+        "de": "Paar delokalisierbar?"
+       },
+       {
+        "fr": "Hybridation",
+        "en": "Hybridisation",
+        "de": "Hybridisierung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "O₁ (C=O)",
+         "en": "O₁ (C=O)",
+         "de": "O₁ (C=O)"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "non (liaison C=O déjà double)",
+         "en": "no (C=O already double)",
+         "de": "nein (C=O bereits doppelt)"
+        },
+        {
+         "fr": "sp²",
+         "en": "sp²",
+         "de": "sp²"
+        }
+       ],
+       [
+        {
+         "fr": "N₂ (C=N)",
+         "en": "N₂ (C=N)",
+         "de": "N₂ (C=N)"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        },
+        {
+         "fr": "sp²",
+         "en": "sp²",
+         "de": "sp²"
+        }
+       ],
+       [
+        {
+         "fr": "N₃ (3 voisins)",
+         "en": "N₃ (3 neighbours)",
+         "de": "N₃ (3 Nachbarn)"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "oui : p–σ–π avec C=N₂",
+         "en": "yes: p–σ–π with C=N₂",
+         "de": "ja: p–σ–π mit C=N₂"
+        },
+        {
+         "fr": "sp² (et non sp³)",
+         "en": "sp² (not sp³)",
+         "de": "sp² (nicht sp³)"
+        }
+       ],
+       [
+        {
+         "fr": "N₄, N₅ (hexacycle)",
+         "en": "N₄, N₅ (6-ring)",
+         "de": "N₄, N₅ (Sechsring)"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "oui : p–σ–π avec C=O",
+         "en": "yes: p–σ–π with C=O",
+         "de": "ja: p–σ–π mit C=O"
+        },
+        {
+         "fr": "sp²",
+         "en": "sp²",
+         "de": "sp²"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Comment savoir si un DNL est délocalisable ? Il doit être le début d'un motif p–σ–π (DNL – liaison simple – liaison multiple). Depuis O₁, la première liaison est déjà double : pas de motif. Depuis N₃, liaison simple vers un carbone lui-même engagé dans C=N₂ : motif présent, et on pourrait continuer à délocaliser.",
+       "en": "How do you know a lone pair is delocalisable? It must start a p–σ–π pattern (lone pair – single bond – multiple bond). From O₁, the first bond is already double: no pattern. From N₃, a single bond leads to a carbon engaged in C=N₂: the pattern is there, and delocalisation could continue.",
+       "de": "Woran erkennt man ein delokalisierbares Paar? Es muss ein p–σ–π-Muster beginnen (freies Paar – Einfach- – Mehrfachbindung). Von O₁ aus ist die erste Bindung bereits doppelt: kein Muster. Von N₃ führt eine Einfachbindung zu einem C in C=N₂: Muster vorhanden, die Delokalisierung könnte weitergehen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Comme la molécule oscille entre ses formes de résonance, le DNL de N₃ n'est pas toujours porté par l'azote : on ne peut pas le dire tétraédrique/sp³. Il est sp², trigonal plan. Le tableau « n + m → hybridation » n'est valable qu'en dehors de la mésomérie.",
+       "en": "Since the molecule oscillates between its resonance forms, N₃'s lone pair is not always on the nitrogen: it cannot be called tetrahedral/sp³. It is sp², trigonal planar. The 'n + m → hybridisation' table is valid only outside resonance.",
+       "de": "Da das Molekül zwischen seinen Grenzformeln wechselt, sitzt das freie Paar von N₃ nicht immer am Stickstoff: Es ist nicht tetraedrisch/sp³, sondern sp², trigonal-planar. Die Tabelle „n + m → Hybridisierung“ gilt nur ohne Mesomerie."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Liaisons Q3 – Les orbitales de valence de l'oxygène 1",
+     "en": "Bonding Q3 – The valence orbitals of oxygen 1",
+     "de": "Bindung F3 – Die Valenzorbitale von Sauerstoff 1"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "O₁ : 1s² 2s² 2p⁴, hybridé sp². Sa couche de valence (n = 2) comprend 3 OA sp², en trigonale plane, et une OA p pure perpendiculaire à ce plan.",
+       "en": "O₁: 1s² 2s² 2p⁴, sp² hybridised. Its valence shell (n = 2) has 3 sp² AOs in a trigonal plane and one pure p AO perpendicular to that plane.",
+       "de": "O₁: 1s² 2s² 2p⁴, sp²-hybridisiert. Seine Valenzschale (n = 2) hat 3 sp²-AO in trigonaler Ebene und ein reines, dazu senkrechtes p-AO."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "L'oxygène sp² d'un C=O",
+       "en": "The sp² oxygen of a C=O",
+       "de": "Der sp²-Sauerstoff eines C=O"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><circle class=\"f3\" cx=\"300\" cy=\"125\" r=\"16\"/><text class=\"t\" x=\"300\" y=\"130\" font-size=\"14\" text-anchor=\"middle\">O</text><ellipse class=\"f1\" cx=\"225\" cy=\"125\" rx=\"55\" ry=\"18\" opacity=\"0.8\"/><ellipse class=\"f2\" cx=\"340\" cy=\"80\" rx=\"45\" ry=\"16\" opacity=\"0.8\" transform=\"rotate(-50 340 80)\"/><ellipse class=\"f2\" cx=\"340\" cy=\"170\" rx=\"45\" ry=\"16\" opacity=\"0.8\" transform=\"rotate(50 340 170)\"/><ellipse class=\"fl\" cx=\"300\" cy=\"65\" rx=\"14\" ry=\"40\" opacity=\"0.7\"/><ellipse class=\"fl\" cx=\"300\" cy=\"190\" rx=\"14\" ry=\"40\" opacity=\"0.7\"/><circle class=\"f1\" cx=\"150\" cy=\"125\" r=\"16\"/><text class=\"t\" x=\"150\" y=\"130\" font-size=\"14\" text-anchor=\"middle\">C</text><text class=\"t\" x=\"400\" y=\"55\" font-size=\"12\" data-k=\"dnl\"></text><text class=\"t\" x=\"400\" y=\"200\" font-size=\"12\" data-k=\"dnl\"></text><text class=\"t\" x=\"170\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" data-k=\"sig\"></text><text class=\"tm\" x=\"300\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" data-k=\"p\"></text></svg>",
+      "labels": {
+       "dnl": {
+        "fr": "OA sp² : doublet non liant",
+        "en": "sp² AO: lone pair",
+        "de": "sp²-AO: freies Paar"
+       },
+       "sig": {
+        "fr": "OA sp² → OM σ C–O",
+        "en": "sp² AO → σ MO C–O",
+        "de": "sp²-AO → σ-MO C–O"
+       },
+       "p": {
+        "fr": "OA p pure (⊥ au plan) → OM π avec le p du carbone",
+        "en": "pure p AO (⊥ to plane) → π MO with carbon's p",
+        "de": "reines p-AO (⊥ zur Ebene) → π-MO mit dem p des C"
+       }
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "2 OA sp² portent chacune un DNL.",
+        "en": "2 sp² AOs each hold one lone pair.",
+        "de": "2 sp²-AO tragen je ein freies Paar."
+       },
+       {
+        "fr": "1 OA sp² forme la liaison σ avec le carbone.",
+        "en": "1 sp² AO forms the σ bond with carbon.",
+        "de": "1 sp²-AO bildet die σ-Bindung mit dem Kohlenstoff."
+       },
+       {
+        "fr": "L'OA p pure forme l'OM π avec l'OA p du carbone (lui aussi sp²) : seules les OA p pures donnent des OM perpendiculaires au squelette σ.",
+        "en": "The pure p AO forms the π MO with carbon's p AO (carbon is also sp²): only pure p AOs give MOs perpendicular to the σ skeleton.",
+        "de": "Das reine p-AO bildet das π-MO mit dem p-AO des (ebenfalls sp²-)Kohlenstoffs: Nur reine p-AO ergeben MO senkrecht zum σ-Gerüst."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Le système π (toujours perpendiculaire au squelette) est le support des délocalisations. Les DNL de O₁ sont dans des OA sp², hors du système π : ils ne peuvent PAS se délocaliser.",
+       "en": "The π system (always perpendicular to the skeleton) carries delocalisation. O₁'s lone pairs sit in sp² AOs, outside the π system: they can NOT delocalise.",
+       "de": "Das π-System (stets senkrecht zum Gerüst) trägt die Delokalisierung. Die freien Paare von O₁ liegen in sp²-AO außerhalb des π-Systems: Sie können NICHT delokalisieren."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Liaisons Q4 (correction) – La caféine est-elle aromatique ?",
+     "en": "Bonding Q4 (key) – Is caffeine aromatic?",
+     "de": "Bindung F4 (Korrektur) – Ist Koffein aromatisch?"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Règles de Hückel appliquées",
+       "en": "Hückel rules applied",
+       "de": "Angewandte Hückel-Regeln"
+      },
+      "steps": [
+       {
+        "fr": "Cycles : un hexacycle + un pentacycle",
+        "en": "Rings: one 6-ring + one 5-ring",
+        "de": "Ringe: ein Sechs- und ein Fünfring"
+       },
+       {
+        "fr": "Squelette σ : tous les C et N sp² → les 2 cycles sont plans",
+        "en": "σ skeleton: all C and N sp² → both rings planar",
+        "de": "σ-Gerüst: alle C und N sp² → beide Ringe planar"
+       },
+       {
+        "fr": "Continuité : hexacycle interrompu (σ–σ), pentacycle continu",
+        "en": "Continuity: 6-ring interrupted (σ–σ), 5-ring continuous",
+        "de": "Kontinuität: Sechsring unterbrochen (σ–σ), Fünfring durchgehend"
+       },
+       {
+        "fr": "Pentacycle : 2 (DNL de N₃) + 4 (π) = 6 = 4 × 1 + 2",
+        "en": "5-ring: 2 (N₃ lone pair) + 4 (π) = 6 = 4 × 1 + 2",
+        "de": "Fünfring: 2 (Paar von N₃) + 4 (π) = 6 = 4 × 1 + 2"
+       },
+       {
+        "fr": "→ caféine aromatique",
+        "en": "→ caffeine aromatic",
+        "de": "→ Koffein aromatisch"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dans l'hexacycle, on ne peut pas « faire le tour » en partant de N₄ : la suite p–σ–π–σ–π est coupée par des enchaînements σ–σ, car les C=O sont hors du cycle et ne comptent pas. Dans le pentacycle, la suite p–σ–π–σ–π est ininterrompue.",
+       "en": "In the 6-ring you cannot 'go round' starting from N₄: the p–σ–π–σ–π sequence is broken by σ–σ links, because the C=O groups are outside the ring and do not count. In the 5-ring, the p–σ–π–σ–π sequence is unbroken.",
+       "de": "Im Sechsring kommt man von N₄ aus nicht „rundherum“: Die Folge p–σ–π–σ–π wird durch σ–σ-Glieder unterbrochen, da die C=O außerhalb des Rings liegen und nicht zählen. Im Fünfring ist p–σ–π–σ–π lückenlos."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Électrons π délocalisables du pentacycle",
+       "en": "Delocalisable π electrons of the 5-ring",
+       "de": "Delokalisierbare π-Elektronen des Fünfrings"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "DNL de N₃",
+         "en": "N₃ lone pair",
+         "de": "Paar von N₃"
+        },
+        "value": 2,
+        "unit": "e⁻"
+       },
+       {
+        "label": {
+         "fr": "liaison C=C",
+         "en": "C=C bond",
+         "de": "C=C-Bindung"
+        },
+        "value": 2,
+        "unit": "e⁻"
+       },
+       {
+        "label": {
+         "fr": "liaison C=N₂",
+         "en": "C=N₂ bond",
+         "de": "C=N₂-Bindung"
+        },
+        "value": 2,
+        "unit": "e⁻"
+       },
+       {
+        "label": {
+         "fr": "total (4n + 2, n = 1)",
+         "en": "total (4n + 2, n = 1)",
+         "de": "gesamt (4n + 2, n = 1)"
+        },
+        "value": 6,
+        "unit": "e⁻"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction écrit « 4n + 2 électrons avec n un entier positif ». En réalité n est un entier naturel, 0 compris (n = 0 : 2 électrons, cation cyclopropényle aromatique).",
+       "en": "⚠ The key writes '4n + 2 electrons with n a positive integer'. In reality n is a natural number including 0 (n = 0: 2 electrons, aromatic cyclopropenyl cation).",
+       "de": "⚠ Die Korrektur schreibt „4n + 2 Elektronen mit n positiver ganzer Zahl“. Tatsächlich ist n eine natürliche Zahl einschließlich 0 (n = 0: 2 Elektronen, aromatisches Cyclopropenyl-Kation)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Liaisons Q5 (correction) – Effet mésomère dans la caféine",
+     "en": "Bonding Q5 (key) – Mesomeric effect in caffeine",
+     "de": "Bindung F5 (Korrektur) – Mesomerer Effekt im Koffein"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'effet mésomère est une polarisation des électrons du système π par certains atomes, groupes ou liaisons, qui déplace ces électrons le long du système π. La molécule réelle combine ses formes de résonance, et elle est d'autant plus stable que la délocalisation est importante.",
+       "en": "The mesomeric effect is a polarisation of π-system electrons by certain atoms, groups or bonds, moving those electrons along the π system. The real molecule combines its resonance forms and is all the more stable as delocalisation is extensive.",
+       "de": "Der mesomere Effekt ist eine Polarisierung der π-Elektronen durch bestimmte Atome, Gruppen oder Bindungen, die diese Elektronen entlang des π-Systems verschiebt. Das reale Molekül kombiniert seine Grenzformeln und ist umso stabiler, je ausgedehnter die Delokalisierung."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Une délocalisation de N₅ vers O₁",
+       "en": "One delocalisation from N₅ to O₁",
+       "de": "Eine Delokalisierung von N₅ nach O₁"
+      },
+      "steps": [
+       {
+        "fr": "N₅ : DNL dans une OA 2p",
+        "en": "N₅: lone pair in a 2p AO",
+        "de": "N₅: freies Paar in einem 2p-AO"
+       },
+       {
+        "fr": "Le DNL forme une liaison π N₅=C",
+        "en": "The lone pair forms a π bond N₅=C",
+        "de": "Das Paar bildet eine π-Bindung N₅=C"
+       },
+       {
+        "fr": "Les électrons π de C=O₁ basculent sur O₁",
+        "en": "The C=O₁ π electrons move onto O₁",
+        "de": "Die π-Elektronen von C=O₁ wandern auf O₁"
+       },
+       {
+        "fr": "N₅ porte +, O₁ porte − (un DNL de plus)",
+        "en": "N₅ carries +, O₁ carries − (one extra lone pair)",
+        "de": "N₅ trägt +, O₁ trägt − (ein Paar mehr)"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Rôle",
+        "en": "Role",
+        "de": "Rolle"
+       },
+       {
+        "fr": "Groupes dans la caféine",
+        "en": "Groups in caffeine",
+        "de": "Gruppen im Koffein"
+       },
+       {
+        "fr": "Charge prise",
+        "en": "Charge taken",
+        "de": "Angenommene Ladung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Accepteurs (M−)",
+         "en": "Acceptors (M−)",
+         "de": "Akzeptoren (M−)"
+        },
+        {
+         "fr": "O₁ et O₆ (bout d'un motif p–σ–π depuis N₅ ou N₄) ; N₂ (depuis N₃)",
+         "en": "O₁ and O₆ (end of a p–σ–π pattern from N₅ or N₄); N₂ (from N₃)",
+         "de": "O₁ und O₆ (Ende eines p–σ–π-Musters ab N₅ oder N₄); N₂ (ab N₃)"
+        },
+        {
+         "fr": "− (un électron en plus qu'à l'état fondamental)",
+         "en": "− (one electron more than in the ground state)",
+         "de": "− (ein Elektron mehr als im Grundzustand)"
+        }
+       ],
+       [
+        {
+         "fr": "Donneurs (M+)",
+         "en": "Donors (M+)",
+         "de": "Donoren (M+)"
+        },
+        {
+         "fr": "N₃, N₄, N₅ ; double liaison C=C ; double liaison C=N₂",
+         "en": "N₃, N₄, N₅; C=C double bond; C=N₂ double bond",
+         "de": "N₃, N₄, N₅; C=C-Doppelbindung; C=N₂-Doppelbindung"
+        },
+        {
+         "fr": "+ pour les azotes qui cèdent leur DNL",
+         "en": "+ for nitrogens giving their lone pair",
+         "de": "+ für Stickstoffe, die ihr Paar abgeben"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "L'astuce des « montgolfières » de la correction : pose le système σ à plat ; les OA p pures pleines (DNL) sont des montgolfières au-dessus des atomes. Une liaison π = deux montgolfières voisines qui se penchent pour se toucher ; quand la π se rompt, la montgolfière se redresse. Les électrons sautent de montgolfière en montgolfière.",
+       "en": "The key's 'hot-air balloon' trick: lay the σ system flat; filled pure p AOs (lone pairs) are balloons above the atoms. A π bond = two neighbouring balloons leaning to touch; when the π bond breaks, the balloon stands up again. Electrons hop from balloon to balloon.",
+       "de": "Der „Heißluftballon“-Trick der Korrektur: das σ-System flach hinlegen; gefüllte reine p-AO (freie Paare) sind Ballons über den Atomen. Eine π-Bindung = zwei benachbarte Ballons, die sich zueinander neigen; bricht die π-Bindung, richtet sich der Ballon auf. Elektronen springen von Ballon zu Ballon."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Toujours écrire les charges formelles quand un atome perd ou gagne des électrons en propre ; sauf rares carbocations, C, N, O, F respectent toujours l'octet. Il n'y a pas d'accepteur sans donneur.",
+       "en": "Always write formal charges when an atom loses or gains electrons of its own; except rare carbocations, C, N, O, F always obey the octet. There is no acceptor without a donor.",
+       "de": "Formalladungen immer schreiben, wenn ein Atom eigene Elektronen verliert oder gewinnt; außer seltenen Carbokationen erfüllen C, N, O, F stets das Oktett. Kein Akzeptor ohne Donor."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction écrit que « les effets accepteurs sont souvent exercés par des liaisons simples ». C'est faux : les accepteurs sont des liaisons MULTIPLES (surtout vers un atome électronégatif : C=O, C=N), des atomes à lacune électronique…",
+       "en": "⚠ The key writes that 'acceptor effects are often exerted by single bonds'. This is wrong: acceptors are MULTIPLE bonds (especially to an electronegative atom: C=O, C=N), atoms with an electron vacancy…",
+       "de": "⚠ Die Korrektur schreibt, „Akzeptoreffekte werden oft von Einfachbindungen ausgeübt“. Falsch: Akzeptoren sind MEHRFACHbindungen (v. a. zu einem elektronegativen Atom: C=O, C=N), Atome mit Elektronenlücke…"
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Stéréochimie Q1 – Rouge de méthyle : la réponse",
+     "en": "Stereochemistry Q1 – Methyl red: the answer",
+     "de": "Stereochemie F1 – Methylrot: die Antwort"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Toute la molécule forme un système conjugué (on ne compte pas les liaisons hydrogène). Pour trouver les formes mésomères, on « déplace » électrons de liaisons ou DNL en gardant les enchaînements π–σ–π ou π–σ–p, sans rompre les cycles aromatiques.",
+       "en": "The whole molecule is one conjugated system (hydrogen bonds do not count). To find resonance forms, 'move' bond electrons or lone pairs while keeping π–σ–π or π–σ–p sequences, without breaking the aromatic rings.",
+       "de": "Das ganze Molekül ist ein konjugiertes System (Wasserstoffbrücken zählen nicht). Für Grenzformeln Bindungselektronen oder freie Paare „verschieben“, dabei π–σ–π- bzw. π–σ–p-Folgen wahren und aromatische Ringe nicht aufbrechen."
+      }
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Les deux formes demandées",
+       "en": "The two requested forms",
+       "de": "Die beiden gesuchten Grenzformeln"
+      },
+      "steps": [
+       {
+        "fr": "Forme neutre (C=O₁, N₁ avec son DNL)",
+        "en": "Neutral form (C=O₁, N₁ with its lone pair)",
+        "de": "Neutrale Form (C=O₁, N₁ mit freiem Paar)"
+       },
+       {
+        "fr": "O₁ : effet M− → réaction en chaîne dans le système conjugué",
+        "en": "O₁: M− effect → chain reaction through the conjugated system",
+        "de": "O₁: M−-Effekt → Kettenreaktion im konjugierten System"
+       },
+       {
+        "fr": "N₁ cède son DNL (M+) : C=N₁⁺ … C–O₁⁻",
+        "en": "N₁ gives its lone pair (M+): C=N₁⁺ … C–O₁⁻",
+        "de": "N₁ gibt sein Paar ab (M+): C=N₁⁺ … C–O₁⁻"
+       },
+       {
+        "fr": "Variante : O₂ (OH) cède son doublet (M+) : C=O₂⁺H, O₁⁻",
+        "en": "Variant: O₂ (OH) gives its pair (M+): C=O₂⁺H, O₁⁻",
+        "de": "Variante: O₂ (OH) gibt sein Paar ab (M+): C=O₂⁺H, O₁⁻"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Azote",
+        "en": "Nitrogen",
+        "de": "Stickstoff"
+       },
+       {
+        "fr": "VSEPR",
+        "en": "VSEPR",
+        "de": "VSEPR"
+       },
+       {
+        "fr": "Conclusion",
+        "en": "Conclusion",
+        "de": "Ergebnis"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "N₂, N₃ (N=N)",
+         "en": "N₂, N₃ (N=N)",
+         "de": "N₂, N₃ (N=N)"
+        },
+        {
+         "fr": "AL₂E₁ → trigonal plan",
+         "en": "AL₂E₁ → trigonal planar",
+         "de": "AL₂E₁ → trigonal-planar"
+        },
+        {
+         "fr": "sp²",
+         "en": "sp²",
+         "de": "sp²"
+        }
+       ],
+       [
+        {
+         "fr": "N₁ (N(CH₃)₂)",
+         "en": "N₁ (N(CH₃)₂)",
+         "de": "N₁ (N(CH₃)₂)"
+        },
+        {
+         "fr": "AL₃E₁ → tétraédrique a priori ; mais conjugué → AL₃E₀",
+         "en": "AL₃E₁ → tetrahedral a priori; but conjugated → AL₃E₀",
+         "de": "AL₃E₁ → zunächst tetraedrisch; aber konjugiert → AL₃E₀"
+        },
+        {
+         "fr": "sp²",
+         "en": "sp²",
+         "de": "sp²"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Piège récurrent : vérifier si l'atome appartient à un système conjugué avant de donner son hybridation.",
+       "en": "Recurring trap: check whether the atom belongs to a conjugated system before giving its hybridisation.",
+       "de": "Häufige Falle: prüfen, ob das Atom zu einem konjugierten System gehört, bevor man die Hybridisierung angibt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Cette question de mésomérie et d'hybridation est rangée dans la partie « Stéréochimie », alors qu'elle relève des liaisons chimiques (aucune notion de stéréoisomérie).",
+       "en": "⚠ This resonance/hybridisation question is filed under 'Stereochemistry', although it belongs to chemical bonding (no stereoisomerism involved).",
+       "de": "⚠ Diese Mesomerie-/Hybridisierungsfrage steht im Teil „Stereochemie“, gehört aber zur chemischen Bindung (keine Stereoisomerie)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Stéréochimie Q2 – Galactose : CIP carbone par carbone",
+     "en": "Stereochemistry Q2 – Galactose: CIP carbon by carbon",
+     "de": "Stereochemie F2 – Galactose: CIP Atom für Atom"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "C1 (aldéhyde, double liaison avec O) n'est pas asymétrique. C2 à C5 portent chacun OH, H et deux chaînes carbonées différentes : 4 C*. Priorités par Z (numéro atomique, nombre de protons du noyau) ; en cas d'égalité, on compare les atomes liés aux suivants (une double liaison C=O compte comme deux O).",
+       "en": "C1 (aldehyde, double bond to O) is not asymmetric. C2 to C5 each carry OH, H and two different carbon chains: 4 C*. Priorities by Z (atomic number, number of protons in the nucleus); on a tie, compare the atoms attached next (a C=O double bond counts as two O).",
+       "de": "C1 (Aldehyd, Doppelbindung zu O) ist nicht asymmetrisch. C2 bis C5 tragen je OH, H und zwei verschiedene Kohlenstoffketten: 4 C*. Prioritäten nach Z (Ordnungszahl, Protonenzahl des Kerns); bei Gleichstand die nächsten gebundenen Atome vergleichen (C=O zählt als zwei O)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "C*",
+        "en": "C*",
+        "de": "C*"
+       },
+       {
+        "fr": "1",
+        "en": "1",
+        "de": "1"
+       },
+       {
+        "fr": "2",
+        "en": "2",
+        "de": "2"
+       },
+       {
+        "fr": "3",
+        "en": "3",
+        "de": "3"
+       },
+       {
+        "fr": "Sens lu → corrigé (H devant)",
+        "en": "Read → corrected (H in front)",
+        "de": "Abgelesen → korrigiert (H vorn)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "C2",
+         "en": "C2",
+         "de": "C2"
+        },
+        {
+         "fr": "OH",
+         "en": "OH",
+         "de": "OH"
+        },
+        {
+         "fr": "C1 (O, O, H)",
+         "en": "C1 (O, O, H)",
+         "de": "C1 (O, O, H)"
+        },
+        {
+         "fr": "C3 (O, C, H)",
+         "en": "C3 (O, C, H)",
+         "de": "C3 (O, C, H)"
+        },
+        {
+         "fr": "R → S",
+         "en": "R → S",
+         "de": "R → S"
+        }
+       ],
+       [
+        {
+         "fr": "C3",
+         "en": "C3",
+         "de": "C3"
+        },
+        {
+         "fr": "OH",
+         "en": "OH",
+         "de": "OH"
+        },
+        {
+         "fr": "C2 (vers C1 : O, O, H)",
+         "en": "C2 (towards C1: O, O, H)",
+         "de": "C2 (Richtung C1: O, O, H)"
+        },
+        {
+         "fr": "C4",
+         "en": "C4",
+         "de": "C4"
+        },
+        {
+         "fr": "S → R",
+         "en": "S → R",
+         "de": "S → R"
+        }
+       ],
+       [
+        {
+         "fr": "C4",
+         "en": "C4",
+         "de": "C4"
+        },
+        {
+         "fr": "OH",
+         "en": "OH",
+         "de": "OH"
+        },
+        {
+         "fr": "C3 (vers C2 : O, C, H)",
+         "en": "C3 (towards C2: O, C, H)",
+         "de": "C3 (Richtung C2: O, C, H)"
+        },
+        {
+         "fr": "C5 (vers C6 : O, H, H)",
+         "en": "C5 (towards C6: O, H, H)",
+         "de": "C5 (Richtung C6: O, H, H)"
+        },
+        {
+         "fr": "S → R",
+         "en": "S → R",
+         "de": "S → R"
+        }
+       ],
+       [
+        {
+         "fr": "C5",
+         "en": "C5",
+         "de": "C5"
+        },
+        {
+         "fr": "OH",
+         "en": "OH",
+         "de": "OH"
+        },
+        {
+         "fr": "C4 (O, C, H)",
+         "en": "C4 (O, C, H)",
+         "de": "C4 (O, C, H)"
+        },
+        {
+         "fr": "C6 (O, H, H)",
+         "en": "C6 (O, H, H)",
+         "de": "C6 (O, H, H)"
+        },
+        {
+         "fr": "R → S",
+         "en": "R → S",
+         "de": "R → S"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "2ⁿ⁻¹ = 2⁴⁻¹ = 8 couples d'énantiomères (2⁴ = 16 stéréoisomères)",
+      "where": [
+       {
+        "sym": "n = 4",
+        "text": {
+         "fr": "carbones asymétriques C2, C3, C4, C5",
+         "en": "asymmetric carbons C2, C3, C4, C5",
+         "de": "asymmetrische Kohlenstoffe C2, C3, C4, C5"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "Sens hoRaiRe = R. « Fischer est un menteur » : vérifier que le substituant 4 est vertical (derrière) avant de valider la configuration ; ici H est horizontal à chaque C*, donc on inverse partout.",
+       "en": "Clockwise = R. 'Fischer is a liar': check that substituent 4 is vertical (behind) before accepting the configuration; here H is horizontal at every C*, so invert everywhere.",
+       "de": "Im Uhrzeigersinn = R. „Fischer lügt“: prüfen, ob Substituent 4 senkrecht (hinten) steht, bevor man die Konfiguration annimmt; hier ist H an jedem C* waagerecht, also überall umkehren."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction conclut « 8 couples d'énantiomères soit 16 énantiomères » : il s'agit de 16 STÉRÉOISOMÈRES (8 paires d'énantiomères). Elle écrit aussi que C6 porte « 1 O et 3 H » (CH₂OH porte 1 O et 2 H) et ne signale pas que la molécule dessinée (2S,3R,4R,5S) est le L-galactose.",
+       "en": "⚠ The key concludes '8 pairs of enantiomers, i.e. 16 enantiomers': these are 16 STEREOISOMERS (8 enantiomer pairs). It also says C6 bears '1 O and 3 H' (CH₂OH bears 1 O and 2 H) and does not mention that the drawn molecule (2S,3R,4R,5S) is L-galactose.",
+       "de": "⚠ Die Korrektur folgert „8 Enantiomerenpaare, also 16 Enantiomere“: Es sind 16 STEREOISOMERE (8 Enantiomerenpaare). Sie schreibt auch, C6 trage „1 O und 3 H“ (CH₂OH trägt 1 O und 2 H), und erwähnt nicht, dass das gezeichnete Molekül (2S,3R,4R,5S) L-Galactose ist."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Stéréochimie Q3 – Glucose, L-fructose et Newman : la correction",
+     "en": "Stereochemistry Q3 – Glucose, L-fructose and Newman: the key",
+     "de": "Stereochemie F3 – Glucose, L-Fructose und Newman: die Korrektur"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode 2 (« bonhommes ») sur le glucose",
+       "en": "Method 2 ('little men') on glucose",
+       "de": "Methode 2 („Männchen“) an der Glucose"
+      },
+      "steps": [
+       {
+        "fr": "Bonhomme en bas pour C2 et C4 (substituants vers le bas)",
+        "en": "Man below for C2 and C4 (substituents pointing down)",
+        "de": "Männchen unten für C2 und C4 (Substituenten nach unten)"
+       },
+       {
+        "fr": "Bonhomme en haut pour C3 et C5",
+        "en": "Man above for C3 and C5",
+        "de": "Männchen oben für C3 und C5"
+       },
+       {
+        "fr": "En bas : arrière → bras droit, avant → bras gauche",
+        "en": "Below: back → right arm, front → left arm",
+        "de": "Unten: hinten → rechter Arm, vorn → linker Arm"
+       },
+       {
+        "fr": "En haut : arrière → bras gauche, avant → bras droit",
+        "en": "Above: back → left arm, front → right arm",
+        "de": "Oben: hinten → linker Arm, vorn → rechter Arm"
+       },
+       {
+        "fr": "Glucose : OH droite (C2), gauche (C3), droite (C4, C5)",
+        "en": "Glucose: OH right (C2), left (C3), right (C4, C5)",
+        "de": "Glucose: OH rechts (C2), links (C3), rechts (C4, C5)"
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode 1 sur le L-fructose",
+       "en": "Method 1 on L-fructose",
+       "de": "Methode 1 an der L-Fructose"
+      },
+      "steps": [
+       {
+        "fr": "Inverser les substituants sous la chaîne (OH de C4 : arrière → avant)",
+        "en": "Invert substituents below the chain (C4 OH: back → front)",
+        "de": "Substituenten unter der Kette umkehren (C4-OH: hinten → vorn)"
+       },
+       {
+        "fr": "Trait plein (avant) → gauche ; pointillés (arrière) → droite",
+        "en": "Wedge (front) → left; dashes (back) → right",
+        "de": "Keil (vorn) → links; gestrichelt (hinten) → rechts"
+       },
+       {
+        "fr": "C3 : OH droite ; C4 : OH gauche ; C5 : OH gauche",
+        "en": "C3: OH right; C4: OH left; C5: OH left",
+        "de": "C3: OH rechts; C4: OH links; C5: OH links"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Newman selon C3–C4 : on se place dans l'axe, l'œil devant C3, et on « écrase » la molécule contre un mur derrière. R1 (tout ce qui précède C3) et R2 (tout ce qui suit C4) se placent chacun entre un OH et un H. Les liaisons de C3 (devant) sont visibles jusqu'au centre ; celles de C4 sont « cachées » derrière le cercle.",
+       "en": "Newman along C3–C4: stand on the axis with your eye in front of C3, and 'squash' the molecule against a wall behind. R1 (everything before C3) and R2 (everything after C4) each sit between an OH and an H. C3's bonds (front) are visible up to the centre; C4's are 'hidden' behind the circle.",
+       "de": "Newman entlang C3–C4: sich auf die Achse stellen, Auge vor C3, das Molekül gegen eine Wand dahinter „drücken“. R1 (alles vor C3) und R2 (alles nach C4) liegen jeweils zwischen einem OH und einem H. Die Bindungen von C3 (vorn) sind bis zur Mitte sichtbar, die von C4 „verdeckt“ hinter dem Kreis."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Carbone",
+        "en": "Carbon",
+        "de": "Kohlenstoff"
+       },
+       {
+        "fr": "D-glucose : OH",
+        "en": "D-glucose: OH",
+        "de": "D-Glucose: OH"
+       },
+       {
+        "fr": "L-fructose : OH",
+        "en": "L-fructose: OH",
+        "de": "L-Fructose: OH"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "C2",
+         "en": "C2",
+         "de": "C2"
+        },
+        {
+         "fr": "droite",
+         "en": "right",
+         "de": "rechts"
+        },
+        {
+         "fr": "C=O (cétone)",
+         "en": "C=O (ketone)",
+         "de": "C=O (Keton)"
+        }
+       ],
+       [
+        {
+         "fr": "C3",
+         "en": "C3",
+         "de": "C3"
+        },
+        {
+         "fr": "gauche",
+         "en": "left",
+         "de": "links"
+        },
+        {
+         "fr": "droite",
+         "en": "right",
+         "de": "rechts"
+        }
+       ],
+       [
+        {
+         "fr": "C4",
+         "en": "C4",
+         "de": "C4"
+        },
+        {
+         "fr": "droite",
+         "en": "right",
+         "de": "rechts"
+        },
+        {
+         "fr": "gauche",
+         "en": "left",
+         "de": "links"
+        }
+       ],
+       [
+        {
+         "fr": "C5",
+         "en": "C5",
+         "de": "C5"
+        },
+        {
+         "fr": "droite (→ série D)",
+         "en": "right (→ D series)",
+         "de": "rechts (→ D-Reihe)"
+        },
+        {
+         "fr": "gauche (→ série L)",
+         "en": "left (→ L series)",
+         "de": "links (→ L-Reihe)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Pour bien voir les bonshommes, la correction colore leur main droite : entraîne-toi à faire pivoter mentalement la molécule, c'est la clé de la stéréochimie.",
+       "en": "To see the little men clearly, the key colours their right hand: practise mentally rotating the molecule, it is the key to stereochemistry.",
+       "de": "Damit man die Männchen gut sieht, färbt die Korrektur ihre rechte Hand: Übe das gedankliche Drehen des Moleküls, das ist der Schlüssel zur Stereochemie."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Thermodynamique Q1–Q2 – Équation et définitions",
+     "en": "Thermodynamics Q1–Q2 – Equation and definitions",
+     "de": "Thermodynamik F1–F2 – Gleichung und Definitionen"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Équilibrer la combustion",
+       "en": "Balancing the combustion",
+       "de": "Die Verbrennung ausgleichen"
+      },
+      "steps": [
+       {
+        "fr": "H₂(g) + O₂(g) → H₂O(g)",
+        "en": "H₂(g) + O₂(g) → H₂O(g)",
+        "de": "H₂(g) + O₂(g) → H₂O(g)"
+       },
+       {
+        "fr": "Oxygène : H₂ + O₂ → 2 H₂O",
+        "en": "Oxygen: H₂ + O₂ → 2 H₂O",
+        "de": "Sauerstoff: H₂ + O₂ → 2 H₂O"
+       },
+       {
+        "fr": "Hydrogène : 2 H₂ + O₂ → 2 H₂O",
+        "en": "Hydrogen: 2 H₂ + O₂ → 2 H₂O",
+        "de": "Wasserstoff: 2 H₂ + O₂ → 2 H₂O"
+       },
+       {
+        "fr": "÷ 2 : H₂ + ½ O₂ → H₂O",
+        "en": "÷ 2: H₂ + ½ O₂ → H₂O",
+        "de": "÷ 2: H₂ + ½ O₂ → H₂O"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Grandeur",
+        "en": "Quantity",
+        "de": "Größe"
+       },
+       {
+        "fr": "Définition de la correction",
+        "en": "Key's definition",
+        "de": "Definition der Korrektur"
+       },
+       {
+        "fr": "Unité",
+        "en": "Unit",
+        "de": "Einheit"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "ΔrH°",
+         "en": "ΔrH°",
+         "de": "ΔrH°"
+        },
+        {
+         "fr": "énergie thermique échangée avec l'extérieur ; bilan des liaisons formées et rompues",
+         "en": "heat exchanged with the surroundings; balance of bonds formed and broken",
+         "de": "mit der Umgebung ausgetauschte Wärme; Bilanz gebildeter und gebrochener Bindungen"
+        },
+        {
+         "fr": "kJ·mol⁻¹",
+         "en": "kJ·mol⁻¹",
+         "de": "kJ·mol⁻¹"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrS°",
+         "en": "ΔrS°",
+         "de": "ΔrS°"
+        },
+        {
+         "fr": "variation de « désordre » entre état initial et final",
+         "en": "change in 'disorder' between initial and final state",
+         "de": "Änderung der „Unordnung“ zwischen Anfangs- und Endzustand"
+        },
+        {
+         "fr": "J·K⁻¹·mol⁻¹",
+         "en": "J·K⁻¹·mol⁻¹",
+         "de": "J·K⁻¹·mol⁻¹"
+        }
+       ],
+       [
+        {
+         "fr": "ΔrG°",
+         "en": "ΔrG°",
+         "de": "ΔrG°"
+        },
+        {
+         "fr": "renseigne sur l'évolution du système de l'état initial à l'état final",
+         "en": "tells how the system evolves from initial to final state",
+         "de": "zeigt die Entwicklung des Systems vom Anfangs- zum Endzustand"
+        },
+        {
+         "fr": "kJ·mol⁻¹",
+         "en": "kJ·mol⁻¹",
+         "de": "kJ·mol⁻¹"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction précise « dans des conditions standard, c'est-à-dire à partir de corps simples pris dans leur état standard de référence, à P = 1 atm et T = 298 K ». « À partir de corps simples » définit l'enthalpie standard de FORMATION, pas de réaction ; et l'état standard est fixé à P° = 1 bar, sans température imposée. L'équation apparaît en outre dans l'export comme « H₂ + 2 O₂ → H₂O » : le ½ a été mal converti.",
+       "en": "⚠ The key adds 'under standard conditions, i.e. starting from elements in their standard reference state, at P = 1 atm and T = 298 K'. 'Starting from elements' defines the standard enthalpy of FORMATION, not of reaction; and the standard state is set at P° = 1 bar with no fixed temperature. The equation also appears in the export as 'H₂ + 2 O₂ → H₂O': the ½ was mis-converted.",
+       "de": "⚠ Die Korrektur ergänzt „unter Standardbedingungen, d. h. aus Elementen in ihrem Standard-Referenzzustand, bei P = 1 atm und T = 298 K“. „Aus Elementen“ definiert die Standard-BILDUNGSenthalpie, nicht die Reaktionsenthalpie; der Standardzustand gilt bei P° = 1 bar ohne festgelegte Temperatur. Zudem erscheint die Gleichung im Export als „H₂ + 2 O₂ → H₂O“: das ½ wurde falsch umgewandelt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Thermodynamique Q3 – ΔrH° par la loi de Hess, puis ΔrS°",
+     "en": "Thermodynamics Q3 – ΔrH° by Hess's law, then ΔrS°",
+     "de": "Thermodynamik F3 – ΔrH° nach Hess, dann ΔrS°"
+    },
+    "blocks": [
+     {
+      "t": "formula",
+      "expr": "ΔrH° = [2 × ΔlH°(O–H)] − [ΔlH°(H–H) + ½ × ΔlH°(O–O)]",
+      "where": [
+       {
+        "sym": "ΔlH°(O–H)",
+        "text": {
+         "fr": "−462 kJ·mol⁻¹ (donnée de la correction)",
+         "en": "−462 kJ·mol⁻¹ (given in the key)",
+         "de": "−462 kJ·mol⁻¹ (Angabe der Korrektur)"
+        }
+       },
+       {
+        "sym": "ΔlH°(H–H)",
+        "text": {
+         "fr": "−435 kJ·mol⁻¹",
+         "en": "−435 kJ·mol⁻¹",
+         "de": "−435 kJ·mol⁻¹"
+        }
+       },
+       {
+        "sym": "ΔlH°(O–O)",
+        "text": {
+         "fr": "−138 kJ·mol⁻¹",
+         "en": "−138 kJ·mol⁻¹",
+         "de": "−138 kJ·mol⁻¹"
+        }
+       }
+      ],
+      "note": {
+       "fr": "= −924 − (−435 − 69) = −924 + 504 = −420 kJ·mol⁻¹",
+       "en": "= −924 − (−435 − 69) = −924 + 504 = −420 kJ·mol⁻¹",
+       "de": "= −924 − (−435 − 69) = −924 + 504 = −420 kJ·mol⁻¹"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Résultat négatif : la réaction est exothermique, de la chaleur est dégagée, ce qui est cohérent avec une combustion. Ensuite, ΔrG° = ΔrH° − T·ΔrS° donne ΔrS° = (ΔrH° − ΔrG°)/T = (−420 × 10³ + 237 × 10³)/298 ≈ −614 J·K⁻¹·mol⁻¹ (bien convertir les kJ en J).",
+       "en": "Negative result: the reaction is exothermic, heat is released, consistent with a combustion. Then ΔrG° = ΔrH° − T·ΔrS° gives ΔrS° = (ΔrH° − ΔrG°)/T = (−420 × 10³ + 237 × 10³)/298 ≈ −614 J·K⁻¹·mol⁻¹ (convert kJ to J).",
+       "de": "Negatives Ergebnis: Die Reaktion ist exotherm, Wärme wird frei – passend zu einer Verbrennung. Dann liefert ΔrG° = ΔrH° − T·ΔrS°: ΔrS° = (ΔrH° − ΔrG°)/T = (−420 × 10³ + 237 × 10³)/298 ≈ −614 J·K⁻¹·mol⁻¹ (kJ in J umrechnen)."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Valeurs de l'exercice et valeurs réelles (valeur absolue)",
+       "en": "Exercise values versus real values (absolute value)",
+       "de": "Übungswerte und reale Werte (Betrag)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "|ΔrH°| exercice",
+         "en": "|ΔrH°| exercise",
+         "de": "|ΔrH°| Übung"
+        },
+        "value": 420,
+        "unit": "kJ/mol"
+       },
+       {
+        "label": {
+         "fr": "|ΔfH°(H₂O, l)| réel",
+         "en": "|ΔfH°(H₂O, l)| real",
+         "de": "|ΔfH°(H₂O, l)| real"
+        },
+        "value": 286,
+        "unit": "kJ/mol"
+       },
+       {
+        "label": {
+         "fr": "|ΔfH°(H₂O, g)| réel",
+         "en": "|ΔfH°(H₂O, g)| real",
+         "de": "|ΔfH°(H₂O, g)| real"
+        },
+        "value": 242,
+        "unit": "kJ/mol"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction calcule avec ΔlH°(O–O) = −138 kJ·mol⁻¹ (liaison simple) alors que O₂ a une double liaison O=O (≈ −498 kJ·mol⁻¹) : d'où −420 au lieu de ≈ −242 kJ·mol⁻¹. Elle justifie aussi ΔrS° < 0 par « la production de molécules plus grandes » ; la vraie raison est la diminution du nombre de moles de gaz (1,5 → 1 ou 0). Valeur réelle ≈ −163 J·K⁻¹·mol⁻¹ (eau liquide). Dans l'export, le facteur ½ devant ΔlH°(O–O) apparaît comme « 2 ∗ » alors que le calcul utilise bien 69 = ½ × 138.",
+       "en": "⚠ The key computes with ΔlH°(O–O) = −138 kJ·mol⁻¹ (single bond) while O₂ has an O=O double bond (≈ −498 kJ·mol⁻¹): hence −420 instead of ≈ −242 kJ·mol⁻¹. It also justifies ΔrS° < 0 by 'producing bigger molecules'; the real reason is the fall in moles of gas (1.5 → 1 or 0). Real value ≈ −163 J·K⁻¹·mol⁻¹ (liquid water). In the export the ½ factor before ΔlH°(O–O) shows as '2 ∗', although the calculation does use 69 = ½ × 138.",
+       "de": "⚠ Die Korrektur rechnet mit ΔlH°(O–O) = −138 kJ·mol⁻¹ (Einfachbindung), obwohl O₂ eine O=O-Doppelbindung hat (≈ −498 kJ·mol⁻¹): daher −420 statt ≈ −242 kJ·mol⁻¹. Sie begründet ΔrS° < 0 mit „Bildung größerer Moleküle“; der wahre Grund ist die Abnahme der Gasmole (1,5 → 1 bzw. 0). Realer Wert ≈ −163 J·K⁻¹·mol⁻¹ (flüssiges Wasser). Im Export erscheint der Faktor ½ vor ΔlH°(O–O) als „2 ∗“, die Rechnung nutzt aber 69 = ½ × 138."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Thermodynamique Q4–Q5 – Chauffer à 50 °C",
+     "en": "Thermodynamics Q4–Q5 – Heating to 50 °C",
+     "de": "Thermodynamik F4–F5 – Erwärmen auf 50 °C"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Q4 : selon Le Chatelier, le système modère l'augmentation de température en consommant de la chaleur : la réaction évolue dans le sens endothermique, ici le sens indirect.",
+       "en": "Q4: by Le Chatelier, the system counteracts the temperature rise by absorbing heat: the reaction shifts in the endothermic direction, here the reverse one.",
+       "de": "F4: Nach Le Chatelier schwächt das System die Temperaturerhöhung durch Wärmeaufnahme ab: Die Reaktion verschiebt sich in endotherme Richtung, hier die Rückreaktion."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ΔrG° = −R·T·ln K = −(R·ln K) × T = −795 × 323 ≈ −257 kJ·mol⁻¹",
+      "where": [
+       {
+        "sym": "T",
+        "text": {
+         "fr": "273 + 50 = 323 K",
+         "en": "273 + 50 = 323 K",
+         "de": "273 + 50 = 323 K"
+        }
+       },
+       {
+        "sym": "R·ln K",
+        "text": {
+         "fr": "795 J·K⁻¹·mol⁻¹ (donnée)",
+         "en": "795 J·K⁻¹·mol⁻¹ (given)",
+         "de": "795 J·K⁻¹·mol⁻¹ (gegeben)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Ce qui devrait se passer quand on chauffe (réaction exothermique)",
+       "en": "What should happen on heating (exothermic reaction)",
+       "de": "Was beim Erwärmen passieren sollte (exotherme Reaktion)"
+      },
+      "steps": [
+       {
+        "fr": "T augmente",
+        "en": "T rises",
+        "de": "T steigt"
+       },
+       {
+        "fr": "Le système consomme de la chaleur : sens indirect",
+        "en": "System absorbs heat: reverse direction",
+        "de": "System nimmt Wärme auf: Rückreaktion"
+       },
+       {
+        "fr": "K diminue",
+        "en": "K decreases",
+        "de": "K sinkt"
+       },
+       {
+        "fr": "ΔrG° = −RT ln K devient moins négatif",
+        "en": "ΔrG° = −RT ln K becomes less negative",
+        "de": "ΔrG° = −RT ln K wird weniger negativ"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La correction affirme qu'on ne peut pas utiliser ΔrG = ΔrH − TΔrS « car ΔrH et ΔrS varient en fonction de la température ». Sur un faible écart de T, on les considère au contraire constants (approximation d'Ellingham), ce qui donne ΔrG°(323 K) ≈ −420 + 323 × 0,614 ≈ −222 kJ·mol⁻¹. La valeur attendue −257 vient d'un R·ln K = 795 qui est en fait celui de 298 K (795 × 298 ≈ 237 × 10³), et elle contredit la réponse à Q4 (K devrait diminuer). La correction écrit aussi « ΔrG » (au lieu de ΔrG°) et « 323 °K » (au lieu de 323 K).",
+       "en": "⚠ The key claims ΔrG = ΔrH − TΔrS cannot be used 'because ΔrH and ΔrS vary with temperature'. Over a small T range they are on the contrary taken as constant (Ellingham approximation), giving ΔrG°(323 K) ≈ −420 + 323 × 0.614 ≈ −222 kJ·mol⁻¹. The expected −257 comes from an R·ln K = 795 that is actually the 298 K value (795 × 298 ≈ 237 × 10³), and it contradicts the Q4 answer (K should fall). The key also writes 'ΔrG' (for ΔrG°) and '323 °K' (for 323 K).",
+       "de": "⚠ Die Korrektur behauptet, ΔrG = ΔrH − TΔrS sei nicht anwendbar, „weil ΔrH und ΔrS von der Temperatur abhängen“. Über einen kleinen T-Bereich nimmt man sie im Gegenteil als konstant an (Ellingham-Näherung): ΔrG°(323 K) ≈ −420 + 323 × 0,614 ≈ −222 kJ·mol⁻¹. Der erwartete Wert −257 beruht auf R·ln K = 795, eigentlich dem 298-K-Wert (795 × 298 ≈ 237 × 10³), und widerspricht der Antwort zu F4 (K müsste sinken). Die Korrektur schreibt zudem „ΔrG“ (statt ΔrG°) und „323 °K“ (statt 323 K)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Acide-base Q1 – Fonction la plus acide et diagrammes",
+     "en": "Acid–base Q1 – Most acidic group and diagrams",
+     "de": "Säure-Base F1 – Saurste Gruppe und Diagramme"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Rouge de méthyle : sous pKa = 2,6, la forme acide (R–COOH, capable de céder H⁺) domine ; au-dessus, la forme basique R–COO⁻ (capable de capter H⁺).",
+       "en": "Methyl red: below pKa = 2.6 the acidic form (R–COOH, able to give up H⁺) dominates; above it, the basic form R–COO⁻ (able to accept H⁺).",
+       "de": "Methylrot: Unter pKa = 2,6 überwiegt die saure Form (R–COOH, kann H⁺ abgeben), darüber die basische R–COO⁻ (kann H⁺ aufnehmen)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Théanine : un acide est un donneur de H⁺ ; la fonction la plus acide est celle qui cède le plus facilement son H. Dans COOH, les électrons peuvent se délocaliser par mésomérie et stabiliser la base conjuguée COO⁻ (charge répartie sur les deux O) : c'est la fonction la plus acide, à qui revient pKa₁ = 4,2 ; pKa₂ = 9,3 revient à l'amine.",
+       "en": "Theanine: an acid is an H⁺ donor; the most acidic group is the one that gives up its H most easily. In COOH, electrons can delocalise by resonance and stabilise the conjugate base COO⁻ (charge spread over both O): it is the most acidic group, which gets pKa₁ = 4.2; pKa₂ = 9.3 goes to the amine.",
+       "de": "Theanin: Eine Säure ist ein H⁺-Donor; die saurste Gruppe gibt ihr H am leichtesten ab. In COOH können Elektronen mesomer delokalisieren und die konjugierte Base COO⁻ stabilisieren (Ladung auf beide O verteilt): die saurste Gruppe, sie erhält pKa₁ = 4,2; pKa₂ = 9,3 gehört zum Amin."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Formes de la théanine selon le pH",
+       "en": "Theanine forms by pH",
+       "de": "Theanin-Formen je nach pH"
+      },
+      "root": {
+       "fr": "Théanine",
+       "en": "Theanine",
+       "de": "Theanin"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "pH < 4,2 : Th⁺ (COOH, NH₃⁺)",
+         "en": "pH < 4.2: Th⁺ (COOH, NH₃⁺)",
+         "de": "pH < 4,2: Th⁺ (COOH, NH₃⁺)"
+        }
+       },
+       {
+        "label": {
+         "fr": "4,2 < pH < 9,3 : Th ampholyte (COO⁻, NH₃⁺)",
+         "en": "4.2 < pH < 9.3: Th ampholyte (COO⁻, NH₃⁺)",
+         "de": "4,2 < pH < 9,3: Th Ampholyt (COO⁻, NH₃⁺)"
+        }
+       },
+       {
+        "label": {
+         "fr": "pH > 9,3 : Th⁻ (COO⁻, NH₂)",
+         "en": "pH > 9.3: Th⁻ (COO⁻, NH₂)",
+         "de": "pH > 9,3: Th⁻ (COO⁻, NH₂)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Notation de la correction pour la suite : Th⁺ (forme acide), Th (ampholyte), Th⁻ (forme basique) ; RH / R⁻ pour le rouge de méthyle.",
+       "en": "Notation used next in the key: Th⁺ (acidic form), Th (ampholyte), Th⁻ (basic form); RH / R⁻ for methyl red.",
+       "de": "Bezeichnungen der Korrektur im Folgenden: Th⁺ (saure Form), Th (Ampholyt), Th⁻ (basische Form); RH / R⁻ für Methylrot."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Acide-base Q2–Q3 – Soude en excès ; théanine + HCl",
+     "en": "Acid–base Q2–Q3 – Excess NaOH; theanine + HCl",
+     "de": "Säure-Base F2–F3 – NaOH-Überschuss; Theanin + HCl"
+    },
+    "blocks": [
+     {
+      "t": "formula",
+      "expr": "pH = 14 + log c = 14 + log(2 × 10⁻³) = 11,3",
+      "where": [
+       {
+        "sym": "c",
+        "text": {
+         "fr": "concentration de la base forte HO⁻ restante (2 × 10⁻³ mol·L⁻¹)",
+         "en": "concentration of remaining strong base HO⁻ (2 × 10⁻³ mol·L⁻¹)",
+         "de": "Konzentration der verbleibenden starken Base HO⁻ (2 × 10⁻³ mol·L⁻¹)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Vérification : l'autoprotolyse de l'eau est négligeable si pH ≥ 7,5 ; 11,3 ≥ 7,5, c'est bon.",
+       "en": "Check: water autoprotolysis is negligible if pH ≥ 7.5; 11.3 ≥ 7.5, fine.",
+       "de": "Prüfung: Autoprotolyse vernachlässigbar bei pH ≥ 7,5; 11,3 ≥ 7,5, passt."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Q3 : à pH 10,8 la forme basique Th⁻ est majoritaire (l'ampholyte est négligeable à partir de pKa₂ + 1 = 10,3). HCl, acide fort, se dissocie totalement en H₃O⁺ et Cl⁻ (spectateur). Réaction : Th⁻ + H₃O⁺ → Th.",
+       "en": "Q3: at pH 10.8 the basic form Th⁻ predominates (the ampholyte is negligible from pKa₂ + 1 = 10.3). HCl, a strong acid, fully dissociates into H₃O⁺ and Cl⁻ (spectator). Reaction: Th⁻ + H₃O⁺ → Th.",
+       "de": "F3: Bei pH 10,8 überwiegt die basische Form Th⁻ (Ampholyt ab pKa₂ + 1 = 10,3 vernachlässigbar). HCl, eine starke Säure, dissoziiert vollständig in H₃O⁺ und Cl⁻ (Zuschauer). Reaktion: Th⁻ + H₃O⁺ → Th."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Tableau d'avancement (mol)",
+        "en": "Progress table (mol)",
+        "de": "Fortschrittstabelle (mol)"
+       },
+       {
+        "fr": "Th⁻",
+        "en": "Th⁻",
+        "de": "Th⁻"
+       },
+       {
+        "fr": "H₃O⁺",
+        "en": "H₃O⁺",
+        "de": "H₃O⁺"
+       },
+       {
+        "fr": "Th",
+        "en": "Th",
+        "de": "Th"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Initial",
+         "en": "Initial",
+         "de": "Anfang"
+        },
+        {
+         "fr": "0,3",
+         "en": "0.3",
+         "de": "0,3"
+        },
+        {
+         "fr": "0,3",
+         "en": "0.3",
+         "de": "0,3"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ],
+       [
+        {
+         "fr": "Final",
+         "en": "Final",
+         "de": "Ende"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "0,3",
+         "en": "0.3",
+         "de": "0,3"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "pH = (pKa₁ + pKa₂) / 2 = (4,2 + 9,3) / 2 = 6,75",
+      "where": [
+       {
+        "sym": "pKa₁, pKa₂",
+        "text": {
+         "fr": "les deux pKa de l'ampholyte",
+         "en": "the two pKa values of the ampholyte",
+         "de": "die beiden pKa-Werte des Ampholyten"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Un ion spectateur (Cl⁻, Na⁺) n'entre jamais dans le tableau d'avancement ni dans le calcul du pH.",
+       "en": "A spectator ion (Cl⁻, Na⁺) never enters the progress table or the pH calculation.",
+       "de": "Ein Zuschauerion (Cl⁻, Na⁺) kommt nie in die Fortschrittstabelle oder die pH-Rechnung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Acide-base Q4–Q5 – Mélange avec le rouge de méthyle",
+     "en": "Acid–base Q4–Q5 – Mixing with methyl red",
+     "de": "Säure-Base F4–F5 – Mischung mit Methylrot"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Q4 : sur une échelle de pKa, la base la plus forte réagit avec l'acide le plus fort : RH (pKa 2,6) + Th (base du couple Th⁺/Th, pKa 4,2) → R⁻ + Th⁺. La différence de pKa (1,6) est supérieure à 1 : on considère la réaction totale.",
+       "en": "Q4: on a pKa scale, the strongest base reacts with the strongest acid: RH (pKa 2.6) + Th (base of the Th⁺/Th couple, pKa 4.2) → R⁻ + Th⁺. The pKa difference (1.6) exceeds 1: the reaction is considered complete.",
+       "de": "F4: Auf einer pKa-Skala reagiert die stärkste Base mit der stärksten Säure: RH (pKa 2,6) + Th (Base des Paars Th⁺/Th, pKa 4,2) → R⁻ + Th⁺. Die pKa-Differenz (1,6) ist größer als 1: Die Reaktion gilt als vollständig."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Avancement (mol)",
+        "en": "Progress (mol)",
+        "de": "Fortschritt (mol)"
+       },
+       {
+        "fr": "RH",
+        "en": "RH",
+        "de": "RH"
+       },
+       {
+        "fr": "Th",
+        "en": "Th",
+        "de": "Th"
+       },
+       {
+        "fr": "R⁻",
+        "en": "R⁻",
+        "de": "R⁻"
+       },
+       {
+        "fr": "Th⁺",
+        "en": "Th⁺",
+        "de": "Th⁺"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Initial",
+         "en": "Initial",
+         "de": "Anfang"
+        },
+        {
+         "fr": "0,5",
+         "en": "0.5",
+         "de": "0,5"
+        },
+        {
+         "fr": "0,3",
+         "en": "0.3",
+         "de": "0,3"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ],
+       [
+        {
+         "fr": "Final",
+         "en": "Final",
+         "de": "Ende"
+        },
+        {
+         "fr": "0,2",
+         "en": "0.2",
+         "de": "0,2"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "0,3",
+         "en": "0.3",
+         "de": "0,3"
+        },
+        {
+         "fr": "0,3",
+         "en": "0.3",
+         "de": "0,3"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La théanine (Th) est le réactif limitant. Pas de réaction ultérieure. RH, acide le plus fort présent (2,6 < 4,2), coexiste avec sa base R⁻ : il impose le pH (Henderson-Hasselbalch). [R⁻] = 0,3/(100 × 10⁻³) = 3 mol·L⁻¹ ; [RH] = 0,2/(100 × 10⁻³) = 2 mol·L⁻¹ ; pH = 2,6 + log(1,5) = 2,8.",
+       "en": "Theanine (Th) is the limiting reagent. No further reaction. RH, the strongest acid present (2.6 < 4.2), coexists with its base R⁻: it sets the pH (Henderson–Hasselbalch). [R⁻] = 0.3/(100 × 10⁻³) = 3 mol·L⁻¹; [RH] = 0.2/(100 × 10⁻³) = 2 mol·L⁻¹; pH = 2.6 + log(1.5) = 2.8.",
+       "de": "Theanin (Th) ist limitierend. Keine weitere Reaktion. RH, die stärkste vorhandene Säure (2,6 < 4,2), liegt neben ihrer Base R⁻ vor: Sie bestimmt den pH (Henderson-Hasselbalch). [R⁻] = 0,3/(100 × 10⁻³) = 3 mol·L⁻¹; [RH] = 0,2/(100 × 10⁻³) = 2 mol·L⁻¹; pH = 2,6 + log(1,5) = 2,8."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Q5 (seulement dans la correction)",
+       "en": "Q5 (only in the key)",
+       "de": "F5 (nur in der Korrektur)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Rouge de méthyle + soude : RH + HO⁻ → R⁻ + H₂O, réaction totale ; la soude est entièrement consommée et il reste [RH] = 2 × 10⁻³ mol·L⁻¹. Le pH final vaut 2. On isole [R⁻] dans Henderson-Hasselbalch.",
+       "en": "Methyl red + NaOH: RH + HO⁻ → R⁻ + H₂O, complete; the NaOH is fully consumed and [RH] = 2 × 10⁻³ mol·L⁻¹ remains. The final pH is 2. Isolate [R⁻] in Henderson–Hasselbalch.",
+       "de": "Methylrot + Natronlauge: RH + HO⁻ → R⁻ + H₂O, vollständig; die Lauge ist verbraucht, es bleibt [RH] = 2 × 10⁻³ mol·L⁻¹. Der End-pH ist 2. [R⁻] aus Henderson-Hasselbalch isolieren."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "[R⁻] = 10^(pH − pKa) × [RH] = 10^(2 − 2,6) × 2 × 10⁻³ = 0,25 × 2 × 10⁻³ = 0,5 × 10⁻³ mol·L⁻¹",
+      "where": [
+       {
+        "sym": "10^(−0,6)",
+        "text": {
+         "fr": "≈ 0,25 (aide au calcul)",
+         "en": "≈ 0.25 (calculation hint)",
+         "de": "≈ 0,25 (Rechenhilfe)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "pH < pKa : la forme acide domine, donc [R⁻] < [RH] — cohérent.",
+       "en": "pH < pKa: the acidic form dominates, so [R⁻] < [RH] — consistent.",
+       "de": "pH < pKa: die saure Form überwiegt, also [R⁻] < [RH] — stimmig."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La Q5 n'existe pas dans le sujet, et son énoncé (« la soude est complètement consommée ») contredit celui de la Q2 du sujet (« le rouge de méthyle est complètement consommé, [soude] = 2 × 10⁻³ ») : ce sont deux situations différentes. Par ailleurs, ΔpKa > 1 → « totale » est une convention : ici K = 10^1,6 ≈ 40.",
+       "en": "⚠ Q5 does not exist in the paper, and its wording ('the NaOH is fully consumed') contradicts the paper's Q2 ('methyl red is fully consumed, [NaOH] = 2 × 10⁻³'): these are two different situations. Also, ΔpKa > 1 → 'complete' is a convention: here K = 10^1.6 ≈ 40.",
+       "de": "⚠ F5 gibt es in der Aufgabe nicht, und ihr Text („die Lauge ist vollständig verbraucht“) widerspricht F2 der Aufgabe („Methylrot ist vollständig verbraucht, [Lauge] = 2 × 10⁻³“): zwei verschiedene Situationen. Außerdem ist ΔpKa > 1 → „vollständig“ eine Konvention: hier K = 10^1,6 ≈ 40."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "La correction renumérote certaines questions et ajoute une Q5 d'acide-base absente du sujet.",
+    "en": "The key renumbers some questions and adds an acid–base Q5 missing from the paper.",
+    "de": "Die Korrektur nummeriert manche Fragen um und ergänzt eine Säure-Base-F5, die in der Aufgabe fehlt."
+   },
+   {
+    "fr": "n + l croissant puis n croissant (Klechkowski) ; Hund : un électron par case avant d'apparier.",
+    "en": "Increasing n + l then n (Klechkowski); Hund: one electron per box before pairing.",
+    "de": "Steigendes n + l, dann n (Klechkowski); Hund: ein Elektron pro Kästchen vor dem Paaren."
+   },
+   {
+    "fr": "Cu = [Ar] 4s¹ 3d¹⁰, Cr = [Ar] 4s¹ 3d⁵ ; un cation perd d'abord ses électrons 4s.",
+    "en": "Cu = [Ar] 4s¹ 3d¹⁰, Cr = [Ar] 4s¹ 3d⁵; a cation loses its 4s electrons first.",
+    "de": "Cu = [Ar] 4s¹ 3d¹⁰, Cr = [Ar] 4s¹ 3d⁵; ein Kation verliert zuerst die 4s-Elektronen."
+   },
+   {
+    "fr": "Hybridation : n + m, sauf DNL délocalisable (motif p–σ–π) → sp² ; tableau valable hors mésomérie.",
+    "en": "Hybridisation: n + m, except a delocalisable lone pair (p–σ–π) → sp²; the table holds outside resonance.",
+    "de": "Hybridisierung: n + m, außer delokalisierbares Paar (p–σ–π) → sp²; Tabelle gilt ohne Mesomerie."
+   },
+   {
+    "fr": "O₁ sp² : 2 OA sp² à DNL, 1 OA sp² en σ, 1 OA p pure en π ; ses DNL ne se délocalisent pas.",
+    "en": "sp² O₁: 2 sp² AOs with lone pairs, 1 sp² AO in σ, 1 pure p AO in π; its lone pairs do not delocalise.",
+    "de": "sp²-O₁: 2 sp²-AO mit freien Paaren, 1 sp²-AO in σ, 1 reines p-AO in π; seine Paare delokalisieren nicht."
+   },
+   {
+    "fr": "Caféine aromatique par son pentacycle (6 e⁻) ; hexacycle non aromatique (conjugaison interrompue).",
+    "en": "Caffeine is aromatic through its 5-ring (6 e⁻); the 6-ring is not (interrupted conjugation).",
+    "de": "Koffein ist über den Fünfring aromatisch (6 e⁻); der Sechsring nicht (unterbrochene Konjugation)."
+   },
+   {
+    "fr": "Accepteurs mésomères = liaisons multiples (C=O, C=N), lacunes ; donneurs = DNL, liaisons π.",
+    "en": "Mesomeric acceptors = multiple bonds (C=O, C=N), vacancies; donors = lone pairs, π bonds.",
+    "de": "Mesomere Akzeptoren = Mehrfachbindungen (C=O, C=N), Lücken; Donoren = freie Paare, π-Bindungen."
+   },
+   {
+    "fr": "Galactose dessiné : 2S,3R,4R,5S (L-galactose) ; 4 C* → 16 stéréoisomères, 8 couples d'énantiomères.",
+    "en": "Drawn galactose: 2S,3R,4R,5S (L-galactose); 4 C* → 16 stereoisomers, 8 enantiomer pairs.",
+    "de": "Gezeichnete Galactose: 2S,3R,4R,5S (L-Galactose); 4 C* → 16 Stereoisomere, 8 Enantiomerenpaare."
+   },
+   {
+    "fr": "Cram → Fischer : méthode des bonshommes ou inversion des substituants sous la chaîne.",
+    "en": "Cram → Fischer: 'little men' method or inversion of substituents below the chain.",
+    "de": "Cram → Fischer: Männchen-Methode oder Umkehr der Substituenten unter der Kette."
+   },
+   {
+    "fr": "ΔrH° = −420 kJ·mol⁻¹, ΔrS° ≈ −614 J·K⁻¹·mol⁻¹, ΔrG°(323 K) = −257 kJ·mol⁻¹ attendus (données physiquement incohérentes).",
+    "en": "ΔrH° = −420 kJ·mol⁻¹, ΔrS° ≈ −614 J·K⁻¹·mol⁻¹, ΔrG°(323 K) = −257 kJ·mol⁻¹ expected (physically inconsistent data).",
+    "de": "ΔrH° = −420 kJ·mol⁻¹, ΔrS° ≈ −614 J·K⁻¹·mol⁻¹, ΔrG°(323 K) = −257 kJ·mol⁻¹ erwartet (physikalisch widersprüchliche Daten)."
+   },
+   {
+    "fr": "pH : 11,3 (base forte) ; 6,75 (ampholyte) ; 2,8 (tampon RH/R⁻) ; [R⁻] = 0,5 mmol·L⁻¹ en Q5.",
+    "en": "pH: 11.3 (strong base); 6.75 (ampholyte); 2.8 (RH/R⁻ buffer); [R⁻] = 0.5 mmol·L⁻¹ in Q5.",
+    "de": "pH: 11,3 (starke Base); 6,75 (Ampholyt); 2,8 (Puffer RH/R⁻); [R⁻] = 0,5 mmol·L⁻¹ in F5."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Atomistique Q2 b",
+    "claim": {
+     "fr": "Le cuivre fait partie « des 2 exceptions à la règle de Klechkowski ».",
+     "en": "Copper is one of 'the 2 exceptions to Klechkowski's rule'.",
+     "de": "Kupfer ist eine der „2 Ausnahmen der Klechkowski-Regel“."
+    },
+    "fix": {
+     "fr": "Cr et Cu sont les 2 exceptions au programme ; il en existe d'autres (Mo, Ag, Au, Pd…).",
+     "en": "Cr and Cu are the 2 exceptions on the syllabus; others exist (Mo, Ag, Au, Pd…).",
+     "de": "Cr und Cu sind die 2 Lehrplan-Ausnahmen; es gibt weitere (Mo, Ag, Au, Pd…)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Atomistique Q4",
+    "claim": {
+     "fr": "n « correspond au nombre de couches » ; l « au nombre de sous-couches ».",
+     "en": "n 'is the number of shells'; l 'the number of subshells'.",
+     "de": "n „entspricht der Zahl der Schalen“; l „der Zahl der Unterschalen“."
+    },
+    "fix": {
+     "fr": "n est le numéro de la couche ; l désigne le type (la forme) de la sous-couche.",
+     "en": "n is the shell index; l denotes the subshell type (shape).",
+     "de": "n ist die Schalennummer; l bezeichnet den Typ (die Form) der Unterschale."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Liaisons Q1 a–b",
+    "claim": {
+     "fr": "OA = « volume » à 95 % ; OM σ = « squelette de l'atome ».",
+     "en": "AO = 95 % 'volume'; σ MO = 'skeleton of the atom'.",
+     "de": "AO = 95-%-„Volumen“; σ-MO = „Gerüst des Atoms“."
+    },
+    "fix": {
+     "fr": "Une OA est une fonction d'onde (le volume n'en est que la représentation) ; les OM σ forment le squelette de la molécule.",
+     "en": "An AO is a wave function (the volume is only its representation); σ MOs form the molecule's skeleton.",
+     "de": "Ein AO ist eine Wellenfunktion (das Volumen nur ihre Darstellung); σ-MO bilden das Molekülgerüst."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Liaisons Q4 (aromaticité)",
+    "claim": {
+     "fr": "4n + 2 électrons « avec n un entier positif ».",
+     "en": "4n + 2 electrons 'with n a positive integer'.",
+     "de": "4n + 2 Elektronen „mit n positiver ganzer Zahl“."
+    },
+    "fix": {
+     "fr": "n est un entier naturel, 0 compris (2 électrons pour n = 0).",
+     "en": "n is a natural number including 0 (2 electrons for n = 0).",
+     "de": "n ist eine natürliche Zahl einschließlich 0 (2 Elektronen für n = 0)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Liaisons Q5 b",
+    "claim": {
+     "fr": "« Les effets accepteurs sont souvent exercés par des liaisons simples ».",
+     "en": "'Acceptor effects are often exerted by single bonds'.",
+     "de": "„Akzeptoreffekte werden oft von Einfachbindungen ausgeübt“."
+    },
+    "fix": {
+     "fr": "Les accepteurs mésomères sont des liaisons multiples (C=O, C=N…) ou des lacunes, pas des liaisons simples.",
+     "en": "Mesomeric acceptors are multiple bonds (C=O, C=N…) or vacancies, not single bonds.",
+     "de": "Mesomere Akzeptoren sind Mehrfachbindungen (C=O, C=N…) oder Lücken, keine Einfachbindungen."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Stéréochimie Q1",
+    "claim": {
+     "fr": "Question de mésomérie/hybridation placée en « Stéréochimie ».",
+     "en": "Resonance/hybridisation question placed under 'Stereochemistry'.",
+     "de": "Mesomerie-/Hybridisierungsfrage unter „Stereochemie“."
+    },
+    "fix": {
+     "fr": "Elle relève des liaisons chimiques ; aucune notion de stéréoisomérie n'est en jeu.",
+     "en": "It belongs to chemical bonding; no stereoisomerism is involved.",
+     "de": "Sie gehört zur chemischen Bindung; Stereoisomerie spielt keine Rolle."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Stéréochimie Q2 b",
+    "claim": {
+     "fr": "« 8 couples d'énantiomères soit 16 énantiomères ».",
+     "en": "'8 pairs of enantiomers, i.e. 16 enantiomers'.",
+     "de": "„8 Enantiomerenpaare, also 16 Enantiomere“."
+    },
+    "fix": {
+     "fr": "16 stéréoisomères (8 couples d'énantiomères) ; une molécule n'a qu'un énantiomère.",
+     "en": "16 stereoisomers (8 enantiomer pairs); a molecule has only one enantiomer.",
+     "de": "16 Stereoisomere (8 Enantiomerenpaare); ein Molekül hat nur ein Enantiomer."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Stéréochimie Q2 a (C4)",
+    "claim": {
+     "fr": "C5 est relié via C6 « à 1 O et 3 H ».",
+     "en": "C5 is linked via C6 'to 1 O and 3 H'.",
+     "de": "C5 ist über C6 „mit 1 O und 3 H“ verbunden."
+    },
+    "fix": {
+     "fr": "C6 (CH₂OH) porte 1 O et 2 H (plus C5) ; le classement C3 > C5 reste juste.",
+     "en": "C6 (CH₂OH) bears 1 O and 2 H (plus C5); the ranking C3 > C5 still holds.",
+     "de": "C6 (CH₂OH) trägt 1 O und 2 H (plus C5); die Rangfolge C3 > C5 bleibt richtig."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Stéréochimie Q2 a",
+    "claim": {
+     "fr": "Configurations 2S, 3R, 4R, 5S données pour « le galactose ».",
+     "en": "Configurations 2S, 3R, 4R, 5S given for 'galactose'.",
+     "de": "Konfigurationen 2S, 3R, 4R, 5S für „Galactose“."
+    },
+    "fix": {
+     "fr": "Ces configurations sont celles du L-galactose (dessiné) ; le D-galactose naturel est 2R, 3S, 4S, 5R.",
+     "en": "These are the configurations of (the drawn) L-galactose; natural D-galactose is 2R, 3S, 4S, 5R.",
+     "de": "Das sind die Konfigurationen der (gezeichneten) L-Galactose; natürliche D-Galactose ist 2R, 3S, 4S, 5R."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Thermodynamique Q2",
+    "claim": {
+     "fr": "Grandeurs standard définies « à partir de corps simples… à P = 1 atm et T = 298 K ».",
+     "en": "Standard quantities defined 'from elements… at P = 1 atm and T = 298 K'.",
+     "de": "Standardgrößen definiert „aus Elementen… bei P = 1 atm und T = 298 K“."
+    },
+    "fix": {
+     "fr": "« À partir de corps simples » définit la grandeur de formation ; l'état standard est à P° = 1 bar, à toute température.",
+     "en": "'From elements' defines the formation quantity; the standard state is at P° = 1 bar, at any temperature.",
+     "de": "„Aus Elementen“ definiert die Bildungsgröße; der Standardzustand gilt bei P° = 1 bar und jeder Temperatur."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Thermodynamique Q3 a",
+    "claim": {
+     "fr": "ΔrH° calculé avec ΔlH°(O–O) = −138 kJ·mol⁻¹ pour O₂ → −420 kJ·mol⁻¹.",
+     "en": "ΔrH° computed with ΔlH°(O–O) = −138 kJ·mol⁻¹ for O₂ → −420 kJ·mol⁻¹.",
+     "de": "ΔrH° mit ΔlH°(O–O) = −138 kJ·mol⁻¹ für O₂ berechnet → −420 kJ·mol⁻¹."
+    },
+    "fix": {
+     "fr": "O₂ a une double liaison O=O (≈ −498 kJ·mol⁻¹) ; le résultat réel est ≈ −242 kJ·mol⁻¹ (H₂O gaz).",
+     "en": "O₂ has an O=O double bond (≈ −498 kJ·mol⁻¹); the real result is ≈ −242 kJ·mol⁻¹ (gaseous H₂O).",
+     "de": "O₂ hat eine O=O-Doppelbindung (≈ −498 kJ·mol⁻¹); real ≈ −242 kJ·mol⁻¹ (gasförmiges H₂O)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Thermodynamique Q3 b",
+    "claim": {
+     "fr": "ΔrS° < 0 expliqué par « la production de molécules plus grandes ».",
+     "en": "ΔrS° < 0 explained by 'producing bigger molecules'.",
+     "de": "ΔrS° < 0 mit „Bildung größerer Moleküle“ erklärt."
+    },
+    "fix": {
+     "fr": "La cause est la baisse du nombre de moles de gaz (1,5 → 1 ou 0).",
+     "en": "The cause is the drop in moles of gas (1.5 → 1 or 0).",
+     "de": "Ursache ist die Abnahme der Gasmole (1,5 → 1 bzw. 0)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Thermodynamique Q5",
+    "claim": {
+     "fr": "On ne peut pas utiliser ΔrH − TΔrS car ΔrH et ΔrS varient avec T ; ΔrG(323 K) = −257 kJ·mol⁻¹.",
+     "en": "ΔrH − TΔrS cannot be used because ΔrH and ΔrS vary with T; ΔrG(323 K) = −257 kJ·mol⁻¹.",
+     "de": "ΔrH − TΔrS sei unbrauchbar, da ΔrH und ΔrS von T abhängen; ΔrG(323 K) = −257 kJ·mol⁻¹."
+    },
+    "fix": {
+     "fr": "R·ln K = 795 est la valeur à 298 K ; pour une réaction exothermique K baisse avec T, donc ΔrG°(323 K) ≈ −222 kJ·mol⁻¹ (approximation d'Ellingham). −257 contredit la Q4.",
+     "en": "R·ln K = 795 is the 298 K value; for an exothermic reaction K falls with T, so ΔrG°(323 K) ≈ −222 kJ·mol⁻¹ (Ellingham approximation). −257 contradicts Q4.",
+     "de": "R·ln K = 795 ist der 298-K-Wert; bei exothermer Reaktion sinkt K mit T, also ΔrG°(323 K) ≈ −222 kJ·mol⁻¹ (Ellingham-Näherung). −257 widerspricht F4."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Acide-base Q5",
+    "claim": {
+     "fr": "Question 5 présente seulement dans la correction ; « la soude est complètement consommée ».",
+     "en": "Question 5 only in the key; 'NaOH fully consumed'.",
+     "de": "Frage 5 nur in der Korrektur; „Lauge vollständig verbraucht“."
+    },
+    "fix": {
+     "fr": "Absente du sujet, et sa situation contredit celle de la Q2 du sujet (rouge de méthyle consommé, soude en excès).",
+     "en": "Missing from the paper, and its situation contradicts the paper's Q2 (methyl red consumed, NaOH in excess).",
+     "de": "Fehlt in der Aufgabe, und ihre Situation widerspricht F2 der Aufgabe (Methylrot verbraucht, Lauge im Überschuss)."
+    },
+    "kind": "inconsistency"
+   }
+  ]
+ },
  "items": [
   {
    "chapter": {
@@ -213,14 +2757,14 @@
     "de": "Warum darf man ΔrG bei 50 °C nicht mit ΔrH° − TΔrS° von 298 K berechnen?"
    },
    "back": {
-    "fr": "Selon la correction, ΔrH et ΔrS varient avec la température ; on utilise donc ΔrG = −RT ln K avec la valeur de K (R ln K) donnée à 323 K.",
-    "en": "According to the answer key, ΔrH and ΔrS vary with temperature; so use ΔrG = −RT ln K with K (R ln K) given at 323 K.",
-    "de": "Laut Korrektur ändern sich ΔrH und ΔrS mit der Temperatur; daher ΔrG = −RT ln K mit dem bei 323 K gegebenen K (R ln K)."
+    "fr": "La correction affirme que ΔrH et ΔrS varient avec la température et utilise ΔrG° = −RT ln K avec R ln K donné « à 323 K ». ⚠ En réalité, sur un petit intervalle, on peut considérer ΔrH° et ΔrS° constants (approximation d'Ellingham) : ΔrG°(323) ≈ −420 + 323 × 0,614 ≈ −222 kJ·mol⁻¹.",
+    "en": "The key claims ΔrH and ΔrS vary with temperature and uses ΔrG° = −RT ln K with R ln K given 'at 323 K'. ⚠ In reality, over a small range ΔrH° and ΔrS° can be taken as constant (Ellingham approximation): ΔrG°(323) ≈ −420 + 323 × 0.614 ≈ −222 kJ·mol⁻¹.",
+    "de": "Die Korrektur behauptet, ΔrH und ΔrS hingen von der Temperatur ab, und nutzt ΔrG° = −RT ln K mit R ln K „bei 323 K“. ⚠ Tatsächlich kann man ΔrH° und ΔrS° über einen kleinen Bereich als konstant ansehen (Ellingham-Näherung): ΔrG°(323) ≈ −420 + 323 × 0,614 ≈ −222 kJ·mol⁻¹."
    },
    "explain": {
-    "fr": "T toujours en kelvins : 50 °C = 323 K.",
-    "en": "T always in kelvin: 50 °C = 323 K.",
-    "de": "T immer in Kelvin: 50 °C = 323 K."
+    "fr": "⚠ Le R ln K fourni (795) est en fait la valeur à 298 K (795 × 298 = 237 × 10³) : les données de l'énoncé sont incohérentes et la réponse attendue (−257) contredit Le Chatelier. T toujours en kelvins : 50 °C = 323 K.",
+    "en": "⚠ The R ln K given (795) is in fact the 298 K value (795 × 298 = 237 × 10³): the data are inconsistent and the expected answer (−257) contradicts Le Chatelier. T always in kelvin: 50 °C = 323 K.",
+    "de": "⚠ Das angegebene R ln K (795) ist eigentlich der Wert bei 298 K (795 × 298 = 237 × 10³): die Daten sind widersprüchlich, und die erwartete Antwort (−257) widerspricht Le Chatelier. T immer in Kelvin: 50 °C = 323 K."
    },
    "id": "b07-0065"
   },

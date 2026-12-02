@@ -71,7 +71,2025 @@
    "de": "Mutationen: Insertion, Deletion, Substitution (Transition A↔G, C↔T; Transversion); stumm, Missense, Nonsense; Reparatur MMR, BER, NER."
   }
  ],
- "lesson": null,
+ "lesson": {
+  "title": {
+   "fr": "Du gène à la protéine : transcription, traduction, mutations",
+   "en": "From gene to protein: transcription, translation, mutations",
+   "de": "Vom Gen zum Protein: Transkription, Translation, Mutationen"
+  },
+  "intro": {
+   "fr": "Ce diaporama de tutorat rappelle la structure des nucléotides, de l’ADN et de l’ARN, puis suit l’information génétique : transcription du gène en ARN pré-messager, maturation en ARNm, traduction en protéine grâce au code génétique, aux ARNt et au ribosome. Il se termine par les mutations et les systèmes de réparation. C’est le socle de toute la biologie moléculaire de l’année.",
+   "en": "These tutoring slides review the structure of nucleotides, DNA and RNA, then follow genetic information: transcription of the gene into pre-mRNA, processing into mRNA, and translation into protein using the genetic code, tRNAs and the ribosome. They end with mutations and repair systems. This is the foundation of all of the year’s molecular biology.",
+   "de": "Diese Tutoriumsfolien wiederholen den Aufbau von Nukleotiden, DNA und RNA und verfolgen dann die genetische Information: Transkription des Gens in Prä-mRNA, Reifung zur mRNA und Translation in Protein mithilfe des genetischen Codes, der tRNAs und des Ribosoms. Sie enden mit Mutationen und Reparatursystemen. Das ist die Grundlage der gesamten Molekularbiologie des Jahres."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "1. Rappel : le nucléotide",
+     "en": "1. Reminder: the nucleotide",
+     "de": "1. Wiederholung: das Nukleotid"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Chaque nucléotide se décompose en 3 constituants : une base azotée, un sucre (ose) et un phosphate. L’ose est un pentose (sucre à 5 carbones) : le désoxyribose dans l’ADN, le ribose dans l’ARN.",
+       "en": "Each nucleotide consists of 3 components: a nitrogenous base, a sugar (ose) and a phosphate. The sugar is a pentose (5-carbon sugar): deoxyribose in DNA, ribose in RNA.",
+       "de": "Jedes Nukleotid besteht aus 3 Bestandteilen: einer stickstoffhaltigen Base, einem Zucker (Ose) und einem Phosphat. Der Zucker ist eine Pentose (Zucker mit 5 C-Atomen): Desoxyribose in der DNA, Ribose in der RNA."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le ribose porte un –OH sur son carbone 2’, plus réactif qu’un –H : il est donc moins stable. C’est pourquoi l’ADN est beaucoup plus stable que l’ARN.",
+       "en": "Ribose carries an –OH on its 2’ carbon, more reactive than an –H: it is therefore less stable. This is why DNA is much more stable than RNA.",
+       "de": "Ribose trägt am 2’-Kohlenstoff eine –OH-Gruppe, die reaktiver ist als ein –H: sie ist daher weniger stabil. Deshalb ist DNA viel stabiler als RNA."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Structure d’un nucléotide",
+       "en": "Structure of a nucleotide",
+       "de": "Aufbau eines Nukleotids"
+      },
+      "svg": "<svg viewBox=\"0 0 600 200\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle class=\"f3\" cx=\"70\" cy=\"70\" r=\"28\"/><text class=\"t\" x=\"70\" y=\"75\" font-size=\"14\" text-anchor=\"middle\">P</text>\n<line class=\"s\" x1=\"98\" y1=\"75\" x2=\"160\" y2=\"95\" stroke-width=\"2\"/>\n<polygon class=\"f1\" points=\"160,95 220,70 270,95 250,150 180,150\"/>\n<text class=\"t\" x=\"215\" y=\"120\" font-size=\"13\" text-anchor=\"middle\" data-k=\"ose\"></text>\n<text class=\"tm\" x=\"160\" y=\"88\" font-size=\"12\">5'</text><text class=\"tm\" x=\"272\" y=\"90\" font-size=\"12\">1'</text><text class=\"tm\" x=\"248\" y=\"170\" font-size=\"12\">2'</text><text class=\"tm\" x=\"172\" y=\"170\" font-size=\"12\">3'</text>\n<line class=\"s\" x1=\"270\" y1=\"95\" x2=\"330\" y2=\"80\" stroke-width=\"2\"/>\n<rect class=\"f2\" x=\"330\" y=\"50\" width=\"90\" height=\"56\" rx=\"8\"/><text class=\"t\" x=\"375\" y=\"83\" font-size=\"13\" text-anchor=\"middle\" data-k=\"base\"></text>\n<text class=\"t\" x=\"70\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" data-k=\"ph\"></text>\n<line class=\"s\" x1=\"250\" y1=\"150\" x2=\"270\" y2=\"185\"/><text class=\"t\" x=\"275\" y=\"190\" font-size=\"12\" data-k=\"c2\"></text>\n<text class=\"tm\" x=\"440\" y=\"70\" font-size=\"12\" data-k=\"pur\"></text><text class=\"tm\" x=\"440\" y=\"95\" font-size=\"12\" data-k=\"pyr\"></text>\n</svg>",
+      "labels": {
+       "ose": {
+        "fr": "Pentose",
+        "en": "Pentose",
+        "de": "Pentose"
+       },
+       "base": {
+        "fr": "Base azotée",
+        "en": "Nitrogenous base",
+        "de": "Stickstoffbase"
+       },
+       "ph": {
+        "fr": "Phosphate (en 5’)",
+        "en": "Phosphate (on 5’)",
+        "de": "Phosphat (an 5’)"
+       },
+       "c2": {
+        "fr": "C2’ : –OH (ribose, ARN) ou –H (désoxyribose, ADN)",
+        "en": "C2’: –OH (ribose, RNA) or –H (deoxyribose, DNA)",
+        "de": "C2’: –OH (Ribose, RNA) oder –H (Desoxyribose, DNA)"
+       },
+       "pur": {
+        "fr": "Purines : A, G",
+        "en": "Purines: A, G",
+        "de": "Purine: A, G"
+       },
+       "pyr": {
+        "fr": "Pyrimidines : C, T, U",
+        "en": "Pyrimidines: C, T, U",
+        "de": "Pyrimidine: C, T, U"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Base",
+        "en": "Base",
+        "de": "Base"
+       },
+       {
+        "fr": "Famille",
+        "en": "Family",
+        "de": "Familie"
+       },
+       {
+        "fr": "Présente dans",
+        "en": "Found in",
+        "de": "Vorkommen"
+       },
+       {
+        "fr": "S’apparie avec",
+        "en": "Pairs with",
+        "de": "Paart mit"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Adénine (A)",
+         "en": "Adenine (A)",
+         "de": "Adenin (A)"
+        },
+        {
+         "fr": "Purine",
+         "en": "Purine",
+         "de": "Purin"
+        },
+        {
+         "fr": "ADN et ARN",
+         "en": "DNA and RNA",
+         "de": "DNA und RNA"
+        },
+        {
+         "fr": "T (ADN) ou U (ARN) : 2 liaisons H",
+         "en": "T (DNA) or U (RNA): 2 H-bonds",
+         "de": "T (DNA) oder U (RNA): 2 H-Brücken"
+        }
+       ],
+       [
+        {
+         "fr": "Guanine (G)",
+         "en": "Guanine (G)",
+         "de": "Guanin (G)"
+        },
+        {
+         "fr": "Purine",
+         "en": "Purine",
+         "de": "Purin"
+        },
+        {
+         "fr": "ADN et ARN",
+         "en": "DNA and RNA",
+         "de": "DNA und RNA"
+        },
+        {
+         "fr": "C : 3 liaisons H",
+         "en": "C: 3 H-bonds",
+         "de": "C: 3 H-Brücken"
+        }
+       ],
+       [
+        {
+         "fr": "Cytosine (C)",
+         "en": "Cytosine (C)",
+         "de": "Cytosin (C)"
+        },
+        {
+         "fr": "Pyrimidine",
+         "en": "Pyrimidine",
+         "de": "Pyrimidin"
+        },
+        {
+         "fr": "ADN et ARN",
+         "en": "DNA and RNA",
+         "de": "DNA und RNA"
+        },
+        {
+         "fr": "G : 3 liaisons H",
+         "en": "G: 3 H-bonds",
+         "de": "G: 3 H-Brücken"
+        }
+       ],
+       [
+        {
+         "fr": "Thymine (T)",
+         "en": "Thymine (T)",
+         "de": "Thymin (T)"
+        },
+        {
+         "fr": "Pyrimidine",
+         "en": "Pyrimidine",
+         "de": "Pyrimidin"
+        },
+        {
+         "fr": "ADN uniquement",
+         "en": "DNA only",
+         "de": "Nur DNA"
+        },
+        {
+         "fr": "A : 2 liaisons H",
+         "en": "A: 2 H-bonds",
+         "de": "A: 2 H-Brücken"
+        }
+       ],
+       [
+        {
+         "fr": "Uracile (U)",
+         "en": "Uracil (U)",
+         "de": "Uracil (U)"
+        },
+        {
+         "fr": "Pyrimidine",
+         "en": "Pyrimidine",
+         "de": "Pyrimidin"
+        },
+        {
+         "fr": "ARN uniquement",
+         "en": "RNA only",
+         "de": "Nur RNA"
+        },
+        {
+         "fr": "A : 2 liaisons H",
+         "en": "A: 2 H-bonds",
+         "de": "A: 2 H-Brücken"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les bases puriques (A, G) sont formées d’un noyau pyrimidine accolé à un imidazole (deux cycles) ; les pyrimidiques (C, T, U) n’ont qu’un cycle. L’appariement par liaisons hydrogène est la complémentarité des bases.",
+       "en": "Purine bases (A, G) consist of a pyrimidine ring fused to an imidazole (two rings); pyrimidines (C, T, U) have a single ring. Pairing by hydrogen bonds is called base complementarity.",
+       "de": "Purinbasen (A, G) bestehen aus einem Pyrimidinring, verbunden mit einem Imidazol (zwei Ringe); Pyrimidine (C, T, U) haben nur einen Ring. Die Paarung über Wasserstoffbrücken heißt Basenkomplementarität."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "G≡C = 3 liaisons H ; A=T ou A=U = 2 liaisons H : plus un ADN est riche en G-C, plus il est difficile à dénaturer.",
+       "en": "G≡C = 3 H-bonds; A=T or A=U = 2 H-bonds: the richer a DNA is in G-C, the harder it is to denature.",
+       "de": "G≡C = 3 H-Brücken; A=T oder A=U = 2 H-Brücken: je GC-reicher eine DNA, desto schwerer ist sie zu denaturieren."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "2. Polymères de nucléotides et structure de l’ADN",
+     "en": "2. Nucleotide polymers and DNA structure",
+     "de": "2. Nukleotidpolymere und DNA-Struktur"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les acides nucléiques sont des polymères de nucléotides reliés par des ponts phosphodiesters : le –OH du carbone 3’ d’un sucre est lié au phosphate porté par le carbone 5’ du sucre suivant. Une chaîne a donc une extrémité 5’-phosphate et une extrémité 3’-OH libre ; on lit une séquence de 5’ vers 3’.",
+       "en": "Nucleic acids are polymers of nucleotides linked by phosphodiester bridges: the –OH of carbon 3’ of one sugar is linked to the phosphate carried by carbon 5’ of the next sugar. A chain therefore has a 5’-phosphate end and a free 3’-OH end; a sequence is read from 5’ to 3’.",
+       "de": "Nukleinsäuren sind Polymere aus Nukleotiden, verbunden durch Phosphodiesterbrücken: das –OH am 3’-Kohlenstoff eines Zuckers ist mit dem Phosphat am 5’-Kohlenstoff des nächsten Zuckers verbunden. Eine Kette hat daher ein 5’-Phosphat-Ende und ein freies 3’-OH-Ende; eine Sequenz wird von 5’ nach 3’ gelesen."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "ADN bicaténaire : 2 chaînes complémentaires.",
+        "en": "DNA is double-stranded: 2 complementary chains.",
+        "de": "DNA ist doppelsträngig: 2 komplementäre Ketten."
+       },
+       {
+        "fr": "Double hélice, brins antiparallèles.",
+        "en": "Double helix, antiparallel strands.",
+        "de": "Doppelhelix, antiparallele Stränge."
+       },
+       {
+        "fr": "Nucléosome : enroulement de l’hélice autour des histones.",
+        "en": "Nucleosome: the helix wound around histones.",
+        "de": "Nukleosom: um Histone gewickelte Helix."
+       },
+       {
+        "fr": "Chromosome : une ou deux chromatides, visible sous forme condensée seulement pendant la mitose ou la méiose (≈ 1 400 nm).",
+        "en": "Chromosome: one or two chromatids, visible in condensed form only during mitosis or meiosis (≈ 1,400 nm).",
+        "de": "Chromosom: ein oder zwei Chromatiden, nur während Mitose oder Meiose in kondensierter Form sichtbar (≈ 1 400 nm)."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Deux brins antiparallèles et complémentaires",
+       "en": "Two antiparallel, complementary strands",
+       "de": "Zwei antiparallele, komplementäre Stränge"
+      },
+      "svg": "<svg viewBox=\"0 0 600 170\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"60\" y1=\"50\" x2=\"530\" y2=\"50\" stroke-width=\"3\"/><polygon class=\"f1\" points=\"530,43 545,50 530,57\"/>\n<line class=\"s\" x1=\"540\" y1=\"120\" x2=\"70\" y2=\"120\" stroke-width=\"3\"/><polygon class=\"f1\" points=\"70,113 55,120 70,127\"/>\n<text class=\"t\" x=\"30\" y=\"55\" font-size=\"14\">5'</text><text class=\"t\" x=\"550\" y=\"55\" font-size=\"14\">3'</text>\n<text class=\"t\" x=\"30\" y=\"125\" font-size=\"14\">3'</text><text class=\"t\" x=\"550\" y=\"125\" font-size=\"14\">5'</text>\n<text class=\"t\" x=\"120\" y=\"75\" font-size=\"14\">A</text><text class=\"t\" x=\"120\" y=\"108\" font-size=\"14\">T</text>\n<text class=\"t\" x=\"220\" y=\"75\" font-size=\"14\">G</text><text class=\"t\" x=\"220\" y=\"108\" font-size=\"14\">C</text>\n<text class=\"t\" x=\"320\" y=\"75\" font-size=\"14\">C</text><text class=\"t\" x=\"320\" y=\"108\" font-size=\"14\">G</text>\n<text class=\"t\" x=\"420\" y=\"75\" font-size=\"14\">T</text><text class=\"t\" x=\"420\" y=\"108\" font-size=\"14\">A</text>\n<text class=\"tm\" x=\"300\" y=\"30\" font-size=\"12\" text-anchor=\"middle\" data-k=\"top\"></text>\n<text class=\"tm\" x=\"300\" y=\"155\" font-size=\"12\" text-anchor=\"middle\" data-k=\"bot\"></text>\n</svg>",
+      "labels": {
+       "top": {
+        "fr": "Brin 1 : 5’ → 3’",
+        "en": "Strand 1: 5’ → 3’",
+        "de": "Strang 1: 5’ → 3’"
+       },
+       "bot": {
+        "fr": "Brin 2 : 3’ ← 5’ (sens opposé)",
+        "en": "Strand 2: 3’ ← 5’ (opposite direction)",
+        "de": "Strang 2: 3’ ← 5’ (entgegengesetzt)"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Une diapo écrit « On lit l’ADN de son extrémité 3’ vers son extrémité 5’ », ce qui contredit la diapo précédente. Convention : on écrit et lit toujours une séquence de 5’ vers 3’. Seul le brin matrice est parcouru de 3’ vers 5’ par la polymérase.",
+       "en": "⚠ One slide says “DNA is read from its 3’ end to its 5’ end”, contradicting the previous slide. Convention: a sequence is always written and read 5’ to 3’. Only the template strand is traversed 3’ to 5’ by the polymerase.",
+       "de": "⚠ Eine Folie sagt „DNA wird vom 3’- zum 5’-Ende gelesen“, im Widerspruch zur vorherigen Folie. Konvention: eine Sequenz wird immer 5’ nach 3’ geschrieben und gelesen. Nur der Matrizenstrang wird von der Polymerase 3’ nach 5’ abgelesen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "3. Génome, ADN et ARN",
+     "en": "3. Genome, DNA and RNA",
+     "de": "3. Genom, DNA und RNA"
+    },
+    "blocks": [
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Organisation du génome",
+       "en": "Organisation of the genome",
+       "de": "Aufbau des Genoms"
+      },
+      "root": {
+       "fr": "Génome",
+       "en": "Genome",
+       "de": "Genom"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "ADN codant",
+         "en": "Coding DNA",
+         "de": "Codierende DNA"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Transcrit en ARN, mais pas forcément traduit en protéine",
+           "en": "Transcribed into RNA, but not necessarily translated into protein",
+           "de": "In RNA transkribiert, aber nicht unbedingt in Protein translatiert"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "ADN non codant",
+         "en": "Non-coding DNA",
+         "de": "Nicht codierende DNA"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Régulation des gènes : non transcrit",
+           "en": "Gene regulation: not transcribed",
+           "de": "Genregulation: nicht transkribiert"
+          }
+         },
+         {
+          "label": {
+           "fr": "Structure du génome : télomères, centromères",
+           "en": "Genome structure: telomeres, centromeres",
+           "de": "Genomstruktur: Telomere, Zentromere"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Caractère",
+        "en": "Feature",
+        "de": "Merkmal"
+       },
+       {
+        "fr": "ADN",
+        "en": "DNA",
+        "de": "DNA"
+       },
+       {
+        "fr": "ARN",
+        "en": "RNA",
+        "de": "RNA"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Brins",
+         "en": "Strands",
+         "de": "Stränge"
+        },
+        {
+         "fr": "2 brins antiparallèles en double hélice (bicaténaire)",
+         "en": "2 antiparallel strands in a double helix (double-stranded)",
+         "de": "2 antiparallele Stränge, Doppelhelix (doppelsträngig)"
+        },
+        {
+         "fr": "1 chaîne (monocaténaire) orientée 5’→3’, repliée sur elle-même",
+         "en": "1 chain (single-stranded) oriented 5’→3’, folded on itself",
+         "de": "1 Kette (einzelsträngig), 5’→3’, auf sich selbst gefaltet"
+        }
+       ],
+       [
+        {
+         "fr": "Bases",
+         "en": "Bases",
+         "de": "Basen"
+        },
+        {
+         "fr": "A, T, G, C",
+         "en": "A, T, G, C",
+         "de": "A, T, G, C"
+        },
+        {
+         "fr": "A, U, G, C",
+         "en": "A, U, G, C",
+         "de": "A, U, G, C"
+        }
+       ],
+       [
+        {
+         "fr": "Rôle",
+         "en": "Role",
+         "de": "Rolle"
+        },
+        {
+         "fr": "Support de l’information génétique, présent en totalité dans chaque cellule (ubiquitaire) = génome",
+         "en": "Carrier of genetic information, present in full in every cell (ubiquitous) = genome",
+         "de": "Träger der Erbinformation, vollständig in jeder Zelle (ubiquitär) = Genom"
+        },
+        {
+         "fr": "Structure secondaire ⇒ fonction",
+         "en": "Secondary structure ⇒ function",
+         "de": "Sekundärstruktur ⇒ Funktion"
+        }
+       ],
+       [
+        {
+         "fr": "Localisation (eucaryotes)",
+         "en": "Location (eukaryotes)",
+         "de": "Ort (Eukaryoten)"
+        },
+        {
+         "fr": "Noyau : réplication et transcription",
+         "en": "Nucleus: replication and transcription",
+         "de": "Zellkern: Replikation und Transkription"
+        },
+        {
+         "fr": "Formé dans le noyau, l’ARNm agit dans le cytoplasme",
+         "en": "Made in the nucleus, mRNA acts in the cytoplasm",
+         "de": "Im Kern gebildet, mRNA wirkt im Zytoplasma"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’ARN se replie sur lui-même grâce à des liaisons hydrogène entre régions complémentaires (épingles à cheveux, boucles, renflements) : c’est sa structure secondaire, qui détermine sa fonction et augmente sa stabilité.",
+       "en": "RNA folds back on itself through hydrogen bonds between complementary regions (hairpins, loops, bulges): this is its secondary structure, which determines its function and increases its stability.",
+       "de": "RNA faltet sich über Wasserstoffbrücken zwischen komplementären Bereichen auf sich selbst (Haarnadeln, Schleifen, Ausbuchtungen): das ist ihre Sekundärstruktur, die ihre Funktion bestimmt und ihre Stabilität erhöht."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours dit que l’ARN « ne se replie pas en hélice » : en réalité les tiges appariées de ses épingles forment de courtes hélices ; ce qu’il ne forme pas, c’est une double hélice à deux brins comme l’ADN.",
+       "en": "⚠ The course says RNA “does not fold into a helix”: in fact the paired stems of its hairpins form short helices; what it does not form is a two-stranded double helix like DNA.",
+       "de": "⚠ Der Kurs sagt, RNA „faltet sich nicht zu einer Helix“: tatsächlich bilden die gepaarten Stämme ihrer Haarnadeln kurze Helices; was sie nicht bildet, ist eine zweisträngige Doppelhelix wie DNA."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours écrit « les thymines de l’ADN sont transcrites en uracile » : plus exactement, l’ARN polymérase place un U en face de chaque A du brin matrice ; l’ARN porte donc des U là où le brin codant porte des T.",
+       "en": "⚠ The course writes “DNA thymines are transcribed into uracil”: more precisely, RNA polymerase places a U opposite each A of the template strand; RNA thus carries U where the coding strand carries T.",
+       "de": "⚠ Der Kurs schreibt „Thymine der DNA werden in Uracil transkribiert“: genauer setzt die RNA-Polymerase gegenüber jedem A des Matrizenstrangs ein U ein; die RNA trägt also U, wo der codierende Strang T trägt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "4. Génotype et phénotype",
+     "en": "4. Genotype and phenotype",
+     "de": "4. Genotyp und Phänotyp"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Génotype",
+        "en": "Genotype",
+        "de": "Genotyp"
+       },
+       {
+        "fr": "Phénotype",
+        "en": "Phenotype",
+        "de": "Phänotyp"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Définition",
+         "en": "Definition",
+         "de": "Definition"
+        },
+        {
+         "fr": "Information portée par les chromosomes",
+         "en": "Information carried by the chromosomes",
+         "de": "Von den Chromosomen getragene Information"
+        },
+        {
+         "fr": "Expression de cette information",
+         "en": "Expression of this information",
+         "de": "Ausprägung dieser Information"
+        }
+       ],
+       [
+        {
+         "fr": "Distribution",
+         "en": "Distribution",
+         "de": "Verteilung"
+        },
+        {
+         "fr": "Ubiquitaire (toutes les cellules d’un organisme)",
+         "en": "Ubiquitous (all cells of an organism)",
+         "de": "Ubiquitär (alle Zellen eines Organismus)"
+        },
+        {
+         "fr": "Spécifique d’un tissu / d’une cellule",
+         "en": "Specific to a tissue / cell",
+         "de": "Gewebe- / zellspezifisch"
+        }
+       ],
+       [
+        {
+         "fr": "Évolution",
+         "en": "Change over time",
+         "de": "Veränderung"
+        },
+        {
+         "fr": "Information « figée », conservée et transmise à l’identique (réplication, réparation)",
+         "en": "“Fixed” information, conserved and transmitted identically (replication, repair)",
+         "de": "„Feste“ Information, identisch erhalten und weitergegeben (Replikation, Reparatur)"
+        },
+        {
+         "fr": "Dynamique (évolue dans le temps), régulé / dérégulé",
+         "en": "Dynamic (changes over time), regulated / deregulated",
+         "de": "Dynamisch (verändert sich), reguliert / dereguliert"
+        }
+       ],
+       [
+        {
+         "fr": "Déterminé par",
+         "en": "Determined by",
+         "de": "Bestimmt durch"
+        },
+        {
+         "fr": "La séquence d’ADN",
+         "en": "The DNA sequence",
+         "de": "Die DNA-Sequenz"
+        },
+        {
+         "fr": "La quantité et la nature des protéines synthétisées",
+         "en": "The amount and nature of proteins made",
+         "de": "Menge und Art der synthetisierten Proteine"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Un même génotype donne des phénotypes cellulaires et tissulaires différents parce que l’expression des gènes est très régulée.",
+       "en": "One genotype gives different cell and tissue phenotypes because gene expression is tightly regulated.",
+       "de": "Ein Genotyp ergibt unterschiedliche Zell- und Gewebephänotypen, weil die Genexpression streng reguliert ist."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "5. Le gène et sa structure",
+     "en": "5. The gene and its structure",
+     "de": "5. Das Gen und sein Aufbau"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour fabriquer une protéine : l’ADN est transcrit et maturé en ARNm dans le noyau, puis l’ARNm est traduit en protéine dans le cytoplasme. Le gène est l’unité de base de la transcription : une région de l’ADN codant un ARN fonctionnel aux fonctions variées.",
+       "en": "To make a protein: DNA is transcribed and processed into mRNA in the nucleus, then mRNA is translated into protein in the cytoplasm. The gene is the basic unit of transcription: a region of DNA encoding a functional RNA with various roles.",
+       "de": "Um ein Protein herzustellen: DNA wird im Zellkern transkribiert und zu mRNA prozessiert, dann wird die mRNA im Zytoplasma in Protein translatiert. Das Gen ist die Grundeinheit der Transkription: ein DNA-Abschnitt, der eine funktionelle RNA mit vielfältigen Aufgaben codiert."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Du gène à la protéine",
+       "en": "From gene to protein",
+       "de": "Vom Gen zum Protein"
+      },
+      "steps": [
+       {
+        "fr": "ADN (noyau)",
+        "en": "DNA (nucleus)",
+        "de": "DNA (Kern)"
+       },
+       {
+        "fr": "Transcription + maturation",
+        "en": "Transcription + processing",
+        "de": "Transkription + Reifung"
+       },
+       {
+        "fr": "ARNm mature → export",
+        "en": "Mature mRNA → export",
+        "de": "Reife mRNA → Export"
+       },
+       {
+        "fr": "Traduction (cytoplasme)",
+        "en": "Translation (cytoplasm)",
+        "de": "Translation (Zytoplasma)"
+       },
+       {
+        "fr": "Protéine",
+        "en": "Protein",
+        "de": "Protein"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Certains gènes codent des ARN messagers (ARNm), eux-mêmes traduits en protéines. Seule une petite partie du gène code alors la séquence d’acides aminés : un gène humain mesure en moyenne 23 kilobases (kb), mais sa séquence codant la chaîne protéique ne fait que 1,3 kb.",
+       "en": "Some genes encode messenger RNAs (mRNA), which are translated into proteins. Only a small part of the gene then encodes the amino-acid sequence: an average human gene is 23 kilobases (kb) long, but its sequence coding for the protein chain is only 1.3 kb.",
+       "de": "Manche Gene codieren Boten-RNAs (mRNA), die in Proteine translatiert werden. Nur ein kleiner Teil des Gens codiert dann die Aminosäuresequenz: ein menschliches Gen ist im Mittel 23 Kilobasen (kb) lang, seine proteincodierende Sequenz nur 1,3 kb."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Structure d’un gène codant une protéine",
+       "en": "Structure of a protein-coding gene",
+       "de": "Aufbau eines proteincodierenden Gens"
+      },
+      "svg": "<svg viewBox=\"0 0 600 160\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"20\" y1=\"80\" x2=\"580\" y2=\"80\" stroke-width=\"2\"/>\n<rect class=\"f3\" x=\"40\" y=\"68\" width=\"40\" height=\"24\"/><rect class=\"f3\" x=\"100\" y=\"68\" width=\"40\" height=\"24\"/>\n<line class=\"s\" x1=\"170\" y1=\"50\" x2=\"170\" y2=\"80\" stroke-width=\"2\"/><text class=\"t\" x=\"165\" y=\"45\" font-size=\"13\">+1</text>\n<rect class=\"f1\" x=\"170\" y=\"64\" width=\"80\" height=\"32\"/><rect class=\"fl\" x=\"250\" y=\"72\" width=\"70\" height=\"16\"/><rect class=\"f1\" x=\"320\" y=\"64\" width=\"70\" height=\"32\"/><rect class=\"fl\" x=\"390\" y=\"72\" width=\"70\" height=\"16\"/><rect class=\"f1\" x=\"460\" y=\"64\" width=\"80\" height=\"32\"/>\n<text class=\"tm\" x=\"60\" y=\"110\" font-size=\"12\" text-anchor=\"middle\">CpG</text><text class=\"tm\" x=\"120\" y=\"110\" font-size=\"12\" text-anchor=\"middle\">TATA</text>\n<text class=\"t\" x=\"210\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" data-k=\"ex\"></text><text class=\"t\" x=\"285\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" data-k=\"in\"></text><text class=\"t\" x=\"355\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" data-k=\"ex\"></text><text class=\"t\" x=\"425\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" data-k=\"in\"></text><text class=\"t\" x=\"500\" y=\"115\" font-size=\"12\" text-anchor=\"middle\" data-k=\"ex\"></text>\n<text class=\"t\" x=\"90\" y=\"140\" font-size=\"12\" text-anchor=\"middle\" data-k=\"pro\"></text><text class=\"t\" x=\"555\" y=\"50\" font-size=\"12\" text-anchor=\"middle\" data-k=\"term\"></text>\n<text class=\"tm\" x=\"20\" y=\"30\" font-size=\"13\">5'</text><text class=\"tm\" x=\"565\" y=\"30\" font-size=\"13\">3'</text>\n</svg>",
+      "labels": {
+       "ex": {
+        "fr": "Exon",
+        "en": "Exon",
+        "de": "Exon"
+       },
+       "in": {
+        "fr": "Intron",
+        "en": "Intron",
+        "de": "Intron"
+       },
+       "pro": {
+        "fr": "Séquence promotrice (cis)",
+        "en": "Promoter sequence (cis)",
+        "de": "Promotorsequenz (cis)"
+       },
+       "term": {
+        "fr": "Terminaison",
+        "en": "Termination",
+        "de": "Termination"
+       }
+      },
+      "caption": {
+       "fr": "+1 = site d’initiation de la transcription ; le complexe d’initiation (avec l’ARN pol II) se forme sur la TATA box, ≈ 20–30 pb en amont.",
+       "en": "+1 = transcription start site; the initiation complex (with RNA pol II) forms on the TATA box, ≈ 20–30 bp upstream.",
+       "de": "+1 = Transkriptionsstart; der Initiationskomplex (mit RNA-Pol II) bildet sich an der TATA-Box, ≈ 20–30 bp stromaufwärts."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "6. Transcription – A. Initiation",
+     "en": "6. Transcription – A. Initiation",
+     "de": "6. Transkription – A. Initiation"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le complexe d’initiation de la transcription (ou complexe transcriptionnel) est un gros complexe protéique qui se forme au niveau de la TATA box. Il joue un rôle de stabilisateur et de « guide » pour l’ARN polymérase.",
+       "en": "The transcription initiation complex (or transcriptional complex) is a large protein complex that forms at the TATA box. It acts as a stabiliser and “guide” for RNA polymerase.",
+       "de": "Der Transkriptions-Initiationskomplex (Transkriptionskomplex) ist ein großer Proteinkomplex, der sich an der TATA-Box bildet. Er wirkt als Stabilisator und „Führer“ der RNA-Polymerase."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Certaines protéines sont toujours présentes dans le complexe, comme la TBP (TATA-box Binding Protein).",
+        "en": "Some proteins are always present in the complex, such as TBP (TATA-box Binding Protein).",
+        "de": "Manche Proteine sind immer im Komplex, z. B. TBP (TATA-Box-bindendes Protein)."
+       },
+       {
+        "fr": "D’autres protéines, les facteurs de transcription (facteurs trans), interagissent avec le complexe pour moduler l’activité transcriptionnelle, donc l’expression du gène.",
+        "en": "Other proteins, transcription factors (trans factors), interact with the complex to modulate transcriptional activity, hence gene expression.",
+        "de": "Andere Proteine, die Transkriptionsfaktoren (trans-Faktoren), wirken mit dem Komplex zusammen und modulieren die Transkriptionsaktivität und damit die Genexpression."
+       },
+       {
+        "fr": "Un facteur de transcription reconnaît spécifiquement une séquence d’ADN, l’élément cis ; il doit être à proximité du complexe.",
+        "en": "A transcription factor specifically recognises a DNA sequence, the cis element; it must be close to the complex.",
+        "de": "Ein Transkriptionsfaktor erkennt spezifisch eine DNA-Sequenz, das cis-Element; er muss in der Nähe des Komplexes sein."
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Élément",
+        "en": "Element",
+        "de": "Element"
+       },
+       {
+        "fr": "Nature",
+        "en": "Nature",
+        "de": "Art"
+       },
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "cis",
+         "en": "cis",
+         "de": "cis"
+        },
+        {
+         "fr": "Séquence d’ADN reconnue",
+         "en": "Recognised DNA sequence",
+         "de": "Erkannte DNA-Sequenz"
+        },
+        {
+         "fr": "TATA box, îlots CpG",
+         "en": "TATA box, CpG islands",
+         "de": "TATA-Box, CpG-Inseln"
+        }
+       ],
+       [
+        {
+         "fr": "trans",
+         "en": "trans",
+         "de": "trans"
+        },
+        {
+         "fr": "Protéine qui se fixe sur l’élément cis",
+         "en": "Protein that binds the cis element",
+         "de": "Protein, das an das cis-Element bindet"
+        },
+        {
+         "fr": "Facteur de transcription, TBP",
+         "en": "Transcription factor, TBP",
+         "de": "Transkriptionsfaktor, TBP"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "cis = « ici », sur l’ADN ; trans = « qui traverse », une protéine venue d’ailleurs.",
+       "en": "cis = “here”, on the DNA; trans = “coming across”, a protein from elsewhere.",
+       "de": "cis = „hier“, auf der DNA; trans = „von woanders“, ein Protein."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "7. Transcription – B. Élongation : brin sens et brin antisens",
+     "en": "7. Transcription – B. Elongation: sense and antisense strands",
+     "de": "7. Transkription – B. Elongation: Sinn- und Gegensinnstrang"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour transcrire, l’ARN polymérase doit modifier la structure de la chromatine : elle déroule et dénature (ouvre) localement l’ADN, puis le referme derrière elle. L’ARNm est transcrit par l’ARN polymérase II ; les autres types d’ARN ont leurs propres polymérases.",
+       "en": "To transcribe, RNA polymerase must modify chromatin structure: it locally unwinds and denatures (opens) the DNA, then closes it again behind it. mRNA is transcribed by RNA polymerase II; other RNA types have their own polymerases.",
+       "de": "Zur Transkription muss die RNA-Polymerase die Chromatinstruktur verändern: sie entwindet und denaturiert (öffnet) die DNA lokal und schließt sie hinter sich wieder. mRNA wird von der RNA-Polymerase II transkribiert; andere RNA-Typen haben eigene Polymerasen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "/!\\ La polymérase synthétise l’ARN TOUJOURS de 5’ vers 3’ : l’ARN s’allonge par son extrémité 3’.",
+       "en": "/!\\ The polymerase ALWAYS synthesises RNA from 5’ to 3’: the RNA grows at its 3’ end.",
+       "de": "/!\\ Die Polymerase synthetisiert RNA IMMER von 5’ nach 3’: die RNA wächst an ihrem 3’-Ende."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Bulle de transcription",
+       "en": "Transcription bubble",
+       "de": "Transkriptionsblase"
+      },
+      "svg": "<svg viewBox=\"0 0 660 190\" xmlns=\"http://www.w3.org/2000/svg\">\n<line class=\"s\" x1=\"20\" y1=\"50\" x2=\"200\" y2=\"50\" stroke-width=\"2\"/><path class=\"s\" d=\"M200 50 Q300 10 400 50\" fill=\"none\" stroke-width=\"2\"/><line class=\"s\" x1=\"400\" y1=\"50\" x2=\"580\" y2=\"50\" stroke-width=\"2\"/>\n<line class=\"s\" x1=\"20\" y1=\"120\" x2=\"200\" y2=\"120\" stroke-width=\"2\"/><path class=\"s\" d=\"M200 120 Q300 160 400 120\" fill=\"none\" stroke-width=\"2\"/><line class=\"s\" x1=\"400\" y1=\"120\" x2=\"580\" y2=\"120\" stroke-width=\"2\"/>\n<ellipse class=\"f2\" cx=\"320\" cy=\"90\" rx=\"60\" ry=\"35\" opacity=\"0.6\"/>\n<path class=\"s\" d=\"M150 100 Q250 105 330 125\" fill=\"none\" stroke-width=\"4\"/>\n<text class=\"t\" x=\"5\" y=\"45\" font-size=\"13\">5'</text><text class=\"t\" x=\"583\" y=\"45\" font-size=\"13\">3'</text><text class=\"t\" x=\"5\" y=\"135\" font-size=\"13\">3'</text><text class=\"t\" x=\"583\" y=\"135\" font-size=\"13\">5'</text>\n<text class=\"t\" x=\"300\" y=\"20\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cod\"></text><text class=\"t\" x=\"300\" y=\"180\" font-size=\"12\" text-anchor=\"middle\" data-k=\"mat\"></text>\n<text class=\"t\" x=\"320\" y=\"94\" font-size=\"12\" text-anchor=\"middle\" data-k=\"pol\"></text><text class=\"tm\" x=\"120\" y=\"95\" font-size=\"12\" data-k=\"arn\"></text>\n<text class=\"tm\" x=\"470\" y=\"95\" font-size=\"12\" data-k=\"dir\"></text>\n</svg>",
+      "labels": {
+       "cod": {
+        "fr": "Brin sens 5’→3’ = brin codant (même séquence que l’ARN)",
+        "en": "Sense strand 5’→3’ = coding strand (same sequence as the RNA)",
+        "de": "Sinnstrang 5’→3’ = codierender Strang (gleiche Sequenz wie RNA)"
+       },
+       "mat": {
+        "fr": "Brin antisens 3’→5’ = brin transcrit (matrice, lu par la polymérase)",
+        "en": "Antisense strand 3’→5’ = transcribed strand (template, read by the polymerase)",
+        "de": "Gegensinnstrang 3’→5’ = transkribierter Strang (Matrize, von der Polymerase gelesen)"
+       },
+       "pol": {
+        "fr": "ARN pol II",
+        "en": "RNA pol II",
+        "de": "RNA-Pol II"
+       },
+       "arn": {
+        "fr": "ARN 5’→3’",
+        "en": "RNA 5’→3’",
+        "de": "RNA 5’→3’"
+       },
+       "dir": {
+        "fr": "sens de transcription →",
+        "en": "direction of transcription →",
+        "de": "Transkriptionsrichtung →"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Brin",
+        "en": "Strand",
+        "de": "Strang"
+       },
+       {
+        "fr": "Autres noms",
+        "en": "Other names",
+        "de": "Andere Namen"
+       },
+       {
+        "fr": "Rôle",
+        "en": "Role",
+        "de": "Rolle"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Sens (5’→3’)",
+         "en": "Sense (5’→3’)",
+         "de": "Sinnstrang (5’→3’)"
+        },
+        {
+         "fr": "Brin codant",
+         "en": "Coding strand",
+         "de": "Codierender Strang"
+        },
+        {
+         "fr": "Même séquence que l’ARN transcrit (T au lieu de U) : c’est lui qu’on regarde en exercice pour trouver la séquence en AA",
+         "en": "Same sequence as the transcribed RNA (T instead of U): the one to read in exercises to find the amino-acid sequence",
+         "de": "Gleiche Sequenz wie die RNA (T statt U): diesen liest man in Übungen, um die AS-Sequenz zu finden"
+        }
+       ],
+       [
+        {
+         "fr": "Antisens (3’→5’)",
+         "en": "Antisense (3’→5’)",
+         "de": "Gegensinnstrang (3’→5’)"
+        },
+        {
+         "fr": "Brin transcrit, non codant, matrice",
+         "en": "Transcribed strand, non-coding, template",
+         "de": "Transkribierter, nicht codierender Strang, Matrize"
+        },
+        {
+         "fr": "Lu par l’ARN polymérase ; l’ARN lui est complémentaire",
+         "en": "Read by RNA polymerase; RNA is complementary to it",
+         "de": "Von der RNA-Polymerase gelesen; die RNA ist komplementär"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Plusieurs ARN sont transcrits en même temps à partir du même gène : plusieurs polymérases se suivent sur la matrice.",
+       "en": "Several RNAs are transcribed at the same time from the same gene: several polymerases follow each other on the template.",
+       "de": "Mehrere RNAs werden gleichzeitig vom selben Gen transkribiert: mehrere Polymerasen folgen einander auf der Matrize."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Méthode : brin sens donné → ARN = même séquence avec U au lieu de T. Brin matrice donné (3’→5’) → écrire le complémentaire en 5’→3’ (A→U, T→A, G→C, C→G). Ex. matrice 3’-TACCGG-5’ → ARN 5’-AUGGCC-3’.",
+       "en": "Method: sense strand given → RNA = same sequence with U instead of T. Template strand given (3’→5’) → write the complement 5’→3’ (A→U, T→A, G→C, C→G). E.g. template 3’-TACCGG-5’ → RNA 5’-AUGGCC-3’.",
+       "de": "Methode: Sinnstrang gegeben → RNA = gleiche Sequenz mit U statt T. Matrizenstrang gegeben (3’→5’) → Komplement 5’→3’ schreiben (A→U, T→A, G→C, C→G). Bsp. Matrize 3’-TACCGG-5’ → RNA 5’-AUGGCC-3’."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "8. Transcription – C. Maturation de l’ARN pré-messager",
+     "en": "8. Transcription – C. Processing of the pre-mRNA",
+     "de": "8. Transkription – C. Reifung der Prä-mRNA"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La maturation se fait en parallèle de la transcription, sur l’ARN naissant, en 3 étapes : ajout de la coiffe en 5’ (capping), épissage, ajout de la queue poly-A en 3’.",
+       "en": "Processing happens in parallel with transcription, on the nascent RNA, in 3 steps: addition of the 5’ cap (capping), splicing, addition of the 3’ poly-A tail.",
+       "de": "Die Reifung erfolgt parallel zur Transkription an der entstehenden RNA in 3 Schritten: Anfügen der 5’-Kappe (Capping), Spleißen, Anfügen des 3’-Poly-A-Schwanzes."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Maturation de l’ARNm",
+       "en": "mRNA processing",
+       "de": "mRNA-Reifung"
+      },
+      "steps": [
+       {
+        "fr": "ARN pré-messager (exons + introns)",
+        "en": "Pre-mRNA (exons + introns)",
+        "de": "Prä-mRNA (Exons + Introns)"
+       },
+       {
+        "fr": "Coiffe 5’ = guanosine méthylée",
+        "en": "5’ cap = methylated guanosine",
+        "de": "5’-Kappe = methyliertes Guanosin"
+       },
+       {
+        "fr": "Épissage des introns par le splicéosome",
+        "en": "Splicing of introns by the spliceosome",
+        "de": "Spleißen der Introns durch das Spleißosom"
+       },
+       {
+        "fr": "Queue poly-A en 3’ (après le signal de polyadénylation)",
+        "en": "3’ poly-A tail (after the polyadenylation signal)",
+        "de": "3’-Poly-A-Schwanz (nach dem Polyadenylierungssignal)"
+       },
+       {
+        "fr": "ARNm mature",
+        "en": "Mature mRNA",
+        "de": "Reife mRNA"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Coiffe et queue protègent l’ARNm : la dégradation attaque d’abord les extrémités, donc la coiffe ou la queue, et l’ARNm conserve sa stabilité. La coiffe permet en plus le placement du ribosome pour la traduction ; la queue permet à l’ARN de sortir du noyau. Des protéines spécifiques reconnaissent le signal de polyadénylation en 3’ et ajoutent les adénines ; avec l’ARN pol II, ce même signal induit aussi la terminaison de la transcription.",
+       "en": "Cap and tail protect the mRNA: degradation first attacks the ends, i.e. the cap or the tail, so the mRNA stays stable. The cap also positions the ribosome for translation; the tail allows the RNA to leave the nucleus. Specific proteins recognise the 3’ polyadenylation signal and add the adenines; with RNA pol II, this same signal also triggers transcription termination.",
+       "de": "Kappe und Schwanz schützen die mRNA: der Abbau greift zuerst die Enden an, also Kappe oder Schwanz, und die mRNA bleibt stabil. Die Kappe positioniert zudem das Ribosom für die Translation; der Schwanz ermöglicht den Austritt aus dem Kern. Spezifische Proteine erkennen das 3’-Polyadenylierungssignal und fügen die Adenine an; bei RNA-Pol II löst dasselbe Signal auch die Termination aus."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "ARNm mature",
+       "en": "Mature mRNA",
+       "de": "Reife mRNA"
+      },
+      "svg": "<svg viewBox=\"0 0 600 140\" xmlns=\"http://www.w3.org/2000/svg\">\n<circle class=\"f3\" cx=\"35\" cy=\"60\" r=\"14\"/><text class=\"t\" x=\"35\" y=\"65\" font-size=\"12\" text-anchor=\"middle\">G</text>\n<rect class=\"fl\" x=\"50\" y=\"50\" width=\"80\" height=\"20\"/><rect class=\"f1\" x=\"130\" y=\"46\" width=\"300\" height=\"28\"/><rect class=\"fl\" x=\"430\" y=\"50\" width=\"80\" height=\"20\"/>\n<text class=\"t\" x=\"515\" y=\"65\" font-size=\"13\">AAAAA</text>\n<text class=\"t\" x=\"130\" y=\"40\" font-size=\"12\">AUG</text><text class=\"t\" x=\"400\" y=\"40\" font-size=\"12\">STOP</text>\n<text class=\"t\" x=\"35\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cap\"></text><text class=\"t\" x=\"90\" y=\"95\" font-size=\"12\" text-anchor=\"middle\">5' UTR</text>\n<text class=\"t\" x=\"280\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" data-k=\"cds\"></text><text class=\"t\" x=\"470\" y=\"95\" font-size=\"12\" text-anchor=\"middle\">3' UTR</text><text class=\"t\" x=\"545\" y=\"95\" font-size=\"12\" text-anchor=\"middle\" data-k=\"pa\"></text>\n<text class=\"tm\" x=\"300\" y=\"125\" font-size=\"12\" text-anchor=\"middle\" data-k=\"note\"></text>\n</svg>",
+      "labels": {
+       "cap": {
+        "fr": "Coiffe",
+        "en": "Cap",
+        "de": "Kappe"
+       },
+       "cds": {
+        "fr": "Région codante (AUG → STOP)",
+        "en": "Coding region (AUG → STOP)",
+        "de": "Codierende Region (AUG → STOP)"
+       },
+       "pa": {
+        "fr": "Queue poly-A",
+        "en": "Poly-A tail",
+        "de": "Poly-A-Schwanz"
+       },
+       "note": {
+        "fr": "UTR = régions transcrites mais non traduites",
+        "en": "UTR = transcribed but untranslated regions",
+        "de": "UTR = transkribierte, aber nicht translatierte Bereiche"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Épissage",
+       "en": "Splicing",
+       "de": "Spleißen"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’ARN pré-messager est une succession d’exons et d’introns. Le splicéosome reconnaît les séquences à éliminer (les introns) : ses snRNP (« SNURPs ») reconnaissent les extrémités de chaque intron, le site donneur (GT) en 5’ et le site accepteur (AG) en 3’. Les introns sont retirés et les exons raboutés.",
+       "en": "The pre-mRNA is a succession of exons and introns. The spliceosome recognises the sequences to remove (introns): its snRNPs (“snurps”) recognise each intron’s ends, the donor site (GT) at 5’ and the acceptor site (AG) at 3’. Introns are removed and exons joined.",
+       "de": "Die Prä-mRNA ist eine Abfolge von Exons und Introns. Das Spleißosom erkennt die zu entfernenden Sequenzen (Introns): seine snRNPs („Snurps“) erkennen die Enden jedes Introns, die Donorstelle (GT) am 5’- und die Akzeptorstelle (AG) am 3’-Ende. Introns werden entfernt, Exons verbunden."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours note les sites d’épissage GT et AG : c’est la séquence lue sur l’ADN (brin sens) ; sur l’ARN pré-messager, l’intron commence par GU et finit par AG.",
+       "en": "⚠ The course writes the splice sites as GT and AG: that is the sequence on DNA (sense strand); on the pre-mRNA the intron starts with GU and ends with AG.",
+       "de": "⚠ Der Kurs schreibt die Spleißstellen als GT und AG: das ist die DNA-Sequenz (Sinnstrang); auf der Prä-mRNA beginnt das Intron mit GU und endet mit AG."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Épissage alternatif : un même pré-ARN peut avoir plusieurs sites donneurs et accepteurs ; on obtient alors différents ARNm (sauts d’exons, rétentions d’introns) à partir d’un même gène.",
+       "en": "Alternative splicing: one pre-mRNA can have several donor and acceptor sites; different mRNAs (exon skipping, intron retention) are then obtained from one gene.",
+       "de": "Alternatives Spleißen: eine Prä-mRNA kann mehrere Donor- und Akzeptorstellen haben; so entstehen aus einem Gen verschiedene mRNAs (Exon-Skipping, Intron-Retention)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Convention : pour présenter un gène, on donne toujours la séquence du brin sens (5’→3’). C’est elle qui donne directement les codons, donc la séquence en AA de la protéine.",
+       "en": "Convention: to present a gene, always give the sense strand sequence (5’→3’). It directly gives the codons, hence the protein’s amino-acid sequence.",
+       "de": "Konvention: ein Gen wird immer mit der Sequenz des Sinnstrangs (5’→3’) angegeben. Sie liefert direkt die Codons und damit die AS-Sequenz."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "9. Traduction : le code génétique",
+     "en": "9. Translation: the genetic code",
+     "de": "9. Translation: der genetische Code"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Chaque codon (3 nucléotides qui se suivent) est lu par le ribosome et un acide aminé lui est attribué. Un codon donne un UNIQUE acide aminé : le code est univoque (spécifique). Mais plusieurs codons différents peuvent donner le même acide aminé : le code est dégénéré (redondant). Exemple : UUA → Leu et CUU → Leu.",
+       "en": "Each codon (3 consecutive nucleotides) is read by the ribosome and assigned an amino acid. One codon gives a SINGLE amino acid: the code is unambiguous (specific). But several different codons can give the same amino acid: the code is degenerate (redundant). Example: UUA → Leu and CUU → Leu.",
+       "de": "Jedes Codon (3 aufeinanderfolgende Nukleotide) wird vom Ribosom gelesen und einer Aminosäure zugeordnet. Ein Codon ergibt EINE EINZIGE Aminosäure: der Code ist eindeutig (spezifisch). Aber mehrere Codons können dieselbe Aminosäure ergeben: der Code ist degeneriert (redundant). Beispiel: UUA → Leu und CUU → Leu."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "1re base",
+        "en": "1st base",
+        "de": "1. Base"
+       },
+       {
+        "fr": "2e = U",
+        "en": "2nd = U",
+        "de": "2. = U"
+       },
+       {
+        "fr": "2e = C",
+        "en": "2nd = C",
+        "de": "2. = C"
+       },
+       {
+        "fr": "2e = A",
+        "en": "2nd = A",
+        "de": "2. = A"
+       },
+       {
+        "fr": "2e = G",
+        "en": "2nd = G",
+        "de": "2. = G"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "U",
+         "en": "U",
+         "de": "U"
+        },
+        {
+         "fr": "UUU Phe · UUC Phe · UUA Leu · UUG Leu",
+         "en": "UUU Phe · UUC Phe · UUA Leu · UUG Leu",
+         "de": "UUU Phe · UUC Phe · UUA Leu · UUG Leu"
+        },
+        {
+         "fr": "UCU · UCC · UCA · UCG Ser",
+         "en": "UCU · UCC · UCA · UCG Ser",
+         "de": "UCU · UCC · UCA · UCG Ser"
+        },
+        {
+         "fr": "UAU Tyr · UAC Tyr · UAA Stop · UAG Stop",
+         "en": "UAU Tyr · UAC Tyr · UAA Stop · UAG Stop",
+         "de": "UAU Tyr · UAC Tyr · UAA Stop · UAG Stop"
+        },
+        {
+         "fr": "UGU Cys · UGC Cys · UGA Stop · UGG Trp",
+         "en": "UGU Cys · UGC Cys · UGA Stop · UGG Trp",
+         "de": "UGU Cys · UGC Cys · UGA Stop · UGG Trp"
+        }
+       ],
+       [
+        {
+         "fr": "C",
+         "en": "C",
+         "de": "C"
+        },
+        {
+         "fr": "CUU · CUC · CUA · CUG Leu",
+         "en": "CUU · CUC · CUA · CUG Leu",
+         "de": "CUU · CUC · CUA · CUG Leu"
+        },
+        {
+         "fr": "CCU · CCC · CCA · CCG Pro",
+         "en": "CCU · CCC · CCA · CCG Pro",
+         "de": "CCU · CCC · CCA · CCG Pro"
+        },
+        {
+         "fr": "CAU His · CAC His · CAA Gln · CAG Gln",
+         "en": "CAU His · CAC His · CAA Gln · CAG Gln",
+         "de": "CAU His · CAC His · CAA Gln · CAG Gln"
+        },
+        {
+         "fr": "CGU · CGC · CGA · CGG Arg",
+         "en": "CGU · CGC · CGA · CGG Arg",
+         "de": "CGU · CGC · CGA · CGG Arg"
+        }
+       ],
+       [
+        {
+         "fr": "A",
+         "en": "A",
+         "de": "A"
+        },
+        {
+         "fr": "AUU Ile · AUC Ile · AUA Ile · AUG Met",
+         "en": "AUU Ile · AUC Ile · AUA Ile · AUG Met",
+         "de": "AUU Ile · AUC Ile · AUA Ile · AUG Met"
+        },
+        {
+         "fr": "ACU · ACC · ACA · ACG Thr",
+         "en": "ACU · ACC · ACA · ACG Thr",
+         "de": "ACU · ACC · ACA · ACG Thr"
+        },
+        {
+         "fr": "AAU Asn · AAC Asn · AAA Lys · AAG Lys",
+         "en": "AAU Asn · AAC Asn · AAA Lys · AAG Lys",
+         "de": "AAU Asn · AAC Asn · AAA Lys · AAG Lys"
+        },
+        {
+         "fr": "AGU Ser · AGC Ser · AGA Arg · AGG Arg",
+         "en": "AGU Ser · AGC Ser · AGA Arg · AGG Arg",
+         "de": "AGU Ser · AGC Ser · AGA Arg · AGG Arg"
+        }
+       ],
+       [
+        {
+         "fr": "G",
+         "en": "G",
+         "de": "G"
+        },
+        {
+         "fr": "GUU · GUC · GUA · GUG Val",
+         "en": "GUU · GUC · GUA · GUG Val",
+         "de": "GUU · GUC · GUA · GUG Val"
+        },
+        {
+         "fr": "GCU · GCC · GCA · GCG Ala",
+         "en": "GCU · GCC · GCA · GCG Ala",
+         "de": "GCU · GCC · GCA · GCG Ala"
+        },
+        {
+         "fr": "GAU Asp · GAC Asp · GAA Glu · GAG Glu",
+         "en": "GAU Asp · GAC Asp · GAA Glu · GAG Glu",
+         "de": "GAU Asp · GAC Asp · GAA Glu · GAG Glu"
+        },
+        {
+         "fr": "GGU · GGC · GGA · GGG Gly",
+         "en": "GGU · GGC · GGA · GGG Gly",
+         "de": "GGU · GGC · GGA · GGG Gly"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Codons à connaître +++ : AUG = codon initiateur de la traduction (méthionine, Met) ; UAA, UAG, UGA = codons STOP.",
+       "en": "Codons to know +++: AUG = translation start codon (methionine, Met); UAA, UAG, UGA = STOP codons.",
+       "de": "Zu kennende Codons +++: AUG = Startcodon der Translation (Methionin, Met); UAA, UAG, UGA = STOP-Codons."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "UGG n’est pas un STOP : il code le tryptophane (Trp). Le 3e STOP est UGA.",
+       "en": "UGG is not a STOP: it codes for tryptophan (Trp). The 3rd STOP is UGA.",
+       "de": "UGG ist kein STOP: es codiert Tryptophan (Trp). Das 3. STOP ist UGA."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "10. Région codante et UTR",
+     "en": "10. Coding region and UTRs",
+     "de": "10. Codierende Region und UTR"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le premier exon commence au site d’initiation de la transcription (+1), même s’il n’y a pas encore de codon initiateur. Une partie du premier exon, voire le premier exon entier et une partie du deuxième, ne sont pas traduits : c’est la région 5’ UTR. De même, la région située après le codon STOP est la 3’ UTR.",
+       "en": "The first exon starts at the transcription start site (+1), even though there is no start codon yet. Part of the first exon, or even the whole first exon and part of the second, are not translated: this is the 5’ UTR. Likewise, the region after the STOP codon is the 3’ UTR.",
+       "de": "Das erste Exon beginnt am Transkriptionsstart (+1), auch wenn dort noch kein Startcodon liegt. Ein Teil des ersten Exons, ggf. das ganze erste Exon und ein Teil des zweiten, wird nicht translatiert: das ist die 5’-UTR. Ebenso ist der Bereich nach dem STOP-Codon die 3’-UTR."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "UTR = UnTranslated Region = région transcrite mais non traduite. Région codant la protéine = de l’AUG (Met) au codon STOP (UAA, UAG ou UGA).",
+       "en": "UTR = UnTranslated Region = transcribed but not translated. Protein-coding region = from AUG (Met) to the STOP codon (UAA, UAG or UGA).",
+       "de": "UTR = UnTranslated Region = transkribiert, aber nicht translatiert. Proteincodierende Region = vom AUG (Met) bis zum STOP-Codon (UAA, UAG oder UGA)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Exemple résolu du cours : 5’-GCAUCAA AUG GCA CCU UCA UUU GAC CGU GCA UAA GCAUCAA-3’",
+       "en": "Worked example from the course: 5’-GCAUCAA AUG GCA CCU UCA UUU GAC CGU GCA UAA GCAUCAA-3’",
+       "de": "Gelöstes Beispiel aus dem Kurs: 5’-GCAUCAA AUG GCA CCU UCA UUU GAC CGU GCA UAA GCAUCAA-3’"
+      },
+      "steps": [
+       {
+        "fr": "1. Repérer le premier AUG (avant = 5’ UTR)",
+        "en": "1. Find the first AUG (before it = 5’ UTR)",
+        "de": "1. Erstes AUG suchen (davor = 5’-UTR)"
+       },
+       {
+        "fr": "2. Lire par triplets dans ce cadre",
+        "en": "2. Read triplets in this frame",
+        "de": "2. In diesem Raster in Tripletts lesen"
+       },
+       {
+        "fr": "3. Met – Ala – Pro – Ser – Phe – Asp – Arg – Ala",
+        "en": "3. Met – Ala – Pro – Ser – Phe – Asp – Arg – Ala",
+        "de": "3. Met – Ala – Pro – Ser – Phe – Asp – Arg – Ala"
+       },
+       {
+        "fr": "4. UAA = STOP (aucun AA) ; après = 3’ UTR",
+        "en": "4. UAA = STOP (no amino acid); after it = 3’ UTR",
+        "de": "4. UAA = STOP (keine AS); danach = 3’-UTR"
+       },
+       {
+        "fr": "5. Protéine de 8 AA",
+        "en": "5. Protein of 8 amino acids",
+        "de": "5. Protein aus 8 AS"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les UTR ne sont pas traduites mais ont un rôle de régulation (fixation de facteurs) et de stabilisation de l’ARNm : une mutation dans une UTR peut donc avoir des conséquences très importantes.",
+       "en": "UTRs are not translated but have a regulatory role (binding of factors) and stabilise the mRNA: a mutation in a UTR can therefore have very important consequences.",
+       "de": "UTRs werden nicht translatiert, haben aber eine regulatorische Rolle (Bindung von Faktoren) und stabilisieren die mRNA: eine Mutation in einer UTR kann daher sehr wichtige Folgen haben."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "11. Les acteurs : ARNt et ribosome",
+     "en": "11. The players: tRNA and ribosome",
+     "de": "11. Die Akteure: tRNA und Ribosom"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’ARN de transfert (ARNt) est le médiateur entre l’acide aminé et le ribosome. Il porte 3 nucléotides complémentaires du codon de l’ARNm (l’anticodon), qui lui permettent de reconnaître le codon. À son autre extrémité est fixé l’acide aminé correspondant. L’ARNt associe donc chaque codon à son acide aminé : c’est le « détenteur du code génétique ».",
+       "en": "Transfer RNA (tRNA) is the mediator between the amino acid and the ribosome. It carries 3 nucleotides complementary to the mRNA codon (the anticodon), which let it recognise the codon. The matching amino acid is attached at its other end. tRNA thus links each codon to its amino acid: it is the “holder of the genetic code”.",
+       "de": "Die Transfer-RNA (tRNA) vermittelt zwischen Aminosäure und Ribosom. Sie trägt 3 zum mRNA-Codon komplementäre Nukleotide (das Anticodon), mit denen sie das Codon erkennt. Am anderen Ende ist die passende Aminosäure gebunden. Die tRNA ordnet so jedem Codon seine Aminosäure zu: sie ist der „Träger des genetischen Codes“."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le ribosome est un complexe ribonucléoprotéique formé de deux sous-unités : la grande (60S) et la petite (40S). Il contient trois sites pouvant accueillir les ARNt.",
+       "en": "The ribosome is a ribonucleoprotein complex made of two subunits: the large (60S) and the small (40S). It contains three sites that can hold tRNAs.",
+       "de": "Das Ribosom ist ein Ribonukleoproteinkomplex aus zwei Untereinheiten: der großen (60S) und der kleinen (40S). Es enthält drei Stellen für tRNAs."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Le ribosome et ses 3 sites",
+       "en": "The ribosome and its 3 sites",
+       "de": "Das Ribosom und seine 3 Stellen"
+      },
+      "svg": "<svg viewBox=\"0 0 620 210\" xmlns=\"http://www.w3.org/2000/svg\">\n<ellipse class=\"f1\" cx=\"300\" cy=\"80\" rx=\"190\" ry=\"60\" opacity=\"0.5\"/>\n<ellipse class=\"f2\" cx=\"300\" cy=\"160\" rx=\"190\" ry=\"30\" opacity=\"0.5\"/>\n<line class=\"s\" x1=\"40\" y1=\"150\" x2=\"560\" y2=\"150\" stroke-width=\"3\"/>\n<rect class=\"fl\" x=\"180\" y=\"60\" width=\"70\" height=\"80\" rx=\"6\"/><rect class=\"fl\" x=\"265\" y=\"60\" width=\"70\" height=\"80\" rx=\"6\"/><rect class=\"fl\" x=\"350\" y=\"60\" width=\"70\" height=\"80\" rx=\"6\"/>\n<text class=\"t\" x=\"215\" y=\"105\" font-size=\"16\" text-anchor=\"middle\">E</text><text class=\"t\" x=\"300\" y=\"105\" font-size=\"16\" text-anchor=\"middle\">P</text><text class=\"t\" x=\"385\" y=\"105\" font-size=\"16\" text-anchor=\"middle\">A</text>\n<text class=\"t\" x=\"20\" y=\"155\" font-size=\"12\">5'</text><text class=\"t\" x=\"565\" y=\"155\" font-size=\"12\">3'</text>\n<text class=\"t\" x=\"300\" y=\"15\" font-size=\"12\" text-anchor=\"middle\" data-k=\"gsu\"></text><text class=\"t\" x=\"300\" y=\"205\" font-size=\"12\" text-anchor=\"middle\" data-k=\"psu\"></text>\n<text class=\"tm\" x=\"430\" y=\"40\" font-size=\"12\" data-k=\"a\"></text><text class=\"tm\" x=\"40\" y=\"40\" font-size=\"12\" data-k=\"e\"></text><text class=\"tm\" x=\"250\" y=\"40\" font-size=\"12\" data-k=\"p\"></text>\n<text class=\"tm\" x=\"480\" y=\"140\" font-size=\"12\" data-k=\"dir\"></text>\n</svg>",
+      "labels": {
+       "gsu": {
+        "fr": "Grande sous-unité 60S",
+        "en": "Large subunit 60S",
+        "de": "Große Untereinheit 60S"
+       },
+       "psu": {
+        "fr": "Petite sous-unité 40S + ARNm",
+        "en": "Small subunit 40S + mRNA",
+        "de": "Kleine Untereinheit 40S + mRNA"
+       },
+       "a": {
+        "fr": "A : aminoacyl-ARNt entrant",
+        "en": "A: incoming aminoacyl-tRNA",
+        "de": "A: eintretende Aminoacyl-tRNA"
+       },
+       "p": {
+        "fr": "P : peptidyl-ARNt (chaîne)",
+        "en": "P: peptidyl-tRNA (chain)",
+        "de": "P: Peptidyl-tRNA (Kette)"
+       },
+       "e": {
+        "fr": "E : sortie de l’ARNt vide",
+        "en": "E: exit of the empty tRNA",
+        "de": "E: Austritt der leeren tRNA"
+       },
+       "dir": {
+        "fr": "ribosome →",
+        "en": "ribosome →",
+        "de": "Ribosom →"
+       }
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Site",
+        "en": "Site",
+        "de": "Stelle"
+       },
+       {
+        "fr": "Accueille",
+        "en": "Holds",
+        "de": "Enthält"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "A (aminoacyl)",
+         "en": "A (aminoacyl)",
+         "de": "A (Aminoacyl)"
+        },
+        {
+         "fr": "Un ARNt portant un AA pas encore lié à la chaîne en formation",
+         "en": "A tRNA carrying an amino acid not yet linked to the growing chain",
+         "de": "Eine tRNA mit einer noch nicht an die Kette gebundenen AS"
+        }
+       ],
+       [
+        {
+         "fr": "P (peptidyl)",
+         "en": "P (peptidyl)",
+         "de": "P (Peptidyl)"
+        },
+        {
+         "fr": "Un ARNt portant un AA lié à la chaîne polypeptidique en formation",
+         "en": "A tRNA carrying an amino acid linked to the growing polypeptide chain",
+         "de": "Eine tRNA mit einer an die wachsende Kette gebundenen AS"
+        }
+       ],
+       [
+        {
+         "fr": "E (exit)",
+         "en": "E (exit)",
+         "de": "E (Exit)"
+        },
+        {
+         "fr": "L’ARNt dépourvu de son AA, qui sort",
+         "en": "The tRNA stripped of its amino acid, which leaves",
+         "de": "Die tRNA ohne AS, die austritt"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "A = Accueil (Aminoacyl), P = Peptidyl (porte la chaîne), E = Exit.",
+       "en": "A = Arrival (Aminoacyl), P = Peptidyl (holds the chain), E = Exit.",
+       "de": "A = Ankunft (Aminoacyl), P = Peptidyl (trägt die Kette), E = Exit."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "12. Les étapes de la traduction",
+     "en": "12. The steps of translation",
+     "de": "12. Die Schritte der Translation"
+    },
+    "blocks": [
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Résumé des étapes de la traduction",
+       "en": "Summary of translation steps",
+       "de": "Übersicht der Translationsschritte"
+      },
+      "steps": [
+       {
+        "fr": "1. Fixation de l’AA sur l’ARNt correspondant",
+        "en": "1. Amino acid attached to its tRNA",
+        "de": "1. AS an die passende tRNA gebunden"
+       },
+       {
+        "fr": "2. La petite sous-unité se lie en 5’ de l’ARNm",
+        "en": "2. The small subunit binds the 5’ end of the mRNA",
+        "de": "2. Die kleine Untereinheit bindet am 5’-Ende der mRNA"
+       },
+       {
+        "fr": "3. Elle glisse jusqu’à l’AUG ; arrivée de l’ARNt-Met et de la grande sous-unité",
+        "en": "3. It slides to the AUG; the Met-tRNA and the large subunit join",
+        "de": "3. Sie gleitet bis zum AUG; Met-tRNA und große Untereinheit kommen hinzu"
+       },
+       {
+        "fr": "4. Les ARNt suivants rejoignent le ribosome",
+        "en": "4. The next tRNAs join the ribosome",
+        "de": "4. Die folgenden tRNAs kommen zum Ribosom"
+       },
+       {
+        "fr": "5. Le 1er ARNt cède son AA et quitte le ribosome, remplacé par le 2e",
+        "en": "5. The 1st tRNA gives up its amino acid and leaves, replaced by the 2nd",
+        "de": "5. Die 1. tRNA gibt ihre AS ab und verlässt das Ribosom, ersetzt durch die 2."
+       },
+       {
+        "fr": "6. Les AA s’enchaînent par liaisons peptidiques → polypeptide",
+        "en": "6. Amino acids are joined by peptide bonds → polypeptide",
+        "de": "6. AS werden durch Peptidbindungen verknüpft → Polypeptid"
+       },
+       {
+        "fr": "7. STOP en phase : pas d’ARNt ; facteur RF → libération du polypeptide",
+        "en": "7. STOP in frame: no tRNA; release factor RF → polypeptide released",
+        "de": "7. STOP im Raster: keine tRNA; Freisetzungsfaktor RF → Polypeptid frei"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Le codon STOP n’est reconnu par aucun ARNt : c’est un facteur de terminaison (RF = Release Factor) qui est recruté et libère le polypeptide.",
+       "en": "The STOP codon is recognised by no tRNA: a termination factor (RF = Release Factor) is recruited and releases the polypeptide.",
+       "de": "Das STOP-Codon wird von keiner tRNA erkannt: ein Terminationsfaktor (RF = Release Factor) wird rekrutiert und setzt das Polypeptid frei."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "13. Résumé : du gène à la protéine",
+     "en": "13. Summary: from gene to protein",
+     "de": "13. Zusammenfassung: vom Gen zum Protein"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Étape",
+        "en": "Step",
+        "de": "Schritt"
+       },
+       {
+        "fr": "Ce qui se passe",
+        "en": "What happens",
+        "de": "Was geschieht"
+       },
+       {
+        "fr": "Produit",
+        "en": "Product",
+        "de": "Produkt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Transcription",
+         "en": "Transcription",
+         "de": "Transkription"
+        },
+        {
+         "fr": "Les ARN polymérases copient le gène",
+         "en": "RNA polymerases copy the gene",
+         "de": "RNA-Polymerasen kopieren das Gen"
+        },
+        {
+         "fr": "ARN pré-messager : 5’ UTR + exons + introns + 3’ UTR",
+         "en": "Pre-mRNA: 5’ UTR + exons + introns + 3’ UTR",
+         "de": "Prä-mRNA: 5’-UTR + Exons + Introns + 3’-UTR"
+        }
+       ],
+       [
+        {
+         "fr": "Maturation",
+         "en": "Processing",
+         "de": "Reifung"
+        },
+        {
+         "fr": "Coiffe en 5’, queue poly-A en 3’, épissage des introns par le splicéosome",
+         "en": "5’ cap, 3’ poly-A tail, splicing of introns by the spliceosome",
+         "de": "5’-Kappe, 3’-Poly-A-Schwanz, Spleißen der Introns durch das Spleißosom"
+        },
+        {
+         "fr": "ARNm mature",
+         "en": "Mature mRNA",
+         "de": "Reife mRNA"
+        }
+       ],
+       [
+        {
+         "fr": "Traduction",
+         "en": "Translation",
+         "de": "Translation"
+        },
+        {
+         "fr": "Les ribosomes traduisent les codons en acides aminés",
+         "en": "Ribosomes translate codons into amino acids",
+         "de": "Ribosomen übersetzen Codons in Aminosäuren"
+        },
+        {
+         "fr": "Protéine (ex. Met-Asn-Gly-Met-Gly-Ala…)",
+         "en": "Protein (e.g. Met-Asn-Gly-Met-Gly-Ala…)",
+         "de": "Protein (z. B. Met-Asn-Gly-Met-Gly-Ala…)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Le flux de l’information génétique",
+       "en": "The flow of genetic information",
+       "de": "Der Fluss der genetischen Information"
+      },
+      "steps": [
+       {
+        "fr": "Gène (ADN)",
+        "en": "Gene (DNA)",
+        "de": "Gen (DNA)"
+       },
+       {
+        "fr": "ARN pré-messager",
+        "en": "Pre-mRNA",
+        "de": "Prä-mRNA"
+       },
+       {
+        "fr": "ARNm mature",
+        "en": "Mature mRNA",
+        "de": "Reife mRNA"
+       },
+       {
+        "fr": "Protéine → phénotype",
+        "en": "Protein → phenotype",
+        "de": "Protein → Phänotyp"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "14. Erreurs : les mutations",
+     "en": "14. Errors: mutations",
+     "de": "14. Fehler: Mutationen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les mutations sont un phénomène spontané, retrouvé environ toutes les 10⁹ à 10¹⁰ bases. On en distingue 3 types : insertions, délétions et substitutions.",
+       "en": "Mutations are a spontaneous phenomenon, occurring roughly once every 10⁹ to 10¹⁰ bases. There are 3 types: insertions, deletions and substitutions.",
+       "de": "Mutationen sind ein spontanes Phänomen, etwa einmal alle 10⁹ bis 10¹⁰ Basen. Man unterscheidet 3 Typen: Insertionen, Deletionen und Substitutionen."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Types de substitutions",
+       "en": "Types of substitutions",
+       "de": "Arten von Substitutionen"
+      },
+      "root": {
+       "fr": "Substitution",
+       "en": "Substitution",
+       "de": "Substitution"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Transition (même famille)",
+         "en": "Transition (same family)",
+         "de": "Transition (gleiche Familie)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Purine ↔ purine : A ↔ G",
+           "en": "Purine ↔ purine: A ↔ G",
+           "de": "Purin ↔ Purin: A ↔ G"
+          }
+         },
+         {
+          "label": {
+           "fr": "Pyrimidine ↔ pyrimidine : C ↔ T",
+           "en": "Pyrimidine ↔ pyrimidine: C ↔ T",
+           "de": "Pyrimidin ↔ Pyrimidin: C ↔ T"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Transversion (change de famille)",
+         "en": "Transversion (changes family)",
+         "de": "Transversion (Familienwechsel)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Purine ↔ pyrimidine (ex. A ↔ C, G ↔ T)",
+           "en": "Purine ↔ pyrimidine (e.g. A ↔ C, G ↔ T)",
+           "de": "Purin ↔ Pyrimidin (z. B. A ↔ C, G ↔ T)"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "« Je transite par la CiTé d’AGin » : les transitions sont C↔T et A↔G.",
+       "en": "“Je transite par la CiTé d’AGin”: transitions are C↔T and A↔G.",
+       "de": "„Je transite par la CiTé d’AGin“: Transitionen sind C↔T und A↔G."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Mutations dans une région codante",
+       "en": "Mutations in a coding region",
+       "de": "Mutationen in einer codierenden Region"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Typ"
+       },
+       {
+        "fr": "Exemple du cours (ADN)",
+        "en": "Course example (DNA)",
+        "de": "Kursbeispiel (DNA)"
+       },
+       {
+        "fr": "Effet sur la protéine",
+        "en": "Effect on the protein",
+        "de": "Wirkung auf das Protein"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Sauvage",
+         "en": "Wild type",
+         "de": "Wildtyp"
+        },
+        {
+         "fr": "AGC GTA CCC TAC",
+         "en": "AGC GTA CCC TAC",
+         "de": "AGC GTA CCC TAC"
+        },
+        {
+         "fr": "Ser-Val-Pro-Tyr",
+         "en": "Ser-Val-Pro-Tyr",
+         "de": "Ser-Val-Pro-Tyr"
+        }
+       ],
+       [
+        {
+         "fr": "Silencieuse",
+         "en": "Silent",
+         "de": "Stumm"
+        },
+        {
+         "fr": "GTA → GTT",
+         "en": "GTA → GTT",
+         "de": "GTA → GTT"
+        },
+        {
+         "fr": "Ser-Val-Pro-Tyr : même AA (code dégénéré) ; activité de l’enzyme inchangée",
+         "en": "Ser-Val-Pro-Tyr: same amino acid (degenerate code); enzyme activity unchanged",
+         "de": "Ser-Val-Pro-Tyr: gleiche AS (degenerierter Code); Enzymaktivität unverändert"
+        }
+       ],
+       [
+        {
+         "fr": "Faux-sens",
+         "en": "Missense",
+         "de": "Missense"
+        },
+        {
+         "fr": "CCC → ACC",
+         "en": "CCC → ACC",
+         "de": "CCC → ACC"
+        },
+        {
+         "fr": "Ser-Val-Thr-Tyr : AA différent ; activité de l’enzyme modifiée possible",
+         "en": "Ser-Val-Thr-Tyr: different amino acid; enzyme activity may change",
+         "de": "Ser-Val-Thr-Tyr: andere AS; Enzymaktivität kann sich ändern"
+        }
+       ],
+       [
+        {
+         "fr": "Non-sens",
+         "en": "Nonsense",
+         "de": "Nonsense"
+        },
+        {
+         "fr": "TAC → TAA/TAG",
+         "en": "TAC → TAA/TAG",
+         "de": "TAC → TAA/TAG"
+        },
+        {
+         "fr": "Ser-Val-Pro-Stop : STOP prématuré, protéine tronquée",
+         "en": "Ser-Val-Pro-Stop: premature STOP, truncated protein",
+         "de": "Ser-Val-Pro-Stop: vorzeitiges STOP, verkürztes Protein"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "15. Réparations de l’ADN",
+     "en": "15. DNA repair",
+     "de": "15. DNA-Reparatur"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les mésappariements et lésions de l’ADN sont pris en charge par des systèmes de réparation. La diapo cite les trois principaux, détaillés dans le cours suivant (et dans le poly de biochimie).",
+       "en": "Mismatches and DNA lesions are handled by repair systems. The slides cite the three main ones, detailed in the next lecture (and in the biochemistry poly).",
+       "de": "Fehlpaarungen und DNA-Schäden werden von Reparatursystemen behoben. Die Folien nennen die drei wichtigsten, die in der nächsten Vorlesung (und im Biochemie-Skript) ausführlich behandelt werden."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Système",
+        "en": "System",
+        "de": "System"
+       },
+       {
+        "fr": "Indication principale",
+        "en": "Main indication",
+        "de": "Hauptindikation"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "MMR (MisMatch Repair)",
+         "en": "MMR (MisMatch Repair)",
+         "de": "MMR (Mismatch-Reparatur)"
+        },
+        {
+         "fr": "Mésappariements laissés par la réplication",
+         "en": "Mismatches left by replication",
+         "de": "Fehlpaarungen nach der Replikation"
+        }
+       ],
+       [
+        {
+         "fr": "BER (Base Excision Repair)",
+         "en": "BER (Base Excision Repair)",
+         "de": "BER (Basenexzisionsreparatur)"
+        },
+        {
+         "fr": "Une base anormale (ex. désaminée)",
+         "en": "One abnormal base (e.g. deaminated)",
+         "de": "Eine abnorme Base (z. B. desaminiert)"
+        }
+       ],
+       [
+        {
+         "fr": "NER (Nucleotide Excision Repair)",
+         "en": "NER (Nucleotide Excision Repair)",
+         "de": "NER (Nukleotidexzisionsreparatur)"
+        },
+        {
+         "fr": "Lésion volumineuse (ex. dimères de thymine) : excision d’un fragment",
+         "en": "Bulky lesion (e.g. thymine dimers): excision of a stretch",
+         "de": "Sperrige Läsion (z. B. Thymindimere): Ausschneiden eines Abschnitts"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Logique commune des réparations par excision",
+       "en": "Common logic of excision repair",
+       "de": "Gemeinsame Logik der Exzisionsreparatur"
+      },
+      "steps": [
+       {
+        "fr": "Reconnaissance de l’anomalie",
+        "en": "Recognition of the defect",
+        "de": "Erkennung des Defekts"
+       },
+       {
+        "fr": "Excision (base, nucléotide ou fragment)",
+        "en": "Excision (base, nucleotide or stretch)",
+        "de": "Exzision (Base, Nukleotid oder Abschnitt)"
+       },
+       {
+        "fr": "Resynthèse par une ADN polymérase",
+        "en": "Resynthesis by a DNA polymerase",
+        "de": "Neusynthese durch eine DNA-Polymerase"
+       },
+       {
+        "fr": "Ligation",
+        "en": "Ligation",
+        "de": "Ligation"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Nucléotide = base + pentose + phosphate ; le –OH en 2’ du ribose rend l’ARN moins stable que l’ADN.",
+    "en": "Nucleotide = base + pentose + phosphate; the 2’-OH of ribose makes RNA less stable than DNA.",
+    "de": "Nukleotid = Base + Pentose + Phosphat; das 2’-OH der Ribose macht RNA weniger stabil als DNA."
+   },
+   {
+    "fr": "Purines A, G (2 cycles) ; pyrimidines C, T (ADN), U (ARN) ; G≡C 3 liaisons H, A=T/U 2.",
+    "en": "Purines A, G (2 rings); pyrimidines C, T (DNA), U (RNA); G≡C 3 H-bonds, A=T/U 2.",
+    "de": "Purine A, G (2 Ringe); Pyrimidine C, T (DNA), U (RNA); G≡C 3 H-Brücken, A=T/U 2."
+   },
+   {
+    "fr": "ADN : double hélice de 2 brins antiparallèles reliés en interne par ponts phosphodiesters 3’→5’ ; séquence écrite 5’→3’.",
+    "en": "DNA: double helix of 2 antiparallel strands, internally linked by 3’→5’ phosphodiester bridges; sequence written 5’→3’.",
+    "de": "DNA: Doppelhelix aus 2 antiparallelen Strängen mit 3’→5’-Phosphodiesterbrücken; Sequenz 5’→3’ geschrieben."
+   },
+   {
+    "fr": "Génotype ubiquitaire et figé ; phénotype tissu-spécifique et dynamique, dépend des protéines produites.",
+    "en": "Genotype ubiquitous and fixed; phenotype tissue-specific and dynamic, depends on the proteins made.",
+    "de": "Genotyp ubiquitär und fest; Phänotyp gewebespezifisch und dynamisch, abhängig von den gebildeten Proteinen."
+   },
+   {
+    "fr": "Le complexe d’initiation (TBP) se forme sur la TATA box ; les facteurs trans se fixent sur des éléments cis.",
+    "en": "The initiation complex (TBP) forms on the TATA box; trans factors bind cis elements.",
+    "de": "Der Initiationskomplex (TBP) bildet sich an der TATA-Box; trans-Faktoren binden an cis-Elemente."
+   },
+   {
+    "fr": "L’ARN pol II transcrit l’ARNm de 5’ vers 3’ en lisant le brin antisens (matrice) ; l’ARN a la séquence du brin sens (codant), T → U.",
+    "en": "RNA pol II transcribes mRNA 5’→3’ reading the antisense (template) strand; RNA has the sense (coding) strand sequence, T → U.",
+    "de": "RNA-Pol II transkribiert mRNA 5’→3’ am Gegensinnstrang (Matrize); die RNA hat die Sequenz des Sinnstrangs (codierend), T → U."
+   },
+   {
+    "fr": "Maturation cotranscriptionnelle : coiffe 5’ (guanosine méthylée), épissage (splicéosome, GT…AG), queue poly-A ; épissage alternatif = plusieurs ARNm.",
+    "en": "Co-transcriptional processing: 5’ cap (methylated guanosine), splicing (spliceosome, GT…AG), poly-A tail; alternative splicing = several mRNAs.",
+    "de": "Kotranskriptionelle Reifung: 5’-Kappe (methyliertes Guanosin), Spleißen (Spleißosom, GT…AG), Poly-A-Schwanz; alternatives Spleißen = mehrere mRNAs."
+   },
+   {
+    "fr": "Code génétique univoque et dégénéré ; AUG = start (Met) ; UAA, UAG, UGA = STOP.",
+    "en": "Genetic code unambiguous and degenerate; AUG = start (Met); UAA, UAG, UGA = STOP.",
+    "de": "Genetischer Code eindeutig und degeneriert; AUG = Start (Met); UAA, UAG, UGA = STOP."
+   },
+   {
+    "fr": "UTR = transcrites mais non traduites, rôle régulateur ; région codante = AUG → STOP.",
+    "en": "UTRs = transcribed but not translated, regulatory role; coding region = AUG → STOP.",
+    "de": "UTR = transkribiert, nicht translatiert, regulatorische Rolle; codierende Region = AUG → STOP."
+   },
+   {
+    "fr": "Ribosome 60S + 40S, sites A, P, E ; l’ARNt (anticodon) relie codon et AA ; terminaison par un facteur RF.",
+    "en": "Ribosome 60S + 40S, sites A, P, E; tRNA (anticodon) links codon and amino acid; termination by an RF factor.",
+    "de": "Ribosom 60S + 40S, Stellen A, P, E; tRNA (Anticodon) verbindet Codon und AS; Termination durch RF-Faktor."
+   },
+   {
+    "fr": "Mutations : insertion, délétion, substitution ; transition (A↔G, C↔T) vs transversion ; silencieuse, faux-sens, non-sens.",
+    "en": "Mutations: insertion, deletion, substitution; transition (A↔G, C↔T) vs transversion; silent, missense, nonsense.",
+    "de": "Mutationen: Insertion, Deletion, Substitution; Transition (A↔G, C↔T) vs Transversion; stumm, Missense, Nonsense."
+   },
+   {
+    "fr": "Réparation : MMR (mésappariements), BER (une base), NER (lésion volumineuse).",
+    "en": "Repair: MMR (mismatches), BER (one base), NER (bulky lesion).",
+    "de": "Reparatur: MMR (Fehlpaarungen), BER (eine Base), NER (sperrige Läsion)."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Diapo « On définit à l’ADN une extrémité 3’ et 5’ »",
+    "kind": "inconsistency",
+    "claim": {
+     "fr": "« On lit l’ADN de son extrémité 3’ vers son extrémité 5’ ».",
+     "en": "“DNA is read from its 3’ end to its 5’ end”.",
+     "de": "„DNA wird vom 3’- zum 5’-Ende gelesen“."
+    },
+    "fix": {
+     "fr": "Contredit la diapo précédente : par convention une séquence se lit et s’écrit 5’→3’ ; seule la polymérase parcourt le brin matrice 3’→5’.",
+     "en": "Contradicts the previous slide: by convention a sequence is read and written 5’→3’; only the polymerase travels along the template 3’→5’.",
+     "de": "Widerspricht der vorherigen Folie: per Konvention wird eine Sequenz 5’→3’ gelesen und geschrieben; nur die Polymerase läuft 3’→5’ am Matrizenstrang."
+    }
+   },
+   {
+    "where": "Rappels sur l’ARN",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "L’ARN « ne se replie pas en hélice ».",
+     "en": "RNA “does not fold into a helix”.",
+     "de": "RNA „faltet sich nicht zu einer Helix“."
+    },
+    "fix": {
+     "fr": "Les régions appariées de l’ARN (tiges) forment de courtes hélices ; l’ARN ne forme simplement pas de double hélice bicaténaire comme l’ADN.",
+     "en": "Paired RNA regions (stems) form short helices; RNA simply does not form a two-stranded double helix like DNA.",
+     "de": "Gepaarte RNA-Bereiche (Stämme) bilden kurze Helices; RNA bildet nur keine zweisträngige Doppelhelix wie DNA."
+    }
+   },
+   {
+    "where": "Rappels sur l’ARN",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "« Les thymines de l’ADN sont transcrites en uracile ».",
+     "en": "“DNA thymines are transcribed into uracil”.",
+     "de": "„Thymine der DNA werden in Uracil transkribiert“."
+    },
+    "fix": {
+     "fr": "L’ARN polymérase place un U en face de chaque A du brin matrice ; l’ARN a des U là où le brin codant a des T.",
+     "en": "RNA polymerase places a U opposite each A of the template; RNA has U where the coding strand has T.",
+     "de": "Die RNA-Polymerase setzt gegenüber jedem A der Matrize ein U; die RNA hat U, wo der codierende Strang T hat."
+    }
+   },
+   {
+    "where": "C. Maturation – épissage",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Sites donneur GT et accepteur AG reconnus sur l’ARN pré-messager.",
+     "en": "Donor GT and acceptor AG sites recognised on the pre-mRNA.",
+     "de": "Donor- GT und Akzeptorstelle AG auf der Prä-mRNA erkannt."
+    },
+    "fix": {
+     "fr": "Sur l’ARN la séquence est GU…AG ; GT…AG est la notation sur l’ADN (brin sens).",
+     "en": "On RNA the sequence is GU…AG; GT…AG is the DNA (sense strand) notation.",
+     "de": "Auf der RNA lautet die Sequenz GU…AG; GT…AG ist die DNA-Schreibweise (Sinnstrang)."
+    }
+   },
+   {
+    "where": "C. Maturation – rôle de la queue",
+    "kind": "inconsistency",
+    "claim": {
+     "fr": "La queue en 3’ « permet à l’ARN de sortir du noyau » (le poly de biochimie attribue l’export à l’extrémité 5’).",
+     "en": "The 3’ tail “allows RNA to leave the nucleus” (the biochemistry poly attributes export to the 5’ end).",
+     "de": "Der 3’-Schwanz „ermöglicht den Kernaustritt“ (das Biochemie-Skript schreibt den Export dem 5’-Ende zu)."
+    },
+    "fix": {
+     "fr": "Les deux sources se contredisent ; en réalité coiffe et queue poly-A participent toutes deux à l’export (via des protéines qui s’y lient).",
+     "en": "The two sources contradict each other; in reality both cap and poly-A tail take part in export (via proteins that bind them).",
+     "de": "Die beiden Quellen widersprechen sich; tatsächlich sind Kappe und Poly-A-Schwanz beide am Export beteiligt (über bindende Proteine)."
+    }
+   }
+  ]
+ },
  "items": [
   {
    "id": "b04-0001",
@@ -269,9 +2287,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Les nucléotides sont reliés par des ponts phosphodiesters 3’→5’ ; l’ADN est une double hélice de 2 brins antiparallèles enroulée autour des histones.",
-    "en": "Nucleotides are linked by 3’→5’ phosphodiester bridges; DNA is a double helix of 2 antiparallel strands wound around histones.",
-    "de": "Nukleotide sind über 3’→5’-Phosphodiesterbrücken verknüpft; DNA ist eine Doppelhelix aus 2 antiparallelen Strängen, um Histone gewickelt."
+    "fr": "Les nucléotides sont reliés par des ponts phosphodiesters 3’→5’ ; l’ADN est une double hélice de 2 brins antiparallèles enroulée autour des histones. ⚠ Une diapo du cours écrit « On lit l’ADN de son extrémité 3’ vers son extrémité 5’ » ; en réalité on écrit et lit toujours une séquence de 5’ vers 3’ (seul le brin matrice est parcouru 3’→5’ par la polymérase).",
+    "en": "Nucleotides are linked by 3’→5’ phosphodiester bridges; DNA is a double helix of 2 antiparallel strands wound around histones. ⚠ One course slide says “DNA is read from its 3’ end to its 5’ end”; in fact a sequence is always written and read 5’→3’ (only the template strand is traversed 3’→5’ by the polymerase).",
+    "de": "Nukleotide sind über 3’→5’-Phosphodiesterbrücken verknüpft; DNA ist eine Doppelhelix aus 2 antiparallelen Strängen, um Histone gewickelt. ⚠ Eine Folie des Kurses sagt „DNA wird vom 3’- zum 5’-Ende gelesen“; tatsächlich schreibt und liest man eine Sequenz immer 5’→3’ (nur der Matrizenstrang wird von der Polymerase 3’→5’ abgelesen)."
    },
    "stem": {
     "fr": "À propos de la liaison phosphodiester et de l’orientation des acides nucléiques, quelle(s) proposition(s) est (sont) exacte(s) ?",
@@ -372,9 +2390,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Une partie de l’ADN codant est transcrite sans être traduite ; l’ADN non codant comprend les régions de régulation et la structure (télomères, centromères).",
-    "en": "Part of coding DNA is transcribed without translation; non-coding DNA includes regulatory regions and structure (telomeres, centromeres).",
-    "de": "Ein Teil der codierenden DNA wird transkribiert, ohne translatiert zu werden; nicht-codierende DNA umfasst Regulationsregionen und Strukturelemente (Telomere, Zentromere)."
+    "fr": "Une partie de l’ADN codant est transcrite sans être traduite ; l’ADN non codant comprend les régions de régulation et la structure (télomères, centromères). ⚠ Le cours classe « la régulation des gènes » en ADN non transcrit : c’est vrai du promoteur, mais d’autres régions régulatrices (5’ et 3’ UTR) sont transcrites.",
+    "en": "Part of coding DNA is transcribed without translation; non-coding DNA includes regulatory regions and structure (telomeres, centromeres). ⚠ The course classifies “gene regulation” as non-transcribed DNA: true for the promoter, but other regulatory regions (5’ and 3’ UTRs) are transcribed.",
+    "de": "Ein Teil der codierenden DNA wird transkribiert, ohne translatiert zu werden; nicht-codierende DNA umfasst Regulationsregionen und Strukturelemente (Telomere, Zentromere). ⚠ Der Kurs ordnet „Genregulation“ der nicht transkribierten DNA zu: das gilt für den Promotor, andere regulatorische Bereiche (5’- und 3’-UTR) werden aber transkribiert."
    },
    "stem": {
     "fr": "Concernant le génome, quelle(s) proposition(s) est (sont) exacte(s) ?",
@@ -388,9 +2406,9 @@
      "de": "Jede in RNA transkribierte codierende DNA wird zwangsläufig in Protein translatiert."
     },
     {
-     "fr": "Les régions de régulation des gènes ne sont pas transcrites.",
-     "en": "Gene regulatory regions are not transcribed.",
-     "de": "Genregulatorische Regionen werden nicht transkribiert."
+     "fr": "Les séquences régulatrices situées en amont du gène (promoteur, TATA box) ne sont pas transcrites.",
+     "en": "Regulatory sequences upstream of the gene (promoter, TATA box) are not transcribed.",
+     "de": "Regulatorische Sequenzen stromaufwärts des Gens (Promotor, TATA-Box) werden nicht transkribiert."
     },
     {
      "fr": "Les télomères et centromères font partie de l’ADN non codant structural.",
@@ -420,9 +2438,9 @@
      "de": "Falsch: in RNA transkribiert, aber nicht zwingend translatiert."
     },
     {
-     "fr": "Vrai : elles sont non transcrites.",
-     "en": "True: they are not transcribed.",
-     "de": "Richtig: sie werden nicht transkribiert."
+     "fr": "Vrai : le promoteur fait partie de l’ADN non transcrit.",
+     "en": "True: the promoter belongs to non-transcribed DNA.",
+     "de": "Richtig: der Promotor gehört zur nicht transkribierten DNA."
     },
     {
      "fr": "Vrai : structure du génome.",
@@ -452,9 +2470,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "L’ARN est simple brin, contient U à la place de T et se replie pour gagner en stabilité.",
-    "en": "RNA is single-stranded, contains U instead of T and folds to gain stability.",
-    "de": "RNA ist einzelsträngig, enthält U statt T und faltet sich zur Stabilisierung."
+    "fr": "L’ARN est simple brin, contient U à la place de T et se replie pour gagner en stabilité. ⚠ Le cours dit que l’ARN « ne se replie pas en hélice » ; en réalité ses régions appariées (tiges des épingles) forment de courtes hélices, mais pas une double hélice bicaténaire comme l’ADN.",
+    "en": "RNA is single-stranded, contains U instead of T and folds to gain stability. ⚠ The course says RNA “does not fold into a helix”; in fact its paired regions (hairpin stems) form short helices, but not a two-stranded double helix like DNA.",
+    "de": "RNA ist einzelsträngig, enthält U statt T und faltet sich zur Stabilisierung. ⚠ Der Kurs sagt, RNA „faltet sich nicht zu einer Helix“; tatsächlich bilden gepaarte Bereiche (Haarnadelstämme) kurze Helices, aber keine zweisträngige Doppelhelix wie DNA."
    },
    "stem": {
     "fr": "Concernant l’ARN, quelle(s) proposition(s) est (sont) exacte(s) ?",
@@ -501,9 +2519,9 @@
      "de": "Richtig."
     },
     {
-     "fr": "Faux : il ne se replie pas en hélice.",
-     "en": "False: it does not fold into a helix.",
-     "de": "Falsch: sie bildet keine Helix."
+     "fr": "Faux : simple brin, il ne forme pas de double hélice à deux brins ; il se replie sur lui-même.",
+     "en": "False: single-stranded, it forms no two-stranded double helix; it folds back on itself.",
+     "de": "Falsch: einzelsträngig bildet sie keine zweisträngige Doppelhelix; sie faltet sich auf sich selbst zurück."
     },
     {
      "fr": "Vrai : épingles à cheveux, boucles.",
@@ -875,9 +2893,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Coiffe 5’ et queue poly-A protègent l’ARNm (la dégradation commence par les extrémités) ; la coiffe aide la traduction, la queue l’export nucléaire.",
-    "en": "5’ cap and poly-A tail protect mRNA (degradation starts at the ends); the cap helps translation, the tail nuclear export.",
-    "de": "5’-Kappe und Poly-A-Schwanz schützen die mRNA (Abbau beginnt an den Enden); die Kappe hilft der Translation, der Schwanz dem Kernexport."
+    "fr": "Coiffe 5’ et queue poly-A protègent l’ARNm (la dégradation commence par les extrémités) ; la coiffe aide la traduction, la queue l’export nucléaire. ⚠ Le poly (cours 4) attribue l’export nucléaire à l’extrémité 5’ ; en réalité coiffe et queue poly-A y contribuent toutes les deux.",
+    "en": "5’ cap and poly-A tail protect mRNA (degradation starts at the ends); the cap helps translation, the tail nuclear export. ⚠ The poly (lecture 4) attributes nuclear export to the 5’ end; in fact both cap and poly-A tail contribute.",
+    "de": "5’-Kappe und Poly-A-Schwanz schützen die mRNA (Abbau beginnt an den Enden); die Kappe hilft der Translation, der Schwanz dem Kernexport. ⚠ Das Skript (Kurs 4) schreibt den Kernexport dem 5’-Ende zu; tatsächlich tragen Kappe und Poly-A-Schwanz beide dazu bei."
    },
    "stem": {
     "fr": "À propos de la maturation de l’ARNm, quelle(s) proposition(s) est (sont) exacte(s) ?",
@@ -1067,9 +3085,9 @@
      "de": "Richtig."
     },
     {
-     "fr": "Vrai : GT en 5’ de l’intron, AG en 3’.",
-     "en": "True: GT at the intron’s 5’, AG at its 3’.",
-     "de": "Richtig: GT am 5’-, AG am 3’-Ende des Introns."
+     "fr": "Vrai : GT en 5’ de l’intron, AG en 3’ (sur l’ARN pré-messager : GU…AG).",
+     "en": "True: GT at the intron’s 5’ end, AG at its 3’ end (on the pre-mRNA: GU…AG).",
+     "de": "Richtig: GT am 5’-Ende des Introns, AG am 3’-Ende (auf der Prä-mRNA: GU…AG)."
     },
     {
      "fr": "Vrai : sauts d’exons ou rétentions d’introns.",
