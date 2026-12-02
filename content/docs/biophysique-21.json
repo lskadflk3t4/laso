@@ -1,0 +1,2194 @@
+{
+ "id": "biophysique-21",
+ "file": "Biophysique (4e éd.) — Chapitre 21 — Tomographie Numérisée",
+ "collection": "livres",
+ "book": {
+  "id": "biophysique",
+  "title": "Biophysique (4e éd.)",
+  "n": 21
+ },
+ "subject": "physique",
+ "kind": "livre",
+ "title": {
+  "fr": "Tomographie numérisée",
+  "en": "Computed tomography: reconstruction principles",
+  "de": "Computertomographische Rekonstruktion"
+ },
+ "keypoints": [
+  {
+   "fr": "La tomographie reconstruit des coupes à partir de projections ; principe commun au scanner X, à la SPECT et à la TEP.",
+   "en": "Tomography reconstructs slices from projections; a principle shared by X-ray CT, SPECT and PET.",
+   "de": "Die Tomographie rekonstruiert Schichten aus Projektionen; gemeinsames Prinzip von Röntgen-CT, SPECT und PET."
+  },
+  {
+   "fr": "Transformée de Radon (1917) : somme de l’image le long de droites perpendiculaires à la direction de projection.",
+   "en": "Radon transform (1917): sum of the image along lines perpendicular to the projection direction.",
+   "de": "Radon-Transformation (1917): Summe des Bildes entlang von Geraden senkrecht zur Projektionsrichtung."
+  },
+  {
+   "fr": "Le sinogramme (position en abscisse, angle en ordonnée) contient toute l’information de l’image.",
+   "en": "The sinogram (position horizontally, angle vertically) contains all the information of the image.",
+   "de": "Das Sinogramm (Position waagerecht, Winkel senkrecht) enthält die gesamte Bildinformation."
+  },
+  {
+   "fr": "Rétroprojection simple = image floue, convoluée par 1/r.",
+   "en": "Simple back-projection = blurred image, convolved with 1/r.",
+   "de": "Einfache Rückprojektion = unscharfes Bild, gefaltet mit 1/r."
+  },
+  {
+   "fr": "Correction : dans l’espace de Fourier, multiplier par d (filtre rampe) ; filtrage et rétroprojection sont interchangeables.",
+   "en": "Correction: in Fourier space, multiply by d (ramp filter); filtering and back-projection are interchangeable.",
+   "de": "Korrektur: im Fourier-Raum mit d multiplizieren (Rampenfilter); Filterung und Rückprojektion sind vertauschbar."
+  },
+  {
+   "fr": "Cas réel : N valeurs par projection, T directions seulement ; coefficients H = aire commune bande/pixel.",
+   "en": "Real case: N values per projection, only T directions; coefficients H = area common to strip and pixel.",
+   "de": "Realer Fall: N Werte pro Projektion, nur T Richtungen; Koeffizienten H = gemeinsame Fläche Streifen/Pixel."
+  },
+  {
+   "fr": "La rampe pure amplifie le bruit et oscille : on l’adoucit (Hamming, Hanning, Parzen) avec une fréquence de coupure.",
+   "en": "The pure ramp amplifies noise and oscillates: it is softened (Hamming, Hann, Parzen) with a cut-off frequency.",
+   "de": "Die reine Rampe verstärkt Rauschen und schwingt: Man mildert sie (Hamming, Hann, Parzen) mit einer Grenzfrequenz."
+  },
+  {
+   "fr": "Coupure basse ou filtre très atténuant : moins de bruit mais contours estompés.",
+   "en": "Low cut-off or strongly attenuating filter: less noise but blurred edges.",
+   "de": "Niedrige Grenzfrequenz oder stark dämpfendes Filter: weniger Rauschen, aber verwischte Konturen."
+  },
+  {
+   "fr": "Il faut en théorie au moins πN/2 projections pour une image N × N.",
+   "en": "In theory at least πN/2 projections are needed for an N × N image.",
+   "de": "Theoretisch braucht man mindestens πN/2 Projektionen für ein N × N-Bild."
+  },
+  {
+   "fr": "Approche algébrique : N² inconnues, résolues par itérations (simuler, comparer, corriger) ; intègre facilement l’atténuation.",
+   "en": "Algebraic approach: N² unknowns, solved by iteration (simulate, compare, correct); easily includes attenuation.",
+   "de": "Algebraischer Ansatz: N² Unbekannte, iterativ gelöst (simulieren, vergleichen, korrigieren); bezieht die Schwächung leicht ein."
+  },
+  {
+   "fr": "Les coupes frontales et sagittales se recomposent à partir d’une pile de coupes transversales.",
+   "en": "Frontal and sagittal slices are recomposed from a stack of transverse slices.",
+   "de": "Frontale und sagittale Schichten werden aus einem Stapel von Transversalschichten zusammengesetzt."
+  },
+  {
+   "fr": "Limites : projections finies, arrondis, troncature, métal, diffusion/atténuation, mouvements.",
+   "en": "Limits: finite projections, rounding, truncation, metal, scatter/attenuation, motion.",
+   "de": "Grenzen: endliche Projektionen, Rundung, Abschneidung, Metall, Streuung/Schwächung, Bewegung."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "Tomographie numérisée",
+   "en": "Computed tomography: reconstruction principles",
+   "de": "Computertomographische Rekonstruktion"
+  },
+  "intro": {
+   "fr": "La tomographie cherche à montrer le corps en coupes : transversales, frontales ou sagittales. Les premières coupes radiologiques étaient obtenues, de façon approximative, par des astuces mécaniques ; aujourd’hui on dispose de l’échographie, qui donne directement une coupe, et surtout de la reconstruction par ordinateur à partir de projections. Cette reconstruction est le cœur commun du scanner X et des tomoscintigraphies (SPECT, TEP), qui ne diffèrent que par la manière d’acquérir les projections. Ce chapitre en explique le principe mathématique, sans entrer dans chaque appareil.",
+   "en": "Tomography aims to show the body in slices: transverse, frontal or sagittal. The first radiological slices were obtained, approximately, by mechanical tricks; today we have ultrasound, which gives a slice directly, and above all computer reconstruction from projections. This reconstruction is the common core of X-ray CT and emission tomography (SPECT, PET), which differ only in how the projections are acquired. This chapter explains its mathematical principle, without going into each machine.",
+   "de": "Die Tomographie will den Körper in Schichten zeigen: transversal, frontal oder sagittal. Die ersten radiologischen Schichten gewann man näherungsweise mit mechanischen Kunstgriffen; heute gibt es den Ultraschall, der direkt eine Schicht liefert, und vor allem die Rechnerrekonstruktion aus Projektionen. Diese Rekonstruktion ist der gemeinsame Kern von Röntgen-CT und Emissionstomographie (SPECT, PET), die sich nur in der Gewinnung der Projektionen unterscheiden. Das Kapitel erklärt das mathematische Prinzip, ohne auf jedes Gerät einzugehen."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Projeter une image : la transformée de Radon",
+     "en": "Projecting an image: the Radon transform",
+     "de": "Ein Bild projizieren: die Radon-Transformation"
+    },
+    "blocks": [
+     {
+      "t": "timeline",
+      "title": {
+       "fr": "Repères",
+       "en": "Landmarks",
+       "de": "Eckdaten"
+      },
+      "events": [
+       {
+        "date": "1917",
+        "text": {
+         "fr": "J. Radon publie la théorie : une image peut être retrouvée à partir de ses projections.",
+         "en": "J. Radon publishes the theory: an image can be recovered from its projections.",
+         "de": "J. Radon veröffentlicht die Theorie: Ein Bild lässt sich aus seinen Projektionen zurückgewinnen."
+        }
+       },
+       {
+        "date": "Ensuite",
+        "text": {
+         "fr": "Longtemps un résultat théorique, limité à des exemples d’école : les calculs sont trop lourds.",
+         "en": "For a long time a theoretical result, limited to textbook examples: the computations are too heavy.",
+         "de": "Lange ein theoretisches Ergebnis, auf Schulbeispiele beschränkt: Die Rechnungen sind zu aufwendig."
+        }
+       },
+       {
+        "date": "Ère des ordinateurs",
+        "text": {
+         "fr": "La puissance de calcul rend la reconstruction utilisable en médecine.",
+         "en": "Computing power makes reconstruction usable in medicine.",
+         "de": "Rechenleistung macht die Rekonstruktion medizinisch nutzbar."
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Commençons par une image analogique carrée, de valeur A(x,y) en chaque point. Choisissons une direction : une droite D_θ passant par l’origine et faisant l’angle θ avec l’axe des x. Chaque point R de cette droite est repéré par sa distance ρ à l’origine. La projection en R est la somme de toutes les valeurs de l’image rencontrées le long de la droite W perpendiculaire à D_θ en R : on « écrase » l’image sur D_θ.",
+       "en": "Let us start with a square analogue image of value A(x,y) at each point. Choose a direction: a line D_θ through the origin making the angle θ with the x axis. Each point R of this line is located by its distance ρ from the origin. The projection at R is the sum of all image values met along the line W perpendicular to D_θ at R: the image is ‘flattened’ onto D_θ.",
+       "de": "Beginnen wir mit einem quadratischen Analogbild mit dem Wert A(x,y) in jedem Punkt. Man wählt eine Richtung: eine Gerade D_θ durch den Ursprung mit dem Winkel θ zur x-Achse. Jeder Punkt R dieser Geraden wird durch seinen Abstand ρ vom Ursprung bezeichnet. Die Projektion in R ist die Summe aller Bildwerte entlang der Geraden W, die in R senkrecht auf D_θ steht: Das Bild wird auf D_θ „plattgedrückt“."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ℛθ(ρ) = ∫ A(x,y) dl  (le long de W)",
+      "where": [
+       {
+        "sym": "ℛθ(ρ)",
+        "text": {
+         "fr": "transformée de Radon continue : valeur de la projection d’angle θ à la distance ρ",
+         "en": "continuous Radon transform: value of the projection of angle θ at distance ρ",
+         "de": "kontinuierliche Radon-Transformation: Wert der Projektion mit Winkel θ im Abstand ρ"
+        }
+       },
+       {
+        "sym": "dl",
+        "text": {
+         "fr": "petit élément de longueur sur la droite W",
+         "en": "small length element on line W",
+         "de": "kleines Längenelement auf der Geraden W"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Géométrie d’une projection",
+       "en": "Geometry of a projection",
+       "de": "Geometrie einer Projektion"
+      },
+      "svg": "<svg viewBox=\"0 0 600 330\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"200\" y=\"60\" width=\"200\" height=\"200\"/><ellipse class=\"f2\" cx=\"320\" cy=\"150\" rx=\"45\" ry=\"30\"/><line class=\"s\" x1=\"140\" y1=\"160\" x2=\"470\" y2=\"160\"/><line class=\"s\" x1=\"300\" y1=\"290\" x2=\"300\" y2=\"30\"/><line class=\"s\" x1=\"130\" y1=\"258\" x2=\"500\" y2=\"45\" stroke-width=\"2\"/><line class=\"s\" x1=\"330\" y1=\"60\" x2=\"430\" y2=\"233\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle class=\"f3\" cx=\"378\" cy=\"115\" r=\"5\"/><text class=\"t\" x=\"385\" y=\"110\" font-size=\"14\">R</text><text class=\"t\" x=\"505\" y=\"45\" font-size=\"14\">D</text><text class=\"t\" x=\"435\" y=\"250\" font-size=\"14\">W</text><text class=\"t\" x=\"285\" y=\"178\" font-size=\"14\">O</text><text class=\"t\" x=\"475\" y=\"165\" font-size=\"14\">x</text><text class=\"t\" x=\"305\" y=\"30\" font-size=\"14\">y</text><text class=\"t\" x=\"335\" y=\"155\" font-size=\"13\">θ</text><text class=\"tm\" x=\"325\" y=\"128\" font-size=\"13\">ρ</text><text class=\"tm\" x=\"30\" y=\"300\" font-size=\"13\" data-k=\"a\"></text></svg>",
+      "labels": {
+       "a": {
+        "fr": "Projection en R = somme de l’image le long de W",
+        "en": "Projection at R = sum of the image along W",
+        "de": "Projektion in R = Summe des Bildes entlang W"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "En faisant varier θ et ρ, on obtient une nouvelle fonction de deux variables. On peut la dessiner comme une image, avec ρ en abscisse et θ en ordonnée : c’est le sinogramme. Résultat fondamental (démontré grâce au « théorème du profil central », une propriété de la transformée de Fourier) : le sinogramme contient toute l’information de l’image. Si l’on connaît toutes les projections, pour tous les angles et toutes les distances, on peut retrouver A(x,y) exactement. Retrouver l’image à partir de ses projections s’appelle le problème inverse.",
+       "en": "By varying θ and ρ, a new function of two variables is obtained. It can be drawn as an image, with ρ on the horizontal axis and θ on the vertical axis: this is the sinogram. Fundamental result (it rests on the central slice theorem of the Fourier transform): the sinogram contains all the information of the image. If all projections are known, for all angles and all distances, A(x,y) can be recovered exactly. Recovering the image from its projections is called the inverse problem.",
+       "de": "Variiert man θ und ρ, erhält man eine neue Funktion zweier Variablen. Man kann sie als Bild zeichnen, mit ρ auf der Abszisse und θ auf der Ordinate: das Sinogramm. Grundlegendes Ergebnis (es beruht auf dem Fourier-Scheiben-Theorem): Das Sinogramm enthält die gesamte Bildinformation. Kennt man alle Projektionen für alle Winkel und Abstände, lässt sich A(x,y) exakt zurückgewinnen. Die Rückgewinnung des Bildes aus seinen Projektionen heißt inverses Problem."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Exemples à connaître. Un disque uniforme de rayon 1 et de valeur 1 a la même projection dans toutes les directions : ℛ(ρ) = 2√(1 − ρ²), une demi-ellipse (c’est la longueur de la corde à la distance ρ du centre). Plus généralement, toute image à symétrie de révolution a une projection indépendante de θ : son sinogramme est fait de bandes verticales.",
+       "en": "Examples to know. A uniform disc of radius 1 and value 1 has the same projection in every direction: ℛ(ρ) = 2√(1 − ρ²), a half-ellipse (it is the chord length at distance ρ from the centre). More generally, any rotationally symmetric image has a projection independent of θ: its sinogram consists of vertical stripes.",
+       "de": "Beispiele zum Merken. Eine gleichmäßige Scheibe mit Radius 1 und Wert 1 hat in jeder Richtung dieselbe Projektion: ℛ(ρ) = 2√(1 − ρ²), eine Halbellipse (die Sehnenlänge im Abstand ρ vom Zentrum). Allgemein hat jedes rotationssymmetrische Bild eine von θ unabhängige Projektion: Sein Sinogramm besteht aus senkrechten Streifen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ L’énoncé de l’exercice sur le disque donne dans le livre la même valeur 1 à l’intérieur et à l’extérieur du cercle ; il faut lire 0 à l’extérieur (c’est d’ailleurs ce qu’utilise le corrigé). Par ailleurs, le corrigé sur l’image symétrique par rapport à l’axe OY affirme que seules les images invariantes par rotation donnent un sinogramme possédant une symétrie. C’est trop fort : une symétrie gauche-droite de l’image impose ℛθ(ρ) = ℛ(180°−θ)(−ρ), soit un centre de symétrie du sinogramme en (ρ = 0, θ = 90°). La réponse « pas forcément d’axe de symétrie » reste correcte.",
+       "en": "⚠ The statement of the disc exercise gives, in the book, the same value 1 inside and outside the circle; it should read 0 outside (which is what the worked answer uses). In addition, the worked answer on the image symmetric about the OY axis claims that only rotation-invariant images give a sinogram with any symmetry. That is too strong: left-right symmetry of the image imposes ℛθ(ρ) = ℛ(180°−θ)(−ρ), i.e. a centre of symmetry of the sinogram at (ρ = 0, θ = 90°). The answer ‘not necessarily an axis of symmetry’ remains correct.",
+       "de": "⚠ Die Aufgabenstellung zur Scheibe gibt im Buch innerhalb und außerhalb des Kreises denselben Wert 1 an; außerhalb muss 0 stehen (so rechnet auch die Lösung). Außerdem behauptet die Lösung zum bezüglich der OY-Achse symmetrischen Bild, nur rotationsinvariante Bilder ergäben ein Sinogramm mit Symmetrie. Das ist zu stark: Die Links-rechts-Symmetrie des Bildes erzwingt ℛθ(ρ) = ℛ(180°−θ)(−ρ), also ein Symmetriezentrum des Sinogramms bei (ρ = 0, θ = 90°). Die Antwort „nicht notwendig eine Symmetrieachse“ bleibt richtig."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Revenir à l’image : rétroprojection filtrée (cas continu)",
+     "en": "Back to the image: filtered back-projection (continuous case)",
+     "de": "Zurück zum Bild: gefilterte Rückprojektion (kontinuierlicher Fall)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Rétroprojeter une projection, c’est faire le chemin inverse de façon naïve : sur une image vide, on étale (on « épand ») la valeur ℛθ(ρ) sur tous les points qui s’étaient projetés en R, c’est-à-dire sur toute la droite W. On recommence pour tous les angles, chacun comptant pour une part infime dθ, et on additionne. L’image obtenue, B(x,y), est l’image de rétroprojection.",
+       "en": "Back-projecting a projection means going the reverse way naively: on an empty image, the value ℛθ(ρ) is smeared over all the points that had been projected onto R, i.e. over the whole line W. This is repeated for all angles, each counting for a tiny share dθ, and everything is added. The resulting image, B(x,y), is the back-projection image.",
+       "de": "Rückprojizieren heißt, den umgekehrten Weg naiv zu gehen: Auf einem leeren Bild wird der Wert ℛθ(ρ) über alle Punkte verschmiert, die auf R projiziert worden waren, also über die ganze Gerade W. Das wiederholt man für alle Winkel, jeder mit einem winzigen Anteil dθ, und addiert. Das entstehende Bild B(x,y) ist das Rückprojektionsbild."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "B ressemble à l’image de départ, mais noyée dans un flou important qui efface les contours : chaque point laisse une traînée en étoile autour de lui. On démontre que B est exactement l’image A convoluée par une fonction de dispersion en 1/r, r étant la distance au point considéré.",
+       "en": "B resembles the starting image but drowned in a strong blur that erases edges: each point leaves a star-shaped trail around it. It can be shown that B is exactly image A convolved with a spread function in 1/r, r being the distance from the point considered.",
+       "de": "B ähnelt dem Ausgangsbild, ist aber von einer starken Unschärfe überlagert, die Konturen verwischt: Jeder Punkt hinterlässt eine sternförmige Spur. Man kann zeigen, dass B genau das mit einer Spreizfunktion 1/r gefaltete Bild A ist, wobei r der Abstand vom betrachteten Punkt ist."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "B(x,y) = A(x,y) ⊗ (1/r)",
+      "where": [
+       {
+        "sym": "B",
+        "text": {
+         "fr": "image de rétroprojection (floue)",
+         "en": "back-projection image (blurred)",
+         "de": "Rückprojektionsbild (unscharf)"
+        }
+       },
+       {
+        "sym": "⊗",
+        "text": {
+         "fr": "convolution",
+         "en": "convolution",
+         "de": "Faltung"
+        }
+       },
+       {
+        "sym": "r",
+        "text": {
+         "fr": "√(u² + v²), distance au point",
+         "en": "√(u² + v²), distance from the point",
+         "de": "√(u² + v²), Abstand vom Punkt"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour retrouver A, il faut défaire cette convolution : c’est une déconvolution. L’outil est la transformée de Fourier. Elle est réversible et remplace une image par une fonction de deux « fréquences » a et b : près de l’origine se trouvent les variations lentes de l’image (basses fréquences, plages uniformes), loin de l’origine les variations rapides (hautes fréquences, détails et bords). Sa propriété décisive : elle change une convolution en simple multiplication. Or la transformée de Fourier de 1/r vaut 1/d, où d = √(a² + b²) est la distance à l’origine du plan de Fourier.",
+       "en": "To recover A this convolution must be undone: a deconvolution. The tool is the Fourier transform. It is reversible and replaces an image by a function of two ‘frequencies’ a and b: near the origin lie the slow variations of the image (low frequencies, uniform areas), far from the origin the fast variations (high frequencies, details and edges). Its decisive property: it turns a convolution into a simple multiplication. And the Fourier transform of 1/r is 1/d, where d = √(a² + b²) is the distance from the origin of the Fourier plane.",
+       "de": "Um A zurückzugewinnen, muss diese Faltung rückgängig gemacht werden: eine Entfaltung. Das Werkzeug ist die Fourier-Transformation. Sie ist umkehrbar und ersetzt ein Bild durch eine Funktion zweier „Frequenzen“ a und b: Nahe am Ursprung liegen die langsamen Bildänderungen (niedrige Frequenzen, gleichmäßige Flächen), weit entfernt die schnellen (hohe Frequenzen, Details und Kanten). Entscheidende Eigenschaft: Sie macht aus einer Faltung eine einfache Multiplikation. Die Fourier-Transformierte von 1/r ist 1/d, wobei d = √(a² + b²) der Abstand vom Ursprung der Fourier-Ebene ist."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "F(B) = F(A) / d  ⇒  A = F⁻¹( F(B) × d )",
+      "where": [
+       {
+        "sym": "F, F⁻¹",
+        "text": {
+         "fr": "transformée de Fourier et son inverse",
+         "en": "Fourier transform and its inverse",
+         "de": "Fourier-Transformation und ihre Umkehrung"
+        }
+       },
+       {
+        "sym": "d",
+        "text": {
+         "fr": "distance à l’origine dans le plan de Fourier : le « filtre rampe »",
+         "en": "distance from the origin in the Fourier plane: the ‘ramp filter’",
+         "de": "Abstand vom Ursprung in der Fourier-Ebene: das „Rampenfilter“"
+        }
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Rétroprojection filtrée",
+       "en": "Filtered back-projection",
+       "de": "Gefilterte Rückprojektion"
+      },
+      "steps": [
+       {
+        "fr": "Projections ℛθ(ρ) (sinogramme)",
+        "en": "Projections ℛθ(ρ) (sinogram)",
+        "de": "Projektionen ℛθ(ρ) (Sinogramm)"
+       },
+       {
+        "fr": "Épandage dans toutes les directions → image floue B",
+        "en": "Smearing in all directions → blurred image B",
+        "de": "Verschmieren in alle Richtungen → unscharfes Bild B"
+       },
+       {
+        "fr": "Transformée de Fourier de B",
+        "en": "Fourier transform of B",
+        "de": "Fourier-Transformation von B"
+       },
+       {
+        "fr": "Multiplication point par point par d (filtre rampe)",
+        "en": "Point-by-point multiplication by d (ramp filter)",
+        "de": "Punktweise Multiplikation mit d (Rampenfilter)"
+       },
+       {
+        "fr": "Transformée de Fourier inverse → image A",
+        "en": "Inverse Fourier transform → image A",
+        "de": "Inverse Fourier-Transformation → Bild A"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le filtrage et la rétroprojection peuvent être échangés : on peut aussi filtrer d’abord chaque projection, puis rétroprojeter. Le résultat est le même.",
+       "en": "Filtering and back-projection can be swapped: one may also filter each projection first and then back-project. The result is the same.",
+       "de": "Filterung und Rückprojektion sind vertauschbar: Man kann auch zuerst jede Projektion filtern und dann rückprojizieren. Das Ergebnis ist dasselbe."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le cas réel : image numérique et projections discrètes",
+     "en": "The real case: digital image and discrete projections",
+     "de": "Der reale Fall: digitales Bild und diskrete Projektionen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En pratique, l’image cherchée est numérique : N × N pixels de côté Δ, de valeurs I(l,c). Une projection dans la direction θ n’est plus une courbe mais une liste de N nombres F_θ(1) … F_θ(N). Pour calculer F_θ(i), on trace une bande de largeur Δ perpendiculaire à D_θ et on additionne les pixels qu’elle touche, chacun compté en proportion de la surface de pixel recouverte par la bande. Ce coefficient de recouvrement est noté H (il vaut 0 pour un pixel hors de la bande).",
+       "en": "In practice the image sought is digital: N × N pixels of side Δ, with values I(l,c). A projection in direction θ is no longer a curve but a list of N numbers F_θ(1) … F_θ(N). To compute F_θ(i), a strip of width Δ perpendicular to D_θ is drawn and the pixels it touches are added, each counted in proportion to the pixel area covered by the strip. This overlap coefficient is called H (it is 0 for a pixel outside the strip).",
+       "de": "In der Praxis ist das gesuchte Bild digital: N × N Pixel der Seite Δ mit den Werten I(l,c). Eine Projektion in Richtung θ ist keine Kurve mehr, sondern eine Liste von N Zahlen F_θ(1) … F_θ(N). Für F_θ(i) zeichnet man einen Streifen der Breite Δ senkrecht zu D_θ und addiert die berührten Pixel, jedes gewichtet mit dem vom Streifen überdeckten Pixelflächenanteil. Dieser Überdeckungskoeffizient heißt H (er ist 0 für Pixel außerhalb des Streifens)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "F_θ(i) = Σ_l Σ_c I(l,c) · H_θ,i(l,c)",
+      "where": [
+       {
+        "sym": "F_θ(i)",
+        "text": {
+         "fr": "i-ème valeur de la projection discrète d’angle θ",
+         "en": "i-th value of the discrete projection of angle θ",
+         "de": "i-ter Wert der diskreten Projektion mit Winkel θ"
+        }
+       },
+       {
+        "sym": "H_θ,i(l,c)",
+        "text": {
+         "fr": "aire commune à la bande i et au pixel (l,c)",
+         "en": "area common to strip i and pixel (l,c)",
+         "de": "gemeinsame Fläche von Streifen i und Pixel (l,c)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "C’est la transformée de Radon discrète.",
+       "en": "This is the discrete Radon transform.",
+       "de": "Dies ist die diskrete Radon-Transformation."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Exemple 3 × 3",
+        "en": "3 × 3 example",
+        "de": "3 × 3-Beispiel"
+       },
+       {
+        "fr": "c = 1",
+        "en": "c = 1",
+        "de": "c = 1"
+       },
+       {
+        "fr": "c = 2",
+        "en": "c = 2",
+        "de": "c = 2"
+       },
+       {
+        "fr": "c = 3",
+        "en": "c = 3",
+        "de": "c = 3"
+       },
+       {
+        "fr": "Somme de la ligne (θ = 90°)",
+        "en": "Row sum (θ = 90°)",
+        "de": "Zeilensumme (θ = 90°)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "l = 1",
+         "en": "l = 1",
+         "de": "l = 1"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        }
+       ],
+       [
+        {
+         "fr": "l = 2",
+         "en": "l = 2",
+         "de": "l = 2"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        },
+        {
+         "fr": "8",
+         "en": "8",
+         "de": "8"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "12",
+         "en": "12",
+         "de": "12"
+        }
+       ],
+       [
+        {
+         "fr": "l = 3",
+         "en": "l = 3",
+         "de": "l = 3"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "3",
+         "en": "3",
+         "de": "3"
+        }
+       ],
+       [
+        {
+         "fr": "Somme de la colonne (θ = 0°)",
+         "en": "Column sum (θ = 0°)",
+         "de": "Spaltensumme (θ = 0°)"
+        },
+        {
+         "fr": "4",
+         "en": "4",
+         "de": "4"
+        },
+        {
+         "fr": "12",
+         "en": "12",
+         "de": "12"
+        },
+        {
+         "fr": "2",
+         "en": "2",
+         "de": "2"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dans cet exemple, projeter à 0° revient à additionner chaque colonne, projeter à 90° à additionner chaque ligne ; à 180° on retrouve les sommes des colonnes lues dans l’ordre inverse. Pour une direction oblique comme 45°, un pixel est en général à cheval sur deux bandes : le pixel central se partage alors moitié-moitié entre deux valeurs voisines de la projection (H = 0,5 pour chacune).",
+       "en": "In this example, projecting at 0° amounts to adding each column, projecting at 90° to adding each row; at 180° one finds the column sums read in reverse order. For an oblique direction such as 45°, a pixel generally straddles two strips: the central pixel is then shared half and half between two neighbouring values of the projection (H = 0.5 for each).",
+       "de": "In diesem Beispiel bedeutet die Projektion bei 0° die Summe jeder Spalte, bei 90° die Summe jeder Zeile; bei 180° erhält man die Spaltensummen in umgekehrter Reihenfolge. Bei einer schrägen Richtung wie 45° liegt ein Pixel meist auf zwei Streifen: Das zentrale Pixel teilt sich dann je zur Hälfte auf zwei benachbarte Projektionswerte auf (H = 0,5 für jeden)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Seconde différence avec la théorie : on ne mesure qu’un nombre fini T de directions θ₁ … θ_T. La transformée de Radon n’est donc connue que partiellement ; entre deux directions on peut interpoler, mais l’estimation devient de moins en moins précise en s’éloignant de l’origine. L’ensemble des projections forme un sinogramme numérique : une image de T lignes (les angles) sur N colonnes (les positions i).",
+       "en": "Second difference from theory: only a finite number T of directions θ₁ … θ_T is measured. The Radon transform is therefore only partly known; between two directions one can interpolate, but the estimate becomes less and less precise away from the origin. The set of projections forms a digital sinogram: an image of T rows (the angles) by N columns (the positions i).",
+       "de": "Zweiter Unterschied zur Theorie: Man misst nur eine endliche Zahl T von Richtungen θ₁ … θ_T. Die Radon-Transformation ist daher nur teilweise bekannt; zwischen zwei Richtungen kann man interpolieren, die Schätzung wird aber mit wachsendem Abstand vom Ursprung immer ungenauer. Die Gesamtheit der Projektionen bildet ein digitales Sinogramm: ein Bild aus T Zeilen (Winkel) und N Spalten (Positionen i)."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Deux familles de solutions au problème inverse",
+       "en": "Two families of solutions to the inverse problem",
+       "de": "Zwei Lösungsfamilien für das inverse Problem"
+      },
+      "root": {
+       "fr": "Reconstruire I(l,c) à partir de T projections",
+       "en": "Reconstruct I(l,c) from T projections",
+       "de": "I(l,c) aus T Projektionen rekonstruieren"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Rétroprojection filtrée discrète",
+         "en": "Discrete filtered back-projection",
+         "de": "Diskrete gefilterte Rückprojektion"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "on traite le cas discret comme une approximation du cas continu",
+           "en": "the discrete case is treated as an approximation of the continuous one",
+           "de": "der diskrete Fall wird als Näherung des kontinuierlichen behandelt"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Méthodes algébriques",
+         "en": "Algebraic methods",
+         "de": "Algebraische Verfahren"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "on résout un système d’équations linéaires, en pratique par itérations",
+           "en": "a system of linear equations is solved, in practice by iteration",
+           "de": "ein lineares Gleichungssystem wird gelöst, praktisch iterativ"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Rétroprojection filtrée discrète et choix du filtre",
+     "en": "Discrete filtered back-projection and choice of filter",
+     "de": "Diskrete gefilterte Rückprojektion und Filterwahl"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’épandage numérique d’une projection consiste, pour chaque position i, à ajouter à chaque pixel la valeur F_θ(i) multipliée par la surface que la bande i recouvre sur ce pixel. On le fait pour les T directions. On obtient une image J(l,c) voisine de la vraie, mais floue en 1/r comme dans le cas continu.",
+       "en": "Numerical smearing of a projection consists, for each position i, in adding to each pixel the value F_θ(i) multiplied by the area that strip i covers on that pixel. This is done for the T directions. An image J(l,c) close to the true one is obtained, but blurred in 1/r as in the continuous case.",
+       "de": "Das numerische Verschmieren einer Projektion besteht darin, für jede Position i zu jedem Pixel den Wert F_θ(i) mal der von Streifen i auf diesem Pixel überdeckten Fläche zu addieren. Das geschieht für die T Richtungen. Man erhält ein Bild J(l,c), das dem wahren ähnelt, aber wie im kontinuierlichen Fall 1/r-unscharf ist."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Avec le tableau 3 × 3 ci-dessus et les seules projections à 0° et 90°, le pixel central reçoit 12 + 12 = 24, un coin comme (1,1) reçoit 4 + 3 = 7 : même avec deux directions, le point le plus intense ressort déjà, mais entouré d’une croix de valeurs trop élevées. C’est ce flou qu’il faut filtrer.",
+       "en": "With the 3 × 3 table above and only the projections at 0° and 90°, the central pixel receives 12 + 12 = 24, a corner such as (1,1) receives 4 + 3 = 7: even with two directions the most intense point already stands out, but surrounded by a cross of values that are too high. This is the blur that must be filtered.",
+       "de": "Mit der 3 × 3-Tabelle oben und nur den Projektionen bei 0° und 90° erhält das zentrale Pixel 12 + 12 = 24, eine Ecke wie (1,1) erhält 4 + 3 = 7: Schon mit zwei Richtungen tritt der intensivste Punkt hervor, aber umgeben von einem Kreuz zu hoher Werte. Diese Unschärfe muss gefiltert werden."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Filtrage de l’image rétroprojetée J",
+       "en": "Filtering the back-projected image J",
+       "de": "Filterung des rückprojizierten Bildes J"
+      },
+      "steps": [
+       {
+        "fr": "Transformée de Fourier discrète : K(a,b) = F(J)",
+        "en": "Discrete Fourier transform: K(a,b) = F(J)",
+        "de": "Diskrete Fourier-Transformation: K(a,b) = F(J)"
+       },
+       {
+        "fr": "Multiplication par le filtre : K*(a,b) = K(a,b) × d",
+        "en": "Multiplication by the filter: K*(a,b) = K(a,b) × d",
+        "de": "Multiplikation mit dem Filter: K*(a,b) = K(a,b) × d"
+       },
+       {
+        "fr": "Transformée inverse : I ≈ F⁻¹(K*)",
+        "en": "Inverse transform: I ≈ F⁻¹(K*)",
+        "de": "Rücktransformation: I ≈ F⁻¹(K*)"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le calcul emploie des algorithmes rapides de transformée de Fourier (FFT, fast Fourier transform), parfois des processeurs spécialisés. Ici encore, on peut filtrer avant de rétroprojeter, et l’on peut même se passer de Fourier en filtrant directement chaque projection par une convolution.",
+       "en": "The computation uses fast Fourier transform algorithms (FFT), sometimes dedicated processors. Here again one may filter before back-projecting, and one can even do without Fourier by filtering each projection directly with a convolution.",
+       "de": "Die Rechnung nutzt schnelle Fourier-Algorithmen (FFT), manchmal Spezialprozessoren. Auch hier kann man vor der Rückprojektion filtern und sogar ohne Fourier auskommen, indem man jede Projektion direkt durch eine Faltung filtert."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ À cet endroit, le livre écrit que l’on peut échanger filtrage et rétroprojection « comme dans le cas discret » alors qu’il décrit justement le cas discret : il faut comprendre « comme dans le cas continu ».",
+       "en": "⚠ At this point the book writes that filtering and back-projection can be swapped ‘as in the discrete case’ while it is precisely describing the discrete case: read ‘as in the continuous case’.",
+       "de": "⚠ An dieser Stelle schreibt das Buch, Filterung und Rückprojektion seien „wie im diskreten Fall“ vertauschbar, obwohl gerade der diskrete Fall beschrieben wird: gemeint ist „wie im kontinuierlichen Fall“."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Pourquoi la rampe pure ne convient pas",
+       "en": "Why the pure ramp is unsuitable",
+       "de": "Warum die reine Rampe ungeeignet ist"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Une rampe idéale monterait sans fin, ce qu’un ordinateur ne peut pas représenter. Coupée net au bord, elle crée des oscillations parasites bien visibles.",
+        "en": "An ideal ramp would rise for ever, which a computer cannot represent. Cut off abruptly at the edge, it creates clearly visible spurious oscillations.",
+        "de": "Eine ideale Rampe würde endlos ansteigen, was ein Rechner nicht darstellen kann. Am Rand abrupt abgeschnitten, erzeugt sie deutlich sichtbare Störschwingungen."
+       },
+       {
+        "fr": "Multiplier par d favorise les points éloignés de l’origine, donc les hautes fréquences : tout le bruit est amplifié.",
+        "en": "Multiplying by d favours points far from the origin, hence high frequencies: all noise is amplified.",
+        "de": "Die Multiplikation mit d begünstigt Punkte fern vom Ursprung, also hohe Frequenzen: Das gesamte Rauschen wird verstärkt."
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On utilise donc un filtre φ(d) qui suit la rampe pour les petites valeurs de d puis redescend progressivement vers zéro. La valeur de d à partir de laquelle le filtre est nul est la valeur (ou fréquence) de coupure : c’est la plus haute fréquence admise dans la reconstruction. Il n’existe pas de filtre parfait ; son choix est une des vraies difficultés de la tomographie.",
+       "en": "A filter φ(d) is therefore used that follows the ramp for small values of d and then comes back gradually to zero. The value of d from which the filter is zero is the cut-off value (or frequency): the highest frequency admitted in the reconstruction. There is no perfect filter; choosing it is one of the real difficulties of tomography.",
+       "de": "Man verwendet daher ein Filter φ(d), das für kleine d der Rampe folgt und dann allmählich auf null zurückgeht. Der Wert von d, ab dem das Filter null ist, heißt Grenzwert (Grenzfrequenz): die höchste in der Rekonstruktion zugelassene Frequenz. Ein perfektes Filter gibt es nicht; seine Wahl ist eine der echten Schwierigkeiten der Tomographie."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Allure des filtres de reconstruction",
+       "en": "Shape of reconstruction filters",
+       "de": "Verlauf der Rekonstruktionsfilter"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"560\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"30\" stroke-width=\"2\"/><polyline class=\"s\" points=\"60,250 500,40 500,250\" stroke-width=\"2\" fill=\"none\"/><path class=\"s\" d=\"M60 250 C200 180 300 120 360 150 C420 180 470 240 500 250\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"7 4\"/><path class=\"s\" d=\"M60 250 C150 205 220 180 270 195 C340 215 420 248 500 250\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"2 4\"/><text class=\"t\" x=\"420\" y=\"60\" font-size=\"13\" data-k=\"r\"></text><text class=\"t\" x=\"330\" y=\"130\" font-size=\"13\" data-k=\"h\"></text><text class=\"t\" x=\"215\" y=\"215\" font-size=\"13\" data-k=\"p\"></text><text class=\"tm\" x=\"440\" y=\"272\" font-size=\"13\" data-k=\"c\"></text><text class=\"t\" x=\"555\" y=\"272\" font-size=\"14\">d</text><text class=\"t\" x=\"20\" y=\"35\" font-size=\"14\">φ(d)</text></svg>",
+      "labels": {
+       "r": {
+        "fr": "rampe",
+        "en": "ramp",
+        "de": "Rampe"
+       },
+       "h": {
+        "fr": "Hamming / Hanning",
+        "en": "Hamming / Hann",
+        "de": "Hamming / Hann"
+       },
+       "p": {
+        "fr": "Parzen",
+        "en": "Parzen",
+        "de": "Parzen"
+       },
+       "c": {
+        "fr": "coupure",
+        "en": "cut-off",
+        "de": "Grenzfrequenz"
+       }
+      },
+      "caption": {
+       "fr": "De la rampe à Hamming, Hanning puis Parzen, le filtre atténue de plus en plus les hautes fréquences.",
+       "en": "From ramp to Hamming, Hann and then Parzen, the filter attenuates high frequencies more and more.",
+       "de": "Von der Rampe über Hamming und Hann bis Parzen dämpft das Filter hohe Frequenzen immer stärker."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Objectif",
+        "en": "Aim",
+        "de": "Ziel"
+       },
+       {
+        "fr": "Choix",
+        "en": "Choice",
+        "de": "Wahl"
+       },
+       {
+        "fr": "Prix à payer",
+        "en": "Price to pay",
+        "de": "Preis"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Réduire le bruit",
+         "en": "Reduce noise",
+         "de": "Rauschen verringern"
+        },
+        {
+         "fr": "filtre très atténuant (Parzen) ou coupure basse",
+         "en": "strongly attenuating filter (Parzen) or low cut-off",
+         "de": "stark dämpfendes Filter (Parzen) oder niedrige Grenzfrequenz"
+        },
+        {
+         "fr": "image lissée : contraste et contours estompés",
+         "en": "smoothed image: contrast and edges blurred",
+         "de": "geglättetes Bild: Kontrast und Konturen verwischt"
+        }
+       ],
+       [
+        {
+         "fr": "Contours nets",
+         "en": "Sharp edges",
+         "de": "Scharfe Konturen"
+        },
+        {
+         "fr": "en théorie la rampe ; en pratique Hamming, car la rampe oscille trop",
+         "en": "in theory the ramp; in practice Hamming, because the ramp oscillates too much",
+         "de": "theoretisch die Rampe; praktisch Hamming, weil die Rampe zu stark schwingt"
+        },
+        {
+         "fr": "plus de bruit",
+         "en": "more noise",
+         "de": "mehr Rauschen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Comparer deux filtres n’a de sens qu’à fréquence de coupure égale. Baisser la coupure : moins de bruit, mais moins de détails.",
+       "en": "Comparing two filters only makes sense at equal cut-off frequency. Lowering the cut-off: less noise, but fewer details.",
+       "de": "Zwei Filter zu vergleichen ist nur bei gleicher Grenzfrequenz sinnvoll. Niedrigere Grenzfrequenz: weniger Rauschen, aber weniger Details."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "De quoi dépend la qualité ?",
+       "en": "What does quality depend on?",
+       "de": "Wovon hängt die Qualität ab?"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "D’abord du détecteur qui fournit les projections, puis de leur nombre : pour reconstruire correctement une image N × N, il faut en théorie au moins πN/2 projections. Avec trop peu de directions, l’image reconstruite montre des stries et des formes fausses. Comptent aussi la précision des calculs et le filtre. Les algorithmes réels sont des versions très améliorées du schéma élémentaire présenté ici.",
+       "en": "First on the detector supplying the projections, then on their number: to reconstruct an N × N image correctly, at least πN/2 projections are needed in theory. With too few directions, the reconstructed image shows streaks and false shapes. Computation precision and the filter also matter. Real algorithms are greatly improved versions of the elementary scheme presented here.",
+       "de": "Zunächst vom Detektor, der die Projektionen liefert, dann von ihrer Zahl: Um ein N × N-Bild korrekt zu rekonstruieren, braucht man theoretisch mindestens πN/2 Projektionen. Bei zu wenigen Richtungen zeigt das rekonstruierte Bild Streifen und falsche Formen. Auch Rechengenauigkeit und Filter zählen. Reale Algorithmen sind stark verbesserte Fassungen des hier gezeigten Grundschemas."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Nombre minimal théorique de projections (πN/2)",
+       "en": "Theoretical minimum number of projections (πN/2)",
+       "de": "Theoretische Mindestzahl an Projektionen (πN/2)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "N = 64",
+         "en": "N = 64",
+         "de": "N = 64"
+        },
+        "value": 101,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "N = 128",
+         "en": "N = 128",
+         "de": "N = 128"
+        },
+        "value": 201,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "N = 256",
+         "en": "N = 256",
+         "de": "N = 256"
+        },
+        "value": 402,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "N = 512",
+         "en": "N = 512",
+         "de": "N = 512"
+        },
+        "value": 804,
+        "unit": ""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Approche algébrique et méthodes itératives",
+     "en": "Algebraic approach and iterative methods",
+     "de": "Algebraischer Ansatz und iterative Verfahren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Autre point de vue : la formule de la projection discrète est une équation linéaire reliant une mesure F_θ(i) aux N² valeurs inconnues des pixels. Avec T directions de N valeurs, on dispose de T × N équations. En principe, le système a une solution exacte s’il y a au moins autant d’équations indépendantes que d’inconnues : T × N ≥ N², donc T ≥ N.",
+       "en": "Another viewpoint: the discrete projection formula is a linear equation linking a measurement F_θ(i) to the N² unknown pixel values. With T directions of N values, there are T × N equations. In principle the system has an exact solution if there are at least as many independent equations as unknowns: T × N ≥ N², hence T ≥ N.",
+       "de": "Andere Sichtweise: Die Formel der diskreten Projektion ist eine lineare Gleichung, die einen Messwert F_θ(i) mit den N² unbekannten Pixelwerten verknüpft. Mit T Richtungen zu je N Werten hat man T × N Gleichungen. Im Prinzip besitzt das System eine exakte Lösung, wenn es mindestens so viele unabhängige Gleichungen wie Unbekannte gibt: T × N ≥ N², also T ≥ N."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Mais le nombre d’inconnues est énorme (65 536 pour une image 256 × 256) : les méthodes classiques de résolution des systèmes linéaires sont inutilisables. On procède donc par approximations successives.",
+       "en": "But the number of unknowns is huge (65,536 for a 256 × 256 image): classical methods for solving linear systems are unusable. One therefore proceeds by successive approximations.",
+       "de": "Die Zahl der Unbekannten ist aber riesig (65 536 für ein 256 × 256-Bild): Klassische Lösungsverfahren für lineare Systeme sind unbrauchbar. Man geht daher schrittweise näherungsweise vor."
+      }
+     },
+     {
+      "t": "cycle",
+      "title": {
+       "fr": "Boucle d’une reconstruction itérative",
+       "en": "Loop of an iterative reconstruction",
+       "de": "Schleife einer iterativen Rekonstruktion"
+      },
+      "steps": [
+       {
+        "fr": "Image estimée (au départ : image a priori, par exemple uniforme)",
+        "en": "Estimated image (initially: an a priori image, e.g. uniform)",
+        "de": "Geschätztes Bild (anfangs: A-priori-Bild, z. B. gleichmäßig)"
+       },
+       {
+        "fr": "Calcul de ses projections simulées, dans les directions de l’acquisition",
+        "en": "Computation of its simulated projections, in the acquisition directions",
+        "de": "Berechnung seiner simulierten Projektionen in den Aufnahmerichtungen"
+       },
+       {
+        "fr": "Comparaison avec les projections mesurées",
+        "en": "Comparison with the measured projections",
+        "de": "Vergleich mit den gemessenen Projektionen"
+       },
+       {
+        "fr": "Correction de l’image pour réduire l’écart",
+        "en": "Correction of the image to reduce the discrepancy",
+        "de": "Korrektur des Bildes zur Verringerung der Abweichung"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On répète la boucle jusqu’à ce que projections simulées et mesurées soient assez proches. Ces méthodes demandent beaucoup de calcul, ce qui n’est plus un obstacle. Leur grand atout : l’étape de simulation peut intégrer simplement toutes les particularités de l’acquisition, comme l’atténuation, les corrections de géométrie ou la réponse du détecteur.",
+       "en": "The loop is repeated until simulated and measured projections are close enough. These methods require much computation, which is no longer an obstacle. Their great asset: the simulation step can simply include all the peculiarities of the acquisition, such as attenuation, geometric corrections or detector response.",
+       "de": "Die Schleife wird wiederholt, bis simulierte und gemessene Projektionen nahe genug beieinanderliegen. Diese Verfahren erfordern viel Rechenaufwand, was heute kein Hindernis mehr ist. Ihr großer Vorzug: Der Simulationsschritt kann alle Besonderheiten der Aufnahme einfach berücksichtigen, etwa Schwächung, Geometriekorrekturen oder Detektorantwort."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Rétroprojection filtrée",
+        "en": "Filtered back-projection",
+        "de": "Gefilterte Rückprojektion"
+       },
+       {
+        "fr": "Itératif / algébrique",
+        "en": "Iterative / algebraic",
+        "de": "Iterativ / algebraisch"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Idée",
+         "en": "Idea",
+         "de": "Idee"
+        },
+        {
+         "fr": "épandre puis corriger le flou en 1/r",
+         "en": "smear then correct the 1/r blur",
+         "de": "verschmieren, dann 1/r-Unschärfe korrigieren"
+        },
+        {
+         "fr": "ajuster une image jusqu’à reproduire les mesures",
+         "en": "adjust an image until it reproduces the measurements",
+         "de": "ein Bild anpassen, bis es die Messungen wiedergibt"
+        }
+       ],
+       [
+        {
+         "fr": "Calcul",
+         "en": "Computation",
+         "de": "Rechenaufwand"
+        },
+        {
+         "fr": "rapide (FFT)",
+         "en": "fast (FFT)",
+         "de": "schnell (FFT)"
+        },
+        {
+         "fr": "lourd, répété",
+         "en": "heavy, repeated",
+         "de": "hoch, wiederholt"
+        }
+       ],
+       [
+        {
+         "fr": "Point délicat",
+         "en": "Delicate point",
+         "de": "Heikler Punkt"
+        },
+        {
+         "fr": "choix du filtre et de la coupure",
+         "en": "choice of filter and cut-off",
+         "de": "Wahl von Filter und Grenzfrequenz"
+        },
+        {
+         "fr": "nombre d’itérations, modèle de l’acquisition",
+         "en": "number of iterations, acquisition model",
+         "de": "Zahl der Iterationen, Aufnahmemodell"
+        }
+       ],
+       [
+        {
+         "fr": "Prise en compte de l’atténuation, de la géométrie",
+         "en": "Handling attenuation, geometry",
+         "de": "Berücksichtigung von Schwächung, Geometrie"
+        },
+        {
+         "fr": "difficile",
+         "en": "difficult",
+         "de": "schwierig"
+        },
+        {
+         "fr": "naturelle, dans la simulation",
+         "en": "natural, within the simulation",
+         "de": "natürlich, in der Simulation"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Autres plans de coupe, applications et limites",
+     "en": "Other slice planes, applications and limits",
+     "de": "Andere Schnittebenen, Anwendungen und Grenzen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ce qui précède reconstruit des coupes transversales. Si l’on empile une série de coupes transversales jointives, l’ordinateur peut fabriquer une coupe dans n’importe quel autre plan. Pour une coupe frontale ou sagittale, il suffit de prendre la même ligne (ou la même colonne) dans chacune des coupes transversales et de ranger ces lignes les unes à côté des autres.",
+       "en": "The above reconstructs transverse slices. If a series of contiguous transverse slices is stacked, the computer can produce a slice in any other plane. For a frontal or sagittal slice, one simply takes the same row (or the same column) in each transverse slice and arranges these rows side by side.",
+       "de": "Das Vorstehende rekonstruiert Transversalschichten. Stapelt man eine Serie aneinandergrenzender Transversalschichten, kann der Rechner eine Schicht in jeder anderen Ebene erzeugen. Für eine frontale oder sagittale Schicht nimmt man dieselbe Zeile (oder Spalte) aus jeder Transversalschicht und ordnet diese Zeilen nebeneinander an."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Modalité",
+        "en": "Modality",
+        "de": "Modalität"
+       },
+       {
+        "fr": "Ce que montre la coupe",
+        "en": "What the slice shows",
+        "de": "Was die Schicht zeigt"
+       },
+       {
+        "fr": "Particularités de la reconstruction",
+        "en": "Reconstruction features",
+        "de": "Besonderheiten der Rekonstruktion"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Scanner X",
+         "en": "X-ray CT",
+         "de": "Röntgen-CT"
+        },
+        {
+         "fr": "carte des coefficients d’atténuation linéaires des tissus",
+         "en": "map of the tissues’ linear attenuation coefficients",
+         "de": "Karte der linearen Schwächungskoeffizienten der Gewebe"
+        },
+        {
+         "fr": "1re génération proche du schéma théorique ; aujourd’hui rangée de détecteurs et projection en éventail : mise en forme préalable des données, filtres adaptés, épandage en éventail",
+         "en": "1st generation close to the theoretical scheme; today a detector row and fan-beam projection: prior data rebinning, adapted filters, fan-shaped smearing",
+         "de": "1. Generation nahe am theoretischen Schema; heute Detektorzeile und Fächerprojektion: vorherige Datenaufbereitung, angepasste Filter, fächerförmiges Verschmieren"
+        }
+       ],
+       [
+        {
+         "fr": "Tomoscintigraphie",
+         "en": "Emission tomography",
+         "de": "Emissionstomographie"
+        },
+        {
+         "fr": "répartition de sources radioactives dans le corps",
+         "en": "distribution of radioactive sources in the body",
+         "de": "Verteilung radioaktiver Quellen im Körper"
+        },
+        {
+         "fr": "problème plus complexe : le rendement de comptage baisse avec la distance et les γ sont atténués ; les méthodes algébriques s’y prêtent mieux ; certains collimateurs donnent des projections coniques ou en éventail",
+         "en": "more complex problem: counting efficiency falls with distance and γ rays are attenuated; algebraic methods suit it better; some collimators give cone or fan projections",
+         "de": "komplexeres Problem: Die Zählausbeute sinkt mit dem Abstand, und γ-Strahlen werden geschwächt; algebraische Verfahren eignen sich besser; manche Kollimatoren liefern Kegel- oder Fächerprojektionen"
+        }
+       ],
+       [
+        {
+         "fr": "IRM",
+         "en": "MRI",
+         "de": "MRT"
+        },
+        {
+         "fr": "signal de résonance des tissus",
+         "en": "resonance signal of tissues",
+         "de": "Resonanzsignal der Gewebe"
+        },
+        {
+         "fr": "peut se ramener à Radon, mais le plus souvent un codage multiple évite cette reconstruction",
+         "en": "can be brought back to Radon, but most often multiple encoding avoids this reconstruction",
+         "de": "lässt sich auf Radon zurückführen, meist umgeht aber eine Mehrfachkodierung diese Rekonstruktion"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Limites",
+       "en": "Limits",
+       "de": "Grenzen"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Nombre fini de projections et de points de mesure : la résolution spatiale est bornée (environ 0,3 mm pour les scanners, limite qui recule avec les progrès techniques).",
+        "en": "Finite number of projections and measurement points: spatial resolution is bounded (about 0.3 mm for CT scanners, a limit that recedes with technical progress).",
+        "de": "Endliche Zahl von Projektionen und Messpunkten: Die Ortsauflösung ist begrenzt (etwa 0,3 mm beim CT, eine Grenze, die mit dem technischen Fortschritt sinkt)."
+       },
+       {
+        "fr": "Calculs forcément approchés : erreurs d’arrondi.",
+        "en": "Computations necessarily approximate: rounding errors.",
+        "de": "Rechnungen zwangsläufig genähert: Rundungsfehler."
+       },
+       {
+        "fr": "Spectre de Fourier tronqué : oscillations et moiré sur l’image.",
+        "en": "Truncated Fourier spectrum: oscillations and moiré in the image.",
+        "de": "Abgeschnittenes Fourier-Spektrum: Schwingungen und Moiré im Bild."
+       },
+       {
+        "fr": "Discontinuités brutales du signal (prothèse métallique au scanner) : mal gérées par un filtrage à spectre limité, elles créent de forts artefacts.",
+        "en": "Abrupt signal discontinuities (metal prosthesis in CT): poorly handled by band-limited filtering, they create strong artefacts.",
+        "de": "Abrupte Signalsprünge (Metallprothese im CT): Von bandbegrenzter Filterung schlecht verarbeitet, erzeugen sie starke Artefakte."
+       },
+       {
+        "fr": "Échantillonnage non uniforme, à cause de la diffusion et de l’atténuation des rayons X ou γ.",
+        "en": "Non-uniform sampling, because of scatter and attenuation of X or γ rays.",
+        "de": "Ungleichmäßige Abtastung wegen Streuung und Schwächung der Röntgen- oder γ-Strahlen."
+       },
+       {
+        "fr": "Mouvements du patient (respiration, circulation) : artefacts.",
+        "en": "Patient motion (breathing, circulation): artefacts.",
+        "de": "Patientenbewegungen (Atmung, Kreislauf): Artefakte."
+       }
+      ]
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Sources d’imperfection",
+       "en": "Sources of imperfection",
+       "de": "Fehlerquellen"
+      },
+      "root": {
+       "fr": "Image tomographique reconstruite",
+       "en": "Reconstructed tomographic image",
+       "de": "Rekonstruiertes Schichtbild"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Acquisition",
+         "en": "Acquisition",
+         "de": "Aufnahme"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "projections en nombre fini",
+           "en": "finite number of projections",
+           "de": "endliche Projektionszahl"
+          }
+         },
+         {
+          "label": {
+           "fr": "diffusion, atténuation",
+           "en": "scatter, attenuation",
+           "de": "Streuung, Schwächung"
+          }
+         },
+         {
+          "label": {
+           "fr": "mouvements",
+           "en": "motion",
+           "de": "Bewegung"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Calcul",
+         "en": "Computation",
+         "de": "Berechnung"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "arrondis",
+           "en": "rounding",
+           "de": "Rundung"
+          }
+         },
+         {
+          "label": {
+           "fr": "troncature du spectre",
+           "en": "spectrum truncation",
+           "de": "Spektrumsabschneidung"
+          }
+         },
+         {
+          "label": {
+           "fr": "discontinuités (métal)",
+           "en": "discontinuities (metal)",
+           "de": "Sprünge (Metall)"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "La tomographie reconstruit des coupes à partir de projections ; principe commun au scanner X, à la SPECT et à la TEP.",
+    "en": "Tomography reconstructs slices from projections; a principle shared by X-ray CT, SPECT and PET.",
+    "de": "Die Tomographie rekonstruiert Schichten aus Projektionen; gemeinsames Prinzip von Röntgen-CT, SPECT und PET."
+   },
+   {
+    "fr": "Transformée de Radon (1917) : somme de l’image le long de droites perpendiculaires à la direction de projection.",
+    "en": "Radon transform (1917): sum of the image along lines perpendicular to the projection direction.",
+    "de": "Radon-Transformation (1917): Summe des Bildes entlang von Geraden senkrecht zur Projektionsrichtung."
+   },
+   {
+    "fr": "Le sinogramme (position en abscisse, angle en ordonnée) contient toute l’information de l’image.",
+    "en": "The sinogram (position horizontally, angle vertically) contains all the information of the image.",
+    "de": "Das Sinogramm (Position waagerecht, Winkel senkrecht) enthält die gesamte Bildinformation."
+   },
+   {
+    "fr": "Rétroprojection simple = image floue, convoluée par 1/r.",
+    "en": "Simple back-projection = blurred image, convolved with 1/r.",
+    "de": "Einfache Rückprojektion = unscharfes Bild, gefaltet mit 1/r."
+   },
+   {
+    "fr": "Correction : dans l’espace de Fourier, multiplier par d (filtre rampe) ; filtrage et rétroprojection sont interchangeables.",
+    "en": "Correction: in Fourier space, multiply by d (ramp filter); filtering and back-projection are interchangeable.",
+    "de": "Korrektur: im Fourier-Raum mit d multiplizieren (Rampenfilter); Filterung und Rückprojektion sind vertauschbar."
+   },
+   {
+    "fr": "Cas réel : N valeurs par projection, T directions seulement ; coefficients H = aire commune bande/pixel.",
+    "en": "Real case: N values per projection, only T directions; coefficients H = area common to strip and pixel.",
+    "de": "Realer Fall: N Werte pro Projektion, nur T Richtungen; Koeffizienten H = gemeinsame Fläche Streifen/Pixel."
+   },
+   {
+    "fr": "La rampe pure amplifie le bruit et oscille : on l’adoucit (Hamming, Hanning, Parzen) avec une fréquence de coupure.",
+    "en": "The pure ramp amplifies noise and oscillates: it is softened (Hamming, Hann, Parzen) with a cut-off frequency.",
+    "de": "Die reine Rampe verstärkt Rauschen und schwingt: Man mildert sie (Hamming, Hann, Parzen) mit einer Grenzfrequenz."
+   },
+   {
+    "fr": "Coupure basse ou filtre très atténuant : moins de bruit mais contours estompés.",
+    "en": "Low cut-off or strongly attenuating filter: less noise but blurred edges.",
+    "de": "Niedrige Grenzfrequenz oder stark dämpfendes Filter: weniger Rauschen, aber verwischte Konturen."
+   },
+   {
+    "fr": "Il faut en théorie au moins πN/2 projections pour une image N × N.",
+    "en": "In theory at least πN/2 projections are needed for an N × N image.",
+    "de": "Theoretisch braucht man mindestens πN/2 Projektionen für ein N × N-Bild."
+   },
+   {
+    "fr": "Approche algébrique : N² inconnues, résolues par itérations (simuler, comparer, corriger) ; intègre facilement l’atténuation.",
+    "en": "Algebraic approach: N² unknowns, solved by iteration (simulate, compare, correct); easily includes attenuation.",
+    "de": "Algebraischer Ansatz: N² Unbekannte, iterativ gelöst (simulieren, vergleichen, korrigieren); bezieht die Schwächung leicht ein."
+   },
+   {
+    "fr": "Les coupes frontales et sagittales se recomposent à partir d’une pile de coupes transversales.",
+    "en": "Frontal and sagittal slices are recomposed from a stack of transverse slices.",
+    "de": "Frontale und sagittale Schichten werden aus einem Stapel von Transversalschichten zusammengesetzt."
+   },
+   {
+    "fr": "Limites : projections finies, arrondis, troncature, métal, diffusion/atténuation, mouvements.",
+    "en": "Limits: finite projections, rounding, truncation, metal, scatter/attenuation, motion.",
+    "de": "Grenzen: endliche Projektionen, Rundung, Abschneidung, Metall, Streuung/Schwächung, Bewegung."
+   }
+  ],
+  "errata": [
+   {
+    "where": "Exercice 21-1 (énoncé)",
+    "claim": {
+     "fr": "L’image vaudrait 1 à l’intérieur du cercle unité et aussi 1 à l’extérieur.",
+     "en": "The image is said to equal 1 inside the unit circle and also 1 outside.",
+     "de": "Das Bild soll innerhalb des Einheitskreises 1 und außerhalb ebenfalls 1 sein."
+    },
+    "fix": {
+     "fr": "Il faut 0 à l’extérieur : c’est un disque uniforme, comme le suppose le corrigé.",
+     "en": "It must be 0 outside: a uniform disc, as the worked answer assumes.",
+     "de": "Außerhalb muss 0 stehen: eine gleichmäßige Scheibe, wie die Lösung annimmt."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Corrigé 21-2",
+    "claim": {
+     "fr": "Seules les images invariantes par rotation auraient un sinogramme présentant une symétrie.",
+     "en": "Only rotation-invariant images are said to have a sinogram showing a symmetry.",
+     "de": "Nur rotationsinvariante Bilder sollen ein Sinogramm mit Symmetrie haben."
+    },
+    "fix": {
+     "fr": "Une image symétrique par rapport à OY vérifie ℛθ(ρ) = ℛ(180°−θ)(−ρ) : son sinogramme a un centre de symétrie, pas forcément un axe.",
+     "en": "An image symmetric about OY satisfies ℛθ(ρ) = ℛ(180°−θ)(−ρ): its sinogram has a centre of symmetry, not necessarily an axis.",
+     "de": "Ein bezüglich OY symmetrisches Bild erfüllt ℛθ(ρ) = ℛ(180°−θ)(−ρ): Sein Sinogramm hat ein Symmetriezentrum, nicht unbedingt eine Achse."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§ Rétroprojection filtrée discrète",
+    "claim": {
+     "fr": "L’échange filtrage/rétroprojection serait possible « comme dans le cas discret ».",
+     "en": "Swapping filtering and back-projection is said to be possible ‘as in the discrete case’.",
+     "de": "Das Vertauschen von Filterung und Rückprojektion sei „wie im diskreten Fall“ möglich."
+    },
+    "fix": {
+     "fr": "Le paragraphe traite le cas discret ; la comparaison vise le cas continu.",
+     "en": "The paragraph deals with the discrete case; the comparison is with the continuous case.",
+     "de": "Der Absatz behandelt den diskreten Fall; verglichen wird mit dem kontinuierlichen."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§ Qualité / § Approche algébrique",
+    "claim": {
+     "fr": "Nombre de projections nécessaire : au moins πN/2 à un endroit, T ≥ N à un autre.",
+     "en": "Number of projections needed: at least πN/2 in one place, T ≥ N in another.",
+     "de": "Nötige Projektionszahl: an einer Stelle mindestens πN/2, an anderer T ≥ N."
+    },
+    "fix": {
+     "fr": "Les deux critères viennent de raisonnements différents (échantillonnage angulaire pour l’un, décompte d’équations pour l’autre) ; le livre ne les relie pas. Retenir πN/2 pour la rétroprojection filtrée.",
+     "en": "The two criteria come from different arguments (angular sampling for one, counting equations for the other); the book does not relate them. Remember πN/2 for filtered back-projection.",
+     "de": "Die beiden Kriterien stammen aus unterschiedlichen Überlegungen (Winkelabtastung bzw. Gleichungszählung); das Buch verbindet sie nicht. Für die gefilterte Rückprojektion πN/2 merken."
+    },
+    "kind": "inconsistency"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "biophysique-21-0001",
+   "chapter": {
+    "fr": "Projeter une image : la transformée de Radon",
+    "en": "Projecting an image: the Radon transform",
+    "de": "Ein Bild projizieren: die Radon-Transformation"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque ligne du sinogramme est une projection.",
+    "en": "Each row of the sinogram is one projection.",
+    "de": "Jede Zeile des Sinogramms ist eine Projektion."
+   },
+   "front": {
+    "fr": "Qu’est-ce qu’un sinogramme ?",
+    "en": "What is a sinogram?",
+    "de": "Was ist ein Sinogramm?"
+   },
+   "back": {
+    "fr": "L’ensemble des projections d’une image rangé comme une image : position ρ (ou i) en abscisse, angle θ en ordonnée. Il contient toute l’information nécessaire pour reconstruire l’image.",
+    "en": "The set of projections of an image arranged as an image: position ρ (or i) on the horizontal axis, angle θ on the vertical axis. It contains all the information needed to reconstruct the image.",
+    "de": "Die Gesamtheit der Projektionen eines Bildes, als Bild angeordnet: Position ρ (oder i) auf der Abszisse, Winkel θ auf der Ordinate. Es enthält alle Information zur Rekonstruktion des Bildes."
+   }
+  },
+  {
+   "id": "biophysique-21-0002",
+   "chapter": {
+    "fr": "Projeter une image : la transformée de Radon",
+    "en": "Projecting an image: the Radon transform",
+    "de": "Ein Bild projizieren: die Radon-Transformation"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La théorie est ancienne ; c’est le calcul qui a longtemps manqué.",
+    "en": "The theory is old; it was the computing that was long lacking.",
+    "de": "Die Theorie ist alt; lange fehlte die Rechenleistung."
+   },
+   "stem": {
+    "fr": "À propos de la transformée de Radon continue :",
+    "en": "About the continuous Radon transform:",
+    "de": "Zur kontinuierlichen Radon-Transformation:"
+   },
+   "options": [
+    {
+     "fr": "Elle additionne les valeurs de l’image le long de droites perpendiculaires à la direction de projection.",
+     "en": "It adds the image values along lines perpendicular to the projection direction.",
+     "de": "Sie summiert die Bildwerte entlang von Geraden senkrecht zur Projektionsrichtung."
+    },
+    {
+     "fr": "La connaissance de toutes les projections permet de retrouver exactement l’image.",
+     "en": "Knowing all projections allows the image to be recovered exactly.",
+     "de": "Die Kenntnis aller Projektionen erlaubt die exakte Rückgewinnung des Bildes."
+    },
+    {
+     "fr": "Ses principes datent des années 1970.",
+     "en": "Its principles date from the 1970s.",
+     "de": "Ihre Grundlagen stammen aus den 1970er-Jahren."
+    },
+    {
+     "fr": "Pour une image à symétrie de révolution, la projection est la même pour tous les angles.",
+     "en": "For a rotationally symmetric image the projection is the same for all angles.",
+     "de": "Bei einem rotationssymmetrischen Bild ist die Projektion für alle Winkel gleich."
+    },
+    {
+     "fr": "Retrouver l’image à partir des projections s’appelle le problème inverse.",
+     "en": "Recovering the image from the projections is called the inverse problem.",
+     "de": "Die Rückgewinnung des Bildes aus den Projektionen heißt inverses Problem."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c’est sa définition.",
+     "en": "True: this is its definition.",
+     "de": "Richtig: das ist ihre Definition."
+    },
+    {
+     "fr": "Vrai : résultat de Radon.",
+     "en": "True: Radon’s result.",
+     "de": "Richtig: Radons Ergebnis."
+    },
+    {
+     "fr": "Faux : travaux de Radon publiés en 1917 ; seule la mise en pratique a attendu les ordinateurs.",
+     "en": "False: Radon’s work was published in 1917; only practical use had to wait for computers.",
+     "de": "Falsch: Radons Arbeit erschien 1917; nur die praktische Umsetzung wartete auf die Rechner."
+    },
+    {
+     "fr": "Vrai : sinogramme en bandes verticales.",
+     "en": "True: sinogram in vertical stripes.",
+     "de": "Richtig: Sinogramm aus senkrechten Streifen."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0003",
+   "chapter": {
+    "fr": "Projeter une image : la transformée de Radon",
+    "en": "Projecting an image: the Radon transform",
+    "de": "Ein Bild projizieren: die Radon-Transformation"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Sommer la valeur 1 le long de la droite revient à mesurer la longueur traversée dans le disque.",
+    "en": "Adding the value 1 along the line amounts to measuring the length crossed within the disc.",
+    "de": "Die Summe des Wertes 1 entlang der Geraden entspricht der im Kreis durchlaufenen Länge."
+   },
+   "prompt": {
+    "fr": "Un disque uniforme de rayon 5 cm a la valeur 1 partout (0 à l’extérieur). Quelle est la valeur de sa projection à 3 cm du centre ?",
+    "en": "A uniform disc of radius 5 cm has the value 1 everywhere (0 outside). What is the value of its projection 3 cm from the centre?",
+    "de": "Eine gleichmäßige Scheibe mit Radius 5 cm hat überall den Wert 1 (außen 0). Wie groß ist ihre Projektion 3 cm vom Zentrum?"
+   },
+   "answer": 8,
+   "unit": "cm",
+   "tol": 0.02,
+   "steps": {
+    "fr": "La projection est la longueur de la corde : 2√(R² − ρ²) = 2√(25 − 9) = 2 × 4 = 8 cm.",
+    "en": "The projection is the chord length: 2√(R² − ρ²) = 2√(25 − 9) = 2 × 4 = 8 cm.",
+    "de": "Die Projektion ist die Sehnenlänge: 2√(R² − ρ²) = 2√(25 − 9) = 2 × 4 = 8 cm."
+   }
+  },
+  {
+   "id": "biophysique-21-0004",
+   "chapter": {
+    "fr": "Revenir à l’image : rétroprojection filtrée (cas continu)",
+    "en": "Back to the image: filtered back-projection (continuous case)",
+    "de": "Zurück zum Bild: gefilterte Rückprojektion (kontinuierlicher Fall)"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le filtre corrige le flou en 1/r créé par l’épandage.",
+    "en": "The filter corrects the 1/r blur created by smearing.",
+    "de": "Das Filter korrigiert die durch das Verschmieren erzeugte 1/r-Unschärfe."
+   },
+   "prompt": {
+    "fr": "Remettre dans l’ordre les étapes d’une reconstruction par rétroprojection filtrée (version « rétroprojeter puis filtrer »).",
+    "en": "Put the steps of a filtered back-projection reconstruction in order (‘back-project then filter’ version).",
+    "de": "Bringe die Schritte einer Rekonstruktion durch gefilterte Rückprojektion in die richtige Reihenfolge (Variante „erst rückprojizieren, dann filtern“)."
+   },
+   "steps": [
+    {
+     "fr": "Acquérir les projections",
+     "en": "Acquire the projections",
+     "de": "Projektionen aufnehmen"
+    },
+    {
+     "fr": "Épandre chaque projection sur l’image",
+     "en": "Smear each projection over the image",
+     "de": "Jede Projektion über das Bild verschmieren"
+    },
+    {
+     "fr": "Prendre la transformée de Fourier de l’image floue",
+     "en": "Take the Fourier transform of the blurred image",
+     "de": "Fourier-Transformation des unscharfen Bildes"
+    },
+    {
+     "fr": "Multiplier par le filtre",
+     "en": "Multiply by the filter",
+     "de": "Mit dem Filter multiplizieren"
+    },
+    {
+     "fr": "Appliquer la transformée de Fourier inverse",
+     "en": "Apply the inverse Fourier transform",
+     "de": "Inverse Fourier-Transformation anwenden"
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0005",
+   "chapter": {
+    "fr": "Revenir à l’image : rétroprojection filtrée (cas continu)",
+    "en": "Back to the image: filtered back-projection (continuous case)",
+    "de": "Zurück zum Bild: gefilterte Rückprojektion (kontinuierlicher Fall)"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Rétroprojection seule = flou en 1/r ; le filtre rampe l’annule.",
+    "en": "Back-projection alone = 1/r blur; the ramp filter cancels it.",
+    "de": "Rückprojektion allein = 1/r-Unschärfe; das Rampenfilter hebt sie auf."
+   },
+   "stem": {
+    "fr": "L’image obtenue par simple rétroprojection (sans filtrage) :",
+    "en": "The image obtained by simple back-projection (without filtering):",
+    "de": "Das durch einfache Rückprojektion (ohne Filterung) erhaltene Bild:"
+   },
+   "options": [
+    {
+     "fr": "est identique à l’image d’origine.",
+     "en": "is identical to the original image.",
+     "de": "ist mit dem Originalbild identisch."
+    },
+    {
+     "fr": "est l’image d’origine convoluée par une fonction en 1/r.",
+     "en": "is the original image convolved with a 1/r function.",
+     "de": "ist das mit einer 1/r-Funktion gefaltete Originalbild."
+    },
+    {
+     "fr": "présente des contours estompés.",
+     "en": "has blurred edges.",
+     "de": "hat verwischte Konturen."
+    },
+    {
+     "fr": "peut être corrigée par une déconvolution.",
+     "en": "can be corrected by a deconvolution.",
+     "de": "lässt sich durch Entfaltung korrigieren."
+    },
+    {
+     "fr": "se corrige, dans l’espace de Fourier, en divisant par la distance à l’origine.",
+     "en": "is corrected, in Fourier space, by dividing by the distance from the origin.",
+     "de": "wird im Fourier-Raum durch Division durch den Ursprungsabstand korrigiert."
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Faux : elle est floue.",
+     "en": "False: it is blurred.",
+     "de": "Falsch: es ist unscharf."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : on multiplie par d (filtre rampe), car la transformée de 1/r vaut 1/d.",
+     "en": "False: one multiplies by d (ramp filter), since the transform of 1/r is 1/d.",
+     "de": "Falsch: Man multipliziert mit d (Rampenfilter), denn die Transformierte von 1/r ist 1/d."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0006",
+   "chapter": {
+    "fr": "Revenir à l’image : rétroprojection filtrée (cas continu)",
+    "en": "Back to the image: filtered back-projection (continuous case)",
+    "de": "Zurück zum Bild: gefilterte Rückprojektion (kontinuierlicher Fall)"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Loin de l’origine = hautes fréquences = variations rapides.",
+    "en": "Far from the origin = high frequencies = rapid variations.",
+    "de": "Fern vom Ursprung = hohe Frequenzen = schnelle Änderungen."
+   },
+   "statement": {
+    "fr": "Dans le plan de Fourier, les points éloignés de l’origine correspondent aux détails fins et aux bords de l’image.",
+    "en": "In the Fourier plane, points far from the origin correspond to the fine details and edges of the image.",
+    "de": "In der Fourier-Ebene entsprechen ursprungsferne Punkte den feinen Details und Kanten des Bildes."
+   },
+   "answer": true
+  },
+  {
+   "id": "biophysique-21-0007",
+   "chapter": {
+    "fr": "Le cas réel : image numérique et projections discrètes",
+    "en": "The real case: digital image and discrete projections",
+    "de": "Der reale Fall: digitales Bild und diskrete Projektionen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "À 0°, chaque bande recouvre exactement une colonne.",
+    "en": "At 0° each strip covers exactly one column.",
+    "de": "Bei 0° deckt jeder Streifen genau eine Spalte ab."
+   },
+   "prompt": {
+    "fr": "Soit l’image 3 × 3 de lignes (4, 1, 0), (2, 9, 3), (1, 5, 2). Quelle est la plus grande valeur de sa projection à θ = 0° (sommes des colonnes) ?",
+    "en": "Consider the 3 × 3 image with rows (4, 1, 0), (2, 9, 3), (1, 5, 2). What is the largest value of its projection at θ = 0° (column sums)?",
+    "de": "Gegeben das 3 × 3-Bild mit den Zeilen (4, 1, 0), (2, 9, 3), (1, 5, 2). Wie groß ist der größte Wert seiner Projektion bei θ = 0° (Spaltensummen)?"
+   },
+   "answer": 15,
+   "unit": "",
+   "tol": 0,
+   "steps": {
+    "fr": "Colonnes : 4 + 2 + 1 = 7 ; 1 + 9 + 5 = 15 ; 0 + 3 + 2 = 5. Le maximum est 15.",
+    "en": "Columns: 4 + 2 + 1 = 7; 1 + 9 + 5 = 15; 0 + 3 + 2 = 5. The maximum is 15.",
+    "de": "Spalten: 4 + 2 + 1 = 7; 1 + 9 + 5 = 15; 0 + 3 + 2 = 5. Das Maximum ist 15."
+   }
+  },
+  {
+   "id": "biophysique-21-0008",
+   "chapter": {
+    "fr": "Le cas réel : image numérique et projections discrètes",
+    "en": "The real case: digital image and discrete projections",
+    "de": "Der reale Fall: digitales Bild und diskrete Projektionen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Il est partagé au prorata des surfaces recouvertes par chaque bande (par exemple 0,5 et 0,5 pour un pixel central à 45°).",
+    "en": "It is shared in proportion to the areas covered by each strip (e.g. 0.5 and 0.5 for a central pixel at 45°).",
+    "de": "Es wird im Verhältnis der von jedem Streifen überdeckten Flächen aufgeteilt (z. B. 0,5 und 0,5 für ein zentrales Pixel bei 45°)."
+   },
+   "statement": {
+    "fr": "Dans une projection discrète oblique, un même pixel peut contribuer à deux valeurs voisines de la projection.",
+    "en": "In an oblique discrete projection, one pixel may contribute to two neighbouring values of the projection.",
+    "de": "Bei einer schrägen diskreten Projektion kann ein Pixel zu zwei benachbarten Projektionswerten beitragen."
+   },
+   "answer": true
+  },
+  {
+   "id": "biophysique-21-0009",
+   "chapter": {
+    "fr": "Le cas réel : image numérique et projections discrètes",
+    "en": "The real case: digital image and discrete projections",
+    "de": "Der reale Fall: digitales Bild und diskrete Projektionen"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C’est pourquoi la reconstruction réelle n’est jamais exacte.",
+    "en": "This is why real reconstruction is never exact.",
+    "de": "Deshalb ist die reale Rekonstruktion nie exakt."
+   },
+   "front": {
+    "fr": "Quelles sont les deux différences entre la transformée de Radon théorique et ce que l’on mesure réellement ?",
+    "en": "What are the two differences between the theoretical Radon transform and what is actually measured?",
+    "de": "Welche zwei Unterschiede bestehen zwischen der theoretischen Radon-Transformation und der tatsächlichen Messung?"
+   },
+   "back": {
+    "fr": "1) Chaque projection est une liste de N valeurs (bandes de largeur Δ) et non une fonction continue. 2) On ne dispose que d’un nombre fini T de directions : le sinogramme numérique a T lignes et N colonnes.",
+    "en": "1) Each projection is a list of N values (strips of width Δ) rather than a continuous function. 2) Only a finite number T of directions is available: the digital sinogram has T rows and N columns.",
+    "de": "1) Jede Projektion ist eine Liste von N Werten (Streifen der Breite Δ) statt einer stetigen Funktion. 2) Es gibt nur endlich viele Richtungen T: Das digitale Sinogramm hat T Zeilen und N Spalten."
+   }
+  },
+  {
+   "id": "biophysique-21-0010",
+   "chapter": {
+    "fr": "Rétroprojection filtrée discrète et choix du filtre",
+    "en": "Discrete filtered back-projection and choice of filter",
+    "de": "Diskrete gefilterte Rückprojektion und Filterwahl"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque pixel reçoit la somme de sa colonne plus la somme de sa ligne.",
+    "en": "Each pixel receives its column sum plus its row sum.",
+    "de": "Jedes Pixel erhält seine Spaltensumme plus seine Zeilensumme."
+   },
+   "prompt": {
+    "fr": "Même image 3 × 3 : lignes (4, 1, 0), (2, 9, 3), (1, 5, 2). On rétroprojette seulement les projections à 0° (colonnes) et 90° (lignes). Quelle valeur reçoit le pixel central ?",
+    "en": "Same 3 × 3 image: rows (4, 1, 0), (2, 9, 3), (1, 5, 2). Only the projections at 0° (columns) and 90° (rows) are back-projected. What value does the central pixel receive?",
+    "de": "Dasselbe 3 × 3-Bild: Zeilen (4, 1, 0), (2, 9, 3), (1, 5, 2). Nur die Projektionen bei 0° (Spalten) und 90° (Zeilen) werden rückprojiziert. Welchen Wert erhält das zentrale Pixel?"
+   },
+   "answer": 29,
+   "unit": "",
+   "tol": 0,
+   "steps": {
+    "fr": "Colonne centrale : 15. Ligne centrale : 2 + 9 + 3 = 14. Somme : 29.",
+    "en": "Central column: 15. Central row: 2 + 9 + 3 = 14. Sum: 29.",
+    "de": "Mittlere Spalte: 15. Mittlere Zeile: 2 + 9 + 3 = 14. Summe: 29."
+   }
+  },
+  {
+   "id": "biophysique-21-0011",
+   "chapter": {
+    "fr": "Rétroprojection filtrée discrète et choix du filtre",
+    "en": "Discrete filtered back-projection and choice of filter",
+    "de": "Diskrete gefilterte Rückprojektion und Filterwahl"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Compromis permanent entre bruit et netteté.",
+    "en": "A permanent trade-off between noise and sharpness.",
+    "de": "Ständiger Kompromiss zwischen Rauschen und Schärfe."
+   },
+   "stem": {
+    "fr": "Concernant les filtres de reconstruction :",
+    "en": "Regarding reconstruction filters:",
+    "de": "Zu den Rekonstruktionsfiltern:"
+   },
+   "options": [
+    {
+     "fr": "Le filtre rampe amplifie le bruit.",
+     "en": "The ramp filter amplifies noise.",
+     "de": "Das Rampenfilter verstärkt das Rauschen."
+    },
+    {
+     "fr": "Le filtre de Parzen est celui qui lisse le plus.",
+     "en": "The Parzen filter smooths the most.",
+     "de": "Das Parzen-Filter glättet am stärksten."
+    },
+    {
+     "fr": "Abaisser la fréquence de coupure rend les contours plus nets.",
+     "en": "Lowering the cut-off frequency makes edges sharper.",
+     "de": "Eine niedrigere Grenzfrequenz macht die Konturen schärfer."
+    },
+    {
+     "fr": "Une rampe coupée brutalement produit des oscillations sur l’image.",
+     "en": "A ramp cut off abruptly produces oscillations in the image.",
+     "de": "Eine abrupt abgeschnittene Rampe erzeugt Schwingungen im Bild."
+    },
+    {
+     "fr": "Il existe un filtre idéal qui reproduit exactement le cas continu.",
+     "en": "There is an ideal filter that exactly reproduces the continuous case.",
+     "de": "Es gibt ein ideales Filter, das den kontinuierlichen Fall exakt wiedergibt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : il renforce les hautes fréquences.",
+     "en": "True: it boosts high frequencies.",
+     "de": "Richtig: es verstärkt hohe Frequenzen."
+    },
+    {
+     "fr": "Vrai : c’est le plus atténuant des quatre.",
+     "en": "True: it attenuates most of the four.",
+     "de": "Richtig: es dämpft von den vieren am stärksten."
+    },
+    {
+     "fr": "Faux : l’image est lissée, les contours s’estompent.",
+     "en": "False: the image is smoothed, edges fade.",
+     "de": "Falsch: das Bild wird geglättet, Konturen verschwimmen."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : aucun filtre n’est parfait.",
+     "en": "False: no filter is perfect.",
+     "de": "Falsch: kein Filter ist perfekt."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0012",
+   "chapter": {
+    "fr": "Rétroprojection filtrée discrète et choix du filtre",
+    "en": "Discrete filtered back-projection and choice of filter",
+    "de": "Diskrete gefilterte Rückprojektion und Filterwahl"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le nombre de directions doit croître avec la taille de l’image.",
+    "en": "The number of directions must grow with image size.",
+    "de": "Die Zahl der Richtungen muss mit der Bildgröße wachsen."
+   },
+   "prompt": {
+    "fr": "Combien de projections faut-il au minimum, en théorie, pour reconstruire correctement une image 320 × 320 par rétroprojection filtrée ? (arrondir à l’entier supérieur)",
+    "en": "How many projections are needed at least, in theory, to reconstruct a 320 × 320 image correctly by filtered back-projection? (round up)",
+    "de": "Wie viele Projektionen braucht man theoretisch mindestens, um ein 320 × 320-Bild durch gefilterte Rückprojektion korrekt zu rekonstruieren? (aufrunden)"
+   },
+   "answer": 503,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "πN/2 = 3,1416 × 320 / 2 ≈ 502,7 → 503 projections.",
+    "en": "πN/2 = 3.1416 × 320 / 2 ≈ 502.7 → 503 projections.",
+    "de": "πN/2 = 3,1416 × 320 / 2 ≈ 502,7 → 503 Projektionen."
+   }
+  },
+  {
+   "id": "biophysique-21-0013",
+   "chapter": {
+    "fr": "Rétroprojection filtrée discrète et choix du filtre",
+    "en": "Discrete filtered back-projection and choice of filter",
+    "de": "Diskrete gefilterte Rückprojektion und Filterwahl"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le vocabulaire de base de la rétroprojection filtrée.",
+    "en": "The basic vocabulary of filtered back-projection.",
+    "de": "Grundvokabular der gefilterten Rückprojektion."
+   },
+   "prompt": {
+    "fr": "Associer chaque terme à sa signification.",
+    "en": "Match each term with its meaning.",
+    "de": "Ordne jedem Begriff seine Bedeutung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Épandage",
+      "en": "Smearing",
+      "de": "Verschmieren"
+     },
+     "right": {
+      "fr": "étaler une valeur de projection sur tous les pixels de sa bande",
+      "en": "spreading a projection value over all the pixels of its strip",
+      "de": "einen Projektionswert über alle Pixel seines Streifens verteilen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Filtre rampe",
+      "en": "Ramp filter",
+      "de": "Rampenfilter"
+     },
+     "right": {
+      "fr": "multiplication par la distance à l’origine dans l’espace de Fourier",
+      "en": "multiplication by the distance from the origin in Fourier space",
+      "de": "Multiplikation mit dem Ursprungsabstand im Fourier-Raum"
+     }
+    },
+    {
+     "left": {
+      "fr": "Fréquence de coupure",
+      "en": "Cut-off frequency",
+      "de": "Grenzfrequenz"
+     },
+     "right": {
+      "fr": "fréquence la plus élevée conservée par le filtre",
+      "en": "highest frequency kept by the filter",
+      "de": "höchste vom Filter durchgelassene Frequenz"
+     }
+    },
+    {
+     "left": {
+      "fr": "FFT",
+      "en": "FFT",
+      "de": "FFT"
+     },
+     "right": {
+      "fr": "algorithme rapide de transformée de Fourier discrète",
+      "en": "fast algorithm for the discrete Fourier transform",
+      "de": "schneller Algorithmus der diskreten Fourier-Transformation"
+     }
+    },
+    {
+     "left": {
+      "fr": "Déconvolution",
+      "en": "Deconvolution",
+      "de": "Entfaltung"
+     },
+     "right": {
+      "fr": "opération qui annule l’effet d’une convolution",
+      "en": "operation that undoes the effect of a convolution",
+      "de": "Operation, die die Wirkung einer Faltung aufhebt"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0014",
+   "chapter": {
+    "fr": "Approche algébrique et méthodes itératives",
+    "en": "Algebraic approach and iterative methods",
+    "de": "Algebraischer Ansatz und iterative Verfahren"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Une inconnue par pixel.",
+    "en": "One unknown per pixel.",
+    "de": "Eine Unbekannte pro Pixel."
+   },
+   "prompt": {
+    "fr": "Dans l’approche algébrique, combien d’inconnues comporte la reconstruction d’une image 128 × 128 ?",
+    "en": "In the algebraic approach, how many unknowns does the reconstruction of a 128 × 128 image involve?",
+    "de": "Wie viele Unbekannte hat beim algebraischen Ansatz die Rekonstruktion eines 128 × 128-Bildes?"
+   },
+   "answer": 16384,
+   "unit": "",
+   "tol": 0,
+   "steps": {
+    "fr": "N² = 128 × 128 = 16 384.",
+    "en": "N² = 128 × 128 = 16,384.",
+    "de": "N² = 128 × 128 = 16 384."
+   }
+  },
+  {
+   "id": "biophysique-21-0015",
+   "chapter": {
+    "fr": "Approche algébrique et méthodes itératives",
+    "en": "Algebraic approach and iterative methods",
+    "de": "Algebraischer Ansatz und iterative Verfahren"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On recommence jusqu’à ce que l’écart soit assez petit.",
+    "en": "This is repeated until the discrepancy is small enough.",
+    "de": "Das wird wiederholt, bis die Abweichung klein genug ist."
+   },
+   "prompt": {
+    "fr": "Ordonner les étapes d’un cycle de reconstruction itérative.",
+    "en": "Order the steps of one cycle of iterative reconstruction.",
+    "de": "Ordne die Schritte eines Zyklus der iterativen Rekonstruktion."
+   },
+   "steps": [
+    {
+     "fr": "Partir d’une image estimée",
+     "en": "Start from an estimated image",
+     "de": "Von einem geschätzten Bild ausgehen"
+    },
+    {
+     "fr": "Simuler ses projections",
+     "en": "Simulate its projections",
+     "de": "Seine Projektionen simulieren"
+    },
+    {
+     "fr": "Les comparer aux projections mesurées",
+     "en": "Compare them with the measured projections",
+     "de": "Mit den gemessenen Projektionen vergleichen"
+    },
+    {
+     "fr": "Modifier l’image pour réduire l’écart",
+     "en": "Modify the image to reduce the discrepancy",
+     "de": "Das Bild ändern, um die Abweichung zu verringern"
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0016",
+   "chapter": {
+    "fr": "Approche algébrique et méthodes itératives",
+    "en": "Algebraic approach and iterative methods",
+    "de": "Algebraischer Ansatz und iterative Verfahren"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L’itératif échange du temps de calcul contre un modèle plus réaliste de l’acquisition.",
+    "en": "Iterative methods trade computing time for a more realistic acquisition model.",
+    "de": "Iterative Verfahren tauschen Rechenzeit gegen ein realistischeres Aufnahmemodell."
+   },
+   "stem": {
+    "fr": "Les méthodes itératives de reconstruction :",
+    "en": "Iterative reconstruction methods:",
+    "de": "Iterative Rekonstruktionsverfahren:"
+   },
+   "options": [
+    {
+     "fr": "partent d’une image a priori, par exemple uniforme.",
+     "en": "start from an a priori image, for example uniform.",
+     "de": "gehen von einem A-priori-Bild aus, z. B. gleichmäßig."
+    },
+    {
+     "fr": "exigent peu de calcul.",
+     "en": "require little computation.",
+     "de": "erfordern wenig Rechenaufwand."
+    },
+    {
+     "fr": "permettent d’intégrer facilement l’atténuation et la réponse du détecteur.",
+     "en": "make it easy to include attenuation and detector response.",
+     "de": "erlauben es, Schwächung und Detektorantwort leicht einzubeziehen."
+    },
+    {
+     "fr": "sont utiles parce que le système linéaire est trop grand pour être résolu directement.",
+     "en": "are useful because the linear system is too large to be solved directly.",
+     "de": "sind nützlich, weil das lineare System für eine direkte Lösung zu groß ist."
+    },
+    {
+     "fr": "ont théoriquement une solution exacte dès que T ≥ N.",
+     "en": "theoretically have an exact solution as soon as T ≥ N.",
+     "de": "haben theoretisch eine exakte Lösung, sobald T ≥ N."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : elles sont gourmandes en calcul.",
+     "en": "False: they are computation-hungry.",
+     "de": "Falsch: sie sind rechenintensiv."
+    },
+    {
+     "fr": "Vrai : c’est leur principal avantage.",
+     "en": "True: this is their main advantage.",
+     "de": "Richtig: das ist ihr Hauptvorteil."
+    },
+    {
+     "fr": "Vrai : N² inconnues.",
+     "en": "True: N² unknowns.",
+     "de": "Richtig: N² Unbekannte."
+    },
+    {
+     "fr": "Vrai : T × N équations pour N² inconnues.",
+     "en": "True: T × N equations for N² unknowns.",
+     "de": "Richtig: T × N Gleichungen für N² Unbekannte."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0017",
+   "chapter": {
+    "fr": "Autres plans de coupe, applications et limites",
+    "en": "Other slice planes, applications and limits",
+    "de": "Andere Schnittebenen, Anwendungen und Grenzen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Scanner et tomoscintigraphie partagent la reconstruction ; l’IRM suit en général une autre voie.",
+    "en": "CT and emission tomography share reconstruction; MRI generally follows another route.",
+    "de": "CT und Emissionstomographie teilen die Rekonstruktion; die MRT geht meist einen anderen Weg."
+   },
+   "stem": {
+    "fr": "Applications de la reconstruction tomographique :",
+    "en": "Applications of tomographic reconstruction:",
+    "de": "Anwendungen der tomographischen Rekonstruktion:"
+   },
+   "options": [
+    {
+     "fr": "Le scanner X cartographie les coefficients d’atténuation linéaires.",
+     "en": "X-ray CT maps linear attenuation coefficients.",
+     "de": "Das Röntgen-CT kartiert lineare Schwächungskoeffizienten."
+    },
+    {
+     "fr": "Les scanners actuels utilisent une projection en éventail.",
+     "en": "Current CT scanners use a fan-beam projection.",
+     "de": "Heutige CT-Geräte nutzen eine Fächerprojektion."
+    },
+    {
+     "fr": "En tomoscintigraphie, l’atténuation des γ complique le problème inverse.",
+     "en": "In emission tomography, γ attenuation complicates the inverse problem.",
+     "de": "In der Emissionstomographie erschwert die γ-Schwächung das inverse Problem."
+    },
+    {
+     "fr": "L’IRM repose le plus souvent sur la rétroprojection filtrée.",
+     "en": "MRI relies most often on filtered back-projection.",
+     "de": "Die MRT beruht meist auf gefilterter Rückprojektion."
+    },
+    {
+     "fr": "Une coupe sagittale peut être formée en regroupant des lignes homologues de coupes transversales.",
+     "en": "A sagittal slice can be formed by grouping corresponding rows of transverse slices.",
+     "de": "Eine Sagittalschicht lässt sich aus entsprechenden Zeilen der Transversalschichten zusammensetzen."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : avec une rangée de détecteurs.",
+     "en": "True: with a row of detectors.",
+     "de": "Richtig: mit einer Detektorzeile."
+    },
+    {
+     "fr": "Vrai : d’où l’intérêt des méthodes algébriques.",
+     "en": "True: hence the value of algebraic methods.",
+     "de": "Richtig: daher der Nutzen algebraischer Verfahren."
+    },
+    {
+     "fr": "Faux : elle utilise en général un codage multiple du signal.",
+     "en": "False: it generally uses multiple encoding of the signal.",
+     "de": "Falsch: sie nutzt meist eine Mehrfachkodierung des Signals."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-21-0018",
+   "chapter": {
+    "fr": "Autres plans de coupe, applications et limites",
+    "en": "Other slice planes, applications and limits",
+    "de": "Andere Schnittebenen, Anwendungen und Grenzen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les sauts très brusques du signal demandent des fréquences que le spectre tronqué ne contient pas : il en résulte des artefacts.",
+    "en": "Very abrupt jumps in the signal require frequencies that the truncated spectrum does not contain: artefacts result.",
+    "de": "Sehr abrupte Signalsprünge erfordern Frequenzen, die das abgeschnittene Spektrum nicht enthält: Es entstehen Artefakte."
+   },
+   "statement": {
+    "fr": "Une prothèse métallique dégrade fortement une image de scanner parce que le filtrage, limité en fréquences, gère mal les discontinuités brutales.",
+    "en": "A metal prosthesis severely degrades a CT image because band-limited filtering handles abrupt discontinuities poorly.",
+    "de": "Eine Metallprothese verschlechtert ein CT-Bild stark, weil die bandbegrenzte Filterung abrupte Sprünge schlecht verarbeitet."
+   },
+   "answer": true
+  },
+  {
+   "id": "biophysique-21-0019",
+   "chapter": {
+    "fr": "Autres plans de coupe, applications et limites",
+    "en": "Other slice planes, applications and limits",
+    "de": "Andere Schnittebenen, Anwendungen und Grenzen"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Limites à la fois théoriques et pratiques.",
+    "en": "Limits both theoretical and practical.",
+    "de": "Sowohl theoretische als auch praktische Grenzen."
+   },
+   "front": {
+    "fr": "Citer quatre limites de la tomographie numérisée.",
+    "en": "Name four limits of computed tomography.",
+    "de": "Nenne vier Grenzen der Computertomographie."
+   },
+   "back": {
+    "fr": "Nombre fini de projections (résolution bornée, ≈ 0,3 mm au scanner) ; erreurs d’arrondi et troncature du spectre (oscillations, moiré) ; artefacts dus aux discontinuités (métal) ; échantillonnage non uniforme (diffusion, atténuation) et mouvements du patient.",
+    "en": "Finite number of projections (bounded resolution, ≈ 0.3 mm in CT); rounding errors and spectrum truncation (oscillations, moiré); artefacts due to discontinuities (metal); non-uniform sampling (scatter, attenuation) and patient motion.",
+    "de": "Endliche Projektionszahl (begrenzte Auflösung, ≈ 0,3 mm im CT); Rundungsfehler und Spektrumsabschneidung (Schwingungen, Moiré); Artefakte durch Sprünge (Metall); ungleichmäßige Abtastung (Streuung, Schwächung) und Patientenbewegung."
+   }
+  }
+ ]
+}

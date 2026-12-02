@@ -1,0 +1,3875 @@
+{
+ "id": "biophysique-24",
+ "file": "Biophysique (4e éd.) — Chapitre 24 — Imagerie Par Ultrasons",
+ "collection": "livres",
+ "book": {
+  "id": "biophysique",
+  "title": "Biophysique (4e éd.)",
+  "n": 24
+ },
+ "subject": "physique",
+ "kind": "livre",
+ "title": {
+  "fr": "Imagerie par ultrasons",
+  "en": "Ultrasound imaging",
+  "de": "Ultraschallbildgebung"
+ },
+ "keypoints": [
+  {
+   "fr": "Ultrasons : ondes mécaniques longitudinales de 20 kHz à 200 MHz ; λ = C/ν, C ≈ 1 540 m·s⁻¹ dans les tissus mous.",
+   "en": "Ultrasound: longitudinal mechanical waves from 20 kHz to 200 MHz; λ = C/ν, C ≈ 1,540 m·s⁻¹ in soft tissue.",
+   "de": "Ultraschall: longitudinale mechanische Wellen von 20 kHz bis 200 MHz; λ = C/ν, C ≈ 1 540 m·s⁻¹ in Weichteilen."
+  },
+  {
+   "fr": "Impédance Z = ρC ; à une interface R = (Z₂ − Z₁)²/(Z₂ + Z₁)², indépendant du sens de traversée.",
+   "en": "Impedance Z = ρC; at an interface R = (Z₂ − Z₁)²/(Z₂ + Z₁)², independent of the direction of crossing.",
+   "de": "Impedanz Z = ρC; an einer Grenzfläche R = (Z₂ − Z₁)²/(Z₂ + Z₁)², unabhängig von der Durchtrittsrichtung."
+  },
+  {
+   "fr": "L’air renvoie 99,9 % du faisceau : gel indispensable, poumon inexplorable.",
+   "en": "Air sends back 99.9 % of the beam: gel is indispensable, lung cannot be explored.",
+   "de": "Luft wirft 99,9 % des Bündels zurück: Gel unverzichtbar, Lunge nicht untersuchbar."
+  },
+  {
+   "fr": "Atténuation en dB = α·x ; dans les tissus mous α ≈ 1 dB·cm⁻¹ par MHz ; l’écho subit l’aller et le retour.",
+   "en": "Attenuation in dB = α·x; in soft tissue α ≈ 1 dB·cm⁻¹ per MHz; the echo suffers both the outward and return trip.",
+   "de": "Abschwächung in dB = α·x; in Weichteilen α ≈ 1 dB·cm⁻¹ pro MHz; das Echo erleidet Hin- und Rückweg."
+  },
+  {
+   "fr": "Le transducteur piézo-électrique émet et reçoit ; Q = ν₀/Δν ; un Q faible donne une impulsion brève.",
+   "en": "The piezoelectric transducer emits and receives; Q = ν₀/Δν; a low Q gives a short pulse.",
+   "de": "Der piezoelektrische Wandler sendet und empfängt; Q = ν₀/Δν; niedriges Q ergibt einen kurzen Impuls."
+  },
+  {
+   "fr": "Faisceau : zone de Fresnel jusqu’à z₀ = D²/4λ₀, puis divergence (sin θ ≈ 1,2 λ₀/D).",
+   "en": "Beam: Fresnel zone up to z₀ = D²/4λ₀, then divergence (sin θ ≈ 1.2 λ₀/D).",
+   "de": "Bündel: Nahfeld bis z₀ = D²/4λ₀, danach Divergenz (sin θ ≈ 1,2 λ₀/D)."
+  },
+  {
+   "fr": "Les barrettes focalisent électroniquement par des retards entre éléments, à l’émission et à la réception.",
+   "en": "Arrays focus electronically through delays between elements, in emission and reception.",
+   "de": "Arrays fokussieren elektronisch über Verzögerungen zwischen den Elementen, beim Senden und Empfangen."
+  },
+  {
+   "fr": "Résolution axiale Δx = Qλ₀ ; latérale δ ≈ 2,44 fλ₀/D ; profondeur de champ ≈ 3f²λ₀/D² ; pénétration ≈ 40/ν(MHz) cm.",
+   "en": "Axial resolution Δx = Qλ₀; lateral δ ≈ 2.44 fλ₀/D; depth of field ≈ 3f²λ₀/D²; penetration ≈ 40/ν(MHz) cm.",
+   "de": "Axiale Auflösung Δx = Qλ₀; lateral δ ≈ 2,44 fλ₀/D; Schärfentiefe ≈ 3f²λ₀/D²; Eindringtiefe ≈ 40/ν(MHz) cm."
+  },
+  {
+   "fr": "Haute fréquence = image fine mais peu profonde : 3,5–5 MHz abdomen, 5–10 MHz organes superficiels, 10–15 MHz œil.",
+   "en": "High frequency = fine but shallow image: 3.5–5 MHz abdomen, 5–10 MHz superficial organs, 10–15 MHz eye.",
+   "de": "Hohe Frequenz = feines, aber flaches Bild: 3,5–5 MHz Abdomen, 5–10 MHz oberflächliche Organe, 10–15 MHz Auge."
+  },
+  {
+   "fr": "Le gain en profondeur amplifie les échos tardifs ; il explique le renforcement derrière un kyste.",
+   "en": "Depth gain amplifies late echoes; it explains the enhancement behind a cyst.",
+   "de": "Der Tiefenausgleich verstärkt späte Echos; er erklärt die Verstärkung hinter einer Zyste."
+  },
+  {
+   "fr": "Cadence d’images limitée par l’aller-retour : 2·N·L·Z ≤ C.",
+   "en": "Frame rate limited by the round trip: 2·N·L·Z ≤ C.",
+   "de": "Bildrate durch den Hin- und Rückweg begrenzt: 2·N·L·Z ≤ C."
+  },
+  {
+   "fr": "Modes : A (courbe), B (brillance), TM (mouvement, cardiologie), B temps réel (image d’un plan).",
+   "en": "Modes: A (curve), B (brightness), TM (motion, cardiology), real-time B (image of a plane).",
+   "de": "Modi: A (Kurve), B (Helligkeit), TM (Bewegung, Kardiologie), Echtzeit-B (Bild einer Ebene)."
+  },
+  {
+   "fr": "Doppler : Δν/ν₀ = −2V·cos θ/C ; continu (non localisé), pulsé (localisé, aliasing), couleur, énergie.",
+   "en": "Doppler: Δν/ν₀ = −2V·cos θ/C; continuous (not localised), pulsed (localised, aliasing), colour, power.",
+   "de": "Doppler: Δν/ν₀ = −2V·cos θ/C; CW (nicht lokalisiert), gepulst (lokalisiert, Aliasing), Farbe, Power."
+  },
+  {
+   "fr": "Examen non ionisant et inoffensif aux intensités diagnostiques, mais très dépendant de l’opérateur.",
+   "en": "A non-ionising examination, harmless at diagnostic intensities, but highly operator-dependent.",
+   "de": "Nicht ionisierende, bei diagnostischen Intensitäten unschädliche Untersuchung, aber stark untersucherabhängig."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "Imagerie par ultrasons",
+   "en": "Ultrasound imaging",
+   "de": "Ultraschallbildgebung"
+  },
+  "intro": {
+   "fr": "L’échographie fabrique des images avec des ondes sonores de très haute fréquence : on envoie une impulsion brève, on écoute les échos renvoyés par les tissus et l’on déduit la profondeur des structures du temps de retour. Elle distingue très bien les tissus mous, ne délivre aucun rayonnement ionisant et coûte peu, d’où sa place en obstétrique, en cardiologie et dans bien d’autres disciplines. Avec l’effet Doppler, elle mesure en plus la vitesse du sang. Ce chapitre explique la physique des ultrasons, les sondes, les réglages qui fixent la qualité de l’image, les modes d’examen et les limites de la méthode.",
+   "en": "Ultrasonography builds images from sound waves of very high frequency: a short pulse is sent, the echoes returned by the tissues are listened to, and the depth of each structure is deduced from the return time. It separates soft tissues very well, delivers no ionising radiation and is cheap, hence its place in obstetrics, cardiology and many other fields. With the Doppler effect it also measures blood velocity. This chapter explains the physics of ultrasound, the probes, the settings that determine image quality, the examination modes and the limits of the method.",
+   "de": "Die Sonographie erzeugt Bilder mit Schallwellen sehr hoher Frequenz: Man sendet einen kurzen Impuls, registriert die von den Geweben zurückgeworfenen Echos und leitet aus der Laufzeit die Tiefe der Strukturen ab. Sie unterscheidet Weichteile sehr gut, kommt ohne ionisierende Strahlung aus und ist preiswert – daher ihre Rolle in Geburtshilfe, Kardiologie und vielen anderen Fächern. Mit dem Doppler-Effekt misst sie zusätzlich die Blutgeschwindigkeit. Das Kapitel erklärt die Physik des Ultraschalls, die Schallköpfe, die Einstellungen, die die Bildqualität bestimmen, die Untersuchungsmodi und die Grenzen der Methode."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Nature des ultrasons et grandeurs de base",
+     "en": "Nature of ultrasound and basic quantities",
+     "de": "Natur des Ultraschalls und Grundgrößen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un ultrason (US) est une onde acoustique dont la fréquence va de 20 kHz à 200 MHz. En dessous, de 16 Hz environ à 20 kHz, on parle de sons : c’est ce qu’entend une oreille jeune. Au-dessus de 200 MHz viennent les hypersons.",
+       "en": "An ultrasound (US) wave is an acoustic wave whose frequency lies between 20 kHz and 200 MHz. Below, from about 16 Hz to 20 kHz, we speak of sounds: this is what a young ear hears. Above 200 MHz come hypersounds.",
+       "de": "Ultraschall (US) ist eine akustische Welle mit einer Frequenz zwischen 20 kHz und 200 MHz. Darunter, von etwa 16 Hz bis 20 kHz, spricht man von Schall: Das hört ein junges Ohr. Oberhalb von 200 MHz folgt der Hyperschall."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Domaines de fréquence des ondes acoustiques (borne supérieure, échelle log)",
+       "en": "Frequency ranges of acoustic waves (upper limit, log scale)",
+       "de": "Frequenzbereiche akustischer Wellen (Obergrenze, log. Skala)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Limite basse des sons audibles",
+         "en": "Lower limit of audible sound",
+         "de": "Untergrenze des Hörschalls"
+        },
+        "value": 16,
+        "unit": "Hz"
+       },
+       {
+        "label": {
+         "fr": "Fin des sons, début des ultrasons",
+         "en": "End of sound, start of ultrasound",
+         "de": "Ende des Hörschalls, Beginn des Ultraschalls"
+        },
+        "value": 20000,
+        "unit": "Hz"
+       },
+       {
+        "label": {
+         "fr": "Échographie abdominale (3,5 MHz)",
+         "en": "Abdominal ultrasound (3.5 MHz)",
+         "de": "Abdomensonographie (3,5 MHz)"
+        },
+        "value": 3500000,
+        "unit": "Hz"
+       },
+       {
+        "label": {
+         "fr": "Échographie de l’œil (15 MHz)",
+         "en": "Eye ultrasound (15 MHz)",
+         "de": "Augensonographie (15 MHz)"
+        },
+        "value": 15000000,
+        "unit": "Hz"
+       },
+       {
+        "label": {
+         "fr": "Fin des ultrasons, début des hypersons",
+         "en": "End of ultrasound, start of hypersound",
+         "de": "Ende des Ultraschalls, Beginn des Hyperschalls"
+        },
+        "value": 200000000,
+        "unit": "Hz"
+       }
+      ],
+      "log": true
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Aux fréquences de l’imagerie, rien ne distingue physiquement un ultrason d’un son ordinaire. C’est une onde élastique longitudinale : les particules du milieu oscillent dans la direction de propagation et transmettent leur mouvement à leurs voisines. Il faut donc un milieu matériel élastique (solide, liquide ou gaz) ; dans le vide, pas d’ultrasons.",
+       "en": "At imaging frequencies nothing physically distinguishes ultrasound from ordinary sound. It is a longitudinal elastic wave: the particles of the medium oscillate along the direction of propagation and pass their motion on to their neighbours. A material elastic medium (solid, liquid or gas) is therefore required; in a vacuum there is no ultrasound.",
+       "de": "Bei den Frequenzen der Bildgebung unterscheidet sich Ultraschall physikalisch nicht von gewöhnlichem Schall. Es ist eine longitudinale elastische Welle: Die Teilchen des Mediums schwingen in Ausbreitungsrichtung und geben ihre Bewegung an die Nachbarn weiter. Nötig ist daher ein elastisches materielles Medium (fest, flüssig oder gasförmig); im Vakuum gibt es keinen Ultraschall."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux propriétés rendent les US utiles en médecine : ils se propagent dans les tissus, et ils sont en partie renvoyés chaque fois qu’ils franchissent une frontière entre deux milieux qui ne les conduisent pas de la même façon.",
+       "en": "Two properties make US useful in medicine: it propagates through tissues, and part of it is sent back each time it crosses a boundary between two media that do not conduct it in the same way.",
+       "de": "Zwei Eigenschaften machen US medizinisch nutzbar: Er breitet sich im Gewebe aus, und ein Teil wird jedes Mal zurückgeworfen, wenn er eine Grenze zwischen zwei Medien mit unterschiedlichem Schallverhalten überschreitet."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "λ = C / ν     Z = ρ·C = p / (2πν·a)     I = p² / (2Z)",
+      "where": [
+       {
+        "sym": "ν",
+        "text": {
+         "fr": "fréquence (Hz)",
+         "en": "frequency (Hz)",
+         "de": "Frequenz (Hz)"
+        }
+       },
+       {
+        "sym": "C",
+        "text": {
+         "fr": "célérité du son dans le milieu (m·s⁻¹) ; environ 1 540 m·s⁻¹ dans les tissus mous",
+         "en": "speed of sound in the medium (m·s⁻¹); about 1,540 m·s⁻¹ in soft tissue",
+         "de": "Schallgeschwindigkeit im Medium (m·s⁻¹); etwa 1 540 m·s⁻¹ in Weichteilen"
+        }
+       },
+       {
+        "sym": "λ",
+        "text": {
+         "fr": "longueur d’onde (m)",
+         "en": "wavelength (m)",
+         "de": "Wellenlänge (m)"
+        }
+       },
+       {
+        "sym": "ρ",
+        "text": {
+         "fr": "masse volumique du milieu (kg·m⁻³)",
+         "en": "density of the medium (kg·m⁻³)",
+         "de": "Dichte des Mediums (kg·m⁻³)"
+        }
+       },
+       {
+        "sym": "a",
+        "text": {
+         "fr": "amplitude du déplacement des particules (m)",
+         "en": "amplitude of particle displacement (m)",
+         "de": "Amplitude der Teilchenauslenkung (m)"
+        }
+       },
+       {
+        "sym": "p",
+        "text": {
+         "fr": "amplitude de la pression acoustique (Pa)",
+         "en": "amplitude of the acoustic pressure (Pa)",
+         "de": "Amplitude des Schalldrucks (Pa)"
+        }
+       },
+       {
+        "sym": "Z",
+        "text": {
+         "fr": "impédance acoustique (kg·m⁻²·s⁻¹, ou rayl)",
+         "en": "acoustic impedance (kg·m⁻²·s⁻¹, or rayl)",
+         "de": "akustische Impedanz (kg·m⁻²·s⁻¹ bzw. Rayl)"
+        }
+       },
+       {
+        "sym": "I",
+        "text": {
+         "fr": "intensité acoustique (W·m⁻²)",
+         "en": "acoustic intensity (W·m⁻²)",
+         "de": "Schallintensität (W·m⁻²)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Le déplacement s’écrit u(x,t) = a·cos[2πν(t − x/C)] ; la pression acoustique a la même forme mais est déphasée de π/2 (un quart de période).",
+       "en": "The displacement is u(x,t) = a·cos[2πν(t − x/C)]; the acoustic pressure has the same form but is shifted in phase by π/2 (a quarter period).",
+       "de": "Die Auslenkung lautet u(x,t) = a·cos[2πν(t − x/C)]; der Schalldruck hat dieselbe Form, ist aber um π/2 (eine Viertelperiode) phasenverschoben."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "À retenir : l’intensité varie comme le carré de la pression acoustique, et l’impédance Z = ρC résume la « résistance » d’un milieu au passage du son. Ce sont les différences de Z qui créent les échos.",
+       "en": "Remember: intensity varies as the square of the acoustic pressure, and the impedance Z = ρC sums up the 'resistance' of a medium to the passage of sound. Differences in Z are what create echoes.",
+       "de": "Merke: Die Intensität wächst mit dem Quadrat des Schalldrucks, und die Impedanz Z = ρC fasst den „Widerstand“ eines Mediums gegen den Schalldurchgang zusammen. Unterschiede in Z erzeugen die Echos."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Réflexion et réfraction aux interfaces",
+     "en": "Reflection and refraction at interfaces",
+     "de": "Reflexion und Brechung an Grenzflächen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Quand le faisceau arrive sur la frontière entre un milieu 1 (célérité C₁, impédance Z₁) et un milieu 2 (C₂, Z₂), son énergie se partage : une part repart dans le milieu 1 (onde réfléchie), le reste continue dans le milieu 2 (onde transmise). Les angles, mesurés par rapport à la perpendiculaire à l’interface, suivent les relations de Snell, jumelles des lois de Descartes de l’optique.",
+       "en": "When the beam reaches the boundary between medium 1 (speed C₁, impedance Z₁) and medium 2 (C₂, Z₂), its energy is shared: part goes back into medium 1 (reflected wave), the rest continues into medium 2 (transmitted wave). The angles, measured from the perpendicular to the interface, follow Snell’s relations, the twins of the Snell–Descartes laws of optics.",
+       "de": "Trifft das Bündel auf die Grenze zwischen Medium 1 (Schallgeschwindigkeit C₁, Impedanz Z₁) und Medium 2 (C₂, Z₂), teilt sich seine Energie: Ein Teil läuft ins Medium 1 zurück (reflektierte Welle), der Rest läuft im Medium 2 weiter (transmittierte Welle). Die Winkel, gemessen zum Lot auf die Grenzfläche, folgen den Snellius-Beziehungen, dem Gegenstück zum Brechungsgesetz der Optik."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Partage du faisceau à une interface",
+       "en": "Splitting of the beam at an interface",
+       "de": "Aufteilung des Bündels an einer Grenzfläche"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"20\" y=\"20\" width=\"280\" height=\"260\"/><rect class=\"f2\" opacity=\"0.35\" x=\"300\" y=\"20\" width=\"280\" height=\"260\"/><line class=\"s\" x1=\"300\" y1=\"20\" x2=\"300\" y2=\"280\" stroke-width=\"3\"/><line class=\"s\" x1=\"80\" y1=\"150\" x2=\"520\" y2=\"150\" stroke-dasharray=\"6 5\"/><line class=\"s\" x1=\"110\" y1=\"60\" x2=\"300\" y2=\"150\" stroke-width=\"3\"/><polygon class=\"f1\" points=\"300,150 280,133 274,147\"/><line class=\"s\" x1=\"300\" y1=\"150\" x2=\"110\" y2=\"240\" stroke-width=\"2\"/><polygon class=\"f1\" points=\"110,240 130,223 136,237\"/><line class=\"s\" x1=\"300\" y1=\"150\" x2=\"500\" y2=\"210\" stroke-width=\"2.5\"/><polygon class=\"f1\" points=\"500,210 478,196 474,211\"/><text class=\"t\" x=\"40\" y=\"45\" font-size=\"15\" data-k=\"m1\"></text><text class=\"t\" x=\"420\" y=\"45\" font-size=\"15\" data-k=\"m2\"></text><text class=\"t\" x=\"110\" y=\"85\" font-size=\"14\" data-k=\"inc\"></text><text class=\"t\" x=\"110\" y=\"265\" font-size=\"14\" data-k=\"ref\"></text><text class=\"t\" x=\"400\" y=\"235\" font-size=\"14\" data-k=\"tra\"></text><text class=\"t\" x=\"225\" y=\"140\" font-size=\"14\">i</text><text class=\"t\" x=\"225\" y=\"172\" font-size=\"14\">r</text><text class=\"t\" x=\"365\" y=\"166\" font-size=\"14\">t</text><text class=\"tm\" x=\"430\" y=\"145\" font-size=\"12\" data-k=\"nor\"></text></svg>",
+      "labels": {
+       "m1": {
+        "fr": "Milieu 1 : C₁, Z₁",
+        "en": "Medium 1: C₁, Z₁",
+        "de": "Medium 1: C₁, Z₁"
+       },
+       "m2": {
+        "fr": "Milieu 2 : C₂, Z₂",
+        "en": "Medium 2: C₂, Z₂",
+        "de": "Medium 2: C₂, Z₂"
+       },
+       "inc": {
+        "fr": "onde incidente Iᵢ",
+        "en": "incident wave Iᵢ",
+        "de": "einfallende Welle Iᵢ"
+       },
+       "ref": {
+        "fr": "onde réfléchie Iᵣ",
+        "en": "reflected wave Iᵣ",
+        "de": "reflektierte Welle Iᵣ"
+       },
+       "tra": {
+        "fr": "onde transmise Iₜ",
+        "en": "transmitted wave Iₜ",
+        "de": "transmittierte Welle Iₜ"
+       },
+       "nor": {
+        "fr": "normale",
+        "en": "normal",
+        "de": "Lot"
+       }
+      },
+      "caption": {
+       "fr": "Les angles i, r et t sont comptés à partir de la normale. Ici le faisceau transmis s’écarte de la normale, ce qui correspond à C₂ > C₁.",
+       "en": "Angles i, r and t are counted from the normal. Here the transmitted beam bends away from the normal, which corresponds to C₂ > C₁.",
+       "de": "Die Winkel i, r und t werden vom Lot aus gezählt. Hier wird das transmittierte Bündel vom Lot weg gebrochen, was C₂ > C₁ entspricht."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "i = r     sin i / C₁ = sin t / C₂     R = Iᵣ/Iᵢ = (Z₂ − Z₁)² / (Z₂ + Z₁)²     T = Iₜ/Iᵢ = 1 − R = 4·Z₁·Z₂ / (Z₁ + Z₂)²",
+      "where": [
+       {
+        "sym": "i, r, t",
+        "text": {
+         "fr": "angles d’incidence, de réflexion et de transmission",
+         "en": "angles of incidence, reflection and transmission",
+         "de": "Einfalls-, Reflexions- und Transmissionswinkel"
+        }
+       },
+       {
+        "sym": "R",
+        "text": {
+         "fr": "coefficient de réflexion en intensité",
+         "en": "intensity reflection coefficient",
+         "de": "Intensitäts-Reflexionskoeffizient"
+        }
+       },
+       {
+        "sym": "T",
+        "text": {
+         "fr": "fraction d’intensité transmise",
+         "en": "fraction of intensity transmitted",
+         "de": "transmittierter Intensitätsanteil"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Les expressions de R et T valent pour des angles petits (moins de 10° environ). En amplitude de pression, le rapport réfléchi/incident est (Z₂ − Z₁)/(Z₂ + Z₁) ; on l’élève au carré pour passer aux intensités. Iᵢ = Iᵣ + Iₜ traduit la conservation de l’énergie.",
+       "en": "The expressions for R and T hold for small angles (below about 10°). In pressure amplitude, the reflected/incident ratio is (Z₂ − Z₁)/(Z₂ + Z₁); it is squared to obtain intensities. Iᵢ = Iᵣ + Iₜ expresses energy conservation.",
+       "de": "Die Ausdrücke für R und T gelten für kleine Winkel (unter etwa 10°). Für die Druckamplitude ist das Verhältnis reflektiert/einfallend (Z₂ − Z₁)/(Z₂ + Z₁); für Intensitäten wird es quadriert. Iᵢ = Iᵣ + Iₜ drückt die Energieerhaltung aus."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "R est symétrique en Z₁ et Z₂ : traverser l’interface dans un sens ou dans l’autre donne la même fraction réfléchie. Si les impédances sont proches, R est minuscule et presque tout passe ; si elles sont très différentes, presque tout est renvoyé.",
+       "en": "R is symmetric in Z₁ and Z₂: crossing the interface one way or the other gives the same reflected fraction. If the impedances are close, R is tiny and almost everything passes; if they are very different, almost everything is sent back.",
+       "de": "R ist symmetrisch in Z₁ und Z₂: Die Durchtrittsrichtung ändert den reflektierten Anteil nicht. Liegen die Impedanzen dicht beieinander, ist R winzig und fast alles tritt durch; sind sie sehr verschieden, wird fast alles zurückgeworfen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Interface",
+        "en": "Interface",
+        "de": "Grenzfläche"
+       },
+       {
+        "fr": "Part réfléchie R",
+        "en": "Reflected fraction R",
+        "de": "Reflektierter Anteil R"
+       },
+       {
+        "fr": "Conséquence pratique",
+        "en": "Practical consequence",
+        "de": "Praktische Folge"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Tissu / air",
+         "en": "Tissue / air",
+         "de": "Gewebe / Luft"
+        },
+        {
+         "fr": "≈ 99,9 %",
+         "en": "≈ 99.9 %",
+         "de": "≈ 99,9 %"
+        },
+        {
+         "fr": "Mur quasi total : gel obligatoire, poumon inexplorable",
+         "en": "Almost total wall: gel is mandatory, lung cannot be explored",
+         "de": "Nahezu vollständige Wand: Gel nötig, Lunge nicht untersuchbar"
+        }
+       ],
+       [
+        {
+         "fr": "Muscle / os",
+         "en": "Muscle / bone",
+         "de": "Muskel / Knochen"
+        },
+        {
+         "fr": "≈ 30 %",
+         "en": "≈ 30 %",
+         "de": "≈ 30 %"
+        },
+        {
+         "fr": "Écho très fort, peu d’énergie au-delà",
+         "en": "Very strong echo, little energy beyond",
+         "de": "Sehr starkes Echo, wenig Energie dahinter"
+        }
+       ],
+       [
+        {
+         "fr": "Muscle / graisse",
+         "en": "Muscle / fat",
+         "de": "Muskel / Fett"
+        },
+        {
+         "fr": "≈ 1 %",
+         "en": "≈ 1 %",
+         "de": "≈ 1 %"
+        },
+        {
+         "fr": "Contour bien visible",
+         "en": "Clearly visible outline",
+         "de": "Gut sichtbare Kontur"
+        }
+       ],
+       [
+        {
+         "fr": "Muscle / sang",
+         "en": "Muscle / blood",
+         "de": "Muskel / Blut"
+        },
+        {
+         "fr": "≈ 0,1 %",
+         "en": "≈ 0.1 %",
+         "de": "≈ 0,1 %"
+        },
+        {
+         "fr": "Écho faible mais détectable",
+         "en": "Weak but detectable echo",
+         "de": "Schwaches, aber nachweisbares Echo"
+        }
+       ],
+       [
+        {
+         "fr": "Muscle / foie",
+         "en": "Muscle / liver",
+         "de": "Muskel / Leber"
+        },
+        {
+         "fr": "≈ 0,01 %",
+         "en": "≈ 0.01 %",
+         "de": "≈ 0,01 %"
+        },
+        {
+         "fr": "À la limite de ce que l’appareil distingue",
+         "en": "At the limit of what the machine can distinguish",
+         "de": "An der Nachweisgrenze des Geräts"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple chiffré : entre un tissu (Z ≈ 1,5 × 10⁶ rayl) et l’air (Z ≈ 425 rayl), T = 4·Z₁·Z₂/(Z₁ + Z₂)² vaut à peu près 1,1 × 10⁻³. Un millième seulement de l’énergie franchit la frontière. Voilà pourquoi on étale un gel entre la sonde et la peau (il chasse la mince lame d’air) et pourquoi le poumon aéré échappe à l’échographie.",
+       "en": "Worked example: between tissue (Z ≈ 1.5 × 10⁶ rayl) and air (Z ≈ 425 rayl), T = 4·Z₁·Z₂/(Z₁ + Z₂)² is roughly 1.1 × 10⁻³. Only one thousandth of the energy crosses the boundary. That is why a gel is spread between probe and skin (it drives out the thin air layer) and why the aerated lung escapes ultrasonography.",
+       "de": "Zahlenbeispiel: Zwischen Gewebe (Z ≈ 1,5 × 10⁶ Rayl) und Luft (Z ≈ 425 Rayl) beträgt T = 4·Z₁·Z₂/(Z₁ + Z₂)² ungefähr 1,1 × 10⁻³. Nur ein Tausendstel der Energie überwindet die Grenze. Deshalb trägt man ein Gel zwischen Schallkopf und Haut auf (es verdrängt die dünne Luftschicht), und deshalb entzieht sich die belüftete Lunge der Sonographie."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Couche d’adaptation : si l’on glisse entre deux milieux Z₁ et Z₂ une lame d’impédance Z, la transmission globale (réflexions prises en compte, absorption négligée) est maximale pour Z = √(Z₁·Z₂), la moyenne géométrique. C’est le rôle de la plaque placée devant le cristal d’une sonde.",
+       "en": "Matching layer: if a plate of impedance Z is slipped between two media Z₁ and Z₂, overall transmission (reflections included, absorption neglected) is greatest for Z = √(Z₁·Z₂), the geometric mean. This is the job of the plate placed in front of the crystal of a probe.",
+       "de": "Anpassungsschicht: Schiebt man zwischen zwei Medien Z₁ und Z₂ eine Platte der Impedanz Z, ist die Gesamttransmission (Reflexionen berücksichtigt, Absorption vernachlässigt) maximal für Z = √(Z₁·Z₂), das geometrische Mittel. Das ist die Aufgabe der Platte vor dem Kristall eines Schallkopfs."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Atténuation du faisceau",
+     "en": "Attenuation of the beam",
+     "de": "Abschwächung des Bündels"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En s’enfonçant dans les tissus, le faisceau perd de l’intensité. Quatre mécanismes s’additionnent.",
+       "en": "As it goes deeper into the tissues the beam loses intensity. Four mechanisms add up.",
+       "de": "Beim Eindringen ins Gewebe verliert das Bündel an Intensität. Vier Mechanismen summieren sich."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Les quatre causes d’atténuation",
+       "en": "The four causes of attenuation",
+       "de": "Die vier Ursachen der Abschwächung"
+      },
+      "root": {
+       "fr": "Atténuation",
+       "en": "Attenuation",
+       "de": "Abschwächung"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Réflexion spéculaire",
+         "en": "Specular reflection",
+         "de": "Spiegelnde Reflexion"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "À chaque saut de célérité, selon Snell ; l’énergie renvoyée n’est pas perdue : elle forme l’image",
+           "en": "At each jump in sound speed, following Snell; the returned energy is not lost: it forms the image",
+           "de": "An jedem Sprung der Schallgeschwindigkeit, nach Snellius; die zurückgeworfene Energie ist nicht verloren: Sie erzeugt das Bild"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Dissipation thermique",
+         "en": "Thermal dissipation",
+         "de": "Thermische Dissipation"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Chaleur due aux vibrations ; croît avec la viscosité du milieu et avec la fréquence",
+           "en": "Heat from the vibrations; grows with the viscosity of the medium and with frequency",
+           "de": "Wärme durch die Schwingungen; steigt mit Viskosität des Mediums und mit der Frequenz"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Réflexion diffuse",
+         "en": "Diffuse reflection",
+         "de": "Diffuse Reflexion"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Interface rugueuse (reliefs ≈ λ) : renvoi dans des directions autres que r = i ; écho affaibli, contraste réduit",
+           "en": "Rough interface (relief ≈ λ): return in directions other than r = i; weaker echo, reduced contrast",
+           "de": "Raue Grenzfläche (Relief ≈ λ): Rückwurf in andere Richtungen als r = i; schwächeres Echo, geringerer Kontrast"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Diffusion",
+         "en": "Scattering",
+         "de": "Streuung"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Particule de taille ≈ λ : réémission dans toutes les directions, sans changement de λ (analogue de Rayleigh) ; rend visibles de très petites structures",
+           "en": "Particle of size ≈ λ: re-emission in all directions with unchanged λ (Rayleigh-like); makes very small structures visible",
+           "de": "Teilchen der Größe ≈ λ: Abstrahlung in alle Richtungen ohne Änderung von λ (Rayleigh-ähnlich); macht sehr kleine Strukturen sichtbar"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Au total, l’intensité décroît de façon exponentielle avec la profondeur. On chiffre cette perte en décibels : exprimée ainsi, elle devient simplement proportionnelle à l’épaisseur traversée.",
+       "en": "Overall, intensity falls exponentially with depth. The loss is expressed in decibels: written this way it becomes simply proportional to the thickness crossed.",
+       "de": "Insgesamt nimmt die Intensität exponentiell mit der Tiefe ab. Man gibt den Verlust in Dezibel an: So ausgedrückt ist er einfach proportional zur durchlaufenen Dicke."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "A(dB) = 10·log₁₀(I₀ / Iₓ) = α·x     ⇒     Iₓ = I₀ · 10^(−α·x/10)",
+      "where": [
+       {
+        "sym": "I₀",
+        "text": {
+         "fr": "intensité à l’entrée",
+         "en": "intensity at entry",
+         "de": "Intensität beim Eintritt"
+        }
+       },
+       {
+        "sym": "Iₓ",
+        "text": {
+         "fr": "intensité à la profondeur x",
+         "en": "intensity at depth x",
+         "de": "Intensität in der Tiefe x"
+        }
+       },
+       {
+        "sym": "α",
+        "text": {
+         "fr": "coefficient d’atténuation (dB·cm⁻¹), x étant en cm",
+         "en": "attenuation coefficient (dB·cm⁻¹), with x in cm",
+         "de": "Schwächungskoeffizient (dB·cm⁻¹), x in cm"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Tissus mous : α (dB·cm⁻¹) ≈ 1 × fréquence (MHz).",
+       "en": "Soft tissue: α (dB·cm⁻¹) ≈ 1 × frequency (MHz).",
+       "de": "Weichteile: α (dB·cm⁻¹) ≈ 1 × Frequenz (MHz)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Milieu",
+        "en": "Medium",
+        "de": "Medium"
+       },
+       {
+        "fr": "Fréquence",
+        "en": "Frequency",
+        "de": "Frequenz"
+       },
+       {
+        "fr": "α (dB·cm⁻¹)",
+        "en": "α (dB·cm⁻¹)",
+        "de": "α (dB·cm⁻¹)"
+       },
+       {
+        "fr": "Lecture",
+        "en": "Reading",
+        "de": "Deutung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Tissus mous",
+         "en": "Soft tissue",
+         "de": "Weichteile"
+        },
+        {
+         "fr": "1 MHz puis 3,5 MHz",
+         "en": "1 MHz then 3.5 MHz",
+         "de": "1 MHz, dann 3,5 MHz"
+        },
+        {
+         "fr": "1 puis 3,5",
+         "en": "1 then 3.5",
+         "de": "1, dann 3,5"
+        },
+        {
+         "fr": "α suit la fréquence",
+         "en": "α follows frequency",
+         "de": "α folgt der Frequenz"
+        }
+       ],
+       [
+        {
+         "fr": "Os",
+         "en": "Bone",
+         "de": "Knochen"
+        },
+        {
+         "fr": "2,5 MHz",
+         "en": "2.5 MHz",
+         "de": "2,5 MHz"
+        },
+        {
+         "fr": "35",
+         "en": "35",
+         "de": "35"
+        },
+        {
+         "fr": "Dix fois plus qu’un tissu mou à fréquence voisine",
+         "en": "Ten times more than soft tissue at a similar frequency",
+         "de": "Zehnmal mehr als Weichteile bei ähnlicher Frequenz"
+        }
+       ],
+       [
+        {
+         "fr": "Poumon",
+         "en": "Lung",
+         "de": "Lunge"
+        },
+        {
+         "fr": "1 MHz puis 2 MHz",
+         "en": "1 MHz then 2 MHz",
+         "de": "1 MHz, dann 2 MHz"
+        },
+        {
+         "fr": "40 puis 80",
+         "en": "40 then 80",
+         "de": "40, dann 80"
+        },
+        {
+         "fr": "Atténuation énorme : organe opaque aux US",
+         "en": "Huge attenuation: organ opaque to US",
+         "de": "Enorme Abschwächung: für US undurchlässig"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "10 dB = intensité divisée par 10 ; 20 dB = divisée par 100 ; 3 dB ≈ divisée par 2. Les décibels s’ajoutent quand les facteurs se multiplient. Et pour un écho, le trajet est double : l’aller et le retour comptent tous les deux.",
+       "en": "10 dB = intensity divided by 10; 20 dB = divided by 100; 3 dB ≈ divided by 2. Decibels add when factors multiply. And for an echo the path is double: both the outward and the return trip count.",
+       "de": "10 dB = Intensität durch 10; 20 dB = durch 100; 3 dB ≈ durch 2. Dezibel addieren sich, wenn Faktoren sich multiplizieren. Und für ein Echo zählt der doppelte Weg: Hin- und Rückweg."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Effet piézo-électrique et transducteur",
+     "en": "Piezoelectric effect and transducer",
+     "de": "Piezoelektrischer Effekt und Wandler"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "On fabrique et l’on capte les ultrasons grâce à l’effet piézo-électrique, mis en évidence en 1880 par les frères Pierre et Jacques Curie sur des cristaux naturels (quartz, tourmaline). Aujourd’hui on emploie des céramiques ferroélectriques, robustes et faciles à usiner.",
+       "en": "Ultrasound is produced and picked up thanks to the piezoelectric effect, demonstrated in 1880 by the brothers Pierre and Jacques Curie on natural crystals (quartz, tourmaline). Today ferroelectric ceramics are used, which are sturdy and easy to machine.",
+       "de": "Ultraschall wird mithilfe des piezoelektrischen Effekts erzeugt und empfangen, den die Brüder Pierre und Jacques Curie 1880 an natürlichen Kristallen (Quarz, Turmalin) nachwiesen. Heute verwendet man ferroelektrische Keramiken, die robust und gut zu bearbeiten sind."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Un même disque, deux rôles",
+       "en": "One disc, two roles",
+       "de": "Eine Scheibe, zwei Aufgaben"
+      },
+      "steps": [
+       {
+        "fr": "Tension appliquée entre les deux faces",
+        "en": "Voltage applied across the two faces",
+        "de": "Spannung zwischen den beiden Flächen"
+       },
+       {
+        "fr": "Les dipôles du matériau se réorientent : le disque s’épaissit ou s’amincit",
+        "en": "The dipoles of the material reorient: the disc thickens or thins",
+        "de": "Die Dipole des Materials richten sich um: Die Scheibe wird dicker oder dünner"
+       },
+       {
+        "fr": "La face avant pousse le milieu : émission d’une onde ultrasonore",
+        "en": "The front face pushes the medium: an ultrasound wave is emitted",
+        "de": "Die Vorderfläche stößt das Medium an: Eine Ultraschallwelle wird abgestrahlt"
+       },
+       {
+        "fr": "Au retour, l’écho comprime le disque",
+        "en": "On return, the echo compresses the disc",
+        "de": "Bei der Rückkehr drückt das Echo die Scheibe zusammen"
+       },
+       {
+        "fr": "Une tension apparaît entre les faces : signal de réception",
+        "en": "A voltage appears across the faces: reception signal",
+        "de": "Zwischen den Flächen entsteht eine Spannung: Empfangssignal"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Inverser la tension inverse la déformation ; une tension variable fait donc vibrer le disque au même rythme. Avec une tension sinusoïdale d’amplitude V₀ et de fréquence ν, la face avant oscille à la fréquence ν avec une amplitude a = V₀·A(ν), tant que V₀ reste modérée. La fonction A(ν), fixée par la matière et la géométrie du disque, est sa courbe de résonance.",
+       "en": "Reversing the voltage reverses the deformation; a varying voltage therefore makes the disc vibrate at the same rhythm. With a sinusoidal voltage of amplitude V₀ and frequency ν, the front face oscillates at frequency ν with amplitude a = V₀·A(ν), as long as V₀ stays moderate. The function A(ν), set by the material and geometry of the disc, is its resonance curve.",
+       "de": "Kehrt man die Spannung um, kehrt sich die Verformung um; eine Wechselspannung lässt die Scheibe also im gleichen Takt schwingen. Bei einer Sinusspannung der Amplitude V₀ und Frequenz ν schwingt die Vorderfläche mit ν und der Amplitude a = V₀·A(ν), solange V₀ mäßig bleibt. Die Funktion A(ν), bestimmt durch Material und Geometrie der Scheibe, ist ihre Resonanzkurve."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Courbe de résonance et facteur de qualité",
+       "en": "Resonance curve and quality factor",
+       "de": "Resonanzkurve und Gütefaktor"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"560\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"30\" stroke-width=\"2\"/><path class=\"s\" d=\"M80 245 C240 245 280 240 295 50 C310 240 350 245 540 245\" stroke-width=\"3\"/><path class=\"s\" d=\"M80 240 C180 235 240 180 295 140 C350 180 410 235 540 240\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line class=\"s\" x1=\"295\" y1=\"250\" x2=\"295\" y2=\"262\"/><text class=\"t\" x=\"287\" y=\"280\" font-size=\"15\">ν₀</text><text class=\"t\" x=\"545\" y=\"272\" font-size=\"15\">ν</text><text class=\"t\" x=\"20\" y=\"40\" font-size=\"15\">A(ν)</text><line class=\"s\" x1=\"284\" y1=\"148\" x2=\"306\" y2=\"148\" stroke-width=\"2\"/><text class=\"tm\" x=\"312\" y=\"152\" font-size=\"12\">Δν</text><text class=\"t\" x=\"330\" y=\"70\" font-size=\"14\" data-k=\"hq\"></text><text class=\"t\" x=\"400\" y=\"175\" font-size=\"14\" data-k=\"lq\"></text></svg>",
+      "labels": {
+       "hq": {
+        "fr": "Q élevé : pic étroit",
+        "en": "High Q: narrow peak",
+        "de": "Hohes Q: schmale Spitze"
+       },
+       "lq": {
+        "fr": "Q faible : courbe large (pointillés)",
+        "en": "Low Q: broad curve (dashed)",
+        "de": "Niedriges Q: breite Kurve (gestrichelt)"
+       }
+      },
+      "caption": {
+       "fr": "Δν est la largeur de la courbe à mi-hauteur (bande passante).",
+       "en": "Δν is the width of the curve at half height (bandwidth).",
+       "de": "Δν ist die Breite der Kurve auf halber Höhe (Bandbreite)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Q = ν₀ / Δν     λ₀ = C / ν₀     τ = 2Q / ν₀",
+      "where": [
+       {
+        "sym": "ν₀",
+        "text": {
+         "fr": "fréquence de résonance : celle à laquelle le disque vibre spontanément",
+         "en": "resonance frequency: the one at which the disc vibrates spontaneously",
+         "de": "Resonanzfrequenz: die Eigenfrequenz der Scheibe"
+        }
+       },
+       {
+        "sym": "Δν",
+        "text": {
+         "fr": "bande passante",
+         "en": "bandwidth",
+         "de": "Bandbreite"
+        }
+       },
+       {
+        "sym": "Q",
+        "text": {
+         "fr": "facteur de qualité (sélectivité de la résonance)",
+         "en": "quality factor (selectivity of the resonance)",
+         "de": "Gütefaktor (Schärfe der Resonanz)"
+        }
+       },
+       {
+        "sym": "τ",
+        "text": {
+         "fr": "temps au bout duquel l’intensité émise après une impulsion a chuté d’environ 85 %",
+         "en": "time after which the intensity emitted after a pulse has dropped by about 85 %",
+         "de": "Zeit, nach der die nach einem Impuls abgestrahlte Intensität um etwa 85 % gefallen ist"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Après une impulsion électrique brève, la vibration s’éteint comme exp(−t·ν₀/Q).",
+       "en": "After a short electrical pulse the vibration dies away as exp(−t·ν₀/Q).",
+       "de": "Nach einem kurzen elektrischen Impuls klingt die Schwingung wie exp(−t·ν₀/Q) ab."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un Q élevé signifie une résonance pointue et un bon transfert d’énergie vers les tissus, mais aussi un disque qui « sonne » longtemps. En pratique on n’excite pas le disque par une sinusoïde entretenue : on lui donne un choc électrique très bref. Il émet alors un paquet de fréquences groupées autour de ν₀ (d’autant plus serrées que Q est grand), puis sa vibration s’amortit, d’autant plus vite que Q est petit.",
+       "en": "A high Q means a sharp resonance and good energy transfer to the tissues, but also a disc that 'rings' for a long time. In practice the disc is not driven by a sustained sinusoid: it is given a very short electrical shock. It then emits a packet of frequencies grouped around ν₀ (the tighter, the larger Q), after which its vibration is damped, the faster the smaller Q.",
+       "de": "Ein hohes Q bedeutet eine scharfe Resonanz und gute Energieübertragung ins Gewebe, aber auch eine Scheibe, die lange „nachklingt“. In der Praxis wird die Scheibe nicht mit einem Dauersinus angeregt, sondern mit einem sehr kurzen elektrischen Stoß. Sie sendet dann ein Frequenzpaket um ν₀ (umso enger, je größer Q), danach klingt die Schwingung ab – umso schneller, je kleiner Q."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’effet est réversible. Une force exercée sur le disque, par exemple la pression d’une onde qui revient, fait apparaître une tension entre ses faces. Le même élément sert donc d’émetteur et de récepteur : on l’appelle transducteur. Sa sensibilité à la réception suit la même courbe A(ν) : il « entend » bien uniquement les fréquences proches de ν₀.",
+       "en": "The effect is reversible. A force exerted on the disc, for example the pressure of a returning wave, makes a voltage appear across its faces. The same element therefore serves as emitter and receiver: it is called a transducer. Its sensitivity in reception follows the same curve A(ν): it 'hears' well only frequencies close to ν₀.",
+       "de": "Der Effekt ist umkehrbar. Eine Kraft auf die Scheibe, etwa der Druck einer zurückkehrenden Welle, erzeugt eine Spannung zwischen ihren Flächen. Dasselbe Element dient also als Sender und Empfänger: Man nennt es Wandler (Transducer). Seine Empfangsempfindlichkeit folgt derselben Kurve A(ν): Er „hört“ nur Frequenzen nahe ν₀ gut."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les sondes : du disque unique à la barrette",
+     "en": "Probes: from single disc to array",
+     "de": "Schallköpfe: von der Einzelscheibe zum Array"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une sonde est le boîtier qui contient un ou plusieurs transducteurs. La plus simple n’en a qu’un : un disque de diamètre D dont les deux faces, métallisées à l’or ou à l’argent, sont reliées à l’électronique d’émission et de réception. Derrière lui, un bloc amortisseur avale les ultrasons partis vers l’arrière. Devant lui, une lame d’adaptation, d’impédance intermédiaire entre céramique et peau, facilite le passage vers le patient.",
+       "en": "A probe is the housing that contains one or several transducers. The simplest has just one: a disc of diameter D whose two faces, metallised with gold or silver, are wired to the emission and reception electronics. Behind it a damping block swallows the ultrasound sent backwards. In front of it a matching plate, with an impedance between that of ceramic and skin, eases the passage towards the patient.",
+       "de": "Ein Schallkopf ist das Gehäuse mit einem oder mehreren Wandlern. Der einfachste enthält nur einen: eine Scheibe mit Durchmesser D, deren beide mit Gold oder Silber metallisierten Flächen mit der Sende- und Empfangselektronik verbunden sind. Dahinter schluckt ein Dämpfungsblock den nach hinten abgestrahlten Ultraschall. Davor erleichtert eine Anpassungsschicht mit einer Impedanz zwischen Keramik und Haut den Übergang zum Patienten."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Chaque point du disque rayonne comme une petite source ; ces émissions interfèrent, se renforcent ici et s’annulent là. Le faisceau garde la symétrie du disque autour de son axe et présente deux régions successives.",
+       "en": "Each point of the disc radiates like a small source; these emissions interfere, reinforcing here and cancelling there. The beam keeps the symmetry of the disc about its axis and shows two successive regions.",
+       "de": "Jeder Punkt der Scheibe strahlt wie eine kleine Quelle; diese Wellen interferieren, verstärken sich hier und löschen sich dort aus. Das Bündel behält die Achsensymmetrie der Scheibe und weist zwei aufeinanderfolgende Bereiche auf."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Faisceau d’un transducteur unique non focalisé",
+       "en": "Beam of a single unfocused transducer",
+       "de": "Bündel eines einzelnen unfokussierten Wandlers"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"f1\" x=\"30\" y=\"90\" width=\"22\" height=\"80\"/><polygon class=\"fl\" points=\"52,90 300,90 570,30 570,230 300,170 52,170\"/><line class=\"s\" x1=\"52\" y1=\"90\" x2=\"300\" y2=\"90\" stroke-width=\"2\"/><line class=\"s\" x1=\"52\" y1=\"170\" x2=\"300\" y2=\"170\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"90\" x2=\"570\" y2=\"30\" stroke-width=\"2\"/><line class=\"s\" x1=\"300\" y1=\"170\" x2=\"570\" y2=\"230\" stroke-width=\"2\"/><line class=\"s\" x1=\"52\" y1=\"130\" x2=\"580\" y2=\"130\" stroke-dasharray=\"6 5\"/><line class=\"s\" x1=\"300\" y1=\"70\" x2=\"300\" y2=\"200\" stroke-dasharray=\"3 4\"/><text class=\"t\" x=\"292\" y=\"218\" font-size=\"14\">z₀</text><text class=\"t\" x=\"110\" y=\"60\" font-size=\"14\" data-k=\"near\"></text><text class=\"t\" x=\"360\" y=\"20\" font-size=\"14\" data-k=\"far\"></text><text class=\"tm\" x=\"100\" y=\"148\" font-size=\"12\" data-k=\"osc\"></text><text class=\"tm\" x=\"390\" y=\"148\" font-size=\"12\" data-k=\"dec\"></text><text class=\"t\" x=\"20\" y=\"80\" font-size=\"14\">D</text><text class=\"t\" x=\"470\" y=\"72\" font-size=\"14\">θ</text></svg>",
+      "labels": {
+       "near": {
+        "fr": "zone proche (Fresnel)",
+        "en": "near zone (Fresnel)",
+        "de": "Nahfeld (Fresnel)"
+       },
+       "far": {
+        "fr": "zone lointaine (Fraunhofer)",
+        "en": "far zone (Fraunhofer)",
+        "de": "Fernfeld (Fraunhofer)"
+       },
+       "osc": {
+        "fr": "amplitude oscillante, faisceau ≈ cylindrique",
+        "en": "oscillating amplitude, beam ≈ cylindrical",
+        "de": "schwankende Amplitude, Bündel ≈ zylindrisch"
+       },
+       "dec": {
+        "fr": "amplitude en 1/z, cône divergent",
+        "en": "amplitude as 1/z, diverging cone",
+        "de": "Amplitude ∝ 1/z, divergenter Kegel"
+       }
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "z₀ = D² / (4·λ₀)     sin θ ≈ 1,2·λ₀ / D",
+      "where": [
+       {
+        "sym": "z₀",
+        "text": {
+         "fr": "distance du dernier maximum d’amplitude : frontière entre les deux zones",
+         "en": "distance of the last amplitude maximum: boundary between the two zones",
+         "de": "Abstand des letzten Amplitudenmaximums: Grenze zwischen den beiden Zonen"
+        }
+       },
+       {
+        "sym": "θ",
+        "text": {
+         "fr": "demi-angle d’ouverture du cône dans la zone lointaine",
+         "en": "half-angle of the cone in the far zone",
+         "de": "halber Öffnungswinkel des Kegels im Fernfeld"
+        }
+       },
+       {
+        "sym": "D",
+        "text": {
+         "fr": "diamètre du transducteur",
+         "en": "diameter of the transducer",
+         "de": "Durchmesser des Wandlers"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Dans la zone proche, l’amplitude chute vite dès qu’on quitte l’axe. Avec des impulsions brèves, les oscillations de cette zone s’estompent et le faisceau est plus homogène.",
+       "en": "In the near zone the amplitude falls quickly as soon as one leaves the axis. With short pulses the oscillations of this zone fade and the beam is more homogeneous.",
+       "de": "Im Nahfeld fällt die Amplitude abseits der Achse rasch ab. Bei kurzen Impulsen verschwimmen die Schwankungen dieser Zone, und das Bündel wird homogener."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Focaliser, balayer, multiplier",
+       "en": "Focusing, sweeping, multiplying",
+       "de": "Fokussieren, Schwenken, Vervielfachen"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Focalisation fixe : une face de sortie creusée en calotte sphérique, ou une lentille acoustique convergente collée dessus, concentre le faisceau à une distance focale f (qui dépend du rayon de courbure de la lentille et du rapport des célérités dans la lentille et dans le tissu). La zone où le faisceau reste assez fin pour servir a une longueur appelée profondeur de champ.",
+        "en": "Fixed focusing: an exit face hollowed into a spherical cap, or a converging acoustic lens glued onto it, concentrates the beam at a focal distance f (which depends on the radius of curvature of the lens and the ratio of sound speeds in lens and tissue). The zone where the beam stays thin enough to be useful has a length called depth of field.",
+        "de": "Feste Fokussierung: Eine kugelkalottenförmig ausgehöhlte Austrittsfläche oder eine aufgeklebte akustische Sammellinse bündelt den Strahl in einer Brennweite f (abhängig vom Krümmungsradius der Linse und dem Verhältnis der Schallgeschwindigkeiten in Linse und Gewebe). Die Länge der Zone, in der das Bündel fein genug bleibt, heißt Schärfentiefe."
+       },
+       {
+        "fr": "Transducteur oscillant : un moteur fait pivoter le disque d’avant en arrière ; il vise tour à tour des directions voisines et balaie un secteur de plan. Solution mécanique de moins en moins employée.",
+        "en": "Oscillating transducer: a motor rocks the disc back and forth; it aims at neighbouring directions in turn and sweeps a sector of a plane. A mechanical solution that is used less and less.",
+        "de": "Schwingender Wandler: Ein Motor schwenkt die Scheibe hin und her; sie zielt nacheinander in benachbarte Richtungen und überstreicht einen Sektor einer Ebene. Eine mechanische Lösung, die immer seltener verwendet wird."
+       },
+       {
+        "fr": "Sondes multitransducteurs : une batterie de petits éléments excités séparément, rangés en anneaux concentriques ou en ligne (barrette, par exemple 128 éléments ; le nombre pèse sur le prix). Ce sont les plus répandues.",
+        "en": "Multi-transducer probes: a battery of small elements driven separately, arranged in concentric rings or in a line (linear array, for example 128 elements; the number affects the price). These are the most widespread.",
+        "de": "Mehrelement-Schallköpfe: eine Batterie kleiner, getrennt angesteuerter Elemente, in konzentrischen Ringen oder in einer Reihe angeordnet (Linear-Array, z. B. 128 Elemente; die Anzahl bestimmt den Preis mit). Sie sind am weitesten verbreitet."
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un élément minuscule, pris seul, rayonne un faisceau très ouvert (θ grand quand D est petit). Mais si l’on excite plusieurs voisins ensemble, le faisceau résultant diverge peu. Mieux : en retardant légèrement certains éléments par rapport aux autres (lignes à retard), on fait interférer leurs ondes de façon à concentrer l’énergie à la profondeur et dans la direction voulues. C’est la focalisation électronique, réglable à volonté. Comme chaque élément travaille dans sa zone lointaine, le faisceau obtenu est homogène et très fin.",
+       "en": "A tiny element on its own radiates a very wide beam (θ is large when D is small). But if several neighbours are driven together, the resulting beam diverges little. Better still: by slightly delaying some elements relative to the others (delay lines), their waves are made to interfere so as to concentrate the energy at the desired depth and direction. This is electronic focusing, adjustable at will. Since each element works in its far zone, the resulting beam is homogeneous and very thin.",
+       "de": "Ein winziges Einzelelement strahlt ein sehr weit geöffnetes Bündel ab (θ groß bei kleinem D). Regt man aber mehrere Nachbarn gemeinsam an, divergiert das resultierende Bündel wenig. Mehr noch: Verzögert man einige Elemente leicht gegenüber den anderen (Verzögerungsleitungen), interferieren ihre Wellen so, dass die Energie in der gewünschten Tiefe und Richtung gebündelt wird. Das ist die elektronische Fokussierung, frei einstellbar. Da jedes Element im Fernfeld arbeitet, ist das Bündel homogen und sehr fein."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Excitation des éléments",
+        "en": "Excitation of the elements",
+        "de": "Anregung der Elemente"
+       },
+       {
+        "fr": "Front d’onde",
+        "en": "Wavefront",
+        "de": "Wellenfront"
+       },
+       {
+        "fr": "Faisceau",
+        "en": "Beam",
+        "de": "Bündel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Un seul élément",
+         "en": "A single element",
+         "de": "Ein einzelnes Element"
+        },
+        {
+         "fr": "Sphérique",
+         "en": "Spherical",
+         "de": "Kugelförmig"
+        },
+        {
+         "fr": "Très divergent",
+         "en": "Strongly diverging",
+         "de": "Stark divergent"
+        }
+       ],
+       [
+        {
+         "fr": "Groupe excité en même temps",
+         "en": "Group fired simultaneously",
+         "de": "Gruppe gleichzeitig angeregt"
+        },
+        {
+         "fr": "Plan",
+         "en": "Plane",
+         "de": "Eben"
+        },
+        {
+         "fr": "Peu divergent",
+         "en": "Weakly diverging",
+         "de": "Schwach divergent"
+        }
+       ],
+       [
+        {
+         "fr": "Groupe avec retards (bords d’abord, centre ensuite)",
+         "en": "Group with delays (edges first, centre last)",
+         "de": "Gruppe mit Verzögerungen (Ränder zuerst, Mitte zuletzt)"
+        },
+        {
+         "fr": "Concave",
+         "en": "Concave",
+         "de": "Konkav"
+        },
+        {
+         "fr": "Convergent, focalisé",
+         "en": "Converging, focused",
+         "de": "Konvergent, fokussiert"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les mêmes retards sont appliqués aux échos captés par chaque élément avant de les additionner : la réception est focalisée elle aussi. Et l’on peut faire évoluer ces retards pendant l’écoute, de sorte qu’à l’instant Δt après le tir le récepteur soit « mis au point » sur la profondeur C·Δt/2, celle d’où reviennent justement les échos. C’est la focalisation dynamique à la réception.",
+       "en": "The same delays are applied to the echoes picked up by each element before adding them: reception is focused too. And these delays can be changed during listening, so that at time Δt after firing the receiver is 'focused' on depth C·Δt/2, precisely where the echoes are coming back from. This is dynamic focusing in reception.",
+       "de": "Dieselben Verzögerungen werden auf die von jedem Element empfangenen Echos angewandt, bevor man sie summiert: Auch der Empfang ist fokussiert. Zudem lassen sich die Verzögerungen während des Empfangs nachführen, sodass der Empfänger zur Zeit Δt nach dem Schuss auf die Tiefe C·Δt/2 „scharfgestellt“ ist, aus der die Echos gerade zurückkommen. Das ist die dynamische Empfangsfokussierung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Résolution, profondeur de champ et pénétration",
+     "en": "Resolution, depth of field and penetration",
+     "de": "Auflösung, Schärfentiefe und Eindringtiefe"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Principe de la mesure : un tir bref, puis on écoute. Un écho revenu après un délai t provient d’une interface située à la profondeur C·t/2 sur l’axe du faisceau, puisque le son a fait l’aller et le retour. La qualité de cette détection se juge sur plusieurs critères.",
+       "en": "Principle of the measurement: one short shot, then listening. An echo returning after a delay t comes from an interface at depth C·t/2 on the beam axis, since the sound has travelled there and back. The quality of this detection is judged on several criteria.",
+       "de": "Messprinzip: ein kurzer Schuss, dann wird gelauscht. Ein Echo, das nach der Zeit t zurückkommt, stammt von einer Grenzfläche in der Tiefe C·t/2 auf der Bündelachse, da der Schall hin und zurück gelaufen ist. Die Güte dieser Detektion wird nach mehreren Kriterien beurteilt."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Résolution en profondeur (axiale)",
+       "en": "Depth (axial) resolution",
+       "de": "Tiefen- (axiale) Auflösung"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "C’est la capacité à séparer deux structures placées l’une derrière l’autre. Deux interfaces distantes de Δx renvoient des échos décalés de Δt = 2Δx/C ; ils ne restent distincts que si l’impulsion émise dure moins longtemps que ce décalage. Or la durée réelle de l’impulsion est celle de l’amortissement du transducteur, τ = 2Q/ν₀.",
+       "en": "This is the ability to separate two structures lying one behind the other. Two interfaces Δx apart return echoes shifted by Δt = 2Δx/C; they stay distinct only if the emitted pulse lasts less than this shift. But the real duration of the pulse is the damping time of the transducer, τ = 2Q/ν₀.",
+       "de": "Das ist die Fähigkeit, zwei hintereinanderliegende Strukturen zu trennen. Zwei Grenzflächen im Abstand Δx liefern Echos mit dem Zeitversatz Δt = 2Δx/C; sie bleiben nur getrennt, wenn der Sendeimpuls kürzer dauert als dieser Versatz. Die tatsächliche Impulsdauer ist aber die Abklingzeit des Wandlers, τ = 2Q/ν₀."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Δx = Q·C / ν₀ = Q·λ₀",
+      "where": [
+       {
+        "sym": "Δx",
+        "text": {
+         "fr": "plus petit écart en profondeur que l’on peut distinguer",
+         "en": "smallest separation in depth that can be distinguished",
+         "de": "kleinster unterscheidbarer Tiefenabstand"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Ordre de grandeur des appareils courants : 1 mm à 5 MHz.",
+       "en": "Order of magnitude for common machines: 1 mm at 5 MHz.",
+       "de": "Größenordnung üblicher Geräte: 1 mm bei 5 MHz."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit que la résolution en profondeur est d’autant meilleure que la fréquence est haute et le facteur de qualité grand. Pour Q c’est l’inverse : Δx = Q·λ₀ diminue quand Q diminue (un transducteur à Q faible s’amortit vite et sépare mieux deux échos proches, comme le montre d’ailleurs la figure du livre).",
+       "en": "⚠ The book writes that depth resolution is better the higher the frequency and the larger the quality factor. For Q it is the opposite: Δx = Q·λ₀ decreases when Q decreases (a low-Q transducer is damped quickly and separates two close echoes better, as the book’s own figure shows).",
+       "de": "⚠ Das Buch schreibt, die Tiefenauflösung sei umso besser, je höher die Frequenz und je größer der Gütefaktor. Für Q gilt das Gegenteil: Δx = Q·λ₀ sinkt mit Q (ein Wandler mit niedrigem Q klingt schnell ab und trennt zwei nahe Echos besser, wie die Abbildung des Buches selbst zeigt)."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Résolution latérale",
+       "en": "Lateral resolution",
+       "de": "Laterale Auflösung"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "C’est l’écart minimal entre deux points de même profondeur pour qu’ils donnent deux échos séparés. Sans focalisation, elle est la meilleure dans la zone de Fresnel et vaut à peu près le diamètre D du disque. Avec focalisation (lentille ou retards électroniques), elle est la meilleure au foyer, où elle égale la largeur δ du faisceau.",
+       "en": "This is the minimum spacing between two points at the same depth for them to give two separate echoes. Without focusing it is best in the Fresnel zone and roughly equals the disc diameter D. With focusing (lens or electronic delays) it is best at the focus, where it equals the beam width δ.",
+       "de": "Das ist der Mindestabstand zweier Punkte gleicher Tiefe, damit sie zwei getrennte Echos liefern. Ohne Fokussierung ist sie im Nahfeld am besten und entspricht etwa dem Scheibendurchmesser D. Mit Fokussierung (Linse oder elektronische Verzögerungen) ist sie im Fokus am besten und gleich der Bündelbreite δ."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "δ ≈ 2,44·f·λ₀ / D     Π ≈ 3·f²·λ₀ / D²     pénétration (cm) ≈ 40 / ν (MHz)",
+      "where": [
+       {
+        "sym": "δ",
+        "text": {
+         "fr": "diamètre du faisceau au foyer = résolution latérale",
+         "en": "beam diameter at the focus = lateral resolution",
+         "de": "Bündeldurchmesser im Fokus = laterale Auflösung"
+        }
+       },
+       {
+        "sym": "f",
+        "text": {
+         "fr": "distance focale",
+         "en": "focal distance",
+         "de": "Brennweite"
+        }
+       },
+       {
+        "sym": "Π",
+        "text": {
+         "fr": "profondeur de champ : longueur de la zone finement focalisée",
+         "en": "depth of field: length of the finely focused zone",
+         "de": "Schärfentiefe: Länge der fein fokussierten Zone"
+        }
+       },
+       {
+        "sym": "pénétration",
+        "text": {
+         "fr": "épaisseur de tissu mou au-delà de laquelle l’intensité ne suffit plus à faire une image (règle empirique)",
+         "en": "thickness of soft tissue beyond which the intensity is no longer enough to form an image (empirical rule)",
+         "de": "Weichteildicke, jenseits derer die Intensität nicht mehr für ein Bild reicht (Faustregel)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Agrandir D affine δ, mais Π varie comme 1/D² et fond encore plus vite : on voit très net, sur une tranche très mince. Comme un examen porte sur des structures de profondeurs variées, on ne peut pas tout sacrifier à une seule profondeur. La focalisation électronique offre une parade : tirer plusieurs fois dans la même direction avec des focales différentes, puis réunir les résultats dans une même image.",
+       "en": "Enlarging D sharpens δ, but Π varies as 1/D² and melts away even faster: one sees very sharply, over a very thin slab. Since an examination covers structures at various depths, one cannot sacrifice everything to a single depth. Electronic focusing offers a remedy: fire several times in the same direction with different focal lengths, then merge the results in one image.",
+       "de": "Ein größeres D verfeinert δ, aber Π variiert wie 1/D² und schrumpft noch schneller: Man sieht sehr scharf, aber nur in einer sehr dünnen Schicht. Da eine Untersuchung Strukturen in verschiedenen Tiefen betrifft, kann man nicht alles einer einzigen Tiefe opfern. Die elektronische Fokussierung bietet einen Ausweg: mehrfach in dieselbe Richtung mit verschiedenen Brennweiten schießen und die Ergebnisse in einem Bild vereinen."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Le compromis de la fréquence",
+       "en": "The frequency trade-off",
+       "de": "Der Frequenzkompromiss"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Monter en fréquence raccourcit λ₀ : les deux résolutions s’améliorent, mais la pénétration et la profondeur de champ reculent. On choisit donc la fréquence d’après l’organe, et un échographe est livré avec plusieurs sondes, chacune réglée sur une fréquence.",
+       "en": "Raising the frequency shortens λ₀: both resolutions improve, but penetration and depth of field shrink. The frequency is therefore chosen according to the organ, and a scanner comes with several probes, each tuned to one frequency.",
+       "de": "Eine höhere Frequenz verkürzt λ₀: Beide Auflösungen werden besser, aber Eindringtiefe und Schärfentiefe nehmen ab. Die Frequenz wird also nach dem Organ gewählt, und ein Gerät wird mit mehreren Schallköpfen geliefert, jeder auf eine Frequenz abgestimmt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Gamme",
+        "en": "Range",
+        "de": "Bereich"
+       },
+       {
+        "fr": "Organes",
+        "en": "Organs",
+        "de": "Organe"
+       },
+       {
+        "fr": "Logique",
+        "en": "Rationale",
+        "de": "Begründung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "3,5–5 MHz",
+         "en": "3.5–5 MHz",
+         "de": "3,5–5 MHz"
+        },
+        {
+         "fr": "Abdomen, foie, cœur, utérus",
+         "en": "Abdomen, liver, heart, uterus",
+         "de": "Abdomen, Leber, Herz, Uterus"
+        },
+        {
+         "fr": "Organes profonds : il faut pénétrer",
+         "en": "Deep organs: penetration needed",
+         "de": "Tiefe Organe: Eindringtiefe nötig"
+        }
+       ],
+       [
+        {
+         "fr": "5–10 MHz",
+         "en": "5–10 MHz",
+         "de": "5–10 MHz"
+        },
+        {
+         "fr": "Thyroïde, carotides, sein, testicules, enfant",
+         "en": "Thyroid, carotids, breast, testes, children",
+         "de": "Schilddrüse, Karotiden, Brust, Hoden, Kinder"
+        },
+        {
+         "fr": "Organes superficiels : on privilégie la finesse",
+         "en": "Superficial organs: fineness is favoured",
+         "de": "Oberflächliche Organe: Feinheit hat Vorrang"
+        }
+       ],
+       [
+        {
+         "fr": "10–15 MHz",
+         "en": "10–15 MHz",
+         "de": "10–15 MHz"
+        },
+        {
+         "fr": "Œil",
+         "en": "Eye",
+         "de": "Auge"
+        },
+        {
+         "fr": "Très petit organe, peu contrasté acoustiquement",
+         "en": "Very small organ with little acoustic contrast",
+         "de": "Sehr kleines Organ mit geringem akustischem Kontrast"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Dynamique, cadence des tirs et gain en profondeur",
+     "en": "Dynamic range, pulse repetition and depth gain",
+     "de": "Dynamik, Impulsfolge und Tiefenausgleich"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La dynamique dit jusqu’où l’appareil perçoit des échos faibles à côté d’échos forts, par exemple ceux de deux tissus d’impédances presque égales. On la chiffre en décibels par le rapport entre le plus fort et le plus faible écho détectable.",
+       "en": "Dynamic range tells how far the machine perceives weak echoes alongside strong ones, for example those from two tissues of almost equal impedance. It is expressed in decibels as the ratio between the strongest and the weakest detectable echo.",
+       "de": "Die Dynamik gibt an, wie weit das Gerät schwache Echos neben starken wahrnimmt, etwa die von zwei Geweben fast gleicher Impedanz. Sie wird in Dezibel als Verhältnis zwischen stärkstem und schwächstem nachweisbarem Echo angegeben."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Dyn (dB) = 10·log₁₀(I_max / I_min)",
+      "where": [
+       {
+        "sym": "I_max, I_min",
+        "text": {
+         "fr": "intensités du plus fort et du plus faible écho détectable",
+         "en": "intensities of the strongest and weakest detectable echo",
+         "de": "Intensitäten des stärksten und schwächsten nachweisbaren Echos"
+        }
+       }
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "La dynamique se rétrécit le long de la chaîne (valeur haute, en dB)",
+       "en": "Dynamic range narrows along the chain (upper value, in dB)",
+       "de": "Die Dynamik schrumpft entlang der Kette (oberer Wert, in dB)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Au transducteur : 70–80 dB (rapport 10⁷ à 10⁸)",
+         "en": "At the transducer: 70–80 dB (ratio 10⁷ to 10⁸)",
+         "de": "Am Wandler: 70–80 dB (Verhältnis 10⁷ bis 10⁸)"
+        },
+        "value": 80,
+        "unit": "dB"
+       },
+       {
+        "label": {
+         "fr": "Après traitement du signal : 40–50 dB",
+         "en": "After signal processing: 40–50 dB",
+         "de": "Nach Signalverarbeitung: 40–50 dB"
+        },
+        "value": 50,
+        "unit": "dB"
+       },
+       {
+        "label": {
+         "fr": "À l’écran : 20–30 dB",
+         "en": "On screen: 20–30 dB",
+         "de": "Am Bildschirm: 20–30 dB"
+        },
+        "value": 30,
+        "unit": "dB"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’écran est le maillon le plus étroit, mais le fenêtrage permet de choisir quelle tranche d’intensités on y déploie.",
+       "en": "The screen is the narrowest link, but windowing lets one choose which slice of intensities is spread across it.",
+       "de": "Der Bildschirm ist das engste Glied, doch die Fensterung erlaubt zu wählen, welcher Intensitätsbereich darauf dargestellt wird."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Fréquence de récurrence",
+       "en": "Pulse repetition frequency",
+       "de": "Impulsfolgefrequenz"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "C’est le rythme auquel on répète les tirs. Répéter sert à suivre les interfaces qui bougent (ou la sonde qu’on déplace) et à couvrir tout le champ lorsque le faisceau balaie. Une contrainte physique borne ce rythme : avant de tirer à nouveau, il faut laisser rentrer les échos les plus profonds. Pour 10 cm de tissus mous, l’aller-retour fait 20 cm et prend 0,2 / 1 540 ≈ 130 µs.",
+       "en": "This is the rate at which shots are repeated. Repetition serves to follow moving interfaces (or a probe being moved) and to cover the whole field when the beam sweeps. A physical constraint limits this rate: before firing again, the deepest echoes must be allowed to come back. For 10 cm of soft tissue the round trip is 20 cm and takes 0.2 / 1,540 ≈ 130 µs.",
+       "de": "Das ist der Takt, in dem die Schüsse wiederholt werden. Die Wiederholung dient dazu, bewegte Grenzflächen (oder den bewegten Schallkopf) zu verfolgen und beim Schwenken das ganze Feld abzudecken. Eine physikalische Bedingung begrenzt den Takt: Vor dem nächsten Schuss müssen die tiefsten Echos zurück sein. Für 10 cm Weichteile beträgt der Hin- und Rückweg 20 cm und dauert 0,2 / 1 540 ≈ 130 µs."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Gain en profondeur",
+       "en": "Depth gain compensation",
+       "de": "Tiefenausgleich"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux interfaces identiques ne donnent pas le même écho si l’une est plus profonde : l’onde s’affaiblit à l’aller, puis l’écho s’affaiblit autant au retour. Pour une interface à la profondeur x, la perte totale est 2·α·x décibels (facteur 10^(−2αx/10)). L’appareil compense en amplifiant davantage les échos tardifs, donc profonds.",
+       "en": "Two identical interfaces do not give the same echo if one is deeper: the wave weakens on the way in, then the echo weakens just as much on the way back. For an interface at depth x the total loss is 2·α·x decibels (factor 10^(−2αx/10)). The machine compensates by amplifying late, hence deep, echoes more.",
+       "de": "Zwei identische Grenzflächen liefern nicht dasselbe Echo, wenn eine tiefer liegt: Die Welle wird auf dem Hinweg schwächer, das Echo auf dem Rückweg noch einmal ebenso. Für eine Grenzfläche in der Tiefe x beträgt der Gesamtverlust 2·α·x Dezibel (Faktor 10^(−2αx/10)). Das Gerät gleicht dies aus, indem es späte, also tiefe Echos stärker verstärkt."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Correction de l’atténuation par le gain en profondeur",
+       "en": "Correcting attenuation with depth gain",
+       "de": "Korrektur der Abschwächung durch Tiefenausgleich"
+      },
+      "steps": [
+       {
+        "fr": "Signal brut : échos de plus en plus faibles avec le temps",
+        "en": "Raw signal: echoes weaker and weaker with time",
+        "de": "Rohsignal: Echos werden mit der Zeit immer schwächer"
+       },
+       {
+        "fr": "Amplification croissant avec le délai de réception",
+        "en": "Amplification increasing with reception delay",
+        "de": "Verstärkung, die mit der Empfangsverzögerung wächst"
+       },
+       {
+        "fr": "Signal corrigé : des interfaces identiques donnent des échos égaux",
+        "en": "Corrected signal: identical interfaces give equal echoes",
+        "de": "Korrigiertes Signal: gleiche Grenzflächen liefern gleiche Echos"
+       },
+       {
+        "fr": "Ajustement manuel, global ou tranche par tranche",
+        "en": "Manual adjustment, global or slice by slice",
+        "de": "Manuelle Einstellung, global oder schichtweise"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ni C ni surtout α ne sont uniformes le long du trajet : la loi théorique n’est qu’un point de départ. L’opérateur règle donc le gain, d’un bloc ou par curseurs affectés chacun à une tranche de profondeur.",
+       "en": "Neither C nor especially α is uniform along the path: the theoretical law is only a starting point. The operator therefore sets the gain, as a whole or with sliders each assigned to a depth band.",
+       "de": "Weder C noch vor allem α sind entlang des Weges einheitlich: Das theoretische Gesetz ist nur ein Ausgangspunkt. Der Untersucher stellt die Verstärkung daher ein, insgesamt oder mit Schiebereglern für einzelne Tiefenbereiche."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre donne pour le gain théorique G(t) = 10^(2αCt/10), soit une pente de 2αC dB·s⁻¹. Si t est le délai de réception après le tir, l’écho vient de la profondeur x = C·t/2 et la perte à compenser est 2αx = α·C·t dB : la pente correcte est α·C dB·s⁻¹ (gain 10^(αCt/10)). La formule du livre compte deux fois l’aller-retour.",
+       "en": "⚠ The book gives the theoretical gain as G(t) = 10^(2αCt/10), i.e. a slope of 2αC dB·s⁻¹. If t is the reception delay after the shot, the echo comes from depth x = C·t/2 and the loss to compensate is 2αx = α·C·t dB: the correct slope is α·C dB·s⁻¹ (gain 10^(αCt/10)). The book’s formula counts the round trip twice.",
+       "de": "⚠ Das Buch gibt für die theoretische Verstärkung G(t) = 10^(2αCt/10) an, also eine Steigung von 2αC dB·s⁻¹. Ist t die Empfangsverzögerung nach dem Schuss, stammt das Echo aus der Tiefe x = C·t/2, und der auszugleichende Verlust beträgt 2αx = α·C·t dB: Die richtige Steigung ist α·C dB·s⁻¹ (Verstärkung 10^(αCt/10)). Die Buchformel zählt den Hin- und Rückweg doppelt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les modes d’examen : A, B, TM et B temps réel",
+     "en": "Examination modes: A, B, TM and real-time B",
+     "de": "Untersuchungsmodi: A, B, TM und Echtzeit-B"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mode",
+        "en": "Mode",
+        "de": "Modus"
+       },
+       {
+        "fr": "Ce qui est affiché",
+        "en": "What is displayed",
+        "de": "Was dargestellt wird"
+       },
+       {
+        "fr": "Usage",
+        "en": "Use",
+        "de": "Einsatz"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "A (amplitude)",
+         "en": "A (amplitude)",
+         "de": "A (Amplitude)"
+        },
+        {
+         "fr": "Une courbe : temps en abscisse, intensité d’écho corrigée en ordonnée",
+         "en": "A curve: time on the x-axis, corrected echo intensity on the y-axis",
+         "de": "Eine Kurve: Zeit auf der x-Achse, korrigierte Echointensität auf der y-Achse"
+        },
+        {
+         "fr": "Presque abandonné : symétrie des structures cérébrales, parfois ophtalmologie",
+         "en": "Almost abandoned: symmetry of brain structures, sometimes ophthalmology",
+         "de": "Fast aufgegeben: Symmetrie der Hirnstrukturen, gelegentlich Augenheilkunde"
+        }
+       ],
+       [
+        {
+         "fr": "B (brillance)",
+         "en": "B (brightness)",
+         "de": "B (Helligkeit)"
+        },
+        {
+         "fr": "Une ligne de points : position ∝ délai (profondeur), brillance ∝ intensité corrigée",
+         "en": "A line of dots: position ∝ delay (depth), brightness ∝ corrected intensity",
+         "de": "Eine Punktlinie: Position ∝ Laufzeit (Tiefe), Helligkeit ∝ korrigierte Intensität"
+        },
+        {
+         "fr": "Brique de base des autres modes",
+         "en": "Building block of the other modes",
+         "de": "Baustein der anderen Modi"
+        }
+       ],
+       [
+        {
+         "fr": "TM (temps-mouvement)",
+         "en": "TM (time-motion)",
+         "de": "TM (Time-Motion)"
+        },
+        {
+         "fr": "Lignes B d’une même direction rangées côte à côte au fil du temps",
+         "en": "B lines of one direction laid side by side as time passes",
+         "de": "B-Linien einer Richtung im Zeitverlauf nebeneinandergelegt"
+        },
+        {
+         "fr": "Cardiologie : mouvements rapides des valves et des parois",
+         "en": "Cardiology: fast movements of valves and walls",
+         "de": "Kardiologie: schnelle Bewegungen von Klappen und Wänden"
+        }
+       ],
+       [
+        {
+         "fr": "B temps réel",
+         "en": "Real-time B",
+         "de": "Echtzeit-B"
+        },
+        {
+         "fr": "Lignes B de directions voisines juxtaposées : image d’un plan, renouvelée en continu",
+         "en": "B lines of neighbouring directions juxtaposed: image of a plane, continuously refreshed",
+         "de": "B-Linien benachbarter Richtungen aneinandergereiht: Bild einer Ebene, laufend erneuert"
+        },
+        {
+         "fr": "Le mode principal de l’échographie",
+         "en": "The main mode of ultrasonography",
+         "de": "Der Hauptmodus der Sonographie"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour obtenir l’image d’un plan, il faut balayer. Le balayage mécanique (disque oscillant, trio de disques sur un barillet tournant, disque fixe dont le tir est dévié par un miroir oscillant) donne des lignes qui partent toutes de l’axe de rotation : l’image a une forme d’éventail, on parle de balayage sectoriel.",
+       "en": "To obtain the image of a plane one must sweep. Mechanical sweeping (oscillating disc, trio of discs on a rotating drum, fixed disc whose shot is deflected by an oscillating mirror) gives lines that all start from the rotation axis: the image is fan-shaped, this is sector scanning.",
+       "de": "Um das Bild einer Ebene zu erhalten, muss man abtasten. Die mechanische Abtastung (schwingende Scheibe, drei Scheiben auf einer rotierenden Trommel, feste Scheibe, deren Schuss von einem Schwingspiegel abgelenkt wird) liefert Linien, die alle von der Drehachse ausgehen: Das Bild ist fächerförmig, man spricht von Sektorabtastung."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Aujourd’hui le balayage est surtout électronique et parallèle, sur des appareils entièrement numériques. Dans la barrette, on excite un petit groupe de 4 ou 5 éléments voisins, qui explore une ligne avec un faisceau focalisé électroniquement ; puis on décale le groupe d’un élément pour la ligne suivante, et ainsi de suite. Certaines sondes font aussi du balayage sectoriel électronique.",
+       "en": "Today sweeping is mostly electronic and parallel, on fully digital machines. In the array, a small group of 4 or 5 neighbouring elements is fired and explores one line with an electronically focused beam; then the group is shifted by one element for the next line, and so on. Some probes also perform electronic sector scanning.",
+       "de": "Heute erfolgt die Abtastung überwiegend elektronisch und parallel, mit volldigitalen Geräten. Im Array wird eine kleine Gruppe von 4 oder 5 benachbarten Elementen angeregt, die mit elektronisch fokussiertem Bündel eine Linie abtastet; dann wird die Gruppe für die nächste Linie um ein Element verschoben usw. Manche Schallköpfe führen auch eine elektronische Sektorabtastung durch."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Ce que fait l’ordinateur de l’échographe",
+       "en": "What the scanner’s computer does",
+       "de": "Was der Rechner des Geräts leistet"
+      },
+      "steps": [
+       {
+        "fr": "Piloter l’émission : impulsions et retards entre éléments",
+        "en": "Drive emission: pulses and delays between elements",
+        "de": "Senden steuern: Impulse und Verzögerungen zwischen den Elementen"
+       },
+       {
+        "fr": "Amplifier les échos, appliquer le gain en profondeur, filtrer les échos parasites",
+        "en": "Amplify echoes, apply depth gain, filter spurious echoes",
+        "de": "Echos verstärken, Tiefenausgleich anwenden, Störechos filtern"
+       },
+       {
+        "fr": "Construire une image numérique (256 × 256 ou 512 × 512, 1 octet par pixel)",
+        "en": "Build a digital image (256 × 256 or 512 × 512, 1 byte per pixel)",
+        "de": "Digitales Bild aufbauen (256 × 256 oder 512 × 512, 1 Byte pro Pixel)"
+       },
+       {
+        "fr": "Afficher en niveaux de gris",
+        "en": "Display in grey levels",
+        "de": "In Graustufen darstellen"
+       },
+       {
+        "fr": "Outils : zoom, gel d’image, identité et légendes, mesures de longueurs et d’aires, impression, archivage",
+        "en": "Tools: zoom, freeze, identity and captions, length and area measurements, printing, archiving",
+        "de": "Werkzeuge: Zoom, Standbild, Patientendaten und Beschriftung, Längen- und Flächenmessung, Druck, Archivierung"
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Cadence d’images : la limite",
+       "en": "Frame rate: the limit",
+       "de": "Bildrate: die Grenze"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une image paraît fluide vers N = 20 images par seconde, et une bonne image compte L = 100 à 200 lignes. Or chaque ligne exige d’attendre l’aller-retour 2Z/C jusqu’à la profondeur Z. Le temps disponible par ligne, 1/(N·L), doit donc dépasser 2Z/C.",
+       "en": "An image looks fluid at about N = 20 frames per second, and a good image has L = 100 to 200 lines. But each line requires waiting for the round trip 2Z/C to depth Z. The time available per line, 1/(N·L), must therefore exceed 2Z/C.",
+       "de": "Ein Bild wirkt ab etwa N = 20 Bildern pro Sekunde flüssig, und ein gutes Bild hat L = 100 bis 200 Linien. Jede Linie erfordert aber das Abwarten des Hin- und Rückwegs 2Z/C bis zur Tiefe Z. Die pro Linie verfügbare Zeit 1/(N·L) muss also größer sein als 2Z/C."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "2·N·L·Z ≤ C     ⇒     N_max = C / (2·L·Z)",
+      "where": [
+       {
+        "sym": "N",
+        "text": {
+         "fr": "images par seconde",
+         "en": "frames per second",
+         "de": "Bilder pro Sekunde"
+        }
+       },
+       {
+        "sym": "L",
+        "text": {
+         "fr": "lignes par image",
+         "en": "lines per frame",
+         "de": "Linien pro Bild"
+        }
+       },
+       {
+        "sym": "Z",
+        "text": {
+         "fr": "profondeur explorée (m)",
+         "en": "depth explored (m)",
+         "de": "untersuchte Tiefe (m)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Exemple thyroïde (7,5 MHz) : 128 lignes sur 8 cm de large, soit une ligne tous les 0,6 mm environ (proche de la résolution latérale), 6 cm de profondeur : N_max = 1 540 / (2 × 128 × 0,06) ≈ 100 images/s, largement suffisant.",
+       "en": "Thyroid example (7.5 MHz): 128 lines over 8 cm width, i.e. one line about every 0.6 mm (close to the lateral resolution), 6 cm depth: N_max = 1,540 / (2 × 128 × 0.06) ≈ 100 frames/s, amply sufficient.",
+       "de": "Beispiel Schilddrüse (7,5 MHz): 128 Linien auf 8 cm Breite, also etwa alle 0,6 mm eine Linie (nahe der lateralen Auflösung), 6 cm Tiefe: N_max = 1 540 / (2 × 128 × 0,06) ≈ 100 Bilder/s, völlig ausreichend."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Lire une image échographique",
+       "en": "Reading an ultrasound image",
+       "de": "Ein Ultraschallbild lesen"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Les frontières entre milieux d’impédances différentes donnent des échos forts : ce sont des liserés brillants. Le plus petit R encore visible est de l’ordre de 0,01 %.",
+        "en": "Boundaries between media of different impedance give strong echoes: these are bright outlines. The smallest R still visible is of the order of 0.01 %.",
+        "de": "Grenzen zwischen Medien unterschiedlicher Impedanz liefern starke Echos: helle Säume. Das kleinste noch sichtbare R liegt bei etwa 0,01 %."
+       },
+       {
+        "fr": "L’intérieur d’un tissu renvoie un signal rétrodiffusé (diffusé vers la sonde) qui dépend de son architecture cellulaire. Un kyste rempli de liquide sans cellules ne renvoie rien : noir, anéchogène. Un nodule plein donne un signal diffus, plus fort (hyperéchogène) ou plus faible (hypoéchogène) que le tissu voisin.",
+        "en": "The inside of a tissue returns a backscattered signal (scattered towards the probe) that depends on its cellular architecture. A cyst filled with cell-free fluid returns nothing: black, anechoic. A solid nodule gives a diffuse signal, stronger (hyperechoic) or weaker (hypoechoic) than the neighbouring tissue.",
+        "de": "Das Innere eines Gewebes liefert ein rückgestreutes Signal (zum Schallkopf gestreut), das von seiner Zellarchitektur abhängt. Eine mit zellfreier Flüssigkeit gefüllte Zyste liefert nichts: schwarz, echofrei. Ein solider Knoten ergibt ein diffuses Signal, stärker (echoreich) oder schwächer (echoarm) als das Nachbargewebe."
+       },
+       {
+        "fr": "L’organisation à plus grande échelle ne se voit pas directement mais transparaît dans la texture, fine ou grossière.",
+        "en": "Larger-scale organisation is not seen directly but shows through in the texture, fine or coarse.",
+        "de": "Die Organisation in größerem Maßstab ist nicht direkt sichtbar, zeigt sich aber in der feinen oder groben Textur."
+       },
+       {
+        "fr": "Certaines structures se trahissent par leur mouvement (une artère bat) ou se reconnaissent en les suivant d’une coupe à l’autre.",
+        "en": "Some structures give themselves away by their motion (an artery pulsates) or are recognised by following them from one slice to the next.",
+        "de": "Manche Strukturen verraten sich durch ihre Bewegung (eine Arterie pulsiert) oder lassen sich erkennen, indem man sie von Schnitt zu Schnitt verfolgt."
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Artefact",
+        "en": "Artefact",
+        "de": "Artefakt"
+       },
+       {
+        "fr": "Cause",
+        "en": "Cause",
+        "de": "Ursache"
+       },
+       {
+        "fr": "Aspect",
+        "en": "Appearance",
+        "de": "Erscheinungsbild"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Cône d’ombre",
+         "en": "Acoustic shadow",
+         "de": "Schallschatten"
+        },
+        {
+         "fr": "Structure d’impédance très différente (air de la trachée, par exemple) : réflexion presque totale",
+         "en": "Structure of very different impedance (air in the trachea, for example): almost total reflection",
+         "de": "Struktur mit stark abweichender Impedanz (z. B. Luft der Trachea): nahezu vollständige Reflexion"
+        },
+        {
+         "fr": "Plus rien de visible en arrière",
+         "en": "Nothing visible behind",
+         "de": "Dahinter nichts mehr sichtbar"
+        }
+       ],
+       [
+        {
+         "fr": "Renforcement postérieur",
+         "en": "Posterior enhancement",
+         "de": "Dorsale Schallverstärkung"
+        },
+        {
+         "fr": "Structure qui n’atténue presque pas (kyste) alors que le gain en profondeur suppose une atténuation normale",
+         "en": "Structure that hardly attenuates (cyst) while depth gain assumes normal attenuation",
+         "de": "Kaum schwächende Struktur (Zyste), während der Tiefenausgleich normale Abschwächung annimmt"
+        },
+        {
+         "fr": "Tissus en arrière anormalement brillants",
+         "en": "Tissue behind abnormally bright",
+         "de": "Gewebe dahinter abnorm hell"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Échographie tridimensionnelle",
+     "en": "Three-dimensional ultrasonography",
+     "de": "Dreidimensionale Sonographie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une sonde 3D ne recueille pas les échos d’un plan mais d’un volume. On y parvient en faisant pivoter pas à pas une barrette : soit autour de son propre axe (balayage rotatif), soit autour d’un axe perpendiculaire, à la manière d’un éventail (balayage angulaire). À chaque pas on enregistre un plan ; l’ordinateur empile ces plans dans un tableau à trois dimensions dont chaque case, le voxel, est l’équivalent en volume du pixel.",
+       "en": "A 3D probe collects echoes not from a plane but from a volume. This is achieved by pivoting an array step by step: either about its own axis (rotary sweep) or about a perpendicular axis, like a fan (angular sweep). At each step one plane is recorded; the computer stacks these planes into a three-dimensional array whose every cell, the voxel, is the volume equivalent of the pixel.",
+       "de": "Ein 3D-Schallkopf erfasst die Echos nicht einer Ebene, sondern eines Volumens. Dazu wird ein Array schrittweise geschwenkt: entweder um seine eigene Achse (Rotationsabtastung) oder um eine dazu senkrechte Achse, fächerartig (Winkelabtastung). Bei jedem Schritt wird eine Ebene aufgezeichnet; der Rechner stapelt diese Ebenen zu einem dreidimensionalen Datenfeld, dessen Zelle, das Voxel, das Volumen-Gegenstück zum Pixel ist."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Exploiter un volume échographique",
+       "en": "Using an ultrasound volume",
+       "de": "Nutzung eines Ultraschallvolumens"
+      },
+      "root": {
+       "fr": "Données 3D (voxels)",
+       "en": "3D data (voxels)",
+       "de": "3D-Daten (Voxel)"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Coupes d’orientation libre",
+         "en": "Slices in any orientation",
+         "de": "Schnitte in beliebiger Orientierung"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Y compris un plan perpendiculaire à l’axe du faisceau, inaccessible en 2D",
+           "en": "Including a plane perpendicular to the beam axis, inaccessible in 2D",
+           "de": "Auch eine Ebene senkrecht zur Bündelachse, in 2D nicht zugänglich"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Rendu de surface en relief",
+         "en": "Surface rendering in relief",
+         "de": "Oberflächendarstellung mit Reliefeindruck"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Visage ou membres du fœtus, os, organes remplis de liquide",
+           "en": "Face or limbs of the fetus, bones, fluid-filled organs",
+           "de": "Gesicht oder Gliedmaßen des Fetus, Knochen, flüssigkeitsgefüllte Organe"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Sélection d’une plage d’amplitudes d’écho",
+         "en": "Selection of a range of echo amplitudes",
+         "de": "Auswahl eines Bereichs von Echoamplituden"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Avec acquisition Doppler : arbre vasculaire",
+           "en": "With Doppler acquisition: vascular tree",
+           "de": "Mit Doppler-Aufnahme: Gefäßbaum"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’acquisition prend 3 à 10 secondes et la reconstruction 10 à 30 secondes selon la machine. L’intérêt principal est obstétrical : dans certains cas, le bilan d’une malformation fœtale gagne en précision. Les autres indications restent débattues.",
+       "en": "Acquisition takes 3 to 10 seconds and reconstruction 10 to 30 seconds depending on the machine. The main value is obstetric: in some cases the work-up of a fetal malformation gains precision. Other indications remain debated.",
+       "de": "Die Aufnahme dauert 3 bis 10 Sekunden, die Rekonstruktion je nach Gerät 10 bis 30 Sekunden. Der Hauptnutzen liegt in der Geburtshilfe: In manchen Fällen wird die Abklärung einer fetalen Fehlbildung genauer. Andere Indikationen sind umstritten."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Effet Doppler et mesure des vitesses sanguines",
+     "en": "Doppler effect and measurement of blood velocities",
+     "de": "Doppler-Effekt und Messung der Blutgeschwindigkeit"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une sirène d’ambulance paraît plus grave dès que le véhicule vous a dépassé : la fréquence perçue dépend du mouvement relatif. De même, un ultrason de fréquence ν₀ renvoyé par un obstacle qui s’éloigne à la vitesse V revient avec une fréquence plus basse ; si l’obstacle se rapproche (V < 0), elle est plus haute. Le facteur 2 vient de ce que l’obstacle mobile allonge (ou raccourcit) à la fois le trajet aller et le trajet retour.",
+       "en": "An ambulance siren sounds lower as soon as the vehicle has passed you: the perceived frequency depends on relative motion. Likewise, an ultrasound wave of frequency ν₀ sent back by an obstacle moving away at speed V returns with a lower frequency; if the obstacle approaches (V < 0) it is higher. The factor 2 arises because the moving obstacle lengthens (or shortens) both the outward and the return path.",
+       "de": "Eine Krankenwagensirene klingt tiefer, sobald das Fahrzeug vorbeigefahren ist: Die wahrgenommene Frequenz hängt von der Relativbewegung ab. Ebenso kehrt Ultraschall der Frequenz ν₀, der von einem sich mit V entfernenden Hindernis zurückgeworfen wird, mit tieferer Frequenz zurück; nähert sich das Hindernis (V < 0), ist sie höher. Der Faktor 2 entsteht, weil das bewegte Hindernis Hin- und Rückweg zugleich verlängert (oder verkürzt)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ν = ν₀·(1 − 2·V·cos θ / C)     Δν / ν₀ = −2·V·cos θ / C",
+      "where": [
+       {
+        "sym": "V",
+        "text": {
+         "fr": "vitesse de l’obstacle, comptée positive s’il s’éloigne de la sonde",
+         "en": "speed of the obstacle, counted positive if it moves away from the probe",
+         "de": "Geschwindigkeit des Hindernisses, positiv bei Entfernung vom Schallkopf"
+        }
+       },
+       {
+        "sym": "θ",
+        "text": {
+         "fr": "angle entre la direction du mouvement (axe du vaisseau) et celle du faisceau",
+         "en": "angle between the direction of motion (vessel axis) and that of the beam",
+         "de": "Winkel zwischen Bewegungsrichtung (Gefäßachse) und Bündelrichtung"
+        }
+       },
+       {
+        "sym": "C",
+        "text": {
+         "fr": "célérité moyenne dans les tissus mous, 1 540 m·s⁻¹",
+         "en": "mean speed of sound in soft tissue, 1,540 m·s⁻¹",
+         "de": "mittlere Schallgeschwindigkeit in Weichteilen, 1 540 m·s⁻¹"
+        }
+       },
+       {
+        "sym": "Δν",
+        "text": {
+         "fr": "décalage Doppler ν − ν₀",
+         "en": "Doppler shift ν − ν₀",
+         "de": "Doppler-Verschiebung ν − ν₀"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Géométrie d’une mesure Doppler",
+       "en": "Geometry of a Doppler measurement",
+       "de": "Geometrie einer Doppler-Messung"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"20\" y=\"60\" width=\"560\" height=\"14\"/><rect class=\"f1\" x=\"120\" y=\"20\" width=\"90\" height=\"40\" rx=\"5\" transform=\"rotate(25 165 40)\"/><rect class=\"f2\" opacity=\"0.4\" x=\"20\" y=\"170\" width=\"560\" height=\"60\"/><line class=\"s\" x1=\"20\" y1=\"170\" x2=\"580\" y2=\"170\" stroke-width=\"2\"/><line class=\"s\" x1=\"20\" y1=\"230\" x2=\"580\" y2=\"230\" stroke-width=\"2\"/><line class=\"s\" x1=\"185\" y1=\"62\" x2=\"330\" y2=\"200\" stroke-width=\"3\"/><polygon class=\"f1\" points=\"330,200 308,190 319,178\"/><line class=\"s\" x1=\"330\" y1=\"200\" x2=\"470\" y2=\"200\" stroke-width=\"3\"/><polygon class=\"f3\" points=\"470,200 450,191 450,209\"/><circle class=\"f3\" cx=\"330\" cy=\"200\" r=\"9\"/><text class=\"t\" x=\"480\" y=\"205\" font-size=\"15\">V</text><text class=\"t\" x=\"352\" y=\"192\" font-size=\"15\">θ</text><text class=\"t\" x=\"225\" y=\"35\" font-size=\"14\" data-k=\"pr\"></text><text class=\"tm\" x=\"30\" y=\"52\" font-size=\"12\" data-k=\"gel\"></text><text class=\"t\" x=\"30\" y=\"255\" font-size=\"14\" data-k=\"ves\"></text><text class=\"t\" x=\"150\" y=\"140\" font-size=\"14\">ν₀</text><text class=\"t\" x=\"270\" y=\"120\" font-size=\"14\" data-k=\"back\"></text></svg>",
+      "labels": {
+       "pr": {
+        "fr": "sonde",
+        "en": "probe",
+        "de": "Schallkopf"
+       },
+       "gel": {
+        "fr": "peau + gel",
+        "en": "skin + gel",
+        "de": "Haut + Gel"
+       },
+       "ves": {
+        "fr": "vaisseau : globules rouges en mouvement",
+        "en": "vessel: moving red blood cells",
+        "de": "Gefäß: bewegte Erythrozyten"
+       },
+       "back": {
+        "fr": "retour : ν₀ + Δν",
+        "en": "return: ν₀ + Δν",
+        "de": "Rücklauf: ν₀ + Δν"
+       }
+      },
+      "caption": {
+       "fr": "Seule la composante de la vitesse le long du faisceau (V·cos θ) crée un décalage ; à θ = 90° il est nul.",
+       "en": "Only the velocity component along the beam (V·cos θ) creates a shift; at θ = 90° it is zero.",
+       "de": "Nur die Geschwindigkeitskomponente entlang des Bündels (V·cos θ) erzeugt eine Verschiebung; bei θ = 90° ist sie null."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dans un vaisseau, ce sont surtout les globules rouges qui renvoient le signal. Avec leurs 7 µm, ils sont bien plus petits que la longueur d’onde (environ 0,3 mm) : il ne s’agit pas d’une vraie réflexion mais d’une rétrodiffusion. Connaissant C et θ, le décalage Δν donne la vitesse du sang : le Doppler est une technique vélocimétrique. Le décalage est petit en valeur relative (quelques 10⁻⁴) mais vaut typiquement un à deux kilohertz, donc tombe dans le domaine audible.",
+       "en": "In a vessel it is mainly the red blood cells that return the signal. At 7 µm they are far smaller than the wavelength (about 0.3 mm): this is not true reflection but backscattering. Knowing C and θ, the shift Δν gives the blood velocity: Doppler is a velocimetric technique. The shift is small in relative value (a few 10⁻⁴) but typically amounts to one or two kilohertz, so it falls in the audible range.",
+       "de": "In einem Gefäß werfen vor allem die Erythrozyten das Signal zurück. Mit 7 µm sind sie viel kleiner als die Wellenlänge (etwa 0,3 mm): Es handelt sich nicht um echte Reflexion, sondern um Rückstreuung. Bei bekanntem C und θ liefert die Verschiebung Δν die Blutgeschwindigkeit: Doppler ist ein velozimetrisches Verfahren. Die Verschiebung ist relativ klein (einige 10⁻⁴), beträgt aber typischerweise ein bis zwei Kilohertz und liegt damit im Hörbereich."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Doppler continu",
+        "en": "Continuous-wave Doppler",
+        "de": "Continuous-Wave-Doppler"
+       },
+       {
+        "fr": "Doppler pulsé",
+        "en": "Pulsed-wave Doppler",
+        "de": "Gepulster Doppler"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Transducteurs",
+         "en": "Transducers",
+         "de": "Wandler"
+        },
+        {
+         "fr": "Deux, très proches : l’un émet sans arrêt, l’autre reçoit",
+         "en": "Two, very close: one emits non-stop, the other receives",
+         "de": "Zwei, dicht beieinander: einer sendet ständig, der andere empfängt"
+        },
+        {
+         "fr": "Un seul, qui émet des salves (nettement plus longues que les impulsions d’imagerie, trop brèves pour une analyse en fréquence)",
+         "en": "A single one, emitting bursts (clearly longer than imaging pulses, which are too short for frequency analysis)",
+         "de": "Ein einziger, der Wellenpakete sendet (deutlich länger als Bildgebungsimpulse, die für eine Frequenzanalyse zu kurz sind)"
+        }
+       ],
+       [
+        {
+         "fr": "Signal",
+         "en": "Signal",
+         "de": "Signal"
+        },
+        {
+         "fr": "On retire les échos à ν₀ ; reste un spectre continu de Δν, car les globules vont à des vitesses différentes (maximum au centre, zéro à la paroi, profil parabolique aplati)",
+         "en": "Echoes at ν₀ are removed; what remains is a continuous spectrum of Δν, since cells move at different speeds (maximum at the centre, zero at the wall, flattened parabolic profile)",
+         "de": "Echos bei ν₀ werden entfernt; es bleibt ein kontinuierliches Δν-Spektrum, da die Zellen unterschiedlich schnell sind (Maximum im Zentrum, null an der Wand, abgeflachtes Parabelprofil)"
+        },
+        {
+         "fr": "On n’analyse l’écho que pendant la fenêtre de temps correspondant à l’aller-retour jusqu’à la zone choisie",
+         "en": "The echo is analysed only during the time window corresponding to the round trip to the chosen zone",
+         "de": "Das Echo wird nur im Zeitfenster ausgewertet, das dem Hin- und Rückweg zur gewählten Zone entspricht"
+        }
+       ],
+       [
+        {
+         "fr": "Localisation",
+         "en": "Localisation",
+         "de": "Ortung"
+        },
+        {
+         "fr": "Aucune : deux vaisseaux croisant le faisceau se mélangent",
+         "en": "None: two vessels crossing the beam are mixed",
+         "de": "Keine: Zwei das Bündel kreuzende Gefäße vermischen sich"
+        },
+        {
+         "fr": "Précise : direction et profondeur choisies sur l’image B affichée entre les salves",
+         "en": "Precise: direction and depth chosen on the B image displayed between bursts",
+         "de": "Genau: Richtung und Tiefe werden im zwischen den Paketen dargestellten B-Bild gewählt"
+        }
+       ],
+       [
+        {
+         "fr": "Exploitation",
+         "en": "Use",
+         "de": "Auswertung"
+        },
+        {
+         "fr": "Haut-parleur (ou tracé du spectre) : artère normale = son qui monte et descend avec le cycle cardiaque ; sténose = son plus aigu sur place (turbulences), moins pulsatile en aval",
+         "en": "Loudspeaker (or spectrum trace): normal artery = pitch rising and falling with the cardiac cycle; stenosis = higher pitch at the site (turbulence), less pulsatile downstream",
+         "de": "Lautsprecher (oder Spektrumkurve): normale Arterie = Ton steigt und fällt mit dem Herzzyklus; Stenose = höherer Ton vor Ort (Turbulenzen), stromabwärts weniger pulsatil"
+        },
+        {
+         "fr": "Mesure de θ et du diamètre sur l’image : vitesse absolue et estimation du débit",
+         "en": "Measurement of θ and diameter on the image: absolute velocity and flow estimate",
+         "de": "Messung von θ und Durchmesser im Bild: absolute Geschwindigkeit und Flussabschätzung"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Doppler couleur et Doppler énergie",
+       "en": "Colour Doppler and power Doppler",
+       "de": "Farbdoppler und Power-Doppler"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "En Doppler pulsé, on peut colorier l’image en niveaux de gris : pour chaque pixel où un mouvement est détecté, du rouge d’autant plus vif que le flux vient vite vers la sonde, du bleu s’il s’en éloigne, du vert pour un flux instable (turbulences). Les tissus immobiles restent gris. On obtient en temps réel une carte à la fois anatomique et fonctionnelle des vaisseaux, par exemple autour d’une carotide ou d’un nodule thyroïdien.",
+       "en": "In pulsed Doppler the grey-level image can be coloured: for each pixel where motion is detected, red that is brighter the faster the flow comes towards the probe, blue if it moves away, green for unstable flow (turbulence). Motionless tissue stays grey. One obtains in real time a map of the vessels that is both anatomical and functional, for example around a carotid artery or a thyroid nodule.",
+       "de": "Beim gepulsten Doppler lässt sich das Graustufenbild einfärben: Für jedes Pixel mit erkannter Bewegung Rot, umso kräftiger, je schneller der Fluss auf den Schallkopf zukommt, Blau, wenn er sich entfernt, Grün bei instabilem Fluss (Turbulenzen). Unbewegtes Gewebe bleibt grau. So entsteht in Echtzeit eine zugleich anatomische und funktionelle Gefäßkarte, etwa um eine Karotis oder einen Schilddrüsenknoten."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Limites du Doppler pulsé : les flux trop rapides sont mal mesurés (aliasing, un effet stroboscopique qui fausse les vitesses) ; l’image B associée est de qualité modeste car une partie du temps est prise par l’analyse Doppler ; les vaisseaux profonds lui échappent, car il faudrait espacer les salves pour laisser revenir les échos, ce qui fait apparaître l’aliasing.",
+       "en": "Limits of pulsed Doppler: flows that are too fast are poorly measured (aliasing, a stroboscopic effect that falsifies velocities); the associated B image is of modest quality because part of the time is taken by the Doppler analysis; deep vessels escape it, because the bursts would have to be spaced out to let the echoes return, which brings on aliasing.",
+       "de": "Grenzen des gepulsten Dopplers: Zu schnelle Flüsse werden falsch gemessen (Aliasing, ein stroboskopischer Effekt, der die Geschwindigkeiten verfälscht); das zugehörige B-Bild ist von mäßiger Qualität, da ein Teil der Zeit für die Doppler-Analyse gebraucht wird; tiefe Gefäße entgehen ihm, weil die Pakete weiter auseinanderliegen müssten, damit die Echos zurückkehren – was Aliasing hervorruft."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le Doppler en mode énergie (ou puissance) procède autrement : après suppression des échos des structures fixes, l’autocorrélation du signal fournit son énergie, sans tenir compte de la vitesse ni donc de l’angle θ. Affichée en couleur, cette énergie révèle tous les flux avec une grande sensibilité, parfois jusqu’à certains capillaires.",
+       "en": "Power (energy) Doppler works differently: after removing echoes from fixed structures, autocorrelation of the signal yields its energy, regardless of velocity and hence of the angle θ. Displayed in colour, this energy reveals all flows with high sensitivity, sometimes down to certain capillaries.",
+       "de": "Der Power-Doppler (Energiemodus) geht anders vor: Nach Entfernen der Echos ruhender Strukturen liefert die Autokorrelation des Signals dessen Energie, unabhängig von der Geschwindigkeit und damit vom Winkel θ. Farbig dargestellt, zeigt diese Energie alle Flüsse mit hoher Empfindlichkeit, mitunter bis zu einzelnen Kapillaren."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Risques, atouts et limites de l’échographie",
+     "en": "Risks, strengths and limits of ultrasonography",
+     "de": "Risiken, Stärken und Grenzen der Sonographie"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les ultrasons n’ionisent pas la matière. Leur effet biologique principal est un échauffement. L’intensité moyenne sur la durée de l’examen, de l’ordre de 0,1 mW·mm⁻², ne chauffe pas de façon mesurable, sauf si l’on insiste longtemps au même endroit. Pendant chaque impulsion elle grimpe à environ 100 mW·mm⁻² au foyer, mais pour un instant très court.",
+       "en": "Ultrasound does not ionise matter. Its main biological effect is heating. The mean intensity over the examination, of the order of 0.1 mW·mm⁻², causes no measurable heating unless one dwells for a long time on the same spot. During each pulse it climbs to about 100 mW·mm⁻² at the focus, but for a very short instant.",
+       "de": "Ultraschall ionisiert Materie nicht. Seine wichtigste biologische Wirkung ist Erwärmung. Die über die Untersuchung gemittelte Intensität von etwa 0,1 mW·mm⁻² erwärmt nicht messbar, außer man verweilt lange an derselben Stelle. Während jedes Impulses steigt sie im Fokus auf etwa 100 mW·mm⁻², jedoch nur für einen sehr kurzen Augenblick."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Intensités du faisceau (mW·mm⁻², échelle log)",
+       "en": "Beam intensities (mW·mm⁻², log scale)",
+       "de": "Bündelintensitäten (mW·mm⁻², log. Skala)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Moyenne sur l’examen",
+         "en": "Average over the examination",
+         "de": "Mittel über die Untersuchung"
+        },
+        "value": 0.1,
+        "unit": "mW·mm⁻²"
+       },
+       {
+        "label": {
+         "fr": "Au foyer pendant l’impulsion",
+         "en": "At the focus during the pulse",
+         "de": "Im Fokus während des Impulses"
+        },
+        "value": 100,
+        "unit": "mW·mm⁻²"
+       }
+      ],
+      "log": true
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La cavitation, c’est-à-dire la formation de bulles potentiellement très nocives, n’apparaît qu’à des intensités bien supérieures à celles de l’imagerie. Aucun effet cancérogène ni tératogène n’a été démontré. L’échographie est donc tenue pour inoffensive, ce qui explique son emploi massif chez la femme enceinte. Elle reste pourtant un acte médical qui doit être justifié : l’échographie « souvenir », faite seulement pour offrir un portrait du fœtus aux parents, ne l’est pas.",
+       "en": "Cavitation, i.e. the formation of potentially very harmful bubbles, appears only at intensities well above those of imaging. No carcinogenic or teratogenic effect has been demonstrated. Ultrasonography is therefore regarded as harmless, which explains its massive use in pregnant women. It nevertheless remains a medical act that must be justified: 'keepsake' ultrasound, performed only to give the parents a portrait of the fetus, is not.",
+       "de": "Kavitation, also die Bildung potenziell sehr schädlicher Blasen, tritt erst bei Intensitäten weit oberhalb derer der Bildgebung auf. Eine krebserzeugende oder teratogene Wirkung wurde nie nachgewiesen. Die Sonographie gilt daher als unschädlich, was ihren breiten Einsatz bei Schwangeren erklärt. Sie bleibt dennoch eine ärztliche Maßnahme, die gerechtfertigt sein muss: Das „Erinnerungs-Ultraschallbild“, nur um den Eltern ein Porträt des Fetus zu schenken, ist es nicht."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre décrit la cavitation comme la création de « bulles d’air ». Plus exactement, ce sont des bulles de gaz dissous et de vapeur qui se forment dans le liquide sous l’effet des dépressions acoustiques ; il n’y a pas d’apport d’air.",
+       "en": "⚠ The book describes cavitation as the creation of 'air bubbles'. More precisely, these are bubbles of dissolved gas and vapour that form in the liquid under the effect of acoustic rarefaction; no air is brought in.",
+       "de": "⚠ Das Buch beschreibt Kavitation als Entstehung von „Luftblasen“. Genauer handelt es sich um Blasen aus gelöstem Gas und Dampf, die sich in der Flüssigkeit unter akustischem Unterdruck bilden; Luft wird nicht zugeführt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Atouts",
+        "en": "Strengths",
+        "de": "Stärken"
+       },
+       {
+        "fr": "Limites",
+        "en": "Limits",
+        "de": "Grenzen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Innocuité",
+         "en": "Harmlessness",
+         "de": "Unschädlichkeit"
+        },
+        {
+         "fr": "Méthode d’imagerie la plus dépendante de l’opérateur : l’examen vaut ce que vaut l’échographiste",
+         "en": "The most operator-dependent imaging method: the examination is worth what the sonographer is worth",
+         "de": "Das am stärksten untersucherabhängige Bildgebungsverfahren: Die Untersuchung ist so gut wie der Untersucher"
+        }
+       ],
+       [
+        {
+         "fr": "Très bonne résolution spatiale et bon contraste entre tissus mous",
+         "en": "Very good spatial resolution and good contrast between soft tissues",
+         "de": "Sehr gute räumliche Auflösung und guter Weichteilkontrast"
+        },
+        {
+         "fr": "Les clichés joints au compte rendu ne sont qu’un extrait de ce qui a été vu ; un confrère peut rarement les réinterpréter",
+         "en": "The pictures attached to the report are only an extract of what was seen; a colleague can rarely reinterpret them",
+         "de": "Die dem Befund beigefügten Bilder sind nur ein Ausschnitt des Gesehenen; ein Kollege kann sie selten neu beurteilen"
+        }
+       ],
+       [
+        {
+         "fr": "Mesure des flux par Doppler",
+         "en": "Flow measurement by Doppler",
+         "de": "Flussmessung mittels Doppler"
+        },
+        {
+         "fr": "Air et os font écran",
+         "en": "Air and bone act as screens",
+         "de": "Luft und Knochen schirmen ab"
+        }
+       ],
+       [
+        {
+         "fr": "Mise en œuvre simple, appareils peu chers comparés aux autres modalités",
+         "en": "Simple to use, machines cheap compared with other modalities",
+         "de": "Einfache Anwendung, im Vergleich zu anderen Verfahren preiswerte Geräte"
+        },
+        {
+         "fr": "Échographie 3D encore en cours d’évaluation",
+         "en": "3D ultrasonography still being evaluated",
+         "de": "3D-Sonographie noch in der Bewertung"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les grands domaines d’emploi sont l’obstétrique, la cardiologie, la gastro-entérologie et l’endocrinologie. La technique progresse vite : résolution toujours meilleure, informatique plus puissante et plus commode.",
+       "en": "The main fields of use are obstetrics, cardiology, gastroenterology and endocrinology. The technique is progressing fast: ever better resolution, more powerful and more convenient computing.",
+       "de": "Die Haupteinsatzgebiete sind Geburtshilfe, Kardiologie, Gastroenterologie und Endokrinologie. Die Technik schreitet rasch voran: immer bessere Auflösung, leistungsfähigere und bequemere Rechner."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Ultrasons : ondes mécaniques longitudinales de 20 kHz à 200 MHz ; λ = C/ν, C ≈ 1 540 m·s⁻¹ dans les tissus mous.",
+    "en": "Ultrasound: longitudinal mechanical waves from 20 kHz to 200 MHz; λ = C/ν, C ≈ 1,540 m·s⁻¹ in soft tissue.",
+    "de": "Ultraschall: longitudinale mechanische Wellen von 20 kHz bis 200 MHz; λ = C/ν, C ≈ 1 540 m·s⁻¹ in Weichteilen."
+   },
+   {
+    "fr": "Impédance Z = ρC ; à une interface R = (Z₂ − Z₁)²/(Z₂ + Z₁)², indépendant du sens de traversée.",
+    "en": "Impedance Z = ρC; at an interface R = (Z₂ − Z₁)²/(Z₂ + Z₁)², independent of the direction of crossing.",
+    "de": "Impedanz Z = ρC; an einer Grenzfläche R = (Z₂ − Z₁)²/(Z₂ + Z₁)², unabhängig von der Durchtrittsrichtung."
+   },
+   {
+    "fr": "L’air renvoie 99,9 % du faisceau : gel indispensable, poumon inexplorable.",
+    "en": "Air sends back 99.9 % of the beam: gel is indispensable, lung cannot be explored.",
+    "de": "Luft wirft 99,9 % des Bündels zurück: Gel unverzichtbar, Lunge nicht untersuchbar."
+   },
+   {
+    "fr": "Atténuation en dB = α·x ; dans les tissus mous α ≈ 1 dB·cm⁻¹ par MHz ; l’écho subit l’aller et le retour.",
+    "en": "Attenuation in dB = α·x; in soft tissue α ≈ 1 dB·cm⁻¹ per MHz; the echo suffers both the outward and return trip.",
+    "de": "Abschwächung in dB = α·x; in Weichteilen α ≈ 1 dB·cm⁻¹ pro MHz; das Echo erleidet Hin- und Rückweg."
+   },
+   {
+    "fr": "Le transducteur piézo-électrique émet et reçoit ; Q = ν₀/Δν ; un Q faible donne une impulsion brève.",
+    "en": "The piezoelectric transducer emits and receives; Q = ν₀/Δν; a low Q gives a short pulse.",
+    "de": "Der piezoelektrische Wandler sendet und empfängt; Q = ν₀/Δν; niedriges Q ergibt einen kurzen Impuls."
+   },
+   {
+    "fr": "Faisceau : zone de Fresnel jusqu’à z₀ = D²/4λ₀, puis divergence (sin θ ≈ 1,2 λ₀/D).",
+    "en": "Beam: Fresnel zone up to z₀ = D²/4λ₀, then divergence (sin θ ≈ 1.2 λ₀/D).",
+    "de": "Bündel: Nahfeld bis z₀ = D²/4λ₀, danach Divergenz (sin θ ≈ 1,2 λ₀/D)."
+   },
+   {
+    "fr": "Les barrettes focalisent électroniquement par des retards entre éléments, à l’émission et à la réception.",
+    "en": "Arrays focus electronically through delays between elements, in emission and reception.",
+    "de": "Arrays fokussieren elektronisch über Verzögerungen zwischen den Elementen, beim Senden und Empfangen."
+   },
+   {
+    "fr": "Résolution axiale Δx = Qλ₀ ; latérale δ ≈ 2,44 fλ₀/D ; profondeur de champ ≈ 3f²λ₀/D² ; pénétration ≈ 40/ν(MHz) cm.",
+    "en": "Axial resolution Δx = Qλ₀; lateral δ ≈ 2.44 fλ₀/D; depth of field ≈ 3f²λ₀/D²; penetration ≈ 40/ν(MHz) cm.",
+    "de": "Axiale Auflösung Δx = Qλ₀; lateral δ ≈ 2,44 fλ₀/D; Schärfentiefe ≈ 3f²λ₀/D²; Eindringtiefe ≈ 40/ν(MHz) cm."
+   },
+   {
+    "fr": "Haute fréquence = image fine mais peu profonde : 3,5–5 MHz abdomen, 5–10 MHz organes superficiels, 10–15 MHz œil.",
+    "en": "High frequency = fine but shallow image: 3.5–5 MHz abdomen, 5–10 MHz superficial organs, 10–15 MHz eye.",
+    "de": "Hohe Frequenz = feines, aber flaches Bild: 3,5–5 MHz Abdomen, 5–10 MHz oberflächliche Organe, 10–15 MHz Auge."
+   },
+   {
+    "fr": "Le gain en profondeur amplifie les échos tardifs ; il explique le renforcement derrière un kyste.",
+    "en": "Depth gain amplifies late echoes; it explains the enhancement behind a cyst.",
+    "de": "Der Tiefenausgleich verstärkt späte Echos; er erklärt die Verstärkung hinter einer Zyste."
+   },
+   {
+    "fr": "Cadence d’images limitée par l’aller-retour : 2·N·L·Z ≤ C.",
+    "en": "Frame rate limited by the round trip: 2·N·L·Z ≤ C.",
+    "de": "Bildrate durch den Hin- und Rückweg begrenzt: 2·N·L·Z ≤ C."
+   },
+   {
+    "fr": "Modes : A (courbe), B (brillance), TM (mouvement, cardiologie), B temps réel (image d’un plan).",
+    "en": "Modes: A (curve), B (brightness), TM (motion, cardiology), real-time B (image of a plane).",
+    "de": "Modi: A (Kurve), B (Helligkeit), TM (Bewegung, Kardiologie), Echtzeit-B (Bild einer Ebene)."
+   },
+   {
+    "fr": "Doppler : Δν/ν₀ = −2V·cos θ/C ; continu (non localisé), pulsé (localisé, aliasing), couleur, énergie.",
+    "en": "Doppler: Δν/ν₀ = −2V·cos θ/C; continuous (not localised), pulsed (localised, aliasing), colour, power.",
+    "de": "Doppler: Δν/ν₀ = −2V·cos θ/C; CW (nicht lokalisiert), gepulst (lokalisiert, Aliasing), Farbe, Power."
+   },
+   {
+    "fr": "Examen non ionisant et inoffensif aux intensités diagnostiques, mais très dépendant de l’opérateur.",
+    "en": "A non-ionising examination, harmless at diagnostic intensities, but highly operator-dependent.",
+    "de": "Nicht ionisierende, bei diagnostischen Intensitäten unschädliche Untersuchung, aber stark untersucherabhängig."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§ Résolution en profondeur",
+    "claim": {
+     "fr": "La résolution en profondeur serait d’autant plus fine que le facteur de qualité est grand.",
+     "en": "Depth resolution is said to be finer the larger the quality factor.",
+     "de": "Die Tiefenauflösung sei umso feiner, je größer der Gütefaktor."
+    },
+    "fix": {
+     "fr": "Δx = Q·λ₀ : elle est d’autant plus fine que Q est petit (amortissement rapide), ce que montre la figure du même paragraphe.",
+     "en": "Δx = Q·λ₀: it is finer the smaller Q is (fast damping), as the figure in the same paragraph shows.",
+     "de": "Δx = Q·λ₀: Sie ist umso feiner, je kleiner Q ist (schnelles Abklingen), wie die Abbildung im selben Abschnitt zeigt."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§ Gain en profondeur, éq. 24-17",
+    "claim": {
+     "fr": "Gain théorique G(t) = 10^(2αCt/10), soit 2αC dB·s⁻¹.",
+     "en": "Theoretical gain G(t) = 10^(2αCt/10), i.e. 2αC dB·s⁻¹.",
+     "de": "Theoretische Verstärkung G(t) = 10^(2αCt/10), also 2αC dB·s⁻¹."
+    },
+    "fix": {
+     "fr": "Un écho reçu au temps t vient de x = Ct/2 ; la perte aller-retour est 2αx = αCt dB. La pente correcte est αC dB·s⁻¹.",
+     "en": "An echo received at time t comes from x = Ct/2; the round-trip loss is 2αx = αCt dB. The correct slope is αC dB·s⁻¹.",
+     "de": "Ein zur Zeit t empfangenes Echo stammt aus x = Ct/2; der Verlust auf Hin- und Rückweg ist 2αx = αCt dB. Die richtige Steigung ist αC dB·s⁻¹."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Corrigé exercice 24-2",
+    "claim": {
+     "fr": "Le corrigé prend R = 0,1 pour l’interface muscle-sang (transmission 0,9) et trouve 24,1 dB.",
+     "en": "The solution takes R = 0.1 for the muscle–blood interface (transmission 0.9) and finds 24.1 dB.",
+     "de": "Die Lösung setzt R = 0,1 für die Grenzfläche Muskel–Blut (Transmission 0,9) und erhält 24,1 dB."
+    },
+    "fix": {
+     "fr": "Le tableau du chapitre donne R = 0,1 %, soit 0,001 : la transmission est 0,999 par interface et l’atténuation totale vaut pratiquement 25 dB (rapport ≈ 3,2 × 10⁻³).",
+     "en": "The chapter’s table gives R = 0.1 %, i.e. 0.001: transmission is 0.999 per interface and total attenuation is practically 25 dB (ratio ≈ 3.2 × 10⁻³).",
+     "de": "Die Tabelle des Kapitels nennt R = 0,1 %, also 0,001: Die Transmission beträgt 0,999 je Grenzfläche und die Gesamtabschwächung praktisch 25 dB (Verhältnis ≈ 3,2 × 10⁻³)."
+    },
+    "kind": "key"
+   },
+   {
+    "where": "Corrigé exercice 24-5",
+    "claim": {
+     "fr": "Le corrigé annonce R = 6,2 % et un rapport de brillances 10^0,2 = 1,58.",
+     "en": "The solution states R = 6.2 % and a brightness ratio of 10^0.2 = 1.58.",
+     "de": "Die Lösung nennt R = 6,2 % und ein Helligkeitsverhältnis von 10^0,2 = 1,58."
+    },
+    "fix": {
+     "fr": "(0,2/3,2)² = 0,39 % (6,25 % est le rapport des amplitudes). Avec α = 5 dB·cm⁻¹ et un kyste de 2 cm, l’exposant 2αx/10 vaut 2 : le rapport est 100 (20 dB).",
+     "en": "(0.2/3.2)² = 0.39 % (6.25 % is the amplitude ratio). With α = 5 dB·cm⁻¹ and a 2 cm cyst, the exponent 2αx/10 equals 2: the ratio is 100 (20 dB).",
+     "de": "(0,2/3,2)² = 0,39 % (6,25 % ist das Amplitudenverhältnis). Mit α = 5 dB·cm⁻¹ und einer 2-cm-Zyste ist der Exponent 2αx/10 gleich 2: Das Verhältnis beträgt 100 (20 dB)."
+    },
+    "kind": "key"
+   },
+   {
+    "where": "§ Notions fondamentales ; titre « Protection et production »",
+    "claim": {
+     "fr": "La longueur d’onde est notée γ dans la liste des relations, et un titre parle de « protection » des ultrasons.",
+     "en": "Wavelength is written γ in the list of relations, and a heading speaks of 'protection' of ultrasound.",
+     "de": "Die Wellenlänge wird in der Formelliste mit γ bezeichnet, und eine Überschrift spricht von „Schutz“ des Ultraschalls."
+    },
+    "fix": {
+     "fr": "Coquilles : la longueur d’onde est λ (comme dans la suite du chapitre) et le titre vise la détection et la production des ultrasons.",
+     "en": "Typos: wavelength is λ (as in the rest of the chapter) and the heading is about detection and production of ultrasound.",
+     "de": "Druckfehler: Die Wellenlänge ist λ (wie im weiteren Kapitel), und die Überschrift meint Detektion und Erzeugung von Ultraschall."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§ Risques",
+    "claim": {
+     "fr": "La cavitation serait la création de bulles d’air.",
+     "en": "Cavitation is said to be the creation of air bubbles.",
+     "de": "Kavitation sei die Entstehung von Luftblasen."
+    },
+    "fix": {
+     "fr": "Ce sont des bulles de gaz dissous et de vapeur formées dans le liquide lors des phases de dépression.",
+     "en": "They are bubbles of dissolved gas and vapour formed in the liquid during rarefaction phases.",
+     "de": "Es sind Blasen aus gelöstem Gas und Dampf, die in der Flüssigkeit während der Unterdruckphasen entstehen."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "biophysique-24-0001",
+   "chapter": {
+    "fr": "Nature des ultrasons et grandeurs de base",
+    "en": "Nature of ultrasound and basic quantities",
+    "de": "Natur des Ultraschalls und Grundgrößen"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Un ultrason est un son trop aigu pour être entendu : onde mécanique longitudinale, qui a besoin de matière pour se propager.",
+    "en": "Ultrasound is sound too high-pitched to be heard: a longitudinal mechanical wave that needs matter to travel.",
+    "de": "Ultraschall ist Schall, der zu hoch ist, um gehört zu werden: eine longitudinale mechanische Welle, die Materie zur Ausbreitung braucht."
+   },
+   "stem": {
+    "fr": "À propos de la nature des ultrasons :",
+    "en": "About the nature of ultrasound:",
+    "de": "Zur Natur des Ultraschalls:"
+   },
+   "options": [
+    {
+     "fr": "ce sont des ondes électromagnétiques de haute fréquence ;",
+     "en": "it consists of high-frequency electromagnetic waves;",
+     "de": "es handelt sich um hochfrequente elektromagnetische Wellen;"
+    },
+    {
+     "fr": "ce sont des ondes élastiques longitudinales ;",
+     "en": "it consists of longitudinal elastic waves;",
+     "de": "es handelt sich um longitudinale elastische Wellen;"
+    },
+    {
+     "fr": "ils peuvent se propager dans le vide ;",
+     "en": "it can propagate in a vacuum;",
+     "de": "er kann sich im Vakuum ausbreiten;"
+    },
+    {
+     "fr": "leur fréquence est comprise entre 20 kHz et 200 MHz ;",
+     "en": "its frequency lies between 20 kHz and 200 MHz;",
+     "de": "seine Frequenz liegt zwischen 20 kHz und 200 MHz;"
+    },
+    {
+     "fr": "ils obéissent aux mêmes lois physiques que les sons audibles.",
+     "en": "it obeys the same physical laws as audible sound.",
+     "de": "er folgt denselben physikalischen Gesetzen wie Hörschall."
+    }
+   ],
+   "correct": [
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Onde mécanique, pas électromagnétique.",
+     "en": "A mechanical wave, not an electromagnetic one.",
+     "de": "Mechanische, keine elektromagnetische Welle."
+    },
+    {
+     "fr": "Les particules vibrent dans la direction de propagation.",
+     "en": "Particles vibrate along the direction of propagation.",
+     "de": "Die Teilchen schwingen in Ausbreitungsrichtung."
+    },
+    {
+     "fr": "Il faut un milieu matériel élastique.",
+     "en": "A material elastic medium is needed.",
+     "de": "Es braucht ein elastisches materielles Medium."
+    },
+    {
+     "fr": "C’est la définition du domaine ultrasonore.",
+     "en": "This is the definition of the ultrasonic range.",
+     "de": "Das ist die Definition des Ultraschallbereichs."
+    },
+    {
+     "fr": "Seule la fréquence change.",
+     "en": "Only the frequency differs.",
+     "de": "Nur die Frequenz ist anders."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0002",
+   "chapter": {
+    "fr": "Nature des ultrasons et grandeurs de base",
+    "en": "Nature of ultrasound and basic quantities",
+    "de": "Natur des Ultraschalls und Grundgrößen"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La longueur d’onde est la célérité divisée par la fréquence ; en échographie elle est inférieure au millimètre.",
+    "en": "Wavelength is speed divided by frequency; in ultrasonography it is below one millimetre.",
+    "de": "Die Wellenlänge ist Schallgeschwindigkeit durch Frequenz; in der Sonographie liegt sie unter einem Millimeter."
+   },
+   "prompt": {
+    "fr": "Une sonde émet à 7 MHz dans des tissus mous (C = 1 540 m·s⁻¹). Quelle est la longueur d’onde, en mm ?",
+    "en": "A probe emits at 7 MHz in soft tissue (C = 1,540 m·s⁻¹). What is the wavelength, in mm?",
+    "de": "Ein Schallkopf sendet mit 7 MHz in Weichteilgewebe (C = 1 540 m·s⁻¹). Wie groß ist die Wellenlänge in mm?"
+   },
+   "answer": 0.22,
+   "unit": "mm",
+   "tol": 0.03,
+   "steps": {
+    "fr": "λ = C/ν = 1 540 / (7 × 10⁶) = 2,2 × 10⁻⁴ m = 0,22 mm.",
+    "en": "λ = C/ν = 1,540 / (7 × 10⁶) = 2.2 × 10⁻⁴ m = 0.22 mm.",
+    "de": "λ = C/ν = 1 540 / (7 × 10⁶) = 2,2 × 10⁻⁴ m = 0,22 mm."
+   }
+  },
+  {
+   "id": "biophysique-24-0003",
+   "chapter": {
+    "fr": "Nature des ultrasons et grandeurs de base",
+    "en": "Nature of ultrasound and basic quantities",
+    "de": "Natur des Ultraschalls und Grundgrößen"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Plus deux milieux ont des impédances différentes, plus l’écho à leur frontière est fort.",
+    "en": "The more two media differ in impedance, the stronger the echo at their boundary.",
+    "de": "Je stärker sich zwei Medien in der Impedanz unterscheiden, desto kräftiger ist das Echo an ihrer Grenze."
+   },
+   "front": {
+    "fr": "Définition et unité de l’impédance acoustique.",
+    "en": "Definition and unit of acoustic impedance.",
+    "de": "Definition und Einheit der akustischen Impedanz."
+   },
+   "back": {
+    "fr": "Z = ρ·C (masse volumique × célérité), en kg·m⁻²·s⁻¹ ou rayl. Tissus mous : environ 1,5 × 10⁶ rayl ; air : environ 425 rayl.",
+    "en": "Z = ρ·C (density × speed of sound), in kg·m⁻²·s⁻¹ or rayl. Soft tissue: about 1.5 × 10⁶ rayl; air: about 425 rayl.",
+    "de": "Z = ρ·C (Dichte × Schallgeschwindigkeit), in kg·m⁻²·s⁻¹ bzw. Rayl. Weichteile: etwa 1,5 × 10⁶ Rayl; Luft: etwa 425 Rayl."
+   }
+  },
+  {
+   "id": "biophysique-24-0004",
+   "chapter": {
+    "fr": "Réflexion et réfraction aux interfaces",
+    "en": "Reflection and refraction at interfaces",
+    "de": "Reflexion und Brechung an Grenzflächen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On divise la différence des impédances par leur somme, puis on élève au carré : 99 % de l’énergie continue son chemin.",
+    "en": "Divide the impedance difference by the sum, then square: 99 % of the energy continues.",
+    "de": "Impedanzdifferenz durch Summe teilen, dann quadrieren: 99 % der Energie laufen weiter."
+   },
+   "prompt": {
+    "fr": "Calculer le coefficient de réflexion R (en %) à l’interface entre de la graisse (Z = 1,35 × 10⁶ rayl) et du muscle (Z = 1,65 × 10⁶ rayl), en incidence quasi normale.",
+    "en": "Compute the reflection coefficient R (in %) at the interface between fat (Z = 1.35 × 10⁶ rayl) and muscle (Z = 1.65 × 10⁶ rayl), at near-normal incidence.",
+    "de": "Berechnen Sie den Reflexionskoeffizienten R (in %) an der Grenzfläche zwischen Fett (Z = 1,35 × 10⁶ Rayl) und Muskel (Z = 1,65 × 10⁶ Rayl) bei nahezu senkrechtem Einfall."
+   },
+   "answer": 1.0,
+   "unit": "%",
+   "tol": 0.03,
+   "steps": {
+    "fr": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0,30/3,00)² = 0,01 = 1 %.",
+    "en": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0.30/3.00)² = 0.01 = 1 %.",
+    "de": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0,30/3,00)² = 0,01 = 1 %."
+   }
+  },
+  {
+   "id": "biophysique-24-0005",
+   "chapter": {
+    "fr": "Réflexion et réfraction aux interfaces",
+    "en": "Reflection and refraction at interfaces",
+    "de": "Reflexion und Brechung an Grenzflächen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² ne change pas si l’on échange Z₁ et Z₂ : le sens de traversée n’a aucune influence.",
+    "en": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² is unchanged when Z₁ and Z₂ are swapped: the direction of crossing has no influence.",
+    "de": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² ändert sich nicht, wenn man Z₁ und Z₂ vertauscht: Die Durchtrittsrichtung spielt keine Rolle."
+   },
+   "statement": {
+    "fr": "Le coefficient de réflexion R d’une interface est plus grand quand l’onde passe du milieu de forte impédance vers celui de faible impédance que dans le sens inverse.",
+    "en": "The reflection coefficient R of an interface is larger when the wave goes from the high-impedance medium to the low-impedance one than in the opposite direction.",
+    "de": "Der Reflexionskoeffizient R einer Grenzfläche ist größer, wenn die Welle vom Medium hoher Impedanz in das mit niedriger Impedanz läuft, als in umgekehrter Richtung."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-24-0006",
+   "chapter": {
+    "fr": "Réflexion et réfraction aux interfaces",
+    "en": "Reflection and refraction at interfaces",
+    "de": "Reflexion und Brechung an Grenzflächen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Une lame d’air, même très fine, renvoie presque tout le faisceau. Le gel assure la continuité acoustique.",
+    "en": "An air layer, however thin, sends back almost the whole beam. The gel provides acoustic continuity.",
+    "de": "Schon eine hauchdünne Luftschicht wirft fast das gesamte Bündel zurück. Das Gel stellt die akustische Kopplung her."
+   },
+   "stem": {
+    "fr": "Pourquoi applique-t-on un gel entre la sonde et la peau ?",
+    "en": "Why is a gel applied between probe and skin?",
+    "de": "Warum wird ein Gel zwischen Schallkopf und Haut aufgetragen?"
+   },
+   "options": [
+    {
+     "fr": "Pour refroidir la peau chauffée par les ultrasons.",
+     "en": "To cool the skin heated by the ultrasound.",
+     "de": "Um die vom Ultraschall erwärmte Haut zu kühlen."
+    },
+    {
+     "fr": "Pour supprimer la couche d’air, dont l’impédance est très éloignée de celle des tissus.",
+     "en": "To remove the air layer, whose impedance is very far from that of tissue.",
+     "de": "Um die Luftschicht zu beseitigen, deren Impedanz weit von der des Gewebes entfernt ist."
+    },
+    {
+     "fr": "Parce qu’une interface avec l’air renvoie environ 99,9 % de l’énergie.",
+     "en": "Because an interface with air sends back about 99.9 % of the energy.",
+     "de": "Weil eine Grenzfläche zu Luft etwa 99,9 % der Energie zurückwirft."
+    },
+    {
+     "fr": "Pour augmenter la fréquence du faisceau.",
+     "en": "To increase the frequency of the beam.",
+     "de": "Um die Frequenz des Bündels zu erhöhen."
+    },
+    {
+     "fr": "Pour la même raison physique qui empêche d’explorer le poumon aéré.",
+     "en": "For the same physical reason that prevents exploring the aerated lung.",
+     "de": "Aus demselben physikalischen Grund, der die Untersuchung der belüfteten Lunge verhindert."
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "L’échauffement est négligeable ; ce n’est pas le but.",
+     "en": "Heating is negligible; this is not the purpose.",
+     "de": "Die Erwärmung ist vernachlässigbar; das ist nicht der Zweck."
+    },
+    {
+     "fr": "Z(air) ≈ 425 rayl contre 1,5 × 10⁶ pour les tissus.",
+     "en": "Z(air) ≈ 425 rayl versus 1.5 × 10⁶ for tissue.",
+     "de": "Z(Luft) ≈ 425 Rayl gegenüber 1,5 × 10⁶ für Gewebe."
+    },
+    {
+     "fr": "Seul 0,1 % passerait.",
+     "en": "Only 0.1 % would pass.",
+     "de": "Nur 0,1 % würden durchtreten."
+    },
+    {
+     "fr": "La fréquence est fixée par le transducteur.",
+     "en": "The frequency is set by the transducer.",
+     "de": "Die Frequenz wird vom Wandler vorgegeben."
+    },
+    {
+     "fr": "Dans les deux cas, l’air fait écran.",
+     "en": "In both cases air acts as a screen.",
+     "de": "In beiden Fällen schirmt die Luft ab."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0007",
+   "chapter": {
+    "fr": "Réflexion et réfraction aux interfaces",
+    "en": "Reflection and refraction at interfaces",
+    "de": "Reflexion und Brechung an Grenzflächen"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "La meilleure lame intermédiaire a pour impédance la moyenne géométrique des deux milieux qu’elle relie.",
+    "en": "The best intermediate plate has as impedance the geometric mean of the two media it joins.",
+    "de": "Die beste Zwischenschicht hat als Impedanz das geometrische Mittel der beiden verbundenen Medien."
+   },
+   "prompt": {
+    "fr": "Le cristal d’une sonde a une impédance de 30 × 10⁶ rayl et la peau de 1,5 × 10⁶ rayl. Quelle impédance (en 10⁶ rayl) doit avoir la lame d’adaptation pour transmettre le maximum d’intensité ?",
+    "en": "The crystal of a probe has an impedance of 30 × 10⁶ rayl and skin 1.5 × 10⁶ rayl. What impedance (in 10⁶ rayl) should the matching plate have to transmit maximum intensity?",
+    "de": "Der Kristall eines Schallkopfs hat eine Impedanz von 30 × 10⁶ Rayl, die Haut 1,5 × 10⁶ Rayl. Welche Impedanz (in 10⁶ Rayl) sollte die Anpassungsschicht für maximale Transmission haben?"
+   },
+   "answer": 6.7,
+   "unit": "10⁶ rayl",
+   "tol": 0.03,
+   "steps": {
+    "fr": "Z = √(Z₁·Z₂) = √(30 × 1,5) × 10⁶ = √45 × 10⁶ ≈ 6,7 × 10⁶ rayl.",
+    "en": "Z = √(Z₁·Z₂) = √(30 × 1.5) × 10⁶ = √45 × 10⁶ ≈ 6.7 × 10⁶ rayl.",
+    "de": "Z = √(Z₁·Z₂) = √(30 × 1,5) × 10⁶ = √45 × 10⁶ ≈ 6,7 × 10⁶ Rayl."
+   }
+  },
+  {
+   "id": "biophysique-24-0008",
+   "chapter": {
+    "fr": "Atténuation du faisceau",
+    "en": "Attenuation of the beam",
+    "de": "Abschwächung des Bündels"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Dans les tissus mous, α en dB/cm vaut à peu près la fréquence en MHz ; on multiplie ensuite par l’épaisseur.",
+    "en": "In soft tissue, α in dB/cm is about the frequency in MHz; then multiply by the thickness.",
+    "de": "In Weichteilen entspricht α in dB/cm etwa der Frequenz in MHz; dann mit der Dicke multiplizieren."
+   },
+   "prompt": {
+    "fr": "Un faisceau de 4 MHz traverse 6 cm de tissus mous (α ≈ 1 dB·cm⁻¹·MHz⁻¹). De combien de décibels son intensité est-elle atténuée sur ce trajet aller ?",
+    "en": "A 4 MHz beam crosses 6 cm of soft tissue (α ≈ 1 dB·cm⁻¹·MHz⁻¹). By how many decibels is its intensity attenuated on this one-way path?",
+    "de": "Ein 4-MHz-Bündel durchläuft 6 cm Weichteilgewebe (α ≈ 1 dB·cm⁻¹·MHz⁻¹). Um wie viele Dezibel wird seine Intensität auf diesem einfachen Weg abgeschwächt?"
+   },
+   "answer": 24,
+   "unit": "dB",
+   "tol": 0.02,
+   "steps": {
+    "fr": "α = 1 × 4 = 4 dB·cm⁻¹ ; A = α·x = 4 × 6 = 24 dB, soit Iₓ/I₀ = 10^(−2,4) ≈ 4 × 10⁻³.",
+    "en": "α = 1 × 4 = 4 dB·cm⁻¹; A = α·x = 4 × 6 = 24 dB, i.e. Iₓ/I₀ = 10^(−2.4) ≈ 4 × 10⁻³.",
+    "de": "α = 1 × 4 = 4 dB·cm⁻¹; A = α·x = 4 × 6 = 24 dB, also Iₓ/I₀ = 10^(−2,4) ≈ 4 × 10⁻³."
+   }
+  },
+  {
+   "id": "biophysique-24-0009",
+   "chapter": {
+    "fr": "Atténuation du faisceau",
+    "en": "Attenuation of the beam",
+    "de": "Abschwächung des Bündels"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Seule la dissipation thermique détruit réellement l’énergie acoustique ; les trois autres la redirigent.",
+    "en": "Only thermal dissipation really destroys acoustic energy; the other three redirect it.",
+    "de": "Nur die thermische Dissipation vernichtet akustische Energie wirklich; die drei anderen lenken sie um."
+   },
+   "prompt": {
+    "fr": "Associer chaque mécanisme d’atténuation à sa description.",
+    "en": "Match each attenuation mechanism with its description.",
+    "de": "Ordnen Sie jedem Abschwächungsmechanismus seine Beschreibung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Réflexion spéculaire",
+      "en": "Specular reflection",
+      "de": "Spiegelnde Reflexion"
+     },
+     "right": {
+      "fr": "Renvoi sur une interface lisse avec r = i",
+      "en": "Return from a smooth interface with r = i",
+      "de": "Rückwurf an glatter Grenzfläche mit r = i"
+     }
+    },
+    {
+     "left": {
+      "fr": "Réflexion diffuse",
+      "en": "Diffuse reflection",
+      "de": "Diffuse Reflexion"
+     },
+     "right": {
+      "fr": "Renvoi dans de multiples directions par une interface rugueuse",
+      "en": "Return in many directions from a rough interface",
+      "de": "Rückwurf in viele Richtungen an rauer Grenzfläche"
+     }
+    },
+    {
+     "left": {
+      "fr": "Diffusion",
+      "en": "Scattering",
+      "de": "Streuung"
+     },
+     "right": {
+      "fr": "Réémission tous azimuts par une particule de taille voisine de λ",
+      "en": "Re-emission in all directions by a particle of size close to λ",
+      "de": "Abstrahlung in alle Richtungen durch ein Teilchen der Größe ≈ λ"
+     }
+    },
+    {
+     "left": {
+      "fr": "Dissipation thermique",
+      "en": "Thermal dissipation",
+      "de": "Thermische Dissipation"
+     },
+     "right": {
+      "fr": "Conversion en chaleur, favorisée par la viscosité et la fréquence",
+      "en": "Conversion to heat, favoured by viscosity and frequency",
+      "de": "Umwandlung in Wärme, begünstigt durch Viskosität und Frequenz"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0010",
+   "chapter": {
+    "fr": "Atténuation du faisceau",
+    "en": "Attenuation of the beam",
+    "de": "Abschwächung des Bündels"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "α est à peu près proportionnel à la fréquence : environ 1 dB·cm⁻¹ par MHz.",
+    "en": "α is roughly proportional to frequency: about 1 dB·cm⁻¹ per MHz.",
+    "de": "α ist ungefähr proportional zur Frequenz: etwa 1 dB·cm⁻¹ pro MHz."
+   },
+   "statement": {
+    "fr": "Dans les tissus mous, doubler la fréquence des ultrasons double à peu près le coefficient d’atténuation exprimé en dB·cm⁻¹.",
+    "en": "In soft tissue, doubling the ultrasound frequency roughly doubles the attenuation coefficient expressed in dB·cm⁻¹.",
+    "de": "In Weichteilen verdoppelt eine Verdopplung der Ultraschallfrequenz ungefähr den Schwächungskoeffizienten in dB·cm⁻¹."
+   },
+   "answer": true
+  },
+  {
+   "id": "biophysique-24-0011",
+   "chapter": {
+    "fr": "Effet piézo-électrique et transducteur",
+    "en": "Piezoelectric effect and transducer",
+    "de": "Piezoelektrischer Effekt und Wandler"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un transducteur à Q élevé est sélectif et efficace, mais vibre longtemps ; à Q faible, l’impulsion est brève.",
+    "en": "A high-Q transducer is selective and efficient but rings for long; with low Q the pulse is short.",
+    "de": "Ein Wandler mit hohem Q ist selektiv und effizient, klingt aber lange nach; bei niedrigem Q ist der Impuls kurz."
+   },
+   "stem": {
+    "fr": "Concernant un transducteur piézo-électrique :",
+    "en": "Regarding a piezoelectric transducer:",
+    "de": "Zu einem piezoelektrischen Wandler:"
+   },
+   "options": [
+    {
+     "fr": "il convertit une tension en déformation mécanique, et inversement ;",
+     "en": "it converts a voltage into mechanical deformation, and vice versa;",
+     "de": "er wandelt Spannung in mechanische Verformung um und umgekehrt;"
+    },
+    {
+     "fr": "il sert à l’émission mais un autre dispositif est toujours nécessaire à la réception ;",
+     "en": "it is used for emission but another device is always needed for reception;",
+     "de": "er dient zum Senden, für den Empfang ist aber stets ein anderes Gerät nötig;"
+    },
+    {
+     "fr": "sa sensibilité de réception est maximale près de sa fréquence de résonance ;",
+     "en": "its reception sensitivity is greatest near its resonance frequency;",
+     "de": "seine Empfangsempfindlichkeit ist nahe der Resonanzfrequenz am größten;"
+    },
+    {
+     "fr": "le facteur de qualité est le rapport ν₀/Δν ;",
+     "en": "the quality factor is the ratio ν₀/Δν;",
+     "de": "der Gütefaktor ist das Verhältnis ν₀/Δν;"
+    },
+    {
+     "fr": "un facteur de qualité élevé donne un amortissement plus rapide après l’impulsion.",
+     "en": "a high quality factor gives faster damping after the pulse.",
+     "de": "ein hoher Gütefaktor führt zu schnellerem Abklingen nach dem Impuls."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "C’est l’effet piézo-électrique direct et inverse.",
+     "en": "This is the direct and inverse piezoelectric effect.",
+     "de": "Das ist der direkte und der inverse piezoelektrische Effekt."
+    },
+    {
+     "fr": "En échographie, le même élément émet puis écoute.",
+     "en": "In ultrasonography the same element emits then listens.",
+     "de": "In der Sonographie sendet und empfängt dasselbe Element."
+    },
+    {
+     "fr": "Même courbe A(ν) à l’émission et à la réception.",
+     "en": "Same curve A(ν) in emission and reception.",
+     "de": "Dieselbe Kurve A(ν) beim Senden und Empfangen."
+    },
+    {
+     "fr": "Définition de Q.",
+     "en": "Definition of Q.",
+     "de": "Definition von Q."
+    },
+    {
+     "fr": "C’est l’inverse : τ = 2Q/ν₀ augmente avec Q.",
+     "en": "The opposite: τ = 2Q/ν₀ increases with Q.",
+     "de": "Umgekehrt: τ = 2Q/ν₀ wächst mit Q."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0012",
+   "chapter": {
+    "fr": "Effet piézo-électrique et transducteur",
+    "en": "Piezoelectric effect and transducer",
+    "de": "Piezoelektrischer Effekt und Wandler"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On calcule d’abord Q, puis la durée d’amortissement τ = 2Q/ν₀.",
+    "en": "First compute Q, then the damping time τ = 2Q/ν₀.",
+    "de": "Zuerst Q berechnen, dann die Abklingzeit τ = 2Q/ν₀."
+   },
+   "prompt": {
+    "fr": "Un transducteur de fréquence de résonance 5 MHz a une bande passante de 1 MHz. Au bout de combien de microsecondes l’intensité émise après l’impulsion a-t-elle chuté d’environ 85 % ?",
+    "en": "A transducer with a resonance frequency of 5 MHz has a bandwidth of 1 MHz. After how many microseconds has the intensity emitted after the pulse dropped by about 85 %?",
+    "de": "Ein Wandler mit 5 MHz Resonanzfrequenz hat eine Bandbreite von 1 MHz. Nach wie vielen Mikrosekunden ist die nach dem Impuls abgestrahlte Intensität um etwa 85 % gefallen?"
+   },
+   "answer": 2.0,
+   "unit": "µs",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Q = ν₀/Δν = 5 ; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs.",
+    "en": "Q = ν₀/Δν = 5; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs.",
+    "de": "Q = ν₀/Δν = 5; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs."
+   }
+  },
+  {
+   "id": "biophysique-24-0013",
+   "chapter": {
+    "fr": "Les sondes : du disque unique à la barrette",
+    "en": "Probes: from single disc to array",
+    "de": "Schallköpfe: von der Einzelscheibe zum Array"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La zone proche est d’autant plus longue que le disque est large et la longueur d’onde courte.",
+    "en": "The near zone is longer when the disc is wide and the wavelength short.",
+    "de": "Das Nahfeld ist umso länger, je breiter die Scheibe und je kürzer die Wellenlänge."
+   },
+   "prompt": {
+    "fr": "Un transducteur non focalisé de 10 mm de diamètre fonctionne à 3 MHz dans des tissus où C = 1 500 m·s⁻¹. À quelle distance z₀ (en mm) se termine la zone de Fresnel ?",
+    "en": "An unfocused transducer 10 mm in diameter operates at 3 MHz in tissue where C = 1,500 m·s⁻¹. At what distance z₀ (in mm) does the Fresnel zone end?",
+    "de": "Ein unfokussierter Wandler mit 10 mm Durchmesser arbeitet mit 3 MHz in Gewebe mit C = 1 500 m·s⁻¹. In welchem Abstand z₀ (in mm) endet das Nahfeld (Fresnel-Zone)?"
+   },
+   "answer": 50,
+   "unit": "mm",
+   "tol": 0.02,
+   "steps": {
+    "fr": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm ; z₀ = D²/(4λ₀) = 100 / (4 × 0,5) = 50 mm.",
+    "en": "λ₀ = 1,500 / (3 × 10⁶) = 0.5 mm; z₀ = D²/(4λ₀) = 100 / (4 × 0.5) = 50 mm.",
+    "de": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm; z₀ = D²/(4λ₀) = 100 / (4 × 0,5) = 50 mm."
+   }
+  },
+  {
+   "id": "biophysique-24-0014",
+   "chapter": {
+    "fr": "Les sondes : du disque unique à la barrette",
+    "en": "Probes: from single disc to array",
+    "de": "Schallköpfe: von der Einzelscheibe zum Array"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les retards entre éléments sculptent le front d’onde : on choisit ainsi où et dans quelle direction le faisceau converge.",
+    "en": "Delays between elements shape the wavefront: this selects where and in which direction the beam converges.",
+    "de": "Verzögerungen zwischen den Elementen formen die Wellenfront: So legt man fest, wo und in welche Richtung das Bündel konvergiert."
+   },
+   "stem": {
+    "fr": "Dans une barrette multitransducteurs à focalisation électronique :",
+    "en": "In a multi-transducer array with electronic focusing:",
+    "de": "Bei einem Mehrelement-Array mit elektronischer Fokussierung:"
+   },
+   "options": [
+    {
+     "fr": "chaque élément isolé produit un faisceau très divergent ;",
+     "en": "each isolated element produces a strongly diverging beam;",
+     "de": "jedes Einzelelement erzeugt ein stark divergentes Bündel;"
+    },
+    {
+     "fr": "la focalisation résulte de décalages temporels entre les éléments ;",
+     "en": "focusing results from time shifts between elements;",
+     "de": "die Fokussierung beruht auf Zeitversätzen zwischen den Elementen;"
+    },
+    {
+     "fr": "la profondeur de focalisation est fixée une fois pour toutes à la fabrication ;",
+     "en": "the focusing depth is fixed once and for all at manufacture;",
+     "de": "die Fokustiefe wird bei der Herstellung endgültig festgelegt;"
+    },
+    {
+     "fr": "la réception peut être focalisée sur la profondeur C·Δt/2 à l’instant Δt ;",
+     "en": "reception can be focused on depth C·Δt/2 at time Δt;",
+     "de": "der Empfang kann zur Zeit Δt auf die Tiefe C·Δt/2 fokussiert werden;"
+    },
+    {
+     "fr": "les éléments travaillent dans leur zone de Fresnel.",
+     "en": "the elements work in their Fresnel zone.",
+     "de": "die Elemente arbeiten in ihrer Fresnel-Zone."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Petit D donne un grand angle θ.",
+     "en": "Small D gives a large angle θ.",
+     "de": "Kleines D ergibt großen Winkel θ."
+    },
+    {
+     "fr": "Rôle des lignes à retard.",
+     "en": "Role of the delay lines.",
+     "de": "Aufgabe der Verzögerungsleitungen."
+    },
+    {
+     "fr": "Elle est ajustable électroniquement, en profondeur et en direction.",
+     "en": "It is electronically adjustable, in depth and direction.",
+     "de": "Sie ist elektronisch in Tiefe und Richtung einstellbar."
+    },
+    {
+     "fr": "Focalisation dynamique à la réception.",
+     "en": "Dynamic focusing in reception.",
+     "de": "Dynamische Empfangsfokussierung."
+    },
+    {
+     "fr": "Très petits, ils travaillent en zone de Fraunhofer.",
+     "en": "Being very small, they work in the Fraunhofer zone.",
+     "de": "Da sehr klein, arbeiten sie im Fraunhofer-Bereich."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0015",
+   "chapter": {
+    "fr": "Les sondes : du disque unique à la barrette",
+    "en": "Probes: from single disc to array",
+    "de": "Schallköpfe: von der Einzelscheibe zum Array"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque élément de la sonde sert soit à transmettre le maximum d’énergie vers l’avant, soit à mettre en forme le faisceau.",
+    "en": "Each part of the probe serves either to transmit as much energy as possible forwards or to shape the beam.",
+    "de": "Jedes Teil dient entweder dazu, möglichst viel Energie nach vorn zu übertragen, oder das Bündel zu formen."
+   },
+   "prompt": {
+    "fr": "Associer chaque pièce d’une sonde monotransducteur à son rôle.",
+    "en": "Match each part of a single-transducer probe with its role.",
+    "de": "Ordnen Sie jedem Teil eines Einzelwandler-Schallkopfs seine Aufgabe zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Bloc arrière",
+      "en": "Backing block",
+      "de": "Rückseitiger Block"
+     },
+     "right": {
+      "fr": "Absorber les ultrasons émis vers l’arrière",
+      "en": "Absorb ultrasound emitted backwards",
+      "de": "Nach hinten abgestrahlten Ultraschall absorbieren"
+     }
+    },
+    {
+     "left": {
+      "fr": "Lame avant",
+      "en": "Front plate",
+      "de": "Vordere Platte"
+     },
+     "right": {
+      "fr": "Adapter l’impédance entre céramique et peau",
+      "en": "Match impedance between ceramic and skin",
+      "de": "Impedanz zwischen Keramik und Haut anpassen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Faces métallisées",
+      "en": "Metallised faces",
+      "de": "Metallisierte Flächen"
+     },
+     "right": {
+      "fr": "Appliquer et recueillir les tensions",
+      "en": "Apply and collect voltages",
+      "de": "Spannungen anlegen und abgreifen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Lentille acoustique",
+      "en": "Acoustic lens",
+      "de": "Akustische Linse"
+     },
+     "right": {
+      "fr": "Faire converger le faisceau à la distance f",
+      "en": "Make the beam converge at distance f",
+      "de": "Das Bündel in der Brennweite f bündeln"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0016",
+   "chapter": {
+    "fr": "Résolution, profondeur de champ et pénétration",
+    "en": "Resolution, depth of field and penetration",
+    "de": "Auflösung, Schärfentiefe und Eindringtiefe"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La résolution axiale vaut Q longueurs d’onde : elle s’affine si Q baisse ou si la fréquence monte.",
+    "en": "Axial resolution equals Q wavelengths: it sharpens if Q falls or frequency rises.",
+    "de": "Die axiale Auflösung beträgt Q Wellenlängen: Sie wird feiner, wenn Q sinkt oder die Frequenz steigt."
+   },
+   "prompt": {
+    "fr": "Quelle est la résolution en profondeur (en mm) d’un transducteur de facteur de qualité 4 fonctionnant à 3 MHz dans des tissus où C = 1 500 m·s⁻¹ ?",
+    "en": "What is the depth resolution (in mm) of a transducer with quality factor 4 operating at 3 MHz in tissue where C = 1,500 m·s⁻¹?",
+    "de": "Wie groß ist die Tiefenauflösung (in mm) eines Wandlers mit Gütefaktor 4 bei 3 MHz in Gewebe mit C = 1 500 m·s⁻¹?"
+   },
+   "answer": 2.0,
+   "unit": "mm",
+   "tol": 0.02,
+   "steps": {
+    "fr": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm ; Δx = Q·λ₀ = 4 × 0,5 = 2 mm.",
+    "en": "λ₀ = 1,500 / (3 × 10⁶) = 0.5 mm; Δx = Q·λ₀ = 4 × 0.5 = 2 mm.",
+    "de": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm; Δx = Q·λ₀ = 4 × 0,5 = 2 mm."
+   }
+  },
+  {
+   "id": "biophysique-24-0017",
+   "chapter": {
+    "fr": "Résolution, profondeur de champ et pénétration",
+    "en": "Resolution, depth of field and penetration",
+    "de": "Auflösung, Schärfentiefe und Eindringtiefe"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "La largeur du faisceau au foyer croît avec la focale et la longueur d’onde, et diminue quand le diamètre augmente.",
+    "en": "Beam width at the focus grows with focal length and wavelength and decreases as the diameter increases.",
+    "de": "Die Bündelbreite im Fokus wächst mit Brennweite und Wellenlänge und sinkt mit zunehmendem Durchmesser."
+   },
+   "prompt": {
+    "fr": "Une sonde de 12 mm de diamètre est focalisée à 60 mm et émet avec λ₀ = 0,5 mm. Calculer la résolution latérale au foyer (en mm).",
+    "en": "A probe 12 mm in diameter is focused at 60 mm and emits with λ₀ = 0.5 mm. Compute the lateral resolution at the focus (in mm).",
+    "de": "Ein Schallkopf mit 12 mm Durchmesser ist auf 60 mm fokussiert und sendet mit λ₀ = 0,5 mm. Berechnen Sie die laterale Auflösung im Fokus (in mm)."
+   },
+   "answer": 6.1,
+   "unit": "mm",
+   "tol": 0.03,
+   "steps": {
+    "fr": "δ ≈ 2,44·f·λ₀/D = 2,44 × 60 × 0,5 / 12 = 6,1 mm. (Profondeur de champ : 3·f²·λ₀/D² = 3 × 3 600 × 0,5 / 144 ≈ 37,5 mm.)",
+    "en": "δ ≈ 2.44·f·λ₀/D = 2.44 × 60 × 0.5 / 12 = 6.1 mm. (Depth of field: 3·f²·λ₀/D² = 3 × 3,600 × 0.5 / 144 ≈ 37.5 mm.)",
+    "de": "δ ≈ 2,44·f·λ₀/D = 2,44 × 60 × 0,5 / 12 = 6,1 mm. (Schärfentiefe: 3·f²·λ₀/D² = 3 × 3 600 × 0,5 / 144 ≈ 37,5 mm.)"
+   }
+  },
+  {
+   "id": "biophysique-24-0018",
+   "chapter": {
+    "fr": "Résolution, profondeur de champ et pénétration",
+    "en": "Resolution, depth of field and penetration",
+    "de": "Auflösung, Schärfentiefe und Eindringtiefe"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Haute fréquence : image plus fine mais moins profonde. C’est le compromis central de l’échographie.",
+    "en": "High frequency: finer but shallower image. This is the central trade-off of ultrasonography.",
+    "de": "Hohe Frequenz: feineres, aber weniger tiefes Bild. Das ist der zentrale Kompromiss der Sonographie."
+   },
+   "stem": {
+    "fr": "Quand on augmente la fréquence d’une sonde d’échographie, toutes choses égales par ailleurs :",
+    "en": "When the frequency of an ultrasound probe is increased, all else being equal:",
+    "de": "Wenn man die Frequenz eines Schallkopfs unter sonst gleichen Bedingungen erhöht:"
+   },
+   "options": [
+    {
+     "fr": "la résolution en profondeur s’améliore ;",
+     "en": "depth resolution improves;",
+     "de": "verbessert sich die Tiefenauflösung;"
+    },
+    {
+     "fr": "la résolution latérale au foyer s’améliore ;",
+     "en": "lateral resolution at the focus improves;",
+     "de": "verbessert sich die laterale Auflösung im Fokus;"
+    },
+    {
+     "fr": "la profondeur de pénétration augmente ;",
+     "en": "penetration depth increases;",
+     "de": "nimmt die Eindringtiefe zu;"
+    },
+    {
+     "fr": "la profondeur de champ diminue ;",
+     "en": "depth of field decreases;",
+     "de": "nimmt die Schärfentiefe ab;"
+    },
+    {
+     "fr": "l’atténuation par centimètre diminue.",
+     "en": "attenuation per centimetre decreases.",
+     "de": "nimmt die Abschwächung pro Zentimeter ab."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Δx = Q·λ₀ avec λ₀ plus courte.",
+     "en": "Δx = Q·λ₀ with a shorter λ₀.",
+     "de": "Δx = Q·λ₀ mit kürzerem λ₀."
+    },
+    {
+     "fr": "δ est proportionnel à λ₀.",
+     "en": "δ is proportional to λ₀.",
+     "de": "δ ist proportional zu λ₀."
+    },
+    {
+     "fr": "Elle diminue : environ 40/ν cm.",
+     "en": "It decreases: about 40/ν cm.",
+     "de": "Sie nimmt ab: etwa 40/ν cm."
+    },
+    {
+     "fr": "Π est proportionnelle à λ₀.",
+     "en": "Π is proportional to λ₀.",
+     "de": "Π ist proportional zu λ₀."
+    },
+    {
+     "fr": "α augmente avec la fréquence.",
+     "en": "α rises with frequency.",
+     "de": "α steigt mit der Frequenz."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0019",
+   "chapter": {
+    "fr": "Résolution, profondeur de champ et pénétration",
+    "en": "Resolution, depth of field and penetration",
+    "de": "Auflösung, Schärfentiefe und Eindringtiefe"
+   },
+   "type": "tf",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Δx = Q·λ₀ : un Q élevé allonge l’impulsion et dégrade la séparation de deux échos successifs. C’est un Q faible qui donne la meilleure résolution axiale.",
+    "en": "Δx = Q·λ₀: a high Q lengthens the pulse and worsens the separation of two successive echoes. A low Q gives the best axial resolution.",
+    "de": "Δx = Q·λ₀: Ein hohes Q verlängert den Impuls und verschlechtert die Trennung zweier aufeinanderfolgender Echos. Niedriges Q ergibt die beste axiale Auflösung."
+   },
+   "statement": {
+    "fr": "À fréquence donnée, un transducteur de facteur de qualité élevé offre une meilleure résolution en profondeur qu’un transducteur de facteur de qualité faible.",
+    "en": "At a given frequency, a transducer with a high quality factor offers better depth resolution than one with a low quality factor.",
+    "de": "Bei gegebener Frequenz bietet ein Wandler mit hohem Gütefaktor eine bessere Tiefenauflösung als einer mit niedrigem Gütefaktor."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-24-0020",
+   "chapter": {
+    "fr": "Résolution, profondeur de champ et pénétration",
+    "en": "Resolution, depth of field and penetration",
+    "de": "Auflösung, Schärfentiefe und Eindringtiefe"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Règle empirique : 40 divisé par la fréquence en MHz donne la profondeur utile en cm.",
+    "en": "Rule of thumb: 40 divided by the frequency in MHz gives the useful depth in cm.",
+    "de": "Faustregel: 40 geteilt durch die Frequenz in MHz ergibt die nutzbare Tiefe in cm."
+   },
+   "prompt": {
+    "fr": "Estimer la profondeur de pénétration (en cm) dans les tissus mous d’une sonde de 8 MHz.",
+    "en": "Estimate the penetration depth (in cm) in soft tissue of an 8 MHz probe.",
+    "de": "Schätzen Sie die Eindringtiefe (in cm) eines 8-MHz-Schallkopfs in Weichteilen."
+   },
+   "answer": 5,
+   "unit": "cm",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Pénétration ≈ 40 / ν(MHz) = 40 / 8 = 5 cm.",
+    "en": "Penetration ≈ 40 / ν(MHz) = 40 / 8 = 5 cm.",
+    "de": "Eindringtiefe ≈ 40 / ν(MHz) = 40 / 8 = 5 cm."
+   }
+  },
+  {
+   "id": "biophysique-24-0021",
+   "chapter": {
+    "fr": "Dynamique, cadence des tirs et gain en profondeur",
+    "en": "Dynamic range, pulse repetition and depth gain",
+    "de": "Dynamik, Impulsfolge und Tiefenausgleich"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Il faut attendre le retour de l’écho le plus profond avant de tirer à nouveau.",
+    "en": "One must wait for the deepest echo to return before firing again.",
+    "de": "Vor dem nächsten Schuss muss das tiefste Echo zurück sein."
+   },
+   "prompt": {
+    "fr": "On veut explorer 15 cm de tissus mous (C = 1 540 m·s⁻¹). Quel délai minimal (en µs) doit séparer deux impulsions successives ?",
+    "en": "One wishes to explore 15 cm of soft tissue (C = 1,540 m·s⁻¹). What minimum delay (in µs) must separate two successive pulses?",
+    "de": "Es sollen 15 cm Weichteile untersucht werden (C = 1 540 m·s⁻¹). Welche Mindestzeit (in µs) muss zwischen zwei aufeinanderfolgenden Impulsen liegen?"
+   },
+   "answer": 195,
+   "unit": "µs",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Aller-retour : 2 × 0,15 = 0,30 m ; t = 0,30 / 1 540 ≈ 1,95 × 10⁻⁴ s = 195 µs.",
+    "en": "Round trip: 2 × 0.15 = 0.30 m; t = 0.30 / 1,540 ≈ 1.95 × 10⁻⁴ s = 195 µs.",
+    "de": "Hin- und Rückweg: 2 × 0,15 = 0,30 m; t = 0,30 / 1 540 ≈ 1,95 × 10⁻⁴ s = 195 µs."
+   }
+  },
+  {
+   "id": "biophysique-24-0022",
+   "chapter": {
+    "fr": "Dynamique, cadence des tirs et gain en profondeur",
+    "en": "Dynamic range, pulse repetition and depth gain",
+    "de": "Dynamik, Impulsfolge und Tiefenausgleich"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "L’écho subit l’atténuation deux fois : à l’aller et au retour.",
+    "en": "The echo suffers attenuation twice: on the way in and on the way back.",
+    "de": "Das Echo wird zweimal abgeschwächt: auf dem Hin- und auf dem Rückweg."
+   },
+   "prompt": {
+    "fr": "Dans un tissu où α = 3 dB·cm⁻¹, de combien de décibels faut-il amplifier l’écho d’une interface située à 5 cm de profondeur pour compenser l’atténuation ?",
+    "en": "In a tissue where α = 3 dB·cm⁻¹, by how many decibels must the echo from an interface 5 cm deep be amplified to compensate for attenuation?",
+    "de": "In einem Gewebe mit α = 3 dB·cm⁻¹: Um wie viele Dezibel muss das Echo einer Grenzfläche in 5 cm Tiefe verstärkt werden, um die Abschwächung auszugleichen?"
+   },
+   "answer": 30,
+   "unit": "dB",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Trajet aller et retour : 2 × 5 = 10 cm ; perte = 3 × 10 = 30 dB, soit un facteur 1 000 en intensité.",
+    "en": "Path there and back: 2 × 5 = 10 cm; loss = 3 × 10 = 30 dB, i.e. a factor of 1,000 in intensity.",
+    "de": "Hin- und Rückweg: 2 × 5 = 10 cm; Verlust = 3 × 10 = 30 dB, also Faktor 1 000 in der Intensität."
+   }
+  },
+  {
+   "id": "biophysique-24-0023",
+   "chapter": {
+    "fr": "Dynamique, cadence des tirs et gain en profondeur",
+    "en": "Dynamic range, pulse repetition and depth gain",
+    "de": "Dynamik, Impulsfolge und Tiefenausgleich"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La dynamique mesure la capacité à voir des échos faibles ; elle se réduit à chaque étape de la chaîne.",
+    "en": "Dynamic range measures the ability to see weak echoes; it shrinks at each stage of the chain.",
+    "de": "Die Dynamik misst die Fähigkeit, schwache Echos zu sehen; sie schrumpft in jeder Stufe der Kette."
+   },
+   "front": {
+    "fr": "Qu’appelle-t-on dynamique d’un échographe, et comment évolue-t-elle du transducteur à l’écran ?",
+    "en": "What is the dynamic range of an ultrasound scanner, and how does it change from transducer to screen?",
+    "de": "Was versteht man unter der Dynamik eines Ultraschallgeräts, und wie ändert sie sich vom Wandler zum Bildschirm?"
+   },
+   "back": {
+    "fr": "Dyn = 10·log(I_max/I_min) entre le plus fort et le plus faible écho détectable. Environ 70–80 dB au transducteur, 40–50 dB après traitement, 20–30 dB à l’affichage (d’où l’utilité du fenêtrage).",
+    "en": "Dyn = 10·log(I_max/I_min) between the strongest and weakest detectable echo. About 70–80 dB at the transducer, 40–50 dB after processing, 20–30 dB on display (hence the value of windowing).",
+    "de": "Dyn = 10·log(I_max/I_min) zwischen stärkstem und schwächstem nachweisbarem Echo. Etwa 70–80 dB am Wandler, 40–50 dB nach Verarbeitung, 20–30 dB in der Darstellung (daher der Nutzen der Fensterung)."
+   }
+  },
+  {
+   "id": "biophysique-24-0024",
+   "chapter": {
+    "fr": "Les modes d’examen : A, B, TM et B temps réel",
+    "en": "Examination modes: A, B, TM and real-time B",
+    "de": "Untersuchungsmodi: A, B, TM und Echtzeit-B"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque ligne coûte un aller-retour ; plus on veut de lignes ou de profondeur, moins on peut faire d’images par seconde.",
+    "en": "Each line costs one round trip; the more lines or depth wanted, the fewer frames per second are possible.",
+    "de": "Jede Linie kostet einen Hin- und Rückweg; je mehr Linien oder Tiefe, desto weniger Bilder pro Sekunde."
+   },
+   "prompt": {
+    "fr": "Un échographe explore 12 cm de profondeur avec 160 lignes par image (C = 1 540 m·s⁻¹). Quelle est la cadence maximale, en images par seconde ?",
+    "en": "A scanner explores 12 cm of depth with 160 lines per frame (C = 1,540 m·s⁻¹). What is the maximum rate, in frames per second?",
+    "de": "Ein Gerät untersucht 12 cm Tiefe mit 160 Linien pro Bild (C = 1 540 m·s⁻¹). Wie hoch ist die maximale Bildrate in Bildern pro Sekunde?"
+   },
+   "answer": 40,
+   "unit": "images/s",
+   "tol": 0.03,
+   "steps": {
+    "fr": "N_max = C/(2·L·Z) = 1 540 / (2 × 160 × 0,12) = 1 540 / 38,4 ≈ 40 images/s.",
+    "en": "N_max = C/(2·L·Z) = 1,540 / (2 × 160 × 0.12) = 1,540 / 38.4 ≈ 40 frames/s.",
+    "de": "N_max = C/(2·L·Z) = 1 540 / (2 × 160 × 0,12) = 1 540 / 38,4 ≈ 40 Bilder/s."
+   }
+  },
+  {
+   "id": "biophysique-24-0025",
+   "chapter": {
+    "fr": "Les modes d’examen : A, B, TM et B temps réel",
+    "en": "Examination modes: A, B, TM and real-time B",
+    "de": "Untersuchungsmodi: A, B, TM und Echtzeit-B"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Noir + arrière brillant = liquide. Très brillant + arrière noir = obstacle très réfléchissant (air, calcification).",
+    "en": "Black + bright behind = fluid. Very bright + black behind = highly reflective obstacle (air, calcification).",
+    "de": "Schwarz + hell dahinter = Flüssigkeit. Sehr hell + schwarz dahinter = stark reflektierendes Hindernis (Luft, Verkalkung)."
+   },
+   "stem": {
+    "fr": "Sur une échographie thyroïdienne, on voit une formation ronde, noire, sans écho interne, avec des tissus plus brillants juste derrière elle. Il s’agit le plus probablement :",
+    "en": "On a thyroid ultrasound a round, black formation without internal echo is seen, with brighter tissue just behind it. This is most probably:",
+    "de": "In einer Schilddrüsensonographie sieht man eine runde, schwarze Formation ohne Binnenechos, mit hellerem Gewebe direkt dahinter. Am wahrscheinlichsten handelt es sich um:"
+   },
+   "options": [
+    {
+     "fr": "d’un kyste liquidien, anéchogène, avec renforcement postérieur ;",
+     "en": "a fluid-filled cyst, anechoic, with posterior enhancement;",
+     "de": "eine flüssigkeitsgefüllte Zyste, echofrei, mit dorsaler Schallverstärkung;"
+    },
+    {
+     "fr": "d’un nodule plein hyperéchogène ;",
+     "en": "a hyperechoic solid nodule;",
+     "de": "einen echoreichen soliden Knoten;"
+    },
+    {
+     "fr": "de la trachée avec son cône d’ombre ;",
+     "en": "the trachea with its acoustic shadow;",
+     "de": "die Trachea mit ihrem Schallschatten;"
+    },
+    {
+     "fr": "d’une calcification.",
+     "en": "a calcification.",
+     "de": "eine Verkalkung."
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Liquide sans cellules : aucun écho ; peu d’atténuation : le gain en profondeur surcorrige l’arrière.",
+     "en": "Cell-free fluid: no echo; little attenuation: depth gain over-corrects what lies behind.",
+     "de": "Zellfreie Flüssigkeit: kein Echo; kaum Abschwächung: Der Tiefenausgleich überkorrigiert das Dahinterliegende."
+    },
+    {
+     "fr": "Un nodule plein donne des échos internes.",
+     "en": "A solid nodule gives internal echoes.",
+     "de": "Ein solider Knoten liefert Binnenechos."
+    },
+    {
+     "fr": "L’air donne une ombre, pas un renforcement.",
+     "en": "Air gives a shadow, not enhancement.",
+     "de": "Luft erzeugt einen Schatten, keine Verstärkung."
+    },
+    {
+     "fr": "Une interface très réfléchissante masque l’arrière.",
+     "en": "A highly reflective interface hides what is behind.",
+     "de": "Eine stark reflektierende Grenzfläche verdeckt das Dahinterliegende."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0026",
+   "chapter": {
+    "fr": "Les modes d’examen : A, B, TM et B temps réel",
+    "en": "Examination modes: A, B, TM and real-time B",
+    "de": "Untersuchungsmodi: A, B, TM und Echtzeit-B"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "A = amplitude, B = brillance, TM = temps-mouvement : chaque lettre dit ce qui est représenté.",
+    "en": "A = amplitude, B = brightness, TM = time-motion: each letter says what is represented.",
+    "de": "A = Amplitude, B = Brightness (Helligkeit), TM = Time-Motion: Jeder Buchstabe sagt, was dargestellt wird."
+   },
+   "prompt": {
+    "fr": "Associer chaque mode échographique à sa caractéristique.",
+    "en": "Match each ultrasound mode with its characteristic.",
+    "de": "Ordnen Sie jedem Ultraschallmodus sein Merkmal zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Mode A",
+      "en": "A mode",
+      "de": "A-Modus"
+     },
+     "right": {
+      "fr": "Courbe intensité en fonction du temps",
+      "en": "Curve of intensity versus time",
+      "de": "Kurve der Intensität über der Zeit"
+     }
+    },
+    {
+     "left": {
+      "fr": "Mode B",
+      "en": "B mode",
+      "de": "B-Modus"
+     },
+     "right": {
+      "fr": "Points dont la brillance code l’intensité de l’écho",
+      "en": "Dots whose brightness encodes echo intensity",
+      "de": "Punkte, deren Helligkeit die Echointensität kodiert"
+     }
+    },
+    {
+     "left": {
+      "fr": "Mode TM",
+      "en": "TM mode",
+      "de": "TM-Modus"
+     },
+     "right": {
+      "fr": "Déplacement des structures au cours du temps, en cardiologie",
+      "en": "Movement of structures over time, in cardiology",
+      "de": "Bewegung der Strukturen im Zeitverlauf, in der Kardiologie"
+     }
+    },
+    {
+     "left": {
+      "fr": "Mode B temps réel",
+      "en": "Real-time B mode",
+      "de": "Echtzeit-B-Modus"
+     },
+     "right": {
+      "fr": "Image d’un plan par balayage répété",
+      "en": "Image of a plane by repeated sweeping",
+      "de": "Bild einer Ebene durch wiederholte Abtastung"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0027",
+   "chapter": {
+    "fr": "Les modes d’examen : A, B, TM et B temps réel",
+    "en": "Examination modes: A, B, TM and real-time B",
+    "de": "Untersuchungsmodi: A, B, TM und Echtzeit-B"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Tir, propagation, écho, réception, correction, affichage : c’est la chaîne de toute échographie.",
+    "en": "Shot, propagation, echo, reception, correction, display: this is the chain of every ultrasound examination.",
+    "de": "Schuss, Ausbreitung, Echo, Empfang, Korrektur, Darstellung: Das ist die Kette jeder Sonographie."
+   },
+   "prompt": {
+    "fr": "Remettre dans l’ordre les étapes de formation d’une ligne d’image en mode B.",
+    "en": "Put the steps in forming one image line in B mode in order.",
+    "de": "Bringen Sie die Schritte zur Entstehung einer Bildlinie im B-Modus in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Impulsion électrique brève sur le transducteur",
+     "en": "Short electrical pulse on the transducer",
+     "de": "Kurzer elektrischer Impuls am Wandler"
+    },
+    {
+     "fr": "Propagation de l’impulsion ultrasonore dans les tissus",
+     "en": "Propagation of the ultrasound pulse in the tissues",
+     "de": "Ausbreitung des Ultraschallimpulses im Gewebe"
+    },
+    {
+     "fr": "Réflexion partielle sur chaque interface",
+     "en": "Partial reflection at each interface",
+     "de": "Teilreflexion an jeder Grenzfläche"
+    },
+    {
+     "fr": "Retour des échos et conversion en tension par le même transducteur",
+     "en": "Return of the echoes and conversion into voltage by the same transducer",
+     "de": "Rückkehr der Echos und Umwandlung in Spannung durch denselben Wandler"
+    },
+    {
+     "fr": "Amplification avec gain en profondeur",
+     "en": "Amplification with depth gain",
+     "de": "Verstärkung mit Tiefenausgleich"
+    },
+    {
+     "fr": "Affichage de points : position selon le délai, brillance selon l’intensité",
+     "en": "Display of dots: position by delay, brightness by intensity",
+     "de": "Darstellung von Punkten: Position nach Laufzeit, Helligkeit nach Intensität"
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0028",
+   "chapter": {
+    "fr": "Échographie tridimensionnelle",
+    "en": "Three-dimensional ultrasonography",
+    "de": "Dreidimensionale Sonographie"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Le volume de voxels peut être recoupé dans n’importe quelle orientation après l’acquisition.",
+    "en": "The voxel volume can be resliced in any orientation after acquisition.",
+    "de": "Das Voxelvolumen kann nach der Aufnahme in jeder Orientierung geschnitten werden."
+   },
+   "statement": {
+    "fr": "En échographie 3D, on peut afficher un plan de coupe perpendiculaire à l’axe du faisceau, ce que ne permet pas l’échographie 2D classique.",
+    "en": "In 3D ultrasonography a slice plane perpendicular to the beam axis can be displayed, which conventional 2D ultrasonography does not allow.",
+    "de": "In der 3D-Sonographie lässt sich eine Schnittebene senkrecht zur Bündelachse darstellen, was die herkömmliche 2D-Sonographie nicht erlaubt."
+   },
+   "answer": true
+  },
+  {
+   "id": "biophysique-24-0029",
+   "chapter": {
+    "fr": "Effet Doppler et mesure des vitesses sanguines",
+    "en": "Doppler effect and measurement of blood velocities",
+    "de": "Doppler-Effekt und Messung der Blutgeschwindigkeit"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le décalage est proportionnel à la vitesse projetée sur l’axe du faisceau ; il tombe dans les fréquences audibles.",
+    "en": "The shift is proportional to the velocity projected on the beam axis; it falls in the audible frequencies.",
+    "de": "Die Verschiebung ist proportional zur auf die Bündelachse projizierten Geschwindigkeit; sie liegt im Hörbereich."
+   },
+   "prompt": {
+    "fr": "Du sang s’écoule à 0,77 m·s⁻¹ en s’éloignant d’une sonde de 4 MHz, l’axe du vaisseau faisant 60° avec le faisceau (C = 1 540 m·s⁻¹). Quelle est la valeur absolue du décalage Doppler, en Hz ?",
+    "en": "Blood flows at 0.77 m·s⁻¹ away from a 4 MHz probe, the vessel axis making 60° with the beam (C = 1,540 m·s⁻¹). What is the absolute value of the Doppler shift, in Hz?",
+    "de": "Blut fließt mit 0,77 m·s⁻¹ von einem 4-MHz-Schallkopf weg; die Gefäßachse bildet 60° mit dem Bündel (C = 1 540 m·s⁻¹). Wie groß ist der Betrag der Doppler-Verschiebung in Hz?"
+   },
+   "answer": 2000,
+   "unit": "Hz",
+   "tol": 0.02,
+   "steps": {
+    "fr": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0,77 × 0,5 × 4 × 10⁶ / 1 540 = 2 000 Hz (fréquence reçue plus basse que ν₀ puisque le sang s’éloigne).",
+    "en": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0.77 × 0.5 × 4 × 10⁶ / 1,540 = 2,000 Hz (received frequency lower than ν₀ since the blood moves away).",
+    "de": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0,77 × 0,5 × 4 × 10⁶ / 1 540 = 2 000 Hz (Empfangsfrequenz niedriger als ν₀, da sich das Blut entfernt)."
+   }
+  },
+  {
+   "id": "biophysique-24-0030",
+   "chapter": {
+    "fr": "Effet Doppler et mesure des vitesses sanguines",
+    "en": "Doppler effect and measurement of blood velocities",
+    "de": "Doppler-Effekt und Messung der Blutgeschwindigkeit"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "On inverse la formule Doppler ; il faut connaître l’angle pour obtenir une vitesse absolue.",
+    "en": "Invert the Doppler formula; the angle must be known to obtain an absolute velocity.",
+    "de": "Die Doppler-Formel umstellen; für eine absolute Geschwindigkeit muss der Winkel bekannt sein."
+   },
+   "prompt": {
+    "fr": "Avec une sonde de 2 MHz alignée sur l’axe du flux (θ = 0), on mesure un décalage Doppler de 1,3 kHz (C = 1 540 m·s⁻¹). Quelle est la vitesse du sang, en m·s⁻¹ ?",
+    "en": "With a 2 MHz probe aligned with the flow axis (θ = 0), a Doppler shift of 1.3 kHz is measured (C = 1,540 m·s⁻¹). What is the blood velocity, in m·s⁻¹?",
+    "de": "Mit einem 2-MHz-Schallkopf in Flussrichtung (θ = 0) wird eine Doppler-Verschiebung von 1,3 kHz gemessen (C = 1 540 m·s⁻¹). Wie groß ist die Blutgeschwindigkeit in m·s⁻¹?"
+   },
+   "answer": 0.5,
+   "unit": "m·s⁻¹",
+   "tol": 0.03,
+   "steps": {
+    "fr": "V = |Δν|·C / (2·ν₀·cos θ) = 1 300 × 1 540 / (2 × 2 × 10⁶ × 1) ≈ 0,50 m·s⁻¹.",
+    "en": "V = |Δν|·C / (2·ν₀·cos θ) = 1,300 × 1,540 / (2 × 2 × 10⁶ × 1) ≈ 0.50 m·s⁻¹.",
+    "de": "V = |Δν|·C / (2·ν₀·cos θ) = 1 300 × 1 540 / (2 × 2 × 10⁶ × 1) ≈ 0,50 m·s⁻¹."
+   }
+  },
+  {
+   "id": "biophysique-24-0031",
+   "chapter": {
+    "fr": "Effet Doppler et mesure des vitesses sanguines",
+    "en": "Doppler effect and measurement of blood velocities",
+    "de": "Doppler-Effekt und Messung der Blutgeschwindigkeit"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Continu : sensible mais aveugle à la profondeur. Pulsé : localisé, mais limité par l’aliasing. Énergie : très sensible, sans information de vitesse.",
+    "en": "Continuous: sensitive but blind to depth. Pulsed: localised but limited by aliasing. Power: very sensitive, no velocity information.",
+    "de": "CW: empfindlich, aber tiefenblind. Gepulst: lokalisiert, aber durch Aliasing begrenzt. Power: sehr empfindlich, ohne Geschwindigkeitsinformation."
+   },
+   "stem": {
+    "fr": "À propos des techniques Doppler :",
+    "en": "About Doppler techniques:",
+    "de": "Zu den Doppler-Verfahren:"
+   },
+   "options": [
+    {
+     "fr": "le Doppler continu ne permet pas de savoir de quelle profondeur vient le signal ;",
+     "en": "continuous-wave Doppler cannot tell from what depth the signal comes;",
+     "de": "der CW-Doppler erlaubt keine Aussage, aus welcher Tiefe das Signal stammt;"
+    },
+    {
+     "fr": "le Doppler pulsé sélectionne la zone étudiée grâce à une fenêtre temporelle d’écoute ;",
+     "en": "pulsed Doppler selects the studied zone by means of a listening time window;",
+     "de": "der gepulste Doppler wählt die untersuchte Zone über ein zeitliches Empfangsfenster;"
+    },
+    {
+     "fr": "en Doppler couleur, le bleu code habituellement un flux qui se rapproche de la sonde ;",
+     "en": "in colour Doppler, blue usually encodes flow approaching the probe;",
+     "de": "im Farbdoppler kodiert Blau üblicherweise einen auf den Schallkopf zukommenden Fluss;"
+    },
+    {
+     "fr": "l’aliasing limite la mesure des vitesses élevées et l’exploration des vaisseaux profonds en Doppler pulsé ;",
+     "en": "aliasing limits the measurement of high velocities and the exploration of deep vessels in pulsed Doppler;",
+     "de": "Aliasing begrenzt beim gepulsten Doppler die Messung hoher Geschwindigkeiten und die Untersuchung tiefer Gefäße;"
+    },
+    {
+     "fr": "le Doppler énergie dépend fortement de l’angle entre faisceau et vaisseau.",
+     "en": "power Doppler depends strongly on the angle between beam and vessel.",
+     "de": "der Power-Doppler hängt stark vom Winkel zwischen Bündel und Gefäß ab."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Émission continue : aucun repère temporel.",
+     "en": "Continuous emission: no time reference.",
+     "de": "Dauerschall: kein Zeitbezug."
+    },
+    {
+     "fr": "On n’analyse que l’écho revenu après le délai correspondant à la zone.",
+     "en": "Only the echo returning after the delay corresponding to the zone is analysed.",
+     "de": "Nur das Echo nach der zur Zone passenden Laufzeit wird ausgewertet."
+    },
+    {
+     "fr": "Rouge = vers la sonde ; bleu = s’éloigne.",
+     "en": "Red = towards the probe; blue = moving away.",
+     "de": "Rot = auf den Schallkopf zu; Blau = entfernt sich."
+    },
+    {
+     "fr": "Effet stroboscopique lié à la cadence des salves.",
+     "en": "Stroboscopic effect linked to the burst rate.",
+     "de": "Stroboskopischer Effekt durch die Paketfolge."
+    },
+    {
+     "fr": "Il mesure l’énergie du signal, indépendamment de la vitesse et de l’angle.",
+     "en": "It measures the signal energy, independently of velocity and angle.",
+     "de": "Er misst die Signalenergie, unabhängig von Geschwindigkeit und Winkel."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0032",
+   "chapter": {
+    "fr": "Effet Doppler et mesure des vitesses sanguines",
+    "en": "Doppler effect and measurement of blood velocities",
+    "de": "Doppler-Effekt und Messung der Blutgeschwindigkeit"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les hématies (7 µm) sont très petites devant la longueur d’onde (environ 0,3 mm) : elles rétrodiffusent l’onde, elles ne la réfléchissent pas comme un miroir.",
+    "en": "Red cells (7 µm) are very small compared with the wavelength (about 0.3 mm): they backscatter the wave rather than reflecting it like a mirror.",
+    "de": "Erythrozyten (7 µm) sind gegenüber der Wellenlänge (etwa 0,3 mm) sehr klein: Sie streuen die Welle zurück, statt sie wie ein Spiegel zu reflektieren."
+   },
+   "statement": {
+    "fr": "Le signal Doppler provenant d’un vaisseau résulte d’une réflexion spéculaire des ultrasons sur les globules rouges.",
+    "en": "The Doppler signal from a vessel results from specular reflection of ultrasound on red blood cells.",
+    "de": "Das Doppler-Signal aus einem Gefäß entsteht durch spiegelnde Reflexion des Ultraschalls an den Erythrozyten."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-24-0033",
+   "chapter": {
+    "fr": "Risques, atouts et limites de l’échographie",
+    "en": "Risks, strengths and limits of ultrasonography",
+    "de": "Risiken, Stärken und Grenzen der Sonographie"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "L’échographie est sans danger connu aux intensités diagnostiques, mais ce n’est pas une raison pour la pratiquer sans motif médical.",
+    "en": "Ultrasonography has no known danger at diagnostic intensities, but that is no reason to perform it without a medical motive.",
+    "de": "Die Sonographie ist bei diagnostischen Intensitäten ohne bekannte Gefahr, doch das ist kein Grund, sie ohne medizinischen Anlass durchzuführen."
+   },
+   "stem": {
+    "fr": "Concernant les risques de l’échographie diagnostique :",
+    "en": "Regarding the risks of diagnostic ultrasonography:",
+    "de": "Zu den Risiken der diagnostischen Sonographie:"
+   },
+   "options": [
+    {
+     "fr": "les ultrasons sont des rayonnements ionisants de faible énergie ;",
+     "en": "ultrasound is low-energy ionising radiation;",
+     "de": "Ultraschall ist ionisierende Strahlung niedriger Energie;"
+    },
+    {
+     "fr": "leur principal effet biologique est thermique ;",
+     "en": "its main biological effect is thermal;",
+     "de": "seine wichtigste biologische Wirkung ist thermisch;"
+    },
+    {
+     "fr": "la cavitation survient aux intensités utilisées en imagerie ;",
+     "en": "cavitation occurs at the intensities used in imaging;",
+     "de": "Kavitation tritt bei den in der Bildgebung verwendeten Intensitäten auf;"
+    },
+    {
+     "fr": "aucun effet tératogène n’a été démontré ;",
+     "en": "no teratogenic effect has been demonstrated;",
+     "de": "eine teratogene Wirkung wurde nicht nachgewiesen;"
+    },
+    {
+     "fr": "un examen sans indication médicale reste injustifié malgré l’innocuité.",
+     "en": "an examination without medical indication remains unjustified despite harmlessness.",
+     "de": "eine Untersuchung ohne medizinische Indikation bleibt trotz Unschädlichkeit ungerechtfertigt."
+    }
+   ],
+   "correct": [
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Ce sont des ondes mécaniques non ionisantes.",
+     "en": "These are non-ionising mechanical waves.",
+     "de": "Es sind nicht ionisierende mechanische Wellen."
+    },
+    {
+     "fr": "Dissipation de chaleur dans les tissus.",
+     "en": "Heat dissipation in the tissues.",
+     "de": "Wärmedissipation im Gewebe."
+    },
+    {
+     "fr": "Seulement à des intensités bien plus élevées.",
+     "en": "Only at much higher intensities.",
+     "de": "Nur bei viel höheren Intensitäten."
+    },
+    {
+     "fr": "Ni tératogène ni cancérogène.",
+     "en": "Neither teratogenic nor carcinogenic.",
+     "de": "Weder teratogen noch kanzerogen."
+    },
+    {
+     "fr": "Tout acte médical doit être justifié.",
+     "en": "Every medical act must be justified.",
+     "de": "Jede ärztliche Maßnahme muss gerechtfertigt sein."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-24-0034",
+   "chapter": {
+    "fr": "Risques, atouts et limites de l’échographie",
+    "en": "Risks, strengths and limits of ultrasonography",
+    "de": "Risiken, Stärken und Grenzen der Sonographie"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "L’examen se fait en temps réel, sonde en main ; les quelques images conservées ne résument qu’une petite partie de ce que l’opérateur a vu.",
+    "en": "The examination is performed in real time, probe in hand; the few images kept summarise only a small part of what the operator saw.",
+    "de": "Die Untersuchung erfolgt in Echtzeit mit dem Schallkopf in der Hand; die wenigen gespeicherten Bilder fassen nur einen kleinen Teil des Gesehenen zusammen."
+   },
+   "statement": {
+    "fr": "L’échographie est considérée comme la modalité d’imagerie dont le résultat dépend le plus de l’opérateur.",
+    "en": "Ultrasonography is considered the imaging modality whose result depends most on the operator.",
+    "de": "Die Sonographie gilt als das Bildgebungsverfahren, dessen Ergebnis am stärksten vom Untersucher abhängt."
+   },
+   "answer": true
+  },
+  {
+   "id": "biophysique-24-0035",
+   "chapter": {
+    "fr": "Risques, atouts et limites de l’échographie",
+    "en": "Risks, strengths and limits of ultrasonography",
+    "de": "Risiken, Stärken und Grenzen der Sonographie"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le gain en profondeur suppose une atténuation normale partout ; derrière un liquide, il corrige une perte qui n’a pas eu lieu.",
+    "en": "Depth gain assumes normal attenuation everywhere; behind fluid it corrects a loss that did not occur.",
+    "de": "Der Tiefenausgleich nimmt überall normale Abschwächung an; hinter Flüssigkeit korrigiert er einen Verlust, den es nicht gab."
+   },
+   "prompt": {
+    "fr": "Une interface est observée une fois à travers 2 cm de tissu mou (α = 5 dB·cm⁻¹ à la fréquence utilisée), une autre fois à travers un kyste de 2 cm qui n’atténue pas. Le gain en profondeur compense exactement l’atténuation des tissus mous. De combien de décibels l’écho vu à travers le kyste est-il trop amplifié ?",
+    "en": "An interface is observed once through 2 cm of soft tissue (α = 5 dB·cm⁻¹ at the frequency used), and once through a 2 cm cyst that does not attenuate. Depth gain exactly compensates soft-tissue attenuation. By how many decibels is the echo seen through the cyst over-amplified?",
+    "de": "Eine Grenzfläche wird einmal durch 2 cm Weichteile (α = 5 dB·cm⁻¹ bei der verwendeten Frequenz) und einmal durch eine 2 cm große, nicht schwächende Zyste betrachtet. Der Tiefenausgleich kompensiert genau die Weichteilabschwächung. Um wie viele Dezibel wird das durch die Zyste gesehene Echo zu stark verstärkt?"
+   },
+   "answer": 20,
+   "unit": "dB",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Atténuation épargnée sur l’aller-retour dans le kyste : 2 × 5 × 2 = 20 dB, soit une intensité 100 fois plus forte après correction : c’est le renforcement postérieur.",
+    "en": "Attenuation spared on the round trip through the cyst: 2 × 5 × 2 = 20 dB, i.e. an intensity 100 times stronger after correction: this is posterior enhancement.",
+    "de": "Auf dem Hin- und Rückweg durch die Zyste eingesparte Abschwächung: 2 × 5 × 2 = 20 dB, also nach Korrektur eine 100-fach höhere Intensität: Das ist die dorsale Schallverstärkung."
+   }
+  }
+ ]
+}
