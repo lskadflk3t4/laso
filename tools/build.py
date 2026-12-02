@@ -19,8 +19,8 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import validate as VI            # drill item checks
 import validate_lesson as VL     # chapter checks
 
-ORDER = ["chimie", "physique", "biochimie", "biocell", "histologie", "embryologie", "anatomie", "pharma", "shs", "methodo"]
-KIND = {"fiche": 0, "poly-cours": 1, "diapo": 2, "mindmap": 3, "schema": 3, "qcm": 4, "ed": 5, "exercices": 6}
+ORDER = ["chimie", "physique", "biostat", "biochimie", "biocell", "histologie", "embryologie", "anatomie", "physiologie", "pharma", "shs", "methodo"]
+KIND = {"fiche": 0, "poly-cours": 1, "diapo": 2, "mindmap": 3, "schema": 3, "qcm": 4, "ed": 5, "exercices": 6, "livre": 7}
 
 
 def natkey(s):
@@ -49,7 +49,8 @@ def main():
     if problems:
         print(f"\n{problems} document(s) with problems — fix them before publishing."); sys.exit(1)
 
-    docs.sort(key=lambda d: (ORDER.index(d["subject"]), KIND.get(d["kind"], 9), natkey(d["file"])))
+    docs.sort(key=lambda d: (d.get("collection", "cours") == "livres", ORDER.index(d["subject"]) if d.get("collection", "cours") != "livres" else 0,
+                            (d.get("book") or {}).get("id", ""), (d.get("book") or {}).get("n", 0), KIND.get(d["kind"], 9), natkey(d["file"])))
     seen = set()
     for d in docs:
         for it in d["items"]:
@@ -78,6 +79,8 @@ def main():
             "ids": [it["id"] for it in d["items"]],
             "lesson": bool(L), "nErr": len((L or {}).get("errata") or []),
             "sections": [s["title"] for s in L["sections"]] if L else [],
+            "collection": d.get("collection", "cours"),
+            **({"book": d["book"]} if d.get("book") else {}),
         })
     subjects = [s for s in ORDER if any(d["subject"] == s for d in docs)]
     for s in subjects:
@@ -85,7 +88,10 @@ def main():
         with open(os.path.join(out, "items", s + ".json"), "w", encoding="utf-8") as fh:
             fh.write("[\n" + ",\n".join(json.dumps(it, ensure_ascii=False, separators=(",", ":")) for it in arr) + "\n]\n")
     json.dump(errata, open(os.path.join(out, "errata.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    cat = {"subjects": subjects, "nItems": sum(d["n"] for d in catalog_docs), "nErrata": len(errata), "docs": catalog_docs}
+    books_meta = json.load(open(os.path.join(ROOT, "content", "books.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "content", "books.json")) else []
+    have = {(d.get("book") or {}).get("id") for d in docs}
+    books_meta = [b for b in books_meta if b["id"] in have]
+    cat = {"subjects": subjects, "nItems": sum(d["n"] for d in catalog_docs), "nErrata": len(errata), "docs": catalog_docs, "books": books_meta}
     json.dump(cat, open(os.path.join(out, "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline

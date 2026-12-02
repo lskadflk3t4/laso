@@ -33,7 +33,11 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
  says:"Le support dit",actually:"En réalité",errN:"erreurs repérées",errNone:"Aucune erreur repérée dans ce document.",where:"Où",
- ofSubj:"documents",markRead:"Lu"},
+ ofSubj:"documents",markRead:"Lu",
+ courses:"Mes cours",books:"Livres de référence",booksD:"Chapitres originaux rédigés à partir des manuels, avec leurs propres questions",orig:"Lire l'original",
+ origIntro:"Le texte du livre n'est pas inclus dans LASO. Ouvre ici ton propre fichier .md de ce livre : il reste sur ton appareil (et reste disponible hors ligne).",
+ origPick:"Choisir le fichier du livre",origWrong:"Ce fichier ne correspond pas exactement à l'édition attendue : les chapitres peuvent être décalés.",origForget:"Oublier ce fichier",
+ origLoaded:"Fichier chargé",collection:"Contenu",chaptersOf:"chapitres"},
 en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/false, flashcards, ordering, calculations, matching.",items:"questions",docs:"documents",done:"answered",acc:"accuracy",chapters:"chapters",
  sheet:"Answer sheet",sheetHint:"1 bubble = 1 document · filled by your mastery",mastery:"mastery",
  mixed:"Mixed review",mixedD:"20 random questions across all subjects",errors:"My mistakes",errorsD:"Redo what you got wrong",
@@ -57,7 +61,11 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
  says:"The course says",actually:"Actually",errN:"errors found",errNone:"No errors found in this document.",where:"Where",
- ofSubj:"documents",markRead:"Read"},
+ ofSubj:"documents",markRead:"Read",
+ courses:"My courses",books:"Reference books",booksD:"Original chapters written from the textbooks, with their own questions",orig:"Read the original",
+ origIntro:"The book's text is not included in LASO. Open your own .md file of this book here: it stays on your device (and stays available offline).",
+ origPick:"Choose the book file",origWrong:"This file does not exactly match the expected edition: chapters may be shifted.",origForget:"Forget this file",
+ origLoaded:"File loaded",collection:"Content",chaptersOf:"chapters"},
 de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Richtig/Falsch, Karteikarten, Reihenfolgen, Rechnungen, Zuordnungen.",items:"Fragen",docs:"Dokumente",done:"beantwortet",acc:"richtig",chapters:"Kapitel",
  sheet:"Antwortbogen",sheetHint:"1 Kreis = 1 Dokument · gefüllt nach deinem Können",mastery:"Beherrschung",
  mixed:"Gemischte Wiederholung",mixedD:"20 zufällige Fragen aus allen Fächern",errors:"Meine Fehler",errorsD:"Falsch Beantwortetes wiederholen",
@@ -81,16 +89,22 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
  says:"Die Unterlage sagt",actually:"Richtig ist",errN:"Fehler gefunden",errNone:"In diesem Dokument wurden keine Fehler gefunden.",where:"Wo",
- ofSubj:"Dokumente",markRead:"Gelesen"}
+ ofSubj:"Dokumente",markRead:"Gelesen",
+ courses:"Meine Kurse",books:"Referenzbücher",booksD:"Eigene Kapitel auf Grundlage der Lehrbücher, mit eigenen Fragen",orig:"Original lesen",
+ origIntro:"Der Buchtext ist nicht in LASO enthalten. Öffne hier deine eigene .md-Datei dieses Buchs: Sie bleibt auf deinem Gerät (auch offline verfügbar).",
+ origPick:"Buchdatei auswählen",origWrong:"Diese Datei entspricht nicht genau der erwarteten Ausgabe: Kapitel können verschoben sein.",origForget:"Datei vergessen",
+ origLoaded:"Datei geladen",collection:"Inhalt",chaptersOf:"Kapitel"}
 };
 const SUBJ = [
   ['chimie',{fr:"Chimie",en:"Chemistry",de:"Chemie"}],
   ['physique',{fr:"Physique",en:"Physics",de:"Physik"}],
+  ['biostat',{fr:"Biostatistiques",en:"Biostatistics",de:"Biostatistik"}],
   ['biochimie',{fr:"Biochimie",en:"Biochemistry",de:"Biochemie"}],
   ['biocell',{fr:"Biologie cellulaire",en:"Cell biology",de:"Zellbiologie"}],
   ['histologie',{fr:"Histologie",en:"Histology",de:"Histologie"}],
   ['embryologie',{fr:"Embryologie",en:"Embryology",de:"Embryologie"}],
   ['anatomie',{fr:"Anatomie",en:"Anatomy",de:"Anatomie"}],
+  ['physiologie',{fr:"Physiologie",en:"Physiology",de:"Physiologie"}],
   ['pharma',{fr:"Sciences du médicament",en:"Drug sciences",de:"Arzneimittelwissenschaft"}],
   ['shs',{fr:"Éthique, SHS & santé publique",en:"Ethics, humanities & public health",de:"Ethik, Humanwiss. & Public Health"}],
   ['methodo',{fr:"Méthodologie",en:"Study methods",de:"Lernmethodik"}]
@@ -157,7 +171,7 @@ function route(){
   D.active = false; clearInterval(D.tick);
   let m;
   if ((m = h.match(/^s-([a-z]+)$/)) && SUBN[m[1]]) return showSubject(m[1]);
-  if ((m = h.match(/^d-(.+?)(?:-(read|drill|kp|err)(?:-(\d+))?)?$/)) && S.cat.bySlug[m[1]]) return showDoc(S.cat.bySlug[m[1]].i, m[2] || 'read', m[3] != null ? +m[3] : null);
+  if ((m = h.match(/^d-(.+?)(?:-(read|drill|kp|err|orig)(?:-(\d+))?)?$/)) && S.cat.bySlug[m[1]]) return showDoc(S.cat.bySlug[m[1]].i, m[2] || 'read', m[3] != null ? +m[3] : null);
   if (h === 'errors') return showErrors();
   if (h === 'exam') return showExamSetup();
   if (h === 'errata') return showErrata();
@@ -166,17 +180,23 @@ function route(){
 
 /* ---------- home ---------- */
 function totals(){ let done = 0, ok = 0; for (const id in S.prog){ done++; if (S.prog[id].last === 1) ok++; } return {n: S.cat.nItems, done, ok}; }
-const docsOf = s => S.cat.docs.filter(d => d.subject === s);
+const isBook = d => d.collection === 'livres';
+const docsOf = s => S.cat.docs.filter(d => d.subject === s && !isBook(d));
+const bookDocsOf = s => S.cat.docs.filter(d => d.subject === s && isBook(d));
+const docsOfBook = id => S.cat.docs.filter(d => isBook(d) && d.book.id === id);
 function showHome(){
   S.view = showHome; scrollTo(0, 0);
   const t = totals();
-  const rows = S.cat.subjects.map(s => `<div class="srow"><button data-sub="${s}">${esc(T(SUBN[s]))}</button><div class="bub">${docsOf(s).map(d => `<button data-d="${d.id}" style="--m:${docMastery(d).toFixed(3)}" title="${esc(T(d.title))}" aria-label="${esc(T(d.title))} · ${pct(docMastery(d))}"></button>`).join('')}</div></div>`).join('');
+  const rows = S.cat.subjects.filter(s => docsOf(s).length).map(s => `<div class="srow"><button data-sub="${s}">${esc(T(SUBN[s]))}</button><div class="bub">${docsOf(s).map(d => `<button data-d="${d.id}" style="--m:${docMastery(d).toFixed(3)}" title="${esc(T(d.title))}" aria-label="${esc(T(d.title))} · ${pct(docMastery(d))}"></button>`).join('')}</div></div>`).join('');
   const subjCards = S.cat.subjects.map(s => {
-    const ds = docsOf(s), n = ds.reduce((a, d) => a + d.n, 0), m = ds.reduce((a, d) => a + docMastery(d) * d.n, 0) / (n || 1);
+    const ds = S.cat.docs.filter(d => d.subject === s), n = ds.reduce((a, d) => a + d.n, 0), m = ds.reduce((a, d) => a + docMastery(d) * d.n, 0) / (n || 1);
     const ch = ds.filter(d => d.lesson).length;
     return `<button class="fileln" data-sub="${s}"><span class="t">${esc(T(SUBN[s]))}</span><span class="pct">${pct(m)}</span><span class="s">${ds.length} ${u('docs')} · ${ch} ${u('chapters')} · ${n} ${u('items')}</span><span class="meter"><i style="width:${pct(m)}"></i></span></button>`;
   }).join('');
-  const lib = S.cat.subjects.map(s => `<div class="libgroup"><h3>${esc(T(SUBN[s]))}</h3><div class="listcol">${docsOf(s).map(docLine).join('')}</div></div>`).join('');
+  const lib = S.cat.subjects.filter(s => docsOf(s).length).map(s => `<div class="libgroup"><h3>${esc(T(SUBN[s]))}</h3><div class="listcol">${docsOf(s).map(docLine).join('')}</div></div>`).join('');
+  const bookLib = (S.cat.books || []).map(b => { const ds = docsOfBook(b.id); if (!ds.length) return '';
+    const n = ds.reduce((a, d) => a + d.n, 0), m = ds.reduce((a, d) => a + docMastery(d) * d.n, 0) / (n || 1);
+    return `<details class="bookbox"><summary><span class="t">${esc(b.title)}</span><span class="pct">${ds.length} ${u('chaptersOf')} · ${n} ${u('items')} · ${pct(m)}</span></summary><div class="listcol">${ds.map(docLine).join('')}</div></details>`; }).join('');
   const nCh = S.cat.docs.filter(d => d.lesson).length;
   app.innerHTML = `
   <section class="band hero">
@@ -202,13 +222,14 @@ function showHome(){
   <form class="searchbox" id="sf"><input type="search" id="q" placeholder="${esc(u('search'))}" aria-label="${esc(u('search'))}"><button class="btn p" aria-label="search">⌕</button></form>
   <div id="sres"></div>
   <section class="sec"><h2>${u('subjects')}</h2><div class="subj">${subjCards}</div></section>
-  <section class="sec"><h2>${u('library')}</h2>${lib}<p class="small" style="margin-top:24px"><button class="btn" id="reset">${u('reset')}</button></p></section>`;
+  ${bookLib ? `<section class="sec"><h2>${u('books')}</h2><p class="muted" style="margin:-6px 0 12px">${esc(u('booksD'))}</p>${bookLib}</section>` : ''}
+  <section class="sec"><h2>${u('library')} · ${u('courses')}</h2>${lib}<p class="small" style="margin-top:24px"><button class="btn" id="reset">${u('reset')}</button></p></section>`;
   app.onclick = homeClick;
   $('#sf').onsubmit = e => { e.preventDefault(); doSearch($('#q').value); };
 }
 function docLine(d){
   const m = docMastery(d);
-  return `<button class="fileln" data-d="${d.id}"><span class="t">${esc(T(d.title))}</span><span class="pct">${d.n} · ${pct(m)}</span><span class="s">${d.lesson ? '📖 ' : ''}${esc(d.file)}${d.nErr ? ` · ⚠ ${d.nErr}` : ''}</span><span class="meter"><i style="width:${pct(m)}"></i></span></button>`;
+  return `<button class="fileln" data-d="${d.id}"><span class="t">${esc(T(d.title))}</span><span class="pct">${d.n} · ${pct(m)}</span><span class="s">${d.lesson ? '📖 ' : ''}${esc(isBook(d) ? (S.cat.books.find(b => b.id === d.book.id)?.title || d.file) : d.file)}${d.nErr ? ` · ⚠ ${d.nErr}` : ''}</span><span class="meter"><i style="width:${pct(m)}"></i></span></button>`;
 }
 async function homeClick(e){
   const b = e.target.closest('button'); if (!b) return;
@@ -253,11 +274,12 @@ const LS = o => o ? [o.fr, o.en, o.de] : [];
 /* ---------- subject ---------- */
 function showSubject(s){
   S.view = () => showSubject(s); scrollTo(0, 0);
-  const ds = docsOf(s);
+  const ds = docsOf(s), bs = bookDocsOf(s), all = [...ds, ...bs];
   app.innerHTML = `<div class="crumb"><button data-h="home">${u('home')}</button> / <span>${esc(T(SUBN[s]))}</span></div>
-    <h1>${esc(T(SUBN[s]))}</h1><p class="muted">${ds.length} ${u('docs')} · ${ds.filter(d => d.lesson).length} ${u('chapters')} · ${ds.reduce((a, d) => a + d.n, 0)} ${u('items')}</p>
+    <h1>${esc(T(SUBN[s]))}</h1><p class="muted">${all.length} ${u('docs')} · ${all.filter(d => d.lesson).length} ${u('chapters')} · ${all.reduce((a, d) => a + d.n, 0)} ${u('items')}</p>
     <div class="row" style="margin:14px 0 18px"><button class="btn p" id="sall">${u('drill')} · 20</button></div>
-    <div class="listcol">${ds.map(docLine).join('')}</div>`;
+    ${ds.length ? `<h2 style="margin:8px 0 10px">${u('courses')}</h2><div class="listcol">${ds.map(docLine).join('')}</div>` : ''}
+    ${bs.length ? `<h2 style="margin:24px 0 10px">${u('books')}</h2><div class="listcol">${bs.map(docLine).join('')}</div>` : ''}`;
   app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go(b.dataset.h); if (b.dataset.d) go('d-' + b.dataset.d); };
   $('#sall').onclick = async () => { await loadSubject(s); startDrill(shuffle(S.items[s]).slice(0, 20), {title: T(SUBN[s]), back: 's-' + s}); };
 }
@@ -268,6 +290,7 @@ async function showDoc(i, tab, sec){
   const d = S.cat.docs[i]; if (!d) return showHome();
   S.view = () => showDoc(i, tab, null);
   const tabs = [['read', u('manual')], ['drill', `${u('drill')} · ${d.n}`], ['kp', u('essentials')], ['err', `${u('errata')}${d.nErr ? ' · ' + d.nErr : ''}`]];
+  if (isBook(d)) tabs.push(['orig', u('orig')]);
   const head = `<div class="crumb"><button data-h="home">${u('home')}</button> / <button data-h="s-${d.subject}">${esc(T(SUBN[d.subject]))}</button></div>
     <h1>${H(d.title)}</h1><p class="src">${esc(u('sources'))} : ${esc(d.file)} · ${d.n} ${u('items')} · ${u('mastery')} ${pct(docMastery(d))}</p>
     <nav class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" class="${k === tab ? 'on' : ''}" aria-selected="${k === tab}">${esc(l)}</button>`).join('')}</nav><div id="tabc"></div>`;
@@ -278,6 +301,7 @@ async function showDoc(i, tab, sec){
   else if (tab === 'drill') await renderDrillSetup(d, box);
   else if (tab === 'kp') box.innerHTML = `<section class="band"><h2 style="margin-bottom:12px">${u('essentials')}</h2><ul class="kp">${d.keypoints.map(k => `<li>${H(k)}</li>`).join('')}</ul></section>`;
   else if (tab === 'err') await renderDocErrata(d, box);
+  else if (tab === 'orig') await renderOriginal(d, box);
   if (sec == null && tab !== 'read') scrollTo(0, 0);
 }
 async function renderDrillSetup(d, box){
@@ -316,7 +340,7 @@ async function showErrata(){
   S.view = showErrata; scrollTo(0, 0);
   const all = await loadErrata();
   app.innerHTML = `<div class="crumb"><button data-h="home">${u('home')}</button></div><h1>${u('errata')}</h1><p class="muted">${all.length} ${u('errN')} · ${esc(u('errataD'))}</p>
-    ${S.cat.subjects.map(s => { const ds = docsOf(s).filter(d => all.some(e => e.fi === d.i)); if (!ds.length) return '';
+    ${S.cat.subjects.map(s => { const ds = S.cat.docs.filter(d => d.subject === s).filter(d => all.some(e => e.fi === d.i)); if (!ds.length) return '';
       return `<section class="sec"><h2>${esc(T(SUBN[s]))}</h2>${ds.map(d => `<h3 style="margin:18px 0 8px"><a href="#d-${d.id}-err">${esc(T(d.title))}</a></h3>${all.filter(e => e.fi === d.i).map(errRow).join('')}`).join('')}</section>`; }).join('')}`;
   app.onclick = e => { const b = e.target.closest('button'); if (b?.dataset.h) go(b.dataset.h); };
 }
@@ -392,6 +416,63 @@ function drawCycleRing(c){
   c.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="var(--pen)"/></marker></defs><circle cx="50" cy="50" r="37" fill="none" stroke="var(--pen-bg)" stroke-width="5"/>${arcs}</svg>`);
 }
 
+/* ---------- original book text (user's own file, kept on the device) ---------- */
+const IDB = {
+  db: null,
+  open(){ if (this.db) return Promise.resolve(this.db); return new Promise((res, rej) => { try { const r = indexedDB.open('laso-books', 1); r.onupgradeneeded = () => r.result.createObjectStore('files'); r.onsuccess = () => res(this.db = r.result); r.onerror = () => rej(r.error); } catch (e) { rej(e); } }); },
+  async get(k){ const db = await this.open(); return new Promise((res, rej) => { const q = db.transaction('files').objectStore('files').get(k); q.onsuccess = () => res(q.result); q.onerror = () => rej(q.error); }); },
+  async set(k, v){ const db = await this.open(); return new Promise((res, rej) => { const t = db.transaction('files', 'readwrite'); t.objectStore('files').put(v, k); t.oncomplete = () => res(); t.onerror = () => rej(t.error); }); },
+  async del(k){ const db = await this.open(); return new Promise(res => { const t = db.transaction('files', 'readwrite'); t.objectStore('files').delete(k); t.oncomplete = () => res(); }); }
+};
+const BOOKTEXT = {};
+const ACC = [['´e','é'],['´E','É'],['`a','à'],['`e','è'],['`u','ù'],['`A','À'],['`E','È'],['ˆa','â'],['ˆe','ê'],['ˆı','î'],['ˆi','î'],['ˆo','ô'],['ˆu','û'],['ˆE','Ê'],['¨ı','ï'],['¨i','ï'],['¨e','ë'],['¨u','ü'],['c¸','ç'],['C¸','Ç'],['´','']];
+function mdLine(l){
+  // escape first, then allow a few harmless tags back
+  let h = esc(l).replace(/&lt;(\/?)(sup|sub|br)&gt;/g, '<$1$2>').replace(/&lt;br\/&gt;/g, '<br>');
+  h = h.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(])_(\S.*?\S|\S)_(?=[\s).,;:]|$)/g, '$1<i>$2</i>');
+  return h;
+}
+function mdRender(lines, fix){
+  const out = []; let inPic = false, tbl = null, list = null;
+  const flushT = () => { if (tbl){ out.push(`<div class="tw"><table><tbody>${tbl.map(r => `<tr>${r.map(c => `<td>${mdLine(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`); tbl = null; } };
+  const flushL = () => { if (list){ out.push(`<ul>${list.map(x => `<li>${mdLine(x)}</li>`).join('')}</ul>`); list = null; } };
+  for (let l of lines){
+    if (fix) for (const [a, b] of ACC) l = l.split(a).join(b);
+    l = l.replace(/þ/g, ' ').replace(/<\/?mark>/g, '').replace(/\b(fi|fl) (?=[a-zàâçéèêëîïôûùüÿœ])/g, '$1');
+    if (/Start of picture text/.test(l)){ inPic = !/End of picture text/.test(l); continue; }
+    if (inPic){ if (/End of picture text/.test(l)) inPic = false; continue; }
+    if (/sba-medecine|FM\.book|z-?library|1lib/i.test(l)) continue;
+    if (/^\s*\|.*\|\s*$/.test(l)){ flushL(); if (/^\s*\|[\s:|-]+\|\s*$/.test(l)) continue; (tbl ||= []).push(l.trim().slice(1, -1).split('|')); continue; }
+    flushT();
+    const m = l.match(/^\s*[-*•❑]\s+(.*)/); if (m){ (list ||= []).push(m[1]); continue; }
+    flushL();
+    const hh = l.match(/^(#{1,6})\s+(.*)/);
+    if (hh){ const lv = Math.min(4, Math.max(3, hh[1].length - 2)); out.push(`<h${lv}>${mdLine(hh[2])}</h${lv}>`); continue; }
+    if (l.trim()) out.push(`<p>${mdLine(l)}</p>`);
+  }
+  flushT(); flushL(); return out.join('');
+}
+async function renderOriginal(d, box){
+  const b = (S.cat.books || []).find(x => x.id === d.book.id); if (!b){ box.innerHTML = ''; return; }
+  const unit = b.units.find(x => x.n === d.book.n);
+  let text = BOOKTEXT[b.id];
+  if (!text){ try { text = BOOKTEXT[b.id] = await IDB.get(b.id); } catch (e) {} }
+  const picker = `<p class="muted">${esc(u('origIntro'))}</p><p class="small muted">${esc(b.title)} · <code>${esc(b.fileHint)}…</code></p>
+    <label class="btn p" style="cursor:pointer">${esc(u('origPick'))}<input type="file" accept=".md,.txt,text/markdown,text/plain" id="bookfile" hidden></label>`;
+  if (!text){
+    box.innerHTML = picker;
+    $('#bookfile').onchange = async e => { const f = e.target.files[0]; if (!f) return; const t = await f.text(); BOOKTEXT[b.id] = t; try { await IDB.set(b.id, t); } catch (er) {} renderOriginal(d, box); };
+    return;
+  }
+  const lines = text.split('\n');
+  const mismatch = Math.abs(lines.length - b.lines) > 2;
+  const parts = (unit?.raw || []).map(([a, z]) => lines.slice(a, z));
+  box.innerHTML = `<div class="row" style="justify-content:space-between;margin-bottom:8px"><span class="small muted">✓ ${esc(u('origLoaded'))} · ${esc(b.title)} · ${esc(unit?.title || '')}</span><button class="btn" id="forget" style="min-height:38px">${esc(u('origForget'))}</button></div>
+    ${mismatch ? `<div class="co erratum"><b class="k">⚠</b>${esc(u('origWrong'))}</div>` : ''}
+    <article class="chap orig" lang="fr">${parts.map(p => mdRender(p, b.fixAccents)).join('<hr>')}</article>`;
+  $('#forget').onclick = async () => { delete BOOKTEXT[b.id]; await IDB.del(b.id).catch(() => {}); renderOriginal(d, box); };
+}
+
 /* ---------- mistakes & exam ---------- */
 async function showErrors(){
   S.view = showErrors; scrollTo(0, 0);
@@ -404,23 +485,25 @@ async function showErrors(){
 function showExamSetup(){
   S.view = showExamSetup; scrollTo(0, 0);
   const chosen = new Set(store.get('l3.examSubs', S.cat.subjects).filter(s => S.cat.subjects.includes(s)));
+  const cols = new Set(store.get('l3.examCols', ['cours', 'livres']));
   let n = store.get('l3.examN', 30);
   const paint = () => {
     app.innerHTML = `<div class="crumb"><button data-h="home">${u('home')}</button></div><h1>${u('exam')}</h1><p class="muted">${u('perQ')}</p>
     <div class="field" style="margin-top:16px"><span>${u('examSet')}</span><div class="chips">${S.cat.subjects.map(s => `<button class="chip ${chosen.has(s) ? 'on' : ''}" data-s="${s}">${esc(T(SUBN[s]))}</button>`).join('')}</div></div>
+    ${(S.cat.books || []).length ? `<div class="field" style="margin-top:16px"><span>${u('collection')}</span><div class="chips">${[['cours', u('courses')], ['livres', u('books')]].map(([k, l]) => `<button class="chip ${cols.has(k) ? 'on' : ''}" data-c="${k}">${esc(l)}</button>`).join('')}</div></div>` : ''}
     <div class="field" style="margin-top:16px"><span>${u('examN')}</span><div class="seg">${[15,30,50].map(k => `<button data-n="${k}" class="${n === k ? 'on' : ''}">${k}</button>`).join('')}</div></div>
     <div class="row" style="margin-top:20px"><button class="btn p" id="ego" ${chosen.size ? '' : 'disabled'}>${u('examGo')}</button></div>`;
     $('#ego').onclick = async () => {
-      store.set('l3.examSubs', [...chosen]); store.set('l3.examN', n);
+      store.set('l3.examSubs', [...chosen]); store.set('l3.examN', n); store.set('l3.examCols', [...cols]);
       await withLoading(loadAll);
-      const pool = [...S.byId.values()].filter(it => it.type === 'qcm' && chosen.has(S.cat.docs[it.fi].subject));
+      const pool = [...S.byId.values()].filter(it => it.type === 'qcm' && chosen.has(S.cat.docs[it.fi].subject) && cols.has(S.cat.docs[it.fi].collection || 'cours'));
       const poly = shuffle(pool.filter(it => it.source === 'poly')), gen = shuffle(pool.filter(it => it.source !== 'poly'));
       const pick = shuffle([...poly.slice(0, Math.ceil(n * .6)), ...gen].slice(0, n));
       startDrill(pick, {title: u('exam'), back: 'exam', exam: true, secs: pick.length * 90});
     };
   };
   paint();
-  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } };
+  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } if (b.dataset.c){ cols.has(b.dataset.c) ? cols.delete(b.dataset.c) : cols.add(b.dataset.c); paint(); } };
 }
 
 /* ---------- drill engine ---------- */

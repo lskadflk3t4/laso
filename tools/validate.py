@@ -2,8 +2,8 @@
 """Validate a batch JSON file against SCHEMA.md. Usage: validate.py data/b01.json [more...]"""
 import json, sys, collections
 
-SUBJECTS = {"chimie", "physique", "biochimie", "biocell", "anatomie", "histologie", "embryologie", "pharma", "shs", "methodo"}
-KINDS = {"fiche", "diapo", "poly-cours", "qcm", "exercices", "ed", "mindmap", "schema"}
+SUBJECTS = {"chimie", "physique", "biostat", "biochimie", "biocell", "anatomie", "histologie", "embryologie", "physiologie", "pharma", "shs", "methodo"}
+KINDS = {"fiche", "diapo", "poly-cours", "qcm", "exercices", "ed", "mindmap", "schema", "livre"}
 TYPES = {"qcm", "tf", "card", "order", "calc", "match"}
 LANGS = ("fr", "en", "de")
 
