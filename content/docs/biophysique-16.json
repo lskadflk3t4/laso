@@ -1,0 +1,3408 @@
+{
+ "id": "biophysique-16",
+ "file": "Biophysique (4e éd.) — Chapitre 16 — Détection Des Rayonnements Ionisants",
+ "collection": "livres",
+ "book": {
+  "id": "biophysique",
+  "title": "Biophysique (4e éd.)",
+  "n": 16
+ },
+ "subject": "physique",
+ "kind": "livre",
+ "title": {
+  "fr": "Détection des rayonnements ionisants",
+  "en": "Detection of ionising radiation",
+  "de": "Nachweis ionisierender Strahlung"
+ },
+ "keypoints": [
+  {
+   "fr": "Deux familles : compteurs (particule par particule, signal numérique) et intégrateurs (énergie globale, signal analogique, dosimètres).",
+   "en": "Two families: counters (particle by particle, digital) and integrators (global energy, analogue, dosimeters).",
+   "de": "Zwei Familien: Zähler (Teilchen für Teilchen, digital) und Integratoren (Gesamtenergie, analog, Dosimeter)."
+  },
+  {
+   "fr": "Taux de comptage C = N·e·G avec G = Ω/4π ≈ r²/4d².",
+   "en": "Count rate C = N·e·G with G = Ω/4π ≈ r²/4d².",
+   "de": "Zählrate C = N·e·G mit G = Ω/4π ≈ r²/4d²."
+  },
+  {
+   "fr": "Temps mort : le non paralysable sature à 1/τ, le paralysable passe par un maximum puis chute.",
+   "en": "Dead time: non-paralysable saturates at 1/τ, paralysable peaks then falls.",
+   "de": "Totzeit: nicht paralysierbar sättigt bei 1/τ, paralysierbar hat ein Maximum und fällt dann."
+  },
+  {
+   "fr": "Statistique de Poisson : σ = √N, précision relative 1/√N ; diviser l’erreur par k demande k² fois plus de coups.",
+   "en": "Poisson statistics: σ = √N, relative precision 1/√N; dividing the error by k needs k² times more counts.",
+   "de": "Poisson-Statistik: σ = √N, relative Genauigkeit 1/√N; Fehler durch k teilen erfordert k²-mal mehr Impulse."
+  },
+  {
+   "fr": "Bruit de fond (mesuré sans source) ≠ fluctuations statistiques ; le diffusé surestime, l’absorption sous-estime.",
+   "en": "Background (measured without source) ≠ statistical fluctuations; scatter overestimates, absorption underestimates.",
+   "de": "Untergrund (ohne Quelle gemessen) ≠ statistische Schwankungen; Streuung überschätzt, Absorption unterschätzt."
+  },
+  {
+   "fr": "Émulsion : exposition, révélation, fixation ; le film radio est impressionné par la lumière des écrans renforçateurs.",
+   "en": "Emulsion: exposure, development, fixing; radiographic film is exposed by light from intensifying screens.",
+   "de": "Emulsion: Belichtung, Entwicklung, Fixierung; der Röntgenfilm wird vom Licht der Verstärkerfolien belichtet."
+  },
+  {
+   "fr": "Détecteurs à gaz : chambre d’ionisation (plateau), proportionnel (gain, ∝ énergie), Geiger-Müller (tout ou rien, jamais dosimètre).",
+   "en": "Gas detectors: ionisation chamber (plateau), proportional (gain, ∝ energy), Geiger-Müller (all or nothing, never a dosimeter).",
+   "de": "Gasdetektoren: Ionisationskammer (Plateau), Proportionalzähler (Verstärkung, ∝ Energie), Geiger-Müller (alles oder nichts, nie Dosimeter)."
+  },
+  {
+   "fr": "Semi-conducteurs : 3 eV par paire contre 30 eV dans un gaz → meilleure résolution ; base des dosimètres électroniques actifs.",
+   "en": "Semiconductors: 3 eV per pair versus 30 eV in gas → better resolution; basis of active electronic dosimeters.",
+   "de": "Halbleiter: 3 eV pro Paar gegenüber 30 eV im Gas → bessere Auflösung; Basis aktiver elektronischer Dosimeter."
+  },
+  {
+   "fr": "Scintillation solide : NaI(Tl) → photocathode → dynodes → anode → amplificateur → sélecteur d’amplitude.",
+   "en": "Solid scintillation: NaI(Tl) → photocathode → dynodes → anode → amplifier → pulse-height selector.",
+   "de": "Festszintillation: NaI(Tl) → Photokathode → Dynoden → Anode → Verstärker → Impulshöhenanalysator."
+  },
+  {
+   "fr": "Spectre gamma : pic photoélectrique + fond Compton ; fenêtre ± 10 % centrée sur le pic pour rejeter le diffusé.",
+   "en": "Gamma spectrum: photopeak + Compton continuum; ± 10% window on the peak to reject scatter.",
+   "de": "Gammaspektrum: Photopeak + Compton-Kontinuum; ± 10-%-Fenster am Peak zur Streustrahlungsunterdrückung."
+  },
+  {
+   "fr": "Scintillation liquide pour les β⁻ mous (³H, ¹⁴C), avec correction du quenching.",
+   "en": "Liquid scintillation for soft β⁻ (³H, ¹⁴C), with quench correction.",
+   "de": "Flüssigszintillation für weiche β⁻ (³H, ¹⁴C), mit Quenchkorrektur."
+  },
+  {
+   "fr": "Thermoluminescence (LiF) : lecture par chauffage, dosimètres de radiothérapie et bagues.",
+   "en": "Thermoluminescence (LiF): readout by heating, radiotherapy and ring dosimeters.",
+   "de": "Thermolumineszenz (LiF): Auslesen durch Erhitzen, Therapie- und Ringdosimeter."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "Détection des rayonnements ionisants",
+   "en": "Detection of ionising radiation",
+   "de": "Nachweis ionisierender Strahlung"
+  },
+  "intro": {
+   "fr": "Pour utiliser les rayonnements ionisants en diagnostic ou pour mesurer des doses, il faut d’abord savoir les détecter. Tous les détecteurs exploitent le même principe : le rayonnement excite ou ionise la matière du détecteur, et l’on recueille un signal (charge électrique, lumière, noircissement). Ce chapitre présente les grandeurs communes à tous les compteurs (géométrie, efficacité, temps mort, bruit de fond, statistique) puis les grandes familles de détecteurs : films, écrans fluorescents, détecteurs à gaz, semi-conducteurs, scintillateurs solides et liquides, thermoluminescence.",
+   "en": "To use ionising radiation for diagnosis or to measure doses, we first need to detect it. All detectors rely on the same principle: the radiation excites or ionises the detector material, and a signal is collected (electric charge, light, blackening). This chapter presents the quantities shared by all counters (geometry, efficiency, dead time, background, statistics) and then the main detector families: films, fluorescent screens, gas detectors, semiconductors, solid and liquid scintillators, thermoluminescence.",
+   "de": "Um ionisierende Strahlung in der Diagnostik zu nutzen oder Dosen zu messen, muss man sie zunächst nachweisen. Alle Detektoren beruhen auf demselben Prinzip: Die Strahlung regt das Detektormaterial an oder ionisiert es, und man gewinnt ein Signal (elektrische Ladung, Licht, Schwärzung). Das Kapitel stellt zuerst die allen Zählern gemeinsamen Größen vor (Geometrie, Ansprechvermögen, Totzeit, Untergrund, Statistik) und dann die großen Detektorfamilien: Filme, Leuchtschirme, Gasdetektoren, Halbleiter, Fest- und Flüssigszintillatoren, Thermolumineszenz."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Deux grandes familles de détecteurs",
+     "en": "Two broad families of detectors",
+     "de": "Zwei große Detektorfamilien"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un détecteur transforme l’excitation ou l’ionisation produite par un rayonnement (particule matérielle ou photon) en un signal mesurable. Selon la façon dont il traite ce signal, on distingue deux familles.",
+       "en": "A detector turns the excitation or ionisation produced by radiation (material particle or photon) into a measurable signal. Depending on how the signal is handled, two families are distinguished.",
+       "de": "Ein Detektor wandelt die von einer Strahlung (Teilchen oder Photon) erzeugte Anregung oder Ionisation in ein messbares Signal um. Je nach Verarbeitung dieses Signals unterscheidet man zwei Familien."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Famille",
+        "en": "Family",
+        "de": "Familie"
+       },
+       {
+        "fr": "Ce qu’elle mesure",
+        "en": "What it measures",
+        "de": "Was gemessen wird"
+       },
+       {
+        "fr": "Signal",
+        "en": "Signal",
+        "de": "Signal"
+       },
+       {
+        "fr": "Usages",
+        "en": "Uses",
+        "de": "Anwendungen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Détecteurs « compteurs »",
+         "en": "“Counting” detectors",
+         "de": "„Zählende“ Detektoren"
+        },
+        {
+         "fr": "Chaque particule une à une",
+         "en": "Each particle individually",
+         "de": "Jedes Teilchen einzeln"
+        },
+        {
+         "fr": "Numérique d’emblée",
+         "en": "Digital from the start",
+         "de": "Von vornherein digital"
+        },
+        {
+         "fr": "Activité d’une source ; localisation (gammacaméra) ; scintillation solide ou liquide",
+         "en": "Source activity; localisation (gamma camera); solid or liquid scintillation",
+         "de": "Aktivität einer Quelle; Lokalisation (Gammakamera); Fest- oder Flüssigszintillation"
+        }
+       ],
+       [
+        {
+         "fr": "Détecteurs « intégrateurs »",
+         "en": "“Integrating” detectors",
+         "de": "„Integrierende“ Detektoren"
+        },
+        {
+         "fr": "Énergie totale déposée par de nombreuses particules",
+         "en": "Total energy deposited by many particles",
+         "de": "Gesamtenergie vieler Teilchen"
+        },
+        {
+         "fr": "Analogique (numérisable ensuite)",
+         "en": "Analogue (can be digitised afterwards)",
+         "de": "Analog (nachträglich digitalisierbar)"
+        },
+        {
+         "fr": "Dosimètres ; révélation de l’image radiante en radiologie",
+         "en": "Dosimeters; revealing the radiant image in radiology",
+         "de": "Dosimeter; Sichtbarmachung des Strahlenbildes in der Radiologie"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Les détecteurs du chapitre",
+       "en": "Detectors in this chapter",
+       "de": "Detektoren dieses Kapitels"
+      },
+      "root": {
+       "fr": "Détecteurs de rayonnements ionisants",
+       "en": "Ionising-radiation detectors",
+       "de": "Detektoren für ionisierende Strahlung"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Chimiques / luminescents",
+         "en": "Chemical / luminescent",
+         "de": "Chemisch / lumineszierend"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Émulsions photographiques",
+           "en": "Photographic emulsions",
+           "de": "Fotografische Emulsionen"
+          }
+         },
+         {
+          "label": {
+           "fr": "Écrans fluorescents",
+           "en": "Fluorescent screens",
+           "de": "Leuchtschirme"
+          }
+         },
+         {
+          "label": {
+           "fr": "Thermoluminescents",
+           "en": "Thermoluminescent",
+           "de": "Thermolumineszenz"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Ionisation recueillie",
+         "en": "Collected ionisation",
+         "de": "Gesammelte Ionisation"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Détecteurs à gaz",
+           "en": "Gas detectors",
+           "de": "Gasdetektoren"
+          }
+         },
+         {
+          "label": {
+           "fr": "Semi-conducteurs",
+           "en": "Semiconductors",
+           "de": "Halbleiter"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Scintillation + photomultiplicateur",
+         "en": "Scintillation + photomultiplier",
+         "de": "Szintillation + Photomultiplier"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Scintillation solide (NaI(Tl))",
+           "en": "Solid scintillation (NaI(Tl))",
+           "de": "Festszintillation (NaI(Tl))"
+          }
+         },
+         {
+          "label": {
+           "fr": "Scintillation liquide",
+           "en": "Liquid scintillation",
+           "de": "Flüssigszintillation"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Caractéristiques générales des compteurs",
+     "en": "General characteristics of counters",
+     "de": "Allgemeine Eigenschaften von Zählern"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Prenons une source ponctuelle S qui émet en moyenne N(t) particules par unité de temps, de façon isotrope (identique dans toutes les directions). Le nombre réellement émis pendant un intervalle donné est aléatoire : il suit une loi de Poisson, dont la moyenne et la variance valent toutes deux N(t).",
+       "en": "Take a point source S emitting on average N(t) particles per unit time, isotropically (equally in all directions). The number actually emitted in a given interval is random: it follows a Poisson law, whose mean and variance are both N(t).",
+       "de": "Betrachten wir eine Punktquelle S, die im Mittel N(t) Teilchen pro Zeiteinheit isotrop (in alle Richtungen gleich) aussendet. Die tatsächlich in einem Intervall emittierte Zahl ist zufällig: Sie folgt einer Poisson-Verteilung, deren Mittelwert und Varianz beide N(t) betragen."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Géométrie du comptage",
+       "en": "Counting geometry",
+       "de": "Zählgeometrie"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Seules les particules émises dans l’angle solide Ω sous lequel la source « voit » la face d’entrée du détecteur peuvent l’atteindre. Le facteur géométrique G est la fraction de l’espace total (4π stéradians) occupée par cet angle. Il est fixé uniquement par le détecteur et l’endroit où on le place face à la source. Pour une face circulaire de rayon r placée à une distance d grande devant r, G ≈ r²/(4d²) : doubler la distance divise G par 4.",
+       "en": "Only particles emitted within the solid angle Ω under which the source “sees” the detector’s entrance face can reach it. The geometric factor G is the fraction of total space (4π steradians) taken by that angle. It depends only on the detector and its position relative to the source. For a circular face of radius r at a distance d much larger than r, G ≈ r²/(4d²): doubling the distance divides G by 4.",
+       "de": "Nur Teilchen, die in den Raumwinkel Ω emittiert werden, unter dem die Quelle die Eintrittsfläche des Detektors „sieht“, können ihn erreichen. Der Geometriefaktor G ist der Anteil dieses Winkels am gesamten Raum (4π Steradiant). Er hängt nur vom Detektor und seiner Lage zur Quelle ab. Für eine kreisförmige Fläche mit Radius r im Abstand d ≫ r gilt G ≈ r²/(4d²): Doppelter Abstand teilt G durch 4."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "D(t) = N(t)·Ω/4π = N(t)·G   ;   G ≈ r²/(4d²) (r ≪ d)",
+      "where": [
+       {
+        "sym": "D(t)",
+        "text": {
+         "fr": "particules atteignant la face d’entrée par unité de temps (détectées ou non)",
+         "en": "particles reaching the entrance face per unit time (detected or not)",
+         "de": "Teilchen, die pro Zeiteinheit die Eintrittsfläche erreichen (nachgewiesen oder nicht)"
+        }
+       },
+       {
+        "sym": "Ω",
+        "text": {
+         "fr": "angle solide de la face d’entrée vu depuis la source (sr)",
+         "en": "solid angle of the entrance face seen from the source (sr)",
+         "de": "Raumwinkel der Eintrittsfläche, von der Quelle aus gesehen (sr)"
+        }
+       },
+       {
+        "sym": "G",
+        "text": {
+         "fr": "facteur géométrique (sans unité, ≤ 1)",
+         "en": "geometric factor (dimensionless, ≤ 1)",
+         "de": "Geometriefaktor (dimensionslos, ≤ 1)"
+        }
+       },
+       {
+        "sym": "r, d",
+        "text": {
+         "fr": "rayon de la face d’entrée, distance source–détecteur",
+         "en": "entrance-face radius, source–detector distance",
+         "de": "Radius der Eintrittsfläche, Abstand Quelle–Detektor"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Géométrie du comptage",
+       "en": "Counting geometry",
+       "de": "Zählgeometrie"
+      },
+      "svg": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"80\" y1=\"110\" x2=\"430\" y2=\"50\"/><line class=\"s\" x1=\"80\" y1=\"110\" x2=\"430\" y2=\"170\"/><line class=\"s\" x1=\"80\" y1=\"110\" x2=\"430\" y2=\"110\" stroke-dasharray=\"5 4\"/><rect class=\"fl\" x=\"430\" y=\"50\" width=\"120\" height=\"120\"/><rect class=\"f2\" x=\"430\" y=\"50\" width=\"8\" height=\"120\"/><circle class=\"f3\" cx=\"80\" cy=\"110\" r=\"7\"/><line class=\"s\" x1=\"420\" y1=\"110\" x2=\"420\" y2=\"50\" stroke-width=\"2\"/><text class=\"t\" x=\"55\" y=\"145\" font-size=\"14\" data-k=\"src\"></text><text class=\"t\" x=\"450\" y=\"115\" font-size=\"14\" data-k=\"det\"></text><text class=\"t\" x=\"250\" y=\"128\" font-size=\"14\">d</text><text class=\"t\" x=\"405\" y=\"85\" font-size=\"14\">r</text><text class=\"t\" x=\"140\" y=\"114\" font-size=\"16\">Ω</text><text class=\"tm\" x=\"60\" y=\"205\" font-size=\"12\" data-k=\"cap\"></text></svg>",
+      "labels": {
+       "src": {
+        "fr": "source S",
+        "en": "source S",
+        "de": "Quelle S"
+       },
+       "det": {
+        "fr": "détecteur",
+        "en": "detector",
+        "de": "Detektor"
+       },
+       "cap": {
+        "fr": "G = Ω/4π ≈ r²/4d² : fraction des particules émises qui atteint la face d’entrée",
+        "en": "G = Ω/4π ≈ r²/4d²: fraction of emitted particles reaching the entrance face",
+        "de": "G = Ω/4π ≈ r²/4d²: Anteil der Teilchen, der die Eintrittsfläche erreicht"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Efficacité",
+       "en": "Efficiency",
+       "de": "Ansprechvermögen (Effizienz)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’efficacité e (≤ 1) est la probabilité qu’une particule entrée dans le détecteur y soit effectivement enregistrée : c’est le rendement intrinsèque du détecteur. Elle dépend du détecteur, du type de particule et de son énergie, mais aussi du flux D(t) lui-même, à cause du temps mort. Le taux de comptage vaut C(t) = e·D(t) = N(t)·e·G.",
+       "en": "The efficiency e (≤ 1) is the probability that a particle entering the detector is actually recorded: it is the detector’s intrinsic yield. It depends on the detector, on the particle type and energy, but also on the flux D(t) itself, because of dead time. The count rate is C(t) = e·D(t) = N(t)·e·G.",
+       "de": "Das Ansprechvermögen e (≤ 1) ist die Wahrscheinlichkeit, dass ein in den Detektor eingetretenes Teilchen tatsächlich registriert wird – die innere Ausbeute des Detektors. Es hängt vom Detektor, von Teilchenart und -energie, aber wegen der Totzeit auch vom Fluss D(t) selbst ab. Die Zählrate beträgt C(t) = e·D(t) = N(t)·e·G."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "C(t) = e·D(t) = N(t)·e·G",
+      "where": [
+       {
+        "sym": "C(t)",
+        "text": {
+         "fr": "taux de comptage (particules détectées par unité de temps)",
+         "en": "count rate (detected particles per unit time)",
+         "de": "Zählrate (nachgewiesene Teilchen pro Zeiteinheit)"
+        }
+       },
+       {
+        "sym": "e",
+        "text": {
+         "fr": "efficacité du détecteur",
+         "en": "detector efficiency",
+         "de": "Ansprechvermögen des Detektors"
+        }
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Temps mort",
+       "en": "Dead time",
+       "de": "Totzeit"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Après chaque détection, le détecteur reste « aveugle » pendant une durée minimale τ, le temps mort : une particule qui arrive pendant cette durée est perdue. Les pertes augmentent donc avec D(t), c’est-à-dire avec l’activité de la source. Deux comportements existent. Dans un compteur non paralysable, une particule arrivée pendant le temps mort est simplement ignorée. Dans un compteur paralysable, elle relance le temps mort, qui s’allonge : à très fort flux, le compteur se bloque et le taux mesuré finit par diminuer.",
+       "en": "After each detection the detector stays “blind” for a minimum time τ, the dead time: a particle arriving during it is lost. Losses therefore increase with D(t), i.e. with source activity. Two behaviours exist. In a non-paralysable counter, a particle arriving during the dead time is simply ignored. In a paralysable counter, it restarts the dead time, which lengthens: at very high flux the counter jams and the measured rate eventually falls.",
+       "de": "Nach jedem Nachweis bleibt der Detektor für eine Mindestdauer τ, die Totzeit, „blind“: Ein in dieser Zeit eintreffendes Teilchen geht verloren. Die Verluste steigen also mit D(t), d. h. mit der Aktivität der Quelle. Es gibt zwei Verhaltensweisen. Beim nicht paralysierbaren Zähler wird ein Teilchen während der Totzeit einfach ignoriert. Beim paralysierbaren Zähler startet es die Totzeit neu, die sich verlängert: Bei sehr hohem Fluss blockiert der Zähler, und die gemessene Rate sinkt schließlich."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Non paralysable : C = e·D / (1 + e·D·τ)    Paralysable : C = e·D·exp(−e·D·τ)",
+      "where": [
+       {
+        "sym": "τ",
+        "text": {
+         "fr": "temps mort (s)",
+         "en": "dead time (s)",
+         "de": "Totzeit (s)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Le non paralysable sature vers 1/τ ; le paralysable passe par un maximum (pour e·D = 1/τ) puis décroît.",
+       "en": "The non-paralysable counter saturates towards 1/τ; the paralysable one goes through a maximum (at e·D = 1/τ) then decreases.",
+       "de": "Der nicht paralysierbare Zähler sättigt gegen 1/τ; der paralysierbare durchläuft ein Maximum (bei e·D = 1/τ) und fällt dann ab."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Effet du temps mort (e = 0,8 ; τ = 100 µs)",
+       "en": "Effect of dead time (e = 0.8; τ = 100 µs)",
+       "de": "Wirkung der Totzeit (e = 0,8; τ = 100 µs)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"260\" x2=\"570\" y2=\"260\"/><line class=\"s\" x1=\"60\" y1=\"260\" x2=\"60\" y2=\"20\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"2\" stroke-dasharray=\"6 4\" points=\"60,260 70,248 80,237 90,226 100,214 110,202 120,191 130,180 140,168 150,156 160,145 170,134 180,122 190,110 200,99 210,88 220,76 230,64 240,53 250,42 260,30\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"2\"  points=\"60,260 70,251 80,242 90,232 100,223 110,214 120,205 130,196 140,186 150,177 160,168 170,159 180,150 190,140 200,131 210,122 220,113 230,104 240,94 250,85 260,76 270,67 280,58 290,48 300,39 310,30\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"2\"  points=\"60,260 70,251 80,244 90,238 100,232 110,227 120,223 130,219 140,215 150,212 160,209 170,206 180,204 190,201 200,199 210,197 220,195 230,194 240,192 250,191 260,189 270,188 280,187 290,185 300,184 310,183 320,182 330,181 340,180 350,180 360,179 370,178 380,177 390,177 400,176 410,175 420,175 430,174 440,173 450,173 460,172 470,172 480,171 490,171 500,170 510,170 520,170 530,169 540,169 550,168 560,168\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"2\"  points=\"60,260 70,252 80,244 90,238 100,233 110,229 120,226 130,223 140,221 150,220 160,219 170,218 180,218 190,218 200,218 210,218 220,219 230,220 240,221 250,222 260,223 270,224 280,225 290,226 300,228 310,229 320,230 330,231 340,233 350,234 360,235 370,236 380,237 390,238 400,239 410,240 420,241 430,242 440,243 450,244 460,245 470,246 480,247 490,247 500,248 510,249 520,249 530,250 540,251 550,251 560,252\"/><text class=\"t\" x=\"245\" y=\"40\" font-size=\"14\">1</text><text class=\"t\" x=\"320\" y=\"40\" font-size=\"14\">2</text><text class=\"t\" x=\"540\" y=\"160\" font-size=\"14\">3</text><text class=\"t\" x=\"540\" y=\"245\" font-size=\"14\">4</text><text class=\"t\" x=\"480\" y=\"285\" font-size=\"13\" data-k=\"x\"></text><text class=\"t\" x=\"70\" y=\"18\" font-size=\"13\" data-k=\"y\"></text><text class=\"tm\" x=\"330\" y=\"80\" font-size=\"12\" data-k=\"l1\"></text><text class=\"tm\" x=\"330\" y=\"98\" font-size=\"12\" data-k=\"l2\"></text><text class=\"tm\" x=\"330\" y=\"116\" font-size=\"12\" data-k=\"l3\"></text><text class=\"tm\" x=\"330\" y=\"134\" font-size=\"12\" data-k=\"l4\"></text></svg>",
+      "labels": {
+       "x": {
+        "fr": "D (particules/s)",
+        "en": "D (particles/s)",
+        "de": "D (Teilchen/s)"
+       },
+       "y": {
+        "fr": "C (coups/s)",
+        "en": "C (counts/s)",
+        "de": "C (Impulse/s)"
+       },
+       "l1": {
+        "fr": "1 : idéal (e = 1, pas de temps mort)",
+        "en": "1: ideal (e = 1, no dead time)",
+        "de": "1: ideal (e = 1, keine Totzeit)"
+       },
+       "l2": {
+        "fr": "2 : e < 1, sans temps mort",
+        "en": "2: e < 1, no dead time",
+        "de": "2: e < 1, ohne Totzeit"
+       },
+       "l3": {
+        "fr": "3 : non paralysable (sature)",
+        "en": "3: non-paralysable (saturates)",
+        "de": "3: nicht paralysierbar (Sättigung)"
+       },
+       "l4": {
+        "fr": "4 : paralysable (maximum puis chute)",
+        "en": "4: paralysable (peak then fall)",
+        "de": "4: paralysierbar (Maximum, dann Abfall)"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Bruit de fond",
+       "en": "Background",
+       "de": "Untergrund (Nulleffekt)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Même sans source, un détecteur enregistre des événements : rayonnement cosmique, radioactivité naturelle, contamination éventuelle, bruit électronique d’agitation thermique des photomultiplicateurs. Ce taux, appelé bruit de fond ou mouvement propre, se mesure source absente et se retranche si possible du comptage. Il ne faut pas le confondre avec les fluctuations statistiques de comptage, qui viennent du caractère aléatoire de l’émission et de l’efficacité.",
+       "en": "Even without a source, a detector records events: cosmic rays, natural radioactivity, possible contamination, electronic thermal noise of the photomultipliers. This rate, called background (or “mouvement propre”), is measured without the source and subtracted from the count if possible. It must not be confused with the statistical counting fluctuations, which come from the random nature of emission and efficiency.",
+       "de": "Auch ohne Quelle registriert ein Detektor Ereignisse: kosmische Strahlung, natürliche Radioaktivität, eventuelle Kontamination, thermisches Rauschen der Photomultiplier. Diese Rate, Untergrund oder Nulleffekt genannt, wird ohne Quelle gemessen und möglichst von der Zählung abgezogen. Sie darf nicht mit den statistischen Zählschwankungen verwechselt werden, die aus der Zufälligkeit von Emission und Ansprechvermögen stammen."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Rayonnement diffusé parasite et absorption",
+       "en": "Parasitic scattered radiation and absorption",
+       "de": "Störende Streustrahlung und Absorption"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le rayonnement diffusé arrivant au détecteur fausse la mesure par excès. On le limite par un blindage latéral et arrière et par des dispositifs qui délimitent strictement l’entrée (collimateurs, grilles antidiffusantes). Une partie du diffusé passe malgré tout par la face d’entrée ; c’est la spectrométrie qui permettra de l’écarter.",
+       "en": "Scattered radiation reaching the detector biases the result upwards. It is limited by lateral and rear shielding and by devices that strictly define the entrance (collimators, anti-scatter grids). Some scatter still enters through the front face; spectrometry will allow it to be rejected.",
+       "de": "Am Detektor ankommende Streustrahlung verfälscht die Messung nach oben. Man begrenzt sie durch seitliche und rückwärtige Abschirmung und durch Vorrichtungen, die den Eintritt genau festlegen (Kollimatoren, Streustrahlenraster). Ein Teil der Streustrahlung gelangt dennoch durch die Eintrittsfläche; die Spektrometrie erlaubt, ihn auszusondern."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "À l’inverse, une atténuation du rayonnement avant le détecteur fausse la mesure par défaut. En scintigraphie, la source est séparée du détecteur par des tissus d’épaisseur et de nature mal connues (tissus mous, os), et les corrections restent approximatives. Pour les émetteurs de très faible énergie, la source absorbe elle-même son rayonnement (auto-absorption) : on ne peut plus mesurer à distance, il faut placer la source dans le détecteur, comme en scintillation liquide.",
+       "en": "Conversely, attenuation of the radiation before the detector biases the measurement downwards. In scintigraphy, the source is separated from the detector by tissues of poorly known thickness and nature (soft tissue, bone), and corrections remain approximate. For very low-energy emitters, the source absorbs its own radiation (self-absorption): remote measurement becomes impossible and the source must be placed inside the detector, as in liquid scintillation.",
+       "de": "Umgekehrt verfälscht eine Schwächung der Strahlung vor dem Detektor die Messung nach unten. In der Szintigraphie liegt zwischen Quelle und Detektor Gewebe unbekannter Dicke und Art (Weichteile, Knochen); Korrekturen bleiben ungenau. Bei sehr energiearmen Strahlern absorbiert die Quelle ihre Strahlung selbst (Selbstabsorption): Eine Messung aus der Entfernung ist unmöglich, die Quelle muss in den Detektor, wie bei der Flüssigszintillation."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Bruit de fond ≠ fluctuations statistiques. Diffusé parasite → surestimation ; absorption/auto-absorption → sous-estimation.",
+       "en": "Background ≠ statistical fluctuations. Parasitic scatter → overestimation; absorption/self-absorption → underestimation.",
+       "de": "Untergrund ≠ statistische Schwankungen. Streustrahlung → Überschätzung; Absorption/Selbstabsorption → Unterschätzung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Statistique de comptage",
+     "en": "Counting statistics",
+     "de": "Zählstatistik"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pendant un comptage de durée τ court devant la période radioactive, l’activité A₀ reste à peu près constante : la source émet en moyenne X ≈ A₀·τ particules, et le nombre de coups enregistrés suit lui aussi une loi de Poisson de moyenne Y ≈ A₀·τ·e·G. Dans une loi de Poisson, l’écart-type est la racine carrée de la moyenne.",
+       "en": "During a count of duration τ short compared with the radioactive half-life, the activity A₀ stays roughly constant: the source emits on average X ≈ A₀·τ particles, and the number of recorded counts also follows a Poisson law of mean Y ≈ A₀·τ·e·G. In a Poisson law, the standard deviation is the square root of the mean.",
+       "de": "Während einer Zählung der Dauer τ, die kurz gegenüber der Halbwertszeit ist, bleibt die Aktivität A₀ annähernd konstant: Die Quelle emittiert im Mittel X ≈ A₀·τ Teilchen, und die Zahl der registrierten Impulse folgt ebenfalls einer Poisson-Verteilung mit Mittelwert Y ≈ A₀·τ·e·G. Bei Poisson ist die Standardabweichung die Wurzel des Mittelwerts."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dès que Y dépasse environ 30, on assimile la loi de Poisson à une loi normale. Le résultat Y* d’une mesure tombe alors, dans environ 95 % des cas (le livre écrit 96 %), à moins de 2√Y de la vraie moyenne. Réciproquement, la vraie valeur Y se trouve avec la même probabilité dans [Y* − 2√Y* ; Y* + 2√Y*]. La précision relative d’une mesure est donc liée au seul nombre de coups comptés.",
+       "en": "As soon as Y exceeds about 30, the Poisson law is approximated by a normal law. The result Y* of a measurement then falls, in about 95% of cases (the book says 96%), within 2√Y of the true mean. Conversely, the true value Y lies with the same probability within [Y* − 2√Y*; Y* + 2√Y*]. The relative precision of a measurement thus depends only on the number of counts recorded.",
+       "de": "Sobald Y etwa 30 übersteigt, nähert man die Poisson- durch eine Normalverteilung an. Das Ergebnis Y* einer Messung liegt dann in etwa 95 % der Fälle (das Buch schreibt 96 %) weniger als 2√Y vom wahren Mittelwert entfernt. Umgekehrt liegt der wahre Wert Y mit derselben Wahrscheinlichkeit in [Y* − 2√Y*; Y* + 2√Y*]. Die relative Genauigkeit hängt also nur von der Zahl der gezählten Impulse ab."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "σ = √Y*   ;   intervalle ≈ 95 % : Y* ± 2√Y*   ;   p = √Y*/Y* = 1/√Y*",
+      "where": [
+       {
+        "sym": "Y*",
+        "text": {
+         "fr": "nombre de coups effectivement mesurés",
+         "en": "number of counts actually measured",
+         "de": "tatsächlich gemessene Impulszahl"
+        }
+       },
+       {
+        "sym": "p",
+        "text": {
+         "fr": "précision relative (écart-type relatif)",
+         "en": "relative precision (relative standard deviation)",
+         "de": "relative Genauigkeit (relative Standardabweichung)"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Exemple : 10 000 coups → σ = 100 → p = 1 % ; intervalle ≈ [9 800 ; 10 200].",
+       "en": "Example: 10,000 counts → σ = 100 → p = 1%; interval ≈ [9,800; 10,200].",
+       "de": "Beispiel: 10 000 Impulse → σ = 100 → p = 1 %; Intervall ≈ [9 800; 10 200]."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre associe l’intervalle ± 2 écarts-types à une probabilité de 96 %. Pour une loi normale, ± 2σ correspond à 95,4 % (on dit en général 95 % ; 1,96σ donne exactement 95 %).",
+       "en": "The book links the ± 2 standard-deviation interval to a 96% probability. For a normal law, ± 2σ corresponds to 95.4% (usually quoted as 95%; 1.96σ gives exactly 95%).",
+       "de": "Das Buch ordnet dem Intervall ± 2 Standardabweichungen eine Wahrscheinlichkeit von 96 % zu. Bei einer Normalverteilung entspricht ± 2σ 95,4 % (meist 95 %; 1,96σ ergibt genau 95 %)."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Trois conséquences pratiques",
+       "en": "Three practical consequences",
+       "de": "Drei praktische Folgen"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Plus la source est faible, plus il faut compter longtemps pour atteindre une précision donnée (c’est le nombre de coups qui compte, pas la durée).",
+        "en": "The weaker the source, the longer the count needed for a given precision (what matters is the number of counts, not the duration).",
+        "de": "Je schwächer die Quelle, desto länger muss man für eine bestimmte Genauigkeit zählen (entscheidend ist die Impulszahl, nicht die Dauer)."
+       },
+       {
+        "fr": "Pour comparer deux activités avec la même précision, on accumule le même nombre de coups pour chacune puis on divise par le temps. Mode « prétemps » : la durée est fixée à l’avance (précision variable d’un échantillon à l’autre). Mode « précompte » : le nombre de coups est fixé et l’on mesure le temps nécessaire (précision identique pour tous).",
+        "en": "To compare two activities with the same precision, accumulate the same number of counts for each and divide by the time. “Preset time” mode: the duration is fixed in advance (precision varies between samples). “Preset count” mode: the number of counts is fixed and the required time is measured (same precision for all).",
+        "de": "Um zwei Aktivitäten mit gleicher Genauigkeit zu vergleichen, sammelt man für jede dieselbe Impulszahl und teilt durch die Zeit. Modus „Vorwahlzeit“: Die Dauer ist vorgegeben (Genauigkeit je Probe verschieden). Modus „Vorwahlimpulse“: Die Impulszahl ist vorgegeben, gemessen wird die nötige Zeit (gleiche Genauigkeit für alle)."
+       },
+       {
+        "fr": "Faire la moyenne de n mesures identiques (activité stable) divise la largeur de l’intervalle de confiance par √n : pour être deux fois plus précis, il faut 4 comptages.",
+        "en": "Averaging n identical measurements (stable activity) divides the width of the confidence interval by √n: to be twice as precise, 4 counts are needed.",
+        "de": "Der Mittelwert aus n gleichen Messungen (stabile Aktivität) teilt die Breite des Konfidenzintervalls durch √n: Für doppelte Genauigkeit braucht man 4 Zählungen."
+       }
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Précision relative 1/√N selon le nombre de coups",
+       "en": "Relative precision 1/√N versus number of counts",
+       "de": "Relative Genauigkeit 1/√N in Abhängigkeit von der Impulszahl"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "100 coups",
+         "en": "100 counts",
+         "de": "100 Impulse"
+        },
+        "value": 10,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "400 coups",
+         "en": "400 counts",
+         "de": "400 Impulse"
+        },
+        "value": 5,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "2 500 coups",
+         "en": "2,500 counts",
+         "de": "2 500 Impulse"
+        },
+        "value": 2,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "10 000 coups",
+         "en": "10,000 counts",
+         "de": "10 000 Impulse"
+        },
+        "value": 1,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "40 000 coups",
+         "en": "40,000 counts",
+         "de": "40 000 Impulse"
+        },
+        "value": 0.5,
+        "unit": "%"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Diviser l’erreur par 2 exige 4 fois plus de coups (ou 4 mesures moyennées), pas 2.",
+       "en": "Halving the error requires 4 times more counts (or 4 averaged measurements), not 2.",
+       "de": "Den Fehler zu halbieren erfordert 4-mal mehr Impulse (oder 4 gemittelte Messungen), nicht 2."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Émulsions photographiques",
+     "en": "Photographic emulsions",
+     "de": "Fotografische Emulsionen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ce sont les plus anciens détecteurs. Une émulsion est un film de gélatine contenant de minuscules grains d’halogénure d’argent (par exemple AgBr). Elle est consommable : chaque film ne sert qu’une fois. Son fonctionnement comporte trois temps.",
+       "en": "These are the oldest detectors. An emulsion is a gelatin film containing tiny grains of silver halide (e.g. AgBr). It is single-use: each film serves only once. It works in three stages.",
+       "de": "Dies sind die ältesten Detektoren. Eine Emulsion ist ein Gelatinefilm mit winzigen Silberhalogenidkörnern (z. B. AgBr). Sie ist ein Verbrauchsmaterial: Jeder Film dient nur einmal. Die Funktion verläuft in drei Schritten."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Du rayonnement à l’image argentique",
+       "en": "From radiation to the silver image",
+       "de": "Von der Strahlung zum Silberbild"
+      },
+      "steps": [
+       {
+        "fr": "Exposition : le rayonnement arrache des électrons aux ions Br⁻ ; ils neutralisent des ions Ag⁺ → germe d’argent métallique dans le grain touché (image latente)",
+        "en": "Exposure: radiation strips electrons from Br⁻ ions; they neutralise Ag⁺ ions → metallic silver nucleus in the hit grain (latent image)",
+        "de": "Belichtung: Die Strahlung entreißt Br⁻-Ionen Elektronen; diese neutralisieren Ag⁺ → metallischer Silberkeim im getroffenen Korn (latentes Bild)"
+       },
+       {
+        "fr": "Révélation : un réducteur transforme Ag⁺ en Ag ; la réaction est bien plus rapide dans les grains porteurs d’un germe ; on l’arrête avant que les grains vierges ne noircissent",
+        "en": "Development: a reducing agent converts Ag⁺ to Ag; the reaction is much faster in grains carrying a nucleus; it is stopped before unexposed grains blacken",
+        "de": "Entwicklung: Ein Reduktionsmittel wandelt Ag⁺ in Ag um; in Körnern mit Keim läuft dies viel schneller; man stoppt, bevor unbelichtete Körner schwärzen"
+       },
+       {
+        "fr": "Fixation : les ions Ag⁺ restants sont éliminés sous forme de complexes solubles → image stable",
+        "en": "Fixing: the remaining Ag⁺ ions are removed as soluble complexes → stable image",
+        "de": "Fixierung: Verbleibende Ag⁺-Ionen werden als lösliche Komplexe entfernt → stabiles Bild"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les émulsions diffèrent par l’épaisseur du film et par la taille, la forme et la densité des grains. Les premières radiographies, faites avec des films peu sensibles aux rayons X, demandaient des poses très longues. Aujourd’hui, quatre usages biomédicaux dominent.",
+       "en": "Emulsions differ in film thickness and in grain size, shape and density. The first radiographs, made with films poorly sensitive to X-rays, required very long exposures. Today four biomedical uses dominate.",
+       "de": "Emulsionen unterscheiden sich in Filmdicke sowie Größe, Form und Dichte der Körner. Die ersten Röntgenaufnahmen mit wenig röntgenempfindlichen Filmen erforderten sehr lange Belichtungen. Heute gibt es vier wichtige biomedizinische Anwendungen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Usage",
+        "en": "Use",
+        "de": "Anwendung"
+       },
+       {
+        "fr": "Ce qui impressionne le film",
+        "en": "What exposes the film",
+        "de": "Was den Film belichtet"
+       },
+       {
+        "fr": "À retenir",
+        "en": "Key point",
+        "de": "Merke"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Film radiographique",
+         "en": "Radiographic film",
+         "de": "Röntgenfilm"
+        },
+        {
+         "fr": "Lumière (bleu, vert, UV) des écrans renforçateurs",
+         "en": "Light (blue, green, UV) from intensifying screens",
+         "de": "Licht (blau, grün, UV) der Verstärkerfolien"
+        },
+        {
+         "fr": "Peu sensible aux RX eux-mêmes",
+         "en": "Poorly sensitive to the X-rays themselves",
+         "de": "Kaum empfindlich für die Röntgenstrahlen selbst"
+        }
+       ],
+       [
+        {
+         "fr": "Film de reprographie (scanner, IRM, scintigraphie)",
+         "en": "Hard-copy film (CT, MRI, scintigraphy)",
+         "de": "Film für Ausdrucke (CT, MRT, Szintigraphie)"
+        },
+        {
+         "fr": "Infrarouge des diodes laser des imprimantes",
+         "en": "Infrared from printer laser diodes",
+         "de": "Infrarot der Laserdioden der Drucker"
+        },
+        {
+         "fr": "Affiche des images analogiques ou numériques",
+         "en": "Displays analogue or digital images",
+         "de": "Zeigt analoge oder digitale Bilder"
+        }
+       ],
+       [
+        {
+         "fr": "Film dosimètre",
+         "en": "Film dosimeter",
+         "de": "Filmdosimeter"
+        },
+        {
+         "fr": "Rayonnements β, X, γ",
+         "en": "β, X, γ radiation",
+         "de": "β-, Röntgen-, γ-Strahlung"
+        },
+        {
+         "fr": "Surveillance individuelle des travailleurs ; peu sensible, donne un ordre de grandeur",
+         "en": "Individual monitoring of workers; low sensitivity, gives an order of magnitude",
+         "de": "Personenüberwachung; wenig empfindlich, liefert Größenordnung"
+        }
+       ],
+       [
+        {
+         "fr": "Film d’autoradiographie",
+         "en": "Autoradiography film",
+         "de": "Autoradiographiefilm"
+        },
+        {
+         "fr": "Émetteurs β⁻ d’un traceur",
+         "en": "β⁻ emitters of a tracer",
+         "de": "β⁻-Strahler eines Tracers"
+        },
+        {
+         "fr": "Localise le traceur dans les compartiments cellulaires (microscopie)",
+         "en": "Localises the tracer in cell compartments (microscopy)",
+         "de": "Lokalisiert den Tracer in Zellkompartimenten (Mikroskopie)"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Écrans à cristaux fluorescents",
+     "en": "Fluorescent crystal screens",
+     "de": "Leuchtschirme mit fluoreszierenden Kristallen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Sous le nom d’écrans renforçateurs, ils rendent visible l’image radiante en radiologie. Ce sont des plaques minces de cristaux luminescents à base de terres rares (par exemple oxysulfure de gadolinium dopé au terbium), protégés par un vernis. Les cristaux absorbent une grande partie des rayons X par effet photoélectrique et réémettent des photons de fluorescence (bleu, vert ou UV selon le cristal) qui impressionnent le film posé contre l’écran.",
+       "en": "Under the name intensifying screens, they make the radiant image visible in radiology. They are thin plates of rare-earth luminescent crystals (e.g. terbium-doped gadolinium oxysulfide), protected by a varnish. The crystals absorb a large fraction of the X-rays by the photoelectric effect and re-emit fluorescence photons (blue, green or UV depending on the crystal) that expose the film placed against the screen.",
+       "de": "Als Verstärkerfolien machen sie das Strahlenbild in der Radiologie sichtbar. Es sind dünne Platten aus Seltenerd-Leuchtkristallen (z. B. terbiumdotiertes Gadoliniumoxysulfid), durch einen Lack geschützt. Die Kristalle absorbieren einen großen Teil der Röntgenstrahlung durch Photoeffekt und senden Fluoreszenzphotonen (blau, grün oder UV je nach Kristall) aus, die den anliegenden Film belichten."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Taille des cristaux",
+        "en": "Crystal size",
+        "de": "Kristallgröße"
+       },
+       {
+        "fr": "Sensibilité / temps de pose",
+        "en": "Sensitivity / exposure time",
+        "de": "Empfindlichkeit / Belichtungszeit"
+       },
+       {
+        "fr": "Résolution spatiale",
+        "en": "Spatial resolution",
+        "de": "Ortsauflösung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Gros cristaux (écrans « rapides »)",
+         "en": "Large crystals (“fast” screens)",
+         "de": "Große Kristalle („schnelle“ Folien)"
+        },
+        {
+         "fr": "Haute sensibilité, pose courte",
+         "en": "High sensitivity, short exposure",
+         "de": "Hohe Empfindlichkeit, kurze Belichtung"
+        },
+        {
+         "fr": "Médiocre (image floue)",
+         "en": "Poor (blurred image)",
+         "de": "Schlecht (unscharfes Bild)"
+        }
+       ],
+       [
+        {
+         "fr": "Cristaux fins",
+         "en": "Fine crystals",
+         "de": "Feine Kristalle"
+        },
+        {
+         "fr": "Moins sensibles, pose plus longue",
+         "en": "Less sensitive, longer exposure",
+         "de": "Weniger empfindlich, längere Belichtung"
+        },
+        {
+         "fr": "Très bonne (image nette)",
+         "en": "Very good (sharp image)",
+         "de": "Sehr gut (scharfes Bild)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les plaques phospholuminescentes à mémoire de la radiographie numérisée leur ressemblent : les rayons X y créent un état luminescent qui persiste assez longtemps pour que la plaque soit ensuite lue point par point (voir radiographie numérisée).",
+       "en": "The storage phosphor plates of computed radiography are similar: X-rays create a luminescent state in them that persists long enough for the plate to be read point by point afterwards (see computed radiography).",
+       "de": "Die Speicherfolien der digitalen Lumineszenzradiographie sind ähnlich: Röntgenstrahlen erzeugen darin einen Leuchtzustand, der lange genug anhält, um die Platte anschließend Punkt für Punkt auszulesen (siehe digitale Radiographie)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Compromis classique : sensibilité (gros cristaux, dose réduite) contre résolution spatiale (cristaux fins).",
+       "en": "Classic trade-off: sensitivity (large crystals, lower dose) versus spatial resolution (fine crystals).",
+       "de": "Klassischer Kompromiss: Empfindlichkeit (große Kristalle, geringere Dosis) gegen Ortsauflösung (feine Kristalle)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Détecteurs à gaz",
+     "en": "Gas detectors",
+     "de": "Gasdetektoren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un détecteur à gaz est une enceinte conductrice fermée (la cathode), remplie de gaz, avec une anode centrale portée à une tension V. Le rayonnement qui traverse le gaz y crée des paires d’ions : les ions positifs vont vers la cathode, les électrons vers l’anode. La charge q recueillie sur l’anode dépend de la DLI du rayonnement (paires d’ions créées par unité de longueur) et de la tension V ; elle est amplifiée puis mesurée.",
+       "en": "A gas detector is a closed conducting chamber (the cathode), filled with gas, with a central anode held at a voltage V. Radiation crossing the gas creates ion pairs: positive ions move to the cathode, electrons to the anode. The charge q collected on the anode depends on the radiation’s linear ionisation density (ion pairs per unit length) and on V; it is amplified then measured.",
+       "de": "Ein Gasdetektor ist ein geschlossenes, leitendes, gasgefülltes Gehäuse (die Kathode) mit einer zentralen Anode auf der Spannung V. Die das Gas durchquerende Strahlung erzeugt Ionenpaare: Positive Ionen wandern zur Kathode, Elektronen zur Anode. Die an der Anode gesammelte Ladung q hängt von der linearen Ionisationsdichte (Ionenpaare pro Wegeinheit) und von V ab; sie wird verstärkt und gemessen."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Cinq régimes selon la tension",
+       "en": "Five regimes depending on voltage",
+       "de": "Fünf Betriebsbereiche je nach Spannung"
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Charge recueillie q en fonction de la tension V",
+       "en": "Collected charge q versus voltage V",
+       "de": "Gesammelte Ladung q in Abhängigkeit von der Spannung V"
+      },
+      "svg": "<svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"50\" y1=\"250\" x2=\"580\" y2=\"250\"/><line class=\"s\" x1=\"50\" y1=\"250\" x2=\"50\" y2=\"15\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"3\" points=\"50,250 140,175 250,170 370,95 400,70 505,62 550,20\"/><line class=\"s\" x1=\"140\" y1=\"250\" x2=\"140\" y2=\"40\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"250\" y1=\"250\" x2=\"250\" y2=\"40\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"390\" y1=\"250\" x2=\"390\" y2=\"40\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"510\" y1=\"250\" x2=\"510\" y2=\"40\" stroke-dasharray=\"4 4\"/><text class=\"t\" x=\"560\" y=\"270\" font-size=\"14\">V</text><text class=\"t\" x=\"30\" y=\"20\" font-size=\"14\">q</text><text class=\"tm\" x=\"60\" y=\"272\" font-size=\"12\" data-k=\"r1\"></text><text class=\"tm\" x=\"150\" y=\"290\" font-size=\"12\" data-k=\"r2\"></text><text class=\"tm\" x=\"265\" y=\"272\" font-size=\"12\" data-k=\"r3\"></text><text class=\"tm\" x=\"400\" y=\"290\" font-size=\"12\" data-k=\"r4\"></text><text class=\"tm\" x=\"515\" y=\"272\" font-size=\"12\" data-k=\"r5\"></text><text class=\"t\" x=\"155\" y=\"160\" font-size=\"12\" data-k=\"d2\"></text><text class=\"t\" x=\"260\" y=\"110\" font-size=\"12\" data-k=\"d3\"></text><text class=\"t\" x=\"400\" y=\"50\" font-size=\"12\" data-k=\"d4\"></text></svg>",
+      "labels": {
+       "r1": {
+        "fr": "recombinaison",
+        "en": "recombination",
+        "de": "Rekombination"
+       },
+       "r2": {
+        "fr": "collecte totale",
+        "en": "full collection",
+        "de": "Sättigung"
+       },
+       "r3": {
+        "fr": "proportionnel",
+        "en": "proportional",
+        "de": "Proportional"
+       },
+       "r4": {
+        "fr": "Geiger-Müller",
+        "en": "Geiger-Müller",
+        "de": "Geiger-Müller"
+       },
+       "r5": {
+        "fr": "décharge",
+        "en": "discharge",
+        "de": "Entladung"
+       },
+       "d2": {
+        "fr": "chambre d’ionisation",
+        "en": "ionisation chamber",
+        "de": "Ionisationskammer"
+       },
+       "d3": {
+        "fr": "compteur proportionnel",
+        "en": "proportional counter",
+        "de": "Proportionalzähler"
+       },
+       "d4": {
+        "fr": "tout ou rien",
+        "en": "all or nothing",
+        "de": "Alles oder nichts"
+       }
+      },
+      "caption": {
+       "fr": "Échelle de q qualitative ; à tension croissante, on passe successivement par les cinq régimes.",
+       "en": "Qualitative q scale; with increasing voltage the five regimes follow each other.",
+       "de": "Qualitative q-Skala; mit steigender Spannung folgen die fünf Bereiche aufeinander."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Recombinaison (V faible) : beaucoup d’ions se recombinent avant d’être recueillis ; q croît avec V.",
+        "en": "Recombination (low V): many ions recombine before collection; q rises with V.",
+        "de": "Rekombination (niedriges V): Viele Ionen rekombinieren vor der Sammlung; q steigt mit V."
+       },
+       {
+        "fr": "Collecte primaire totale : plateau, toutes les charges créées par le rayonnement sont recueillies → chambres d’ionisation.",
+        "en": "Full primary collection: plateau, all charges created by the radiation are collected → ionisation chambers.",
+        "de": "Vollständige Primärsammlung: Plateau, alle von der Strahlung erzeugten Ladungen werden gesammelt → Ionisationskammern."
+       },
+       {
+        "fr": "Amplification proportionnelle : les électrons primaires, assez accélérés, ionisent à leur tour ; q reste proportionnelle à l’ionisation primaire → compteurs proportionnels.",
+        "en": "Proportional amplification: primary electrons, accelerated enough, ionise in turn; q stays proportional to the primary ionisation → proportional counters.",
+        "de": "Proportionale Verstärkung: Ausreichend beschleunigte Primärelektronen ionisieren ihrerseits; q bleibt proportional zur Primärionisation → Proportionalzähler."
+       },
+       {
+        "fr": "Régime Geiger-Müller (au-delà du seuil de Geiger) : chaque événement déclenche une avalanche complète ; q ne dépend plus de l’énergie ni de la DLI → « tout ou rien ».",
+        "en": "Geiger-Müller regime (beyond the Geiger threshold): every event triggers a full avalanche; q no longer depends on energy or ionisation density → “all or nothing”.",
+        "de": "Geiger-Müller-Bereich (oberhalb der Geiger-Schwelle): Jedes Ereignis löst eine volle Lawine aus; q hängt nicht mehr von Energie oder Ionisationsdichte ab → „alles oder nichts“."
+       },
+       {
+        "fr": "Décharges spontanées : le gaz s’ionise seul ; aucune détection possible.",
+        "en": "Spontaneous discharges: the gas breaks down by itself; no detection possible.",
+        "de": "Spontane Entladungen: Das Gas zündet von selbst; kein Nachweis möglich."
+       }
+      ],
+      "ordered": true
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Détecteur",
+        "en": "Detector",
+        "de": "Detektor"
+       },
+       {
+        "fr": "Gaz et tension",
+        "en": "Gas and voltage",
+        "de": "Gas und Spannung"
+       },
+       {
+        "fr": "Particularités",
+        "en": "Features",
+        "de": "Besonderheiten"
+       },
+       {
+        "fr": "Usages",
+        "en": "Uses",
+        "de": "Anwendungen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Chambre d’ionisation",
+         "en": "Ionisation chamber",
+         "de": "Ionisationskammer"
+        },
+        {
+         "fr": "Air ou gaz rare ; 60–300 V",
+         "en": "Air or noble gas; 60–300 V",
+         "de": "Luft oder Edelgas; 60–300 V"
+        },
+        {
+         "fr": "Signal = ionisation primaire, sans amplification",
+         "en": "Signal = primary ionisation, no gas gain",
+         "de": "Signal = Primärionisation, ohne Gasverstärkung"
+        },
+        {
+         "fr": "Mesure de l’exposition ; contrôle des doses en radiothérapie",
+         "en": "Exposure measurement; dose checks in radiotherapy",
+         "de": "Expositionsmessung; Dosiskontrolle in der Strahlentherapie"
+        }
+       ],
+       [
+        {
+         "fr": "Compteur proportionnel",
+         "en": "Proportional counter",
+         "de": "Proportionalzähler"
+        },
+        {
+         "fr": "Ar, Kr, Xe sous pression ; 1 000–4 000 V",
+         "en": "Pressurised Ar, Kr, Xe; 1,000–4,000 V",
+         "de": "Ar, Kr, Xe unter Druck; 1 000–4 000 V"
+        },
+        {
+         "fr": "Gain 10⁴–10⁵ ; signal ∝ énergie transférée",
+         "en": "Gain 10⁴–10⁵; signal ∝ transferred energy",
+         "de": "Verstärkung 10⁴–10⁵; Signal ∝ übertragene Energie"
+        },
+        {
+         "fr": "Scanographie ; dosimétrie possible",
+         "en": "CT; usable for dosimetry",
+         "de": "CT; als Dosimeter nutzbar"
+        }
+       ],
+       [
+        {
+         "fr": "Compteur Geiger-Müller",
+         "en": "Geiger-Müller counter",
+         "de": "Geiger-Müller-Zählrohr"
+        },
+        {
+         "fr": "Ar ou He + traces de vapeur organique ; 1 000–3 000 V",
+         "en": "Ar or He + traces of organic vapour; 1,000–3,000 V",
+         "de": "Ar oder He + Spuren organischen Dampfs; 1 000–3 000 V"
+        },
+        {
+         "fr": "Tout ou rien ; temps mort long ≈ 100 µs",
+         "en": "All or nothing; long dead time ≈ 100 µs",
+         "de": "Alles oder nichts; lange Totzeit ≈ 100 µs"
+        },
+        {
+         "fr": "Faibles activités, recherche de contamination ; jamais dosimètre",
+         "en": "Low activities, contamination search; never a dosimeter",
+         "de": "Geringe Aktivitäten, Kontaminationssuche; nie Dosimeter"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Pourquoi un Geiger-Müller n’est-il pas un dosimètre ? Parce que chaque impulsion a la même taille quelle que soit l’énergie déposée : il compte des événements, il ne mesure pas l’énergie.",
+       "en": "Why is a Geiger-Müller counter not a dosimeter? Because every pulse has the same size whatever the energy deposited: it counts events, it does not measure energy.",
+       "de": "Warum ist ein Geiger-Müller-Zähler kein Dosimeter? Weil jeder Impuls unabhängig von der deponierten Energie gleich groß ist: Er zählt Ereignisse, misst aber keine Energie."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Chambres à fils (Charpak)",
+       "en": "Wire chambers (Charpak)",
+       "de": "Vieldrahtkammern (Charpak)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Inventées par Georges Charpak en 1968, ces généralisations du compteur à gaz ont remplacé en physique des particules les chambres à bulles, dont les clichés étaient dépouillés à la main, par un calcul informatique des trajectoires. En radiologie, une version utilise environ 320 fils de cuivre très fins (10 µm de diamètre, 5 cm de long), parallèles au faisceau et espacés de 1,2 mm, tendus entre deux plaques cathodes, dans un mélange xénon–CO₂ à 3 atmosphères. Chaque fil, relié à son propre amplificateur, recueille l’avalanche produite près de lui : on détecte et on localise la particule, avec une résolution d’environ 0,6 mm.",
+       "en": "Invented by Georges Charpak in 1968, these generalisations of the gas counter replaced bubble chambers in particle physics, whose pictures were analysed by hand, with computer calculation of trajectories. In radiology, one version uses about 320 very fine copper wires (10 µm diameter, 5 cm long), parallel to the beam and 1.2 mm apart, stretched between two cathode plates, in a xenon–CO₂ mixture at 3 atmospheres. Each wire, connected to its own amplifier, collects the avalanche produced near it: the particle is detected and localised, with a resolution of about 0.6 mm.",
+       "de": "Von Georges Charpak 1968 erfunden, ersetzten diese Weiterentwicklungen des Gaszählers in der Teilchenphysik die Blasenkammern, deren Aufnahmen von Hand ausgewertet wurden, durch eine rechnergestützte Bahnberechnung. In der Radiologie nutzt eine Ausführung etwa 320 sehr dünne Kupferdrähte (10 µm Durchmesser, 5 cm lang), parallel zum Strahl, mit 1,2 mm Abstand zwischen zwei Kathodenplatten gespannt, in einem Xenon-CO₂-Gemisch bei 3 Atmosphären. Jeder Draht mit eigenem Verstärker sammelt die Lawine in seiner Nähe: Das Teilchen wird nachgewiesen und lokalisiert, mit etwa 0,6 mm Auflösung."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Détecteurs à semi-conducteurs",
+     "en": "Semiconductor detectors",
+     "de": "Halbleiterdetektoren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "On peut les voir comme des « chambres d’ionisation solides ». Ils associent deux cristaux de silicium ou de germanium dopés différemment. Un semi-conducteur de type p contient des impuretés trivalentes (Al, Ga) : il manque un électron de liaison, ce qui crée des « trous » positifs, sites accepteurs d’électrons. Un semi-conducteur de type n contient des impuretés pentavalentes (P, As, Sb) : le cinquième électron reste libre, charge mobile négative.",
+       "en": "They can be seen as “solid ionisation chambers”. They combine two silicon or germanium crystals doped differently. A p-type semiconductor contains trivalent impurities (Al, Ga): a bonding electron is missing, creating positive “holes”, electron-accepting sites. An n-type semiconductor contains pentavalent impurities (P, As, Sb): the fifth electron remains free, a mobile negative charge.",
+       "de": "Man kann sie als „feste Ionisationskammern“ betrachten. Sie verbinden zwei unterschiedlich dotierte Silizium- oder Germaniumkristalle. Ein p-Halbleiter enthält dreiwertige Fremdatome (Al, Ga): Ein Bindungselektron fehlt, es entstehen positive „Löcher“ als Elektronenakzeptoren. Ein n-Halbleiter enthält fünfwertige Fremdatome (P, As, Sb): Das fünfte Elektron bleibt frei, eine bewegliche negative Ladung."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Au contact (jonction p-n) se forme une zone dépeuplée très mince (≈ 1 µm), vidée de ses charges libres, où règne un champ électrique de plusieurs centaines de V/cm. On polarise la jonction en inverse (pôle + côté n, pôle − côté p), ce qui élargit la zone dépeuplée. Un rayonnement qui la traverse y crée de nombreuses paires électron–trou, que le champ sépare : la charge recueillie est proportionnelle à l’énergie transférée.",
+       "en": "At the contact (p-n junction) a very thin depleted zone (≈ 1 µm) forms, emptied of free charges, with an electric field of several hundred V/cm. The junction is reverse-biased (+ terminal on the n side, − on the p side), which widens the depleted zone. Radiation crossing it creates many electron–hole pairs, separated by the field: the collected charge is proportional to the transferred energy.",
+       "de": "An der Kontaktfläche (p-n-Übergang) bildet sich eine sehr dünne Verarmungszone (≈ 1 µm) ohne freie Ladungen mit einem elektrischen Feld von mehreren hundert V/cm. Der Übergang wird in Sperrrichtung gepolt (Pluspol an n, Minuspol an p), was die Verarmungszone verbreitert. Strahlung erzeugt darin viele Elektron-Loch-Paare, die das Feld trennt: Die gesammelte Ladung ist proportional zur übertragenen Energie."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre fait migrer l’électron libre vers le semi-conducteur p (le trou étant comblé par un électron venu du côté n). En polarisation inverse, le champ pousse au contraire les électrons vers la région n (reliée au pôle +) et les trous vers la région p (pôle −).",
+       "en": "The book has the free electron migrating towards the p semiconductor (the hole being filled by an electron from the n side). Under reverse bias, the field instead drives electrons towards the n region (connected to +) and holes towards the p region (−).",
+       "de": "Das Buch lässt das freie Elektron zum p-Halbleiter wandern (das Loch werde durch ein Elektron von der n-Seite gefüllt). Bei Sperrpolung treibt das Feld jedoch Elektronen zur n-Zone (am Pluspol) und Löcher zur p-Zone (Minuspol)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Jonction p-n polarisée en inverse",
+       "en": "Reverse-biased p-n junction",
+       "de": "In Sperrrichtung gepolter p-n-Übergang"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"f1\" x=\"60\" y=\"60\" width=\"200\" height=\"110\" opacity=\"0.5\"/><rect class=\"fl\" x=\"260\" y=\"60\" width=\"80\" height=\"110\"/><rect class=\"f2\" x=\"340\" y=\"60\" width=\"200\" height=\"110\" opacity=\"0.5\"/><text class=\"t\" x=\"150\" y=\"50\" font-size=\"16\">p</text><text class=\"t\" x=\"435\" y=\"50\" font-size=\"16\">n</text><text class=\"t\" x=\"270\" y=\"50\" font-size=\"13\" data-k=\"zd\"></text><line class=\"s\" x1=\"300\" y1=\"20\" x2=\"300\" y2=\"200\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle class=\"f3\" cx=\"300\" cy=\"115\" r=\"6\"/><line class=\"s\" x1=\"306\" y1=\"105\" x2=\"335\" y2=\"90\" stroke-width=\"2\"/><line class=\"s\" x1=\"294\" y1=\"125\" x2=\"265\" y2=\"140\" stroke-width=\"2\"/><text class=\"t\" x=\"338\" y=\"92\" font-size=\"14\">e⁻</text><text class=\"t\" x=\"240\" y=\"150\" font-size=\"14\">+</text><text class=\"t\" x=\"80\" y=\"210\" font-size=\"16\">−</text><text class=\"t\" x=\"510\" y=\"210\" font-size=\"16\">+</text><text class=\"tm\" x=\"120\" y=\"210\" font-size=\"12\" data-k=\"bias\"></text><text class=\"tm\" x=\"60\" y=\"232\" font-size=\"12\" data-k=\"cap\"></text><text class=\"tm\" x=\"250\" y=\"15\" font-size=\"12\" data-k=\"ray\"></text></svg>",
+      "labels": {
+       "zd": {
+        "fr": "zone dépeuplée",
+        "en": "depleted zone",
+        "de": "Verarmungszone"
+       },
+       "bias": {
+        "fr": "polarisation inverse : − côté p, + côté n",
+        "en": "reverse bias: − on p side, + on n side",
+        "de": "Sperrpolung: − an p, + an n"
+       },
+       "cap": {
+        "fr": "La paire créée est séparée : e⁻ vers n, trou vers p ; charge ∝ énergie transférée",
+        "en": "The pair created is separated: e⁻ to n, hole to p; charge ∝ transferred energy",
+        "de": "Das Paar wird getrennt: e⁻ zu n, Loch zu p; Ladung ∝ übertragene Energie"
+       },
+       "ray": {
+        "fr": "rayonnement",
+        "en": "radiation",
+        "de": "Strahlung"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Par unité de volume, ils sont plus efficaces que les détecteurs à gaz : le solide est plus dense (plus d’interactions) et une paire de charges n’y coûte qu’environ 3 eV, contre environ 30 eV dans un gaz. Une même énergie produit donc dix fois plus de charges, d’où des fluctuations relatives plus faibles et une meilleure résolution en énergie. Les diodes PIN au silicium intercalent entre P et N une couche intrinsèque I à champ élevé : elles sont très sensibles et très rapides.",
+       "en": "Per unit volume they are more efficient than gas detectors: the solid is denser (more interactions) and one charge pair costs only about 3 eV, against about 30 eV in a gas. The same energy thus produces ten times more charges, hence smaller relative fluctuations and better energy resolution. Silicon PIN diodes insert an intrinsic layer I with a high field between P and N: they are very sensitive and very fast.",
+       "de": "Pro Volumeneinheit sind sie effizienter als Gasdetektoren: Der Festkörper ist dichter (mehr Wechselwirkungen), und ein Ladungspaar kostet nur etwa 3 eV statt etwa 30 eV im Gas. Dieselbe Energie liefert also zehnmal mehr Ladungen, daher kleinere relative Schwankungen und bessere Energieauflösung. Silizium-PIN-Dioden haben zwischen P und N eine intrinsische Schicht I mit hohem Feld: Sie sind sehr empfindlich und sehr schnell."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Énergie moyenne nécessaire pour un porteur de signal",
+       "en": "Mean energy needed per signal carrier",
+       "de": "Mittlere Energie pro Signalträger"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Paire électron–trou (semi-conducteur)",
+         "en": "Electron–hole pair (semiconductor)",
+         "de": "Elektron-Loch-Paar (Halbleiter)"
+        },
+        "value": 3,
+        "unit": "eV"
+       },
+       {
+        "label": {
+         "fr": "Paire d’ions (gaz)",
+         "en": "Ion pair (gas)",
+         "de": "Ionenpaar (Gas)"
+        },
+        "value": 30,
+        "unit": "eV"
+       },
+       {
+        "label": {
+         "fr": "Photon de scintillation (NaI(Tl), valeur du livre)",
+         "en": "Scintillation photon (NaI(Tl), book value)",
+         "de": "Szintillationsphoton (NaI(Tl), Buchwert)"
+        },
+        "value": 40,
+        "unit": "eV"
+       }
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Dosimétrie opérationnelle",
+       "en": "Operational dosimetry",
+       "de": "Operative (elektronische) Dosimetrie"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ces détecteurs servent à la détection et à l’analyse en énergie de nombreux rayonnements (seuls certains modèles détectent les neutrons). Miniaturisés dans un boîtier de la taille d’un téléphone avec un microprocesseur, ils forment les dosimètres électroniques « actifs » de la dosimétrie opérationnelle.",
+       "en": "These detectors are used to detect and energy-analyse many radiations (only some models detect neutrons). Miniaturised in a phone-sized case with a microprocessor, they form the “active” electronic dosimeters of operational dosimetry.",
+       "de": "Diese Detektoren dienen dem Nachweis und der Energieanalyse vieler Strahlungsarten (nur bestimmte Modelle weisen Neutronen nach). Miniaturisiert in einem handygroßen Gehäuse mit Mikroprozessor bilden sie die „aktiven“ elektronischen Dosimeter der operativen Dosimetrie."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "mesure continue ; dose et débit de dose s’affichent instantanément (sensibilité de l’ordre du µGy/h) ;",
+        "en": "continuous measurement, real-time display of dose and dose rate (sensitivity around 1 µGy/h);",
+        "de": "kontinuierliche Messung, Echtzeitanzeige von Dosis und Dosisleistung (Empfindlichkeit im µGy/h-Bereich);"
+       },
+       {
+        "fr": "dose intégrée sur une durée choisie ;",
+        "en": "dose integrated over a chosen period;",
+        "de": "über eine gewählte Dauer integrierte Dosis;"
+       },
+       {
+        "fr": "alarme si la dose ou le débit dépasse un seuil programmable (d’où « actif ») ;",
+        "en": "alarm if dose or dose rate exceeds a programmable threshold (hence “active”);",
+        "de": "Alarm bei Überschreiten eines programmierbaren Schwellenwerts für Dosis oder Dosisleistung (daher „aktiv“);"
+       },
+       {
+        "fr": "transfert des mesures mémorisées vers un ordinateur.",
+        "en": "transfer of stored readings to a computer.",
+        "de": "Übertragung der gespeicherten Messwerte auf einen Computer."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Détecteurs à scintillation solide",
+     "en": "Solid scintillation detectors",
+     "de": "Festkörper-Szintillationsdetektoren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ils comptent les particules une à une et délivrent pour chacune un signal proportionnel à l’énergie qu’elle a cédée, ce qui permet la spectrométrie. Utilisés surtout pour les photons γ, ils servent à l’imagerie scintigraphique et au comptage. La chaîne comporte quatre maillons en série.",
+       "en": "They count particles one by one and give for each a signal proportional to the energy it deposited, which allows spectrometry. Used mainly for γ photons, they serve in scintigraphic imaging and counting. The chain has four links in series.",
+       "de": "Sie zählen Teilchen einzeln und liefern für jedes ein Signal proportional zur abgegebenen Energie, was Spektrometrie ermöglicht. Hauptsächlich für γ-Photonen eingesetzt, dienen sie der szintigraphischen Bildgebung und der Zählung. Die Kette besteht aus vier hintereinandergeschalteten Gliedern."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Chaîne de détection à scintillation solide",
+       "en": "Solid-scintillation detection chain",
+       "de": "Nachweiskette der Festszintillation"
+      },
+      "steps": [
+       {
+        "fr": "Scintillateur NaI(Tl) : un γ → ionisations/excitations → environ W_T/40 eV photons bleus (≈ 410 nm)",
+        "en": "NaI(Tl) scintillator: one γ → ionisations/excitations → about W_T/40 eV blue photons (≈ 410 nm)",
+        "de": "NaI(Tl)-Szintillator: ein γ → Ionisationen/Anregungen → etwa W_T/40 eV blaue Photonen (≈ 410 nm)"
+       },
+       {
+        "fr": "Photocathode du PM : photons → électrons (en nombre proportionnel)",
+        "en": "PM photocathode: photons → electrons (proportional number)",
+        "de": "Photokathode des PM: Photonen → Elektronen (proportionale Zahl)"
+       },
+       {
+        "fr": "Dynodes (≈ 10–12, potentiels croissants) : chaque électron en libère 3 à 6 → gain jusqu’à 10⁹",
+        "en": "Dynodes (≈ 10–12, increasing potentials): each electron frees 3 to 6 → gain up to 10⁹",
+        "de": "Dynoden (≈ 10–12, steigende Potentiale): jedes Elektron setzt 3–6 frei → Verstärkung bis 10⁹"
+       },
+       {
+        "fr": "Anode : impulsion électrique",
+        "en": "Anode: electric pulse",
+        "de": "Anode: elektrischer Impuls"
+       },
+       {
+        "fr": "Amplificateur linéaire : impulsion de tension ∝ W_T",
+        "en": "Linear amplifier: voltage pulse ∝ W_T",
+        "de": "Linearverstärker: Spannungsimpuls ∝ W_T"
+       },
+       {
+        "fr": "Sélecteur d’amplitude : ne compte que les impulsions dans la fenêtre",
+        "en": "Pulse-height selector: counts only pulses within the window",
+        "de": "Impulshöhenanalysator: zählt nur Impulse im Fenster"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le scintillateur est un cristal d’iodure de sodium contenant des traces de thallium. Il convertit un photon γ très énergétique, difficile à détecter directement, en milliers de photons de faible énergie. Le nombre de ces photons est proportionnel à l’énergie transférée W_T (le livre retient environ 40 eV par photon), et le cristal leur est transparent.",
+       "en": "The scintillator is a sodium iodide crystal with traces of thallium. It converts one highly energetic γ photon, hard to detect directly, into thousands of low-energy photons. Their number is proportional to the transferred energy W_T (the book uses about 40 eV per photon), and the crystal is transparent to them.",
+       "de": "Der Szintillator ist ein Natriumiodidkristall mit Spuren von Thallium. Er wandelt ein hochenergetisches, direkt schwer nachweisbares γ-Photon in Tausende energiearmer Photonen um. Ihre Zahl ist proportional zur übertragenen Energie W_T (das Buch rechnet mit etwa 40 eV pro Photon), und der Kristall ist für sie durchsichtig."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le photomultiplicateur (PM) comprend une photocathode, une série de dynodes recouvertes de CsSb à potentiels croissants, et une anode. Les électrons arrachés à la photocathode sont accélérés vers la première dynode, qui en réémet plusieurs fois plus, et ainsi de suite : le gain total est le facteur par dynode élevé à la puissance du nombre de dynodes. Le signal reste proportionnel, à chaque étape, à l’énergie déposée dans le cristal.",
+       "en": "The photomultiplier (PM) comprises a photocathode, a series of CsSb-coated dynodes at increasing potentials, and an anode. Electrons released from the photocathode are accelerated to the first dynode, which re-emits several times more, and so on: the total gain is the per-dynode factor raised to the power of the number of dynodes. At every stage the signal remains proportional to the energy deposited in the crystal.",
+       "de": "Der Photomultiplier (PM) besteht aus Photokathode, einer Reihe CsSb-beschichteter Dynoden mit steigendem Potential und einer Anode. Die aus der Photokathode gelösten Elektronen werden zur ersten Dynode beschleunigt, die ein Mehrfaches davon freisetzt, und so weiter: Die Gesamtverstärkung ist der Faktor pro Dynode hoch Zahl der Dynoden. Auf jeder Stufe bleibt das Signal proportional zur im Kristall deponierten Energie."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Gain du PM = kⁿ   ;   n_photons ≈ W_T / 40 eV",
+      "where": [
+       {
+        "sym": "k",
+        "text": {
+         "fr": "facteur multiplicatif d’une dynode (3 à 6)",
+         "en": "multiplication factor per dynode (3 to 6)",
+         "de": "Vervielfachungsfaktor pro Dynode (3 bis 6)"
+        }
+       },
+       {
+        "sym": "n",
+        "text": {
+         "fr": "nombre de dynodes",
+         "en": "number of dynodes",
+         "de": "Zahl der Dynoden"
+        }
+       },
+       {
+        "sym": "W_T",
+        "text": {
+         "fr": "énergie transférée au cristal",
+         "en": "energy transferred to the crystal",
+         "de": "auf den Kristall übertragene Energie"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le texte compte 10 à 12 dynodes, la légende de la figure du PM 9 à 12 : légère incohérence interne, sans conséquence (l’ordre de grandeur est d’une dizaine).",
+       "en": "The text counts 10 to 12 dynodes, the PM figure caption 9 to 12: a slight internal inconsistency of no consequence (the order of magnitude is about ten).",
+       "de": "Der Text nennt 10 bis 12 Dynoden, die Bildlegende zum PM 9 bis 12: leichte, folgenlose Inkonsistenz (Größenordnung etwa zehn)."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Spectrométrie gamma et applications",
+     "en": "Gamma spectrometry and applications",
+     "de": "Gammaspektrometrie und Anwendungen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’amplitude de chaque impulsion est proportionnelle à l’énergie que le photon a laissée dans le cristal. Celle-ci varie de zéro à l’énergie totale du photon : absorption totale par effet photoélectrique (ou par plusieurs Compton successifs), absorption partielle par un Compton unique suivi de la fuite du photon diffusé. L’histogramme des amplitudes obtenu pour de nombreux photons identiques est le spectre gamma.",
+       "en": "The amplitude of each pulse is proportional to the energy the photon left in the crystal. This ranges from zero to the photon’s full energy: total absorption by the photoelectric effect (or by several successive Compton events), partial absorption by a single Compton event followed by escape of the scattered photon. The amplitude histogram obtained for many identical photons is the gamma spectrum.",
+       "de": "Die Amplitude jedes Impulses ist proportional zur Energie, die das Photon im Kristall hinterlassen hat. Sie reicht von null bis zur vollen Photonenenergie: Totalabsorption durch Photoeffekt (oder mehrere aufeinanderfolgende Compton-Stöße), Teilabsorption durch einen einzelnen Compton-Stoß mit Entweichen des Streuphotons. Das Amplitudenhistogramm vieler identischer Photonen ist das Gammaspektrum."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Pic photoélectrique : pic à l’énergie du photon incident, correspondant aux absorptions totales (fréquentes).",
+        "en": "Photopeak: peak at the incident photon’s energy, corresponding to total absorptions (frequent).",
+        "de": "Photopeak: Spitze bei der Energie des einfallenden Photons, entspricht den (häufigen) Totalabsorptionen."
+       },
+       {
+        "fr": "Fond Compton : large plateau entre zéro (choc rasant) et le front Compton (choc de plein fouet, rétrodiffusion).",
+        "en": "Compton continuum: broad plateau between zero (grazing collision) and the Compton edge (head-on collision, backscatter).",
+        "de": "Compton-Kontinuum: breites Plateau zwischen null (streifender Stoß) und der Compton-Kante (Frontalstoß, Rückstreuung)."
+       },
+       {
+        "fr": "Entre front Compton et pic : quelques Compton multiples, peu fréquents.",
+        "en": "Between Compton edge and peak: a few multiple Compton events, infrequent.",
+        "de": "Zwischen Compton-Kante und Peak: einige seltene Mehrfach-Compton-Ereignisse."
+       },
+       {
+        "fr": "Spectre réel : les fluctuations statistiques à chaque maillon (cristal, photocathode, dynodes, amplificateur) élargissent le pic et arrondissent les bords.",
+        "en": "Real spectrum: statistical fluctuations at each link (crystal, photocathode, dynodes, amplifier) widen the peak and smooth the edges.",
+        "de": "Reales Spektrum: Statistische Schwankungen an jedem Glied (Kristall, Photokathode, Dynoden, Verstärker) verbreitern den Peak und runden die Kanten."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Spectre gamma réel et fenêtre de comptage",
+       "en": "Real gamma spectrum and counting window",
+       "de": "Reales Gammaspektrum und Zählfenster"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"440\" y=\"30\" width=\"60\" height=\"220\"/><line class=\"s\" x1=\"50\" y1=\"250\" x2=\"580\" y2=\"250\"/><line class=\"s\" x1=\"50\" y1=\"250\" x2=\"50\" y2=\"15\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M55,200 C120,175 230,170 290,165 C320,160 330,150 345,185 C360,225 400,238 430,236 C450,232 458,120 470,45 C482,120 490,232 510,244 L570,248\"/><text class=\"tm\" x=\"120\" y=\"155\" font-size=\"12\" data-k=\"c\"></text><text class=\"tm\" x=\"285\" y=\"140\" font-size=\"12\" data-k=\"edge\"></text><text class=\"t\" x=\"478\" y=\"40\" font-size=\"12\" data-k=\"pk\"></text><text class=\"tm\" x=\"430\" y=\"270\" font-size=\"12\" data-k=\"win\"></text><text class=\"t\" x=\"400\" y=\"292\" font-size=\"13\" data-k=\"x\"></text><text class=\"t\" x=\"58\" y=\"25\" font-size=\"13\" data-k=\"y\"></text></svg>",
+      "labels": {
+       "c": {
+        "fr": "fond Compton",
+        "en": "Compton continuum",
+        "de": "Compton-Kontinuum"
+       },
+       "edge": {
+        "fr": "front Compton",
+        "en": "Compton edge",
+        "de": "Compton-Kante"
+       },
+       "pk": {
+        "fr": "pic photoélectrique",
+        "en": "photopeak",
+        "de": "Photopeak"
+       },
+       "win": {
+        "fr": "fenêtre ± 10 %",
+        "en": "± 10% window",
+        "de": "Fenster ± 10 %"
+       },
+       "x": {
+        "fr": "amplitude (∝ énergie absorbée)",
+        "en": "amplitude (∝ absorbed energy)",
+        "de": "Amplitude (∝ absorbierte Energie)"
+       },
+       "y": {
+        "fr": "fréquence",
+        "en": "frequency",
+        "de": "Häufigkeit"
+       }
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Choix de la fenêtre de comptage",
+       "en": "Choosing the counting window",
+       "de": "Wahl des Zählfensters"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une impulsion de petite ou moyenne amplitude est ambiguë : elle peut venir d’un photon direct n’ayant fait qu’un Compton dans le cristal, ou d’un photon déjà diffusé dans le patient (donc d’énergie réduite) puis absorbé. Mieux vaut l’écarter. Une impulsion proche du pic correspond très probablement à un photon direct totalement absorbé. On centre donc la fenêtre sur le pic photoélectrique, avec une largeur habituelle de ± 10 % de l’énergie attendue ; plusieurs fenêtres sont possibles pour plusieurs isotopes ou plusieurs raies.",
+       "en": "A small or medium pulse is ambiguous: it may come from a direct photon that underwent only a Compton event in the crystal, or from a photon already scattered in the patient (thus of reduced energy) and then absorbed. It is better rejected. A pulse close to the peak very probably corresponds to a fully absorbed direct photon. The window is therefore centred on the photopeak, usually ± 10% of the expected energy; several windows can be used for several isotopes or lines.",
+       "de": "Ein kleiner oder mittlerer Impuls ist mehrdeutig: Er kann von einem direkten Photon mit nur einem Compton-Stoß im Kristall stammen oder von einem bereits im Patienten gestreuten (also energieärmeren) und dann absorbierten Photon. Besser verwirft man ihn. Ein Impuls nahe dem Peak entspricht sehr wahrscheinlich einem vollständig absorbierten direkten Photon. Man zentriert daher das Fenster auf den Photopeak, meist ± 10 % der erwarteten Energie; für mehrere Isotope oder Linien sind mehrere Fenster möglich."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Réglage",
+        "en": "Setting",
+        "de": "Einstellung"
+       },
+       {
+        "fr": "Effet sur la sensibilité",
+        "en": "Effect on sensitivity",
+        "de": "Wirkung auf die Empfindlichkeit"
+       },
+       {
+        "fr": "Effet sur la spécificité",
+        "en": "Effect on specificity",
+        "de": "Wirkung auf die Spezifität"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Cristal plus épais",
+         "en": "Thicker crystal",
+         "de": "Dickerer Kristall"
+        },
+        {
+         "fr": "↑ (plus d’interactions, plus d’absorptions totales)",
+         "en": "↑ (more interactions, more total absorptions)",
+         "de": "↑ (mehr Wechselwirkungen, mehr Totalabsorptionen)"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        }
+       ],
+       [
+        {
+         "fr": "Plus de dynodes / meilleur gain, meilleur amplificateur",
+         "en": "More dynodes / higher gain, better amplifier",
+         "de": "Mehr Dynoden / höhere Verstärkung, besserer Verstärker"
+        },
+        {
+         "fr": "↑",
+         "en": "↑",
+         "de": "↑"
+        },
+        {
+         "fr": "—",
+         "en": "—",
+         "de": "—"
+        }
+       ],
+       [
+        {
+         "fr": "Fenêtre plus large",
+         "en": "Wider window",
+         "de": "Breiteres Fenster"
+        },
+        {
+         "fr": "↑",
+         "en": "↑",
+         "de": "↑"
+        },
+        {
+         "fr": "↓ (diffusé et artefacts comptés : excès, images dégradées)",
+         "en": "↓ (scatter and artefacts counted: excess counts, degraded images)",
+         "de": "↓ (Streustrahlung und Artefakte gezählt: Überzählung, schlechtere Bilder)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Applications",
+       "en": "Applications",
+       "de": "Anwendungen"
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Trois usages de la scintillation solide",
+       "en": "Three uses of solid scintillation",
+       "de": "Drei Anwendungen der Festszintillation"
+      },
+      "root": {
+       "fr": "Scintillation solide",
+       "en": "Solid scintillation",
+       "de": "Festszintillation"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Compteur à cristal puits",
+         "en": "Well counter",
+         "de": "Bohrlochzähler"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Activité γ in vitro (tubes)",
+           "en": "In vitro γ activity (tubes)",
+           "de": "γ-Aktivität in vitro (Röhrchen)"
+          }
+         },
+         {
+          "label": {
+           "fr": "Angle solide ≈ 4π → rendement élevé",
+           "en": "Solid angle ≈ 4π → high yield",
+           "de": "Raumwinkel ≈ 4π → hohe Ausbeute"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Sonde de comptage externe",
+         "en": "External counting probe",
+         "de": "Externe Messsonde"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Activité dans une région (ex. fixation thyroïdienne d’iode)",
+           "en": "Activity in a region (e.g. thyroid iodine uptake)",
+           "de": "Aktivität in einer Region (z. B. Iodaufnahme der Schilddrüse)"
+          }
+         },
+         {
+          "label": {
+           "fr": "Collimateur : sélection grossière de la zone",
+           "en": "Collimator: rough selection of the area",
+           "de": "Kollimator: grobe Auswahl des Bereichs"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Gammacaméra",
+         "en": "Gamma camera",
+         "de": "Gammakamera"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Grand cristal + batterie de PM",
+           "en": "Large crystal + array of PMs",
+           "de": "Großer Kristall + PM-Matrix"
+          }
+         },
+         {
+          "label": {
+           "fr": "Localise le point d’impact",
+           "en": "Locates the point of impact",
+           "de": "Bestimmt den Auftreffpunkt"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Détecteurs à scintillation liquide",
+     "en": "Liquid scintillation detectors",
+     "de": "Flüssigszintillationsdetektoren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Ils servent à compter les émetteurs β⁻ de faible énergie, dont le rayonnement est arrêté par l’échantillon lui-même (auto-absorption) avant d’atteindre un compteur à gaz, à semi-conducteur ou à scintillation solide. La solution : dissoudre l’échantillon dans le liquide scintillant, de sorte que la source est à l’intérieur du détecteur.",
+       "en": "They are used to count low-energy β⁻ emitters, whose radiation is stopped by the sample itself (self-absorption) before reaching a gas, semiconductor or solid-scintillation counter. The solution: dissolve the sample in the scintillating liquid, so that the source is inside the detector.",
+       "de": "Sie dienen zur Zählung energiearmer β⁻-Strahler, deren Strahlung von der Probe selbst (Selbstabsorption) gestoppt wird, bevor sie einen Gas-, Halbleiter- oder Festszintillationszähler erreicht. Lösung: Die Probe wird im flüssigen Szintillator gelöst, sodass die Quelle im Detektor liegt."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Transfert d’énergie en scintillation liquide",
+       "en": "Energy transfer in liquid scintillation",
+       "de": "Energieübertragung bei der Flüssigszintillation"
+      },
+      "steps": [
+       {
+        "fr": "β⁻ de l’échantillon",
+        "en": "β⁻ from the sample",
+        "de": "β⁻ aus der Probe"
+       },
+       {
+        "fr": "Solvant organique excité (toluène, xylène, dioxane)",
+        "en": "Excited organic solvent (toluene, xylene, dioxane)",
+        "de": "Angeregtes organisches Lösungsmittel (Toluol, Xylol, Dioxan)"
+       },
+       {
+        "fr": "1er scintillateur : PPO (2,5-diphényloxazole)",
+        "en": "1st scintillator: PPO (2,5-diphenyloxazole)",
+        "de": "1. Szintillator: PPO (2,5-Diphenyloxazol)"
+       },
+       {
+        "fr": "2e scintillateur : POPOP, déplace la lumière vers une longueur d’onde adaptée au PM",
+        "en": "2nd scintillator: POPOP, shifts the light to a wavelength suited to the PM",
+        "de": "2. Szintillator: POPOP, verschiebt das Licht zu einer für den PM passenden Wellenlänge"
+       },
+       {
+        "fr": "PM → amplificateur → sélecteur (comme en scintillation solide)",
+        "en": "PM → amplifier → selector (as in solid scintillation)",
+        "de": "PM → Verstärker → Analysator (wie bei Festszintillation)"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le spectre β⁻ étant continu, les fenêtres de comptage sont larges. Le quenching (« extinction ») réduit la taille des impulsions et fait glisser le spectre vers le bas des énergies : l’énergie part vers une molécule non scintillante (quenching chimique) ou les photons sont absorbés dans le flacon (quenching de couleur). Il varie d’un échantillon à l’autre. On le corrige en comptant sur deux fenêtres larges qui se chevauchent : plus l’échantillon est quenché, plus le rapport des comptages fenêtre haute/fenêtre basse baisse ; une gamme étalon relie ce rapport à l’efficacité.",
+       "en": "Since the β⁻ spectrum is continuous, counting windows are wide. Quenching lowers pulse amplitudes and shifts the spectrum towards low energies: energy is lost to a non-scintillating molecule (chemical quenching) or photons are absorbed in the vial (colour quenching). It varies from sample to sample. It is corrected by counting in two wide overlapping windows: the more quenched the sample, the lower the ratio of high-window to low-window counts; a standard series relates this ratio to efficiency.",
+       "de": "Da das β⁻-Spektrum kontinuierlich ist, sind die Zählfenster breit. Quenching (Löschung) verringert die Impulsamplituden und verschiebt das Spektrum zu niedrigen Energien: Die Energie geht an ein nicht szintillierendes Molekül verloren (chemisches Quenching) oder Photonen werden im Fläschchen absorbiert (Farbquenching). Es variiert von Probe zu Probe. Man korrigiert es durch Zählung in zwei breiten, überlappenden Fenstern: Je stärker gequencht, desto kleiner das Verhältnis oberes/unteres Fenster; eine Eichreihe verknüpft dieses Verhältnis mit der Zählausbeute."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Radioélément",
+        "en": "Radionuclide",
+        "de": "Radionuklid"
+       },
+       {
+        "fr": "E_βmax",
+        "en": "E_βmax",
+        "de": "E_βmax"
+       },
+       {
+        "fr": "E_β moyenne",
+        "en": "Mean E_β",
+        "de": "Mittlere E_β"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Tritium ³H",
+         "en": "Tritium ³H",
+         "de": "Tritium ³H"
+        },
+        {
+         "fr": "18 keV",
+         "en": "18 keV",
+         "de": "18 keV"
+        },
+        {
+         "fr": "≈ 5,6 keV",
+         "en": "≈ 5.6 keV",
+         "de": "≈ 5,6 keV"
+        }
+       ],
+       [
+        {
+         "fr": "Carbone 14 (¹⁴C)",
+         "en": "Carbon-14 (¹⁴C)",
+         "de": "Kohlenstoff-14 (¹⁴C)"
+        },
+        {
+         "fr": "156 keV",
+         "en": "156 keV",
+         "de": "156 keV"
+        },
+        {
+         "fr": "≈ 50 keV",
+         "en": "≈ 50 keV",
+         "de": "≈ 50 keV"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Détecteurs thermoluminescents",
+     "en": "Thermoluminescent detectors",
+     "de": "Thermolumineszenzdetektoren"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’irradiation de certains cristaux (fluorure de lithium ou de calcium) crée dans leur réseau des défauts stables qui « mémorisent » l’énergie reçue. Lors d’un chauffage ultérieur, ces défauts se réparent en émettant de la lumière, dont l’intensité est proportionnelle à l’énergie déposée pendant l’irradiation. On estime ainsi, avec une assez bonne précision, des doses allant d’environ 5 × 10⁻⁵ à 200 Gy.",
+       "en": "Irradiating certain crystals (lithium or calcium fluoride) creates stable defects in their lattice that “store” the energy received. On later heating, these defects heal while emitting light whose intensity is proportional to the energy deposited during irradiation. Doses from about 5 × 10⁻⁵ to 200 Gy can thus be estimated with fairly good precision.",
+       "de": "Die Bestrahlung bestimmter Kristalle (Lithium- oder Calciumfluorid) erzeugt stabile Gitterdefekte, die die empfangene Energie „speichern“. Beim späteren Erhitzen heilen diese Defekte unter Lichtemission aus, deren Intensität proportional zur während der Bestrahlung deponierten Energie ist. So lassen sich Dosen von etwa 5 × 10⁻⁵ bis 200 Gy recht genau abschätzen."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Principe de la thermoluminescence",
+       "en": "Principle of thermoluminescence",
+       "de": "Prinzip der Thermolumineszenz"
+      },
+      "steps": [
+       {
+        "fr": "Irradiation du cristal (LiF, CaF₂)",
+        "en": "Irradiation of the crystal (LiF, CaF₂)",
+        "de": "Bestrahlung des Kristalls (LiF, CaF₂)"
+       },
+       {
+        "fr": "Défauts stables piégés dans le réseau",
+        "en": "Stable defects trapped in the lattice",
+        "de": "Stabile, im Gitter gefangene Defekte"
+       },
+       {
+        "fr": "Chauffage à la lecture",
+        "en": "Heating at readout",
+        "de": "Erhitzen beim Auslesen"
+       },
+       {
+        "fr": "Émission lumineuse ∝ énergie reçue → dose",
+        "en": "Light emission ∝ energy received → dose",
+        "de": "Lichtemission ∝ empfangene Energie → Dosis"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Petits et sans fil, ils servent de dosimètres de contrôle en radiothérapie et de dosimètres individuels de contact, par exemple en bague pour mesurer la dose aux doigts des personnes qui manipulent des radioéléments ou pratiquent la radiologie interventionnelle.",
+       "en": "Small and wireless, they are used as check dosimeters in radiotherapy and as individual contact dosimeters, for example as a ring to measure finger dose in people who handle radionuclides or perform interventional radiology.",
+       "de": "Klein und kabellos dienen sie als Kontrolldosimeter in der Strahlentherapie und als personengebundene Kontaktdosimeter, z. B. als Ring zur Messung der Fingerdosis bei Personen, die mit Radionukliden umgehen oder interventionelle Radiologie betreiben."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre parle de « doses d’exposition » exprimées en grays. L’exposition se mesure en C/kg (ionisation de l’air) ; le gray est l’unité de dose absorbée : c’est bien une dose absorbée que le cristal estime.",
+       "en": "The book speaks of “exposure doses” expressed in grays. Exposure is measured in C/kg (ionisation of air); the gray is the unit of absorbed dose: what the crystal estimates is an absorbed dose.",
+       "de": "Das Buch spricht von in Gray angegebenen „Expositionsdosen“. Die Exposition (Ionendosis) wird in C/kg gemessen; Gray ist die Einheit der Energiedosis: Der Kristall schätzt eine Energiedosis."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Détecteur",
+        "en": "Detector",
+        "de": "Detektor"
+       },
+       {
+        "fr": "Mesure liée à l’énergie ?",
+        "en": "Energy-related measurement?",
+        "de": "Energiebezogene Messung?"
+       },
+       {
+        "fr": "Usage dosimétrique typique",
+        "en": "Typical dosimetric use",
+        "de": "Typische dosimetrische Anwendung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Chambre d’ionisation",
+         "en": "Ionisation chamber",
+         "de": "Ionisationskammer"
+        },
+        {
+         "fr": "Oui",
+         "en": "Yes",
+         "de": "Ja"
+        },
+        {
+         "fr": "Contrôle des faisceaux de radiothérapie",
+         "en": "Checking radiotherapy beams",
+         "de": "Kontrolle von Therapiestrahlen"
+        }
+       ],
+       [
+        {
+         "fr": "Compteur proportionnel",
+         "en": "Proportional counter",
+         "de": "Proportionalzähler"
+        },
+        {
+         "fr": "Oui",
+         "en": "Yes",
+         "de": "Ja"
+        },
+        {
+         "fr": "Dosimétrie possible",
+         "en": "Dosimetry possible",
+         "de": "Dosimetrie möglich"
+        }
+       ],
+       [
+        {
+         "fr": "Geiger-Müller",
+         "en": "Geiger-Müller",
+         "de": "Geiger-Müller"
+        },
+        {
+         "fr": "Non (tout ou rien)",
+         "en": "No (all or nothing)",
+         "de": "Nein (alles oder nichts)"
+        },
+        {
+         "fr": "Aucun : détection de contamination",
+         "en": "None: contamination detection",
+         "de": "Keine: Kontaminationsnachweis"
+        }
+       ],
+       [
+        {
+         "fr": "Film dosimètre",
+         "en": "Film dosimeter",
+         "de": "Filmdosimeter"
+        },
+        {
+         "fr": "Approximative",
+         "en": "Approximate",
+         "de": "Näherungsweise"
+        },
+        {
+         "fr": "Surveillance individuelle (ordre de grandeur)",
+         "en": "Individual monitoring (order of magnitude)",
+         "de": "Personenüberwachung (Größenordnung)"
+        }
+       ],
+       [
+        {
+         "fr": "Semi-conducteur",
+         "en": "Semiconductor",
+         "de": "Halbleiter"
+        },
+        {
+         "fr": "Oui",
+         "en": "Yes",
+         "de": "Ja"
+        },
+        {
+         "fr": "Dosimétrie opérationnelle en temps réel",
+         "en": "Real-time operational dosimetry",
+         "de": "Operative Echtzeitdosimetrie"
+        }
+       ],
+       [
+        {
+         "fr": "Thermoluminescent",
+         "en": "Thermoluminescent",
+         "de": "Thermolumineszenz"
+        },
+        {
+         "fr": "Oui",
+         "en": "Yes",
+         "de": "Ja"
+        },
+        {
+         "fr": "Radiothérapie ; dosimètre bague (extrémités)",
+         "en": "Radiotherapy; ring dosimeter (extremities)",
+         "de": "Strahlentherapie; Ringdosimeter (Extremitäten)"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Deux familles : compteurs (particule par particule, signal numérique) et intégrateurs (énergie globale, signal analogique, dosimètres).",
+    "en": "Two families: counters (particle by particle, digital) and integrators (global energy, analogue, dosimeters).",
+    "de": "Zwei Familien: Zähler (Teilchen für Teilchen, digital) und Integratoren (Gesamtenergie, analog, Dosimeter)."
+   },
+   {
+    "fr": "Taux de comptage C = N·e·G avec G = Ω/4π ≈ r²/4d².",
+    "en": "Count rate C = N·e·G with G = Ω/4π ≈ r²/4d².",
+    "de": "Zählrate C = N·e·G mit G = Ω/4π ≈ r²/4d²."
+   },
+   {
+    "fr": "Temps mort : le non paralysable sature à 1/τ, le paralysable passe par un maximum puis chute.",
+    "en": "Dead time: non-paralysable saturates at 1/τ, paralysable peaks then falls.",
+    "de": "Totzeit: nicht paralysierbar sättigt bei 1/τ, paralysierbar hat ein Maximum und fällt dann."
+   },
+   {
+    "fr": "Statistique de Poisson : σ = √N, précision relative 1/√N ; diviser l’erreur par k demande k² fois plus de coups.",
+    "en": "Poisson statistics: σ = √N, relative precision 1/√N; dividing the error by k needs k² times more counts.",
+    "de": "Poisson-Statistik: σ = √N, relative Genauigkeit 1/√N; Fehler durch k teilen erfordert k²-mal mehr Impulse."
+   },
+   {
+    "fr": "Bruit de fond (mesuré sans source) ≠ fluctuations statistiques ; le diffusé surestime, l’absorption sous-estime.",
+    "en": "Background (measured without source) ≠ statistical fluctuations; scatter overestimates, absorption underestimates.",
+    "de": "Untergrund (ohne Quelle gemessen) ≠ statistische Schwankungen; Streuung überschätzt, Absorption unterschätzt."
+   },
+   {
+    "fr": "Émulsion : exposition, révélation, fixation ; le film radio est impressionné par la lumière des écrans renforçateurs.",
+    "en": "Emulsion: exposure, development, fixing; radiographic film is exposed by light from intensifying screens.",
+    "de": "Emulsion: Belichtung, Entwicklung, Fixierung; der Röntgenfilm wird vom Licht der Verstärkerfolien belichtet."
+   },
+   {
+    "fr": "Détecteurs à gaz : chambre d’ionisation (plateau), proportionnel (gain, ∝ énergie), Geiger-Müller (tout ou rien, jamais dosimètre).",
+    "en": "Gas detectors: ionisation chamber (plateau), proportional (gain, ∝ energy), Geiger-Müller (all or nothing, never a dosimeter).",
+    "de": "Gasdetektoren: Ionisationskammer (Plateau), Proportionalzähler (Verstärkung, ∝ Energie), Geiger-Müller (alles oder nichts, nie Dosimeter)."
+   },
+   {
+    "fr": "Semi-conducteurs : 3 eV par paire contre 30 eV dans un gaz → meilleure résolution ; base des dosimètres électroniques actifs.",
+    "en": "Semiconductors: 3 eV per pair versus 30 eV in gas → better resolution; basis of active electronic dosimeters.",
+    "de": "Halbleiter: 3 eV pro Paar gegenüber 30 eV im Gas → bessere Auflösung; Basis aktiver elektronischer Dosimeter."
+   },
+   {
+    "fr": "Scintillation solide : NaI(Tl) → photocathode → dynodes → anode → amplificateur → sélecteur d’amplitude.",
+    "en": "Solid scintillation: NaI(Tl) → photocathode → dynodes → anode → amplifier → pulse-height selector.",
+    "de": "Festszintillation: NaI(Tl) → Photokathode → Dynoden → Anode → Verstärker → Impulshöhenanalysator."
+   },
+   {
+    "fr": "Spectre gamma : pic photoélectrique + fond Compton ; fenêtre ± 10 % centrée sur le pic pour rejeter le diffusé.",
+    "en": "Gamma spectrum: photopeak + Compton continuum; ± 10% window on the peak to reject scatter.",
+    "de": "Gammaspektrum: Photopeak + Compton-Kontinuum; ± 10-%-Fenster am Peak zur Streustrahlungsunterdrückung."
+   },
+   {
+    "fr": "Scintillation liquide pour les β⁻ mous (³H, ¹⁴C), avec correction du quenching.",
+    "en": "Liquid scintillation for soft β⁻ (³H, ¹⁴C), with quench correction.",
+    "de": "Flüssigszintillation für weiche β⁻ (³H, ¹⁴C), mit Quenchkorrektur."
+   },
+   {
+    "fr": "Thermoluminescence (LiF) : lecture par chauffage, dosimètres de radiothérapie et bagues.",
+    "en": "Thermoluminescence (LiF): readout by heating, radiotherapy and ring dosimeters.",
+    "de": "Thermolumineszenz (LiF): Auslesen durch Erhitzen, Therapie- und Ringdosimeter."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§ Détecteurs à semi-conducteurs (jonction)",
+    "claim": {
+     "fr": "L’électron libre créé dans la zone dépeuplée migrerait vers le semi-conducteur p.",
+     "en": "The free electron created in the depleted zone is said to migrate towards the p semiconductor.",
+     "de": "Das in der Verarmungszone erzeugte freie Elektron soll zum p-Halbleiter wandern."
+    },
+    "fix": {
+     "fr": "En polarisation inverse (+ côté n), les électrons dérivent vers la région n et les trous vers la région p.",
+     "en": "Under reverse bias (+ on the n side), electrons drift towards the n region and holes towards the p region.",
+     "de": "Bei Sperrpolung (+ an n) driften Elektronen zur n-Zone und Löcher zur p-Zone."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§ Statistique de comptage",
+    "claim": {
+     "fr": "L’intervalle Y ± 2√Y contiendrait le résultat dans 96 % des cas.",
+     "en": "The interval Y ± 2√Y is said to contain the result in 96% of cases.",
+     "de": "Das Intervall Y ± 2√Y enthalte das Ergebnis in 96 % der Fälle."
+    },
+    "fix": {
+     "fr": "Pour une loi normale, ± 2σ correspond à 95,4 % (≈ 95 %) ; 95 % exactement correspond à ± 1,96σ.",
+     "en": "For a normal law, ± 2σ corresponds to 95.4% (≈ 95%); exactly 95% corresponds to ± 1.96σ.",
+     "de": "Bei Normalverteilung entspricht ± 2σ 95,4 % (≈ 95 %); genau 95 % entsprechen ± 1,96σ."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§ Scintillation solide, photomultiplicateur",
+    "claim": {
+     "fr": "Le texte indique 10 à 12 dynodes, la légende de la figure 9 à 12.",
+     "en": "The text gives 10 to 12 dynodes, the figure caption 9 to 12.",
+     "de": "Der Text nennt 10 bis 12 Dynoden, die Bildlegende 9 bis 12."
+    },
+    "fix": {
+     "fr": "Incohérence mineure : retenir « une dizaine de dynodes ».",
+     "en": "Minor inconsistency: remember “about ten dynodes”.",
+     "de": "Kleine Inkonsistenz: „etwa zehn Dynoden“ merken."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§ Détecteurs thermoluminescents",
+    "claim": {
+     "fr": "Les cristaux mesureraient des « doses d’exposition » de 5 × 10⁻⁵ à 200 Gy.",
+     "en": "The crystals are said to measure “exposure doses” of 5 × 10⁻⁵ to 200 Gy.",
+     "de": "Die Kristalle sollen „Expositionsdosen“ von 5 × 10⁻⁵ bis 200 Gy messen."
+    },
+    "fix": {
+     "fr": "Le gray est l’unité de dose absorbée ; l’exposition s’exprime en C/kg.",
+     "en": "The gray is the unit of absorbed dose; exposure is expressed in C/kg.",
+     "de": "Gray ist die Einheit der Energiedosis; die Exposition wird in C/kg angegeben."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "biophysique-16-0001",
+   "chapter": {
+    "fr": "Deux grandes familles de détecteurs",
+    "en": "Two broad families of detectors",
+    "de": "Zwei große Detektorfamilien"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Compteurs : particule par particule, signal numérique (activité, localisation). Intégrateurs : énergie globale, signal analogique (dosimétrie, image radiante).",
+    "en": "Counters: particle by particle, digital signal (activity, localisation). Integrators: global energy, analogue signal (dosimetry, radiant image).",
+    "de": "Zähler: Teilchen für Teilchen, digitales Signal (Aktivität, Lokalisation). Integratoren: Gesamtenergie, analoges Signal (Dosimetrie, Strahlenbild)."
+   },
+   "stem": {
+    "fr": "À propos des deux familles de détecteurs, quelles propositions sont exactes ?",
+    "en": "About the two detector families, which statements are correct?",
+    "de": "Welche Aussagen zu den beiden Detektorfamilien sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Les détecteurs qui comptent les particules une à une servent à mesurer l’activité d’une source.",
+     "en": "Detectors that count particles one by one are used to measure a source’s activity.",
+     "de": "Detektoren, die Teilchen einzeln zählen, dienen zur Messung der Aktivität einer Quelle."
+    },
+    {
+     "fr": "Les détecteurs à scintillation font partie des détecteurs à comptage individuel.",
+     "en": "Scintillation detectors belong to the individual-counting detectors.",
+     "de": "Szintillationsdetektoren gehören zu den einzeln zählenden Detektoren."
+    },
+    {
+     "fr": "Les détecteurs intégrateurs fournissent directement un signal numérique.",
+     "en": "Integrating detectors directly deliver a digital signal.",
+     "de": "Integrierende Detektoren liefern direkt ein digitales Signal."
+    },
+    {
+     "fr": "Un dosimètre mesure globalement l’énergie cédée par un grand nombre de particules.",
+     "en": "A dosimeter globally measures the energy given up by many particles.",
+     "de": "Ein Dosimeter misst global die von vielen Teilchen abgegebene Energie."
+    },
+    {
+     "fr": "La gammacaméra localise les sources en plus de les compter.",
+     "en": "The gamma camera localises sources in addition to counting them.",
+     "de": "Die Gammakamera lokalisiert Quellen zusätzlich zur Zählung."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Le comptage individuel donne le nombre de désintégrations détectées.",
+     "en": "Individual counting gives the number of detected decays.",
+     "de": "Einzelzählung ergibt die Zahl der nachgewiesenen Zerfälle."
+    },
+    {
+     "fr": "La scintillation solide ou liquide permet le comptage particule par particule.",
+     "en": "Solid or liquid scintillation allows particle-by-particle counting.",
+     "de": "Fest- und Flüssigszintillation erlauben Zählung Teilchen für Teilchen."
+    },
+    {
+     "fr": "Leur signal est analogique ; il peut être numérisé secondairement.",
+     "en": "Their signal is analogue; it can be digitised afterwards.",
+     "de": "Ihr Signal ist analog; es kann nachträglich digitalisiert werden."
+    },
+    {
+     "fr": "C’est la définition d’une mesure intégrée.",
+     "en": "That is what an integrated measurement means.",
+     "de": "Das ist die Definition einer integrierenden Messung."
+    },
+    {
+     "fr": "Elle compte et détermine le point d’impact.",
+     "en": "It counts and determines the point of impact.",
+     "de": "Sie zählt und bestimmt den Auftreffpunkt."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0002",
+   "chapter": {
+    "fr": "Caractéristiques générales des compteurs",
+    "en": "General characteristics of counters",
+    "de": "Allgemeine Eigenschaften von Zählern"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le facteur géométrique est le rapport de la surface du disque (πr²) à celle de la sphère de rayon d (4πd²).",
+    "en": "The geometric factor is the ratio of the disc area (πr²) to the area of the sphere of radius d (4πd²).",
+    "de": "Der Geometriefaktor ist das Verhältnis der Scheibenfläche (πr²) zur Kugelfläche mit Radius d (4πd²)."
+   },
+   "prompt": {
+    "fr": "Un détecteur à face d’entrée circulaire de rayon 2 cm est placé à 20 cm d’une source ponctuelle. Calculer le facteur géométrique G (approximation r ≪ d).",
+    "en": "A detector with a circular entrance face of radius 2 cm is placed 20 cm from a point source. Compute the geometric factor G (approximation r ≪ d).",
+    "de": "Ein Detektor mit kreisförmiger Eintrittsfläche (Radius 2 cm) steht 20 cm von einer Punktquelle entfernt. Berechnen Sie den Geometriefaktor G (Näherung r ≪ d)."
+   },
+   "answer": 0.0025,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "G ≈ r²/(4d²) = 4/(4 × 400) = 1/400 = 0,0025 (0,25 % des particules émises atteignent le détecteur).",
+    "en": "G ≈ r²/(4d²) = 4/(4 × 400) = 1/400 = 0.0025 (0.25% of emitted particles reach the detector).",
+    "de": "G ≈ r²/(4d²) = 4/(4 × 400) = 1/400 = 0,0025 (0,25 % der emittierten Teilchen erreichen den Detektor)."
+   }
+  },
+  {
+   "id": "biophysique-16-0003",
+   "chapter": {
+    "fr": "Caractéristiques générales des compteurs",
+    "en": "General characteristics of counters",
+    "de": "Allgemeine Eigenschaften von Zählern"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le taux de comptage est le produit du taux d’émission par le facteur géométrique et par l’efficacité.",
+    "en": "The count rate is the emission rate times the geometric factor times the efficiency.",
+    "de": "Die Zählrate ist Emissionsrate × Geometriefaktor × Ansprechvermögen."
+   },
+   "prompt": {
+    "fr": "Une source de 2 × 10⁵ Bq (une particule par désintégration) est comptée avec G = 0,01 et e = 0,6, sans temps mort. Quel taux de comptage attend-on (coups/s) ?",
+    "en": "A 2 × 10⁵ Bq source (one particle per decay) is counted with G = 0.01 and e = 0.6, without dead time. What count rate is expected (counts/s)?",
+    "de": "Eine Quelle von 2 × 10⁵ Bq (ein Teilchen pro Zerfall) wird mit G = 0,01 und e = 0,6 ohne Totzeit gezählt. Welche Zählrate ist zu erwarten (Impulse/s)?"
+   },
+   "answer": 1200,
+   "unit": "s⁻¹",
+   "tol": 0.02,
+   "steps": {
+    "fr": "C = N·e·G = 2 × 10⁵ × 0,6 × 0,01 = 1 200 coups/s.",
+    "en": "C = N·e·G = 2 × 10⁵ × 0.6 × 0.01 = 1,200 counts/s.",
+    "de": "C = N·e·G = 2 × 10⁵ × 0,6 × 0,01 = 1 200 Impulse/s."
+   }
+  },
+  {
+   "id": "biophysique-16-0004",
+   "chapter": {
+    "fr": "Caractéristiques générales des compteurs",
+    "en": "General characteristics of counters",
+    "de": "Allgemeine Eigenschaften von Zählern"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Non paralysable : saturation à 1/τ. Paralysable : maximum puis effondrement du comptage (risque de sous-estimer une forte activité).",
+    "en": "Non-paralysable: saturation at 1/τ. Paralysable: maximum then collapse of the count (risk of underestimating a high activity).",
+    "de": "Nicht paralysierbar: Sättigung bei 1/τ. Paralysierbar: Maximum, dann Einbruch der Zählrate (Gefahr, hohe Aktivität zu unterschätzen)."
+   },
+   "stem": {
+    "fr": "Concernant le temps mort d’un compteur, quelles propositions sont exactes ?",
+    "en": "Regarding a counter’s dead time, which statements are correct?",
+    "de": "Welche Aussagen zur Totzeit eines Zählers sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Les pertes de comptage dues au temps mort augmentent avec l’activité de la source.",
+     "en": "Counting losses due to dead time increase with source activity.",
+     "de": "Zählverluste durch Totzeit steigen mit der Aktivität der Quelle."
+    },
+    {
+     "fr": "Dans un compteur paralysable, une particule arrivant pendant le temps mort le prolonge.",
+     "en": "In a paralysable counter, a particle arriving during the dead time prolongs it.",
+     "de": "Beim paralysierbaren Zähler verlängert ein während der Totzeit eintreffendes Teilchen diese."
+    },
+    {
+     "fr": "Le taux mesuré par un compteur non paralysable finit par diminuer quand le flux devient très élevé.",
+     "en": "The rate measured by a non-paralysable counter eventually decreases at very high flux.",
+     "de": "Die von einem nicht paralysierbaren Zähler gemessene Rate nimmt bei sehr hohem Fluss schließlich ab."
+    },
+    {
+     "fr": "L’efficacité e d’un détecteur est indépendante du flux de particules incidentes.",
+     "en": "A detector’s efficiency e is independent of the incident particle flux.",
+     "de": "Das Ansprechvermögen e ist vom einfallenden Teilchenfluss unabhängig."
+    },
+    {
+     "fr": "Un compteur non paralysable ne peut pas dépasser environ 1/τ coups par seconde.",
+     "en": "A non-paralysable counter cannot exceed about 1/τ counts per second.",
+     "de": "Ein nicht paralysierbarer Zähler kann etwa 1/τ Impulse pro Sekunde nicht überschreiten."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Plus il arrive de particules, plus il en tombe pendant les périodes aveugles.",
+     "en": "The more particles arrive, the more fall in the blind periods.",
+     "de": "Je mehr Teilchen eintreffen, desto mehr fallen in die blinden Phasen."
+    },
+    {
+     "fr": "C’est la définition du comportement paralysable.",
+     "en": "That defines paralysable behaviour.",
+     "de": "Das definiert das paralysierbare Verhalten."
+    },
+    {
+     "fr": "Il sature (plateau) ; c’est le paralysable qui passe par un maximum puis chute.",
+     "en": "It saturates (plateau); it is the paralysable one that peaks then falls.",
+     "de": "Er sättigt (Plateau); der paralysierbare durchläuft ein Maximum und fällt."
+    },
+    {
+     "fr": "Le temps mort rend l’efficacité dépendante de D(t).",
+     "en": "Dead time makes efficiency depend on D(t).",
+     "de": "Die Totzeit macht e von D(t) abhängig."
+    },
+    {
+     "fr": "C = eD/(1 + eDτ) tend vers 1/τ quand eD → ∞.",
+     "en": "C = eD/(1 + eDτ) tends to 1/τ as eD → ∞.",
+     "de": "C = eD/(1 + eDτ) strebt gegen 1/τ für eD → ∞."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0005",
+   "chapter": {
+    "fr": "Caractéristiques générales des compteurs",
+    "en": "General characteristics of counters",
+    "de": "Allgemeine Eigenschaften von Zählern"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le produit eD·τ mesure la fraction du temps passée « aveugle » ; ici 0,5, d’où une perte importante.",
+    "en": "The product eD·τ measures the fraction of time spent “blind”; here 0.5, hence a large loss.",
+    "de": "Das Produkt eD·τ misst den Anteil „blinder“ Zeit; hier 0,5, daher ein großer Verlust."
+   },
+   "prompt": {
+    "fr": "Un compteur non paralysable de temps mort τ = 50 µs reçoit et pourrait enregistrer e·D = 10 000 particules/s. Quel taux C mesure-t-il réellement (coups/s) ?",
+    "en": "A non-paralysable counter with dead time τ = 50 µs receives and could record e·D = 10,000 particles/s. What rate C does it actually measure (counts/s)?",
+    "de": "Ein nicht paralysierbarer Zähler mit Totzeit τ = 50 µs könnte e·D = 10 000 Teilchen/s registrieren. Welche Rate C misst er tatsächlich (Impulse/s)?"
+   },
+   "answer": 6667,
+   "unit": "s⁻¹",
+   "tol": 0.01,
+   "steps": {
+    "fr": "C = eD/(1 + eDτ) = 10 000/(1 + 10 000 × 5 × 10⁻⁵) = 10 000/1,5 ≈ 6 667 coups/s (un tiers de pertes).",
+    "en": "C = eD/(1 + eDτ) = 10,000/(1 + 10,000 × 5 × 10⁻⁵) = 10,000/1.5 ≈ 6,667 counts/s (one third lost).",
+    "de": "C = eD/(1 + eDτ) = 10 000/(1 + 10 000 × 5 × 10⁻⁵) = 10 000/1,5 ≈ 6 667 Impulse/s (ein Drittel Verlust)."
+   }
+  },
+  {
+   "id": "biophysique-16-0006",
+   "chapter": {
+    "fr": "Caractéristiques générales des compteurs",
+    "en": "General characteristics of counters",
+    "de": "Allgemeine Eigenschaften von Zählern"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Le bruit de fond (mouvement propre) est mesuré sans source : rayonnement cosmique, radioactivité naturelle, contaminations, bruit des PM. Les fluctuations statistiques sont un autre phénomène.",
+    "en": "Background is measured without a source: cosmic rays, natural radioactivity, contamination, PM noise. Statistical fluctuations are a different phenomenon.",
+    "de": "Der Untergrund wird ohne Quelle gemessen: kosmische Strahlung, natürliche Radioaktivität, Kontamination, PM-Rauschen. Statistische Schwankungen sind ein anderes Phänomen."
+   },
+   "statement": {
+    "fr": "Le bruit de fond d’un détecteur correspond aux fluctuations aléatoires du nombre de particules émises par la source.",
+    "en": "A detector’s background corresponds to the random fluctuations in the number of particles emitted by the source.",
+    "de": "Der Untergrund eines Detektors entspricht den zufälligen Schwankungen der Zahl der von der Quelle emittierten Teilchen."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-16-0007",
+   "chapter": {
+    "fr": "Statistique de comptage",
+    "en": "Counting statistics",
+    "de": "Zählstatistik"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Pour une loi de Poisson, l’écart-type relatif vaut 1/√N.",
+    "en": "For a Poisson law, the relative standard deviation is 1/√N.",
+    "de": "Bei Poisson ist die relative Standardabweichung 1/√N."
+   },
+   "prompt": {
+    "fr": "On enregistre 6 400 coups. Quelle est la précision relative de la mesure (en %), définie comme 1/√N ?",
+    "en": "6,400 counts are recorded. What is the relative precision of the measurement (in %), defined as 1/√N?",
+    "de": "Es werden 6 400 Impulse registriert. Wie groß ist die relative Genauigkeit der Messung (in %), definiert als 1/√N?"
+   },
+   "answer": 1.25,
+   "unit": "%",
+   "tol": 0.02,
+   "steps": {
+    "fr": "√6 400 = 80 ; p = 80/6 400 = 1/80 = 0,0125 = 1,25 %.",
+    "en": "√6,400 = 80; p = 80/6,400 = 1/80 = 0.0125 = 1.25%.",
+    "de": "√6 400 = 80; p = 80/6 400 = 1/80 = 0,0125 = 1,25 %."
+   }
+  },
+  {
+   "id": "biophysique-16-0008",
+   "chapter": {
+    "fr": "Statistique de comptage",
+    "en": "Counting statistics",
+    "de": "Zählstatistik"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Au-delà de 30 coups, on utilise l’approximation normale : la vraie valeur est dans Y* ± 2√Y* avec ≈ 95 % de chances.",
+    "en": "Above 30 counts, the normal approximation applies: the true value lies within Y* ± 2√Y* with ≈95% probability.",
+    "de": "Ab 30 Impulsen gilt die Normalnäherung: Der wahre Wert liegt mit ≈95 % in Y* ± 2√Y*."
+   },
+   "prompt": {
+    "fr": "Une mesure donne 2 500 coups. Quelle est la borne supérieure de l’intervalle à environ 95 % (Y* + 2√Y*) ?",
+    "en": "A measurement gives 2,500 counts. What is the upper limit of the ≈95% interval (Y* + 2√Y*)?",
+    "de": "Eine Messung ergibt 2 500 Impulse. Wie lautet die obere Grenze des ≈95-%-Intervalls (Y* + 2√Y*)?"
+   },
+   "answer": 2600,
+   "unit": "",
+   "tol": 0.001,
+   "steps": {
+    "fr": "√2 500 = 50 ; 2 × 50 = 100 ; intervalle [2 400 ; 2 600].",
+    "en": "√2,500 = 50; 2 × 50 = 100; interval [2,400; 2,600].",
+    "de": "√2 500 = 50; 2 × 50 = 100; Intervall [2 400; 2 600]."
+   }
+  },
+  {
+   "id": "biophysique-16-0009",
+   "chapter": {
+    "fr": "Statistique de comptage",
+    "en": "Counting statistics",
+    "de": "Zählstatistik"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La précision relative ne dépend que du nombre de coups : 1/√N. Pour gagner un facteur k en précision, il faut k² fois plus de coups.",
+    "en": "Relative precision depends only on the number of counts: 1/√N. To gain a factor k in precision, k² times more counts are needed.",
+    "de": "Die relative Genauigkeit hängt nur von der Impulszahl ab: 1/√N. Für einen Genauigkeitsgewinn um den Faktor k braucht man k²-mal mehr Impulse."
+   },
+   "stem": {
+    "fr": "Comptage d’échantillons radioactifs : quelles propositions sont exactes ?",
+    "en": "Counting radioactive samples: which statements are correct?",
+    "de": "Zählung radioaktiver Proben: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "En mode précompte, tous les échantillons sont mesurés avec la même précision relative.",
+     "en": "In preset-count mode, all samples are measured with the same relative precision.",
+     "de": "Im Vorwahlimpuls-Modus werden alle Proben mit gleicher relativer Genauigkeit gemessen."
+    },
+    {
+     "fr": "En mode prétemps, l’échantillon le plus actif est mesuré avec la meilleure précision relative.",
+     "en": "In preset-time mode, the most active sample is measured with the best relative precision.",
+     "de": "Im Vorwahlzeit-Modus wird die aktivste Probe mit der besten relativen Genauigkeit gemessen."
+    },
+    {
+     "fr": "Pour doubler la précision, il suffit de doubler le temps de comptage.",
+     "en": "To double the precision, it is enough to double the counting time.",
+     "de": "Für doppelte Genauigkeit genügt es, die Zählzeit zu verdoppeln."
+    },
+    {
+     "fr": "Moyenner 9 mesures identiques divise l’intervalle de confiance par 3.",
+     "en": "Averaging 9 identical measurements divides the confidence interval by 3.",
+     "de": "Die Mittelung von 9 gleichen Messungen teilt das Konfidenzintervall durch 3."
+    },
+    {
+     "fr": "La loi normale peut remplacer la loi de Poisson dès que le nombre moyen de coups dépasse environ 30.",
+     "en": "The normal law can replace the Poisson law once the mean number of counts exceeds about 30.",
+     "de": "Die Normalverteilung kann die Poisson-Verteilung ersetzen, sobald die mittlere Impulszahl etwa 30 übersteigt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Même nombre de coups → même 1/√N.",
+     "en": "Same number of counts → same 1/√N.",
+     "de": "Gleiche Impulszahl → gleiches 1/√N."
+    },
+    {
+     "fr": "En temps égal, il accumule le plus de coups, donc 1/√N est plus petit.",
+     "en": "In equal time it accumulates the most counts, so 1/√N is smallest.",
+     "de": "In gleicher Zeit sammelt sie die meisten Impulse, also ist 1/√N am kleinsten."
+    },
+    {
+     "fr": "Il faut 4 fois plus de coups, donc 4 fois plus de temps.",
+     "en": "Four times more counts, hence four times more time, are needed.",
+     "de": "Man braucht 4-mal mehr Impulse, also 4-mal mehr Zeit."
+    },
+    {
+     "fr": "Division par √9 = 3.",
+     "en": "Division by √9 = 3.",
+     "de": "Division durch √9 = 3."
+    },
+    {
+     "fr": "C’est le seuil usuel d’approximation.",
+     "en": "That is the usual approximation threshold.",
+     "de": "Das ist die übliche Näherungsschwelle."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0010",
+   "chapter": {
+    "fr": "Émulsions photographiques",
+    "en": "Photographic emulsions",
+    "de": "Fotografische Emulsionen"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Exposition → révélation (arrêtée au bon moment) → fixation.",
+    "en": "Exposure → development (stopped at the right time) → fixing.",
+    "de": "Belichtung → Entwicklung (rechtzeitig gestoppt) → Fixierung."
+   },
+   "prompt": {
+    "fr": "Remettez dans l’ordre les étapes du traitement d’une émulsion photographique.",
+    "en": "Put the processing steps of a photographic emulsion in order.",
+    "de": "Ordnen Sie die Verarbeitungsschritte einer fotografischen Emulsion."
+   },
+   "steps": [
+    {
+     "fr": "Formation de germes d’argent dans les grains touchés par le rayonnement",
+     "en": "Formation of silver nuclei in grains hit by radiation",
+     "de": "Bildung von Silberkeimen in getroffenen Körnern"
+    },
+    {
+     "fr": "Réduction rapide des grains sensibilisés par un révélateur",
+     "en": "Fast reduction of sensitised grains by a developer",
+     "de": "Schnelle Reduktion der sensibilisierten Körner durch Entwickler"
+    },
+    {
+     "fr": "Arrêt de la révélation avant le noircissement des grains vierges",
+     "en": "Stopping development before unexposed grains blacken",
+     "de": "Abbruch der Entwicklung vor Schwärzung unbelichteter Körner"
+    },
+    {
+     "fr": "Élimination des Ag⁺ non réduits sous forme de complexes solubles",
+     "en": "Removal of unreduced Ag⁺ as soluble complexes",
+     "de": "Entfernung nicht reduzierter Ag⁺ als lösliche Komplexe"
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0011",
+   "chapter": {
+    "fr": "Émulsions photographiques",
+    "en": "Photographic emulsions",
+    "de": "Fotografische Emulsionen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le film est peu sensible aux rayons X ; il est impressionné par la lumière visible ou UV émise par les écrans renforçateurs.",
+    "en": "The film is poorly sensitive to X-rays; it is exposed by the visible or UV light emitted by the intensifying screens.",
+    "de": "Der Film ist kaum röntgenempfindlich; er wird durch das von den Verstärkerfolien emittierte sichtbare oder UV-Licht belichtet."
+   },
+   "statement": {
+    "fr": "Un film radiographique utilisé avec des écrans renforçateurs est noirci surtout par les photons X qui le traversent directement.",
+    "en": "A radiographic film used with intensifying screens is blackened mainly by the X-ray photons crossing it directly.",
+    "de": "Ein mit Verstärkerfolien verwendeter Röntgenfilm wird hauptsächlich durch die ihn direkt durchquerenden Röntgenphotonen geschwärzt."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-16-0012",
+   "chapter": {
+    "fr": "Écrans à cristaux fluorescents",
+    "en": "Fluorescent crystal screens",
+    "de": "Leuchtschirme mit fluoreszierenden Kristallen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Retenez le compromis sensibilité/résolution et le rôle des écrans : convertir les X en lumière pour le film.",
+    "en": "Remember the sensitivity/resolution trade-off and the role of screens: converting X-rays into light for the film.",
+    "de": "Merken: Kompromiss Empfindlichkeit/Auflösung und Aufgabe der Folien: Röntgenstrahlen in Licht für den Film umwandeln."
+   },
+   "stem": {
+    "fr": "Écrans renforçateurs : quelles propositions sont exactes ?",
+    "en": "Intensifying screens: which statements are correct?",
+    "de": "Verstärkerfolien: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Leurs cristaux contiennent des terres rares comme le gadolinium.",
+     "en": "Their crystals contain rare earths such as gadolinium.",
+     "de": "Ihre Kristalle enthalten Seltene Erden wie Gadolinium."
+    },
+    {
+     "fr": "Ils absorbent les rayons X surtout par effet photoélectrique.",
+     "en": "They absorb X-rays mainly by the photoelectric effect.",
+     "de": "Sie absorbieren Röntgenstrahlen vor allem durch Photoeffekt."
+    },
+    {
+     "fr": "Un écran à gros cristaux donne une image plus nette qu’un écran à cristaux fins.",
+     "en": "A large-crystal screen gives a sharper image than a fine-crystal screen.",
+     "de": "Eine Folie mit großen Kristallen ergibt ein schärferes Bild als eine mit feinen Kristallen."
+    },
+    {
+     "fr": "Un écran « rapide » permet de réduire le temps de pose.",
+     "en": "A “fast” screen allows a shorter exposure time.",
+     "de": "Eine „schnelle“ Folie erlaubt kürzere Belichtungszeiten."
+    },
+    {
+     "fr": "Ils émettent des photons de fluorescence dans le bleu, le vert ou l’UV.",
+     "en": "They emit fluorescence photons in the blue, green or UV.",
+     "de": "Sie emittieren Fluoreszenzphotonen im Blauen, Grünen oder UV."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Oxysulfure de gadolinium activé au terbium, par exemple.",
+     "en": "Terbium-activated gadolinium oxysulfide, for example.",
+     "de": "Zum Beispiel terbiumaktiviertes Gadoliniumoxysulfid."
+    },
+    {
+     "fr": "Numéro atomique élevé → photoélectrique favorisé.",
+     "en": "High atomic number → photoelectric effect favoured.",
+     "de": "Hohe Ordnungszahl → Photoeffekt begünstigt."
+    },
+    {
+     "fr": "C’est l’inverse : gros cristaux = sensibles mais flous.",
+     "en": "The reverse: large crystals = sensitive but blurred.",
+     "de": "Umgekehrt: große Kristalle = empfindlich, aber unscharf."
+    },
+    {
+     "fr": "Leur sensibilité élevée raccourcit la pose.",
+     "en": "Their high sensitivity shortens exposure.",
+     "de": "Ihre hohe Empfindlichkeit verkürzt die Belichtung."
+    },
+    {
+     "fr": "Selon le type de cristal.",
+     "en": "Depending on the crystal type.",
+     "de": "Je nach Kristalltyp."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0013",
+   "chapter": {
+    "fr": "Détecteurs à gaz",
+    "en": "Gas detectors",
+    "de": "Gasdetektoren"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Les cinq régimes se succèdent dans cet ordre quand on augmente la tension V.",
+    "en": "The five regimes follow each other in this order as voltage V increases.",
+    "de": "Die fünf Bereiche folgen in dieser Reihenfolge bei steigender Spannung V aufeinander."
+   },
+   "prompt": {
+    "fr": "Associez chaque régime de fonctionnement d’un détecteur à gaz à sa description.",
+    "en": "Match each gas-detector regime to its description.",
+    "de": "Ordnen Sie jedem Betriebsbereich eines Gasdetektors seine Beschreibung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Recombinaison",
+      "en": "Recombination",
+      "de": "Rekombination"
+     },
+     "right": {
+      "fr": "Collecte incomplète, q croît avec V",
+      "en": "Incomplete collection, q rises with V",
+      "de": "Unvollständige Sammlung, q steigt mit V"
+     }
+    },
+    {
+     "left": {
+      "fr": "Collecte primaire totale",
+      "en": "Full primary collection",
+      "de": "Vollständige Primärsammlung"
+     },
+     "right": {
+      "fr": "Plateau : chambre d’ionisation",
+      "en": "Plateau: ionisation chamber",
+      "de": "Plateau: Ionisationskammer"
+     }
+    },
+    {
+     "left": {
+      "fr": "Amplification proportionnelle",
+      "en": "Proportional amplification",
+      "de": "Proportionale Verstärkung"
+     },
+     "right": {
+      "fr": "Ionisations secondaires, q ∝ ionisation primaire",
+      "en": "Secondary ionisations, q ∝ primary ionisation",
+      "de": "Sekundärionisationen, q ∝ Primärionisation"
+     }
+    },
+    {
+     "left": {
+      "fr": "Geiger-Müller",
+      "en": "Geiger-Müller",
+      "de": "Geiger-Müller"
+     },
+     "right": {
+      "fr": "Avalanche totale, q indépendante de l’énergie",
+      "en": "Full avalanche, q independent of energy",
+      "de": "Volle Lawine, q energieunabhängig"
+     }
+    },
+    {
+     "left": {
+      "fr": "Décharge spontanée",
+      "en": "Spontaneous discharge",
+      "de": "Spontane Entladung"
+     },
+     "right": {
+      "fr": "Aucune détection possible",
+      "en": "No detection possible",
+      "de": "Kein Nachweis möglich"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0014",
+   "chapter": {
+    "fr": "Détecteurs à gaz",
+    "en": "Gas detectors",
+    "de": "Gasdetektoren"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Seuls les régimes où le signal reste lié à l’énergie (chambre d’ionisation, proportionnel) permettent la dosimétrie.",
+    "en": "Only regimes in which the signal stays linked to energy (ionisation chamber, proportional) allow dosimetry.",
+    "de": "Nur Bereiche, in denen das Signal energieabhängig bleibt (Ionisationskammer, Proportionalbereich), erlauben Dosimetrie."
+   },
+   "stem": {
+    "fr": "Détecteurs à gaz : quelles propositions sont exactes ?",
+    "en": "Gas detectors: which statements are correct?",
+    "de": "Gasdetektoren: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "La chambre d’ionisation fonctionne avec des tensions de quelques dizaines à quelques centaines de volts.",
+     "en": "The ionisation chamber works with voltages of tens to a few hundred volts.",
+     "de": "Die Ionisationskammer arbeitet mit Spannungen von einigen zehn bis einigen hundert Volt."
+    },
+    {
+     "fr": "Un compteur proportionnel peut servir de dosimètre.",
+     "en": "A proportional counter can serve as a dosimeter.",
+     "de": "Ein Proportionalzähler kann als Dosimeter dienen."
+    },
+    {
+     "fr": "Le compteur Geiger-Müller a un temps mort très court, de l’ordre de la nanoseconde.",
+     "en": "The Geiger-Müller counter has a very short dead time, about a nanosecond.",
+     "de": "Das Geiger-Müller-Zählrohr hat eine sehr kurze Totzeit im Nanosekundenbereich."
+    },
+    {
+     "fr": "Le compteur Geiger-Müller est l’outil de choix pour rechercher une contamination.",
+     "en": "The Geiger-Müller counter is the tool of choice to search for contamination.",
+     "de": "Das Geiger-Müller-Zählrohr ist das Mittel der Wahl zur Kontaminationssuche."
+    },
+    {
+     "fr": "Dans la chambre à fils, chaque fil joue le rôle d’anode et permet de localiser la particule.",
+     "en": "In the wire chamber, each wire acts as an anode and allows the particle to be localised.",
+     "de": "In der Drahtkammer wirkt jeder Draht als Anode und erlaubt die Lokalisation des Teilchens."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "60 à 300 V.",
+     "en": "60 to 300 V.",
+     "de": "60 bis 300 V."
+    },
+    {
+     "fr": "Son signal est proportionnel à l’énergie transférée.",
+     "en": "Its signal is proportional to the transferred energy.",
+     "de": "Sein Signal ist proportional zur übertragenen Energie."
+    },
+    {
+     "fr": "Il est long, environ 100 µs.",
+     "en": "It is long, about 100 µs.",
+     "de": "Sie ist lang, etwa 100 µs."
+    },
+    {
+     "fr": "Très sensible aux faibles activités.",
+     "en": "Very sensitive to low activities.",
+     "de": "Sehr empfindlich für geringe Aktivitäten."
+    },
+    {
+     "fr": "Chaque fil a son amplificateur ; résolution ≈ 0,6 mm.",
+     "en": "Each wire has its amplifier; resolution ≈ 0.6 mm.",
+     "de": "Jeder Draht hat seinen Verstärker; Auflösung ≈ 0,6 mm."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0015",
+   "chapter": {
+    "fr": "Détecteurs à gaz",
+    "en": "Gas detectors",
+    "de": "Gasdetektoren"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Dans ce cas particulier, nombre de coups × énergie connue par particule donne l’énergie ; mais en général (spectre inconnu) le GM ne mesure pas l’énergie.",
+    "en": "In this special case, counts × known energy per particle gives the energy; but in general (unknown spectrum) the GM does not measure energy.",
+    "de": "In diesem Sonderfall ergibt Impulszahl × bekannte Energie pro Teilchen die Energie; allgemein (unbekanntes Spektrum) misst das GM-Rohr keine Energie."
+   },
+   "statement": {
+    "fr": "Si l’on connaît parfaitement la nature et l’énergie de chaque particule d’une émission, un compteur Geiger-Müller peut permettre d’estimer l’énergie déposée.",
+    "en": "If the nature and energy of each particle of an emission are perfectly known, a Geiger-Müller counter can allow the deposited energy to be estimated.",
+    "de": "Sind Art und Energie jedes Teilchens einer Emission genau bekannt, kann ein Geiger-Müller-Zähler eine Abschätzung der deponierten Energie erlauben."
+   },
+   "answer": true
+  },
+  {
+   "id": "biophysique-16-0016",
+   "chapter": {
+    "fr": "Détecteurs à semi-conducteurs",
+    "en": "Semiconductor detectors",
+    "de": "Halbleiterdetektoren"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Semi-conducteur = chambre d’ionisation solide : dense, 3 eV par paire, bonne résolution en énergie ; base des dosimètres électroniques.",
+    "en": "Semiconductor = solid ionisation chamber: dense, 3 eV per pair, good energy resolution; basis of electronic dosimeters.",
+    "de": "Halbleiter = feste Ionisationskammer: dicht, 3 eV pro Paar, gute Energieauflösung; Grundlage elektronischer Dosimeter."
+   },
+   "stem": {
+    "fr": "Détecteurs à semi-conducteurs : quelles propositions sont exactes ?",
+    "en": "Semiconductor detectors: which statements are correct?",
+    "de": "Halbleiterdetektoren: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Un semi-conducteur de type n est dopé par des atomes pentavalents comme le phosphore.",
+     "en": "An n-type semiconductor is doped with pentavalent atoms such as phosphorus.",
+     "de": "Ein n-Halbleiter ist mit fünfwertigen Atomen wie Phosphor dotiert."
+    },
+    {
+     "fr": "Un semi-conducteur de type p est dopé par du gallium ou de l’aluminium.",
+     "en": "A p-type semiconductor is doped with gallium or aluminium.",
+     "de": "Ein p-Halbleiter ist mit Gallium oder Aluminium dotiert."
+    },
+    {
+     "fr": "La polarisation inverse réduit l’épaisseur de la zone dépeuplée.",
+     "en": "Reverse bias reduces the thickness of the depleted zone.",
+     "de": "Die Sperrpolung verringert die Dicke der Verarmungszone."
+    },
+    {
+     "fr": "Créer une paire de charges coûte environ dix fois moins d’énergie que dans un gaz.",
+     "en": "Creating a charge pair costs about ten times less energy than in a gas.",
+     "de": "Die Erzeugung eines Ladungspaars kostet etwa zehnmal weniger Energie als im Gas."
+    },
+    {
+     "fr": "Leur résolution en énergie est moins bonne que celle des compteurs à gaz.",
+     "en": "Their energy resolution is worse than that of gas counters.",
+     "de": "Ihre Energieauflösung ist schlechter als die von Gaszählern."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "P, As, Sb : un électron excédentaire libre.",
+     "en": "P, As, Sb: one free extra electron.",
+     "de": "P, As, Sb: ein freies Überschusselektron."
+    },
+    {
+     "fr": "Impuretés trivalentes → trous.",
+     "en": "Trivalent impurities → holes.",
+     "de": "Dreiwertige Fremdatome → Löcher."
+    },
+    {
+     "fr": "Elle l’augmente.",
+     "en": "It increases it.",
+     "de": "Sie vergrößert sie."
+    },
+    {
+     "fr": "≈ 3 eV contre ≈ 30 eV.",
+     "en": "≈ 3 eV versus ≈ 30 eV.",
+     "de": "≈ 3 eV gegenüber ≈ 30 eV."
+    },
+    {
+     "fr": "Plus de charges par unité d’énergie → meilleure résolution.",
+     "en": "More charges per unit energy → better resolution.",
+     "de": "Mehr Ladungen pro Energieeinheit → bessere Auflösung."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0017",
+   "chapter": {
+    "fr": "Détecteurs à semi-conducteurs",
+    "en": "Semiconductor detectors",
+    "de": "Halbleiterdetektoren"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Ils reposent sur des semi-conducteurs (diodes) miniaturisés et un microprocesseur.",
+    "en": "They rely on miniaturised semiconductors (diodes) and a microprocessor.",
+    "de": "Sie beruhen auf miniaturisierten Halbleitern (Dioden) und einem Mikroprozessor."
+   },
+   "front": {
+    "fr": "Pourquoi parle-t-on de dosimétrie « active » pour les dosimètres électroniques ?",
+    "en": "Why is electronic dosimetry called “active”?",
+    "de": "Warum spricht man bei elektronischen Dosimetern von „aktiver“ Dosimetrie?"
+   },
+   "back": {
+    "fr": "Parce qu’ils affichent la dose et le débit en temps réel et déclenchent une alarme au-delà d’un seuil programmable, au lieu d’être lus a posteriori.",
+    "en": "Because they display dose and dose rate in real time and sound an alarm beyond a programmable threshold, instead of being read afterwards.",
+    "de": "Weil sie Dosis und Dosisleistung in Echtzeit anzeigen und oberhalb einer programmierbaren Schwelle Alarm geben, statt nachträglich ausgewertet zu werden."
+   }
+  },
+  {
+   "id": "biophysique-16-0018",
+   "chapter": {
+    "fr": "Détecteurs à scintillation solide",
+    "en": "Solid scintillation detectors",
+    "de": "Festkörper-Szintillationsdetektoren"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Lumière de scintillation → électrons → multiplication → impulsion → amplification proportionnelle → tri par amplitude.",
+    "en": "Scintillation light → electrons → multiplication → pulse → proportional amplification → sorting by amplitude.",
+    "de": "Szintillationslicht → Elektronen → Vervielfachung → Impuls → proportionale Verstärkung → Sortierung nach Amplitude."
+   },
+   "prompt": {
+    "fr": "Remettez dans l’ordre la chaîne d’un détecteur à scintillation solide, depuis le photon γ.",
+    "en": "Put in order the chain of a solid-scintillation detector, starting from the γ photon.",
+    "de": "Ordnen Sie die Kette eines Festszintillationsdetektors, beginnend beim γ-Photon."
+   },
+   "steps": [
+    {
+     "fr": "Cristal NaI(Tl)",
+     "en": "NaI(Tl) crystal",
+     "de": "NaI(Tl)-Kristall"
+    },
+    {
+     "fr": "Photocathode",
+     "en": "Photocathode",
+     "de": "Photokathode"
+    },
+    {
+     "fr": "Dynodes",
+     "en": "Dynodes",
+     "de": "Dynoden"
+    },
+    {
+     "fr": "Anode",
+     "en": "Anode",
+     "de": "Anode"
+    },
+    {
+     "fr": "Amplificateur linéaire",
+     "en": "Linear amplifier",
+     "de": "Linearverstärker"
+    },
+    {
+     "fr": "Sélecteur d’amplitude",
+     "en": "Pulse-height selector",
+     "de": "Impulshöhenanalysator"
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0019",
+   "chapter": {
+    "fr": "Détecteurs à scintillation solide",
+    "en": "Solid scintillation detectors",
+    "de": "Festkörper-Szintillationsdetektoren"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le nombre de photons de scintillation est proportionnel à l’énergie absorbée.",
+    "en": "The number of scintillation photons is proportional to the absorbed energy.",
+    "de": "Die Zahl der Szintillationsphotonen ist proportional zur absorbierten Energie."
+   },
+   "prompt": {
+    "fr": "Un γ de 364 keV est totalement absorbé dans un cristal NaI(Tl). Avec environ 40 eV par photon de scintillation, combien de photons de scintillation sont produits ?",
+    "en": "A 364 keV γ is fully absorbed in a NaI(Tl) crystal. With about 40 eV per scintillation photon, how many scintillation photons are produced?",
+    "de": "Ein 364-keV-γ wird vollständig in einem NaI(Tl)-Kristall absorbiert. Bei etwa 40 eV pro Szintillationsphoton: Wie viele Szintillationsphotonen entstehen?"
+   },
+   "answer": 9100,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "n = 364 000 eV / 40 eV = 9 100 photons.",
+    "en": "n = 364,000 eV / 40 eV = 9,100 photons.",
+    "de": "n = 364 000 eV / 40 eV = 9 100 Photonen."
+   }
+  },
+  {
+   "id": "biophysique-16-0020",
+   "chapter": {
+    "fr": "Détecteurs à scintillation solide",
+    "en": "Solid scintillation detectors",
+    "de": "Festkörper-Szintillationsdetektoren"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les multiplications se succèdent : on élève le facteur par dynode à la puissance du nombre de dynodes.",
+    "en": "Multiplications are successive: raise the per-dynode factor to the power of the number of dynodes.",
+    "de": "Die Vervielfachungen folgen aufeinander: Faktor pro Dynode hoch Zahl der Dynoden."
+   },
+   "prompt": {
+    "fr": "Un PM possède 10 dynodes, chacune multipliant le nombre d’électrons par 4. Quel est son gain total ?",
+    "en": "A PM has 10 dynodes, each multiplying the number of electrons by 4. What is its total gain?",
+    "de": "Ein PM hat 10 Dynoden, jede vervielfacht die Elektronenzahl um 4. Wie groß ist die Gesamtverstärkung?"
+   },
+   "answer": 1048576,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Gain = 4¹⁰ = 1 048 576 ≈ 10⁶.",
+    "en": "Gain = 4¹⁰ = 1,048,576 ≈ 10⁶.",
+    "de": "Verstärkung = 4¹⁰ = 1 048 576 ≈ 10⁶."
+   }
+  },
+  {
+   "id": "biophysique-16-0021",
+   "chapter": {
+    "fr": "Spectrométrie gamma et applications",
+    "en": "Gamma spectrometry and applications",
+    "de": "Gammaspektrometrie und Anwendungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La fenêtre ± 10 % centrée sur le pic sélectionne les photons directs totalement absorbés ; c’est le compromis sensibilité/spécificité.",
+    "en": "The ± 10% window centred on the peak selects fully absorbed direct photons; it is the sensitivity/specificity trade-off.",
+    "de": "Das auf den Peak zentrierte ± 10-%-Fenster wählt vollständig absorbierte direkte Photonen aus; Kompromiss Empfindlichkeit/Spezifität."
+   },
+   "stem": {
+    "fr": "Spectre gamma d’un émetteur monoénergétique mesuré par scintillation solide : quelles propositions sont exactes ?",
+    "en": "Gamma spectrum of a monoenergetic emitter measured by solid scintillation: which statements are correct?",
+    "de": "Gammaspektrum eines monoenergetischen Strahlers, mit Festszintillation gemessen: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Le pic photoélectrique correspond à l’absorption totale de l’énergie du photon.",
+     "en": "The photopeak corresponds to total absorption of the photon’s energy.",
+     "de": "Der Photopeak entspricht der Totalabsorption der Photonenenergie."
+    },
+    {
+     "fr": "Une absorption totale peut résulter de plusieurs effets Compton successifs dans le cristal.",
+     "en": "Total absorption can result from several successive Compton events in the crystal.",
+     "de": "Totalabsorption kann aus mehreren aufeinanderfolgenden Compton-Stößen im Kristall resultieren."
+    },
+    {
+     "fr": "Le fond Compton s’étend jusqu’à l’énergie du photon incident.",
+     "en": "The Compton continuum extends up to the incident photon energy.",
+     "de": "Das Compton-Kontinuum reicht bis zur Energie des einfallenden Photons."
+    },
+    {
+     "fr": "Dans le spectre réel, le pic est élargi par les fluctuations statistiques de la chaîne.",
+     "en": "In the real spectrum, the peak is widened by statistical fluctuations in the chain.",
+     "de": "Im realen Spektrum wird der Peak durch statistische Schwankungen der Kette verbreitert."
+    },
+    {
+     "fr": "Élargir la fenêtre de comptage améliore la qualité des images scintigraphiques.",
+     "en": "Widening the counting window improves scintigraphic image quality.",
+     "de": "Ein breiteres Zählfenster verbessert die Qualität szintigraphischer Bilder."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Énergie absorbée = énergie incidente.",
+     "en": "Absorbed energy = incident energy.",
+     "de": "Absorbierte Energie = Einfallsenergie."
+    },
+    {
+     "fr": "Plusieurs Compton peuvent finir par tout absorber.",
+     "en": "Several Compton events may end up absorbing everything.",
+     "de": "Mehrere Compton-Stöße können schließlich alles absorbieren."
+    },
+    {
+     "fr": "Il s’arrête au front Compton (choc de plein fouet), inférieur à l’énergie incidente.",
+     "en": "It stops at the Compton edge (head-on collision), below the incident energy.",
+     "de": "Es endet an der Compton-Kante (Frontalstoß), unterhalb der Einfallsenergie."
+    },
+    {
+     "fr": "Chaque maillon ajoute une dispersion.",
+     "en": "Each link adds dispersion.",
+     "de": "Jedes Glied fügt Streuung hinzu."
+    },
+    {
+     "fr": "Plus de diffusé est compté : images dégradées (gain en sensibilité seulement).",
+     "en": "More scatter is counted: degraded images (gain in sensitivity only).",
+     "de": "Mehr Streustrahlung wird gezählt: schlechtere Bilder (nur Empfindlichkeitsgewinn)."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0022",
+   "chapter": {
+    "fr": "Spectrométrie gamma et applications",
+    "en": "Gamma spectrometry and applications",
+    "de": "Gammaspektrometrie und Anwendungen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La fenêtre est centrée sur l’énergie du pic photoélectrique.",
+    "en": "The window is centred on the photopeak energy.",
+    "de": "Das Fenster ist auf die Photopeak-Energie zentriert."
+   },
+   "prompt": {
+    "fr": "Pour le ⁹⁹ᵐTc (140 keV), on règle une fenêtre de ± 10 % centrée sur le pic. Quelle est la borne supérieure de la fenêtre (keV) ?",
+    "en": "For ⁹⁹ᵐTc (140 keV) a ± 10% window centred on the peak is set. What is the upper limit of the window (keV)?",
+    "de": "Für ⁹⁹ᵐTc (140 keV) wird ein ± 10-%-Fenster um den Peak eingestellt. Wie lautet die obere Fenstergrenze (keV)?"
+   },
+   "answer": 154,
+   "unit": "keV",
+   "tol": 0.005,
+   "steps": {
+    "fr": "10 % de 140 = 14 keV ; fenêtre [126 ; 154] keV.",
+    "en": "10% of 140 = 14 keV; window [126; 154] keV.",
+    "de": "10 % von 140 = 14 keV; Fenster [126; 154] keV."
+   }
+  },
+  {
+   "id": "biophysique-16-0023",
+   "chapter": {
+    "fr": "Spectrométrie gamma et applications",
+    "en": "Gamma spectrometry and applications",
+    "de": "Gammaspektrometrie und Anwendungen"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Le puits entoure presque totalement la source (≈ 4π) ; la sonde vise une région ; la caméra localise chaque impact.",
+    "en": "The well almost fully surrounds the source (≈ 4π); the probe targets a region; the camera locates each impact.",
+    "de": "Das Bohrloch umgibt die Quelle fast vollständig (≈ 4π); die Sonde zielt auf eine Region; die Kamera lokalisiert jeden Treffer."
+   },
+   "prompt": {
+    "fr": "Associez chaque dispositif à scintillation solide à son usage.",
+    "en": "Match each solid-scintillation device to its use.",
+    "de": "Ordnen Sie jedes Festszintillationsgerät seiner Anwendung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Compteur à cristal puits",
+      "en": "Well counter",
+      "de": "Bohrlochzähler"
+     },
+     "right": {
+      "fr": "Mesure in vitro d’un tube de prélèvement",
+      "en": "In vitro measurement of a sample tube",
+      "de": "In-vitro-Messung eines Probenröhrchens"
+     }
+    },
+    {
+     "left": {
+      "fr": "Sonde externe collimatée",
+      "en": "Collimated external probe",
+      "de": "Kollimierte externe Sonde"
+     },
+     "right": {
+      "fr": "Fixation d’iode radioactif par la thyroïde",
+      "en": "Thyroid uptake of radioiodine",
+      "de": "Radioiodaufnahme der Schilddrüse"
+     }
+    },
+    {
+     "left": {
+      "fr": "Gammacaméra",
+      "en": "Gamma camera",
+      "de": "Gammakamera"
+     },
+     "right": {
+      "fr": "Image de la répartition d’un traceur",
+      "en": "Image of a tracer’s distribution",
+      "de": "Bild der Tracerverteilung"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0024",
+   "chapter": {
+    "fr": "Détecteurs à scintillation liquide",
+    "en": "Liquid scintillation detectors",
+    "de": "Flüssigszintillationsdetektoren"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Source dans le détecteur, deux scintillateurs (PPO puis POPOP), correction du quenching par rapport de canaux et gamme étalon.",
+    "en": "Source inside the detector, two scintillators (PPO then POPOP), quench correction by channel ratio and standard series.",
+    "de": "Quelle im Detektor, zwei Szintillatoren (PPO, dann POPOP), Quenchkorrektur über Kanalverhältnis und Eichreihe."
+   },
+   "stem": {
+    "fr": "Scintillation liquide : quelles propositions sont exactes ?",
+    "en": "Liquid scintillation: which statements are correct?",
+    "de": "Flüssigszintillation: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Elle est adaptée au comptage du tritium et du carbone 14.",
+     "en": "It is suited to counting tritium and carbon-14.",
+     "de": "Sie eignet sich zur Zählung von Tritium und Kohlenstoff-14."
+    },
+    {
+     "fr": "L’échantillon est placé à distance du liquide scintillant pour éviter le quenching.",
+     "en": "The sample is kept away from the scintillating liquid to avoid quenching.",
+     "de": "Die Probe wird vom Szintillator ferngehalten, um Quenching zu vermeiden."
+    },
+    {
+     "fr": "Le quenching décale le spectre vers les faibles amplitudes.",
+     "en": "Quenching shifts the spectrum towards low amplitudes.",
+     "de": "Quenching verschiebt das Spektrum zu kleinen Amplituden."
+    },
+    {
+     "fr": "Plus un échantillon est quenché, plus le rapport fenêtre haute/fenêtre basse augmente.",
+     "en": "The more quenched a sample, the higher the high/low window ratio.",
+     "de": "Je stärker gequencht, desto größer das Verhältnis oberes/unteres Fenster."
+    },
+    {
+     "fr": "On utilise des fenêtres étroites car le spectre β⁻ est un spectre de raies.",
+     "en": "Narrow windows are used because the β⁻ spectrum is a line spectrum.",
+     "de": "Man nutzt enge Fenster, da das β⁻-Spektrum ein Linienspektrum ist."
+    }
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Émetteurs β⁻ très mous : ³H (Emax 18 keV), ¹⁴C (156 keV).",
+     "en": "Very soft β⁻ emitters: ³H (Emax 18 keV), ¹⁴C (156 keV).",
+     "de": "Sehr weiche β⁻-Strahler: ³H (Emax 18 keV), ¹⁴C (156 keV)."
+    },
+    {
+     "fr": "Au contraire, l’échantillon est dissous dans le liquide (contre l’auto-absorption).",
+     "en": "On the contrary, the sample is dissolved in the liquid (against self-absorption).",
+     "de": "Im Gegenteil, die Probe wird im Szintillator gelöst (gegen Selbstabsorption)."
+    },
+    {
+     "fr": "Moins de lumière par β → impulsions plus petites.",
+     "en": "Less light per β → smaller pulses.",
+     "de": "Weniger Licht pro β → kleinere Impulse."
+    },
+    {
+     "fr": "Le rapport diminue.",
+     "en": "The ratio decreases.",
+     "de": "Das Verhältnis sinkt."
+    },
+    {
+     "fr": "Le spectre β est continu → fenêtres larges.",
+     "en": "The β spectrum is continuous → wide windows.",
+     "de": "Das β-Spektrum ist kontinuierlich → breite Fenster."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-16-0025",
+   "chapter": {
+    "fr": "Détecteurs thermoluminescents",
+    "en": "Thermoluminescent detectors",
+    "de": "Thermolumineszenzdetektoren"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La lumière n’est émise qu’au chauffage, lors de la lecture ultérieure ; la lecture en temps réel est le propre des dosimètres électroniques à semi-conducteurs.",
+    "en": "Light is emitted only on heating, at later readout; real-time reading is the feature of electronic semiconductor dosimeters.",
+    "de": "Licht wird erst beim Erhitzen während der späteren Auslesung emittiert; Echtzeitablesung ist das Merkmal elektronischer Halbleiterdosimeter."
+   },
+   "statement": {
+    "fr": "Dans un dosimètre thermoluminescent, la lumière est émise pendant l’irradiation, ce qui permet une lecture en temps réel.",
+    "en": "In a thermoluminescent dosimeter, light is emitted during irradiation, allowing real-time reading.",
+    "de": "Bei einem Thermolumineszenzdosimeter wird das Licht während der Bestrahlung emittiert, was eine Echtzeitablesung erlaubt."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-16-0026",
+   "chapter": {
+    "fr": "Détecteurs thermoluminescents",
+    "en": "Thermoluminescent detectors",
+    "de": "Thermolumineszenzdetektoren"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque détecteur a son créneau : GM pour détecter, chambre d’ionisation et TLD pour doser, scintillation liquide pour les β mous, semi-conducteur pour le temps réel.",
+    "en": "Each detector has its niche: GM to detect, ionisation chamber and TLD to measure dose, liquid scintillation for soft β, semiconductor for real time.",
+    "de": "Jeder Detektor hat seine Nische: GM zum Nachweis, Ionisationskammer und TLD zur Dosimetrie, Flüssigszintillation für weiche β, Halbleiter für Echtzeit."
+   },
+   "prompt": {
+    "fr": "Associez chaque situation au détecteur le plus adapté.",
+    "en": "Match each situation with the most suitable detector.",
+    "de": "Ordnen Sie jeder Situation den geeignetsten Detektor zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Rechercher une contamination sur une paillasse",
+      "en": "Searching for contamination on a bench",
+      "de": "Kontaminationssuche auf einem Labortisch"
+     },
+     "right": {
+      "fr": "Compteur Geiger-Müller",
+      "en": "Geiger-Müller counter",
+      "de": "Geiger-Müller-Zählrohr"
+     }
+    },
+    {
+     "left": {
+      "fr": "Doser du ¹⁴C dans un échantillon biologique",
+      "en": "Assaying ¹⁴C in a biological sample",
+      "de": "¹⁴C-Bestimmung in einer biologischen Probe"
+     },
+     "right": {
+      "fr": "Scintillation liquide",
+      "en": "Liquid scintillation",
+      "de": "Flüssigszintillation"
+     }
+    },
+    {
+     "left": {
+      "fr": "Dose aux doigts en radiologie interventionnelle",
+      "en": "Finger dose in interventional radiology",
+      "de": "Fingerdosis in der interventionellen Radiologie"
+     },
+     "right": {
+      "fr": "Bague thermoluminescente",
+      "en": "Thermoluminescent ring",
+      "de": "Thermolumineszenz-Ringdosimeter"
+     }
+    },
+    {
+     "left": {
+      "fr": "Contrôler la dose délivrée par un appareil de radiothérapie",
+      "en": "Checking the dose delivered by a radiotherapy unit",
+      "de": "Dosiskontrolle eines Bestrahlungsgeräts"
+     },
+     "right": {
+      "fr": "Chambre d’ionisation",
+      "en": "Ionisation chamber",
+      "de": "Ionisationskammer"
+     }
+    },
+    {
+     "left": {
+      "fr": "Alarme de débit de dose pour un travailleur",
+      "en": "Dose-rate alarm for a worker",
+      "de": "Dosisleistungsalarm für einen Beschäftigten"
+     },
+     "right": {
+      "fr": "Dosimètre électronique à semi-conducteur",
+      "en": "Semiconductor electronic dosimeter",
+      "de": "Elektronisches Halbleiterdosimeter"
+     }
+    }
+   ]
+  }
+ ]
+}

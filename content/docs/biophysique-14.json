@@ -1,0 +1,2975 @@
+{
+ "id": "biophysique-14",
+ "file": "Biophysique (4e éd.) — Chapitre 14 — Radioactivité",
+ "collection": "livres",
+ "book": {
+  "id": "biophysique",
+  "title": "Biophysique (4e éd.)",
+  "n": 14
+ },
+ "subject": "physique",
+ "kind": "livre",
+ "title": {
+  "fr": "Radioactivité",
+  "en": "Radioactivity",
+  "de": "Radioaktivität"
+ },
+ "keypoints": [
+  {
+   "fr": "Nucléide ᴬ_Z X : A nucléons, Z protons, N = A − Z neutrons ; isotopes (même Z), isobares (même A), isotones (même N), isomères (même Z et A, énergie différente).",
+   "en": "Nuclide ᴬ_Z X: A nucleons, Z protons, N = A − Z neutrons; isotopes (same Z), isobars (same A), isotones (same N), isomers (same Z and A, different energy).",
+   "de": "Nuklid ᴬ_Z X: A Nukleonen, Z Protonen, N = A − Z Neutronen; Isotope (gleiches Z), Isobare (gleiches A), Isotone (gleiches N), Isomere (gleiches Z und A, andere Energie)."
+  },
+  {
+   "fr": "Excité : < 10⁻¹² s ; métastable : > 10⁻¹² s (⁹⁹ᵐTc).",
+   "en": "Excited: < 10⁻¹² s; metastable: > 10⁻¹² s (⁹⁹ᵐTc).",
+   "de": "Angeregt: < 10⁻¹² s; metastabil: > 10⁻¹² s (⁹⁹ᵐTc)."
+  },
+  {
+   "fr": "~275 noyaux stables, N ≈ Z pour les légers, plus de neutrons pour les lourds ; rien de stable au-delà de A = 209.",
+   "en": "~275 stable nuclei, N ≈ Z for light ones, more neutrons for heavy ones; nothing stable beyond A = 209.",
+   "de": "~275 stabile Kerne, N ≈ Z bei leichten, mehr Neutronen bei schweren; nichts stabil jenseits A = 209."
+  },
+  {
+   "fr": "N = N₀e^(−λt) ; T = ln 2/λ ; 10 périodes → ÷ 1 000 ; λ indépendant de la chimie et de la température.",
+   "en": "N = N₀e^(−λt); T = ln 2/λ; 10 half-lives → ÷ 1,000; λ independent of chemistry and temperature.",
+   "de": "N = N₀e^(−λt); T = ln 2/λ; 10 Halbwertszeiten → ÷ 1 000; λ unabhängig von Chemie und Temperatur."
+  },
+  {
+   "fr": "A = λN (Bq) ; 1 Ci = 3,7 × 10¹⁰ Bq ; nombre total de désintégrations = A₀/λ.",
+   "en": "A = λN (Bq); 1 Ci = 3.7 × 10¹⁰ Bq; total number of decays = A₀/λ.",
+   "de": "A = λN (Bq); 1 Ci = 3,7 × 10¹⁰ Bq; Gesamtzahl der Zerfälle = A₀/λ."
+  },
+  {
+   "fr": "Comptage poissonien : écart type = √(moyenne).",
+   "en": "Poisson counting: standard deviation = √(mean).",
+   "de": "Poisson-Zählung: Standardabweichung = √(Mittelwert)."
+  },
+  {
+   "fr": "Filiation : maximum du fils quand A₂ = A₁ ; équilibre séculaire si T₁ ≫ T₂ ; générateur ⁹⁹Mo (67 h) → ⁹⁹ᵐTc (6 h).",
+   "en": "Filiation: daughter maximum when A₂ = A₁; secular equilibrium if T₁ ≫ T₂; ⁹⁹Mo (67 h) → ⁹⁹ᵐTc (6 h) generator.",
+   "de": "Mutter-Tochter: Tochtermaximum bei A₂ = A₁; säkulares Gleichgewicht bei T₁ ≫ T₂; Generator ⁹⁹Mo (67 h) → ⁹⁹ᵐTc (6 h)."
+  },
+  {
+   "fr": "α : noyaux lourds, raies 4–8 MeV, arrêtés par une feuille de papier, dangereux si ingérés.",
+   "en": "α: heavy nuclei, 4–8 MeV lines, stopped by a sheet of paper, dangerous if ingested.",
+   "de": "α: schwere Kerne, Linien 4–8 MeV, von Papier gestoppt, gefährlich bei Inkorporation."
+  },
+  {
+   "fr": "β⁻ : excès de neutrons, spectre continu, Ē ≈ Emax/3 ; souvent suivi de γ (scintigraphie).",
+   "en": "β⁻: neutron excess, continuous spectrum, Ē ≈ Emax/3; often followed by γ (scintigraphy).",
+   "de": "β⁻: Neutronenüberschuss, kontinuierliches Spektrum, Ē ≈ Emax/3; oft gefolgt von γ (Szintigrafie)."
+  },
+  {
+   "fr": "β⁺ : excès de protons ; annihilation → 2 photons de 511 keV opposés (TEP) ; ¹⁸F ≈ 110 min.",
+   "en": "β⁺: proton excess; annihilation → 2 opposite 511 keV photons (PET); ¹⁸F ≈ 110 min.",
+   "de": "β⁺: Protonenüberschuss; Annihilation → 2 entgegengesetzte 511-keV-Photonen (PET); ¹⁸F ≈ 110 min."
+  },
+  {
+   "fr": "Capture électronique : même fils que β⁺, noyaux lourds ; X + Auger ; ¹²³I, ¹¹¹In, ⁶⁷Ga.",
+   "en": "Electron capture: same daughter as β⁺, heavy nuclei; X-rays + Auger; ¹²³I, ¹¹¹In, ⁶⁷Ga.",
+   "de": "Elektroneneinfang: gleiche Tochter wie β⁺, schwere Kerne; Röntgen + Auger; ¹²³I, ¹¹¹In, ⁶⁷Ga."
+  },
+  {
+   "fr": "Naturel : familles Th (4n), U-Ra (4n+2), U-Ac (4n+3), ⁴⁰K, ³H, ¹⁴C (datation ≤ ~45 000 ans).",
+   "en": "Natural: Th (4n), U-Ra (4n+2), U-Ac (4n+3) families, ⁴⁰K, ³H, ¹⁴C (dating ≤ ~45,000 years).",
+   "de": "Natürlich: Reihen Th (4n), U-Ra (4n+2), U-Ac (4n+3), ⁴⁰K, ³H, ¹⁴C (Datierung ≤ ~45 000 Jahre)."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "Radioactivité",
+   "en": "Radioactivity",
+   "de": "Radioaktivität"
+  },
+  "intro": {
+   "fr": "La radioactivité est la transformation spontanée d’un noyau instable. Ce chapitre décrit le noyau et sa stabilité, la loi de décroissance (constante radioactive, période, activité), les filiations utilisées dans les générateurs, puis les grands types d’émission (α, β⁻, β⁺, capture électronique, γ) qui conditionnent l’usage diagnostique et thérapeutique des radioéléments et la radioprotection.",
+   "en": "Radioactivity is the spontaneous transformation of an unstable nucleus. This chapter describes the nucleus and its stability, the decay law (decay constant, half-life, activity), the filiations used in generators, then the main types of emission (α, β⁻, β⁺, electron capture, γ) that govern the diagnostic and therapeutic use of radionuclides and radiation protection.",
+   "de": "Radioaktivität ist die spontane Umwandlung eines instabilen Kerns. Dieses Kapitel beschreibt den Kern und seine Stabilität, das Zerfallsgesetz (Zerfallskonstante, Halbwertszeit, Aktivität), die in Generatoren genutzten Mutter-Tochter-Beziehungen und die Hauptzerfallsarten (α, β⁻, β⁺, Elektroneneinfang, γ), die diagnostische und therapeutische Nutzung sowie Strahlenschutz bestimmen."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Repères historiques et structure du noyau",
+     "en": "Historical landmarks and structure of the nucleus",
+     "de": "Geschichte und Aufbau des Atomkerns"
+    },
+    "blocks": [
+     {
+      "t": "timeline",
+      "title": {
+       "fr": "De la découverte aux applications",
+       "en": "From discovery to applications",
+       "de": "Von der Entdeckung zur Anwendung"
+      },
+      "events": [
+       {
+        "date": "1896",
+        "text": {
+         "fr": "Becquerel observe des « rayons uraniques » émis par les sels d’uranium",
+         "en": "Becquerel observes ‘uranic rays’ emitted by uranium salts",
+         "de": "Becquerel beobachtet „Uranstrahlen“ aus Uransalzen"
+        }
+       },
+       {
+        "date": "1898",
+        "text": {
+         "fr": "Pierre et Marie Curie les étudient ; Marie Curie forge le mot « radioactivité »",
+         "en": "Pierre and Marie Curie study them; Marie Curie coins the word ‘radioactivity’",
+         "de": "Pierre und Marie Curie untersuchen sie; Marie Curie prägt den Begriff „Radioaktivität“"
+        }
+       },
+       {
+        "date": "1934",
+        "text": {
+         "fr": "Irène et Frédéric Joliot-Curie créent la première radioactivité artificielle",
+         "en": "Irène and Frédéric Joliot-Curie create the first artificial radioactivity",
+         "de": "Irène und Frédéric Joliot-Curie erzeugen die erste künstliche Radioaktivität"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le noyau est fait de nucléons : protons (charge +e) et neutrons (neutres). Un nucléide est défini par son nombre de masse A (total des nucléons) et son numéro atomique Z (nombre de protons, qui fixe l’élément chimique et le nombre d’électrons de l’atome neutre). Le nombre de neutrons vaut N = A − Z. On écrit ᴬ_Z X, ou simplement ᴬX puisque le symbole donne Z : ¹³¹I est un iode (Z = 53) à 78 neutrons.",
+       "en": "The nucleus is made of nucleons: protons (charge +e) and neutrons (neutral). A nuclide is defined by its mass number A (total nucleons) and atomic number Z (number of protons, which fixes the chemical element and the number of electrons of the neutral atom). The neutron number is N = A − Z. One writes ᴬ_Z X, or simply ᴬX since the symbol gives Z: ¹³¹I is an iodine (Z = 53) with 78 neutrons.",
+       "de": "Der Kern besteht aus Nukleonen: Protonen (Ladung +e) und Neutronen (neutral). Ein Nuklid ist durch seine Massenzahl A (Gesamtzahl der Nukleonen) und seine Ordnungszahl Z (Protonenzahl, die das Element und die Elektronenzahl des neutralen Atoms festlegt) bestimmt. Die Neutronenzahl ist N = A − Z. Man schreibt ᴬ_Z X oder einfach ᴬX, da das Symbol Z angibt: ¹³¹I ist ein Iod (Z = 53) mit 78 Neutronen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit « 131 − 53 = 78 protons » : il s’agit de 78 neutrons.",
+       "en": "⚠ The book writes ‘131 − 53 = 78 protons’: these are 78 neutrons.",
+       "de": "⚠ Das Buch schreibt „131 − 53 = 78 Protonen“: Es sind 78 Neutronen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Particule",
+        "en": "Particle",
+        "de": "Teilchen"
+       },
+       {
+        "fr": "Charge",
+        "en": "Charge",
+        "de": "Ladung"
+       },
+       {
+        "fr": "Masse (u)",
+        "en": "Mass (u)",
+        "de": "Masse (u)"
+       },
+       {
+        "fr": "Énergie de masse",
+        "en": "Rest energy",
+        "de": "Ruheenergie"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Proton",
+         "en": "Proton",
+         "de": "Proton"
+        },
+        {
+         "fr": "+1,6 × 10⁻¹⁹ C",
+         "en": "+1.6 × 10⁻¹⁹ C",
+         "de": "+1,6 × 10⁻¹⁹ C"
+        },
+        {
+         "fr": "≈ 1,007",
+         "en": "≈ 1.007",
+         "de": "≈ 1,007"
+        },
+        {
+         "fr": "≈ 938 MeV",
+         "en": "≈ 938 MeV",
+         "de": "≈ 938 MeV"
+        }
+       ],
+       [
+        {
+         "fr": "Neutron",
+         "en": "Neutron",
+         "de": "Neutron"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "≈ 1,009",
+         "en": "≈ 1.009",
+         "de": "≈ 1,009"
+        },
+        {
+         "fr": "≈ 940 MeV",
+         "en": "≈ 940 MeV",
+         "de": "≈ 940 MeV"
+        }
+       ],
+       [
+        {
+         "fr": "Électron",
+         "en": "Electron",
+         "de": "Elektron"
+        },
+        {
+         "fr": "−1,6 × 10⁻¹⁹ C",
+         "en": "−1.6 × 10⁻¹⁹ C",
+         "de": "−1,6 × 10⁻¹⁹ C"
+        },
+        {
+         "fr": "≈ 0,00055",
+         "en": "≈ 0.00055",
+         "de": "≈ 0,00055"
+        },
+        {
+         "fr": "0,511 MeV",
+         "en": "0.511 MeV",
+         "de": "0,511 MeV"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Unités : 1 u (unité de masse atomique) = 1,66 × 10⁻²⁷ kg ; par E = mc², 1 MeV équivaut à environ 1,78 × 10⁻³⁰ kg. Le neutron est un peu plus lourd que le proton ; l’électron pèse environ 1 840 fois moins.",
+       "en": "Units: 1 u (atomic mass unit) = 1.66 × 10⁻²⁷ kg; by E = mc², 1 MeV is equivalent to about 1.78 × 10⁻³⁰ kg. The neutron is slightly heavier than the proton; the electron is about 1,840 times lighter.",
+       "de": "Einheiten: 1 u (atomare Masseneinheit) = 1,66 × 10⁻²⁷ kg; über E = mc² entspricht 1 MeV etwa 1,78 × 10⁻³⁰ kg. Das Neutron ist etwas schwerer als das Proton; das Elektron etwa 1 840-mal leichter."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Famille",
+        "en": "Family",
+        "de": "Familie"
+       },
+       {
+        "fr": "Point commun",
+        "en": "Shared number",
+        "de": "Gemeinsame Größe"
+       },
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Isotopes",
+         "en": "Isotopes",
+         "de": "Isotope"
+        },
+        {
+         "fr": "même Z (même élément, même chimie)",
+         "en": "same Z (same element, same chemistry)",
+         "de": "gleiches Z (gleiches Element, gleiche Chemie)"
+        },
+        {
+         "fr": "¹²³I, ¹²⁷I (stable), ¹³¹I",
+         "en": "¹²³I, ¹²⁷I (stable), ¹³¹I",
+         "de": "¹²³I, ¹²⁷I (stabil), ¹³¹I"
+        }
+       ],
+       [
+        {
+         "fr": "Isobares",
+         "en": "Isobars",
+         "de": "Isobare"
+        },
+        {
+         "fr": "même A",
+         "en": "same A",
+         "de": "gleiches A"
+        },
+        {
+         "fr": "¹⁴C et ¹⁴N",
+         "en": "¹⁴C and ¹⁴N",
+         "de": "¹⁴C und ¹⁴N"
+        }
+       ],
+       [
+        {
+         "fr": "Isotones",
+         "en": "Isotones",
+         "de": "Isotone"
+        },
+        {
+         "fr": "même N",
+         "en": "same N",
+         "de": "gleiches N"
+        },
+        {
+         "fr": "¹³C et ¹⁴N (7 neutrons)",
+         "en": "¹³C and ¹⁴N (7 neutrons)",
+         "de": "¹³C und ¹⁴N (7 Neutronen)"
+        }
+       ],
+       [
+        {
+         "fr": "Isomères",
+         "en": "Isomers",
+         "de": "Isomere"
+        },
+        {
+         "fr": "même Z et A, niveau d’énergie différent",
+         "en": "same Z and A, different energy level",
+         "de": "gleiches Z und A, anderes Energieniveau"
+        },
+        {
+         "fr": "⁹⁹ᵐTc et ⁹⁹Tc",
+         "en": "⁹⁹ᵐTc and ⁹⁹Tc",
+         "de": "⁹⁹ᵐTc und ⁹⁹Tc"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "isotoPe = même nombre de Protons ; isobAre = même A ; isotoNe = même nombre de Neutrons.",
+       "en": "isotoPe = same number of Protons; isobAr = same A; isotoNe = same number of Neutrons.",
+       "de": "IsotoP = gleiche Protonenzahl; IsobAr = gleiches A; IsotoN = gleiche Neutronenzahl."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Forces nucléaires, états isomères et stabilité",
+     "en": "Nuclear forces, isomeric states and stability",
+     "de": "Kernkräfte, isomere Zustände und Stabilität"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux forces s’opposent dans le noyau : la répulsion électrostatique entre protons, en 1/d², et une attraction très intense mais de portée minuscule (~10⁻¹⁵ m) entre tous les nucléons. La radioactivité traduit un déséquilibre entre elles. Pour un même couple (Z, A), le noyau peut exister dans plusieurs niveaux d’énergie quantifiés, dits isomères.",
+       "en": "Two forces compete in the nucleus: electrostatic repulsion between protons, varying as 1/d², and a very strong but extremely short-range attraction (~10⁻¹⁵ m) between all nucleons. Radioactivity reflects an imbalance between them. For a given (Z, A) pair, the nucleus can exist at several quantised energy levels, called isomers.",
+       "de": "Im Kern stehen sich zwei Kräfte gegenüber: die elektrostatische Abstoßung zwischen Protonen (∝ 1/d²) und eine sehr starke, aber extrem kurzreichweitige Anziehung (~10⁻¹⁵ m) zwischen allen Nukleonen. Radioaktivität ist Ausdruck eines Ungleichgewichts zwischen ihnen. Bei gegebenem (Z, A) kann der Kern in mehreren quantisierten Energieniveaus existieren, den Isomeren."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "États d’un noyau de Z et A donnés",
+       "en": "States of a nucleus of given Z and A",
+       "de": "Zustände eines Kerns mit gegebenem Z und A"
+      },
+      "root": {
+       "fr": "Isomères",
+       "en": "Isomers",
+       "de": "Isomere"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Fondamental ᴬX : énergie minimale (pas forcément stable)",
+         "en": "Ground state ᴬX: minimum energy (not necessarily stable)",
+         "de": "Grundzustand ᴬX: minimale Energie (nicht unbedingt stabil)"
+        }
+       },
+       {
+        "label": {
+         "fr": "Excité ᴬX* : durée de vie < 10⁻¹² s",
+         "en": "Excited ᴬX*: lifetime < 10⁻¹² s",
+         "de": "Angeregt ᴬX*: Lebensdauer < 10⁻¹² s"
+        }
+       },
+       {
+        "label": {
+         "fr": "Métastable ᴬᵐX : durée de vie > 10⁻¹² s, jusqu’à des heures (⁹⁹ᵐTc : vie moyenne ≈ 8 h 40)",
+         "en": "Metastable ᴬᵐX: lifetime > 10⁻¹² s, up to hours (⁹⁹ᵐTc: mean life ≈ 8 h 40)",
+         "de": "Metastabil ᴬᵐX: Lebensdauer > 10⁻¹² s, bis zu Stunden (⁹⁹ᵐTc: mittlere Lebensdauer ≈ 8 h 40)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Parmi toutes les combinaisons de nucléons, très peu sont stables : environ 275 noyaux. Dans un diagramme N en fonction de Z, ils se rangent le long de N ≈ Z pour les éléments légers, puis s’en écartent (N ≈ 1,5 Z + 10 pour les lourds) car il faut davantage de neutrons pour « diluer » la répulsion des protons. Cette vallée de stabilité s’arrête vers le bismuth 209 : au-delà de A = 209, tout est instable. Les noyaux hors de cette zone, les radioéléments, se transforment spontanément, directement ou en plusieurs étapes, vers un noyau stable.",
+       "en": "Among all nucleon combinations, very few are stable: about 275 nuclei. In an N-versus-Z diagram they lie along N ≈ Z for light elements, then depart from it (N ≈ 1.5 Z + 10 for heavy ones) because more neutrons are needed to ‘dilute’ proton repulsion. This valley of stability ends near bismuth-209: beyond A = 209 everything is unstable. Nuclei outside this zone, the radionuclides, transform spontaneously, directly or in several steps, towards a stable nucleus.",
+       "de": "Unter allen Nukleonenkombinationen sind nur wenige stabil: etwa 275 Kerne. Im N-gegen-Z-Diagramm liegen sie bei leichten Elementen entlang N ≈ Z, dann weichen sie ab (N ≈ 1,5 Z + 10 bei schweren), weil mehr Neutronen nötig sind, um die Protonenabstoßung zu „verdünnen“. Dieses Stabilitätstal endet bei Bismut-209: Jenseits von A = 209 ist alles instabil. Kerne außerhalb, die Radionuklide, wandeln sich spontan, direkt oder über Zwischenschritte, in einen stabilen Kern um."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Vallée de stabilité et zones d’instabilité",
+       "en": "Valley of stability and instability zones",
+       "de": "Stabilitätstal und Instabilitätszonen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"260\" x2=\"560\" y2=\"260\" class=\"s\"/><line x1=\"60\" y1=\"260\" x2=\"60\" y2=\"20\" class=\"s\"/><line x1=\"60\" y1=\"260\" x2=\"260\" y2=\"60\" class=\"s\" stroke-dasharray=\"4,4\"/><path d=\"M60 260 C150 170 280 90 440 40\" class=\"s\" fill=\"none\" stroke-width=\"10\" opacity=\"0.35\"/><text class=\"t\" x=\"230\" y=\"55\" font-size=\"13\">N = Z</text><text class=\"t\" x=\"430\" y=\"30\" font-size=\"13\" data-k=\"a\"></text><text class=\"t\" x=\"120\" y=\"110\" font-size=\"13\" data-k=\"b\"></text><text class=\"t\" x=\"330\" y=\"200\" font-size=\"13\" data-k=\"c\"></text><text class=\"tm\" x=\"500\" y=\"285\" font-size=\"13\">Z</text><text class=\"tm\" x=\"30\" y=\"30\" font-size=\"13\">N</text></svg>",
+      "labels": {
+       "a": {
+        "fr": "zone A : trop lourds → α",
+        "en": "zone A: too heavy → α",
+        "de": "Zone A: zu schwer → α"
+       },
+       "b": {
+        "fr": "zone B : excès de n → β⁻",
+        "en": "zone B: n excess → β⁻",
+        "de": "Zone B: n-Überschuss → β⁻"
+       },
+       "c": {
+        "fr": "zone C : excès de p → β⁺, CE",
+        "en": "zone C: p excess → β⁺, EC",
+        "de": "Zone C: p-Überschuss → β⁺, EC"
+       }
+      },
+      "caption": {
+       "fr": "La bande grisée représente les noyaux stables ; elle s’incurve au-dessus de N = Z.",
+       "en": "The grey band represents stable nuclei; it bends above N = Z.",
+       "de": "Das graue Band zeigt stabile Kerne; es biegt sich über N = Z."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le bismuth 209, présenté comme dernier noyau stable, est en fait très faiblement radioactif (α, période ≈ 2 × 10¹⁹ ans) ; en pratique, on peut le considérer comme stable.",
+       "en": "⚠ Bismuth-209, presented as the last stable nucleus, is actually very weakly radioactive (α, half-life ≈ 2 × 10¹⁹ years); in practice it can be considered stable.",
+       "de": "⚠ Bismut-209, als letzter stabiler Kern dargestellt, ist tatsächlich sehr schwach radioaktiv (α, Halbwertszeit ≈ 2 × 10¹⁹ Jahre); praktisch gilt es als stabil."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Loi de décroissance radioactive",
+     "en": "Law of radioactive decay",
+     "de": "Zerfallsgesetz"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les quantités d’atomes en jeu sont toujours énormes, ce qui permet un traitement statistique. La probabilité qu’un noyau donné se transforme pendant un petit intervalle Δt vaut λ·Δt, indépendamment de son « âge ». La constante radioactive λ (en s⁻¹, j⁻¹ ou an⁻¹) dépend du nucléide et de son état d’énergie, mais pas des conditions physico-chimiques : ni la température, ni le pH, ni la molécule porteuse ne la modifient.",
+       "en": "The numbers of atoms involved are always huge, which allows statistical treatment. The probability that a given nucleus transforms during a small interval Δt is λ·Δt, independent of its ‘age’. The decay constant λ (in s⁻¹, d⁻¹ or y⁻¹) depends on the nuclide and its energy state, but not on physicochemical conditions: neither temperature, pH nor carrier molecule changes it.",
+       "de": "Die beteiligten Atomzahlen sind stets riesig, was eine statistische Behandlung erlaubt. Die Wahrscheinlichkeit, dass sich ein Kern im kleinen Intervall Δt umwandelt, ist λ·Δt, unabhängig von seinem „Alter“. Die Zerfallskonstante λ (in s⁻¹, d⁻¹ oder a⁻¹) hängt vom Nuklid und seinem Energiezustand ab, nicht aber von physikalisch-chemischen Bedingungen: Weder Temperatur noch pH noch Trägermolekül verändern sie."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "dN = −λ·N·dt   ⇒   N(t) = N₀·e^(−λt) = N₀·2^(−t/T)   ;   T = ln 2/λ ≈ 0,693/λ",
+      "where": [
+       {
+        "sym": "N₀",
+        "text": {
+         "fr": "nombre initial de noyaux radioactifs",
+         "en": "initial number of radioactive nuclei",
+         "de": "anfängliche Zahl radioaktiver Kerne"
+        }
+       },
+       {
+        "sym": "λ",
+        "text": {
+         "fr": "constante radioactive",
+         "en": "decay constant",
+         "de": "Zerfallskonstante"
+        }
+       },
+       {
+        "sym": "T",
+        "text": {
+         "fr": "période (demi-vie) : temps au bout duquel N est divisé par 2",
+         "en": "half-life: time after which N is halved",
+         "de": "Halbwertszeit: Zeit, nach der N halbiert ist"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La décroissance est exponentielle. En coordonnées semi-logarithmiques (ln N en fonction de t), on obtient une droite de pente −λ partant de ln N₀. Après n périodes, il reste N₀/2ⁿ : après 10 périodes, 2⁻¹⁰ ≈ 1/1 000. L’« épuisement complet » demanderait un temps infini, mais 99,9 % des noyaux ont disparu en 10 périodes.",
+       "en": "Decay is exponential. In semi-logarithmic coordinates (ln N versus t) one gets a straight line of slope −λ starting at ln N₀. After n half-lives, N₀/2ⁿ remains: after 10 half-lives, 2⁻¹⁰ ≈ 1/1,000. ‘Complete exhaustion’ would take infinite time, but 99.9% of nuclei have gone after 10 half-lives.",
+       "de": "Der Zerfall ist exponentiell. Halblogarithmisch (ln N gegen t) ergibt sich eine Gerade der Steigung −λ, die bei ln N₀ beginnt. Nach n Halbwertszeiten bleibt N₀/2ⁿ: nach 10 Halbwertszeiten 2⁻¹⁰ ≈ 1/1 000. Vollständiges „Erschöpfen“ dauerte unendlich lange, aber nach 10 Halbwertszeiten sind 99,9 % zerfallen."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Décroissance : échelle linéaire et semi-log",
+       "en": "Decay: linear and semi-log scale",
+       "de": "Zerfall: linear und halblogarithmisch"
+      },
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"40\" y1=\"200\" x2=\"280\" y2=\"200\" class=\"s\"/><line x1=\"40\" y1=\"200\" x2=\"40\" y2=\"20\" class=\"s\"/><path d=\"M40 30 C90 115 150 160 270 190\" class=\"s\" fill=\"none\" stroke-width=\"3\"/><line x1=\"40\" y1=\"115\" x2=\"85\" y2=\"115\" class=\"s\" stroke-dasharray=\"3,3\"/><line x1=\"85\" y1=\"115\" x2=\"85\" y2=\"200\" class=\"s\" stroke-dasharray=\"3,3\"/><text class=\"t\" x=\"80\" y=\"218\" font-size=\"13\">T</text><text class=\"t\" x=\"5\" y=\"120\" font-size=\"12\">N₀/2</text><line x1=\"330\" y1=\"200\" x2=\"570\" y2=\"200\" class=\"s\"/><line x1=\"330\" y1=\"200\" x2=\"330\" y2=\"20\" class=\"s\"/><line x1=\"330\" y1=\"30\" x2=\"560\" y2=\"180\" class=\"s\" stroke-width=\"3\"/><text class=\"t\" x=\"450\" y=\"90\" font-size=\"13\" data-k=\"sl\"></text><text class=\"tm\" x=\"335\" y=\"18\" font-size=\"12\">ln N</text><text class=\"tm\" x=\"45\" y=\"18\" font-size=\"12\">N</text></svg>",
+      "labels": {
+       "sl": {
+        "fr": "pente = −λ",
+        "en": "slope = −λ",
+        "de": "Steigung = −λ"
+       }
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre indique que la droite semi-log a pour ordonnée à l’origine N₀ ; c’est ln N₀.",
+       "en": "⚠ The book says the semi-log line has intercept N₀; it is ln N₀.",
+       "de": "⚠ Laut Buch schneidet die halblogarithmische Gerade die Achse bei N₀; richtig ist ln N₀."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Activité et unités ; nature aléatoire des désintégrations",
+     "en": "Activity and units; random nature of decays",
+     "de": "Aktivität und Einheiten; Zufallsnatur der Zerfälle"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’activité A(t) est le nombre moyen de transformations par unité de temps : A = λ·N. Elle décroît donc comme N : A(t) = A₀·e^(−λt) = A₀·2^(−t/T), avec A₀ = λN₀ ; elle est divisée par 1 000 en 10 périodes.",
+       "en": "Activity A(t) is the mean number of transformations per unit time: A = λ·N. It therefore decreases like N: A(t) = A₀·e^(−λt) = A₀·2^(−t/T), with A₀ = λN₀; it is divided by 1,000 in 10 half-lives.",
+       "de": "Die Aktivität A(t) ist die mittlere Zahl der Umwandlungen pro Zeiteinheit: A = λ·N. Sie nimmt daher wie N ab: A(t) = A₀·e^(−λt) = A₀·2^(−t/T), mit A₀ = λN₀; in 10 Halbwertszeiten sinkt sie auf ein Tausendstel."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Unité",
+        "en": "Unit",
+        "de": "Einheit"
+       },
+       {
+        "fr": "Valeur",
+        "en": "Value",
+        "de": "Wert"
+       },
+       {
+        "fr": "Usage",
+        "en": "Use",
+        "de": "Verwendung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "becquerel (Bq)",
+         "en": "becquerel (Bq)",
+         "de": "Becquerel (Bq)"
+        },
+        {
+         "fr": "1 transformation/s",
+         "en": "1 transformation/s",
+         "de": "1 Umwandlung/s"
+        },
+        {
+         "fr": "unité SI, très petite → MBq (10⁶), GBq (10⁹)",
+         "en": "SI unit, very small → MBq (10⁶), GBq (10⁹)",
+         "de": "SI-Einheit, sehr klein → MBq (10⁶), GBq (10⁹)"
+        }
+       ],
+       [
+        {
+         "fr": "curie (Ci)",
+         "en": "curie (Ci)",
+         "de": "Curie (Ci)"
+        },
+        {
+         "fr": "3,7 × 10¹⁰ Bq (activité de 1 g de radium)",
+         "en": "3.7 × 10¹⁰ Bq (activity of 1 g of radium)",
+         "de": "3,7 × 10¹⁰ Bq (Aktivität von 1 g Radium)"
+        },
+        {
+         "fr": "ancienne, très grande → mCi, µCi",
+         "en": "old, very large → mCi, µCi",
+         "de": "alt, sehr groß → mCi, µCi"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Repère utile : 1 mCi = 37 MBq ; 1 µCi = 37 kBq.",
+       "en": "Handy landmark: 1 mCi = 37 MBq; 1 µCi = 37 kBq.",
+       "de": "Merkhilfe: 1 mCi = 37 MBq; 1 µCi = 37 kBq."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "Σ = A₀/λ = A₀·T/ln 2   ;   X(τ) = (A₀/λ)·(1 − e^(−λτ)) ≈ A₀·τ si τ ≪ T",
+      "where": [
+       {
+        "sym": "Σ",
+        "text": {
+         "fr": "nombre total de transformations jusqu’à épuisement",
+         "en": "total number of transformations until exhaustion",
+         "de": "Gesamtzahl der Umwandlungen bis zur Erschöpfung"
+        }
+       },
+       {
+        "sym": "X(τ)",
+        "text": {
+         "fr": "nombre moyen de transformations pendant la durée τ",
+         "en": "mean number of transformations during time τ",
+         "de": "mittlere Zahl der Umwandlungen in der Zeit τ"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Σ = N₀ : chaque noyau finit par se transformer une fois.",
+       "en": "Σ = N₀: each nucleus eventually transforms once.",
+       "de": "Σ = N₀: Jeder Kern wandelt sich schließlich einmal um."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le nombre réel de désintégrations pendant τ n’est pas prévisible : c’est une variable aléatoire de Poisson, de moyenne X et d’écart type √X (variance = moyenne). Pour X > 30, on l’approche par une loi normale : environ 95 % des comptages tombent dans [X − 2√X ; X + 2√X]. La précision relative d’un comptage, √X/X = 1/√X, s’améliore donc quand on compte davantage.",
+       "en": "The actual number of decays during τ is unpredictable: it is a Poisson random variable, with mean X and standard deviation √X (variance = mean). For X > 30 it is approximated by a normal law: about 95% of counts fall within [X − 2√X; X + 2√X]. The relative precision of a count, √X/X = 1/√X, therefore improves as more is counted.",
+       "de": "Die tatsächliche Zahl der Zerfälle in τ ist nicht vorhersagbar: Sie ist poissonverteilt mit Mittelwert X und Standardabweichung √X (Varianz = Mittelwert). Für X > 30 nähert man sie durch eine Normalverteilung an: Etwa 95 % der Zählungen liegen in [X − 2√X; X + 2√X]. Die relative Genauigkeit √X/X = 1/√X verbessert sich also mit mehr Zählereignissen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre donne 96 % pour l’intervalle ± 2 écarts types ; pour une loi normale c’est 95,4 %.",
+       "en": "⚠ The book gives 96% for the ± 2 standard deviation interval; for a normal law it is 95.4%.",
+       "de": "⚠ Das Buch nennt 96 % für das Intervall ± 2 Standardabweichungen; bei Normalverteilung sind es 95,4 %."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Filiations radioactives",
+     "en": "Radioactive filiations (decay chains)",
+     "de": "Radioaktive Zerfallsreihen (Mutter-Tochter)"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Quand un noyau « père » (λ1) donne un noyau « fils » lui-même radioactif (λ2), et qu’au départ il n’y a pas de fils, l’activité du père décroît simplement tandis que celle du fils part de zéro, monte, puis décroît. Le maximum du fils survient quand les deux activités sont égales.",
+       "en": "When a ‘parent’ nucleus (λ1) gives a ‘daughter’ nucleus that is itself radioactive (λ2), and there is no daughter at the start, the parent activity simply decreases while that of the daughter starts at zero, rises, then decreases. The daughter maximum occurs when the two activities are equal.",
+       "de": "Wenn ein „Mutter“kern (λ1) einen selbst radioaktiven „Tochter“kern (λ2) bildet und anfangs keine Tochter vorhanden ist, nimmt die Mutteraktivität einfach ab, während die Tochteraktivität bei null beginnt, steigt und dann fällt. Das Tochtermaximum tritt ein, wenn beide Aktivitäten gleich sind."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "A₁(t) = A₁₀·e^(−λ₁t)   ;   A₂(t) = A₁(t)·λ₂/(λ₂ − λ₁)·(1 − e^((λ₁ − λ₂)t))   ;   t_max = (ln λ₂ − ln λ₁)/(λ₂ − λ₁)",
+      "where": [
+       {
+        "sym": "A₁, A₂",
+        "text": {
+         "fr": "activités du père et du fils",
+         "en": "parent and daughter activities",
+         "de": "Aktivitäten von Mutter und Tochter"
+        }
+       },
+       {
+        "sym": "t_max",
+        "text": {
+         "fr": "instant du maximum de A₂, où A₂ = A₁",
+         "en": "time of maximum A₂, where A₂ = A₁",
+         "de": "Zeitpunkt des A₂-Maximums, wo A₂ = A₁"
+        }
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Filiation du générateur de technétium",
+       "en": "Technetium generator chain",
+       "de": "Kette des Technetium-Generators"
+      },
+      "steps": [
+       {
+        "fr": "⁹⁹Mo (T ≈ 67 h, λ ≈ 0,010 h⁻¹)",
+        "en": "⁹⁹Mo (T ≈ 67 h, λ ≈ 0.010 h⁻¹)",
+        "de": "⁹⁹Mo (T ≈ 67 h, λ ≈ 0,010 h⁻¹)"
+       },
+       {
+        "fr": "β⁻",
+        "en": "β⁻",
+        "de": "β⁻"
+       },
+       {
+        "fr": "⁹⁹ᵐTc (T ≈ 6 h, λ ≈ 0,115 h⁻¹) : émetteur γ de scintigraphie",
+        "en": "⁹⁹ᵐTc (T ≈ 6 h, λ ≈ 0.115 h⁻¹): scintigraphy γ emitter",
+        "de": "⁹⁹ᵐTc (T ≈ 6 h, λ ≈ 0,115 h⁻¹): γ-Strahler der Szintigrafie"
+       },
+       {
+        "fr": "γ (transition isomérique)",
+        "en": "γ (isomeric transition)",
+        "de": "γ (isomerer Übergang)"
+       },
+       {
+        "fr": "⁹⁹Tc (fondamental)",
+        "en": "⁹⁹Tc (ground state)",
+        "de": "⁹⁹Tc (Grundzustand)"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le générateur contient du ⁹⁹Mo qui fabrique en continu du ⁹⁹ᵐTc : le service dispose ainsi d’une « vache » dont la production baisse avec la période du père (67 h), alors qu’une source isolée de ⁹⁹ᵐTc perdrait la moitié de son activité toutes les 6 h.",
+       "en": "The generator contains ⁹⁹Mo that continuously produces ⁹⁹ᵐTc: the department thus has a ‘cow’ whose output falls with the parent’s half-life (67 h), whereas an isolated ⁹⁹ᵐTc source would lose half its activity every 6 h.",
+       "de": "Der Generator enthält ⁹⁹Mo, das laufend ⁹⁹ᵐTc bildet: Die Abteilung hat so eine „Kuh“, deren Ertrag mit der Halbwertszeit der Mutter (67 h) sinkt, während eine isolierte ⁹⁹ᵐTc-Quelle alle 6 h die Hälfte verlöre."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans le livre, la constante du ⁹⁹ᵐTc est notée λ₁ comme celle du père ; il s’agit de λ₂ (≈ 0,12 h⁻¹).",
+       "en": "⚠ In the book the ⁹⁹ᵐTc constant is written λ₁ like the parent’s; it is λ₂ (≈ 0.12 h⁻¹).",
+       "de": "⚠ Im Buch wird die Konstante von ⁹⁹ᵐTc wie die der Mutter mit λ₁ bezeichnet; gemeint ist λ₂ (≈ 0,12 h⁻¹)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Cas limite : père de période très longue (λ1 ≪ λ2). Son activité reste presque constante ; celle du fils monte en A₁₀·(1 − e^(−λ₂t)) jusqu’à l’égaler, puis reste stable : c’est l’équilibre séculaire. Exemple : ²²⁶Ra (≈ 1 600 ans) → ²²²Rn (quelques jours) → ²¹⁸Po.",
+       "en": "Limiting case: a parent with very long half-life (λ1 ≪ λ2). Its activity stays almost constant; that of the daughter rises as A₁₀·(1 − e^(−λ₂t)) until it equals it, then stays stable: this is secular equilibrium. Example: ²²⁶Ra (≈ 1,600 years) → ²²²Rn (a few days) → ²¹⁸Po.",
+       "de": "Grenzfall: Mutter mit sehr langer Halbwertszeit (λ1 ≪ λ2). Ihre Aktivität bleibt fast konstant; die der Tochter steigt gemäß A₁₀·(1 − e^(−λ₂t)), bis sie sie erreicht, und bleibt dann stabil: säkulares Gleichgewicht. Beispiel: ²²⁶Ra (≈ 1 600 Jahre) → ²²²Rn (einige Tage) → ²¹⁸Po."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre donne 4,2 jours pour la période du radon 222 ; la valeur exacte est 3,8 jours.",
+       "en": "⚠ The book gives 4.2 days for the half-life of radon-222; the correct value is 3.8 days.",
+       "de": "⚠ Das Buch nennt 4,2 Tage als Halbwertszeit von Radon-222; korrekt sind 3,8 Tage."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Émission α",
+     "en": "Alpha emission",
+     "de": "Alpha-Zerfall"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les émissions sont isotropes ; leur devenir dépend de leur nature, de leur charge, de leur énergie et de leurs interactions. Cinq transformations principales existent : α, β⁻, β⁺, capture électronique (CE) et fission.",
+       "en": "Emissions are isotropic; their fate depends on their nature, charge, energy and interactions. There are five main transformations: α, β⁻, β⁺, electron capture (EC) and fission.",
+       "de": "Die Emissionen sind isotrop; ihr Schicksal hängt von Art, Ladung, Energie und Wechselwirkungen ab. Es gibt fünf Hauptumwandlungen: α, β⁻, β⁺, Elektroneneinfang (EC) und Spaltung."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Transformation",
+        "en": "Transformation",
+        "de": "Umwandlung"
+       },
+       {
+        "fr": "Variation de Z",
+        "en": "Change in Z",
+        "de": "Änderung von Z"
+       },
+       {
+        "fr": "Variation de N",
+        "en": "Change in N",
+        "de": "Änderung von N"
+       },
+       {
+        "fr": "Variation de A",
+        "en": "Change in A",
+        "de": "Änderung von A"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "α",
+         "en": "α",
+         "de": "α"
+        },
+        {
+         "fr": "−2",
+         "en": "−2",
+         "de": "−2"
+        },
+        {
+         "fr": "−2",
+         "en": "−2",
+         "de": "−2"
+        },
+        {
+         "fr": "−4",
+         "en": "−4",
+         "de": "−4"
+        }
+       ],
+       [
+        {
+         "fr": "β⁻",
+         "en": "β⁻",
+         "de": "β⁻"
+        },
+        {
+         "fr": "+1",
+         "en": "+1",
+         "de": "+1"
+        },
+        {
+         "fr": "−1",
+         "en": "−1",
+         "de": "−1"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ],
+       [
+        {
+         "fr": "β⁺ ou CE",
+         "en": "β⁺ or EC",
+         "de": "β⁺ oder EC"
+        },
+        {
+         "fr": "−1",
+         "en": "−1",
+         "de": "−1"
+        },
+        {
+         "fr": "+1",
+         "en": "+1",
+         "de": "+1"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ],
+       [
+        {
+         "fr": "γ (isomérique)",
+         "en": "γ (isomeric)",
+         "de": "γ (isomer)"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "ᴬ_Z X → ⁴₂He + ᴬ⁻⁴_(Z−2) Y      ex. ²²⁶₈₈Ra → ⁴₂He + ²²²₈₆Rn",
+      "where": [
+       {
+        "sym": "⁴₂He",
+        "text": {
+         "fr": "particule α : 2 protons + 2 neutrons, charge +2",
+         "en": "α particle: 2 protons + 2 neutrons, charge +2",
+         "de": "α-Teilchen: 2 Protonen + 2 Neutronen, Ladung +2"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’émission α concerne les noyaux trop lourds (zone A) et les rapproche de la stabilité ; le fils peut lui-même être radioactif (cas du radon). Les α d’un nucléide donné forment des groupes d’énergie bien définie (spectre de raies), en général entre 4 et 8 MeV ; par exemple, la désintégration du radium 226 en radon 222 donne deux groupes, vers 4,8 et 4,6 MeV.",
+       "en": "α emission concerns nuclei that are too heavy (zone A) and brings them closer to stability; the daughter may itself be radioactive (as with radon). The α particles of a given nuclide form groups of well-defined energy (line spectrum), generally between 4 and 8 MeV; for example, the decay of radium-226 into radon-222 gives two groups, near 4.8 and 4.6 MeV.",
+       "de": "Der α-Zerfall betrifft zu schwere Kerne (Zone A) und bringt sie der Stabilität näher; die Tochter kann selbst radioaktiv sein (wie Radon). Die α-Teilchen eines Nuklids bilden Gruppen definierter Energie (Linienspektrum), meist zwischen 4 und 8 MeV; z. B. ergibt der Zerfall von Radium-226 zu Radon-222 zwei Gruppen bei etwa 4,8 und 4,6 MeV."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre attribue ces deux groupes (4,8 et 4,6 MeV) à la transformation du radon 222 ; ils proviennent de la désintégration du radium 226 qui produit le radon. Le radon 222 émet lui-même des α d’environ 5,5 MeV.",
+       "en": "⚠ The book attributes these two groups (4.8 and 4.6 MeV) to the decay of radon-222; they come from the decay of radium-226 that produces radon. Radon-222 itself emits α particles of about 5.5 MeV.",
+       "de": "⚠ Das Buch ordnet diese zwei Gruppen (4,8 und 4,6 MeV) dem Zerfall von Radon-222 zu; sie stammen aus dem Zerfall von Radium-226, der Radon bildet. Radon-222 selbst emittiert α-Teilchen von etwa 5,5 MeV."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Lourdes et doublement chargées, les α interagissent intensément : malgré leur énergie, elles ne pénètrent que de quelques centièmes de millimètre dans les tissus mous (~0,03 mm) et une feuille de papier les arrête. Peu dangereuses de l’extérieur, elles le sont beaucoup en contact prolongé ou surtout après ingestion ou inhalation. En médecine, on ne les utilise qu’au contact de la cible.",
+       "en": "Heavy and doubly charged, α particles interact intensely: despite their energy they penetrate only a few hundredths of a millimetre into soft tissue (~0.03 mm) and a sheet of paper stops them. Not very dangerous from outside, they are very dangerous in prolonged contact or above all after ingestion or inhalation. In medicine they are used only in contact with the target.",
+       "de": "Schwer und zweifach geladen, wechselwirken α-Teilchen intensiv: Trotz ihrer Energie dringen sie nur einige hundertstel Millimeter in Weichgewebe ein (~0,03 mm), ein Blatt Papier stoppt sie. Von außen wenig gefährlich, sind sie bei längerem Kontakt und vor allem nach Verschlucken oder Einatmen sehr gefährlich. Medizinisch nutzt man sie nur in direktem Kontakt mit dem Ziel."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Émission β⁻ et (β⁻, γ) ; conversion interne",
+     "en": "β⁻ and (β⁻, γ) emission; internal conversion",
+     "de": "β⁻- und (β⁻, γ)-Zerfall; innere Konversion"
+    },
+    "blocks": [
+     {
+      "t": "formula",
+      "expr": "ᴬ_Z X → ⁰₋₁β⁻ + ᴬ_(Z+1) Y + ν̄      ex. ¹⁴₆C → β⁻ + ¹⁴₇N + ν̄",
+      "where": [
+       {
+        "sym": "ν̄",
+        "text": {
+         "fr": "antineutrino : neutre, masse quasi nulle, n’interagit presque pas avec la matière",
+         "en": "antineutrino: neutral, almost massless, hardly interacts with matter",
+         "de": "Antineutrino: neutral, nahezu masselos, wechselwirkt kaum mit Materie"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un neutron du noyau devient proton : A ne change pas, Z augmente de 1 ; l’élément change (transmutation isobarique). Cette transformation concerne les noyaux trop riches en neutrons (zone B). L’énergie libérée, fixe (Eβmax), se partage au hasard entre l’électron et l’antineutrino : l’énergie cinétique des β⁻ forme un spectre continu de 0 à Eβmax, de moyenne voisine de Eβmax/3.",
+       "en": "A neutron of the nucleus becomes a proton: A does not change, Z increases by 1; the element changes (isobaric transmutation). This transformation concerns nuclei too rich in neutrons (zone B). The fixed released energy (Eβmax) is shared randomly between electron and antineutrino: the kinetic energy of β⁻ particles forms a continuous spectrum from 0 to Eβmax, with a mean close to Eβmax/3.",
+       "de": "Ein Neutron des Kerns wird zum Proton: A bleibt gleich, Z steigt um 1; das Element ändert sich (isobare Transmutation). Betroffen sind neutronenreiche Kerne (Zone B). Die feste freigesetzte Energie (Eβmax) verteilt sich zufällig auf Elektron und Antineutrino: Die kinetische Energie der β⁻ bildet ein kontinuierliches Spektrum von 0 bis Eβmax mit Mittelwert nahe Eβmax/3."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Spectre continu des électrons β⁻",
+       "en": "Continuous spectrum of β⁻ electrons",
+       "de": "Kontinuierliches Spektrum der β⁻-Elektronen"
+      },
+      "svg": "<svg viewBox=\"0 0 600 220\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"180\" x2=\"560\" y2=\"180\" class=\"s\"/><line x1=\"60\" y1=\"180\" x2=\"60\" y2=\"20\" class=\"s\"/><path d=\"M60 180 C100 60 160 40 220 60 C320 100 420 160 500 180\" class=\"s\" fill=\"none\" stroke-width=\"3\"/><line x1=\"207\" y1=\"180\" x2=\"207\" y2=\"55\" class=\"s\" stroke-dasharray=\"4,4\"/><text class=\"t\" x=\"185\" y=\"200\" font-size=\"13\">Ēβ ≈ Emax/3</text><text class=\"t\" x=\"480\" y=\"200\" font-size=\"13\">Eβmax</text><text class=\"tm\" x=\"380\" y=\"40\" font-size=\"12\" data-k=\"y\"></text></svg>",
+      "labels": {
+       "y": {
+        "fr": "nombre d’électrons par intervalle d’énergie",
+        "en": "electrons per energy interval",
+        "de": "Elektronen pro Energieintervall"
+       }
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Chargés, les β⁻ pénètrent de quelques millimètres dans les tissus et sont arrêtés par des écrans légers. Si le fils est directement stable, l’émetteur est β⁻ pur (³H, ¹⁴C, ³²P). Sinon, le fils naît excité (Y*) ou métastable (ᵐY) et se désexcite — vite ou plus lentement — soit par émission de photons γ, soit par conversion interne.",
+       "en": "Being charged, β⁻ particles penetrate a few millimetres into tissue and are stopped by light screens. If the daughter is directly stable, the emitter is a pure β⁻ emitter (³H, ¹⁴C, ³²P). Otherwise, the daughter is born excited (Y*) or metastable (ᵐY) and de-excites — quickly or more slowly — either by γ emission or by internal conversion.",
+       "de": "Geladen dringen β⁻ einige Millimeter ins Gewebe ein und werden von leichten Abschirmungen gestoppt. Ist die Tochter direkt stabil, ist der Strahler ein reiner β⁻-Strahler (³H, ¹⁴C, ³²P). Andernfalls entsteht die Tochter angeregt (Y*) oder metastabil (ᵐY) und regt sich – schnell oder langsamer – durch γ-Emission oder innere Konversion ab."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "(β⁻, γ) : les photons γ ont des énergies quantifiées (spectre de raies), le plus souvent entre 30 keV et 3 MeV. Assez énergétiques, une partie sort du corps : base de la scintigraphie. Exemples : ¹³¹I, ¹³³Xe (fils excités) ; ⁹⁹Mo → ⁹⁹ᵐTc (fils métastable, administrable seul : émetteur γ quasi pur).",
+        "en": "(β⁻, γ): γ photons have quantised energies (line spectrum), mostly between 30 keV and 3 MeV. Energetic enough, some leave the body: basis of scintigraphy. Examples: ¹³¹I, ¹³³Xe (excited daughters); ⁹⁹Mo → ⁹⁹ᵐTc (metastable daughter, administrable alone: almost pure γ emitter).",
+        "de": "(β⁻, γ): γ-Photonen haben quantisierte Energien (Linienspektrum), meist 30 keV bis 3 MeV. Energiereich genug, verlässt ein Teil den Körper: Grundlage der Szintigrafie. Beispiele: ¹³¹I, ¹³³Xe (angeregte Töchter); ⁹⁹Mo → ⁹⁹ᵐTc (metastabile Tochter, allein verabreichbar: nahezu reiner γ-Strahler)."
+       },
+       {
+        "fr": "Conversion interne : l’énergie d’excitation est donnée à un électron K ou L, éjecté avec cette énergie moins son énergie de liaison ; ces électrons forment des raies superposées au spectre continu β. Pour les métastables, l’émission γ reste largement majoritaire.",
+        "en": "Internal conversion: the excitation energy is given to a K or L electron, ejected with that energy minus its binding energy; these electrons form lines superimposed on the continuous β spectrum. For metastable nuclei γ emission remains largely dominant.",
+        "de": "Innere Konversion: Die Anregungsenergie geht auf ein K- oder L-Elektron über, das mit dieser Energie minus Bindungsenergie ausgestoßen wird; diese Elektronen bilden Linien über dem kontinuierlichen β-Spektrum. Bei metastabilen Kernen überwiegt die γ-Emission deutlich."
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un même nucléide peut suivre plusieurs voies (β⁻, γ) concurrentes, de probabilités différentes, qui aboutissent toutes au même fils fondamental : on les représente par un schéma de désintégration. Pour l’iode 131, la voie la plus fréquente (~87 %) associe un β⁻ d’énergie maximale ≈ 606 keV et un γ de 364 keV.",
+       "en": "A given nuclide may follow several competing (β⁻, γ) paths with different probabilities, all ending at the same daughter ground state: these are shown on a decay scheme. For iodine-131, the most frequent path (~87%) combines a β⁻ of maximum energy ≈ 606 keV and a 364 keV γ.",
+       "de": "Ein Nuklid kann mehreren konkurrierenden (β⁻, γ)-Wegen mit unterschiedlichen Wahrscheinlichkeiten folgen, die alle im selben Tochtergrundzustand enden: Man zeigt sie im Zerfallsschema. Bei Iod-131 kombiniert der häufigste Weg (~87 %) ein β⁻ mit Maximalenergie ≈ 606 keV und ein γ von 364 keV."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Émission β⁺, annihilation et capture électronique",
+     "en": "β⁺ emission, annihilation and electron capture",
+     "de": "β⁺-Zerfall, Annihilation und Elektroneneinfang"
+    },
+    "blocks": [
+     {
+      "t": "formula",
+      "expr": "ᴬ_Z X → ⁰₊₁β⁺ + ᴬ_(Z−1) Y + ν      ex. ¹⁸₉F → β⁺ + ¹⁸₈O + ν",
+      "where": [
+       {
+        "sym": "β⁺",
+        "text": {
+         "fr": "positon : antiparticule de l’électron, charge +e",
+         "en": "positron: antiparticle of the electron, charge +e",
+         "de": "Positron: Antiteilchen des Elektrons, Ladung +e"
+        }
+       },
+       {
+        "sym": "ν",
+        "text": {
+         "fr": "neutrino",
+         "en": "neutrino",
+         "de": "Neutrino"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un proton devient neutron : Z diminue de 1, A est inchangé. Elle touche les noyaux trop riches en protons (zone C). Comme pour β⁻, le spectre des positons est continu et il peut y avoir des γ associés (β⁺, γ). Le positon perd son énergie en collisions en moins de 10⁻⁹ s et en quelques millimètres, puis s’annihile avec un électron : apparaissent deux photons de 511 keV (énergie de masse de chaque particule), émis à 180° l’un de l’autre puisque la quantité de mouvement initiale est quasi nulle.",
+       "en": "A proton becomes a neutron: Z decreases by 1, A is unchanged. It affects nuclei too rich in protons (zone C). As for β⁻, the positron spectrum is continuous and there may be associated γ rays (β⁺, γ). The positron loses its energy in collisions in less than 10⁻⁹ s and within a few millimetres, then annihilates with an electron: two 511 keV photons appear (the rest energy of each particle), emitted at 180° from each other since the initial momentum is almost zero.",
+       "de": "Ein Proton wird zum Neutron: Z sinkt um 1, A bleibt. Betroffen sind protonenreiche Kerne (Zone C). Wie bei β⁻ ist das Positronenspektrum kontinuierlich, begleitende γ sind möglich (β⁺, γ). Das Positron verliert seine Energie durch Stöße in weniger als 10⁻⁹ s und innerhalb weniger Millimeter und annihiliert dann mit einem Elektron: Es entstehen zwei 511-keV-Photonen (Ruheenergie jedes Teilchens), die unter 180° ausgesandt werden, da der Anfangsimpuls nahezu null ist."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Devenir d’un positon",
+       "en": "Fate of a positron",
+       "de": "Schicksal eines Positrons"
+      },
+      "steps": [
+       {
+        "fr": "Émission β⁺ par le noyau",
+        "en": "β⁺ emission by the nucleus",
+        "de": "β⁺-Emission durch den Kern"
+       },
+       {
+        "fr": "Ralentissement par collisions (≤ quelques mm)",
+        "en": "Slowing by collisions (≤ a few mm)",
+        "de": "Abbremsung durch Stöße (≤ einige mm)"
+       },
+       {
+        "fr": "Rencontre d’un électron au repos",
+        "en": "Meeting an electron at rest",
+        "de": "Begegnung mit einem ruhenden Elektron"
+       },
+       {
+        "fr": "Annihilation : 2 photons de 511 keV à 180°",
+        "en": "Annihilation: 2 photons of 511 keV at 180°",
+        "de": "Annihilation: 2 Photonen à 511 keV unter 180°"
+       },
+       {
+        "fr": "Détection en coïncidence (TEP)",
+        "en": "Coincidence detection (PET)",
+        "de": "Koinzidenzmessung (PET)"
+       }
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Périodes des émetteurs β⁺ médicaux",
+       "en": "Half-lives of medical β⁺ emitters",
+       "de": "Halbwertszeiten medizinischer β⁺-Strahler"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "¹⁵O",
+         "en": "¹⁵O",
+         "de": "¹⁵O"
+        },
+        "value": 2,
+        "unit": "min"
+       },
+       {
+        "label": {
+         "fr": "¹³N",
+         "en": "¹³N",
+         "de": "¹³N"
+        },
+        "value": 10,
+        "unit": "min"
+       },
+       {
+        "label": {
+         "fr": "¹¹C",
+         "en": "¹¹C",
+         "de": "¹¹C"
+        },
+        "value": 20,
+        "unit": "min"
+       },
+       {
+        "label": {
+         "fr": "¹⁸F",
+         "en": "¹⁸F",
+         "de": "¹⁸F"
+        },
+        "value": 110,
+        "unit": "min"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les périodes très courtes de ¹⁵O, ¹³N et ¹¹C les réservent aux centres équipés d’un cyclotron sur place ; le ¹⁸F, avec ~110 min, peut être transporté à distance raisonnable du lieu de production.",
+       "en": "The very short half-lives of ¹⁵O, ¹³N and ¹¹C restrict them to centres with an on-site cyclotron; ¹⁸F, with ~110 min, can be transported a reasonable distance from where it is made.",
+       "de": "Die sehr kurzen Halbwertszeiten von ¹⁵O, ¹³N und ¹¹C beschränken sie auf Zentren mit eigenem Zyklotron; ¹⁸F mit ~110 min kann über eine gewisse Entfernung transportiert werden."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Capture électronique",
+       "en": "Electron capture",
+       "de": "Elektroneneinfang"
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ᴬ_Z X + ⁰₋₁e → ᴬ_(Z−1) Y + ν      ex. ¹²³₅₃I + e⁻ → ¹²³₅₂Te + ν",
+      "where": [
+       {
+        "sym": "e⁻",
+        "text": {
+         "fr": "électron d’une couche profonde (K ou L) capturé par le noyau, où il s’unit à un proton pour donner un neutron",
+         "en": "electron of an inner shell (K or L) captured by the nucleus, where it combines with a proton to give a neutron",
+         "de": "Elektron einer inneren Schale (K oder L), vom Kern eingefangen, wo es mit einem Proton ein Neutron bildet"
+        }
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La capture électronique (CE) concerne, comme β⁺, les noyaux de la zone C et donne le même fils. Les noyaux légers de cette zone se transforment surtout par β⁺, les lourds surtout par CE ; certains hésitent (¹⁸F : ~97 % β⁺, ~3 % CE). Le fils peut naître excité ou métastable (γ ou conversion interne). La place vide laissée dans le cortège est comblée par réarrangement électronique, d’où des photons X et des électrons Auger. Radioéléments médicaux par CE : ⁶⁷Ga, ¹¹¹In, ¹²³I, ¹²⁵I.",
+       "en": "Electron capture (EC) concerns, like β⁺, zone C nuclei and gives the same daughter. Light nuclei of this zone transform mainly by β⁺, heavy ones mainly by EC; some do both (¹⁸F: ~97% β⁺, ~3% EC). The daughter may be born excited or metastable (γ or internal conversion). The vacancy left in the electron cloud is filled by electron rearrangement, producing X-ray photons and Auger electrons. Medical EC radionuclides: ⁶⁷Ga, ¹¹¹In, ¹²³I, ¹²⁵I.",
+       "de": "Der Elektroneneinfang (EC) betrifft wie β⁺ Kerne der Zone C und liefert dieselbe Tochter. Leichte Kerne dieser Zone zerfallen vorwiegend über β⁺, schwere vorwiegend über EC; manche beides (¹⁸F: ~97 % β⁺, ~3 % EC). Die Tochter kann angeregt oder metastabil entstehen (γ oder innere Konversion). Die Lücke in der Hülle wird durch Umordnung gefüllt, wobei Röntgenphotonen und Auger-Elektronen entstehen. Medizinische EC-Nuklide: ⁶⁷Ga, ¹¹¹In, ¹²³I, ¹²⁵I."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Piège : la CE n’émet pas de particule chargée par le noyau ; on la détecte par ses γ, ses X et ses électrons Auger.",
+       "en": "Trap: EC emits no charged particle from the nucleus; it is detected through its γ rays, X-rays and Auger electrons.",
+       "de": "Falle: Beim EC sendet der Kern kein geladenes Teilchen aus; man erkennt ihn an γ-, Röntgenstrahlung und Auger-Elektronen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Fission ; radioactivité naturelle et artificielle",
+     "en": "Fission; natural and artificial radioactivity",
+     "de": "Spaltung; natürliche und künstliche Radioaktivität"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La fission est la fragmentation spontanée d’un noyau très lourd. Elle produit souvent des nucléides radioactifs et des neutrons ; ces neutrons, envoyés sur une cible, servent aussi à fabriquer des radioéléments artificiels. La plupart des radioéléments médicaux sont artificiels. La première radioactivité artificielle (Joliot-Curie, 1934) fut obtenue en bombardant de l’aluminium par les α d’une source de polonium 210 : ²⁷Al + ⁴He → ³⁰P (émetteur β⁺) + n.",
+       "en": "Fission is the spontaneous splitting of a very heavy nucleus. It often produces radioactive nuclides and neutrons; these neutrons, directed at a target, are also used to make artificial radionuclides. Most medical radionuclides are artificial. The first artificial radioactivity (Joliot-Curie, 1934) was obtained by bombarding aluminium with α particles from a polonium-210 source: ²⁷Al + ⁴He → ³⁰P (β⁺ emitter) + n.",
+       "de": "Die Spaltung ist der spontane Zerfall eines sehr schweren Kerns in Bruchstücke. Sie liefert oft radioaktive Nuklide und Neutronen; diese Neutronen, auf ein Target gerichtet, dienen auch zur Herstellung künstlicher Radionuklide. Die meisten medizinischen Radionuklide sind künstlich. Die erste künstliche Radioaktivität (Joliot-Curie, 1934) entstand durch Beschuss von Aluminium mit α-Teilchen einer Polonium-210-Quelle: ²⁷Al + ⁴He → ³⁰P (β⁺-Strahler) + n."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La radioactivité naturelle a deux origines. D’une part, des noyaux formés avec l’univers, dont seuls ceux de très longue période (et leurs descendants en équilibre séculaire) subsistent : trois grandes familles, très inégalement réparties dans les sols ; le radon 222, gaz de la famille uranium-radium, pèse lourd dans l’irradiation naturelle. D’autre part, des noyaux créés en continu par les rayons cosmiques dans la haute atmosphère : tritium (12,3 ans), carbone 14 (5 730 ans).",
+       "en": "Natural radioactivity has two origins. On the one hand, nuclei formed with the universe, of which only very long-lived ones (and their descendants in secular equilibrium) remain: three major families, very unevenly distributed in soils; radon-222, a gas of the uranium-radium family, weighs heavily in natural exposure. On the other hand, nuclei continuously created by cosmic rays in the upper atmosphere: tritium (12.3 years), carbon-14 (5,730 years).",
+       "de": "Die natürliche Radioaktivität hat zwei Ursprünge. Einerseits Kerne aus der Entstehung des Universums, von denen nur sehr langlebige (und ihre Nachfolger im säkularen Gleichgewicht) übrig sind: drei große Zerfallsreihen, sehr ungleich im Boden verteilt; Radon-222, ein Gas der Uran-Radium-Reihe, trägt stark zur natürlichen Strahlenexposition bei. Andererseits Kerne, die kosmische Strahlung laufend in der Hochatmosphäre bildet: Tritium (12,3 Jahre), Kohlenstoff-14 (5 730 Jahre)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Famille",
+        "en": "Family",
+        "de": "Reihe"
+       },
+       {
+        "fr": "A de la forme",
+        "en": "A of the form",
+        "de": "A der Form"
+       },
+       {
+        "fr": "Tête (période)",
+        "en": "Head (half-life)",
+        "de": "Anfang (Halbwertszeit)"
+       },
+       {
+        "fr": "Fin stable",
+        "en": "Stable end",
+        "de": "Stabiles Ende"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Thorium",
+         "en": "Thorium",
+         "de": "Thorium"
+        },
+        {
+         "fr": "4n",
+         "en": "4n",
+         "de": "4n"
+        },
+        {
+         "fr": "²³²Th (1,4 × 10¹⁰ ans)",
+         "en": "²³²Th (1.4 × 10¹⁰ y)",
+         "de": "²³²Th (1,4 × 10¹⁰ a)"
+        },
+        {
+         "fr": "²⁰⁸Pb",
+         "en": "²⁰⁸Pb",
+         "de": "²⁰⁸Pb"
+        }
+       ],
+       [
+        {
+         "fr": "Uranium-radium",
+         "en": "Uranium-radium",
+         "de": "Uran-Radium"
+        },
+        {
+         "fr": "4n + 2",
+         "en": "4n + 2",
+         "de": "4n + 2"
+        },
+        {
+         "fr": "²³⁸U (4,5 × 10⁹ ans)",
+         "en": "²³⁸U (4.5 × 10⁹ y)",
+         "de": "²³⁸U (4,5 × 10⁹ a)"
+        },
+        {
+         "fr": "²⁰⁶Pb",
+         "en": "²⁰⁶Pb",
+         "de": "²⁰⁶Pb"
+        }
+       ],
+       [
+        {
+         "fr": "Uranium-actinium",
+         "en": "Uranium-actinium",
+         "de": "Uran-Actinium"
+        },
+        {
+         "fr": "4n + 3",
+         "en": "4n + 3",
+         "de": "4n + 3"
+        },
+        {
+         "fr": "²³⁵U (7 × 10⁸ ans)",
+         "en": "²³⁵U (7 × 10⁸ y)",
+         "de": "²³⁵U (7 × 10⁸ a)"
+        },
+        {
+         "fr": "²⁰⁷Pb",
+         "en": "²⁰⁷Pb",
+         "de": "²⁰⁷Pb"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Pourquoi « 4n » ? α retire 4 au nombre de masse et β ne le change pas : toute une famille garde le même reste de A divisé par 4.",
+       "en": "Why ‘4n’? α removes 4 from the mass number and β does not change it: a whole family keeps the same remainder of A divided by 4.",
+       "de": "Warum „4n“? α verringert die Massenzahl um 4, β ändert sie nicht: Eine ganze Reihe behält denselben Rest von A bei Division durch 4."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dans l’alimentation et le corps, le radioélément naturel principal est le potassium 40 (T ≈ 1,3 × 10⁹ ans, ~0,011 % du potassium naturel) : nous en ingérons de l’ordre de quelques dizaines de milliers de Bq par an et notre corps en contient quelques milliers de Bq.",
+       "en": "In food and in the body, the main natural radionuclide is potassium-40 (T ≈ 1.3 × 10⁹ years, ~0.011% of natural potassium): we ingest some tens of thousands of Bq per year and our body contains a few thousand Bq.",
+       "de": "In Nahrung und Körper ist das wichtigste natürliche Radionuklid Kalium-40 (T ≈ 1,3 × 10⁹ Jahre, ~0,011 % des natürlichen Kaliums): Wir nehmen jährlich einige zehntausend Bq auf, unser Körper enthält einige tausend Bq."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Datation au carbone 14",
+       "en": "Carbon-14 dating",
+       "de": "Radiokarbondatierung"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le ¹⁴C, oxydé en CO₂, est incorporé par les végétaux vivants dans une proportion fixe par rapport au ¹²C. À la mort, les échanges cessent et le rapport ¹⁴C/¹²C décroît avec une période de 5 730 ans : le mesurer donne l’âge, jusqu’à ~45 000 ans (au-delà, il reste trop peu de ¹⁴C). Si la teneur atmosphérique passée était plus élevée qu’aujourd’hui, prendre la valeur actuelle comme référence fait sous-estimer l’âge.",
+       "en": "¹⁴C, oxidised to CO₂, is taken up by living plants in a fixed proportion relative to ¹²C. At death exchanges stop and the ¹⁴C/¹²C ratio falls with a half-life of 5,730 years: measuring it gives the age, up to ~45,000 years (beyond that too little ¹⁴C remains). If past atmospheric content was higher than today, using today’s value as reference underestimates the age.",
+       "de": "¹⁴C wird als CO₂ von lebenden Pflanzen in festem Verhältnis zu ¹²C aufgenommen. Mit dem Tod endet der Austausch, und das Verhältnis ¹⁴C/¹²C sinkt mit 5 730 Jahren Halbwertszeit: Seine Messung ergibt das Alter, bis ~45 000 Jahre (darüber ist zu wenig ¹⁴C übrig). War der atmosphärische Gehalt früher höher als heute, führt der heutige Referenzwert zu einer Unterschätzung des Alters."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "t = T · log₂(r₀/r) = (T/ln 2) · ln(r₀/r)",
+      "where": [
+       {
+        "sym": "r/r₀",
+        "text": {
+         "fr": "rapport ¹⁴C/¹²C de l’échantillon rapporté à celui d’un organisme vivant",
+         "en": "sample ¹⁴C/¹²C ratio relative to that of a living organism",
+         "de": "¹⁴C/¹²C-Verhältnis der Probe bezogen auf das eines lebenden Organismus"
+        }
+       },
+       {
+        "sym": "T",
+        "text": {
+         "fr": "5 730 ans",
+         "en": "5,730 years",
+         "de": "5 730 Jahre"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Récapitulatif des émissions",
+     "en": "Summary of emissions",
+     "de": "Übersicht der Emissionen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Processus",
+        "en": "Process",
+        "de": "Prozess"
+       },
+       {
+        "fr": "Ce qui est émis",
+        "en": "What is emitted",
+        "de": "Was emittiert wird"
+       },
+       {
+        "fr": "Spectre",
+        "en": "Spectrum",
+        "de": "Spektrum"
+       },
+       {
+        "fr": "Pénétration dans les tissus",
+        "en": "Tissue penetration",
+        "de": "Eindringtiefe im Gewebe"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "α",
+         "en": "α",
+         "de": "α"
+        },
+        {
+         "fr": "noyau ⁴He",
+         "en": "⁴He nucleus",
+         "de": "⁴He-Kern"
+        },
+        {
+         "fr": "raies (4–8 MeV)",
+         "en": "lines (4–8 MeV)",
+         "de": "Linien (4–8 MeV)"
+        },
+        {
+         "fr": "~ 0,03 mm",
+         "en": "~ 0.03 mm",
+         "de": "~ 0,03 mm"
+        }
+       ],
+       [
+        {
+         "fr": "β⁻",
+         "en": "β⁻",
+         "de": "β⁻"
+        },
+        {
+         "fr": "électron + antineutrino",
+         "en": "electron + antineutrino",
+         "de": "Elektron + Antineutrino"
+        },
+        {
+         "fr": "continu (0 → Eβmax)",
+         "en": "continuous (0 → Eβmax)",
+         "de": "kontinuierlich (0 → Eβmax)"
+        },
+        {
+         "fr": "quelques mm",
+         "en": "a few mm",
+         "de": "einige mm"
+        }
+       ],
+       [
+        {
+         "fr": "β⁺",
+         "en": "β⁺",
+         "de": "β⁺"
+        },
+        {
+         "fr": "positon + neutrino, puis 2 × 511 keV",
+         "en": "positron + neutrino, then 2 × 511 keV",
+         "de": "Positron + Neutrino, dann 2 × 511 keV"
+        },
+        {
+         "fr": "continu, puis raie 511 keV",
+         "en": "continuous, then 511 keV line",
+         "de": "kontinuierlich, dann 511-keV-Linie"
+        },
+        {
+         "fr": "positon : mm ; photons : pénétrants",
+         "en": "positron: mm; photons: penetrating",
+         "de": "Positron: mm; Photonen: durchdringend"
+        }
+       ],
+       [
+        {
+         "fr": "γ (après β⁻, β⁺, CE ou métastable)",
+         "en": "γ (after β⁻, β⁺, EC or metastable)",
+         "de": "γ (nach β⁻, β⁺, EC oder metastabil)"
+        },
+        {
+         "fr": "photon",
+         "en": "photon",
+         "de": "Photon"
+        },
+        {
+         "fr": "raies",
+         "en": "lines",
+         "de": "Linien"
+        },
+        {
+         "fr": "très pénétrant : détection externe",
+         "en": "very penetrating: external detection",
+         "de": "sehr durchdringend: externe Detektion"
+        }
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Nucléide ᴬ_Z X : A nucléons, Z protons, N = A − Z neutrons ; isotopes (même Z), isobares (même A), isotones (même N), isomères (même Z et A, énergie différente).",
+    "en": "Nuclide ᴬ_Z X: A nucleons, Z protons, N = A − Z neutrons; isotopes (same Z), isobars (same A), isotones (same N), isomers (same Z and A, different energy).",
+    "de": "Nuklid ᴬ_Z X: A Nukleonen, Z Protonen, N = A − Z Neutronen; Isotope (gleiches Z), Isobare (gleiches A), Isotone (gleiches N), Isomere (gleiches Z und A, andere Energie)."
+   },
+   {
+    "fr": "Excité : < 10⁻¹² s ; métastable : > 10⁻¹² s (⁹⁹ᵐTc).",
+    "en": "Excited: < 10⁻¹² s; metastable: > 10⁻¹² s (⁹⁹ᵐTc).",
+    "de": "Angeregt: < 10⁻¹² s; metastabil: > 10⁻¹² s (⁹⁹ᵐTc)."
+   },
+   {
+    "fr": "~275 noyaux stables, N ≈ Z pour les légers, plus de neutrons pour les lourds ; rien de stable au-delà de A = 209.",
+    "en": "~275 stable nuclei, N ≈ Z for light ones, more neutrons for heavy ones; nothing stable beyond A = 209.",
+    "de": "~275 stabile Kerne, N ≈ Z bei leichten, mehr Neutronen bei schweren; nichts stabil jenseits A = 209."
+   },
+   {
+    "fr": "N = N₀e^(−λt) ; T = ln 2/λ ; 10 périodes → ÷ 1 000 ; λ indépendant de la chimie et de la température.",
+    "en": "N = N₀e^(−λt); T = ln 2/λ; 10 half-lives → ÷ 1,000; λ independent of chemistry and temperature.",
+    "de": "N = N₀e^(−λt); T = ln 2/λ; 10 Halbwertszeiten → ÷ 1 000; λ unabhängig von Chemie und Temperatur."
+   },
+   {
+    "fr": "A = λN (Bq) ; 1 Ci = 3,7 × 10¹⁰ Bq ; nombre total de désintégrations = A₀/λ.",
+    "en": "A = λN (Bq); 1 Ci = 3.7 × 10¹⁰ Bq; total number of decays = A₀/λ.",
+    "de": "A = λN (Bq); 1 Ci = 3,7 × 10¹⁰ Bq; Gesamtzahl der Zerfälle = A₀/λ."
+   },
+   {
+    "fr": "Comptage poissonien : écart type = √(moyenne).",
+    "en": "Poisson counting: standard deviation = √(mean).",
+    "de": "Poisson-Zählung: Standardabweichung = √(Mittelwert)."
+   },
+   {
+    "fr": "Filiation : maximum du fils quand A₂ = A₁ ; équilibre séculaire si T₁ ≫ T₂ ; générateur ⁹⁹Mo (67 h) → ⁹⁹ᵐTc (6 h).",
+    "en": "Filiation: daughter maximum when A₂ = A₁; secular equilibrium if T₁ ≫ T₂; ⁹⁹Mo (67 h) → ⁹⁹ᵐTc (6 h) generator.",
+    "de": "Mutter-Tochter: Tochtermaximum bei A₂ = A₁; säkulares Gleichgewicht bei T₁ ≫ T₂; Generator ⁹⁹Mo (67 h) → ⁹⁹ᵐTc (6 h)."
+   },
+   {
+    "fr": "α : noyaux lourds, raies 4–8 MeV, arrêtés par une feuille de papier, dangereux si ingérés.",
+    "en": "α: heavy nuclei, 4–8 MeV lines, stopped by a sheet of paper, dangerous if ingested.",
+    "de": "α: schwere Kerne, Linien 4–8 MeV, von Papier gestoppt, gefährlich bei Inkorporation."
+   },
+   {
+    "fr": "β⁻ : excès de neutrons, spectre continu, Ē ≈ Emax/3 ; souvent suivi de γ (scintigraphie).",
+    "en": "β⁻: neutron excess, continuous spectrum, Ē ≈ Emax/3; often followed by γ (scintigraphy).",
+    "de": "β⁻: Neutronenüberschuss, kontinuierliches Spektrum, Ē ≈ Emax/3; oft gefolgt von γ (Szintigrafie)."
+   },
+   {
+    "fr": "β⁺ : excès de protons ; annihilation → 2 photons de 511 keV opposés (TEP) ; ¹⁸F ≈ 110 min.",
+    "en": "β⁺: proton excess; annihilation → 2 opposite 511 keV photons (PET); ¹⁸F ≈ 110 min.",
+    "de": "β⁺: Protonenüberschuss; Annihilation → 2 entgegengesetzte 511-keV-Photonen (PET); ¹⁸F ≈ 110 min."
+   },
+   {
+    "fr": "Capture électronique : même fils que β⁺, noyaux lourds ; X + Auger ; ¹²³I, ¹¹¹In, ⁶⁷Ga.",
+    "en": "Electron capture: same daughter as β⁺, heavy nuclei; X-rays + Auger; ¹²³I, ¹¹¹In, ⁶⁷Ga.",
+    "de": "Elektroneneinfang: gleiche Tochter wie β⁺, schwere Kerne; Röntgen + Auger; ¹²³I, ¹¹¹In, ⁶⁷Ga."
+   },
+   {
+    "fr": "Naturel : familles Th (4n), U-Ra (4n+2), U-Ac (4n+3), ⁴⁰K, ³H, ¹⁴C (datation ≤ ~45 000 ans).",
+    "en": "Natural: Th (4n), U-Ra (4n+2), U-Ac (4n+3) families, ⁴⁰K, ³H, ¹⁴C (dating ≤ ~45,000 years).",
+    "de": "Natürlich: Reihen Th (4n), U-Ra (4n+2), U-Ac (4n+3), ⁴⁰K, ³H, ¹⁴C (Datierung ≤ ~45 000 Jahre)."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§ Structure du noyau (notation)",
+    "claim": {
+     "fr": "« 131 − 53 = 78 protons » pour l’iode 131.",
+     "en": "‘131 − 53 = 78 protons’ for iodine-131.",
+     "de": "„131 − 53 = 78 Protonen“ für Iod-131."
+    },
+    "fix": {
+     "fr": "A − Z donne le nombre de neutrons : 78 neutrons (53 protons).",
+     "en": "A − Z gives the number of neutrons: 78 neutrons (53 protons).",
+     "de": "A − Z ergibt die Neutronenzahl: 78 Neutronen (53 Protonen)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§ Stabilité des noyaux",
+    "claim": {
+     "fr": "Le ²⁰⁹Bi est présenté comme stable, borne de la zone de stabilité.",
+     "en": "²⁰⁹Bi is presented as stable, the limit of the stability zone.",
+     "de": "²⁰⁹Bi wird als stabil und Grenze der Stabilitätszone dargestellt."
+    },
+    "fix": {
+     "fr": "Le ²⁰⁹Bi est très faiblement radioactif (α, T ≈ 2 × 10¹⁹ ans) ; il est stable en pratique, le dernier noyau strictement stable étant ²⁰⁸Pb.",
+     "en": "²⁰⁹Bi is very weakly radioactive (α, T ≈ 2 × 10¹⁹ years); it is stable in practice, the last strictly stable nucleus being ²⁰⁸Pb.",
+     "de": "²⁰⁹Bi ist sehr schwach radioaktiv (α, T ≈ 2 × 10¹⁹ Jahre); praktisch stabil, der letzte streng stabile Kern ist ²⁰⁸Pb."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§ Constante radioactive et période (fig. 14-3)",
+    "claim": {
+     "fr": "La droite semi-logarithmique a pour ordonnée à l’origine N₀.",
+     "en": "The semi-log line has intercept N₀.",
+     "de": "Die halblogarithmische Gerade hat den Achsenabschnitt N₀."
+    },
+    "fix": {
+     "fr": "En ordonnée on porte ln N : l’ordonnée à l’origine est ln N₀.",
+     "en": "ln N is plotted: the intercept is ln N₀.",
+     "de": "Aufgetragen ist ln N: Der Achsenabschnitt ist ln N₀."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§ Activité (loi de Poisson)",
+    "claim": {
+     "fr": "± 2 écarts types autour de la moyenne : 96 % de chances.",
+     "en": "± 2 standard deviations around the mean: 96% probability.",
+     "de": "± 2 Standardabweichungen um den Mittelwert: 96 % Wahrscheinlichkeit."
+    },
+    "fix": {
+     "fr": "Pour une loi normale, l’intervalle ± 2σ contient 95,4 % des valeurs.",
+     "en": "For a normal law the ± 2σ interval contains 95.4% of values.",
+     "de": "Bei Normalverteilung enthält ± 2σ 95,4 % der Werte."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§ Filiation Mo/Tc",
+    "claim": {
+     "fr": "La constante du ⁹⁹ᵐTc est notée λ₁, comme celle du ⁹⁹Mo.",
+     "en": "The ⁹⁹ᵐTc constant is written λ₁, like that of ⁹⁹Mo.",
+     "de": "Die Konstante von ⁹⁹ᵐTc wird wie die von ⁹⁹Mo mit λ₁ bezeichnet."
+    },
+    "fix": {
+     "fr": "Il s’agit de λ₂ ≈ 0,693/6 h ≈ 0,115 h⁻¹.",
+     "en": "It is λ₂ ≈ 0.693/6 h ≈ 0.115 h⁻¹.",
+     "de": "Gemeint ist λ₂ ≈ 0,693/6 h ≈ 0,115 h⁻¹."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§ Équilibre séculaire",
+    "claim": {
+     "fr": "Période du ²²²Rn : 4,2 jours.",
+     "en": "Half-life of ²²²Rn: 4.2 days.",
+     "de": "Halbwertszeit von ²²²Rn: 4,2 Tage."
+    },
+    "fix": {
+     "fr": "La période du radon 222 est 3,82 jours.",
+     "en": "The half-life of radon-222 is 3.82 days.",
+     "de": "Die Halbwertszeit von Radon-222 beträgt 3,82 Tage."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§ Émission α",
+    "claim": {
+     "fr": "Les α de 4,8 et 4,6 MeV seraient émis par la transformation du ²²²Rn.",
+     "en": "The 4.8 and 4.6 MeV α particles are said to be emitted by the decay of ²²²Rn.",
+     "de": "Die α-Teilchen von 4,8 und 4,6 MeV stammten aus dem Zerfall von ²²²Rn."
+    },
+    "fix": {
+     "fr": "Ces deux groupes (≈ 4,78 et 4,60 MeV) proviennent de la désintégration ²²⁶Ra → ²²²Rn ; le ²²²Rn émet des α de ≈ 5,49 MeV.",
+     "en": "These two groups (≈ 4.78 and 4.60 MeV) come from the decay ²²⁶Ra → ²²²Rn; ²²²Rn emits α of ≈ 5.49 MeV.",
+     "de": "Diese Gruppen (≈ 4,78 und 4,60 MeV) stammen aus dem Zerfall ²²⁶Ra → ²²²Rn; ²²²Rn emittiert α von ≈ 5,49 MeV."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§ Émission β⁻",
+    "claim": {
+     "fr": "L’antineutrino est décrit comme une particule de masse nulle.",
+     "en": "The antineutrino is described as a massless particle.",
+     "de": "Das Antineutrino wird als masselos beschrieben."
+    },
+    "fix": {
+     "fr": "Sa masse est extrêmement faible mais non nulle (oscillations des neutrinos) ; « quasi nulle » est correct à ce niveau.",
+     "en": "Its mass is extremely small but non-zero (neutrino oscillations); ‘almost zero’ is correct at this level.",
+     "de": "Seine Masse ist extrem klein, aber nicht null (Neutrino-Oszillationen); „nahezu null“ ist hier korrekt."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Corrigé exercice 14-4",
+    "claim": {
+     "fr": "Activité du ⁴⁰K de 400 mg de potassium : ≈ 16 Bq.",
+     "en": "⁴⁰K activity of 400 mg of potassium: ≈ 16 Bq.",
+     "de": "⁴⁰K-Aktivität von 400 mg Kalium: ≈ 16 Bq."
+    },
+    "fix": {
+     "fr": "Avec les données de l’énoncé : n ≈ 6 × 10²¹ × 1,1 × 10⁻⁴ ≈ 6,6 × 10¹⁷ noyaux, λ ≈ 1,7 × 10⁻¹⁷ s⁻¹, donc A ≈ 11 Bq.",
+     "en": "With the given data: n ≈ 6 × 10²¹ × 1.1 × 10⁻⁴ ≈ 6.6 × 10¹⁷ nuclei, λ ≈ 1.7 × 10⁻¹⁷ s⁻¹, so A ≈ 11 Bq.",
+     "de": "Mit den Angaben: n ≈ 6 × 10²¹ × 1,1 × 10⁻⁴ ≈ 6,6 × 10¹⁷ Kerne, λ ≈ 1,7 × 10⁻¹⁷ s⁻¹, also A ≈ 11 Bq."
+    },
+    "kind": "key"
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Le nucléide ¹²⁵₅₃I :",
+    "en": "The nuclide ¹²⁵₅₃I:",
+    "de": "Das Nuklid ¹²⁵₅₃I:"
+   },
+   "options": [
+    {
+     "fr": "possède 53 protons.",
+     "en": "has 53 protons.",
+     "de": "hat 53 Protonen."
+    },
+    {
+     "fr": "possède 125 neutrons.",
+     "en": "has 125 neutrons.",
+     "de": "hat 125 Neutronen."
+    },
+    {
+     "fr": "est un isotope de ¹³¹I.",
+     "en": "is an isotope of ¹³¹I.",
+     "de": "ist ein Isotop von ¹³¹I."
+    },
+    {
+     "fr": "a des propriétés chimiques différentes de ¹²⁷I.",
+     "en": "has different chemical properties from ¹²⁷I.",
+     "de": "hat andere chemische Eigenschaften als ¹²⁷I."
+    },
+    {
+     "fr": "l’atome neutre possède 53 électrons.",
+     "en": "the neutral atom has 53 electrons.",
+     "de": "das neutrale Atom hat 53 Elektronen."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Z = 53.",
+     "en": "Z = 53.",
+     "de": "Z = 53."
+    },
+    {
+     "fr": "N = 125 − 53 = 72.",
+     "en": "N = 125 − 53 = 72.",
+     "de": "N = 125 − 53 = 72."
+    },
+    {
+     "fr": "Même Z.",
+     "en": "Same Z.",
+     "de": "Gleiches Z."
+    },
+    {
+     "fr": "Les isotopes sont chimiquement indiscernables.",
+     "en": "Isotopes are chemically indistinguishable.",
+     "de": "Isotope sind chemisch nicht unterscheidbar."
+    },
+    {
+     "fr": "Autant que de protons.",
+     "en": "As many as protons.",
+     "de": "So viele wie Protonen."
+    }
+   ],
+   "id": "biophysique-14-0001",
+   "chapter": {
+    "fr": "Structure du noyau",
+    "en": "Structure of the nucleus",
+    "de": "Aufbau des Kerns"
+   },
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Z fixe l’élément ; A − Z donne les neutrons.",
+    "en": "Z fixes the element; A − Z gives the neutrons.",
+    "de": "Z bestimmt das Element; A − Z ergibt die Neutronen."
+   }
+  },
+  {
+   "type": "match",
+   "prompt": {
+    "fr": "Associer chaque famille de nucléides à ce qui est commun.",
+    "en": "Match each nuclide family with what is shared.",
+    "de": "Ordne jeder Nuklidfamilie das Gemeinsame zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Isotopes",
+      "en": "Isotopes",
+      "de": "Isotope"
+     },
+     "right": {
+      "fr": "même Z",
+      "en": "same Z",
+      "de": "gleiches Z"
+     }
+    },
+    {
+     "left": {
+      "fr": "Isobares",
+      "en": "Isobars",
+      "de": "Isobare"
+     },
+     "right": {
+      "fr": "même A",
+      "en": "same A",
+      "de": "gleiches A"
+     }
+    },
+    {
+     "left": {
+      "fr": "Isotones",
+      "en": "Isotones",
+      "de": "Isotone"
+     },
+     "right": {
+      "fr": "même N",
+      "en": "same N",
+      "de": "gleiches N"
+     }
+    },
+    {
+     "left": {
+      "fr": "Isomères",
+      "en": "Isomers",
+      "de": "Isomere"
+     },
+     "right": {
+      "fr": "même Z et A, énergie différente",
+      "en": "same Z and A, different energy",
+      "de": "gleiches Z und A, andere Energie"
+     }
+    }
+   ],
+   "id": "biophysique-14-0002",
+   "chapter": {
+    "fr": "Structure du noyau",
+    "en": "Structure of the nucleus",
+    "de": "Aufbau des Kerns"
+   },
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La β ou la CE relient des isobares.",
+    "en": "β decay or EC link isobars.",
+    "de": "β-Zerfall oder EC verbinden Isobare."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "États nucléaires et stabilité :",
+    "en": "Nuclear states and stability:",
+    "de": "Kernzustände und Stabilität:"
+   },
+   "options": [
+    {
+     "fr": "Un état fondamental est toujours stable.",
+     "en": "A ground state is always stable.",
+     "de": "Ein Grundzustand ist immer stabil."
+    },
+    {
+     "fr": "Un état excité vit moins de 10⁻¹² s.",
+     "en": "An excited state lives less than 10⁻¹² s.",
+     "de": "Ein angeregter Zustand lebt weniger als 10⁻¹² s."
+    },
+    {
+     "fr": "Pour les noyaux lourds stables, N > Z.",
+     "en": "For heavy stable nuclei, N > Z.",
+     "de": "Bei schweren stabilen Kernen ist N > Z."
+    },
+    {
+     "fr": "Les forces nucléaires attractives ont une longue portée.",
+     "en": "Attractive nuclear forces have a long range.",
+     "de": "Die anziehenden Kernkräfte haben große Reichweite."
+    },
+    {
+     "fr": "Tous les nucléides de A > 209 sont instables.",
+     "en": "All nuclides with A > 209 are unstable.",
+     "de": "Alle Nuklide mit A > 209 sind instabil."
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Énergie minimale, mais le noyau peut être radioactif.",
+     "en": "Minimum energy, but the nucleus may be radioactive.",
+     "de": "Minimale Energie, aber der Kern kann radioaktiv sein."
+    },
+    {
+     "fr": "Au-delà on parle de métastable.",
+     "en": "Beyond that it is called metastable.",
+     "de": "Darüber spricht man von metastabil."
+    },
+    {
+     "fr": "Neutrons supplémentaires pour compenser la répulsion.",
+     "en": "Extra neutrons to offset repulsion.",
+     "de": "Zusätzliche Neutronen gleichen die Abstoßung aus."
+    },
+    {
+     "fr": "Portée ~10⁻¹⁵ m.",
+     "en": "Range ~10⁻¹⁵ m.",
+     "de": "Reichweite ~10⁻¹⁵ m."
+    },
+    {
+     "fr": "Fin de la vallée de stabilité.",
+     "en": "End of the valley of stability.",
+     "de": "Ende des Stabilitätstals."
+    }
+   ],
+   "id": "biophysique-14-0003",
+   "chapter": {
+    "fr": "Structure du noyau",
+    "en": "Structure of the nucleus",
+    "de": "Aufbau des Kerns"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La radioactivité vient d’un déséquilibre répulsion électrique / attraction nucléaire.",
+    "en": "Radioactivity results from an imbalance of electric repulsion / nuclear attraction.",
+    "de": "Radioaktivität folgt aus einem Ungleichgewicht von elektrischer Abstoßung und Kernanziehung."
+   }
+  },
+  {
+   "type": "tf",
+   "statement": {
+    "fr": "Chauffer une source radioactive ou la placer en milieu acide modifie sa constante radioactive.",
+    "en": "Heating a radioactive source or placing it in acid changes its decay constant.",
+    "de": "Erhitzen einer radioaktiven Quelle oder saures Milieu ändern ihre Zerfallskonstante."
+   },
+   "answer": false,
+   "id": "biophysique-14-0004",
+   "chapter": {
+    "fr": "Décroissance et activité",
+    "en": "Decay and activity",
+    "de": "Zerfall und Aktivität"
+   },
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "λ ne dépend que du nucléide et de son état nucléaire, pas des conditions physico-chimiques.",
+    "en": "λ depends only on the nuclide and its nuclear state, not on physicochemical conditions.",
+    "de": "λ hängt nur vom Nuklid und seinem Kernzustand ab, nicht von physikalisch-chemischen Bedingungen."
+   }
+  },
+  {
+   "type": "calc",
+   "prompt": {
+    "fr": "Une source de période 8 jours a une activité de 400 MBq. Activité (MBq) au bout de 24 jours ?",
+    "en": "A source with an 8-day half-life has an activity of 400 MBq. Activity (MBq) after 24 days?",
+    "de": "Eine Quelle mit 8 Tagen Halbwertszeit hat 400 MBq. Aktivität (MBq) nach 24 Tagen?"
+   },
+   "answer": 50,
+   "unit": "MBq",
+   "tol": 0.01,
+   "steps": {
+    "fr": "24 j = 3 périodes : 400/2³ = 50 MBq.",
+    "en": "24 d = 3 half-lives: 400/2³ = 50 MBq.",
+    "de": "24 d = 3 Halbwertszeiten: 400/2³ = 50 MBq."
+   },
+   "id": "biophysique-14-0005",
+   "chapter": {
+    "fr": "Décroissance et activité",
+    "en": "Decay and activity",
+    "de": "Zerfall und Aktivität"
+   },
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque période divise l’activité par 2.",
+    "en": "Each half-life halves the activity.",
+    "de": "Jede Halbwertszeit halbiert die Aktivität."
+   }
+  },
+  {
+   "type": "calc",
+   "prompt": {
+    "fr": "Une source de 40 GBq a une période de 6 h. Au bout de combien d’heures son activité ne vaut-elle plus que 2 GBq ?",
+    "en": "A 40 GBq source has a 6 h half-life. After how many hours is its activity down to 2 GBq?",
+    "de": "Eine 40-GBq-Quelle hat 6 h Halbwertszeit. Nach wie vielen Stunden beträgt sie nur noch 2 GBq?"
+   },
+   "answer": 25.9,
+   "unit": "h",
+   "tol": 0.02,
+   "steps": {
+    "fr": "t = (T/ln 2)·ln(A₀/A) = (6/0,693) × ln 20 ≈ 8,66 × 3,00 ≈ 25,9 h.",
+    "en": "t = (T/ln 2)·ln(A₀/A) = (6/0.693) × ln 20 ≈ 8.66 × 3.00 ≈ 25.9 h.",
+    "de": "t = (T/ln 2)·ln(A₀/A) = (6/0,693) × ln 20 ≈ 8,66 × 3,00 ≈ 25,9 h."
+   },
+   "id": "biophysique-14-0006",
+   "chapter": {
+    "fr": "Décroissance et activité",
+    "en": "Decay and activity",
+    "de": "Zerfall und Aktivität"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On inverse la loi exponentielle.",
+    "en": "Invert the exponential law.",
+    "de": "Man kehrt das Exponentialgesetz um."
+   }
+  },
+  {
+   "type": "calc",
+   "prompt": {
+    "fr": "Convertir 5 mCi en MBq.",
+    "en": "Convert 5 mCi to MBq.",
+    "de": "Rechne 5 mCi in MBq um."
+   },
+   "answer": 185,
+   "unit": "MBq",
+   "tol": 0.01,
+   "steps": {
+    "fr": "5 × 10⁻³ × 3,7 × 10¹⁰ = 1,85 × 10⁸ Bq = 185 MBq.",
+    "en": "5 × 10⁻³ × 3.7 × 10¹⁰ = 1.85 × 10⁸ Bq = 185 MBq.",
+    "de": "5 × 10⁻³ × 3,7 × 10¹⁰ = 1,85 × 10⁸ Bq = 185 MBq."
+   },
+   "id": "biophysique-14-0007",
+   "chapter": {
+    "fr": "Décroissance et activité",
+    "en": "Decay and activity",
+    "de": "Zerfall und Aktivität"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "1 mCi = 37 MBq.",
+    "en": "1 mCi = 37 MBq.",
+    "de": "1 mCi = 37 MBq."
+   }
+  },
+  {
+   "type": "calc",
+   "prompt": {
+    "fr": "On injecte 200 MBq de ⁹⁹ᵐTc (T = 6 h). Nombre d’atomes injectés (en 10¹² atomes) ?",
+    "en": "200 MBq of ⁹⁹ᵐTc (T = 6 h) are injected. Number of atoms injected (in 10¹² atoms)?",
+    "de": "Man injiziert 200 MBq ⁹⁹ᵐTc (T = 6 h). Zahl der injizierten Atome (in 10¹² Atomen)?"
+   },
+   "answer": 6.23,
+   "unit": "×10¹² atomes",
+   "tol": 0.02,
+   "steps": {
+    "fr": "N = A·T/ln 2 = 2 × 10⁸ × 21 600 / 0,693 ≈ 6,23 × 10¹² atomes.",
+    "en": "N = A·T/ln 2 = 2 × 10⁸ × 21,600 / 0.693 ≈ 6.23 × 10¹² atoms.",
+    "de": "N = A·T/ln 2 = 2 × 10⁸ × 21 600 / 0,693 ≈ 6,23 × 10¹² Atome."
+   },
+   "id": "biophysique-14-0008",
+   "chapter": {
+    "fr": "Décroissance et activité",
+    "en": "Decay and activity",
+    "de": "Zerfall und Aktivität"
+   },
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Quantité pondérale infime (~1 ng) : pas d’effet pharmacologique.",
+    "en": "A tiny mass (~1 ng): no pharmacological effect.",
+    "de": "Winzige Masse (~1 ng): keine pharmakologische Wirkung."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Activité et comptage :",
+    "en": "Activity and counting:",
+    "de": "Aktivität und Zählung:"
+   },
+   "options": [
+    {
+     "fr": "A = λN.",
+     "en": "A = λN.",
+     "de": "A = λN."
+    },
+    {
+     "fr": "Après 10 périodes, il reste environ 1/1 000 de l’activité initiale.",
+     "en": "After 10 half-lives about 1/1,000 of the initial activity remains.",
+     "de": "Nach 10 Halbwertszeiten bleibt etwa 1/1 000 der Anfangsaktivität."
+    },
+    {
+     "fr": "Un comptage moyen de 10 000 coups a un écart type de 100 coups.",
+     "en": "A mean count of 10,000 counts has a standard deviation of 100 counts.",
+     "de": "Eine mittlere Zählung von 10 000 Impulsen hat eine Standardabweichung von 100."
+    },
+    {
+     "fr": "Le nombre total de désintégrations d’une source vaut A₀·T.",
+     "en": "The total number of decays of a source is A₀·T.",
+     "de": "Die Gesamtzahl der Zerfälle einer Quelle ist A₀·T."
+    },
+    {
+     "fr": "La variance d’un comptage poissonien est égale au carré de sa moyenne.",
+     "en": "The variance of a Poisson count equals the square of its mean.",
+     "de": "Die Varianz einer Poisson-Zählung ist gleich dem Quadrat ihres Mittelwerts."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Définition de l’activité.",
+     "en": "Definition of activity.",
+     "de": "Definition der Aktivität."
+    },
+    {
+     "fr": "2⁻¹⁰ ≈ 10⁻³.",
+     "en": "2⁻¹⁰ ≈ 10⁻³.",
+     "de": "2⁻¹⁰ ≈ 10⁻³."
+    },
+    {
+     "fr": "√10 000 = 100 (1 %).",
+     "en": "√10,000 = 100 (1%).",
+     "de": "√10 000 = 100 (1 %)."
+    },
+    {
+     "fr": "A₀/λ = A₀·T/ln 2 ≈ 1,44·A₀·T.",
+     "en": "A₀/λ = A₀·T/ln 2 ≈ 1.44·A₀·T.",
+     "de": "A₀/λ = A₀·T/ln 2 ≈ 1,44·A₀·T."
+    },
+    {
+     "fr": "Elle est égale à la moyenne.",
+     "en": "It equals the mean.",
+     "de": "Sie ist gleich dem Mittelwert."
+    }
+   ],
+   "id": "biophysique-14-0009",
+   "chapter": {
+    "fr": "Décroissance et activité",
+    "en": "Decay and activity",
+    "de": "Zerfall und Aktivität"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La précision relative d’un comptage vaut 1/√X.",
+    "en": "The relative precision of a count is 1/√X.",
+    "de": "Die relative Genauigkeit einer Zählung ist 1/√X."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Générateur ⁹⁹Mo/⁹⁹ᵐTc :",
+    "en": "⁹⁹Mo/⁹⁹ᵐTc generator:",
+    "de": "⁹⁹Mo/⁹⁹ᵐTc-Generator:"
+   },
+   "options": [
+    {
+     "fr": "Le père est le ⁹⁹Mo, de période ~67 h.",
+     "en": "The parent is ⁹⁹Mo, half-life ~67 h.",
+     "de": "Die Mutter ist ⁹⁹Mo, Halbwertszeit ~67 h."
+    },
+    {
+     "fr": "Le taux de production de ⁹⁹ᵐTc diminue avec une période de 6 h.",
+     "en": "The ⁹⁹ᵐTc production rate falls with a 6 h half-life.",
+     "de": "Die ⁹⁹ᵐTc-Produktion sinkt mit 6 h Halbwertszeit."
+    },
+    {
+     "fr": "Au maximum de l’activité du fils, A₂ = A₁.",
+     "en": "At the daughter’s maximum activity, A₂ = A₁.",
+     "de": "Im Maximum der Tochteraktivität gilt A₂ = A₁."
+    },
+    {
+     "fr": "Le ⁹⁹ᵐTc se transforme en ⁹⁹Tc par émission γ.",
+     "en": "⁹⁹ᵐTc turns into ⁹⁹Tc by γ emission.",
+     "de": "⁹⁹ᵐTc geht durch γ-Emission in ⁹⁹Tc über."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Il décroît par β⁻.",
+     "en": "It decays by β⁻.",
+     "de": "Es zerfällt über β⁻."
+    },
+    {
+     "fr": "Avec la période du père, 67 h.",
+     "en": "With the parent half-life, 67 h.",
+     "de": "Mit der Halbwertszeit der Mutter, 67 h."
+    },
+    {
+     "fr": "Propriété de la filiation (fils initialement absent).",
+     "en": "Property of filiation (daughter initially absent).",
+     "de": "Eigenschaft der Kette (Tochter anfangs nicht vorhanden)."
+    },
+    {
+     "fr": "Transition isomérique.",
+     "en": "Isomeric transition.",
+     "de": "Isomerer Übergang."
+    }
+   ],
+   "id": "biophysique-14-0010",
+   "chapter": {
+    "fr": "Filiations",
+    "en": "Filiations",
+    "de": "Zerfallsreihen"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le générateur permet de disposer de ⁹⁹ᵐTc frais plusieurs jours.",
+    "en": "The generator provides fresh ⁹⁹ᵐTc for several days.",
+    "de": "Der Generator liefert mehrere Tage frisches ⁹⁹ᵐTc."
+   }
+  },
+  {
+   "type": "calc",
+   "prompt": {
+    "fr": "Filiation : λ₁ = 0,01 h⁻¹ et λ₂ = 0,1 h⁻¹, fils initialement absent. Instant (h) du maximum de l’activité du fils ?",
+    "en": "Filiation: λ₁ = 0.01 h⁻¹ and λ₂ = 0.1 h⁻¹, daughter initially absent. Time (h) of maximum daughter activity?",
+    "de": "Mutter-Tochter: λ₁ = 0,01 h⁻¹, λ₂ = 0,1 h⁻¹, Tochter anfangs nicht vorhanden. Zeit (h) des Tochtermaximums?"
+   },
+   "answer": 25.6,
+   "unit": "h",
+   "tol": 0.02,
+   "steps": {
+    "fr": "t_max = ln(λ₂/λ₁)/(λ₂ − λ₁) = ln 10 / 0,09 ≈ 2,303/0,09 ≈ 25,6 h.",
+    "en": "t_max = ln(λ₂/λ₁)/(λ₂ − λ₁) = ln 10 / 0.09 ≈ 2.303/0.09 ≈ 25.6 h.",
+    "de": "t_max = ln(λ₂/λ₁)/(λ₂ − λ₁) = ln 10 / 0,09 ≈ 2,303/0,09 ≈ 25,6 h."
+   },
+   "id": "biophysique-14-0011",
+   "chapter": {
+    "fr": "Filiations",
+    "en": "Filiations",
+    "de": "Zerfallsreihen"
+   },
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "À cet instant, activités du père et du fils sont égales.",
+    "en": "At that time parent and daughter activities are equal.",
+    "de": "Zu diesem Zeitpunkt sind Mutter- und Tochteraktivität gleich."
+   }
+  },
+  {
+   "type": "tf",
+   "statement": {
+    "fr": "Dans l’équilibre séculaire, l’activité du fils finit par égaler celle du père et reste ensuite pratiquement constante.",
+    "en": "In secular equilibrium the daughter activity eventually equals the parent’s and then stays practically constant.",
+    "de": "Im säkularen Gleichgewicht erreicht die Tochteraktivität die der Mutter und bleibt dann praktisch konstant."
+   },
+   "answer": true,
+   "id": "biophysique-14-0012",
+   "chapter": {
+    "fr": "Filiations",
+    "en": "Filiations",
+    "de": "Zerfallsreihen"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Père de très longue période (ex. ²²⁶Ra) : A₂ → A₁₀(1 − e^(−λ₂t)).",
+    "en": "Very long-lived parent (e.g. ²²⁶Ra): A₂ → A₁₀(1 − e^(−λ₂t)).",
+    "de": "Sehr langlebige Mutter (z. B. ²²⁶Ra): A₂ → A₁₀(1 − e^(−λ₂t))."
+   }
+  },
+  {
+   "type": "match",
+   "prompt": {
+    "fr": "Associer chaque transformation à sa variation de (Z, A).",
+    "en": "Match each transformation with its change in (Z, A).",
+    "de": "Ordne jeder Umwandlung ihre Änderung von (Z, A) zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "α",
+      "en": "α",
+      "de": "α"
+     },
+     "right": {
+      "fr": "Z − 2, A − 4",
+      "en": "Z − 2, A − 4",
+      "de": "Z − 2, A − 4"
+     }
+    },
+    {
+     "left": {
+      "fr": "β⁻",
+      "en": "β⁻",
+      "de": "β⁻"
+     },
+     "right": {
+      "fr": "Z + 1, A inchangé",
+      "en": "Z + 1, A unchanged",
+      "de": "Z + 1, A gleich"
+     }
+    },
+    {
+     "left": {
+      "fr": "β⁺",
+      "en": "β⁺",
+      "de": "β⁺"
+     },
+     "right": {
+      "fr": "Z − 1, A inchangé",
+      "en": "Z − 1, A unchanged",
+      "de": "Z − 1, A gleich"
+     }
+    },
+    {
+     "left": {
+      "fr": "Transition isomérique γ",
+      "en": "Isomeric γ transition",
+      "de": "Isomerer γ-Übergang"
+     },
+     "right": {
+      "fr": "Z et A inchangés",
+      "en": "Z and A unchanged",
+      "de": "Z und A gleich"
+     }
+    }
+   ],
+   "id": "biophysique-14-0013",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "CE : même bilan que β⁺.",
+    "en": "EC: same balance as β⁺.",
+    "de": "EC: gleiche Bilanz wie β⁺."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Émission α :",
+    "en": "α emission:",
+    "de": "α-Zerfall:"
+   },
+   "options": [
+    {
+     "fr": "Elle concerne les noyaux lourds.",
+     "en": "It concerns heavy nuclei.",
+     "de": "Sie betrifft schwere Kerne."
+    },
+    {
+     "fr": "Les α ont un spectre continu.",
+     "en": "α particles have a continuous spectrum.",
+     "de": "α-Teilchen haben ein kontinuierliches Spektrum."
+    },
+    {
+     "fr": "Leur énergie est typiquement de 4 à 8 MeV.",
+     "en": "Their energy is typically 4 to 8 MeV.",
+     "de": "Ihre Energie beträgt typischerweise 4 bis 8 MeV."
+    },
+    {
+     "fr": "Elles traversent plusieurs centimètres de tissu.",
+     "en": "They cross several centimetres of tissue.",
+     "de": "Sie durchdringen mehrere Zentimeter Gewebe."
+    },
+    {
+     "fr": "Elles sont surtout dangereuses en cas d’ingestion.",
+     "en": "They are mainly dangerous if ingested.",
+     "de": "Sie sind vor allem bei Inkorporation gefährlich."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Zone A, trop massifs.",
+     "en": "Zone A, too massive.",
+     "de": "Zone A, zu massereich."
+    },
+    {
+     "fr": "Spectre de raies (groupes d’énergie définie).",
+     "en": "Line spectrum (groups of definite energy).",
+     "de": "Linienspektrum (Gruppen definierter Energie)."
+    },
+    {
+     "fr": "Énergie élevée mais parcours très court.",
+     "en": "High energy but very short range.",
+     "de": "Hohe Energie, aber sehr kurze Reichweite."
+    },
+    {
+     "fr": "~0,03 mm ; arrêtées par une feuille de papier.",
+     "en": "~0.03 mm; stopped by a sheet of paper.",
+     "de": "~0,03 mm; von einem Blatt Papier gestoppt."
+    },
+    {
+     "fr": "Toute l’énergie est déposée localement.",
+     "en": "All the energy is deposited locally.",
+     "de": "Die gesamte Energie wird lokal deponiert."
+    }
+   ],
+   "id": "biophysique-14-0014",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "α = noyau d’hélium : lourd, chargé, peu pénétrant.",
+    "en": "α = helium nucleus: heavy, charged, poorly penetrating.",
+    "de": "α = Heliumkern: schwer, geladen, wenig durchdringend."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Émission β⁻ :",
+    "en": "β⁻ emission:",
+    "de": "β⁻-Zerfall:"
+   },
+   "options": [
+    {
+     "fr": "Elle concerne les noyaux ayant un excès de neutrons.",
+     "en": "It concerns nuclei with an excess of neutrons.",
+     "de": "Sie betrifft Kerne mit Neutronenüberschuss."
+    },
+    {
+     "fr": "L’énergie cinétique des β⁻ est la même pour toutes les particules d’un même nucléide.",
+     "en": "β⁻ kinetic energy is the same for all particles of one nuclide.",
+     "de": "Die kinetische Energie ist für alle β⁻ eines Nuklids gleich."
+    },
+    {
+     "fr": "L’énergie moyenne vaut environ le tiers de l’énergie maximale.",
+     "en": "The mean energy is about one third of the maximum energy.",
+     "de": "Die mittlere Energie beträgt etwa ein Drittel der Maximalenergie."
+    },
+    {
+     "fr": "³H, ¹⁴C et ³²P sont des émetteurs β⁻ purs.",
+     "en": "³H, ¹⁴C and ³²P are pure β⁻ emitters.",
+     "de": "³H, ¹⁴C und ³²P sind reine β⁻-Strahler."
+    },
+    {
+     "fr": "C’est une transmutation : l’élément change.",
+     "en": "It is a transmutation: the element changes.",
+     "de": "Es ist eine Transmutation: Das Element ändert sich."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Un neutron devient proton.",
+     "en": "A neutron becomes a proton.",
+     "de": "Ein Neutron wird zum Proton."
+    },
+    {
+     "fr": "Spectre continu : partage avec l’antineutrino.",
+     "en": "Continuous spectrum: shared with the antineutrino.",
+     "de": "Kontinuierliches Spektrum: Teilung mit dem Antineutrino."
+    },
+    {
+     "fr": "Ē ≈ Eβmax/3.",
+     "en": "Ē ≈ Eβmax/3.",
+     "de": "Ē ≈ Eβmax/3."
+    },
+    {
+     "fr": "Pas de γ associé.",
+     "en": "No associated γ.",
+     "de": "Kein begleitendes γ."
+    },
+    {
+     "fr": "Z augmente de 1.",
+     "en": "Z increases by 1.",
+     "de": "Z steigt um 1."
+    }
+   ],
+   "id": "biophysique-14-0015",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "β⁻ seul est peu utile en imagerie ; ce sont les γ associés qui sortent du corps.",
+    "en": "β⁻ alone is of little use in imaging; it is the associated γ rays that leave the body.",
+    "de": "β⁻ allein nützt in der Bildgebung wenig; die begleitenden γ verlassen den Körper."
+   }
+  },
+  {
+   "type": "tf",
+   "statement": {
+    "fr": "La conversion interne transfère l’énergie d’excitation du noyau à un électron K ou L, qui est éjecté ; elle produit un spectre de raies d’électrons.",
+    "en": "Internal conversion transfers the nuclear excitation energy to a K or L electron, which is ejected; it produces a line spectrum of electrons.",
+    "de": "Die innere Konversion überträgt die Anregungsenergie des Kerns auf ein K- oder L-Elektron, das herausgeschlagen wird; es entsteht ein Linienspektrum von Elektronen."
+   },
+   "answer": true,
+   "id": "biophysique-14-0016",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Énergie de l’électron = énergie transférée − énergie de liaison ; elle concurrence l’émission γ.",
+    "en": "Electron energy = transferred energy − binding energy; it competes with γ emission.",
+    "de": "Elektronenenergie = übertragene Energie − Bindungsenergie; Konkurrenz zur γ-Emission."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Émission β⁺ :",
+    "en": "β⁺ emission:",
+    "de": "β⁺-Zerfall:"
+   },
+   "options": [
+    {
+     "fr": "Elle concerne les noyaux ayant un excès de protons.",
+     "en": "It concerns nuclei with an excess of protons.",
+     "de": "Sie betrifft Kerne mit Protonenüberschuss."
+    },
+    {
+     "fr": "L’annihilation produit deux photons de 511 keV de même sens.",
+     "en": "Annihilation produces two 511 keV photons in the same direction.",
+     "de": "Die Annihilation erzeugt zwei 511-keV-Photonen in gleicher Richtung."
+    },
+    {
+     "fr": "Le positon parcourt au plus quelques millimètres avant l’annihilation.",
+     "en": "The positron travels at most a few millimetres before annihilation.",
+     "de": "Das Positron legt vor der Annihilation höchstens einige Millimeter zurück."
+    },
+    {
+     "fr": "Le ¹⁸F a une période d’environ 110 min.",
+     "en": "¹⁸F has a half-life of about 110 min.",
+     "de": "¹⁸F hat eine Halbwertszeit von etwa 110 min."
+    },
+    {
+     "fr": "Le ¹⁵O peut être livré par avion à un hôpital éloigné.",
+     "en": "¹⁵O can be flown to a distant hospital.",
+     "de": "¹⁵O kann per Flugzeug in ein entferntes Krankenhaus geliefert werden."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Un proton devient neutron.",
+     "en": "A proton becomes a neutron.",
+     "de": "Ein Proton wird zum Neutron."
+    },
+    {
+     "fr": "Directions opposées (180°).",
+     "en": "Opposite directions (180°).",
+     "de": "Entgegengesetzte Richtungen (180°)."
+    },
+    {
+     "fr": "En moins de 10⁻⁹ s.",
+     "en": "In less than 10⁻⁹ s.",
+     "de": "In weniger als 10⁻⁹ s."
+    },
+    {
+     "fr": "Transportable vers d’autres centres.",
+     "en": "Transportable to other centres.",
+     "de": "Zu anderen Zentren transportierbar."
+    },
+    {
+     "fr": "Période ~2 min : production sur place obligatoire.",
+     "en": "Half-life ~2 min: on-site production required.",
+     "de": "Halbwertszeit ~2 min: Herstellung vor Ort nötig."
+    }
+   ],
+   "id": "biophysique-14-0017",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La détection en coïncidence des deux photons est le principe de la TEP.",
+    "en": "Coincidence detection of the two photons is the principle of PET.",
+    "de": "Die Koinzidenzmessung beider Photonen ist das PET-Prinzip."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Capture électronique :",
+    "en": "Electron capture:",
+    "de": "Elektroneneinfang:"
+   },
+   "options": [
+    {
+     "fr": "Elle aboutit au même nucléide fils que l’émission β⁺.",
+     "en": "It leads to the same daughter nuclide as β⁺ emission.",
+     "de": "Sie führt zum selben Tochternuklid wie β⁺."
+    },
+    {
+     "fr": "Elle prédomine pour les noyaux légers de la zone C.",
+     "en": "It dominates for light zone-C nuclei.",
+     "de": "Sie überwiegt bei leichten Kernen der Zone C."
+    },
+    {
+     "fr": "Elle s’accompagne d’émission X et d’électrons Auger.",
+     "en": "It is accompanied by X-ray emission and Auger electrons.",
+     "de": "Sie geht mit Röntgenemission und Auger-Elektronen einher."
+    },
+    {
+     "fr": "L’¹²³I se transforme par capture électronique.",
+     "en": "¹²³I transforms by electron capture.",
+     "de": "¹²³I zerfällt durch Elektroneneinfang."
+    },
+    {
+     "fr": "Le noyau émet un positon.",
+     "en": "The nucleus emits a positron.",
+     "de": "Der Kern emittiert ein Positron."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Z − 1, A inchangé.",
+     "en": "Z − 1, A unchanged.",
+     "de": "Z − 1, A gleich."
+    },
+    {
+     "fr": "Pour les lourds ; les légers font surtout du β⁺.",
+     "en": "For heavy ones; light ones mostly do β⁺.",
+     "de": "Bei schweren; leichte zerfallen meist über β⁺."
+    },
+    {
+     "fr": "Réarrangement du cortège.",
+     "en": "Rearrangement of the electron cloud.",
+     "de": "Umordnung der Hülle."
+    },
+    {
+     "fr": "En ¹²³Te.",
+     "en": "Into ¹²³Te.",
+     "de": "Zu ¹²³Te."
+    },
+    {
+     "fr": "Il capture un électron et émet un neutrino.",
+     "en": "It captures an electron and emits a neutrino.",
+     "de": "Er fängt ein Elektron ein und emittiert ein Neutrino."
+    }
+   ],
+   "id": "biophysique-14-0018",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le ¹⁸F fait ~97 % β⁺ et ~3 % CE : les deux voies peuvent coexister.",
+    "en": "¹⁸F does ~97% β⁺ and ~3% EC: both routes can coexist.",
+    "de": "¹⁸F zerfällt zu ~97 % über β⁺ und ~3 % über EC: Beide Wege können koexistieren."
+   }
+  },
+  {
+   "type": "order",
+   "prompt": {
+    "fr": "Pour l’iode 131, ordonner les événements de la voie de désintégration principale.",
+    "en": "For iodine-131, order the events of the main decay path.",
+    "de": "Ordne für Iod-131 die Ereignisse des Hauptzerfallswegs."
+   },
+   "steps": [
+    {
+     "fr": "noyau ¹³¹I",
+     "en": "¹³¹I nucleus",
+     "de": "¹³¹I-Kern"
+    },
+    {
+     "fr": "émission β⁻ (Emax ≈ 606 keV)",
+     "en": "β⁻ emission (Emax ≈ 606 keV)",
+     "de": "β⁻-Emission (Emax ≈ 606 keV)"
+    },
+    {
+     "fr": "¹³¹Xe à l’état excité",
+     "en": "excited ¹³¹Xe",
+     "de": "angeregtes ¹³¹Xe"
+    },
+    {
+     "fr": "émission γ de 364 keV",
+     "en": "364 keV γ emission",
+     "de": "γ-Emission von 364 keV"
+    },
+    {
+     "fr": "¹³¹Xe fondamental stable",
+     "en": "stable ground-state ¹³¹Xe",
+     "de": "stabiles ¹³¹Xe im Grundzustand"
+    }
+   ],
+   "id": "biophysique-14-0019",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Voie empruntée dans ~87 % des cas.",
+    "en": "Path taken in ~87% of cases.",
+    "de": "Weg in ~87 % der Fälle."
+   }
+  },
+  {
+   "type": "match",
+   "prompt": {
+    "fr": "Associer chaque radioélément à son mode de transformation principal.",
+    "en": "Match each radionuclide with its main decay mode.",
+    "de": "Ordne jedem Radionuklid seine Hauptzerfallsart zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "¹⁸F",
+      "en": "¹⁸F",
+      "de": "¹⁸F"
+     },
+     "right": {
+      "fr": "β⁺",
+      "en": "β⁺",
+      "de": "β⁺"
+     }
+    },
+    {
+     "left": {
+      "fr": "¹¹¹In",
+      "en": "¹¹¹In",
+      "de": "¹¹¹In"
+     },
+     "right": {
+      "fr": "capture électronique",
+      "en": "electron capture",
+      "de": "Elektroneneinfang"
+     }
+    },
+    {
+     "left": {
+      "fr": "³²P",
+      "en": "³²P",
+      "de": "³²P"
+     },
+     "right": {
+      "fr": "β⁻ pur",
+      "en": "pure β⁻",
+      "de": "reiner β⁻"
+     }
+    },
+    {
+     "left": {
+      "fr": "²²⁶Ra",
+      "en": "²²⁶Ra",
+      "de": "²²⁶Ra"
+     },
+     "right": {
+      "fr": "α",
+      "en": "α",
+      "de": "α"
+     }
+    },
+    {
+     "left": {
+      "fr": "⁹⁹ᵐTc",
+      "en": "⁹⁹ᵐTc",
+      "de": "⁹⁹ᵐTc"
+     },
+     "right": {
+      "fr": "transition isomérique γ",
+      "en": "isomeric γ transition",
+      "de": "isomerer γ-Übergang"
+     }
+    }
+   ],
+   "id": "biophysique-14-0020",
+   "chapter": {
+    "fr": "Types de transformations",
+    "en": "Types of transformation",
+    "de": "Umwandlungsarten"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le mode dépend de la position du noyau par rapport à la vallée de stabilité.",
+    "en": "The mode depends on the nucleus’ position relative to the valley of stability.",
+    "de": "Die Zerfallsart hängt von der Lage zum Stabilitätstal ab."
+   }
+  },
+  {
+   "type": "calc",
+   "prompt": {
+    "fr": "Un bois ancien a un rapport ¹⁴C/¹²C égal à 25 % de celui d’un bois actuel. Âge (années) ? (T = 5 730 ans)",
+    "en": "Old wood has a ¹⁴C/¹²C ratio of 25% of that of modern wood. Age (years)? (T = 5,730 years)",
+    "de": "Altes Holz hat ein ¹⁴C/¹²C-Verhältnis von 25 % des heutigen. Alter (Jahre)? (T = 5 730 Jahre)"
+   },
+   "answer": 11460,
+   "unit": "ans",
+   "tol": 0.01,
+   "steps": {
+    "fr": "25 % = 1/4 = 2⁻² : deux périodes, 2 × 5 730 = 11 460 ans.",
+    "en": "25% = 1/4 = 2⁻²: two half-lives, 2 × 5,730 = 11,460 years.",
+    "de": "25 % = 1/4 = 2⁻²: zwei Halbwertszeiten, 2 × 5 730 = 11 460 Jahre."
+   },
+   "id": "biophysique-14-0021",
+   "chapter": {
+    "fr": "Radioactivité naturelle",
+    "en": "Natural radioactivity",
+    "de": "Natürliche Radioaktivität"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque période divise le rapport par 2.",
+    "en": "Each half-life halves the ratio.",
+    "de": "Jede Halbwertszeit halbiert das Verhältnis."
+   }
+  },
+  {
+   "type": "qcm",
+   "stem": {
+    "fr": "Radioactivité naturelle :",
+    "en": "Natural radioactivity:",
+    "de": "Natürliche Radioaktivität:"
+   },
+   "options": [
+    {
+     "fr": "La famille de l’uranium 238 a des nombres de masse de la forme 4n + 2.",
+     "en": "The uranium-238 family has mass numbers of the form 4n + 2.",
+     "de": "Die Uran-238-Reihe hat Massenzahlen der Form 4n + 2."
+    },
+    {
+     "fr": "Les trois familles naturelles se terminent par un isotope stable du plomb.",
+     "en": "The three natural families end with a stable lead isotope.",
+     "de": "Die drei natürlichen Reihen enden mit einem stabilen Bleiisotop."
+    },
+    {
+     "fr": "Le principal radioélément naturel de notre organisme est le ¹⁴C.",
+     "en": "The main natural radionuclide in our body is ¹⁴C.",
+     "de": "Das wichtigste natürliche Radionuklid im Körper ist ¹⁴C."
+    },
+    {
+     "fr": "Le radon est un gaz de la famille uranium-radium.",
+     "en": "Radon is a gas of the uranium-radium family.",
+     "de": "Radon ist ein Gas der Uran-Radium-Reihe."
+    },
+    {
+     "fr": "Le tritium et le ¹⁴C sont produits par les rayons cosmiques.",
+     "en": "Tritium and ¹⁴C are produced by cosmic rays.",
+     "de": "Tritium und ¹⁴C entstehen durch kosmische Strahlung."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "238 = 4 × 59 + 2.",
+     "en": "238 = 4 × 59 + 2.",
+     "de": "238 = 4 × 59 + 2."
+    },
+    {
+     "fr": "²⁰⁶Pb, ²⁰⁷Pb, ²⁰⁸Pb.",
+     "en": "²⁰⁶Pb, ²⁰⁷Pb, ²⁰⁸Pb.",
+     "de": "²⁰⁶Pb, ²⁰⁷Pb, ²⁰⁸Pb."
+    },
+    {
+     "fr": "C’est le ⁴⁰K.",
+     "en": "It is ⁴⁰K.",
+     "de": "Es ist ⁴⁰K."
+    },
+    {
+     "fr": "Important dans l’irradiation naturelle.",
+     "en": "Important in natural exposure.",
+     "de": "Wichtig für die natürliche Exposition."
+    },
+    {
+     "fr": "Dans la haute atmosphère.",
+     "en": "In the upper atmosphere.",
+     "de": "In der Hochatmosphäre."
+    }
+   ],
+   "id": "biophysique-14-0022",
+   "chapter": {
+    "fr": "Radioactivité naturelle",
+    "en": "Natural radioactivity",
+    "de": "Natürliche Radioaktivität"
+   },
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Seuls les radioéléments primordiaux de très longue période subsistent.",
+    "en": "Only very long-lived primordial radionuclides remain.",
+    "de": "Nur sehr langlebige primordiale Radionuklide sind übrig."
+   }
+  },
+  {
+   "type": "tf",
+   "statement": {
+    "fr": "Si la teneur atmosphérique en ¹⁴C était plus forte autrefois qu’aujourd’hui, une datation qui prend la teneur actuelle comme référence surestime l’âge des fossiles.",
+    "en": "If atmospheric ¹⁴C content was higher in the past than today, dating that uses today’s content as reference overestimates the age of fossils.",
+    "de": "War der atmosphärische ¹⁴C-Gehalt früher höher als heute, überschätzt eine Datierung mit heutigem Referenzwert das Alter."
+   },
+   "answer": false,
+   "id": "biophysique-14-0023",
+   "chapter": {
+    "fr": "Radioactivité naturelle",
+    "en": "Natural radioactivity",
+    "de": "Natürliche Radioaktivität"
+   },
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Il reste « trop » de ¹⁴C par rapport à la référence : l’échantillon paraît plus jeune, l’âge est sous-estimé.",
+    "en": "‘Too much’ ¹⁴C remains relative to the reference: the sample looks younger, the age is underestimated.",
+    "de": "Es bleibt „zu viel“ ¹⁴C gegenüber der Referenz: Die Probe wirkt jünger, das Alter wird unterschätzt."
+   }
+  },
+  {
+   "type": "card",
+   "front": {
+    "fr": "Première radioactivité artificielle (1934)",
+    "en": "First artificial radioactivity (1934)",
+    "de": "Erste künstliche Radioaktivität (1934)"
+   },
+   "back": {
+    "fr": "Irène et Frédéric Joliot-Curie : ²⁷Al + α (source de ²¹⁰Po) → ³⁰P (émetteur β⁺) + neutron.",
+    "en": "Irène and Frédéric Joliot-Curie: ²⁷Al + α (²¹⁰Po source) → ³⁰P (β⁺ emitter) + neutron.",
+    "de": "Irène und Frédéric Joliot-Curie: ²⁷Al + α (²¹⁰Po-Quelle) → ³⁰P (β⁺-Strahler) + Neutron."
+   },
+   "id": "biophysique-14-0024",
+   "chapter": {
+    "fr": "Radioactivité naturelle",
+    "en": "Natural radioactivity",
+    "de": "Natürliche Radioaktivität"
+   },
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Aujourd’hui, la plupart des radioéléments médicaux sont artificiels (réacteurs, cyclotrons, générateurs).",
+    "en": "Today most medical radionuclides are artificial (reactors, cyclotrons, generators).",
+    "de": "Heute sind die meisten medizinischen Radionuklide künstlich (Reaktoren, Zyklotrone, Generatoren)."
+   }
+  },
+  {
+   "type": "calc",
+   "prompt": {
+    "fr": "Une banane contient environ 0,45 g de potassium, dont 0,0117 % en atomes de ⁴⁰K (T = 1,25 × 10⁹ ans ; M(K) ≈ 39 g/mol). Activité (Bq) ?",
+    "en": "A banana contains about 0.45 g of potassium, of which 0.0117% by atoms is ⁴⁰K (T = 1.25 × 10⁹ years; M(K) ≈ 39 g/mol). Activity (Bq)?",
+    "de": "Eine Banane enthält etwa 0,45 g Kalium, davon 0,0117 % (Atomanteil) ⁴⁰K (T = 1,25 × 10⁹ Jahre; M(K) ≈ 39 g/mol). Aktivität (Bq)?"
+   },
+   "answer": 14.3,
+   "unit": "Bq",
+   "tol": 0.05,
+   "steps": {
+    "fr": "n(K) = 0,45/39 × 6,02 × 10²³ ≈ 6,95 × 10²¹ ; n(⁴⁰K) ≈ 8,1 × 10¹⁷ ; λ = 0,693/(1,25 × 10⁹ × 3,156 × 10⁷ s) ≈ 1,76 × 10⁻¹⁷ s⁻¹ ; A ≈ 14 Bq.",
+    "en": "n(K) = 0.45/39 × 6.02 × 10²³ ≈ 6.95 × 10²¹; n(⁴⁰K) ≈ 8.1 × 10¹⁷; λ = 0.693/(1.25 × 10⁹ × 3.156 × 10⁷ s) ≈ 1.76 × 10⁻¹⁷ s⁻¹; A ≈ 14 Bq.",
+    "de": "n(K) = 0,45/39 × 6,02 × 10²³ ≈ 6,95 × 10²¹; n(⁴⁰K) ≈ 8,1 × 10¹⁷; λ = 0,693/(1,25 × 10⁹ × 3,156 × 10⁷ s) ≈ 1,76 × 10⁻¹⁷ s⁻¹; A ≈ 14 Bq."
+   },
+   "id": "biophysique-14-0025",
+   "chapter": {
+    "fr": "Radioactivité naturelle",
+    "en": "Natural radioactivity",
+    "de": "Natürliche Radioaktivität"
+   },
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Très longue période → λ minuscule → activité faible malgré un grand nombre d’atomes.",
+    "en": "Very long half-life → tiny λ → low activity despite many atoms.",
+    "de": "Sehr lange Halbwertszeit → winziges λ → geringe Aktivität trotz vieler Atome."
+   }
+  }
+ ]
+}
