@@ -1,0 +1,3318 @@
+{
+ "id": "biophysique-26",
+ "file": "Biophysique (4e éd.) — Chapitre 26 — Traitement Des Images Numériques",
+ "collection": "livres",
+ "book": {
+  "id": "biophysique",
+  "title": "Biophysique (4e éd.)",
+  "n": 26
+ },
+ "subject": "physique",
+ "kind": "livre",
+ "title": {
+  "fr": "Traitement des images numériques",
+  "en": "Digital image processing",
+  "de": "Digitale Bildverarbeitung"
+ },
+ "keypoints": [
+  {
+   "fr": "Une image numérique est un tableau I(l, c) : ligne puis colonne, origine en haut à gauche.",
+   "en": "A digital image is an array I(l, c): row then column, origin at the top left.",
+   "de": "Ein digitales Bild ist ein Feld I(l, c): erst Zeile, dann Spalte, Ursprung oben links."
+  },
+  {
+   "fr": "Afficher = choisir une fonction valeur → gris ou couleur (linéaire, fenêtre, gamma, égalisation d’histogramme).",
+   "en": "Displaying = choosing a value → grey or colour function (linear, window, gamma, histogram equalisation).",
+   "de": "Darstellen = eine Funktion Wert → Grau oder Farbe wählen (linear, Fenster, Gamma, Histogrammegalisierung)."
+  },
+  {
+   "fr": "L’égalisation locale d’histogramme renforce le contraste local mais peut créer de faux détails.",
+   "en": "Local histogram equalisation strengthens local contrast but may create false details.",
+   "de": "Die lokale Histogrammegalisierung verstärkt den lokalen Kontrast, kann aber falsche Details erzeugen."
+  },
+  {
+   "fr": "L’interpolation donne une impression de continuité lors d’un zoom et comble les lignes manquantes d’une coupe reconstruite.",
+   "en": "Interpolation gives an impression of continuity when zooming and fills in missing lines of a reconstructed slice.",
+   "de": "Die Interpolation erzeugt beim Zoomen einen Eindruck von Stetigkeit und füllt fehlende Zeilen eines rekonstruierten Schnitts."
+  },
+  {
+   "fr": "Bruit gaussien en radiologie, poissonien en scintigraphie (σ = √ν) ; tout lissage émousse les contours.",
+   "en": "Gaussian noise in radiology, Poisson noise in scintigraphy (σ = √ν); every smoothing blunts contours.",
+   "de": "Gauß-Rauschen in der Radiologie, Poisson-Rauschen in der Szintigraphie (σ = √ν); jede Glättung stumpft Konturen ab."
+  },
+  {
+   "fr": "Méthode linéaire : M(A + kB) = M(A) + k·M(B). Convolution : linéaire. Médian, érosion, dilatation : non linéaires.",
+   "en": "Linear method: M(A + kB) = M(A) + k·M(B). Convolution: linear. Median, erosion, dilation: non-linear.",
+   "de": "Lineares Verfahren: M(A + kB) = M(A) + k·M(B). Faltung: linear. Median, Erosion, Dilatation: nichtlinear."
+  },
+  {
+   "fr": "Noyau tout positif = passe-bas (lissage) ; centre positif et voisins négatifs = passe-haut (contours, mais bruit amplifié) ; Sobel = dérivée.",
+   "en": "All-positive kernel = low-pass (smoothing); positive centre and negative neighbours = high-pass (contours, but amplified noise); Sobel = derivative.",
+   "de": "Rein positiver Kern = Tiefpass (Glättung); positives Zentrum und negative Nachbarn = Hochpass (Konturen, aber verstärktes Rauschen); Sobel = Ableitung."
+  },
+  {
+   "fr": "Le noyau gaussien est séparable : deux passes à une dimension remplacent une passe à deux dimensions.",
+   "en": "The Gaussian kernel is separable: two one-dimensional passes replace one two-dimensional pass.",
+   "de": "Der Gauß-Kern ist separierbar: Zwei eindimensionale Durchläufe ersetzen einen zweidimensionalen."
+  },
+  {
+   "fr": "Le filtre médian supprime les points aberrants que la convolution ne fait qu’étaler.",
+   "en": "The median filter removes the outliers that convolution merely spreads.",
+   "de": "Der Medianfilter entfernt Ausreißer, die die Faltung nur verschmiert."
+  },
+  {
+   "fr": "Érosion = minimum, dilatation = maximum ; ouverture (E puis D) enlève les barbules, fermeture (D puis E) comble les crevasses ; toutes deux idempotentes.",
+   "en": "Erosion = minimum, dilation = maximum; opening (E then D) removes barbs, closing (D then E) fills crevices; both idempotent.",
+   "de": "Erosion = Minimum, Dilatation = Maximum; Öffnung (E dann D) entfernt Zacken, Schließung (D dann E) füllt Spalten; beide idempotent."
+  },
+  {
+   "fr": "Image 3D : niveau de profondeur, ou segmentation → facettes (splines, marching cubes) → rendu.",
+   "en": "3D image: depth level, or segmentation → facets (splines, marching cubes) → rendering.",
+   "de": "3D-Bild: Tiefenstufe oder Segmentierung → Facetten (Splines, Marching Cubes) → Rendering."
+  },
+  {
+   "fr": "Multimodalités : recaler l’image fonctionnelle sur l’image anatomique grâce à des repères communs.",
+   "en": "Multimodality: register the functional image onto the anatomical image using common landmarks.",
+   "de": "Multimodalität: das Funktionsbild anhand gemeinsamer Landmarken auf das anatomische Bild registrieren."
+  },
+  {
+   "fr": "Images paramétriques : maximum, rang du maximum, amplitude et phase de Fourier (retards de contraction).",
+   "en": "Parametric images: maximum, rank of the maximum, Fourier amplitude and phase (contraction delays).",
+   "de": "Parametrische Bilder: Maximum, Rang des Maximums, Fourier-Amplitude und -Phase (Kontraktionsverzögerungen)."
+  },
+  {
+   "fr": "FEVG = (V_TD − V_TS)/V_TD, après soustraction du bruit de fond pondéré par le rapport des aires.",
+   "en": "LVEF = (V_TD − V_TS)/V_TD, after subtracting background weighted by the ratio of areas.",
+   "de": "LVEF = (V_TD − V_TS)/V_TD, nach Abzug des mit dem Flächenverhältnis gewichteten Untergrunds."
+  },
+  {
+   "fr": "Compression : avec pertes (JPEG, jusqu’à 25:1, risques diagnostiques) ou sans perte (Huffman, LZW, 2–3:1, valeurs intactes).",
+   "en": "Compression: lossy (JPEG, up to 25:1, diagnostic risks) or lossless (Huffman, LZW, 2–3:1, values intact).",
+   "de": "Kompression: verlustbehaftet (JPEG, bis 25:1, diagnostische Risiken) oder verlustfrei (Huffman, LZW, 2–3:1, Werte unverändert)."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "Traitement des images numériques",
+   "en": "Digital image processing",
+   "de": "Digitale Bildverarbeitung"
+  },
+  "intro": {
+   "fr": "Une image médicale numérique est un tableau de nombres ; on peut donc la calculer, pas seulement la regarder. Ce chapitre passe en revue les traitements les plus courants : mieux afficher, réduire le bruit, représenter un volume en trois dimensions, résumer une série d’images prises au cours du temps, mesurer des grandeurs objectives, et comprimer les fichiers. Connaître ces outils, c’est aussi connaître leurs pièges : un filtre peut effacer un détail utile ou en inventer un.",
+   "en": "A digital medical image is an array of numbers; it can therefore be computed, not just looked at. This chapter reviews the most common processing steps: displaying better, reducing noise, representing a volume in three dimensions, summarising a series of images taken over time, measuring objective quantities, and compressing files. Knowing these tools also means knowing their traps: a filter can erase a useful detail or invent one.",
+   "de": "Ein digitales medizinisches Bild ist eine Zahlentabelle; man kann es also berechnen, nicht nur betrachten. Dieses Kapitel behandelt die gängigsten Verarbeitungsschritte: besser darstellen, Rauschen mindern, ein Volumen dreidimensional wiedergeben, eine zeitliche Bildserie zusammenfassen, objektive Größen messen und Dateien komprimieren. Diese Werkzeuge zu kennen heißt auch, ihre Fallen zu kennen: Ein Filter kann ein nützliches Detail löschen oder eines erfinden."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Objectifs et notations",
+     "en": "Aims and notation",
+     "de": "Ziele und Bezeichnungen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Certaines modalités n’existent que par le calcul (scanner, tomoscintigraphie, IRM, imagerie par soustraction). Au-delà de cette fabrication de l’image, le traitement numérique poursuit six buts.",
+       "en": "Some modalities exist only through computation (CT, SPECT, MRI, subtraction imaging). Beyond this making of the image, digital processing pursues six aims.",
+       "de": "Manche Verfahren existieren nur durch Berechnung (CT, SPECT, MRT, Subtraktionsbildgebung). Über diese Bilderzeugung hinaus verfolgt die digitale Verarbeitung sechs Ziele."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Les six domaines du traitement d’images médicales",
+       "en": "The six fields of medical image processing",
+       "de": "Die sechs Bereiche der medizinischen Bildverarbeitung"
+      },
+      "root": {
+       "fr": "Traitement d’images",
+       "en": "Image processing",
+       "de": "Bildverarbeitung"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Visualiser",
+         "en": "Display",
+         "de": "Darstellen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Fausses couleurs, zoom, interpolation",
+           "en": "False colours, zoom, interpolation",
+           "de": "Falschfarben, Zoom, Interpolation"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Débruiter",
+         "en": "Denoise",
+         "de": "Entrauschen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Filtrage : atténuer le bruit, retirer des artefacts",
+           "en": "Filtering: attenuate noise, remove artefacts",
+           "de": "Filterung: Rauschen mindern, Artefakte entfernen"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Série spatiale",
+         "en": "Spatial series",
+         "de": "Räumliche Serie"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Synthèse 3D, images multimodalités",
+           "en": "3D synthesis, multimodality images",
+           "de": "3D-Synthese, multimodale Bilder"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Série temporelle",
+         "en": "Time series",
+         "de": "Zeitliche Serie"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Imagerie paramétrique, analyse de Fourier",
+           "en": "Parametric imaging, Fourier analysis",
+           "de": "Parametrische Bildgebung, Fourier-Analyse"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Quantifier",
+         "en": "Quantify",
+         "de": "Quantifizieren"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Morphométrie, texture, régions d’intérêt, modèles",
+           "en": "Morphometry, texture, regions of interest, models",
+           "de": "Morphometrie, Textur, Regions of Interest, Modelle"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Comprimer",
+         "en": "Compress",
+         "de": "Komprimieren"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Transmission et archivage",
+           "en": "Transmission and archiving",
+           "de": "Übertragung und Archivierung"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Des programmes plus ambitieux cherchent à aider directement l’interprétation : segmentation (découper l’image en zones homogènes selon un critère), reconnaissance de formes, représentation des connaissances médicales (systèmes experts, réseaux de neurones). Selon le livre, seule la segmentation avait alors prouvé son utilité en routine ; les autres ne sont pas traitées.",
+       "en": "More ambitious programs seek to assist interpretation directly: segmentation (cutting the image into zones that are homogeneous by some criterion), pattern recognition, representation of medical knowledge (expert systems, neural networks). According to the book, only segmentation had then proved its usefulness in routine practice; the others are not covered.",
+       "de": "Ehrgeizigere Programme wollen die Befundung direkt unterstützen: Segmentierung (Zerlegung des Bildes in nach einem Kriterium homogene Zonen), Mustererkennung, Repräsentation medizinischen Wissens (Expertensysteme, neuronale Netze). Laut Buch hatte damals nur die Segmentierung ihren Nutzen in der Routine bewiesen; die anderen werden nicht behandelt."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "I(l, c)   avec   1 ≤ l ≤ L,   1 ≤ c ≤ C",
+      "where": [
+       {
+        "sym": "I(l, c)",
+        "text": {
+         "fr": "valeur du pixel situé sur la ligne l et la colonne c",
+         "en": "value of the pixel in row l and column c",
+         "de": "Wert des Pixels in Zeile l und Spalte c"
+        }
+       },
+       {
+        "sym": "L, C",
+        "text": {
+         "fr": "nombre de lignes et de colonnes de l’image",
+         "en": "number of rows and columns of the image",
+         "de": "Anzahl der Zeilen und Spalten des Bildes"
+        }
+       }
+      ],
+      "note": {
+       "fr": "L’origine est le coin en haut à gauche : les lignes se comptent vers le bas, les colonnes vers la droite.",
+       "en": "The origin is the top left corner: rows are counted downwards, columns to the right.",
+       "de": "Der Ursprung ist die linke obere Ecke: Zeilen werden nach unten, Spalten nach rechts gezählt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Visualiser : correspondance valeur-couleur, histogramme, interpolation",
+     "en": "Displaying: value-to-colour mapping, histogram, interpolation",
+     "de": "Darstellen: Wert-Farb-Zuordnung, Histogramm, Interpolation"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Afficher une image, c’est choisir une règle qui attribue une couleur à chaque valeur numérique ν : un triplet rouge, vert, bleu. En niveaux de gris les trois composantes sont égales et une seule fonction suffit, la luminance G(ν).",
+       "en": "Displaying an image means choosing a rule that assigns a colour to each numerical value ν: a red, green, blue triplet. In grey levels the three components are equal and a single function suffices, the luminance G(ν).",
+       "de": "Ein Bild darzustellen heißt, eine Regel zu wählen, die jedem Zahlenwert ν eine Farbe zuordnet: ein Rot-Grün-Blau-Tripel. Bei Graustufen sind die drei Komponenten gleich, und eine einzige Funktion genügt, die Leuchtdichte G(ν)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ν = I(l, c)  →  (R(ν), V(ν), B(ν))     ;     en gris : G(ν) = R(ν) = V(ν) = B(ν)",
+      "where": [
+       {
+        "sym": "ν",
+        "text": {
+         "fr": "valeur numérique du pixel",
+         "en": "numerical value of the pixel",
+         "de": "Zahlenwert des Pixels"
+        }
+       },
+       {
+        "sym": "G(ν)",
+        "text": {
+         "fr": "niveau de luminance affiché",
+         "en": "luminance level displayed",
+         "de": "dargestellte Leuchtdichte"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Deux fonctions de correspondance G(ν)",
+       "en": "Two mapping functions G(ν)",
+       "de": "Zwei Zuordnungsfunktionen G(ν)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"70\" y1=\"230\" x2=\"560\" y2=\"230\" stroke-width=\"2\"/><line class=\"s\" x1=\"70\" y1=\"230\" x2=\"70\" y2=\"30\" stroke-width=\"2\"/><line class=\"s\" x1=\"70\" y1=\"230\" x2=\"530\" y2=\"50\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polyline class=\"s\" points=\"70,230 180,230 330,50 530,50\" stroke-width=\"3\"/><line class=\"s\" x1=\"180\" y1=\"230\" x2=\"180\" y2=\"240\"/><line class=\"s\" x1=\"330\" y1=\"230\" x2=\"330\" y2=\"240\"/><line class=\"s\" x1=\"330\" y1=\"50\" x2=\"330\" y2=\"230\" stroke-dasharray=\"3 4\"/><text class=\"t\" x=\"540\" y=\"258\" font-size=\"15\">ν</text><text class=\"t\" x=\"20\" y=\"40\" font-size=\"15\">G(ν)</text><text class=\"tm\" x=\"20\" y=\"235\" font-size=\"12\" data-k=\"bl\"></text><text class=\"tm\" x=\"20\" y=\"55\" font-size=\"12\" data-k=\"wh\"></text><text class=\"t\" x=\"400\" y=\"130\" font-size=\"14\" data-k=\"lin\"></text><text class=\"t\" x=\"200\" y=\"90\" font-size=\"14\" data-k=\"win\"></text><text class=\"tm\" x=\"165\" y=\"258\" font-size=\"12\" data-k=\"lo\"></text><text class=\"tm\" x=\"315\" y=\"258\" font-size=\"12\" data-k=\"hi\"></text></svg>",
+      "labels": {
+       "bl": {
+        "fr": "noir",
+        "en": "black",
+        "de": "schwarz"
+       },
+       "wh": {
+        "fr": "blanc",
+        "en": "white",
+        "de": "weiß"
+       },
+       "lin": {
+        "fr": "linéaire (pointillés)",
+        "en": "linear (dashed)",
+        "de": "linear (gestrichelt)"
+       },
+       "win": {
+        "fr": "fenêtre",
+        "en": "window",
+        "de": "Fenster"
+       },
+       "lo": {
+        "fr": "seuil bas",
+        "en": "lower threshold",
+        "de": "untere Schwelle"
+       },
+       "hi": {
+        "fr": "seuil haut",
+        "en": "upper threshold",
+        "de": "obere Schwelle"
+       }
+      },
+      "caption": {
+       "fr": "Avec une fenêtre, tout le contraste de l’écran est consacré à une tranche de valeurs ; en dessous tout est noir, au-dessus tout est blanc.",
+       "en": "With a window, the whole contrast of the screen is devoted to one slice of values; below it everything is black, above it everything is white.",
+       "de": "Mit einem Fenster wird der gesamte Bildschirmkontrast einem Wertebereich gewidmet; darunter ist alles schwarz, darüber alles weiß."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Fonction linéaire, fenêtre, fonction gamma : chacune favorise une plage de valeurs. Mais sur une image très contrastée, par exemple une IRM sagittale de la tête, aucune fenêtre ne montre en même temps les nuances des zones sombres (la langue) et celles des zones claires (le cervelet). D’où l’idée de laisser l’image elle-même dicter la fonction : c’est la spécification d’histogramme.",
+       "en": "Linear function, window, gamma function: each favours one range of values. But on a highly contrasted image, for example a sagittal MRI of the head, no window shows at the same time the nuances of dark areas (the tongue) and those of bright areas (the cerebellum). Hence the idea of letting the image itself dictate the function: this is histogram specification.",
+       "de": "Lineare Funktion, Fenster, Gammafunktion: Jede begünstigt einen Wertebereich. Auf einem sehr kontrastreichen Bild, etwa einer sagittalen Kopf-MRT, zeigt aber kein Fenster zugleich die Nuancen dunkler Zonen (Zunge) und heller Zonen (Kleinhirn). Daher die Idee, das Bild selbst die Funktion bestimmen zu lassen: die Histogrammspezifikation."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Méthode",
+        "en": "Method",
+        "de": "Verfahren"
+       },
+       {
+        "fr": "Principe",
+        "en": "Principle",
+        "de": "Prinzip"
+       },
+       {
+        "fr": "Forces et faiblesses",
+        "en": "Strengths and weaknesses",
+        "de": "Stärken und Schwächen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Égalisation globale",
+         "en": "Global equalisation",
+         "de": "Globale Egalisierung"
+        },
+        {
+         "fr": "Une seule fonction croissante, sans formule, calculée pour que chaque niveau de gris soit porté par à peu près le même nombre de pixels",
+         "en": "A single increasing function, with no formula, computed so that each grey level is carried by roughly the same number of pixels",
+         "de": "Eine einzige monoton steigende Funktion ohne Formel, so berechnet, dass jede Graustufe von etwa gleich vielen Pixeln getragen wird"
+        },
+        {
+         "fr": "Bon contraste d’ensemble ; l’égalité parfaite n’est en général pas atteignable, on s’en approche",
+         "en": "Good overall contrast; perfect equality is generally unattainable, one approaches it",
+         "de": "Guter Gesamtkontrast; vollkommene Gleichheit ist meist nicht erreichbar, man nähert sich ihr an"
+        }
+       ],
+       [
+        {
+         "fr": "Spécification locale",
+         "en": "Local specification",
+         "de": "Lokale Spezifikation"
+        },
+        {
+         "fr": "Une fonction différente pour chaque zone de l’image",
+         "en": "A different function for each zone of the image",
+         "de": "Eine andere Funktion für jede Bildzone"
+        },
+        {
+         "fr": "Contraste local spectaculaire ; calculs lourds ; peut mettre en valeur des détails sans signification",
+         "en": "Spectacular local contrast; heavy computation; may highlight meaningless details",
+         "de": "Spektakulärer lokaler Kontrast; hoher Rechenaufwand; kann bedeutungslose Details hervorheben"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple : une image de 256 × 256 pixels affichée sur 128 niveaux de gris serait idéalement égalisée si chaque niveau comptait 65 536 / 128 = 512 pixels.",
+       "en": "Example: a 256 × 256 pixel image displayed on 128 grey levels would be ideally equalised if each level contained 65,536 / 128 = 512 pixels.",
+       "de": "Beispiel: Ein Bild mit 256 × 256 Pixeln auf 128 Graustufen wäre ideal egalisiert, wenn jede Stufe 65 536 / 128 = 512 Pixel enthielte."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Interpolation",
+       "en": "Interpolation",
+       "de": "Interpolation"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Agrandir cinq fois une portion d’image sans précaution transforme chaque pixel en un pavé uniforme de 5 × 5 : on voit des marches d’escalier, la nature discontinue de l’image saute aux yeux. L’interpolation recalcule les valeurs à l’intérieur des pavés pour donner une impression de continuité. En interpolation linéaire, le pixel central de chaque pavé garde sa valeur ; les autres reçoivent une moyenne pondérée des valeurs des centres voisins, le centre le plus proche pesant le plus.",
+       "en": "Enlarging a portion of an image five times without precaution turns each pixel into a uniform 5 × 5 block: staircase steps appear, the discontinuous nature of the image is glaring. Interpolation recomputes the values inside the blocks to give an impression of continuity. In linear interpolation the central pixel of each block keeps its value; the others receive a weighted average of the values of the neighbouring centres, the nearest centre weighing most.",
+       "de": "Vergrößert man einen Bildausschnitt ohne Vorkehrung fünffach, wird jedes Pixel zu einem einheitlichen 5 × 5-Block: Man sieht Treppenstufen, die diskrete Natur des Bildes springt ins Auge. Die Interpolation berechnet die Werte innerhalb der Blöcke neu, um einen Eindruck von Stetigkeit zu erzeugen. Bei linearer Interpolation behält das zentrale Pixel jedes Blocks seinen Wert; die anderen erhalten ein gewichtetes Mittel der Werte der benachbarten Zentren, wobei das nächste Zentrum am stärksten zählt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La légende de la figure du livre présente la valeur interpolée comme un barycentre dont les coefficients sont les distances aux quatre centres voisins. Pris au pied de la lettre, cela donnerait le plus de poids au centre le plus éloigné. Les poids d’une interpolation linéaire décroissent avec la distance (pour deux points : poids de a = distance à b, et inversement).",
+       "en": "⚠ The caption of the book’s figure presents the interpolated value as a weighted mean whose coefficients are the distances to the four neighbouring centres. Taken literally, this would give most weight to the farthest centre. The weights of a linear interpolation decrease with distance (for two points: weight of a = distance to b, and vice versa).",
+       "de": "⚠ Die Bildlegende des Buches stellt den interpolierten Wert als gewichtetes Mittel dar, dessen Koeffizienten die Abstände zu den vier Nachbarzentren sind. Wörtlich genommen erhielte das fernste Zentrum das größte Gewicht. Die Gewichte einer linearen Interpolation nehmen mit dem Abstand ab (bei zwei Punkten: Gewicht von a = Abstand zu b und umgekehrt)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L’interpolation sert aussi à fabriquer une coupe dans une direction à partir d’une pile de coupes acquises dans une autre. Si les coupes d’origine sont trop espacées, il manque des lignes dans l’image reconstruite : on les estime à partir des lignes connues qui les encadrent.",
+       "en": "Interpolation also serves to build a slice in one direction from a stack of slices acquired in another. If the original slices are too far apart, lines are missing in the reconstructed image: they are estimated from the known lines on either side.",
+       "de": "Die Interpolation dient auch dazu, aus einem Stapel von Schnitten einer Richtung einen Schnitt in einer anderen Richtung zu erzeugen. Liegen die Originalschnitte zu weit auseinander, fehlen im rekonstruierten Bild Zeilen: Sie werden aus den bekannten Nachbarzeilen geschätzt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le bruit et les deux familles de filtres",
+     "en": "Noise and the two families of filters",
+     "de": "Rauschen und die zwei Filterfamilien"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La valeur d’un pixel est une mesure, donc une estimation : la « vraie » valeur reste hors d’atteinte. On appelle bruit l’écart entre les deux. Son origine change avec la modalité.",
+       "en": "The value of a pixel is a measurement, hence an estimate: the 'true' value remains out of reach. Noise is the name given to the gap between the two. Its origin changes with the modality.",
+       "de": "Der Wert eines Pixels ist eine Messung, also eine Schätzung: Der „wahre“ Wert bleibt unerreichbar. Rauschen nennt man die Abweichung zwischen beiden. Seine Herkunft hängt vom Verfahren ab."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Modalité",
+        "en": "Modality",
+        "de": "Verfahren"
+       },
+       {
+        "fr": "Sources du bruit",
+        "en": "Sources of noise",
+        "de": "Rauschquellen"
+       },
+       {
+        "fr": "Loi statistique",
+        "en": "Statistical law",
+        "de": "Statistisches Gesetz"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Radiologie numérisée",
+         "en": "Digital radiology",
+         "de": "Digitale Radiologie"
+        },
+        {
+         "fr": "Fluctuations du tube, de l’atténuation dans les tissus, du détecteur, de l’amplification et de la conversion analogique-numérique",
+         "en": "Fluctuations of the tube, of attenuation in the tissues, of the detector, of amplification and of analogue-to-digital conversion",
+         "de": "Schwankungen der Röhre, der Schwächung im Gewebe, des Detektors, der Verstärkung und der Analog-Digital-Wandlung"
+        },
+        {
+         "fr": "Gaussienne, centrée sur la vraie valeur ν",
+         "en": "Gaussian, centred on the true value ν",
+         "de": "Gaußverteilung um den wahren Wert ν"
+        }
+       ],
+       [
+        {
+         "fr": "Scintigraphie",
+         "en": "Scintigraphy",
+         "de": "Szintigraphie"
+        },
+        {
+         "fr": "Surtout le caractère aléatoire de l’émission radioactive ; plus le bruit de fond des détecteurs et quelques détections erronées (deux photons diffusés simultanés dont les énergies s’additionnent dans la fenêtre)",
+         "en": "Mainly the random nature of radioactive emission; plus detector background and a few erroneous detections (two simultaneous scattered photons whose energies add up inside the window)",
+         "de": "Vor allem die Zufälligkeit der radioaktiven Emission; dazu Detektoruntergrund und einige Fehldetektionen (zwei gleichzeitige Streuphotonen, deren Energien sich im Fenster addieren)"
+        },
+        {
+         "fr": "Poisson : P(m) = νᵐ·e^(−ν) / m!, écart type √ν",
+         "en": "Poisson: P(m) = νᵐ·e^(−ν) / m!, standard deviation √ν",
+         "de": "Poisson: P(m) = νᵐ·e^(−ν) / m!, Standardabweichung √ν"
+        }
+       ],
+       [
+        {
+         "fr": "Tomographies et IRM",
+         "en": "Tomography and MRI",
+         "de": "Tomographien und MRT"
+        },
+        {
+         "fr": "S’y ajoutent les défauts du calcul de reconstruction : troncatures, arrondis, nombre limité de projections",
+         "en": "Added to these are the flaws of the reconstruction computation: truncation, rounding, limited number of projections",
+         "de": "Hinzu kommen Mängel der Rekonstruktionsrechnung: Abschneiden, Runden, begrenzte Projektionszahl"
+        },
+        {
+         "fr": "Artefacts parfois majeurs (étoile autour d’une prothèse métallique au scanner)",
+         "en": "Sometimes major artefacts (star around a metal prosthesis in CT)",
+         "de": "Mitunter erhebliche Artefakte (Stern um eine Metallprothese in der CT)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "P(m) = 1 / (σ·√(2π)) · exp(−(m − ν)² / (2σ²))     (bruit gaussien)",
+      "where": [
+       {
+        "sym": "ν",
+        "text": {
+         "fr": "vraie valeur",
+         "en": "true value",
+         "de": "wahrer Wert"
+        }
+       },
+       {
+        "sym": "m",
+        "text": {
+         "fr": "valeur mesurée",
+         "en": "measured value",
+         "de": "Messwert"
+        }
+       },
+       {
+        "sym": "σ",
+        "text": {
+         "fr": "écart type du bruit",
+         "en": "standard deviation of the noise",
+         "de": "Standardabweichung des Rauschens"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre appelle « rapport signal/bruit » la quantité 1/√ν. C’est en réalité le rapport bruit/signal (fluctuation relative σ/ν). Le rapport signal sur bruit proprement dit vaut ν/σ = √ν : il augmente avec le nombre de photons, ce qui est bien l’idée à retenir.",
+       "en": "⚠ The book calls the quantity 1/√ν the 'signal-to-noise ratio'. It is actually the noise-to-signal ratio (relative fluctuation σ/ν). The signal-to-noise ratio proper is ν/σ = √ν: it increases with the number of photons, which is the idea to remember.",
+       "de": "⚠ Das Buch nennt die Größe 1/√ν „Signal-Rausch-Verhältnis“. Tatsächlich ist das das Rausch-Signal-Verhältnis (relative Schwankung σ/ν). Das eigentliche Signal-Rausch-Verhältnis beträgt ν/σ = √ν: Es steigt mit der Photonenzahl – das ist die Kernaussage."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Réduire ces fluctuations s’appelle lisser ou filtrer. La contrepartie est inévitable : tout lissage émousse plus ou moins les contours et les petits détails.",
+       "en": "Reducing these fluctuations is called smoothing or filtering. The price is unavoidable: every smoothing blunts contours and small details to some extent.",
+       "de": "Diese Schwankungen zu verringern heißt glätten oder filtern. Der Preis ist unvermeidlich: Jede Glättung stumpft Konturen und kleine Details mehr oder weniger ab."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "M(A + k·B) = M(A) + k·M(B)",
+      "where": [
+       {
+        "sym": "M",
+        "text": {
+         "fr": "méthode de traitement",
+         "en": "processing method",
+         "de": "Verarbeitungsverfahren"
+        }
+       },
+       {
+        "sym": "A, B",
+        "text": {
+         "fr": "deux images",
+         "en": "two images",
+         "de": "zwei Bilder"
+        }
+       },
+       {
+        "sym": "k",
+        "text": {
+         "fr": "nombre réel",
+         "en": "real number",
+         "de": "reelle Zahl"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Une méthode est linéaire si cette égalité vaut toujours : traiter puis additionner revient à additionner puis traiter. Sinon elle est non linéaire.",
+       "en": "A method is linear if this equality always holds: processing then adding amounts to adding then processing. Otherwise it is non-linear.",
+       "de": "Ein Verfahren ist linear, wenn diese Gleichung immer gilt: erst verarbeiten, dann addieren ist dasselbe wie erst addieren, dann verarbeiten. Andernfalls ist es nichtlinear."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Classement des filtres du chapitre",
+       "en": "Classification of the chapter’s filters",
+       "de": "Einteilung der Filter des Kapitels"
+      },
+      "root": {
+       "fr": "Filtres",
+       "en": "Filters",
+       "de": "Filter"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Linéaires",
+         "en": "Linear",
+         "de": "Linear"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Convolution : passe-bas, passe-haut, dérivateur",
+           "en": "Convolution: low-pass, high-pass, derivative",
+           "de": "Faltung: Tiefpass, Hochpass, Ableitungsfilter"
+          }
+         },
+         {
+          "label": {
+           "fr": "Somme sur un voisinage, multiplication par une constante",
+           "en": "Sum over a neighbourhood, multiplication by a constant",
+           "de": "Summe über eine Nachbarschaft, Multiplikation mit einer Konstanten"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Non linéaires",
+         "en": "Non-linear",
+         "de": "Nichtlinear"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Filtre médian",
+           "en": "Median filter",
+           "de": "Medianfilter"
+          }
+         },
+         {
+          "label": {
+           "fr": "Érosion, dilatation et leurs combinaisons",
+           "en": "Erosion, dilation and their combinations",
+           "de": "Erosion, Dilatation und ihre Kombinationen"
+          }
+         },
+         {
+          "label": {
+           "fr": "Ajout d’une constante non nulle : J = a·I + b avec b ≠ 0",
+           "en": "Adding a non-zero constant: J = a·I + b with b ≠ 0",
+           "de": "Addition einer Konstanten ungleich null: J = a·I + b mit b ≠ 0"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La convolution",
+     "en": "Convolution",
+     "de": "Die Faltung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La convolution est le filtre linéaire par excellence. On se donne un petit tableau de coefficients, le noyau (ou masque), de côté impair 2K + 1 : 3 × 3 pour K = 1, 5 × 5 pour K = 2, 7 × 7 pour K = 3. On le pose sur l’image, centré sur un pixel ; on multiplie chaque coefficient par la valeur du pixel qu’il recouvre ; on additionne le tout ; le résultat devient la nouvelle valeur du pixel central. Puis on glisse le noyau au pixel suivant.",
+       "en": "Convolution is the linear filter par excellence. One takes a small array of coefficients, the kernel (or mask), of odd side 2K + 1: 3 × 3 for K = 1, 5 × 5 for K = 2, 7 × 7 for K = 3. It is laid on the image, centred on a pixel; each coefficient is multiplied by the value of the pixel it covers; everything is added; the result becomes the new value of the central pixel. Then the kernel is slid to the next pixel.",
+       "de": "Die Faltung ist das lineare Filter schlechthin. Man nimmt eine kleine Koeffiziententabelle, den Kern (oder die Maske), mit ungerader Seitenlänge 2K + 1: 3 × 3 für K = 1, 5 × 5 für K = 2, 7 × 7 für K = 3. Man legt ihn zentriert auf ein Pixel, multipliziert jeden Koeffizienten mit dem Wert des überdeckten Pixels, addiert alles; das Ergebnis wird der neue Wert des zentralen Pixels. Dann schiebt man den Kern zum nächsten Pixel."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "(I ⊗ G)(l, c) = (1/s) · Σₓ Σᵧ I(l + x, c + y) · G(x, y)     avec  s = Σₓ Σᵧ G(x, y),   x et y de −K à +K",
+      "where": [
+       {
+        "sym": "G(x, y)",
+        "text": {
+         "fr": "coefficient du noyau à la ligne x et à la colonne y (indices de −K à +K, centre en (0, 0))",
+         "en": "kernel coefficient at row x and column y (indices from −K to +K, centre at (0, 0))",
+         "de": "Kernkoeffizient in Zeile x und Spalte y (Indizes von −K bis +K, Zentrum bei (0, 0))"
+        }
+       },
+       {
+        "sym": "s",
+        "text": {
+         "fr": "somme des coefficients ; si elle n’est pas nulle, on divise par s pour conserver la somme des valeurs de l’image",
+         "en": "sum of the coefficients; if it is not zero, one divides by s to preserve the sum of the image values",
+         "de": "Summe der Koeffizienten; ist sie nicht null, teilt man durch s, um die Summe der Bildwerte zu erhalten"
+        }
+       }
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Convoluer un pixel, pas à pas",
+       "en": "Convolving one pixel, step by step",
+       "de": "Ein Pixel falten, Schritt für Schritt"
+      },
+      "steps": [
+       {
+        "fr": "Centrer le noyau sur le pixel",
+        "en": "Centre the kernel on the pixel",
+        "de": "Kern auf das Pixel zentrieren"
+       },
+       {
+        "fr": "Multiplier chaque coefficient par le pixel situé dessous",
+        "en": "Multiply each coefficient by the pixel beneath it",
+        "de": "Jeden Koeffizienten mit dem darunterliegenden Pixel multiplizieren"
+       },
+       {
+        "fr": "Additionner les produits",
+        "en": "Add the products",
+        "de": "Produkte addieren"
+       },
+       {
+        "fr": "Diviser par la somme s des coefficients (si s ≠ 0)",
+        "en": "Divide by the sum s of the coefficients (if s ≠ 0)",
+        "de": "Durch die Koeffizientensumme s teilen (falls s ≠ 0)"
+       },
+       {
+        "fr": "Écrire le résultat dans l’image de sortie, puis passer au pixel suivant",
+        "en": "Write the result into the output image, then move to the next pixel",
+        "de": "Ergebnis ins Ausgabebild schreiben, dann zum nächsten Pixel"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux détails pratiques. Si le noyau contient des coefficients négatifs, certains résultats peuvent être négatifs : on les met à zéro ou l’on prend leur valeur absolue. Et sur le cadre de l’image, large de K pixels, le noyau déborde : le plus souvent on prolonge l’image par symétrie autour de ses bords.",
+       "en": "Two practical details. If the kernel contains negative coefficients, some results may be negative: they are set to zero or their absolute value is taken. And on the frame of the image, K pixels wide, the kernel overhangs: most often the image is extended by mirror symmetry about its edges.",
+       "de": "Zwei praktische Details. Enthält der Kern negative Koeffizienten, können manche Ergebnisse negativ sein: Man setzt sie auf null oder nimmt den Betrag. Und am K Pixel breiten Bildrand ragt der Kern über: Meist wird das Bild durch Spiegelung an seinen Rändern fortgesetzt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Famille de noyau",
+        "en": "Kernel family",
+        "de": "Kernfamilie"
+       },
+       {
+        "fr": "Coefficients",
+        "en": "Coefficients",
+        "de": "Koeffizienten"
+       },
+       {
+        "fr": "Effet",
+        "en": "Effect",
+        "de": "Wirkung"
+       },
+       {
+        "fr": "Exemple 3 × 3 (ligne par ligne)",
+        "en": "3 × 3 example (row by row)",
+        "de": "3 × 3-Beispiel (zeilenweise)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Passe-bas (lissage)",
+         "en": "Low-pass (smoothing)",
+         "de": "Tiefpass (Glättung)"
+        },
+        {
+         "fr": "Tous positifs",
+         "en": "All positive",
+         "de": "Alle positiv"
+        },
+        {
+         "fr": "Moyenne pondérée du voisinage : atténue les fluctuations, gomme contours et détails ; d’autant plus doux que le coefficient central domine",
+         "en": "Weighted mean of the neighbourhood: attenuates fluctuations, blurs contours and details; the gentler, the more the central coefficient dominates",
+         "de": "Gewichtetes Mittel der Nachbarschaft: dämpft Schwankungen, verwischt Konturen und Details; umso sanfter, je stärker der Zentralkoeffizient überwiegt"
+        },
+        {
+         "fr": "(1 1 1 / 1 1 1 / 1 1 1) ÷ 9",
+         "en": "(1 1 1 / 1 1 1 / 1 1 1) ÷ 9",
+         "de": "(1 1 1 / 1 1 1 / 1 1 1) ÷ 9"
+        }
+       ],
+       [
+        {
+         "fr": "Passe-haut (rehaussement)",
+         "en": "High-pass (sharpening)",
+         "de": "Hochpass (Schärfung)"
+        },
+        {
+         "fr": "Symétrie centrale, centre positif, certains voisins négatifs",
+         "en": "Central symmetry, positive centre, some negative neighbours",
+         "de": "Punktsymmetrisch, positives Zentrum, einige negative Nachbarn"
+        },
+        {
+         "fr": "Renforce les contours, mais amplifie aussi le bruit",
+         "en": "Strengthens contours, but also amplifies noise",
+         "de": "Verstärkt Konturen, aber auch das Rauschen"
+        },
+        {
+         "fr": "(−1 −1 −1 / −1 9 −1 / −1 −1 −1)",
+         "en": "(−1 −1 −1 / −1 9 −1 / −1 −1 −1)",
+         "de": "(−1 −1 −1 / −1 9 −1 / −1 −1 −1)"
+        }
+       ],
+       [
+        {
+         "fr": "Dérivateur (Sobel)",
+         "en": "Derivative (Sobel)",
+         "de": "Ableitungsfilter (Sobel)"
+        },
+        {
+         "fr": "Centre nul, positifs d’un côté, négatifs de l’autre",
+         "en": "Zero centre, positive on one side, negative on the other",
+         "de": "Zentrum null, positiv auf einer Seite, negativ auf der anderen"
+        },
+        {
+         "fr": "Dérivée dans une direction : fait ressortir les contours perpendiculaires à cette direction",
+         "en": "Derivative in one direction: brings out the contours perpendicular to that direction",
+         "de": "Ableitung in einer Richtung: hebt die dazu senkrechten Konturen hervor"
+        },
+        {
+         "fr": "Horizontal : (−1 0 1 / −2 0 2 / −1 0 1)",
+         "en": "Horizontal: (−1 0 1 / −2 0 2 / −1 0 1)",
+         "de": "Horizontal: (−1 0 1 / −2 0 2 / −1 0 1)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Avec les deux noyaux de Sobel (dérivée horizontale S_H, dérivée verticale S_V, en valeur absolue), on obtient une image de tous les contours en combinant les deux résultats, en pratique par leur somme quadratique S_H² + S_V².",
+       "en": "With the two Sobel kernels (horizontal derivative S_H, vertical derivative S_V, in absolute value), an image of all contours is obtained by combining the two results, in practice through their quadratic sum S_H² + S_V².",
+       "de": "Mit den beiden Sobel-Kernen (horizontale Ableitung S_H, vertikale Ableitung S_V, jeweils als Betrag) erhält man ein Bild aller Konturen, indem man beide Ergebnisse kombiniert, in der Praxis über ihre Quadratsumme S_H² + S_V²."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "G(x, y) = 1 / (2π·σ²) · exp(−(x² + y²) / (2σ²))",
+      "where": [
+       {
+        "sym": "σ",
+        "text": {
+         "fr": "largeur de la gaussienne, en pixels",
+         "en": "width of the Gaussian, in pixels",
+         "de": "Breite der Gauß-Funktion, in Pixeln"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Filtre gaussien : passe-bas d’autant plus énergique que σ et K sont grands. Il est séparable : une convolution par un noyau en ligne 1 × (2K + 1), suivie d’une convolution par un noyau en colonne (2K + 1) × 1, donne le même résultat que le noyau carré, en moins d’opérations.",
+       "en": "Gaussian filter: a low-pass that is the more vigorous, the larger σ and K. It is separable: a convolution by a row kernel 1 × (2K + 1), followed by a convolution by a column kernel (2K + 1) × 1, gives the same result as the square kernel, with fewer operations.",
+       "de": "Gauß-Filter: ein Tiefpass, der umso kräftiger wirkt, je größer σ und K sind. Er ist separierbar: Eine Faltung mit einem Zeilenkern 1 × (2K + 1), gefolgt von einer Faltung mit einem Spaltenkern (2K + 1) × 1, liefert dasselbe Ergebnis wie der quadratische Kern, mit weniger Operationen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Coût de calcul. Le corrigé du livre compte N²·((2K + 1)² − 1) opérations pour une convolution directe (environ 50 millions pour N = 1 024, K = 3) et en déduit un gain de 1,8 pour la version séparable. Or il faut par pixel (2K + 1)² multiplications et (2K + 1)² − 1 additions, soit 2·(2K + 1)² − 1 = 97 opérations : environ 102 millions au total. La version séparable en demande 2·(4K + 1) = 26 par pixel : le gain réel est d’environ 3,7.",
+       "en": "⚠ Computation cost. The book’s solution counts N²·((2K + 1)² − 1) operations for a direct convolution (about 50 million for N = 1,024, K = 3) and deduces a gain of 1.8 for the separable version. But each pixel needs (2K + 1)² multiplications and (2K + 1)² − 1 additions, i.e. 2·(2K + 1)² − 1 = 97 operations: about 102 million in total. The separable version needs 2·(4K + 1) = 26 per pixel: the real gain is about 3.7.",
+       "de": "⚠ Rechenaufwand. Die Lösung des Buches zählt N²·((2K + 1)² − 1) Operationen für eine direkte Faltung (etwa 50 Millionen für N = 1 024, K = 3) und leitet einen Gewinn von 1,8 für die separierbare Version ab. Pro Pixel sind aber (2K + 1)² Multiplikationen und (2K + 1)² − 1 Additionen nötig, also 2·(2K + 1)² − 1 = 97 Operationen: insgesamt etwa 102 Millionen. Die separierbare Version braucht 2·(4K + 1) = 26 pro Pixel: Der tatsächliche Gewinn beträgt etwa 3,7."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Filtre médian et filtrage morphologique",
+     "en": "Median filter and morphological filtering",
+     "de": "Medianfilter und morphologische Filterung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un lissage par convolution a un défaut : devant un pixel aberrant (très différent de ses voisins), il ne le supprime pas, il l’étale. Les filtres non linéaires qui suivent travaillent autrement. Ils définissent autour de chaque pixel un voisinage, ou fenêtre, et y choisissent une valeur au lieu d’en calculer une moyenne.",
+       "en": "Smoothing by convolution has a flaw: faced with an outlier pixel (very different from its neighbours), it does not remove it, it spreads it. The non-linear filters that follow work differently. They define around each pixel a neighbourhood, or window, and choose a value in it instead of computing an average.",
+       "de": "Die Glättung durch Faltung hat einen Mangel: Einen Ausreißer (ein Pixel, das stark von seinen Nachbarn abweicht) entfernt sie nicht, sondern verschmiert ihn. Die folgenden nichtlinearen Filter arbeiten anders. Sie definieren um jedes Pixel eine Nachbarschaft (Fenster) und wählen darin einen Wert aus, statt einen Mittelwert zu berechnen."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Voisinage d’un pixel : connexité 4 et connexité 8",
+       "en": "Neighbourhood of a pixel: 4-connectivity and 8-connectivity",
+       "de": "Nachbarschaft eines Pixels: 4er- und 8er-Nachbarschaft"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"120\" y=\"30\" width=\"50\" height=\"50\"/><rect class=\"fl\" x=\"70\" y=\"80\" width=\"50\" height=\"50\"/><rect class=\"f3\" x=\"120\" y=\"80\" width=\"50\" height=\"50\"/><rect class=\"fl\" x=\"170\" y=\"80\" width=\"50\" height=\"50\"/><rect class=\"fl\" x=\"120\" y=\"130\" width=\"50\" height=\"50\"/><rect class=\"s\" x=\"70\" y=\"30\" width=\"150\" height=\"150\"/><line class=\"s\" x1=\"120\" y1=\"30\" x2=\"120\" y2=\"180\"/><line class=\"s\" x1=\"170\" y1=\"30\" x2=\"170\" y2=\"180\"/><line class=\"s\" x1=\"70\" y1=\"80\" x2=\"220\" y2=\"80\"/><line class=\"s\" x1=\"70\" y1=\"130\" x2=\"220\" y2=\"130\"/><rect class=\"fl\" x=\"380\" y=\"30\" width=\"150\" height=\"150\"/><rect class=\"f3\" x=\"430\" y=\"80\" width=\"50\" height=\"50\"/><rect class=\"s\" x=\"380\" y=\"30\" width=\"150\" height=\"150\"/><line class=\"s\" x1=\"430\" y1=\"30\" x2=\"430\" y2=\"180\"/><line class=\"s\" x1=\"480\" y1=\"30\" x2=\"480\" y2=\"180\"/><line class=\"s\" x1=\"380\" y1=\"80\" x2=\"530\" y2=\"80\"/><line class=\"s\" x1=\"380\" y1=\"130\" x2=\"530\" y2=\"130\"/><text class=\"t\" x=\"85\" y=\"212\" font-size=\"14\" data-k=\"c4\"></text><text class=\"t\" x=\"395\" y=\"212\" font-size=\"14\" data-k=\"c8\"></text></svg>",
+      "labels": {
+       "c4": {
+        "fr": "connexité 4 : côtés communs",
+        "en": "4-connectivity: shared sides",
+        "de": "4er-Nachbarschaft: gemeinsame Seiten"
+       },
+       "c8": {
+        "fr": "connexité 8 : côtés et coins",
+        "en": "8-connectivity: sides and corners",
+        "de": "8er-Nachbarschaft: Seiten und Ecken"
+       }
+      },
+      "caption": {
+       "fr": "Pixel central en couleur d’accent, voisins en clair. Le plus souvent on utilise la fenêtre 3 × 3 complète (connexité 8).",
+       "en": "Central pixel in accent colour, neighbours in light shade. Most often the full 3 × 3 window is used (8-connectivity).",
+       "de": "Zentrales Pixel in Akzentfarbe, Nachbarn hell. Meist wird das volle 3 × 3-Fenster verwendet (8er-Nachbarschaft)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Opération",
+        "en": "Operation",
+        "de": "Operation"
+       },
+       {
+        "fr": "Valeur donnée au pixel central",
+        "en": "Value given to the central pixel",
+        "de": "Dem zentralen Pixel zugewiesener Wert"
+       },
+       {
+        "fr": "Effet sur l’image",
+        "en": "Effect on the image",
+        "de": "Wirkung auf das Bild"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Filtre médian",
+         "en": "Median filter",
+         "de": "Medianfilter"
+        },
+        {
+         "fr": "La médiane des valeurs de la fenêtre (la 5ᵉ des 9 valeurs classées)",
+         "en": "The median of the window values (the 5th of the 9 sorted values)",
+         "de": "Der Median der Fensterwerte (der 5. der 9 sortierten Werte)"
+        },
+        {
+         "fr": "Supprime les points aberrants : rangés en tête ou en queue de liste, ils ne sont jamais choisis",
+         "en": "Removes outliers: sitting at the head or tail of the list, they are never chosen",
+         "de": "Entfernt Ausreißer: Sie stehen am Anfang oder Ende der Liste und werden nie gewählt"
+        }
+       ],
+       [
+        {
+         "fr": "Érosion",
+         "en": "Erosion",
+         "de": "Erosion"
+        },
+        {
+         "fr": "La plus petite valeur de la fenêtre",
+         "en": "The smallest value in the window",
+         "de": "Der kleinste Wert im Fenster"
+        },
+        {
+         "fr": "Grignote les objets clairs ; fait disparaître les petites excroissances (barbules)",
+         "en": "Nibbles bright objects; makes small outgrowths (barbs) disappear",
+         "de": "Nagt helle Objekte an; lässt kleine Auswüchse (Zacken) verschwinden"
+        }
+       ],
+       [
+        {
+         "fr": "Dilatation",
+         "en": "Dilation",
+         "de": "Dilatation"
+        },
+        {
+         "fr": "La plus grande valeur de la fenêtre",
+         "en": "The largest value in the window",
+         "de": "Der größte Wert im Fenster"
+        },
+        {
+         "fr": "Épaissit les objets clairs ; comble les petites entailles (crevasses)",
+         "en": "Thickens bright objects; fills small notches (crevices)",
+         "de": "Verdickt helle Objekte; füllt kleine Einkerbungen (Spalten)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un filtre morphologique enchaîne érosions (E) et dilatations (D) en nombre égal, pour que les objets retrouvent à peu près leur taille. Deux enchaînements portent un nom.",
+       "en": "A morphological filter chains erosions (E) and dilations (D) in equal number, so that objects recover roughly their size. Two sequences have a name.",
+       "de": "Ein morphologisches Filter verkettet Erosionen (E) und Dilatationen (D) in gleicher Anzahl, damit die Objekte ungefähr ihre Größe zurückerhalten. Zwei Abfolgen tragen einen Namen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Filtre",
+        "en": "Filter",
+        "de": "Filter"
+       },
+       {
+        "fr": "Séquence",
+        "en": "Sequence",
+        "de": "Abfolge"
+       },
+       {
+        "fr": "Résultat",
+        "en": "Result",
+        "de": "Ergebnis"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Ouverture",
+         "en": "Opening",
+         "de": "Öffnung (Opening)"
+        },
+        {
+         "fr": "Érosion puis dilatation",
+         "en": "Erosion then dilation",
+         "de": "Erosion, dann Dilatation"
+        },
+        {
+         "fr": "Enlève les barbules ; le reste de l’objet retrouve sa taille",
+         "en": "Removes barbs; the rest of the object recovers its size",
+         "de": "Entfernt Zacken; der Rest des Objekts erhält seine Größe zurück"
+        }
+       ],
+       [
+        {
+         "fr": "Fermeture",
+         "en": "Closing",
+         "de": "Schließung (Closing)"
+        },
+        {
+         "fr": "Dilatation puis érosion",
+         "en": "Dilation then erosion",
+         "de": "Dilatation, dann Erosion"
+        },
+        {
+         "fr": "Referme les crevasses",
+         "en": "Closes crevices",
+         "de": "Schließt Spalten"
+        }
+       ],
+       [
+        {
+         "fr": "Filtre composé D E E E D D",
+         "en": "Compound filter D E E E D D",
+         "de": "Zusammengesetztes Filter D E E E D D"
+        },
+        {
+         "fr": "1 dilatation, 3 érosions, 2 dilatations",
+         "en": "1 dilation, 3 erosions, 2 dilations",
+         "de": "1 Dilatation, 3 Erosionen, 2 Dilatationen"
+        },
+        {
+         "fr": "Supprime à la fois barbules et crevasses",
+         "en": "Removes both barbs and crevices",
+         "de": "Entfernt zugleich Zacken und Spalten"
+        }
+       ],
+       [
+        {
+         "fr": "Contour morphologique",
+         "en": "Morphological contour",
+         "de": "Morphologische Kontur"
+        },
+        {
+         "fr": "Image moins son érodée : I − E(I)",
+         "en": "Image minus its erosion: I − E(I)",
+         "de": "Bild minus seine Erosion: I − E(I)"
+        },
+        {
+         "fr": "Ne garde que le liseré des objets : détection rapide des contours",
+         "en": "Keeps only the rim of the objects: fast contour detection",
+         "de": "Behält nur den Saum der Objekte: schnelle Konturerkennung"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Ouverture et fermeture sont idempotentes : les appliquer une seconde fois ne change plus rien. Érosion, dilatation et médiane ne sont pas linéaires : le minimum, le maximum ou la médiane d’une somme d’images n’est pas la somme des minimums, maximums ou médianes.",
+       "en": "Opening and closing are idempotent: applying them a second time changes nothing more. Erosion, dilation and median are not linear: the minimum, maximum or median of a sum of images is not the sum of the minima, maxima or medians.",
+       "de": "Öffnung und Schließung sind idempotent: Ein zweites Anwenden ändert nichts mehr. Erosion, Dilatation und Median sind nicht linear: Minimum, Maximum oder Median einer Bildsumme ist nicht die Summe der Minima, Maxima oder Mediane."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Séries spatiales : images 3D et multimodalités",
+     "en": "Spatial series: 3D and multimodality images",
+     "de": "Räumliche Serien: 3D- und multimodale Bilder"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une pile de coupes tomographiques peut s’afficher côte à côte : c’est indispensable pour une lecture fine, mais peu parlant pour saisir une forme. Deux grandes techniques synthétisent une vue en trois dimensions.",
+       "en": "A stack of tomographic slices can be displayed side by side: this is indispensable for detailed reading, but not very telling for grasping a shape. Two main techniques synthesise a three-dimensional view.",
+       "de": "Ein Stapel tomographischer Schnitte lässt sich nebeneinander darstellen: unverzichtbar für die Feinbefundung, aber wenig anschaulich, um eine Form zu erfassen. Zwei Haupttechniken erzeugen eine dreidimensionale Ansicht."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Technique du niveau de profondeur",
+       "en": "Depth-level technique",
+       "de": "Tiefenstufen-Technik"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On fixe une direction de regard et un seuil S. Chaque coupe fournit une ligne de l’image finale : le long de chaque rayon de regard, on note la profondeur p à laquelle la coupe atteint pour la première fois une valeur au moins égale à S. Le pixel est d’autant plus sombre que p est grand, suivant une loi exponentielle. Simple et rapide, mais une seule surface est montrée.",
+       "en": "A viewing direction and a threshold S are fixed. Each slice supplies one line of the final image: along each viewing ray one notes the depth p at which the slice first reaches a value at least equal to S. The pixel is darker the larger p is, following an exponential law. Simple and fast, but only one surface is shown.",
+       "de": "Man legt eine Blickrichtung und eine Schwelle S fest. Jeder Schnitt liefert eine Zeile des Endbildes: Entlang jedes Sehstrahls notiert man die Tiefe p, in der der Schnitt erstmals einen Wert von mindestens S erreicht. Das Pixel ist umso dunkler, je größer p ist, nach einem Exponentialgesetz. Einfach und schnell, aber es wird nur eine Oberfläche gezeigt."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Modélisation des contours",
+       "en": "Contour modelling",
+       "de": "Konturmodellierung"
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les trois étapes de la modélisation des contours",
+       "en": "The three steps of contour modelling",
+       "de": "Die drei Schritte der Konturmodellierung"
+      },
+      "steps": [
+       {
+        "fr": "Segmentation : repérer sur chaque coupe la structure à représenter (à la main, en semi-automatique à partir de quelques points désignés, ou automatiquement par seuils, par exemple les fortes valeurs de l’os au scanner)",
+        "en": "Segmentation: identify on each slice the structure to be represented (by hand, semi-automatically from a few designated points, or automatically by thresholds, for example the high values of bone in CT)",
+        "de": "Segmentierung: auf jedem Schnitt die darzustellende Struktur bestimmen (von Hand, halbautomatisch aus einigen markierten Punkten oder automatisch über Schwellen, z. B. die hohen Knochenwerte in der CT)"
+       },
+       {
+        "fr": "Représentation des frontières par des facettes géométriques simples",
+        "en": "Representation of the boundaries by simple geometric facets",
+        "de": "Darstellung der Grenzflächen durch einfache geometrische Facetten"
+       },
+       {
+        "fr": "Rendu : dessiner les facettes (orientation, perspective, éclairage, faces cachées, lissage des arêtes, ombres, transparence, texture)",
+        "en": "Rendering: draw the facets (orientation, perspective, lighting, hidden faces, edge smoothing, shadows, transparency, texture)",
+        "de": "Rendering: die Facetten zeichnen (Orientierung, Perspektive, Beleuchtung, verdeckte Flächen, Kantenglättung, Schatten, Transparenz, Textur)"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La segmentation automatique épargne un travail fastidieux mais n’est jamais totalement fiable ; plusieurs seuils permettent d’isoler plusieurs constituants (os et vaisseaux, par exemple) et de les montrer ensemble, parfois en transparence. Pour les frontières, le quadrillage en pixels est trop grossier pour donner des surfaces lisses ; deux stratégies existent.",
+       "en": "Automatic segmentation spares tedious work but is never fully reliable; several thresholds allow several components (bone and vessels, for example) to be isolated and shown together, sometimes with transparency. For the boundaries, the pixel grid is too coarse to give smooth surfaces; two strategies exist.",
+       "de": "Die automatische Segmentierung erspart mühsame Arbeit, ist aber nie völlig zuverlässig; mehrere Schwellen erlauben, mehrere Bestandteile (z. B. Knochen und Gefäße) zu isolieren und gemeinsam, teils transparent, zu zeigen. Für die Grenzflächen ist das Pixelraster zu grob für glatte Oberflächen; es gibt zwei Strategien."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Stratégie",
+        "en": "Strategy",
+        "de": "Strategie"
+       },
+       {
+        "fr": "Principe",
+        "en": "Principle",
+        "de": "Prinzip"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Coupe par coupe",
+         "en": "Slice by slice",
+         "de": "Schnitt für Schnitt"
+        },
+        {
+         "fr": "Sur chaque coupe, le contour est tracé par une courbe souple (spline) ; les contours de deux coupes voisines sont reliés par une ceinture de triangles accolés",
+         "en": "On each slice the contour is drawn by a flexible curve (spline); the contours of two neighbouring slices are joined by a belt of adjoining triangles",
+         "de": "Auf jedem Schnitt wird die Kontur durch eine geschmeidige Kurve (Spline) gezeichnet; die Konturen zweier Nachbarschnitte werden durch einen Gürtel aneinandergrenzender Dreiecke verbunden"
+        }
+       ],
+       [
+        {
+         "fr": "Directement en 3D (marching cubes)",
+         "en": "Directly in 3D (marching cubes)",
+         "de": "Direkt in 3D (Marching Cubes)"
+        },
+        {
+         "fr": "Dans chaque cube élémentaire (voxel), on regarde quels sommets sont dans l’organe et lesquels sont dehors ; cette configuration dicte un petit jeu de triangles qui matérialise la frontière passant « entre les mailles »",
+         "en": "In each elementary cube (voxel), one looks at which corners are inside the organ and which are outside; this configuration dictates a small set of triangles that materialises the boundary passing 'between the meshes'",
+         "de": "In jedem Elementarwürfel (Voxel) prüft man, welche Ecken im Organ und welche außerhalb liegen; diese Konfiguration bestimmt einen kleinen Satz von Dreiecken, der die „zwischen den Maschen“ verlaufende Grenze darstellt"
+        }
+       ],
+       [
+        {
+         "fr": "Variante",
+         "en": "Variant",
+         "de": "Variante"
+        },
+        {
+         "fr": "Paver la surface avec des éléments modelables (splines 3D)",
+         "en": "Tile the surface with mouldable elements (3D splines)",
+         "de": "Die Oberfläche mit formbaren Elementen (3D-Splines) pflastern"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre parle de « seize cas possibles » pour la configuration d’un voxel dans l’algorithme des marching cubes. Un cube a 8 sommets, chacun dedans ou dehors : cela fait 2⁸ = 256 configurations, que les symétries ramènent classiquement à 15 cas de base.",
+       "en": "⚠ The book speaks of 'sixteen possible cases' for the configuration of a voxel in the marching cubes algorithm. A cube has 8 corners, each inside or outside: that makes 2⁸ = 256 configurations, which symmetries classically reduce to 15 basic cases.",
+       "de": "⚠ Das Buch spricht von „sechzehn möglichen Fällen“ für die Konfiguration eines Voxels im Marching-Cubes-Algorithmus. Ein Würfel hat 8 Ecken, jede innen oder außen: Das ergibt 2⁸ = 256 Konfigurationen, die sich durch Symmetrien klassisch auf 15 Grundfälle reduzieren."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les techniques de rendu progressent vite, portées par les effets spéciaux du cinéma, et autorisent la manipulation des objets en temps réel. Application frappante : l’endoscopie virtuelle. À partir de coupes de scanner, on reconstruit la paroi interne d’un organe creux (côlon, bronches) et l’on s’y promène à l’écran. C’est bien moins pénible qu’une endoscopie réelle, mais la valeur diagnostique restait à établir, on ne voit pas la couleur de la muqueuse, on ne peut pas biopsier, et le scanner irradie. Autres usages : simuler une opération, les mouvements d’une articulation comme la hanche, ou visualiser les surfaces isodoses en radiothérapie.",
+       "en": "Rendering techniques progress fast, driven by cinema special effects, and allow objects to be manipulated in real time. A striking application: virtual endoscopy. From CT slices the inner wall of a hollow organ (colon, bronchi) is reconstructed and one travels through it on screen. It is far less unpleasant than a real endoscopy, but its diagnostic value remained to be established, the colour of the mucosa is not seen, biopsies are impossible, and CT irradiates. Other uses: simulating an operation, the movements of a joint such as the hip, or visualising isodose surfaces in radiotherapy.",
+       "de": "Die Rendering-Techniken entwickeln sich rasch, getrieben von den Spezialeffekten des Kinos, und erlauben die Manipulation der Objekte in Echtzeit. Eindrucksvolle Anwendung: die virtuelle Endoskopie. Aus CT-Schnitten wird die Innenwand eines Hohlorgans (Kolon, Bronchien) rekonstruiert, durch die man am Bildschirm wandert. Das ist viel weniger unangenehm als eine echte Endoskopie, doch der diagnostische Wert war noch zu belegen, die Schleimhautfarbe ist nicht sichtbar, Biopsien sind unmöglich, und die CT bestrahlt. Weitere Einsätze: Simulation einer Operation, der Bewegungen eines Gelenks wie der Hüfte oder Darstellung von Isodosenflächen in der Strahlentherapie."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Imagerie multimodalités",
+       "en": "Multimodality imaging",
+       "de": "Multimodale Bildgebung"
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Fusionner deux modalités",
+       "en": "Fusing two modalities",
+       "de": "Zwei Verfahren fusionieren"
+      },
+      "steps": [
+       {
+        "fr": "Image anatomique fine (IRM ou scanner) + image fonctionnelle (TEP ou tomoscintigraphie)",
+        "en": "Fine anatomical image (MRI or CT) + functional image (PET or SPECT)",
+        "de": "Feines anatomisches Bild (MRT oder CT) + Funktionsbild (PET oder SPECT)"
+       },
+       {
+        "fr": "Repères communs, anatomiques ou artificiels, visibles sur les deux",
+        "en": "Common landmarks, anatomical or artificial, visible on both",
+        "de": "Gemeinsame anatomische oder künstliche Landmarken, auf beiden sichtbar"
+       },
+       {
+        "fr": "Transformation géométrique de l’image la moins précise : translation, rotation, déformation régulière",
+        "en": "Geometric transformation of the less precise image: translation, rotation, smooth deformation",
+        "de": "Geometrische Transformation des ungenaueren Bildes: Translation, Rotation, glatte Verformung"
+       },
+       {
+        "fr": "Affichage superposé avec deux palettes (gris pour l’anatomie, rouge pour la fonction, par exemple)",
+        "en": "Superimposed display with two palettes (grey for anatomy, red for function, for example)",
+        "de": "Überlagerte Darstellung mit zwei Paletten (z. B. Grau für Anatomie, Rot für Funktion)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Séries temporelles : images paramétriques et analyse de Fourier",
+     "en": "Time series: parametric images and Fourier analysis",
+     "de": "Zeitserien: parametrische Bilder und Fourier-Analyse"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une série d’images du même organe à des instants successifs, juxtaposées, est difficile à lire. L’idée de l’imagerie paramétrique est de condenser la série en une ou quelques images artificielles : pour chaque pixel, on calcule un nombre à partir des valeurs que ce pixel prend tout au long de la série, et l’on affiche ce nombre.",
+       "en": "A series of images of the same organ at successive instants, laid side by side, is hard to read. The idea of parametric imaging is to condense the series into one or a few artificial images: for each pixel a number is computed from the values this pixel takes throughout the series, and that number is displayed.",
+       "de": "Eine Serie von Bildern desselben Organs zu aufeinanderfolgenden Zeitpunkten ist nebeneinander schwer zu lesen. Die Idee der parametrischen Bildgebung ist, die Serie zu einem oder wenigen künstlichen Bildern zu verdichten: Für jedes Pixel wird aus den Werten, die es über die Serie annimmt, eine Zahl berechnet und dargestellt."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Image paramétrique",
+        "en": "Parametric image",
+        "de": "Parametrisches Bild"
+       },
+       {
+        "fr": "Valeur du pixel (l, c)",
+        "en": "Value of pixel (l, c)",
+        "de": "Wert des Pixels (l, c)"
+       },
+       {
+        "fr": "Ce qu’elle montre",
+        "en": "What it shows",
+        "de": "Was es zeigt"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Maximum M",
+         "en": "Maximum M",
+         "de": "Maximum M"
+        },
+        {
+         "fr": "La plus grande des valeurs I₁(l, c) … I_P(l, c)",
+         "en": "The largest of the values I₁(l, c) … I_P(l, c)",
+         "de": "Der größte der Werte I₁(l, c) … I_P(l, c)"
+        },
+        {
+         "fr": "L’activité maximale atteinte en chaque point",
+         "en": "The maximum activity reached at each point",
+         "de": "Die an jedem Punkt erreichte Maximalaktivität"
+        }
+       ],
+       [
+        {
+         "fr": "Rang du maximum R",
+         "en": "Rank of the maximum R",
+         "de": "Rang des Maximums R"
+        },
+        {
+         "fr": "Le numéro t de l’image où ce maximum est atteint",
+         "en": "The number t of the image where this maximum is reached",
+         "de": "Die Nummer t des Bildes, in dem dieses Maximum erreicht wird"
+        },
+        {
+         "fr": "Le moment du pic : carte des retards",
+         "en": "The time of the peak: a map of delays",
+         "de": "Der Zeitpunkt des Gipfels: eine Karte der Verzögerungen"
+        }
+       ],
+       [
+        {
+         "fr": "Amplitude a (Fourier)",
+         "en": "Amplitude a (Fourier)",
+         "de": "Amplitude a (Fourier)"
+        },
+        {
+         "fr": "Amplitude de la sinusoïde ajustée",
+         "en": "Amplitude of the fitted sinusoid",
+         "de": "Amplitude der angepassten Sinuskurve"
+        },
+        {
+         "fr": "Où l’activité varie le plus",
+         "en": "Where activity varies most",
+         "de": "Wo die Aktivität am stärksten schwankt"
+        }
+       ],
+       [
+        {
+         "fr": "Phase φ (Fourier)",
+         "en": "Phase φ (Fourier)",
+         "de": "Phase φ (Fourier)"
+        },
+        {
+         "fr": "Phase de la sinusoïde ajustée",
+         "en": "Phase of the fitted sinusoid",
+         "de": "Phase der angepassten Sinuskurve"
+        },
+        {
+         "fr": "Le décalage dans le temps entre les pixels",
+         "en": "The time shift between pixels",
+         "de": "Die Zeitverschiebung zwischen den Pixeln"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "Iₜ(l, c) ≈ m(l, c) + a(l, c) · cos(2π·t / P + φ(l, c))",
+      "where": [
+       {
+        "sym": "t",
+        "text": {
+         "fr": "rang de l’image dans la série, de 1 à P",
+         "en": "rank of the image in the series, from 1 to P",
+         "de": "Rang des Bildes in der Serie, von 1 bis P"
+        }
+       },
+       {
+        "sym": "m",
+        "text": {
+         "fr": "valeur moyenne du pixel",
+         "en": "mean value of the pixel",
+         "de": "Mittelwert des Pixels"
+        }
+       },
+       {
+        "sym": "a",
+        "text": {
+         "fr": "amplitude",
+         "en": "amplitude",
+         "de": "Amplitude"
+        }
+       },
+       {
+        "sym": "φ",
+        "text": {
+         "fr": "phase",
+         "en": "phase",
+         "de": "Phase"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Analyse de Fourier temporelle : on suppose que chaque pixel évolue comme une sinusoïde sur un cycle. Les trois constantes sont des coefficients de Fourier, très rapides à calculer.",
+       "en": "Temporal Fourier analysis: each pixel is assumed to evolve like a sinusoid over one cycle. The three constants are Fourier coefficients, very fast to compute.",
+       "de": "Zeitliche Fourier-Analyse: Man nimmt an, dass jedes Pixel über einen Zyklus sinusförmig verläuft. Die drei Konstanten sind Fourier-Koeffizienten, die sehr schnell zu berechnen sind."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple type : la scintigraphie cardiaque synchronisée à l’ECG (16 images par cycle). L’image d’amplitude s’allume là où l’activité change le plus pendant le cycle, c’est-à-dire sur les bords des ventricules et des oreillettes. L’image de phase donne la même teinte à tous les points qui battent en même temps ; une zone du ventricule gauche en retard, signe d’un bloc de branche gauche, y saute aux yeux alors qu’elle était invisible sur la série brute. On affiche d’ordinaire la phase avec une palette de couleurs.",
+       "en": "Typical example: ECG-gated cardiac scintigraphy (16 images per cycle). The amplitude image lights up where activity changes most during the cycle, i.e. on the edges of the ventricles and atria. The phase image gives the same tint to all points that beat together; a delayed zone of the left ventricle, the sign of a left bundle branch block, stands out there although it was invisible on the raw series. Phase is usually displayed with a colour palette.",
+       "de": "Typisches Beispiel: die EKG-getriggerte Herzszintigraphie (16 Bilder pro Zyklus). Das Amplitudenbild leuchtet dort, wo sich die Aktivität im Zyklus am stärksten ändert, also an den Rändern von Ventrikeln und Vorhöfen. Das Phasenbild gibt allen gleichzeitig schlagenden Punkten denselben Farbton; eine verspätete Zone des linken Ventrikels, Zeichen eines Linksschenkelblocks, springt dort ins Auge, obwohl sie in der Rohserie unsichtbar war. Die Phase wird meist mit einer Farbpalette dargestellt."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La démarche est générale : on choisit un modèle a priori, on l’ajuste pixel par pixel, et l’on fait une image de chaque paramètre. Avec une décroissance exponentielle, Iₜ ≈ a·exp(−λ·t), on obtient deux cartes : a, la fixation initiale du traceur, et λ, sa vitesse d’élimination.",
+       "en": "The approach is general: an a priori model is chosen, fitted pixel by pixel, and an image is made of each parameter. With an exponential decay, Iₜ ≈ a·exp(−λ·t), two maps are obtained: a, the initial uptake of the tracer, and λ, its rate of elimination.",
+       "de": "Das Vorgehen ist allgemein: Man wählt ein A-priori-Modell, passt es Pixel für Pixel an und erstellt für jeden Parameter ein Bild. Bei exponentiellem Abfall, Iₜ ≈ a·exp(−λ·t), erhält man zwei Karten: a, die anfängliche Traceraufnahme, und λ, seine Eliminationsgeschwindigkeit."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Mesurer : morphométrie, régions d’intérêt, fraction d’éjection",
+     "en": "Measuring: morphometry, regions of interest, ejection fraction",
+     "de": "Messen: Morphometrie, Regions of Interest, Ejektionsfraktion"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Chiffrer ce que contient une image est devenu un but central : un index objectif classe les malades de façon plus précise et plus reproductible que l’œil, et se compare d’un examen à l’autre pour suivre une maladie ou un traitement.",
+       "en": "Putting numbers on what an image contains has become a central aim: an objective index classifies patients more precisely and reproducibly than the eye, and can be compared from one examination to the next to follow a disease or a treatment.",
+       "de": "Den Bildinhalt in Zahlen zu fassen ist ein zentrales Ziel geworden: Ein objektiver Index klassifiziert Kranke genauer und reproduzierbarer als das Auge und lässt sich von Untersuchung zu Untersuchung vergleichen, um eine Krankheit oder Therapie zu verfolgen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mesure",
+        "en": "Measurement",
+        "de": "Messung"
+       },
+       {
+        "fr": "Comment",
+        "en": "How",
+        "de": "Wie"
+       },
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Longueur",
+         "en": "Length",
+         "de": "Länge"
+        },
+        {
+         "fr": "Le plus souvent à la main, avec les outils du logiciel",
+         "en": "Most often by hand, with the software tools",
+         "de": "Meist von Hand mit den Werkzeugen der Software"
+        },
+        {
+         "fr": "Échographie obstétricale",
+         "en": "Obstetric ultrasound",
+         "de": "Geburtshilfliche Sonographie"
+        }
+       ],
+       [
+        {
+         "fr": "Angle",
+         "en": "Angle",
+         "de": "Winkel"
+        },
+        {
+         "fr": "Même procédé",
+         "en": "Same procedure",
+         "de": "Gleiches Vorgehen"
+        },
+        {
+         "fr": "Orthopédie, sur radiographies osseuses",
+         "en": "Orthopaedics, on bone radiographs",
+         "de": "Orthopädie, auf Knochenröntgenbildern"
+        }
+       ],
+       [
+        {
+         "fr": "Aire et périmètre",
+         "en": "Area and perimeter",
+         "de": "Fläche und Umfang"
+        },
+        {
+         "fr": "Tracer un contour fermé (polygone ou spline) ; aire = pixels intérieurs ou aire de la spline ; périmètre = longueur de la spline. Un étalonnage convertit les pixels en unités réelles",
+         "en": "Draw a closed contour (polygon or spline); area = interior pixels or area of the spline; perimeter = length of the spline. A calibration converts pixels into real units",
+         "de": "Geschlossene Kontur zeichnen (Polygon oder Spline); Fläche = innere Pixel oder Spline-Fläche; Umfang = Spline-Länge. Eine Kalibrierung rechnet Pixel in reale Einheiten um"
+        },
+        {
+         "fr": "Corps calleux sur une IRM sagittale",
+         "en": "Corpus callosum on a sagittal MRI",
+         "de": "Corpus callosum in einer sagittalen MRT"
+        }
+       ],
+       [
+        {
+         "fr": "Volume",
+         "en": "Volume",
+         "de": "Volumen"
+        },
+        {
+         "fr": "Contourer la structure sur toutes les coupes, puis combiner les aires",
+         "en": "Outline the structure on all slices, then combine the areas",
+         "de": "Struktur auf allen Schnitten umfahren, dann die Flächen kombinieren"
+        },
+        {
+         "fr": "Fastidieux et en partie subjectif ; la segmentation automatique aide mais doit être contrôlée à l’œil",
+         "en": "Tedious and partly subjective; automatic segmentation helps but must be checked by eye",
+         "de": "Mühsam und teils subjektiv; automatische Segmentierung hilft, muss aber visuell kontrolliert werden"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Régions d’intérêt (RDI)",
+       "en": "Regions of interest (ROI)",
+       "de": "Regions of Interest (ROI)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une RDI est une zone tracée sur l’image. En médecine nucléaire, elle regroupe des pixels qui ont une parenté fonctionnelle. En additionnant, image après image, les valeurs de ses pixels, on obtient la courbe d’activité de la région au cours du temps. Sur la scintigraphie dynamique d’un rein greffé, on trace par exemple une RDI vasculaire, une RDI sur le parenchyme rénal et une RDI sur la vessie.",
+       "en": "An ROI is a zone drawn on the image. In nuclear medicine it groups pixels that are functionally related. By adding, image after image, the values of its pixels, one obtains the activity curve of the region over time. On the dynamic scintigraphy of a transplanted kidney one draws, for example, a vascular ROI, an ROI on the renal parenchyma and an ROI on the bladder.",
+       "de": "Eine ROI ist eine im Bild eingezeichnete Zone. In der Nuklearmedizin fasst sie funktionell verwandte Pixel zusammen. Addiert man Bild für Bild die Werte ihrer Pixel, erhält man die Aktivitätskurve der Region über die Zeit. In der dynamischen Szintigraphie einer Transplantatniere zeichnet man z. B. eine vaskuläre ROI, eine ROI über dem Nierenparenchym und eine über der Blase."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Courbes d’activité de deux régions d’intérêt (rein greffé)",
+       "en": "Activity curves of two regions of interest (transplanted kidney)",
+       "de": "Aktivitätskurven zweier Regions of Interest (Transplantatniere)"
+      },
+      "svg": "<svg viewBox=\"0 0 600 270\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"230\" x2=\"560\" y2=\"230\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"230\" x2=\"60\" y2=\"30\" stroke-width=\"2\"/><path class=\"s\" d=\"M60 220 C110 60 170 50 220 80 C300 125 420 175 550 195\" stroke-width=\"3\"/><path class=\"s\" d=\"M60 228 C180 222 280 150 380 100 C440 72 500 60 550 55\" stroke-width=\"2.5\" stroke-dasharray=\"8 5\"/><text class=\"t\" x=\"200\" y=\"60\" font-size=\"14\" data-k=\"k\"></text><text class=\"t\" x=\"400\" y=\"80\" font-size=\"14\" data-k=\"b\"></text><text class=\"t\" x=\"490\" y=\"255\" font-size=\"14\" data-k=\"t\"></text><text class=\"t\" x=\"15\" y=\"25\" font-size=\"14\" data-k=\"a\"></text></svg>",
+      "labels": {
+       "k": {
+        "fr": "rein : captation puis excrétion",
+        "en": "kidney: uptake then excretion",
+        "de": "Niere: Aufnahme, dann Ausscheidung"
+       },
+       "b": {
+        "fr": "vessie : accumulation",
+        "en": "bladder: accumulation",
+        "de": "Blase: Anreicherung"
+       },
+       "t": {
+        "fr": "temps",
+        "en": "time",
+        "de": "Zeit"
+       },
+       "a": {
+        "fr": "activité",
+        "en": "activity",
+        "de": "Aktivität"
+       }
+      },
+      "caption": {
+       "fr": "L’activité du rein monte tant qu’il concentre le traceur, puis redescend quand il l’excrète ; celle de la vessie ne fait que croître.",
+       "en": "Kidney activity rises while it concentrates the tracer, then falls as it excretes it; bladder activity only increases.",
+       "de": "Die Nierenaktivität steigt, solange die Niere den Tracer konzentriert, und fällt, wenn sie ihn ausscheidet; die Blasenaktivität nimmt nur zu."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "De ces courbes on extrait des paramètres classiques : maximum et minimum, amplitude, instant des extrema, largeur à mi-hauteur, ou paramètres d’un modèle mathématique ajusté ; des méthodes plus poussées estiment la distribution des temps de transit dans le rein, le cœur ou le poumon. Chaque index doit être validé pour l’usage qu’on en fait.",
+       "en": "From these curves classical parameters are extracted: maximum and minimum, amplitude, time of the extrema, full width at half maximum, or parameters of a fitted mathematical model; more advanced methods estimate the distribution of transit times in kidney, heart or lung. Each index must be validated for the use made of it.",
+       "de": "Aus diesen Kurven gewinnt man klassische Parameter: Maximum und Minimum, Amplitude, Zeitpunkt der Extrema, Halbwertsbreite oder Parameter eines angepassten mathematischen Modells; aufwendigere Verfahren schätzen die Verteilung der Transitzeiten in Niere, Herz oder Lunge. Jeder Index muss für seinen Einsatz validiert werden."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Fraction d’éjection du ventricule gauche",
+       "en": "Left ventricular ejection fraction",
+       "de": "Linksventrikuläre Ejektionsfraktion"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La fraction d’éjection est la part du sang présent dans le ventricule en fin de diastole qui est expulsée à chaque battement. Sur une scintigraphie cardiaque à l’équilibre, synchronisée à l’ECG, on admet que l’activité comptée dans une RDI tracée sur le ventricule gauche est proportionnelle au volume de sang qu’il contient : la plus forte valeur de la série correspond à la fin de la diastole (V_TD), la plus faible à la fin de la systole (V_TS).",
+       "en": "The ejection fraction is the share of the blood present in the ventricle at end-diastole that is expelled at each beat. On an equilibrium, ECG-gated cardiac scintigraphy, the activity counted in an ROI drawn over the left ventricle is assumed proportional to the volume of blood it contains: the highest value of the series corresponds to end-diastole (V_TD), the lowest to end-systole (V_TS).",
+       "de": "Die Ejektionsfraktion ist der Anteil des enddiastolisch im Ventrikel vorhandenen Blutes, der bei jedem Schlag ausgeworfen wird. In einer EKG-getriggerten Äquilibrium-Herzszintigraphie nimmt man an, dass die in einer ROI über dem linken Ventrikel gezählte Aktivität proportional zum enthaltenen Blutvolumen ist: Der höchste Wert der Serie entspricht dem Ende der Diastole (V_TD), der niedrigste dem Ende der Systole (V_TS)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "FEVG = (V_TD − V_TS) / V_TD     ;     corrigée : W = V − Z·(S_VG / S_Z),   FEVG = (W_TD − W_TS) / W_TD",
+      "where": [
+       {
+        "sym": "V_TD, V_TS",
+        "text": {
+         "fr": "activité de la RDI ventriculaire en fin de diastole et en fin de systole",
+         "en": "activity of the ventricular ROI at end-diastole and end-systole",
+         "de": "Aktivität der Ventrikel-ROI am Ende der Diastole und der Systole"
+        }
+       },
+       {
+        "sym": "Z",
+        "text": {
+         "fr": "activité d’une RDI de bruit de fond tracée près du ventricule, au même instant",
+         "en": "activity of a background ROI drawn near the ventricle, at the same instant",
+         "de": "Aktivität einer nahe dem Ventrikel eingezeichneten Untergrund-ROI zum selben Zeitpunkt"
+        }
+       },
+       {
+        "sym": "S_VG, S_Z",
+        "text": {
+         "fr": "aires des deux RDI",
+         "en": "areas of the two ROIs",
+         "de": "Flächen der beiden ROIs"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Pourquoi corriger : la RDI ventriculaire compte aussi du sang marqué situé devant et derrière le ventricule (myocarde, poumon…). Sans correction, les volumes sont surestimés et la fraction d’éjection sous-estimée.",
+       "en": "Why correct: the ventricular ROI also counts labelled blood lying in front of and behind the ventricle (myocardium, lung…). Without correction the volumes are overestimated and the ejection fraction underestimated.",
+       "de": "Warum korrigieren: Die Ventrikel-ROI zählt auch markiertes Blut vor und hinter dem Ventrikel (Myokard, Lunge …). Ohne Korrektur werden die Volumina überschätzt und die Ejektionsfraktion unterschätzt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Les RDI sont simples et robustes, mais leur tracé est subjectif. À cause des superpositions, l’opérateur doit choisir : une grande région, qui risque de mélanger des structures différentes, ou une petite région « pure », qui gaspille une bonne part de l’information.",
+       "en": "ROIs are simple and robust, but drawing them is subjective. Because of superpositions the operator must choose: a large region, which risks mixing different structures, or a small 'pure' region, which wastes a good part of the information.",
+       "de": "ROIs sind einfach und robust, doch ihr Einzeichnen ist subjektiv. Wegen der Überlagerungen muss der Untersucher wählen: eine große Region, die verschiedene Strukturen zu vermischen droht, oder eine kleine „reine“ Region, die einen guten Teil der Information verschenkt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Compression des images",
+     "en": "Image compression",
+     "de": "Bildkompression"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les images médicales circulent : à l’intérieur d’un service (du lieu d’acquisition à la console de lecture), entre services d’un hôpital, ou vers l’extérieur (autre hôpital, médecin de ville). Dans le premier cas une ligne dédiée suffit. Dans les deux autres, le volume devient le goulot d’étranglement, car certains examens pèsent plusieurs centaines de mégaoctets, et la confidentialité devient essentielle. L’archivage pose le même problème de volume, et de coût. Comprimer est donc une nécessité.",
+       "en": "Medical images travel: within a department (from the acquisition site to the reading console), between departments of a hospital, or outwards (another hospital, a community doctor). In the first case a dedicated line is enough. In the other two, volume becomes the bottleneck, since some examinations weigh several hundred megabytes, and confidentiality becomes essential. Archiving raises the same problem of volume, and of cost. Compression is therefore a necessity.",
+       "de": "Medizinische Bilder wandern: innerhalb einer Abteilung (vom Aufnahmeort zur Befundungskonsole), zwischen Abteilungen eines Krankenhauses oder nach außen (anderes Krankenhaus, niedergelassener Arzt). Im ersten Fall genügt eine Standleitung. In den beiden anderen wird das Volumen zum Engpass, denn manche Untersuchungen umfassen mehrere hundert Megabyte, und die Vertraulichkeit wird wesentlich. Die Archivierung wirft dasselbe Volumen- und Kostenproblem auf. Kompression ist daher notwendig."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Compression destructive (avec pertes)",
+        "en": "Lossy compression",
+        "de": "Verlustbehaftete Kompression"
+       },
+       {
+        "fr": "Compression non destructive (sans perte)",
+        "en": "Lossless compression",
+        "de": "Verlustfreie Kompression"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Exemples",
+         "en": "Examples",
+         "de": "Beispiele"
+        },
+        {
+         "fr": "JPEG",
+         "en": "JPEG",
+         "de": "JPEG"
+        },
+        {
+         "fr": "Codage de Huffman, algorithme LZW",
+         "en": "Huffman coding, LZW algorithm",
+         "de": "Huffman-Kodierung, LZW-Algorithmus"
+        }
+       ],
+       [
+        {
+         "fr": "Taux de compression",
+         "en": "Compression ratio",
+         "de": "Kompressionsrate"
+        },
+        {
+         "fr": "Élevé, jusqu’à 25:1",
+         "en": "High, up to 25:1",
+         "de": "Hoch, bis 25:1"
+        },
+        {
+         "fr": "Modeste, 2:1 à 3:1",
+         "en": "Modest, 2:1 to 3:1",
+         "de": "Bescheiden, 2:1 bis 3:1"
+        }
+       ],
+       [
+        {
+         "fr": "Image restituée",
+         "en": "Restored image",
+         "de": "Wiederhergestelltes Bild"
+        },
+        {
+         "fr": "Approchée : perte d’information, en général invisible à l’œil",
+         "en": "Approximate: loss of information, generally invisible to the eye",
+         "de": "Angenähert: Informationsverlust, meist für das Auge unsichtbar"
+        },
+        {
+         "fr": "Strictement identique à l’original",
+         "en": "Strictly identical to the original",
+         "de": "Mit dem Original exakt identisch"
+        }
+       ],
+       [
+        {
+         "fr": "Risques",
+         "en": "Risks",
+         "de": "Risiken"
+        },
+        {
+         "fr": "Problèmes diagnostiques et médico-légaux ; effets imprévisibles sur les index quantitatifs",
+         "en": "Diagnostic and medico-legal problems; unpredictable effects on quantitative indices",
+         "de": "Diagnostische und medikolegale Probleme; unvorhersehbare Auswirkungen auf quantitative Indizes"
+        },
+        {
+         "fr": "Aucun pour le contenu",
+         "en": "None for the content",
+         "de": "Keine für den Inhalt"
+        }
+       ],
+       [
+        {
+         "fr": "Ce qui est transmis",
+         "en": "What is transmitted",
+         "de": "Was übertragen wird"
+        },
+        {
+         "fr": "Une image dont l’affichage est figé (palette, fenêtre, correspondance valeur-gris, zoom)",
+         "en": "An image whose display is frozen (palette, window, value-to-grey mapping, zoom)",
+         "de": "Ein Bild mit eingefrorener Darstellung (Palette, Fenster, Wert-Grau-Zuordnung, Zoom)"
+        },
+        {
+         "fr": "Les valeurs numériques elles-mêmes : le destinataire choisit son affichage",
+         "en": "The numerical values themselves: the recipient chooses the display",
+         "de": "Die Zahlenwerte selbst: Der Empfänger wählt die Darstellung"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Taux de compression typiques (taille d’origine / taille comprimée)",
+       "en": "Typical compression ratios (original size / compressed size)",
+       "de": "Typische Kompressionsraten (Originalgröße / komprimierte Größe)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Sans perte (Huffman, LZW)",
+         "en": "Lossless (Huffman, LZW)",
+         "de": "Verlustfrei (Huffman, LZW)"
+        },
+        "value": 3,
+        "unit": ":1"
+       },
+       {
+        "label": {
+         "fr": "Avec pertes (JPEG)",
+         "en": "Lossy (JPEG)",
+         "de": "Verlustbehaftet (JPEG)"
+        },
+        "value": 25,
+        "unit": ":1"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Une image numérique est un tableau I(l, c) : ligne puis colonne, origine en haut à gauche.",
+    "en": "A digital image is an array I(l, c): row then column, origin at the top left.",
+    "de": "Ein digitales Bild ist ein Feld I(l, c): erst Zeile, dann Spalte, Ursprung oben links."
+   },
+   {
+    "fr": "Afficher = choisir une fonction valeur → gris ou couleur (linéaire, fenêtre, gamma, égalisation d’histogramme).",
+    "en": "Displaying = choosing a value → grey or colour function (linear, window, gamma, histogram equalisation).",
+    "de": "Darstellen = eine Funktion Wert → Grau oder Farbe wählen (linear, Fenster, Gamma, Histogrammegalisierung)."
+   },
+   {
+    "fr": "L’égalisation locale d’histogramme renforce le contraste local mais peut créer de faux détails.",
+    "en": "Local histogram equalisation strengthens local contrast but may create false details.",
+    "de": "Die lokale Histogrammegalisierung verstärkt den lokalen Kontrast, kann aber falsche Details erzeugen."
+   },
+   {
+    "fr": "L’interpolation donne une impression de continuité lors d’un zoom et comble les lignes manquantes d’une coupe reconstruite.",
+    "en": "Interpolation gives an impression of continuity when zooming and fills in missing lines of a reconstructed slice.",
+    "de": "Die Interpolation erzeugt beim Zoomen einen Eindruck von Stetigkeit und füllt fehlende Zeilen eines rekonstruierten Schnitts."
+   },
+   {
+    "fr": "Bruit gaussien en radiologie, poissonien en scintigraphie (σ = √ν) ; tout lissage émousse les contours.",
+    "en": "Gaussian noise in radiology, Poisson noise in scintigraphy (σ = √ν); every smoothing blunts contours.",
+    "de": "Gauß-Rauschen in der Radiologie, Poisson-Rauschen in der Szintigraphie (σ = √ν); jede Glättung stumpft Konturen ab."
+   },
+   {
+    "fr": "Méthode linéaire : M(A + kB) = M(A) + k·M(B). Convolution : linéaire. Médian, érosion, dilatation : non linéaires.",
+    "en": "Linear method: M(A + kB) = M(A) + k·M(B). Convolution: linear. Median, erosion, dilation: non-linear.",
+    "de": "Lineares Verfahren: M(A + kB) = M(A) + k·M(B). Faltung: linear. Median, Erosion, Dilatation: nichtlinear."
+   },
+   {
+    "fr": "Noyau tout positif = passe-bas (lissage) ; centre positif et voisins négatifs = passe-haut (contours, mais bruit amplifié) ; Sobel = dérivée.",
+    "en": "All-positive kernel = low-pass (smoothing); positive centre and negative neighbours = high-pass (contours, but amplified noise); Sobel = derivative.",
+    "de": "Rein positiver Kern = Tiefpass (Glättung); positives Zentrum und negative Nachbarn = Hochpass (Konturen, aber verstärktes Rauschen); Sobel = Ableitung."
+   },
+   {
+    "fr": "Le noyau gaussien est séparable : deux passes à une dimension remplacent une passe à deux dimensions.",
+    "en": "The Gaussian kernel is separable: two one-dimensional passes replace one two-dimensional pass.",
+    "de": "Der Gauß-Kern ist separierbar: Zwei eindimensionale Durchläufe ersetzen einen zweidimensionalen."
+   },
+   {
+    "fr": "Le filtre médian supprime les points aberrants que la convolution ne fait qu’étaler.",
+    "en": "The median filter removes the outliers that convolution merely spreads.",
+    "de": "Der Medianfilter entfernt Ausreißer, die die Faltung nur verschmiert."
+   },
+   {
+    "fr": "Érosion = minimum, dilatation = maximum ; ouverture (E puis D) enlève les barbules, fermeture (D puis E) comble les crevasses ; toutes deux idempotentes.",
+    "en": "Erosion = minimum, dilation = maximum; opening (E then D) removes barbs, closing (D then E) fills crevices; both idempotent.",
+    "de": "Erosion = Minimum, Dilatation = Maximum; Öffnung (E dann D) entfernt Zacken, Schließung (D dann E) füllt Spalten; beide idempotent."
+   },
+   {
+    "fr": "Image 3D : niveau de profondeur, ou segmentation → facettes (splines, marching cubes) → rendu.",
+    "en": "3D image: depth level, or segmentation → facets (splines, marching cubes) → rendering.",
+    "de": "3D-Bild: Tiefenstufe oder Segmentierung → Facetten (Splines, Marching Cubes) → Rendering."
+   },
+   {
+    "fr": "Multimodalités : recaler l’image fonctionnelle sur l’image anatomique grâce à des repères communs.",
+    "en": "Multimodality: register the functional image onto the anatomical image using common landmarks.",
+    "de": "Multimodalität: das Funktionsbild anhand gemeinsamer Landmarken auf das anatomische Bild registrieren."
+   },
+   {
+    "fr": "Images paramétriques : maximum, rang du maximum, amplitude et phase de Fourier (retards de contraction).",
+    "en": "Parametric images: maximum, rank of the maximum, Fourier amplitude and phase (contraction delays).",
+    "de": "Parametrische Bilder: Maximum, Rang des Maximums, Fourier-Amplitude und -Phase (Kontraktionsverzögerungen)."
+   },
+   {
+    "fr": "FEVG = (V_TD − V_TS)/V_TD, après soustraction du bruit de fond pondéré par le rapport des aires.",
+    "en": "LVEF = (V_TD − V_TS)/V_TD, after subtracting background weighted by the ratio of areas.",
+    "de": "LVEF = (V_TD − V_TS)/V_TD, nach Abzug des mit dem Flächenverhältnis gewichteten Untergrunds."
+   },
+   {
+    "fr": "Compression : avec pertes (JPEG, jusqu’à 25:1, risques diagnostiques) ou sans perte (Huffman, LZW, 2–3:1, valeurs intactes).",
+    "en": "Compression: lossy (JPEG, up to 25:1, diagnostic risks) or lossless (Huffman, LZW, 2–3:1, values intact).",
+    "de": "Kompression: verlustbehaftet (JPEG, bis 25:1, diagnostische Risiken) oder verlustfrei (Huffman, LZW, 2–3:1, Werte unverändert)."
+   }
+  ],
+  "errata": [
+   {
+    "where": "§ Nature du bruit",
+    "claim": {
+     "fr": "La quantité 1/√ν est appelée rapport signal/bruit.",
+     "en": "The quantity 1/√ν is called the signal-to-noise ratio.",
+     "de": "Die Größe 1/√ν wird Signal-Rausch-Verhältnis genannt."
+    },
+    "fix": {
+     "fr": "1/√ν est le rapport bruit/signal (fluctuation relative). Le rapport signal sur bruit vaut √ν et croît avec le nombre de photons.",
+     "en": "1/√ν is the noise-to-signal ratio (relative fluctuation). The signal-to-noise ratio is √ν and grows with the number of photons.",
+     "de": "1/√ν ist das Rausch-Signal-Verhältnis (relative Schwankung). Das Signal-Rausch-Verhältnis beträgt √ν und wächst mit der Photonenzahl."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Légende de la figure 26-4 (interpolation)",
+    "claim": {
+     "fr": "La valeur interpolée serait un barycentre pondéré par les distances aux centres voisins.",
+     "en": "The interpolated value is said to be a mean weighted by the distances to the neighbouring centres.",
+     "de": "Der interpolierte Wert sei ein mit den Abständen zu den Nachbarzentren gewichtetes Mittel."
+    },
+    "fix": {
+     "fr": "Les poids doivent décroître avec la distance (interpolation bilinéaire) ; pondérer par la distance elle-même favoriserait le centre le plus lointain.",
+     "en": "The weights must decrease with distance (bilinear interpolation); weighting by the distance itself would favour the farthest centre.",
+     "de": "Die Gewichte müssen mit dem Abstand abnehmen (bilineare Interpolation); eine Gewichtung mit dem Abstand selbst würde das fernste Zentrum bevorzugen."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Légende de la figure 26-16 (marching cubes)",
+    "claim": {
+     "fr": "Il y aurait seize cas possibles par voxel.",
+     "en": "There are said to be sixteen possible cases per voxel.",
+     "de": "Es gebe sechzehn mögliche Fälle pro Voxel."
+    },
+    "fix": {
+     "fr": "8 sommets dedans ou dehors donnent 2⁸ = 256 configurations, réduites par symétrie à 15 cas de base dans l’algorithme classique.",
+     "en": "8 corners inside or outside give 2⁸ = 256 configurations, reduced by symmetry to 15 basic cases in the classical algorithm.",
+     "de": "8 Ecken innen oder außen ergeben 2⁸ = 256 Konfigurationen, die im klassischen Algorithmus durch Symmetrie auf 15 Grundfälle reduziert werden."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Corrigés des exercices 26-2 et 26-5",
+    "claim": {
+     "fr": "Convolution directe : N²·((2K + 1)² − 1) opérations, soit environ 50 millions pour N = 1 024 et K = 3 ; la version séparable serait 1,8 fois plus rapide.",
+     "en": "Direct convolution: N²·((2K + 1)² − 1) operations, i.e. about 50 million for N = 1,024 and K = 3; the separable version is said to be 1.8 times faster.",
+     "de": "Direkte Faltung: N²·((2K + 1)² − 1) Operationen, also etwa 50 Millionen für N = 1 024 und K = 3; die separierbare Version sei 1,8-mal schneller."
+    },
+    "fix": {
+     "fr": "Le corrigé énonce lui-même (2K + 1)² multiplications et (2K + 1)² − 1 additions par pixel : le total est N²·(2(2K + 1)² − 1) ≈ 102 millions, et le gain de la version séparable (26 opérations par pixel) est d’environ 3,7.",
+     "en": "The solution itself states (2K + 1)² multiplications and (2K + 1)² − 1 additions per pixel: the total is N²·(2(2K + 1)² − 1) ≈ 102 million, and the gain of the separable version (26 operations per pixel) is about 3.7.",
+     "de": "Die Lösung nennt selbst (2K + 1)² Multiplikationen und (2K + 1)² − 1 Additionen pro Pixel: Die Summe ist N²·(2(2K + 1)² − 1) ≈ 102 Millionen, und der Gewinn der separierbaren Version (26 Operationen pro Pixel) beträgt etwa 3,7."
+    },
+    "kind": "key"
+   },
+   {
+    "where": "§ Convolution ; exercice 26-5 et son corrigé",
+    "claim": {
+     "fr": "Les renvois citent l’exercice 25-5, l’exercice 25-2 et la définition (25-6).",
+     "en": "The cross-references cite exercise 25-5, exercise 25-2 and definition (25-6).",
+     "de": "Die Querverweise nennen Übung 25-5, Übung 25-2 und Definition (25-6)."
+    },
+    "fix": {
+     "fr": "Il s’agit des exercices 26-5 et 26-2 et de la définition (26-6) de ce chapitre.",
+     "en": "They are exercises 26-5 and 26-2 and definition (26-6) of this chapter.",
+     "de": "Gemeint sind die Übungen 26-5 und 26-2 sowie Definition (26-6) dieses Kapitels."
+    },
+    "kind": "inconsistency"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "biophysique-26-0001",
+   "chapter": {
+    "fr": "Objectifs et notations",
+    "en": "Aims and notation",
+    "de": "Ziele und Bezeichnungen"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Une image est une matrice : ligne d’abord, colonne ensuite, origine en haut à gauche.",
+    "en": "An image is a matrix: row first, column second, origin at the top left.",
+    "de": "Ein Bild ist eine Matrix: erst Zeile, dann Spalte, Ursprung oben links."
+   },
+   "stem": {
+    "fr": "Dans la convention utilisée pour les images numériques :",
+    "en": "In the convention used for digital images:",
+    "de": "In der für digitale Bilder verwendeten Konvention:"
+   },
+   "options": [
+    {
+     "fr": "le pixel (l, c) est repéré par sa ligne puis sa colonne ;",
+     "en": "pixel (l, c) is identified by its row then its column;",
+     "de": "wird das Pixel (l, c) durch Zeile, dann Spalte bezeichnet;"
+    },
+    {
+     "fr": "l’origine est en bas à gauche, comme pour un graphique ;",
+     "en": "the origin is at the bottom left, as for a graph;",
+     "de": "liegt der Ursprung unten links wie bei einem Diagramm;"
+    },
+    {
+     "fr": "les lignes sont numérotées du haut vers le bas ;",
+     "en": "rows are numbered from top to bottom;",
+     "de": "werden die Zeilen von oben nach unten nummeriert;"
+    },
+    {
+     "fr": "la segmentation consiste à découper l’image en zones semblables selon un critère.",
+     "en": "segmentation consists in cutting the image into zones that are similar by some criterion.",
+     "de": "besteht die Segmentierung darin, das Bild in nach einem Kriterium ähnliche Zonen zu zerlegen."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Ordre ligne-colonne.",
+     "en": "Row–column order.",
+     "de": "Reihenfolge Zeile–Spalte."
+    },
+    {
+     "fr": "Elle est en haut à gauche.",
+     "en": "It is at the top left.",
+     "de": "Er liegt oben links."
+    },
+    {
+     "fr": "Et les colonnes de gauche à droite.",
+     "en": "And columns from left to right.",
+     "de": "Und die Spalten von links nach rechts."
+    },
+    {
+     "fr": "Définition de la segmentation.",
+     "en": "Definition of segmentation.",
+     "de": "Definition der Segmentierung."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0002",
+   "chapter": {
+    "fr": "Visualiser : correspondance valeur-couleur, histogramme, interpolation",
+    "en": "Displaying: value-to-colour mapping, histogram, interpolation",
+    "de": "Darstellen: Wert-Farb-Zuordnung, Histogramm, Interpolation"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Égaliser, c’est répartir les pixels à parts égales entre tous les niveaux de gris disponibles.",
+    "en": "Equalising means sharing the pixels equally among all available grey levels.",
+    "de": "Egalisieren heißt, die Pixel gleichmäßig auf alle verfügbaren Graustufen zu verteilen."
+   },
+   "prompt": {
+    "fr": "Une image de 512 × 512 pixels est affichée avec 256 niveaux de gris. Combien de pixels par niveau une égalisation idéale de l’histogramme donnerait-elle ?",
+    "en": "A 512 × 512 pixel image is displayed with 256 grey levels. How many pixels per level would an ideal histogram equalisation give?",
+    "de": "Ein Bild mit 512 × 512 Pixeln wird mit 256 Graustufen dargestellt. Wie viele Pixel pro Stufe ergäbe eine ideale Histogrammegalisierung?"
+   },
+   "answer": 1024,
+   "unit": "pixels",
+   "tol": 0.01,
+   "steps": {
+    "fr": "512 × 512 = 262 144 pixels ; 262 144 / 256 = 1 024 pixels par niveau.",
+    "en": "512 × 512 = 262,144 pixels; 262,144 / 256 = 1,024 pixels per level.",
+    "de": "512 × 512 = 262 144 Pixel; 262 144 / 256 = 1 024 Pixel pro Stufe."
+   }
+  },
+  {
+   "id": "biophysique-26-0003",
+   "chapter": {
+    "fr": "Visualiser : correspondance valeur-couleur, histogramme, interpolation",
+    "en": "Displaying: value-to-colour mapping, histogram, interpolation",
+    "de": "Darstellen: Wert-Farb-Zuordnung, Histogramm, Interpolation"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Entre deux valeurs connues, l’interpolation linéaire avance en ligne droite : un quart du chemin, un quart de l’écart.",
+    "en": "Between two known values, linear interpolation moves along a straight line: a quarter of the way, a quarter of the difference.",
+    "de": "Zwischen zwei bekannten Werten verläuft die lineare Interpolation geradlinig: ein Viertel des Weges, ein Viertel der Differenz."
+   },
+   "prompt": {
+    "fr": "Sur une ligne agrandie, deux centres de pavés voisins distants de 4 pixels ont pour valeurs a = 20 et b = 60. Par interpolation linéaire, quelle valeur reçoit le pixel situé à 1 pixel de a (donc à 3 pixels de b) ?",
+    "en": "On an enlarged line, two neighbouring block centres 4 pixels apart have values a = 20 and b = 60. By linear interpolation, what value does the pixel 1 pixel from a (hence 3 pixels from b) receive?",
+    "de": "Auf einer vergrößerten Zeile haben zwei benachbarte Blockzentren im Abstand von 4 Pixeln die Werte a = 20 und b = 60. Welchen Wert erhält durch lineare Interpolation das Pixel, das 1 Pixel von a (also 3 Pixel von b) entfernt ist?"
+   },
+   "answer": 30,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "x = (3 × 20 + 1 × 60) / 4 = 120 / 4 = 30 : le point le plus proche (a) reçoit le poids le plus fort.",
+    "en": "x = (3 × 20 + 1 × 60) / 4 = 120 / 4 = 30: the nearer point (a) receives the larger weight.",
+    "de": "x = (3 × 20 + 1 × 60) / 4 = 120 / 4 = 30: Der nähere Punkt (a) erhält das größere Gewicht."
+   }
+  },
+  {
+   "id": "biophysique-26-0004",
+   "chapter": {
+    "fr": "Visualiser : correspondance valeur-couleur, histogramme, interpolation",
+    "en": "Displaying: value-to-colour mapping, histogram, interpolation",
+    "de": "Darstellen: Wert-Farb-Zuordnung, Histogramm, Interpolation"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L’histogramme permet d’adapter l’affichage à chaque image ; plus la méthode est locale, plus elle est puissante et risquée.",
+    "en": "The histogram allows the display to be adapted to each image; the more local the method, the more powerful and risky it is.",
+    "de": "Das Histogramm erlaubt, die Darstellung an jedes Bild anzupassen; je lokaler das Verfahren, desto mächtiger und riskanter."
+   },
+   "stem": {
+    "fr": "À propos de la spécification d’histogramme :",
+    "en": "About histogram specification:",
+    "de": "Zur Histogrammspezifikation:"
+   },
+   "options": [
+    {
+     "fr": "l’égalisation globale cherche à représenter chaque niveau de gris par un nombre égal de pixels ;",
+     "en": "global equalisation seeks to represent each grey level by an equal number of pixels;",
+     "de": "die globale Egalisierung will jede Graustufe durch gleich viele Pixel repräsentieren;"
+    },
+    {
+     "fr": "la fonction ν → G(ν) utilisée répond à une équation simple, identique pour toutes les images ;",
+     "en": "the function ν → G(ν) used follows a simple equation, identical for all images;",
+     "de": "die verwendete Funktion ν → G(ν) folgt einer einfachen, für alle Bilder gleichen Gleichung;"
+    },
+    {
+     "fr": "les méthodes locales utilisent une fonction différente selon la zone de l’image ;",
+     "en": "local methods use a different function depending on the zone of the image;",
+     "de": "lokale Verfahren verwenden je nach Bildzone eine andere Funktion;"
+    },
+    {
+     "fr": "les méthodes locales peuvent renforcer des détails sans intérêt et tromper l’observateur.",
+     "en": "local methods may enhance details of no interest and mislead the observer.",
+     "de": "lokale Verfahren können unwichtige Details verstärken und den Betrachter täuschen."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Objectif idéal, approché en pratique.",
+     "en": "The ideal aim, approached in practice.",
+     "de": "Ideales Ziel, in der Praxis angenähert."
+    },
+    {
+     "fr": "Elle est monotone mais calculée image par image, sans équation.",
+     "en": "It is monotonic but computed image by image, with no equation.",
+     "de": "Sie ist monoton, wird aber Bild für Bild ohne Gleichung berechnet."
+    },
+    {
+     "fr": "But : renforcer le contraste local.",
+     "en": "Aim: to strengthen local contrast.",
+     "de": "Ziel: den lokalen Kontrast verstärken."
+    },
+    {
+     "fr": "C’est leur principal danger, avec le coût de calcul.",
+     "en": "This is their main danger, along with computation cost.",
+     "de": "Das ist ihre Hauptgefahr, neben dem Rechenaufwand."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0005",
+   "chapter": {
+    "fr": "Le bruit et les deux familles de filtres",
+    "en": "Noise and the two families of filters",
+    "de": "Rauschen und die zwei Filterfamilien"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Bruit de Poisson : l’écart type est la racine du nombre attendu, donc le bruit relatif diminue quand le comptage augmente.",
+    "en": "Poisson noise: the standard deviation is the square root of the expected number, so relative noise falls as counts rise.",
+    "de": "Poisson-Rauschen: Die Standardabweichung ist die Wurzel der erwarteten Zahl; das relative Rauschen sinkt also mit steigender Zählrate."
+   },
+   "prompt": {
+    "fr": "En scintigraphie, un pixel devrait recevoir en moyenne 10 000 photons. Quelle est la fluctuation relative attendue (écart type / moyenne), en % ?",
+    "en": "In scintigraphy a pixel should receive 10,000 photons on average. What is the expected relative fluctuation (standard deviation / mean), in %?",
+    "de": "In der Szintigraphie sollte ein Pixel im Mittel 10 000 Photonen erhalten. Wie groß ist die erwartete relative Schwankung (Standardabweichung / Mittelwert) in %?"
+   },
+   "answer": 1,
+   "unit": "%",
+   "tol": 0.02,
+   "steps": {
+    "fr": "σ = √10 000 = 100 ; σ/ν = 100 / 10 000 = 1 %. Le rapport signal sur bruit vaut 100.",
+    "en": "σ = √10,000 = 100; σ/ν = 100 / 10,000 = 1 %. The signal-to-noise ratio is 100.",
+    "de": "σ = √10 000 = 100; σ/ν = 100 / 10 000 = 1 %. Das Signal-Rausch-Verhältnis beträgt 100."
+   }
+  },
+  {
+   "id": "biophysique-26-0006",
+   "chapter": {
+    "fr": "Le bruit et les deux familles de filtres",
+    "en": "Noise and the two families of filters",
+    "de": "Rauschen und die zwei Filterfamilien"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Test rapide : une transformation linéaire envoie l’image nulle sur l’image nulle et respecte les sommes.",
+    "en": "Quick test: a linear transformation maps the zero image to the zero image and respects sums.",
+    "de": "Schnelltest: Eine lineare Transformation bildet das Nullbild auf das Nullbild ab und erhält Summen."
+   },
+   "stem": {
+    "fr": "Parmi les transformations suivantes d’une image I en une image J, lesquelles sont linéaires ?",
+    "en": "Which of the following transformations of an image I into an image J are linear?",
+    "de": "Welche der folgenden Transformationen eines Bildes I in ein Bild J sind linear?"
+   },
+   "options": [
+    {
+     "fr": "J(l, c) = somme des neuf pixels du voisinage 3 × 3 de (l, c).",
+     "en": "J(l, c) = sum of the nine pixels of the 3 × 3 neighbourhood of (l, c).",
+     "de": "J(l, c) = Summe der neun Pixel der 3 × 3-Nachbarschaft von (l, c)."
+    },
+    {
+     "fr": "J(l, c) = plus grande valeur du voisinage 3 × 3 de (l, c).",
+     "en": "J(l, c) = largest value in the 3 × 3 neighbourhood of (l, c).",
+     "de": "J(l, c) = größter Wert der 3 × 3-Nachbarschaft von (l, c)."
+    },
+    {
+     "fr": "J(l, c) = 3 × I(l, c).",
+     "en": "J(l, c) = 3 × I(l, c).",
+     "de": "J(l, c) = 3 × I(l, c)."
+    },
+    {
+     "fr": "J(l, c) = I(l, c) + 5.",
+     "en": "J(l, c) = I(l, c) + 5.",
+     "de": "J(l, c) = I(l, c) + 5."
+    },
+    {
+     "fr": "J(l, c) = somme de tous les pixels de la colonne c plus somme de tous ceux de la ligne l.",
+     "en": "J(l, c) = sum of all pixels of column c plus sum of all those of row l.",
+     "de": "J(l, c) = Summe aller Pixel der Spalte c plus Summe aller Pixel der Zeile l."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Une somme est linéaire.",
+     "en": "A sum is linear.",
+     "de": "Eine Summe ist linear."
+    },
+    {
+     "fr": "Le maximum d’une somme n’est pas la somme des maximums (c’est une dilatation).",
+     "en": "The maximum of a sum is not the sum of the maxima (this is a dilation).",
+     "de": "Das Maximum einer Summe ist nicht die Summe der Maxima (das ist eine Dilatation)."
+    },
+    {
+     "fr": "Multiplication par une constante.",
+     "en": "Multiplication by a constant.",
+     "de": "Multiplikation mit einer Konstanten."
+    },
+    {
+     "fr": "Avec deux images nulles : la somme transformée donne 5, la somme des transformées 10.",
+     "en": "With two zero images: the transformed sum gives 5, the sum of the transforms 10.",
+     "de": "Bei zwei Nullbildern: Die transformierte Summe ergibt 5, die Summe der Transformierten 10."
+    },
+    {
+     "fr": "Sommes de sommes : linéaire.",
+     "en": "Sums of sums: linear.",
+     "de": "Summen von Summen: linear."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0007",
+   "chapter": {
+    "fr": "Le bruit et les deux familles de filtres",
+    "en": "Noise and the two families of filters",
+    "de": "Rauschen und die zwei Filterfamilien"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Connaître la loi du bruit aide à choisir le filtre et à ne pas prendre une fluctuation pour une lésion.",
+    "en": "Knowing the law of the noise helps choose the filter and avoid mistaking a fluctuation for a lesion.",
+    "de": "Das Rauschgesetz zu kennen hilft, den Filter zu wählen und eine Schwankung nicht für eine Läsion zu halten."
+   },
+   "prompt": {
+    "fr": "Associer chaque modalité à la nature dominante de son bruit.",
+    "en": "Match each modality with the dominant nature of its noise.",
+    "de": "Ordnen Sie jedem Verfahren die vorherrschende Art seines Rauschens zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Scintigraphie",
+      "en": "Scintigraphy",
+      "de": "Szintigraphie"
+     },
+     "right": {
+      "fr": "Fluctuations de Poisson de l’émission radioactive",
+      "en": "Poisson fluctuations of radioactive emission",
+      "de": "Poisson-Schwankungen der radioaktiven Emission"
+     }
+    },
+    {
+     "left": {
+      "fr": "Radiologie numérisée",
+      "en": "Digital radiology",
+      "de": "Digitale Radiologie"
+     },
+     "right": {
+      "fr": "Fluctuations gaussiennes de la chaîne tube-détecteur-électronique",
+      "en": "Gaussian fluctuations of the tube–detector–electronics chain",
+      "de": "Gaußsche Schwankungen der Kette Röhre–Detektor–Elektronik"
+     }
+    },
+    {
+     "left": {
+      "fr": "Tomodensitométrie",
+      "en": "Computed tomography",
+      "de": "Computertomographie"
+     },
+     "right": {
+      "fr": "Artefacts de reconstruction, par exemple en étoile autour du métal",
+      "en": "Reconstruction artefacts, for example star-shaped around metal",
+      "de": "Rekonstruktionsartefakte, z. B. sternförmig um Metall"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0008",
+   "chapter": {
+    "fr": "La convolution",
+    "en": "Convolution",
+    "de": "Die Faltung"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La valeur aberrante 90 n’est pas supprimée : elle est étalée, et tire la moyenne vers le haut (20 au lieu d’environ 11).",
+    "en": "The outlier 90 is not removed: it is spread out and pulls the mean upwards (20 instead of about 11).",
+    "de": "Der Ausreißer 90 wird nicht entfernt: Er wird verschmiert und zieht den Mittelwert nach oben (20 statt etwa 11)."
+   },
+   "prompt": {
+    "fr": "Un voisinage 3 × 3 contient les valeurs (10 12 11 / 13 90 12 / 11 10 11). Quelle valeur le filtre moyenneur (neuf coefficients égaux à 1, divisés par 9) donne-t-il au pixel central ?",
+    "en": "A 3 × 3 neighbourhood contains the values (10 12 11 / 13 90 12 / 11 10 11). What value does the averaging filter (nine coefficients equal to 1, divided by 9) give to the central pixel?",
+    "de": "Eine 3 × 3-Nachbarschaft enthält die Werte (10 12 11 / 13 90 12 / 11 10 11). Welchen Wert gibt der Mittelwertfilter (neun Koeffizienten gleich 1, geteilt durch 9) dem zentralen Pixel?"
+   },
+   "answer": 20,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Somme = 10 + 12 + 11 + 13 + 90 + 12 + 11 + 10 + 11 = 180 ; 180 / 9 = 20.",
+    "en": "Sum = 10 + 12 + 11 + 13 + 90 + 12 + 11 + 10 + 11 = 180; 180 / 9 = 20.",
+    "de": "Summe = 10 + 12 + 11 + 13 + 90 + 12 + 11 + 10 + 11 = 180; 180 / 9 = 20."
+   }
+  },
+  {
+   "id": "biophysique-26-0009",
+   "chapter": {
+    "fr": "La convolution",
+    "en": "Convolution",
+    "de": "Die Faltung"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Réponse forte : il y a un bord vertical. Sur une plage uniforme, la réponse serait nulle.",
+    "en": "Strong response: there is a vertical edge. On a uniform area the response would be zero.",
+    "de": "Starke Antwort: Es liegt eine vertikale Kante vor. Auf einer homogenen Fläche wäre die Antwort null."
+   },
+   "prompt": {
+    "fr": "Un voisinage 3 × 3 a pour colonnes, de gauche à droite, les valeurs 10, 10 et 50 (identiques sur les trois lignes). Quelle est la réponse du noyau de Sobel horizontal (−1 0 1 / −2 0 2 / −1 0 1) ?",
+    "en": "A 3 × 3 neighbourhood has as columns, from left to right, the values 10, 10 and 50 (identical on the three rows). What is the response of the horizontal Sobel kernel (−1 0 1 / −2 0 2 / −1 0 1)?",
+    "de": "Eine 3 × 3-Nachbarschaft hat als Spalten von links nach rechts die Werte 10, 10 und 50 (in allen drei Zeilen gleich). Wie lautet die Antwort des horizontalen Sobel-Kerns (−1 0 1 / −2 0 2 / −1 0 1)?"
+   },
+   "answer": 160,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "(−1 − 2 − 1) × 10 + 0 × 10 + (1 + 2 + 1) × 50 = −40 + 200 = 160. La somme des coefficients étant nulle, on ne divise pas.",
+    "en": "(−1 − 2 − 1) × 10 + 0 × 10 + (1 + 2 + 1) × 50 = −40 + 200 = 160. Since the coefficients sum to zero, no division is made.",
+    "de": "(−1 − 2 − 1) × 10 + 0 × 10 + (1 + 2 + 1) × 50 = −40 + 200 = 160. Da die Koeffizientensumme null ist, wird nicht geteilt."
+   }
+  },
+  {
+   "id": "biophysique-26-0010",
+   "chapter": {
+    "fr": "La convolution",
+    "en": "Convolution",
+    "de": "Die Faltung"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Tous positifs : lissage. Centre positif entouré de négatifs : rehaussement. Centre nul, signes opposés de part et d’autre : dérivée.",
+    "en": "All positive: smoothing. Positive centre surrounded by negatives: sharpening. Zero centre, opposite signs on either side: derivative.",
+    "de": "Alle positiv: Glättung. Positives Zentrum, umgeben von negativen: Schärfung. Zentrum null, entgegengesetzte Vorzeichen beiderseits: Ableitung."
+   },
+   "prompt": {
+    "fr": "Associer chaque noyau 3 × 3 (écrit ligne par ligne) à son effet.",
+    "en": "Match each 3 × 3 kernel (written row by row) with its effect.",
+    "de": "Ordnen Sie jedem 3 × 3-Kern (zeilenweise notiert) seine Wirkung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "(0 0 0 / 0 1 0 / 0 0 0)",
+      "en": "(0 0 0 / 0 1 0 / 0 0 0)",
+      "de": "(0 0 0 / 0 1 0 / 0 0 0)"
+     },
+     "right": {
+      "fr": "Aucun effet : chaque pixel est remplacé par lui-même",
+      "en": "No effect: each pixel is replaced by itself",
+      "de": "Keine Wirkung: Jedes Pixel wird durch sich selbst ersetzt"
+     }
+    },
+    {
+     "left": {
+      "fr": "(1 0 0 / 0 0 0 / 0 0 0)",
+      "en": "(1 0 0 / 0 0 0 / 0 0 0)",
+      "de": "(1 0 0 / 0 0 0 / 0 0 0)"
+     },
+     "right": {
+      "fr": "Décalage de l’image d’un pixel vers la droite et vers le bas",
+      "en": "Shift of the image by one pixel to the right and downwards",
+      "de": "Verschiebung des Bildes um ein Pixel nach rechts und unten"
+     }
+    },
+    {
+     "left": {
+      "fr": "(1 1 1 / 1 4 1 / 1 1 1) ÷ 12",
+      "en": "(1 1 1 / 1 4 1 / 1 1 1) ÷ 12",
+      "de": "(1 1 1 / 1 4 1 / 1 1 1) ÷ 12"
+     },
+     "right": {
+      "fr": "Lissage doux, qui privilégie le pixel central",
+      "en": "Gentle smoothing, favouring the central pixel",
+      "de": "Sanfte Glättung, die das zentrale Pixel bevorzugt"
+     }
+    },
+    {
+     "left": {
+      "fr": "(−1 −1 −1 / −1 10 −1 / −1 −1 −1) ÷ 2",
+      "en": "(−1 −1 −1 / −1 10 −1 / −1 −1 −1) ÷ 2",
+      "de": "(−1 −1 −1 / −1 10 −1 / −1 −1 −1) ÷ 2"
+     },
+     "right": {
+      "fr": "Passe-haut : rehaussement des contours",
+      "en": "High-pass: contour enhancement",
+      "de": "Hochpass: Konturverstärkung"
+     }
+    },
+    {
+     "left": {
+      "fr": "(2 1 0 / 1 0 −1 / 0 −1 −2)",
+      "en": "(2 1 0 / 1 0 −1 / 0 −1 −2)",
+      "de": "(2 1 0 / 1 0 −1 / 0 −1 −2)"
+     },
+     "right": {
+      "fr": "Dérivation le long d’une diagonale",
+      "en": "Derivative along a diagonal",
+      "de": "Ableitung entlang einer Diagonalen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0011",
+   "chapter": {
+    "fr": "La convolution",
+    "en": "Convolution",
+    "de": "Die Faltung"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le coût d’un noyau carré croît comme le carré de son côté ; un noyau séparable ne coûte que deux passes à une dimension.",
+    "en": "The cost of a square kernel grows as the square of its side; a separable kernel costs only two one-dimensional passes.",
+    "de": "Der Aufwand eines quadratischen Kerns wächst mit dem Quadrat seiner Seitenlänge; ein separierbarer Kern kostet nur zwei eindimensionale Durchläufe."
+   },
+   "prompt": {
+    "fr": "Combien d’opérations (multiplications + additions) faut-il par pixel pour une convolution directe par un noyau 5 × 5 (K = 2), sans compter la division finale ?",
+    "en": "How many operations (multiplications + additions) per pixel are needed for a direct convolution by a 5 × 5 kernel (K = 2), not counting the final division?",
+    "de": "Wie viele Operationen (Multiplikationen + Additionen) pro Pixel erfordert eine direkte Faltung mit einem 5 × 5-Kern (K = 2), ohne die abschließende Division?"
+   },
+   "answer": 49,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "25 multiplications + 24 additions = 49. En version séparable : 2 × (5 multiplications + 4 additions) = 18.",
+    "en": "25 multiplications + 24 additions = 49. In separable form: 2 × (5 multiplications + 4 additions) = 18.",
+    "de": "25 Multiplikationen + 24 Additionen = 49. In separierbarer Form: 2 × (5 Multiplikationen + 4 Additionen) = 18."
+   }
+  },
+  {
+   "id": "biophysique-26-0012",
+   "chapter": {
+    "fr": "La convolution",
+    "en": "Convolution",
+    "de": "Die Faltung"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Il amplifie toutes les variations rapides, donc aussi les fluctuations aléatoires : l’image paraît plus nette mais plus bruitée.",
+    "en": "It amplifies all rapid variations, hence random fluctuations too: the image looks sharper but noisier.",
+    "de": "Er verstärkt alle schnellen Änderungen, also auch zufällige Schwankungen: Das Bild wirkt schärfer, aber verrauschter."
+   },
+   "statement": {
+    "fr": "Un filtre passe-haut renforce les contours sans modifier le niveau de bruit de l’image.",
+    "en": "A high-pass filter strengthens contours without changing the noise level of the image.",
+    "de": "Ein Hochpassfilter verstärkt Konturen, ohne den Rauschpegel des Bildes zu verändern."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-26-0013",
+   "chapter": {
+    "fr": "Filtre médian et filtrage morphologique",
+    "en": "Median filter and morphological filtering",
+    "de": "Medianfilter und morphologische Filterung"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le 90 aberrant, relégué en fin de liste, disparaît ; la moyenne, elle, aurait donné 20.",
+    "en": "The outlier 90, relegated to the end of the list, disappears; the mean would have given 20.",
+    "de": "Der Ausreißer 90 landet am Listenende und verschwindet; der Mittelwert hätte 20 ergeben."
+   },
+   "prompt": {
+    "fr": "Un voisinage 3 × 3 contient les valeurs 10, 12, 11, 13, 90, 12, 11, 10, 11 (90 au centre). Quelle valeur le filtre médian donne-t-il au pixel central ?",
+    "en": "A 3 × 3 neighbourhood contains the values 10, 12, 11, 13, 90, 12, 11, 10, 11 (90 at the centre). What value does the median filter give to the central pixel?",
+    "de": "Eine 3 × 3-Nachbarschaft enthält die Werte 10, 12, 11, 13, 90, 12, 11, 10, 11 (90 im Zentrum). Welchen Wert gibt der Medianfilter dem zentralen Pixel?"
+   },
+   "answer": 11,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Valeurs classées : 10, 10, 11, 11, 11, 12, 12, 13, 90. La cinquième est 11.",
+    "en": "Sorted values: 10, 10, 11, 11, 11, 12, 12, 13, 90. The fifth is 11.",
+    "de": "Sortierte Werte: 10, 10, 11, 11, 11, 12, 12, 13, 90. Der fünfte ist 11."
+   }
+  },
+  {
+   "id": "biophysique-26-0014",
+   "chapter": {
+    "fr": "Filtre médian et filtrage morphologique",
+    "en": "Median filter and morphological filtering",
+    "de": "Medianfilter und morphologische Filterung"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La dilatation propage les valeurs fortes : un point brillant isolé devient un pavé 3 × 3.",
+    "en": "Dilation propagates high values: an isolated bright point becomes a 3 × 3 block.",
+    "de": "Die Dilatation breitet hohe Werte aus: Ein isolierter heller Punkt wird zu einem 3 × 3-Block."
+   },
+   "prompt": {
+    "fr": "Pour le même voisinage (10, 12, 11, 13, 90, 12, 11, 10, 11), quelle valeur une dilatation donne-t-elle au pixel central ?",
+    "en": "For the same neighbourhood (10, 12, 11, 13, 90, 12, 11, 10, 11), what value does a dilation give to the central pixel?",
+    "de": "Welchen Wert gibt eine Dilatation für dieselbe Nachbarschaft (10, 12, 11, 13, 90, 12, 11, 10, 11) dem zentralen Pixel?"
+   },
+   "answer": 90,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Dilatation = maximum de la fenêtre = 90 (une érosion donnerait le minimum, 10).",
+    "en": "Dilation = maximum of the window = 90 (an erosion would give the minimum, 10).",
+    "de": "Dilatation = Maximum des Fensters = 90 (eine Erosion ergäbe das Minimum, 10)."
+   }
+  },
+  {
+   "id": "biophysique-26-0015",
+   "chapter": {
+    "fr": "Filtre médian et filtrage morphologique",
+    "en": "Median filter and morphological filtering",
+    "de": "Medianfilter und morphologische Filterung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Ouverture = on Ôte les saillies (érosion d’abord) ; Fermeture = on Ferme les trous (dilatation d’abord).",
+    "en": "Opening removes protrusions (erosion first); closing closes holes (dilation first).",
+    "de": "Öffnung entfernt Vorsprünge (erst Erosion); Schließung schließt Löcher (erst Dilatation)."
+   },
+   "stem": {
+    "fr": "À propos des filtres morphologiques :",
+    "en": "About morphological filters:",
+    "de": "Zu morphologischen Filtern:"
+   },
+   "options": [
+    {
+     "fr": "l’érosion remplace chaque pixel par le minimum de son voisinage ;",
+     "en": "erosion replaces each pixel by the minimum of its neighbourhood;",
+     "de": "die Erosion ersetzt jedes Pixel durch das Minimum seiner Nachbarschaft;"
+    },
+    {
+     "fr": "une ouverture est une dilatation suivie d’une érosion ;",
+     "en": "an opening is a dilation followed by an erosion;",
+     "de": "eine Öffnung ist eine Dilatation gefolgt von einer Erosion;"
+    },
+    {
+     "fr": "une fermeture comble les crevasses ;",
+     "en": "a closing fills crevices;",
+     "de": "eine Schließung füllt Spalten;"
+    },
+    {
+     "fr": "appliquer deux fois de suite une ouverture donne le même résultat qu’une seule ;",
+     "en": "applying an opening twice in a row gives the same result as once;",
+     "de": "eine Öffnung zweimal hintereinander anzuwenden ergibt dasselbe wie einmal;"
+    },
+    {
+     "fr": "ce sont des opérations linéaires.",
+     "en": "they are linear operations.",
+     "de": "es handelt sich um lineare Operationen."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Définition de l’érosion.",
+     "en": "Definition of erosion.",
+     "de": "Definition der Erosion."
+    },
+    {
+     "fr": "C’est l’inverse : érosion puis dilatation.",
+     "en": "The reverse: erosion then dilation.",
+     "de": "Umgekehrt: Erosion, dann Dilatation."
+    },
+    {
+     "fr": "Dilatation puis érosion.",
+     "en": "Dilation then erosion.",
+     "de": "Dilatation, dann Erosion."
+    },
+    {
+     "fr": "Idempotence.",
+     "en": "Idempotence.",
+     "de": "Idempotenz."
+    },
+    {
+     "fr": "Minimum et maximum ne respectent pas les sommes.",
+     "en": "Minimum and maximum do not respect sums.",
+     "de": "Minimum und Maximum erhalten Summen nicht."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0016",
+   "chapter": {
+    "fr": "Filtre médian et filtrage morphologique",
+    "en": "Median filter and morphological filtering",
+    "de": "Medianfilter und morphologische Filterung"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le filtre gaussien étale la valeur aberrante sur les voisins ; le médian l’élimine complètement.",
+    "en": "The Gaussian filter spreads the outlier over its neighbours; the median removes it completely.",
+    "de": "Das Gauß-Filter verteilt den Ausreißer auf die Nachbarn; der Median beseitigt ihn vollständig."
+   },
+   "statement": {
+    "fr": "Pour supprimer des pixels aberrants isolés, une convolution par un noyau gaussien est plus efficace qu’un filtre médian.",
+    "en": "To remove isolated outlier pixels, convolution by a Gaussian kernel is more effective than a median filter.",
+    "de": "Um einzelne Ausreißerpixel zu entfernen, ist eine Faltung mit einem Gauß-Kern wirksamer als ein Medianfilter."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-26-0017",
+   "chapter": {
+    "fr": "Filtre médian et filtrage morphologique",
+    "en": "Median filter and morphological filtering",
+    "de": "Medianfilter und morphologische Filterung"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le médian ne calcule rien : il trie et choisit la valeur du milieu.",
+    "en": "The median computes nothing: it sorts and picks the middle value.",
+    "de": "Der Median rechnet nichts: Er sortiert und wählt den mittleren Wert."
+   },
+   "prompt": {
+    "fr": "Remettre dans l’ordre les étapes d’un filtrage médian 3 × 3 pour un pixel.",
+    "en": "Put in order the steps of 3 × 3 median filtering for one pixel.",
+    "de": "Bringen Sie die Schritte einer 3 × 3-Medianfilterung für ein Pixel in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Relever les neuf valeurs de la fenêtre centrée sur le pixel",
+     "en": "Read the nine values of the window centred on the pixel",
+     "de": "Die neun Werte des auf das Pixel zentrierten Fensters ablesen"
+    },
+    {
+     "fr": "Les classer par ordre croissant",
+     "en": "Sort them in increasing order",
+     "de": "In aufsteigender Reihenfolge sortieren"
+    },
+    {
+     "fr": "Prendre la cinquième valeur",
+     "en": "Take the fifth value",
+     "de": "Den fünften Wert nehmen"
+    },
+    {
+     "fr": "L’écrire à la place du pixel central dans l’image de sortie",
+     "en": "Write it in place of the central pixel in the output image",
+     "de": "Ihn im Ausgabebild an die Stelle des zentralen Pixels schreiben"
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0018",
+   "chapter": {
+    "fr": "Séries spatiales : images 3D et multimodalités",
+    "en": "Spatial series: 3D and multimodality images",
+    "de": "Räumliche Serien: 3D- und multimodale Bilder"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Segmentation, facettes, rendu : trois étapes ; l’image 3D est un calcul, pas une photographie.",
+    "en": "Segmentation, facets, rendering: three steps; the 3D image is a computation, not a photograph.",
+    "de": "Segmentierung, Facetten, Rendering: drei Schritte; das 3D-Bild ist eine Berechnung, keine Fotografie."
+   },
+   "stem": {
+    "fr": "Concernant la synthèse d’images tridimensionnelles :",
+    "en": "Regarding the synthesis of three-dimensional images:",
+    "de": "Zur Synthese dreidimensionaler Bilder:"
+   },
+   "options": [
+    {
+     "fr": "dans la technique du niveau de profondeur, les points les plus profonds sont les plus lumineux ;",
+     "en": "in the depth-level technique the deepest points are the brightest;",
+     "de": "bei der Tiefenstufen-Technik sind die tiefsten Punkte die hellsten;"
+    },
+    {
+     "fr": "la segmentation peut être manuelle, semi-automatique ou automatique par seuillage ;",
+     "en": "segmentation may be manual, semi-automatic or automatic by thresholding;",
+     "de": "die Segmentierung kann manuell, halbautomatisch oder automatisch per Schwellenwert erfolgen;"
+    },
+    {
+     "fr": "l’algorithme des marching cubes construit la frontière à partir de triangles définis dans chaque voxel ;",
+     "en": "the marching cubes algorithm builds the boundary from triangles defined in each voxel;",
+     "de": "der Marching-Cubes-Algorithmus baut die Grenzfläche aus in jedem Voxel definierten Dreiecken auf;"
+    },
+    {
+     "fr": "le rendu comprend notamment l’élimination des facettes cachées et la gestion de l’éclairage ;",
+     "en": "rendering includes in particular removal of hidden facets and handling of lighting;",
+     "de": "das Rendering umfasst u. a. das Entfernen verdeckter Facetten und die Beleuchtung;"
+    },
+    {
+     "fr": "l’endoscopie virtuelle permet de réaliser des biopsies.",
+     "en": "virtual endoscopy allows biopsies to be taken.",
+     "de": "die virtuelle Endoskopie erlaubt Biopsien."
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Au contraire, ils reçoivent la luminance la plus faible.",
+     "en": "On the contrary, they receive the lowest luminance.",
+     "de": "Im Gegenteil, sie erhalten die geringste Leuchtdichte."
+    },
+    {
+     "fr": "Trois degrés d’automatisation.",
+     "en": "Three degrees of automation.",
+     "de": "Drei Automatisierungsgrade."
+    },
+    {
+     "fr": "Selon les sommets situés dans ou hors de l’organe.",
+     "en": "According to which corners lie inside or outside the organ.",
+     "de": "Je nachdem, welche Ecken innerhalb oder außerhalb des Organs liegen."
+    },
+    {
+     "fr": "Ainsi que les ombres, la transparence, les textures.",
+     "en": "As well as shadows, transparency, textures.",
+     "de": "Ebenso Schatten, Transparenz, Texturen."
+    },
+    {
+     "fr": "Aucun prélèvement possible, ni vision des couleurs.",
+     "en": "No sampling possible, nor colour vision.",
+     "de": "Keine Probenentnahme möglich, auch keine Farbwahrnehmung."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0019",
+   "chapter": {
+    "fr": "Séries spatiales : images 3D et multimodalités",
+    "en": "Spatial series: 3D and multimodality images",
+    "de": "Räumliche Serien: 3D- und multimodale Bilder"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "L’image est reconstruite à partir de coupes de scanner : elle ne contient que ce que le scanner mesure.",
+    "en": "The image is reconstructed from CT slices: it contains only what CT measures.",
+    "de": "Das Bild wird aus CT-Schnitten rekonstruiert: Es enthält nur, was die CT misst."
+   },
+   "front": {
+    "fr": "Quelles sont les limites de l’endoscopie virtuelle par rapport à l’endoscopie réelle ?",
+    "en": "What are the limits of virtual endoscopy compared with real endoscopy?",
+    "de": "Welche Grenzen hat die virtuelle Endoskopie gegenüber der echten?"
+   },
+   "back": {
+    "fr": "Pas de couleur des parois, pas de biopsie possible, irradiation par le scanner, valeur diagnostique encore à démontrer. Avantage : beaucoup moins désagréable pour le patient.",
+    "en": "No colour of the walls, no biopsy possible, irradiation by CT, diagnostic value still to be demonstrated. Advantage: far less unpleasant for the patient.",
+    "de": "Keine Wandfarbe, keine Biopsie möglich, Bestrahlung durch die CT, diagnostischer Wert noch zu belegen. Vorteil: für den Patienten viel weniger unangenehm."
+   }
+  },
+  {
+   "id": "biophysique-26-0020",
+   "chapter": {
+    "fr": "Séries spatiales : images 3D et multimodalités",
+    "en": "Spatial series: 3D and multimodality images",
+    "de": "Räumliche Serien: 3D- und multimodale Bilder"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On déforme l’image la moins fiable sur le plan anatomique (la fonctionnelle) pour la caler sur l’autre.",
+    "en": "The image that is anatomically less reliable (the functional one) is deformed to fit the other.",
+    "de": "Das anatomisch weniger verlässliche Bild (das funktionelle) wird verformt, um es an das andere anzupassen."
+   },
+   "prompt": {
+    "fr": "Remettre dans l’ordre les étapes d’une fusion d’images TEP et IRM.",
+    "en": "Put in order the steps of fusing PET and MRI images.",
+    "de": "Bringen Sie die Schritte einer Fusion von PET- und MRT-Bildern in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Acquérir les deux séries d’images",
+     "en": "Acquire the two image series",
+     "de": "Die beiden Bildserien aufnehmen"
+    },
+    {
+     "fr": "Identifier des repères homologues sur les deux modalités",
+     "en": "Identify matching landmarks on the two modalities",
+     "de": "Übereinstimmende Landmarken in beiden Verfahren bestimmen"
+    },
+    {
+     "fr": "Déplacer, tourner et déformer l’image TEP pour faire coïncider les repères",
+     "en": "Shift, rotate and deform the PET image to make the landmarks coincide",
+     "de": "Das PET-Bild verschieben, drehen und verformen, bis die Landmarken übereinstimmen"
+    },
+    {
+     "fr": "Afficher les deux images superposées avec des palettes différentes",
+     "en": "Display the two images superimposed with different palettes",
+     "de": "Beide Bilder überlagert mit verschiedenen Paletten darstellen"
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0021",
+   "chapter": {
+    "fr": "Séries temporelles : images paramétriques et analyse de Fourier",
+    "en": "Time series: parametric images and Fourier analysis",
+    "de": "Zeitserien: parametrische Bilder und Fourier-Analyse"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Amplitude = combien ça bouge ; phase = quand ça bouge.",
+    "en": "Amplitude = how much it moves; phase = when it moves.",
+    "de": "Amplitude = wie stark es sich bewegt; Phase = wann es sich bewegt."
+   },
+   "stem": {
+    "fr": "Dans l’analyse de Fourier d’une scintigraphie cardiaque synchronisée :",
+    "en": "In the Fourier analysis of a gated cardiac scintigraphy:",
+    "de": "Bei der Fourier-Analyse einer getriggerten Herzszintigraphie:"
+   },
+   "options": [
+    {
+     "fr": "l’image d’amplitude est intense là où l’activité varie beaucoup au cours du cycle ;",
+     "en": "the amplitude image is intense where activity varies a lot during the cycle;",
+     "de": "ist das Amplitudenbild dort intensiv, wo die Aktivität im Zyklus stark schwankt;"
+    },
+    {
+     "fr": "l’image de phase renseigne sur le décalage temporel entre les régions ;",
+     "en": "the phase image informs about the time shift between regions;",
+     "de": "informiert das Phasenbild über die Zeitverschiebung zwischen den Regionen;"
+    },
+    {
+     "fr": "un bloc de branche peut apparaître comme une zone de phase différente dans un ventricule ;",
+     "en": "a bundle branch block may appear as a zone of different phase in a ventricle;",
+     "de": "kann ein Schenkelblock als Zone abweichender Phase in einem Ventrikel erscheinen;"
+    },
+    {
+     "fr": "le modèle suppose une évolution exponentielle de chaque pixel.",
+     "en": "the model assumes an exponential evolution of each pixel.",
+     "de": "nimmt das Modell einen exponentiellen Verlauf jedes Pixels an."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Bords des cavités, dont le volume change.",
+     "en": "Edges of the chambers, whose volume changes.",
+     "de": "Ränder der Höhlen, deren Volumen sich ändert."
+    },
+    {
+     "fr": "Même phase = contraction synchrone.",
+     "en": "Same phase = synchronous contraction.",
+     "de": "Gleiche Phase = synchrone Kontraktion."
+    },
+    {
+     "fr": "Retard d’activation d’une partie de la paroi.",
+     "en": "Delayed activation of part of the wall.",
+     "de": "Verzögerte Aktivierung eines Wandabschnitts."
+    },
+    {
+     "fr": "Le modèle est sinusoïdal ; l’exponentielle est un autre modèle possible.",
+     "en": "The model is sinusoidal; the exponential is another possible model.",
+     "de": "Das Modell ist sinusförmig; das exponentielle ist ein anderes mögliches Modell."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0022",
+   "chapter": {
+    "fr": "Séries temporelles : images paramétriques et analyse de Fourier",
+    "en": "Time series: parametric images and Fourier analysis",
+    "de": "Zeitserien: parametrische Bilder und Fourier-Analyse"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "R code le moment du pic, M sa hauteur : deux résumés différents de la même série.",
+    "en": "R encodes the time of the peak, M its height: two different summaries of the same series.",
+    "de": "R kodiert den Zeitpunkt des Gipfels, M seine Höhe: zwei verschiedene Zusammenfassungen derselben Serie."
+   },
+   "prompt": {
+    "fr": "Dans une série de 5 images, un pixel prend successivement les valeurs 40, 85, 120, 95, 60. Que vaut ce pixel dans l’image paramétrique R (rang du maximum) ?",
+    "en": "In a series of 5 images, a pixel successively takes the values 40, 85, 120, 95, 60. What is this pixel’s value in the parametric image R (rank of the maximum)?",
+    "de": "In einer Serie von 5 Bildern nimmt ein Pixel nacheinander die Werte 40, 85, 120, 95, 60 an. Welchen Wert hat dieses Pixel im parametrischen Bild R (Rang des Maximums)?"
+   },
+   "answer": 3,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Le maximum (120) est atteint sur la 3ᵉ image : R = 3. Dans l’image M, ce pixel vaudrait 120.",
+    "en": "The maximum (120) is reached on the 3rd image: R = 3. In image M this pixel would be 120.",
+    "de": "Das Maximum (120) wird im 3. Bild erreicht: R = 3. Im Bild M hätte dieses Pixel den Wert 120."
+   }
+  },
+  {
+   "id": "biophysique-26-0023",
+   "chapter": {
+    "fr": "Mesurer : morphométrie, régions d’intérêt, fraction d’éjection",
+    "en": "Measuring: morphometry, regions of interest, ejection fraction",
+    "de": "Messen: Morphometrie, Regions of Interest, Ejektionsfraktion"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C’est la part du contenu télédiastolique expulsée pendant la systole.",
+    "en": "This is the share of the end-diastolic content expelled during systole.",
+    "de": "Das ist der Anteil des enddiastolischen Inhalts, der in der Systole ausgeworfen wird."
+   },
+   "prompt": {
+    "fr": "Dans la RDI du ventricule gauche, on compte 9 000 coups en fin de diastole et 4 500 en fin de systole. Quelle est la fraction d’éjection non corrigée, en % ?",
+    "en": "In the left-ventricular ROI, 9,000 counts are recorded at end-diastole and 4,500 at end-systole. What is the uncorrected ejection fraction, in %?",
+    "de": "In der ROI des linken Ventrikels werden am Ende der Diastole 9 000 und am Ende der Systole 4 500 Counts gezählt. Wie groß ist die unkorrigierte Ejektionsfraktion in %?"
+   },
+   "answer": 50,
+   "unit": "%",
+   "tol": 0.01,
+   "steps": {
+    "fr": "FEVG = (9 000 − 4 500) / 9 000 = 0,50 = 50 %.",
+    "en": "LVEF = (9,000 − 4,500) / 9,000 = 0.50 = 50 %.",
+    "de": "LVEF = (9 000 − 4 500) / 9 000 = 0,50 = 50 %."
+   }
+  },
+  {
+   "id": "biophysique-26-0024",
+   "chapter": {
+    "fr": "Mesurer : morphométrie, régions d’intérêt, fraction d’éjection",
+    "en": "Measuring: morphometry, regions of interest, ejection fraction",
+    "de": "Messen: Morphometrie, Regions of Interest, Ejektionsfraktion"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le bruit de fond gonfle surtout le dénominateur : en l’enlevant, la fraction d’éjection passe de 50 % à près de 72 %.",
+    "en": "Background mainly inflates the denominator: removing it takes the ejection fraction from 50 % to nearly 72 %.",
+    "de": "Der Untergrund bläht vor allem den Nenner auf: Zieht man ihn ab, steigt die Ejektionsfraktion von 50 % auf fast 72 %."
+   },
+   "prompt": {
+    "fr": "Même patient : V_TD = 9 000 et V_TS = 4 500 dans une RDI ventriculaire de 100 pixels. Une RDI de bruit de fond de 50 pixels compte 1 500 coups en fin de diastole et 1 400 en fin de systole. Quelle est la fraction d’éjection corrigée, en % ?",
+    "en": "Same patient: V_TD = 9,000 and V_TS = 4,500 in a ventricular ROI of 100 pixels. A background ROI of 50 pixels counts 1,500 at end-diastole and 1,400 at end-systole. What is the corrected ejection fraction, in %?",
+    "de": "Derselbe Patient: V_TD = 9 000 und V_TS = 4 500 in einer Ventrikel-ROI von 100 Pixeln. Eine Untergrund-ROI von 50 Pixeln zählt 1 500 am Ende der Diastole und 1 400 am Ende der Systole. Wie groß ist die korrigierte Ejektionsfraktion in %?"
+   },
+   "answer": 71.7,
+   "unit": "%",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Rapport des aires : 100/50 = 2. W_TD = 9 000 − 1 500 × 2 = 6 000 ; W_TS = 4 500 − 1 400 × 2 = 1 700 ; FEVG = (6 000 − 1 700) / 6 000 ≈ 71,7 %.",
+    "en": "Area ratio: 100/50 = 2. W_TD = 9,000 − 1,500 × 2 = 6,000; W_TS = 4,500 − 1,400 × 2 = 1,700; LVEF = (6,000 − 1,700) / 6,000 ≈ 71.7 %.",
+    "de": "Flächenverhältnis: 100/50 = 2. W_TD = 9 000 − 1 500 × 2 = 6 000; W_TS = 4 500 − 1 400 × 2 = 1 700; LVEF = (6 000 − 1 700) / 6 000 ≈ 71,7 %."
+   }
+  },
+  {
+   "id": "biophysique-26-0025",
+   "chapter": {
+    "fr": "Mesurer : morphométrie, régions d’intérêt, fraction d’éjection",
+    "en": "Measuring: morphometry, regions of interest, ejection fraction",
+    "de": "Messen: Morphometrie, Regions of Interest, Ejektionsfraktion"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Elle est sous-estimée : l’activité parasite s’ajoute à V_TD et à V_TS, ce qui laisse le numérateur presque inchangé mais grossit le dénominateur.",
+    "en": "It is underestimated: the spurious activity adds to both V_TD and V_TS, which leaves the numerator almost unchanged but enlarges the denominator.",
+    "de": "Sie wird unterschätzt: Die Störaktivität addiert sich zu V_TD und V_TS, was den Zähler fast unverändert lässt, den Nenner aber vergrößert."
+   },
+   "statement": {
+    "fr": "Ne pas corriger le bruit de fond conduit à surestimer la fraction d’éjection du ventricule gauche.",
+    "en": "Failing to correct for background leads to overestimating the left ventricular ejection fraction.",
+    "de": "Wird der Untergrund nicht korrigiert, wird die linksventrikuläre Ejektionsfraktion überschätzt."
+   },
+   "answer": false
+  },
+  {
+   "id": "biophysique-26-0026",
+   "chapter": {
+    "fr": "Mesurer : morphométrie, régions d’intérêt, fraction d’éjection",
+    "en": "Measuring: morphometry, regions of interest, ejection fraction",
+    "de": "Messen: Morphometrie, Regions of Interest, Ejektionsfraktion"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La RDI transforme une série d’images en courbe ; sa faiblesse est la subjectivité du tracé.",
+    "en": "The ROI turns a series of images into a curve; its weakness is the subjectivity of the drawing.",
+    "de": "Die ROI macht aus einer Bildserie eine Kurve; ihre Schwäche ist die Subjektivität des Einzeichnens."
+   },
+   "stem": {
+    "fr": "Les régions d’intérêt (RDI) en médecine nucléaire :",
+    "en": "Regions of interest (ROI) in nuclear medicine:",
+    "de": "Regions of Interest (ROI) in der Nuklearmedizin:"
+   },
+   "options": [
+    {
+     "fr": "permettent d’obtenir une courbe d’activité en sommant les pixels de la région sur chaque image ;",
+     "en": "yield an activity curve by summing the pixels of the region on each image;",
+     "de": "liefern eine Aktivitätskurve durch Summieren der Pixel der Region in jedem Bild;"
+    },
+    {
+     "fr": "ont un tracé totalement objectif ;",
+     "en": "are drawn in a totally objective way;",
+     "de": "werden völlig objektiv eingezeichnet;"
+    },
+    {
+     "fr": "peuvent mélanger plusieurs structures si elles sont trop grandes ;",
+     "en": "may mix several structures if they are too large;",
+     "de": "können mehrere Strukturen vermischen, wenn sie zu groß sind;"
+    },
+    {
+     "fr": "servent par exemple à suivre l’activité du rein et de la vessie sur une scintigraphie dynamique.",
+     "en": "serve for example to follow kidney and bladder activity on a dynamic scintigraphy.",
+     "de": "dienen z. B. dazu, Nieren- und Blasenaktivität in einer dynamischen Szintigraphie zu verfolgen."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Une valeur par image : la cinétique.",
+     "en": "One value per image: the kinetics.",
+     "de": "Ein Wert pro Bild: die Kinetik."
+    },
+    {
+     "fr": "Le tracé, souvent manuel, est subjectif.",
+     "en": "The drawing, often manual, is subjective.",
+     "de": "Das meist manuelle Einzeichnen ist subjektiv."
+    },
+    {
+     "fr": "Dilemme grande RDI / petite RDI.",
+     "en": "The large ROI / small ROI dilemma.",
+     "de": "Dilemma große ROI / kleine ROI."
+    },
+    {
+     "fr": "Captation, excrétion, accumulation.",
+     "en": "Uptake, excretion, accumulation.",
+     "de": "Aufnahme, Ausscheidung, Anreicherung."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0027",
+   "chapter": {
+    "fr": "Compression des images",
+    "en": "Image compression",
+    "de": "Bildkompression"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Sans perte, on ne gagne qu’un facteur 2 à 3 ; un JPEG à 25:1 ramènerait la même image à environ 20 ko, mais avec perte d’information.",
+    "en": "Losslessly only a factor of 2 to 3 is gained; a JPEG at 25:1 would bring the same image down to about 20 kB, but with loss of information.",
+    "de": "Verlustfrei gewinnt man nur den Faktor 2 bis 3; ein JPEG mit 25:1 brächte dasselbe Bild auf etwa 20 kB, jedoch mit Informationsverlust."
+   },
+   "prompt": {
+    "fr": "Une image de 512 × 512 pixels codés sur 2 octets est comprimée sans perte avec un taux de 2,5:1. Quelle est sa taille comprimée, en kilooctets (1 ko = 1 024 octets) ?",
+    "en": "A 512 × 512 pixel image coded on 2 bytes is compressed losslessly at a ratio of 2.5:1. What is its compressed size, in kilobytes (1 kB = 1,024 bytes)?",
+    "de": "Ein Bild mit 512 × 512 Pixeln, kodiert mit 2 Byte, wird verlustfrei im Verhältnis 2,5:1 komprimiert. Wie groß ist es komprimiert, in Kilobyte (1 kB = 1 024 Byte)?"
+   },
+   "answer": 204.8,
+   "unit": "ko",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Taille brute : 512 × 512 × 2 = 524 288 octets = 512 ko ; 512 / 2,5 = 204,8 ko.",
+    "en": "Raw size: 512 × 512 × 2 = 524,288 bytes = 512 kB; 512 / 2.5 = 204.8 kB.",
+    "de": "Rohgröße: 512 × 512 × 2 = 524 288 Byte = 512 kB; 512 / 2,5 = 204,8 kB."
+   }
+  },
+  {
+   "id": "biophysique-26-0028",
+   "chapter": {
+    "fr": "Compression des images",
+    "en": "Image compression",
+    "de": "Bildkompression"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Pour mesurer, il faut les vraies valeurs : seule la compression sans perte les garantit.",
+    "en": "To measure, the true values are needed: only lossless compression guarantees them.",
+    "de": "Zum Messen braucht man die wahren Werte: Nur verlustfreie Kompression garantiert sie."
+   },
+   "stem": {
+    "fr": "Quel type de compression choisir pour archiver des images sur lesquelles on calculera plus tard des index quantitatifs ?",
+    "en": "Which type of compression should be chosen to archive images on which quantitative indices will later be computed?",
+    "de": "Welche Kompressionsart ist zu wählen, um Bilder zu archivieren, aus denen später quantitative Indizes berechnet werden?"
+   },
+   "options": [
+    {
+     "fr": "Une compression non destructive, qui restitue exactement les valeurs d’origine.",
+     "en": "Lossless compression, which restores the original values exactly.",
+     "de": "Eine verlustfreie Kompression, die die Originalwerte exakt wiederherstellt."
+    },
+    {
+     "fr": "Une compression JPEG à taux élevé, car la perte est invisible.",
+     "en": "High-ratio JPEG compression, since the loss is invisible.",
+     "de": "Eine JPEG-Kompression mit hoher Rate, da der Verlust unsichtbar ist."
+    },
+    {
+     "fr": "N’importe laquelle : les index quantitatifs ne dépendent pas de la compression.",
+     "en": "Any: quantitative indices do not depend on compression.",
+     "de": "Irgendeine: Quantitative Indizes hängen nicht von der Kompression ab."
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Huffman ou LZW : taux modeste mais valeurs intactes.",
+     "en": "Huffman or LZW: modest ratio but intact values.",
+     "de": "Huffman oder LZW: bescheidene Rate, aber unveränderte Werte."
+    },
+    {
+     "fr": "Invisible à l’œil ne veut pas dire sans effet sur les calculs.",
+     "en": "Invisible to the eye does not mean without effect on computations.",
+     "de": "Für das Auge unsichtbar heißt nicht ohne Wirkung auf Berechnungen."
+    },
+    {
+     "fr": "La perte d’information a des effets imprévisibles sur ces index.",
+     "en": "Loss of information has unpredictable effects on these indices.",
+     "de": "Der Informationsverlust wirkt sich unvorhersehbar auf diese Indizes aus."
+    }
+   ]
+  },
+  {
+   "id": "biophysique-26-0029",
+   "chapter": {
+    "fr": "Compression des images",
+    "en": "Image compression",
+    "de": "Bildkompression"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Avec pertes : petit fichier, image approchée. Sans perte : fichier plus gros, image exacte.",
+    "en": "Lossy: small file, approximate image. Lossless: larger file, exact image.",
+    "de": "Verlustbehaftet: kleine Datei, angenähertes Bild. Verlustfrei: größere Datei, exaktes Bild."
+   },
+   "prompt": {
+    "fr": "Associer chaque algorithme ou propriété à sa famille de compression.",
+    "en": "Match each algorithm or property with its compression family.",
+    "de": "Ordnen Sie jeden Algorithmus bzw. jede Eigenschaft seiner Kompressionsfamilie zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "JPEG",
+      "en": "JPEG",
+      "de": "JPEG"
+     },
+     "right": {
+      "fr": "Destructive, taux pouvant atteindre 25:1",
+      "en": "Lossy, ratio up to 25:1",
+      "de": "Verlustbehaftet, Rate bis 25:1"
+     }
+    },
+    {
+     "left": {
+      "fr": "LZW",
+      "en": "LZW",
+      "de": "LZW"
+     },
+     "right": {
+      "fr": "Non destructive, taux de 2 à 3:1",
+      "en": "Lossless, ratio of 2 to 3:1",
+      "de": "Verlustfrei, Rate von 2 bis 3:1"
+     }
+    },
+    {
+     "left": {
+      "fr": "Affichage figé à l’arrivée",
+      "en": "Display frozen on arrival",
+      "de": "Darstellung beim Empfänger eingefroren"
+     },
+     "right": {
+      "fr": "Conséquence d’une compression destructive",
+      "en": "Consequence of lossy compression",
+      "de": "Folge einer verlustbehafteten Kompression"
+     }
+    }
+   ]
+  }
+ ]
+}
