@@ -252,3 +252,38 @@ None. (Blind solve matched the stored key on all 48 items; no item was opened in
 - physio-32-0007 — the prompt does not give PH₂O at 37 °C (the book itself uses 6.2, 6 and 6.3 kPa); with 6.3 the result is 0.672 L and the stored answer agrees within tolerance, so left unchanged.
 - (coordinator) physio-32-0029: tolerance restored to 0.02 — the app applies tol as a relative margin, so 18.648 is accepted; the blind-check script had wrongly treated it as absolute (script fixed).
 - (coordinator) physio-32-0007: prompt now gives PH₂O at 37 °C (6.2 kPa), which the BTPS conversion needs; answer 0.672 L unchanged.
+
+## physio-37 — La physiologie de la haute altitude et de la plongée
+
+- Table 37.1 North Col — which unit is the misprint (45 kPa or 355 mmHg)? The source cannot settle it; the lesson's scale bar keeps the book's 45 kPa and the callout shows both — recommendation: leave.
+- §37.2 altitude zones — book uses 1500–3000 / 3000–5500 / > 5500 m; many mountain-medicine sources put the first boundary at 3500 m (from memory, not verified online) — recommendation: keep the book's convention, no erratum.
+- §37.2 acetazolamide — book advises it when gaining > 400 m between two nights above 3000 m; current guidelines commonly quote > 500 m/day (from memory, not verified online) — recommendation: keep the book's figure (0011 tests it as "the course's" indication); the coordinator may want a note.
+- §37.3 "hyperoxie modérée … 100–150 kPa" (kept in lesson) — 100–150 kPa of O₂ is at or above 1 atm of pure oxygen, which is hardly "moderate"; could be intended as such by the authors — recommendation: leave, no erratum.
+- §8 SVG caption says remaining output is reserved for "brain and heart"; the source names only the brain (heart is standard general knowledge) — recommendation: leave.
+
+## physio-38 — La physiologie de l'exercice
+
+- S1 scale "aerobic share by duration" (15 % / 45 % / 70 % / 95 %): the book gives only a figure (garbled OCR) with no numbers; Phase 1 values are indicative and already labelled as such in a tip callout. Classic Åstrand–Rodahl tables give roughly 15 % / 30–35 % / 70 % / 98 %; more recent estimates put 1 min nearer 45–50 %. Options: keep / change the 1-min bar to ≈ 35 %. Recommendation: keep (labelled as order of magnitude).
+- §38.3: the book says the O₂ debt "corresponds to" the deficit incurred at the start. Recovery O₂ uptake normally exceeds the initial deficit (the book itself mentions hours of raised V̇O₂ after long exercise). Not recorded as an erratum because the lesson does not state an equality; item 0009's explanation says the debt "repays" the deficit. Recommendation: leave.
+- S5: "cartilage becomes thicker and more pliable" follows the book; not independently verified. Recommendation: leave.
+
+## physio-46 — Nutrition et contrôle de la prise alimentaire
+
+- §46.2 pellagra "littéralement peau acide" — pelle agra is usually rendered "rough skin", sometimes "sour skin" — recommendation: no erratum; lesson now gives both.
+- §46.2 "plus de la moitié des adultes et des enfants dans le monde" vitamin-D deficient — depends entirely on the threshold used; kept with conditional wording, no erratum.
+- §46.4 "environ un tiers de la graisse corporelle est sous-cutanée" (kept; tested in 0039) — many sources give a larger share — recommendation: leave, source-faithful, not a clear error.
+- §46.2 B12: book says demyelination of "nerfs rachidiens" and uses "anémie pernicieuse" for any B12 deficiency (lesson says spinal demyelination) — strictly, pernicious anaemia is the intrinsic-factor form — recommendation: leave, terminology only.
+- 0032 (order, starvation): lipolysis in fact begins before glycogen is exhausted; the stored order follows the book's narrative and I reached it blind — recommendation: leave.
+- Lesson table §7 lists ghrelin under "adipocytes and other tissues" as the book does (ghrelin is mainly gastric) — recommendation: leave or add "(ghréline : estomac)".
+
+## physio-14 — L'œil et les voies optiques
+
+- S10 last paragraph and item 0054 (tf, stored true): the book says a lesion of nerve III is the most common cause of paralytic strabismus and that VI palsy is less common. Clinical series usually rank VI (or IV in children) as the most frequent isolated ocular motor palsy. Options: (a) keep as the book says; (b) add an erratum and flip/reword 0054. One web search was inconclusive (titles only), my recollection is from memory, so nothing was changed. Recommendation: reword 0054 to test only "III supplies most extraocular muscles" unless someone verifies the epidemiology.
+- S10 muscle table, oblique muscles ("superior oblique: diagonal movement, down and in"): follows the book's sentence on IV palsy; anatomically the superior oblique depresses, abducts and intorts, its depressing action being strongest when the eye is adducted. Left as is (figure 14.24b is garbled OCR); recommendation: no change.
+- S3: the book calls iridectomy "surgical removal of the iris" (in fact a piece of it; today usually laser iridotomy) and equates the corneal surface with the conjunctiva; the lesson already avoids both wordings. Not recorded as errata (minor); recommendation: leave.
+
+## physio-24 — Le pancréas endocrine et la régulation de la glycémie
+
+- §24.6 hypoglycaemia threshold — the book defines hypoglycaemia as < 2.5 mmol/l; current clinical practice uses < 3.9 mmol/l (alert) / < 3.0 mmol/l (clinically significant) in diabetics — options: add an "imprecise" erratum or keep the book's value — recommendation: keep (definitions vary by context; 0040 keys the book's value).
+- §24.5 — the book gives 3–4 mmol/l before a meal but calls ≈ 4 mmol/l "slightly below the normal fasting value" — options: erratum (inconsistency) or leave — recommendation: leave, too vague to pin down.
+- Keypoint 1 / summary line 1 still quote the book's 3.5–7.5 mmol/l (the erratum callout sits in §1) — recommendation: keep as the book's value.

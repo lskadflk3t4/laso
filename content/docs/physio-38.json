@@ -116,8 +116,16 @@
      },
      {
       "t": "formula",
-      "expr": "Puissance métabolique (W) ≈ V̇O₂ (L/min) × équivalent énergétique (kJ/L) × 1000 / 60",
+      "expr": "P (W) ≈ V̇O₂ (L/min) × EE (kJ/L) × 1000 / 60",
       "where": [
+       {
+        "sym": "P",
+        "text": {
+         "fr": "puissance métabolique (dépense d'énergie par seconde)",
+         "en": "metabolic power (energy spent per second)",
+         "de": "Stoffwechselleistung (Energieumsatz pro Sekunde)"
+        }
+       },
        {
         "sym": "V̇O₂",
         "text": {
@@ -127,11 +135,11 @@
         }
        },
        {
-        "sym": "équivalent",
+        "sym": "EE",
         "text": {
-         "fr": "≈ 20 kJ par litre d'O₂ (18,9–20,93)",
-         "en": "≈ 20 kJ per litre of O₂ (18.9–20.93)",
-         "de": "≈ 20 kJ pro Liter O₂ (18,9–20,93)"
+         "fr": "équivalent énergétique de l'O₂ : ≈ 20 kJ par litre d'O₂ (18,9–20,93)",
+         "en": "energy equivalent of O₂: ≈ 20 kJ per litre of O₂ (18.9–20.93)",
+         "de": "Energieäquivalent des O₂: ≈ 20 kJ pro Liter O₂ (18,9–20,93)"
         }
        }
       ],
@@ -152,9 +160,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Pour comparer des personnes différentes, on utilise l'équivalent métabolique (MET) : 1 MET = consommation d'O₂ de repos, fixée par convention à 3,5 mL d'O₂/kg/min (≈ 245 mL/min pour 70 kg). Le coût d'une activité = métabolisme de repos × sa valeur en MET (tables). Marcher à 4 km/h vaut ≈ 2,9 MET : avec un métabolisme de repos de 80 W, cela fait ≈ 230 W.",
-       "en": "To compare different people, the metabolic equivalent (MET) is used: 1 MET = resting O₂ consumption, fixed by convention at 3.5 mL O₂/kg/min (≈ 245 mL/min for 70 kg). The cost of an activity = resting metabolism × its MET value (tables). Walking at 4 km/h is ≈ 2.9 MET: with a resting metabolism of 80 W, that gives ≈ 230 W.",
-       "de": "Um verschiedene Personen zu vergleichen, nutzt man das metabolische Äquivalent (MET): 1 MET = Ruhe-O₂-Verbrauch, konventionell 3,5 mL O₂/kg/min (≈ 245 mL/min bei 70 kg). Kosten einer Tätigkeit = Ruheumsatz × ihr MET-Wert (Tabellen). Gehen mit 4 km/h entspricht ≈ 2,9 MET: bei einem Ruheumsatz von 80 W ergibt das ≈ 230 W."
+       "fr": "Pour comparer des personnes différentes, on utilise l'équivalent métabolique (MET) : 1 MET = consommation d'O₂ de repos, fixée par convention à 3,5 mL d'O₂/kg/min (≈ 245 mL/min pour 70 kg). Le coût d'une activité = métabolisme de repos × sa valeur en MET (tables). Marcher à 4 km/h vaut ≈ 2,9 MET : avec un métabolisme de repos de 80 W, cela fait ≈ 230 W, soit ≈ 13,9 kJ/min ou ≈ 3,3 kcal/min.",
+       "en": "To compare different people, the metabolic equivalent (MET) is used: 1 MET = resting O₂ consumption, fixed by convention at 3.5 mL O₂/kg/min (≈ 245 mL/min for 70 kg). The cost of an activity = resting metabolism × its MET value (tables). Walking at 4 km/h is ≈ 2.9 MET: with a resting metabolism of 80 W, that gives ≈ 230 W, i.e. ≈ 13.9 kJ/min or ≈ 3.3 kcal/min.",
+       "de": "Um verschiedene Personen zu vergleichen, nutzt man das metabolische Äquivalent (MET): 1 MET = Ruhe-O₂-Verbrauch, konventionell 3,5 mL O₂/kg/min (≈ 245 mL/min bei 70 kg). Kosten einer Tätigkeit = Ruheumsatz × ihr MET-Wert (Tabellen). Gehen mit 4 km/h entspricht ≈ 2,9 MET: bei einem Ruheumsatz von 80 W ergibt das ≈ 230 W, also ≈ 13,9 kJ/min bzw. ≈ 3,3 kcal/min."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre donne pour cet exemple « 230 W, environ 1,4 kcal/min ». La conversion est fausse : 2,9 × 80 W ≈ 232 W = 232 J/s ≈ 13,9 kJ/min, et 13,9 / 4,186 ≈ 3,3 kcal/min. La valeur en watts est juste, celle en kcal/min ne l'est pas.",
+       "en": "⚠ For this example the book gives '230 W, about 1.4 kcal/min'. The conversion is wrong: 2.9 × 80 W ≈ 232 W = 232 J/s ≈ 13.9 kJ/min, and 13.9 / 4.186 ≈ 3.3 kcal/min. The watt value is right, the kcal/min value is not.",
+       "de": "⚠ Das Buch nennt für dieses Beispiel „230 W, etwa 1,4 kcal/min“. Die Umrechnung ist falsch: 2,9 × 80 W ≈ 232 W = 232 J/s ≈ 13,9 kJ/min, und 13,9 / 4,186 ≈ 3,3 kcal/min. Der Wattwert stimmt, der Wert in kcal/min nicht."
       }
      },
      {
@@ -377,9 +394,9 @@
      {
       "t": "p",
       "text": {
-       "fr": "L'énergie vient surtout de l'oxydation des glucides, un peu des graisses ; avec une alimentation équilibrée, les protéines ne servent guère. La glycémie baisse peu, sauf effort à la fois intense et long : après 3 h à mi-puissance maximale, elle a chuté de moins de 10 %. Le glucose provient du glycogène musculaire et hépatique (glycogénolyse stimulée par l'adrénaline). Quand le glycogène s'épuise, le foie fait de la néoglucogenèse, stimulée par cortisol, adrénaline et hormone de croissance, qui activent aussi la lipolyse (acides gras libres).",
-       "en": "Energy comes mainly from carbohydrate oxidation, a little from fat; on a balanced diet protein is hardly used. Blood glucose falls little unless exercise is both intense and long: after 3 h at half maximal power it has fallen by less than 10 %. Glucose comes from muscle and liver glycogen (glycogenolysis stimulated by adrenaline). When glycogen runs low the liver performs gluconeogenesis, stimulated by cortisol, adrenaline and growth hormone, which also activate lipolysis (free fatty acids).",
-       "de": "Die Energie stammt vor allem aus der Oxidation von Kohlenhydraten, etwas aus Fett; bei ausgewogener Ernährung werden Proteine kaum genutzt. Der Blutzucker sinkt wenig, außer bei zugleich intensiver und langer Belastung: Nach 3 h bei halber Maximalleistung ist er um weniger als 10 % gefallen. Glukose stammt aus Muskel- und Leberglykogen (Glykogenolyse durch Adrenalin). Wird das Glykogen knapp, betreibt die Leber Glukoneogenese, angeregt durch Cortisol, Adrenalin und Wachstumshormon, die auch die Lipolyse (freie Fettsäuren) aktivieren."
+       "fr": "L'énergie vient d'abord de l'oxydation des glucides, complétée par celle des graisses (dont la part grandit quand un effort modéré se prolonge) ; avec une alimentation équilibrée, les protéines ne servent guère. La glycémie baisse peu, sauf effort à la fois intense et long : après 3 h à mi-puissance maximale, elle a chuté de moins de 10 %. Le glucose provient du glycogène musculaire et hépatique (glycogénolyse stimulée par l'adrénaline). Quand le glycogène s'épuise, le foie fait de la néoglucogenèse, stimulée par cortisol, adrénaline et hormone de croissance, qui activent aussi la lipolyse (acides gras libres).",
+       "en": "Energy comes first from carbohydrate oxidation, supplemented by fat oxidation (whose share grows as moderate exercise goes on); on a balanced diet protein is hardly used. Blood glucose falls little unless exercise is both intense and long: after 3 h at half maximal power it has fallen by less than 10 %. Glucose comes from muscle and liver glycogen (glycogenolysis stimulated by adrenaline). When glycogen runs low the liver performs gluconeogenesis, stimulated by cortisol, adrenaline and growth hormone, which also activate lipolysis (free fatty acids).",
+       "de": "Die Energie stammt in erster Linie aus der Oxidation von Kohlenhydraten, ergänzt durch die Fettoxidation (deren Anteil bei länger dauernder mäßiger Belastung wächst); bei ausgewogener Ernährung werden Proteine kaum genutzt. Der Blutzucker sinkt wenig, außer bei zugleich intensiver und langer Belastung: Nach 3 h bei halber Maximalleistung ist er um weniger als 10 % gefallen. Glukose stammt aus Muskel- und Leberglykogen (Glykogenolyse durch Adrenalin). Wird das Glykogen knapp, betreibt die Leber Glukoneogenese, angeregt durch Cortisol, Adrenalin und Wachstumshormon, die auch die Lipolyse (freie Fettsäuren) aktivieren."
       }
      },
      {
@@ -388,6 +405,15 @@
        "fr": "La part glucides/graisses s'estime par le quotient respiratoire (QR). Il dépend du type d'effort, du régime, de la forme et de la santé, mais plus l'intensité monte, plus les glucides dominent. L'entraînement d'endurance augmente l'utilisation des graisses lors des efforts prolongés.",
        "en": "The carbohydrate/fat split is estimated by the respiratory quotient (RQ). It depends on the type of exercise, diet, fitness and health, but the higher the intensity, the more carbohydrate dominates. Endurance training increases fat use during prolonged exercise.",
        "de": "Das Verhältnis Kohlenhydrate/Fett schätzt man über den respiratorischen Quotienten (RQ). Er hängt von Belastungsart, Ernährung, Fitness und Gesundheit ab, doch je höher die Intensität, desto mehr dominieren Kohlenhydrate. Ausdauertraining steigert die Fettnutzung bei langer Belastung."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La liste récapitulative du livre dit que, pour l'exercice prolongé, les graisses n'apportent qu'une faible contribution. C'est trop schématique : les graisses pèsent peu dans l'effort bref et intense, mais lors d'un effort long d'intensité faible à modérée, les acides gras fournissent une part importante de l'énergie, croissante à mesure que le glycogène baisse. Le chapitre lui-même décrit la lipolyse d'effort et l'effet de l'entraînement sur l'usage des graisses.",
+       "en": "⚠ The book's recap list says that in prolonged exercise fat makes only a small contribution. This is too schematic: fat matters little in brief intense effort, but during long exercise of low to moderate intensity fatty acids supply a large share of the energy, growing as glycogen falls. The chapter itself describes exercise lipolysis and the effect of training on fat use.",
+       "de": "⚠ Die Zusammenfassungsliste des Buches sagt, Fett trage bei langer Belastung nur wenig bei. Das ist zu schematisch: Bei kurzer, intensiver Belastung spielt Fett kaum eine Rolle, doch bei langer Belastung geringer bis mäßiger Intensität liefern Fettsäuren einen großen Teil der Energie, der mit sinkendem Glykogen wächst. Das Kapitel selbst beschreibt die Belastungslipolyse und den Trainingseffekt auf die Fettnutzung."
       }
      },
      {
@@ -697,24 +723,24 @@
         "sym": "Q̇",
         "text": {
          "fr": "débit cardiaque",
-         "en": "cardiac output",
-         "de": "Herzzeitvolumen"
+         "en": "cardiac output (CO)",
+         "de": "Herzzeitvolumen (HZV)"
         }
        },
        {
         "sym": "FC",
         "text": {
          "fr": "fréquence cardiaque",
-         "en": "heart rate",
-         "de": "Herzfrequenz"
+         "en": "heart rate (HR)",
+         "de": "Herzfrequenz (HF)"
         }
        },
        {
         "sym": "VES",
         "text": {
-         "fr": "volume d'éjection systolique = VTD − VTS",
-         "en": "stroke volume = EDV − ESV",
-         "de": "Schlagvolumen = EDV − ESV"
+         "fr": "volume d'éjection systolique = VTD − VTS (volume télédiastolique − volume télésystolique)",
+         "en": "stroke volume (SV) = EDV − ESV (end-diastolic − end-systolic volume)",
+         "de": "Schlagvolumen (SV) = EDV − ESV (enddiastolisches − endsystolisches Volumen)"
         }
        }
       ],
@@ -1015,6 +1041,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans le livre, la description de la phase 3 laisse entendre que l'état stable n'apparaît que lorsque l'effort atteint la capacité maximale. C'est l'inverse qu'il faut comprendre (et la phrase suivante du livre le confirme) : l'état stable n'existe que si l'effort reste en dessous de la plus forte intensité soutenable ; au-delà, le lactate s'accumule et le pH dérive.",
+       "en": "⚠ In the book, the description of phase 3 suggests that the steady state appears only once exercise reaches maximal capacity. The opposite is meant (and the book's next sentence confirms it): a steady state exists only if exercise stays below the highest sustainable intensity; above it lactate accumulates and pH drifts.",
+       "de": "⚠ Im Buch klingt die Beschreibung der Phase 3 so, als trete der Steady State erst ein, wenn die Belastung die Maximalkapazität erreicht. Gemeint ist das Gegenteil (der folgende Satz des Buches bestätigt es): Einen Steady State gibt es nur, solange die Belastung unter der höchsten durchhaltbaren Intensität bleibt; darüber häuft sich Laktat an und der pH driftet."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Contrôle de la circulation",
@@ -1159,9 +1194,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Des mécanismes nerveux activent les muscles respiratoires, et des facteurs chimiques affinent l'ajustement. La hausse immédiate de la phase 1 ne s'explique que par une commande centrale liée à l'initiation du mouvement (cortex prémoteur). En phase 2, la ventilation suit l'intensité alors que les gaz artériels moyens changent peu ; mais PaO₂, PaCO₂ et pH oscillent avec chaque cycle respiratoire, et la décharge du sinus carotidien aussi : les chémorécepteurs périphériques pourraient contribuer. Arguments : sans corpuscules carotidiens, la réponse ventilatoire est plus lente ; les afférences articulaires stimulent la ventilation.",
-       "en": "Neural mechanisms activate the respiratory muscles, and chemical factors fine-tune the adjustment. The immediate rise of phase 1 can only be explained by central command linked to the initiation of movement (premotor cortex). In phase 2 ventilation tracks intensity although mean arterial gases change little; but PaO₂, PaCO₂ and pH oscillate with each breath, and so does carotid sinus discharge: peripheral chemoreceptors might contribute. Evidence: without carotid bodies the ventilatory response is slower; joint afferents stimulate ventilation.",
-       "de": "Nervale Mechanismen aktivieren die Atemmuskeln, chemische Faktoren übernehmen die Feinabstimmung. Der sofortige Anstieg in Phase 1 ist nur durch eine zentrale Steuerung bei Bewegungsbeginn (prämotorischer Kortex) erklärbar. In Phase 2 folgt die Ventilation der Intensität, obwohl sich die mittleren arteriellen Gase kaum ändern; doch PaO₂, PaCO₂ und pH schwanken mit jedem Atemzug, ebenso die Entladung des Karotissinus: Periphere Chemorezeptoren könnten beitragen. Belege: Ohne Glomera carotica ist die Atemantwort langsamer; Gelenkafferenzen stimulieren die Ventilation."
+       "fr": "Des mécanismes nerveux activent les muscles respiratoires, et des facteurs chimiques affinent l'ajustement. La hausse immédiate de la phase 1 ne s'explique que par une commande centrale liée à l'initiation du mouvement (cortex prémoteur). En phase 2, la ventilation suit l'intensité alors que les gaz artériels moyens changent peu ; mais PaO₂, PaCO₂ et pH oscillent avec chaque cycle respiratoire, et la décharge des chémorécepteurs carotidiens (fibres du nerf du sinus carotidien) aussi : les chémorécepteurs périphériques pourraient contribuer. Arguments : sans corpuscules carotidiens, la réponse ventilatoire est plus lente ; les afférences articulaires stimulent la ventilation.",
+       "en": "Neural mechanisms activate the respiratory muscles, and chemical factors fine-tune the adjustment. The immediate rise of phase 1 can only be explained by central command linked to the initiation of movement (premotor cortex). In phase 2 ventilation tracks intensity although mean arterial gases change little; but PaO₂, PaCO₂ and pH oscillate with each breath, and so does the discharge of the carotid chemoreceptors (fibres of the carotid sinus nerve): peripheral chemoreceptors might contribute. Evidence: without carotid bodies the ventilatory response is slower; joint afferents stimulate ventilation.",
+       "de": "Nervale Mechanismen aktivieren die Atemmuskeln, chemische Faktoren übernehmen die Feinabstimmung. Der sofortige Anstieg in Phase 1 ist nur durch eine zentrale Steuerung bei Bewegungsbeginn (prämotorischer Kortex) erklärbar. In Phase 2 folgt die Ventilation der Intensität, obwohl sich die mittleren arteriellen Gase kaum ändern; doch PaO₂, PaCO₂ und pH schwanken mit jedem Atemzug, ebenso die Entladung der Karotis-Chemorezeptoren (Fasern des Karotissinusnervs): Periphere Chemorezeptoren könnten beitragen. Belege: Ohne Glomera carotica ist die Atemantwort langsamer; Gelenkafferenzen stimulieren die Ventilation."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre parle ici de la décharge « du sinus carotidien ». Le sinus carotidien est la zone des barorécepteurs (pression) ; les capteurs de PO₂, PCO₂, pH et K⁺ sont dans le corpuscule (glomus) carotidien, dont les fibres empruntent le nerf du sinus carotidien. Il faut donc lire : décharge des chémorécepteurs carotidiens.",
+       "en": "⚠ Here the book speaks of the discharge 'of the carotid sinus'. The carotid sinus is the baroreceptor (pressure) zone; the sensors of PO₂, PCO₂, pH and K⁺ lie in the carotid body, whose fibres run in the carotid sinus nerve. Read: discharge of the carotid chemoreceptors.",
+       "de": "⚠ Das Buch spricht hier von der Entladung „des Karotissinus“. Der Karotissinus ist die Barorezeptorzone (Druck); die Fühler für PO₂, PCO₂, pH und K⁺ liegen im Glomus caroticum, dessen Fasern im Karotissinusnerv verlaufen. Gemeint ist also die Entladung der Karotis-Chemorezeptoren."
       }
      },
      {
@@ -1275,27 +1319,27 @@
       },
       "events": [
        {
-        "date": "début",
+        "date": "1",
         "text": {
-         "fr": "Force ↑ par meilleur recrutement nerveux, sans hypertrophie",
-         "en": "Strength ↑ through better neural recruitment, no hypertrophy",
-         "de": "Kraft ↑ durch bessere nervale Rekrutierung, ohne Hypertrophie"
+         "fr": "Début : Force ↑ par meilleur recrutement nerveux, sans hypertrophie",
+         "en": "Early: Strength ↑ through better neural recruitment, no hypertrophy",
+         "de": "Anfangs: Kraft ↑ durch bessere nervale Rekrutierung, ohne Hypertrophie"
         }
        },
        {
-        "date": "ensuite",
+        "date": "2",
         "text": {
-         "fr": "Hypertrophie des fibres (diamètre ↑, nombre constant), tendons renforcés",
-         "en": "Fibre hypertrophy (diameter ↑, number constant), stronger tendons",
-         "de": "Faserhypertrophie (Durchmesser ↑, Zahl konstant), kräftigere Sehnen"
+         "fr": "Ensuite : Hypertrophie des fibres (diamètre ↑, nombre constant), tendons renforcés",
+         "en": "Then: Fibre hypertrophy (diameter ↑, number constant), stronger tendons",
+         "de": "Danach: Faserhypertrophie (Durchmesser ↑, Zahl konstant), kräftigere Sehnen"
         }
        },
        {
-        "date": "long terme",
+        "date": "3",
         "text": {
-         "fr": "Densité capillaire ↑ (exercice dynamique)",
-         "en": "Capillary density ↑ (dynamic exercise)",
-         "de": "Kapillardichte ↑ (dynamische Belastung)"
+         "fr": "Long terme : Densité capillaire ↑ (exercice dynamique)",
+         "en": "Long term: Capillary density ↑ (dynamic exercise)",
+         "de": "Langfristig: Kapillardichte ↑ (dynamische Belastung)"
         }
        }
       ]
@@ -1397,7 +1441,64 @@
     "de": "Regelmäßige Aktivität halbiert das Koronarrisiko mindestens."
    }
   ],
-  "errata": []
+  "errata": [
+   {
+    "where": "§38.2, exemple du MET (marche à 4 km/h)",
+    "kind": "error",
+    "claim": {
+     "fr": "230 W équivaudraient à environ 1,4 kcal/min.",
+     "en": "230 W is said to equal about 1.4 kcal/min.",
+     "de": "230 W sollen etwa 1,4 kcal/min entsprechen."
+    },
+    "fix": {
+     "fr": "230 W = 13,8 kJ/min ≈ 3,3 kcal/min (1 kcal = 4,186 kJ). Seule la valeur en watts est correcte.",
+     "en": "230 W = 13.8 kJ/min ≈ 3.3 kcal/min (1 kcal = 4.186 kJ). Only the watt value is correct.",
+     "de": "230 W = 13,8 kJ/min ≈ 3,3 kcal/min (1 kcal = 4,186 kJ). Nur der Wattwert stimmt."
+    }
+   },
+   {
+    "where": "Liste des principaux termes (Métabolisme à l'exercice) et §38.3",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Dans l'exercice prolongé, les graisses n'apporteraient qu'une faible contribution.",
+     "en": "In prolonged exercise fat is said to make only a small contribution.",
+     "de": "Bei langer Belastung soll Fett nur wenig beitragen."
+    },
+    "fix": {
+     "fr": "Vrai pour l'effort bref et intense ; lors d'un effort long d'intensité faible à modérée, l'oxydation des acides gras fournit une part importante et croissante de l'énergie (connaissance générale de physiologie).",
+     "en": "True for brief intense effort; in long exercise of low to moderate intensity fatty-acid oxidation supplies a large and growing share of the energy (general physiology knowledge).",
+     "de": "Gilt für kurze, intensive Belastung; bei langer Belastung geringer bis mäßiger Intensität liefert die Fettsäureoxidation einen großen, wachsenden Energieanteil (allgemeines Physiologiewissen)."
+    }
+   },
+   {
+    "where": "§38.5, définition de la phase 3",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "L'état stable de la phase 3 ne serait atteint que lorsque l'exercice arrive à sa capacité maximale stable.",
+     "en": "The phase 3 steady state is said to be reached only once exercise gets to its maximal stable capacity.",
+     "de": "Der Steady State der Phase 3 soll erst erreicht werden, wenn die Belastung ihre maximale stabile Kapazität erreicht."
+    },
+    "fix": {
+     "fr": "L'état stable n'est atteint que si l'effort ne dépasse pas la plus forte intensité soutenable ; au-delà, le pH continue de baisser, comme le dit la phrase suivante du livre.",
+     "en": "A steady state is reached only if exercise does not exceed the highest sustainable intensity; above it pH keeps falling, as the book's next sentence says.",
+     "de": "Ein Steady State wird nur erreicht, wenn die Belastung die höchste durchhaltbare Intensität nicht überschreitet; darüber sinkt der pH weiter, wie der nächste Satz des Buches sagt."
+    }
+   },
+   {
+    "where": "§38.5, contrôle de la ventilation",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "La décharge fluctuant avec la respiration est attribuée au sinus carotidien.",
+     "en": "The discharge fluctuating with breathing is attributed to the carotid sinus.",
+     "de": "Die atemsynchron schwankende Entladung wird dem Karotissinus zugeschrieben."
+    },
+    "fix": {
+     "fr": "Il s'agit des chémorécepteurs du corpuscule carotidien (fibres du nerf du sinus carotidien) ; le sinus carotidien lui-même porte les barorécepteurs.",
+     "en": "These are the chemoreceptors of the carotid body (fibres of the carotid sinus nerve); the carotid sinus itself carries the baroreceptors.",
+     "de": "Gemeint sind die Chemorezeptoren des Glomus caroticum (Fasern des Karotissinusnervs); der Karotissinus selbst trägt die Barorezeptoren."
+    }
+   }
+  ]
  },
  "items": [
   {
@@ -1411,9 +1512,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Le MET se ramène au poids : 3,5 mL/kg/min au repos.",
-    "en": "The MET is weight-normalised: 3.5 mL/kg/min at rest.",
-    "de": "Das MET ist gewichtsbezogen: 3,5 mL/kg/min in Ruhe."
+    "fr": "Le MET se ramène au poids : 3,5 mL/kg/min au repos. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "The MET is weight-normalised: 3.5 mL/kg/min at rest. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Das MET ist gewichtsbezogen: 3,5 mL/kg/min in Ruhe. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une personne de 60 kg pratique une activité à 6 MET. Quelle est sa consommation d'O₂ (mL/min) ?",
@@ -1441,9 +1542,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "400 W correspond à un travail intense (1–2 L/min).",
-    "en": "400 W corresponds to heavy work (1–2 L/min).",
-    "de": "400 W entsprechen schwerer Arbeit (1–2 L/min)."
+    "fr": "400 W correspond à un travail intense (1–2 L/min). Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "400 W corresponds to heavy work (1–2 L/min). Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "400 W entsprechen schwerer Arbeit (1–2 L/min). Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un sujet consomme 1,2 L d'O₂/min ; avec un équivalent énergétique de 20 kJ/L, quelle est sa dépense en watts ?",
@@ -1653,53 +1754,66 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Ces hormones maintiennent la glycémie et mobilisent les acides gras.",
-    "en": "These hormones maintain blood glucose and mobilise fatty acids.",
-    "de": "Diese Hormone halten den Blutzucker und mobilisieren Fettsäuren."
+    "fr": "L'adrénaline lance la glycogénolyse ; cortisol, adrénaline et hormone de croissance stimulent ensuite la néoglucogenèse hépatique et la lipolyse. La glycolyse anaérobie dépanne vite mais rend peu d'ATP et produit du lactate. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Adrenaline starts glycogenolysis; cortisol, adrenaline and growth hormone then stimulate hepatic gluconeogenesis and lipolysis. Anaerobic glycolysis is a quick fix but yields little ATP and produces lactate. Answer derived from the course (no answer key in the book).",
+    "de": "Adrenalin startet die Glykogenolyse; Cortisol, Adrenalin und Wachstumshormon fördern dann die hepatische Glukoneogenese und die Lipolyse. Die anaerobe Glykolyse hilft schnell, liefert aber wenig ATP und erzeugt Laktat. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Associez chaque hormone à son action métabolique à l'effort.",
-    "en": "Match each hormone to its metabolic action in exercise.",
-    "de": "Ordnen Sie jedem Hormon seine Stoffwechselwirkung bei Belastung zu."
+    "fr": "Associez chaque processus de mobilisation des carburants à ce qui le caractérise à l'effort.",
+    "en": "Match each fuel-mobilising process to what characterises it during exercise.",
+    "de": "Ordnen Sie jedem Prozess der Brennstoffmobilisierung sein Merkmal bei Belastung zu."
    },
    "pairs": [
     {
      "left": {
-      "fr": "Adrénaline",
-      "en": "Adrenaline",
-      "de": "Adrenalin"
+      "fr": "Glycogénolyse",
+      "en": "Glycogenolysis",
+      "de": "Glykogenolyse"
      },
      "right": {
-      "fr": "Glycogénolyse hépatique et musculaire",
-      "en": "Liver and muscle glycogenolysis",
-      "de": "Glykogenolyse in Leber und Muskel"
+      "fr": "Réserves de sucre du muscle et du foie découpées en glucose, sous l'effet de l'adrénaline",
+      "en": "Sugar stores of muscle and liver cut into glucose, driven by adrenaline",
+      "de": "Zuckerspeicher von Muskel und Leber werden unter Adrenalin zu Glukose abgebaut"
      }
     },
     {
      "left": {
-      "fr": "Cortisol",
-      "en": "Cortisol",
-      "de": "Cortisol"
+      "fr": "Néoglucogenèse",
+      "en": "Gluconeogenesis",
+      "de": "Glukoneogenese"
      },
      "right": {
-      "fr": "Néoglucogenèse et lipolyse",
-      "en": "Gluconeogenesis and lipolysis",
-      "de": "Glukoneogenese und Lipolyse"
+      "fr": "Glucose neuf fabriqué par le foie à partir de précurseurs non glucidiques, quand l'effort dure",
+      "en": "New glucose built by the liver from non-carbohydrate precursors when exercise goes on",
+      "de": "Neue Glukose, die die Leber bei langer Belastung aus Nicht-Kohlenhydrat-Vorstufen bildet"
      }
     },
     {
      "left": {
-      "fr": "Hormone de croissance",
-      "en": "Growth hormone",
-      "de": "Wachstumshormon"
+      "fr": "Lipolyse",
+      "en": "Lipolysis",
+      "de": "Lipolyse"
      },
      "right": {
-      "fr": "Lipolyse et néoglucogenèse",
-      "en": "Lipolysis and gluconeogenesis",
-      "de": "Lipolyse und Glukoneogenese"
+      "fr": "Triglycérides scindés, libérant des acides gras libres à oxyder",
+      "en": "Triglycerides split, releasing free fatty acids for oxidation",
+      "de": "Triglyzeride werden gespalten und setzen freie Fettsäuren zur Oxidation frei"
+     }
+    },
+    {
+     "left": {
+      "fr": "Glycolyse anaérobie",
+      "en": "Anaerobic glycolysis",
+      "de": "Anaerobe Glykolyse"
+     },
+     "right": {
+      "fr": "ATP produit vite sans O₂, avec formation d'acide lactique",
+      "en": "ATP made quickly without O₂, with lactic acid formation",
+      "de": "Schnelle ATP-Bildung ohne O₂, mit Entstehung von Milchsäure"
      }
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "physio-38-0007",
@@ -1747,12 +1861,12 @@
     {
      "fr": "Elle augmente instantanément au niveau requis dès le début de l'effort.",
      "en": "It rises instantly to the required level at onset.",
-     "de": "Sie steigt bei Beginn sofort auf das benötigte Niveau."
+     "de": "Er steigt bei Beginn sofort auf das benötigte Niveau."
     },
     {
      "fr": "À l'état stable, elle est proportionnelle à la puissance sous la V̇O₂max.",
      "en": "At steady state it is proportional to power below V̇O₂max.",
-     "de": "Im Steady State ist sie unterhalb der V̇O₂max proportional zur Leistung."
+     "de": "Im Steady State ist er unterhalb der V̇O₂max proportional zur Leistung."
     },
     {
      "fr": "Au-delà de la V̇O₂max, le travail supplémentaire est fourni par l'anaérobie.",
@@ -1767,7 +1881,7 @@
     {
      "fr": "Elle revient au repos en 30 s après l'arrêt.",
      "en": "It returns to rest within 30 s after stopping.",
-     "de": "Sie erreicht 30 s nach dem Stopp wieder den Ruhewert."
+     "de": "Er erreicht 30 s nach dem Stopp wieder den Ruhewert."
     }
    ],
    "correct": [
@@ -2126,9 +2240,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Principe de Fick : débit et extraction augmentent tous deux à l'effort.",
-    "en": "Fick principle: both flow and extraction increase in exercise.",
-    "de": "Fick-Prinzip: Fluss und Ausschöpfung steigen beide bei Belastung."
+    "fr": "Principe de Fick : débit et extraction augmentent tous deux à l'effort. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Fick principle: both flow and extraction increase in exercise. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Fick-Prinzip: Fluss und Ausschöpfung steigen beide bei Belastung. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un sujet a un débit cardiaque de 20 L/min ; contenu artériel 20 mL O₂/dL, veineux mêlé 6 mL/dL. Calculez la V̇O₂ (L/min).",
@@ -2259,23 +2373,24 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Coefficient d'extraction ≈ 23 % au repos.",
-    "en": "Extraction ratio ≈ 23 % at rest.",
-    "de": "Ausschöpfung ≈ 23 % in Ruhe."
+    "fr": "L'extraction atteint ici ≈ 61 % du contenu artériel, contre ≈ 23 % au repos (≈ 46 mL/L) : la différence artérioveineuse s'élargit avec l'intensité. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Extraction here reaches ≈ 61 % of arterial content, versus ≈ 23 % at rest (≈ 46 mL/L): the arteriovenous difference widens with intensity. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Die Ausschöpfung erreicht hier ≈ 61 % des arteriellen Gehalts, gegenüber ≈ 23 % in Ruhe (≈ 46 mL/L): Die arteriovenöse Differenz wächst mit der Intensität. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Au repos, contenu artériel 19,8 mL/dL et veineux mêlé 15,2 mL/dL. Quelle quantité d'O₂ est extraite par litre de sang (mL/L) ?",
-    "en": "At rest arterial content 19.8 mL/dL and mixed venous 15.2 mL/dL. How much O₂ is extracted per litre of blood (mL/L)?",
-    "de": "In Ruhe: arterieller Gehalt 19,8 mL/dL, gemischt-venös 15,2 mL/dL. Wie viel O₂ wird pro Liter Blut entnommen (mL/L)?"
+    "fr": "Pendant un effort soutenu, le sang artériel d'un sujet contient 20,4 mL d'O₂/dL et son sang veineux mêlé 7,9 mL/dL. Combien d'O₂ chaque litre de sang cède-t-il aux tissus (mL/L) ?",
+    "en": "During sustained exercise a subject's arterial blood holds 20.4 mL O₂/dL and the mixed venous blood 7.9 mL/dL. How much O₂ does each litre of blood give up to the tissues (mL/L)?",
+    "de": "Bei anhaltender Belastung enthält das arterielle Blut einer Person 20,4 mL O₂/dL, das gemischt-venöse 7,9 mL/dL. Wie viel O₂ gibt jeder Liter Blut an die Gewebe ab (mL/L)?"
    },
-   "answer": 46,
+   "answer": 125,
    "unit": "mL/L",
    "tol": 0.02,
    "steps": {
-    "fr": "19,8 − 15,2 = 4,6 mL/dL = 46 mL/L.",
-    "en": "19.8 − 15.2 = 4.6 mL/dL = 46 mL/L.",
-    "de": "19,8 − 15,2 = 4,6 mL/dL = 46 mL/L."
-   }
+    "fr": "20,4 − 7,9 = 12,5 mL/dL ; × 10 dL/L = 125 mL/L.",
+    "en": "20.4 − 7.9 = 12.5 mL/dL; × 10 dL/L = 125 mL/L.",
+    "de": "20,4 − 7,9 = 12,5 mL/dL; × 10 dL/L = 125 mL/L."
+   },
+   "derived": true
   },
   {
    "id": "physio-38-0019",
@@ -2605,9 +2720,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La bradycardie de l'athlète est compensée par un VES élevé.",
-    "en": "The athlete's bradycardia is offset by a high stroke volume.",
-    "de": "Die Bradykardie des Athleten wird durch ein hohes Schlagvolumen ausgeglichen."
+    "fr": "La bradycardie de l'athlète est compensée par un VES élevé. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "The athlete's bradycardia is offset by a high stroke volume. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Die Bradykardie des Athleten wird durch ein hohes Schlagvolumen ausgeglichen. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un athlète a une fréquence de repos de 48/min et un débit de repos de 5,04 L/min. Quel est son volume d'éjection systolique (mL) ?",
@@ -2737,6 +2852,495 @@
     "de": "Der koronare Nutzen regelmäßiger Bewegung zeigt sich auch bei Rauchern und Adipösen."
    },
    "answer": true
+  },
+  {
+   "id": "physio-38-0029",
+   "chapter": {
+    "fr": "Travail, puissance et intensité de l'exercice",
+    "en": "Work, power and exercise intensity",
+    "de": "Arbeit, Leistung und Belastungsintensität"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On passe des watts aux kJ/min en multipliant par 60 s puis en divisant par 1000, et des kJ aux kcal en divisant par 4,186. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Watts become kJ/min by multiplying by 60 s and dividing by 1000; kJ become kcal by dividing by 4.186. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Watt werden zu kJ/min durch Multiplikation mit 60 s und Division durch 1000; kJ werden zu kcal durch Division durch 4,186. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Un jardinier dépense 314 W en bêchant. Exprimez cette dépense en kcal/min (1 kcal = 4,186 kJ).",
+    "en": "A gardener spends 314 W while digging. Express this expenditure in kcal/min (1 kcal = 4.186 kJ).",
+    "de": "Ein Gärtner setzt beim Umgraben 314 W um. Geben Sie diesen Umsatz in kcal/min an (1 kcal = 4,186 kJ)."
+   },
+   "answer": 4.5,
+   "unit": "kcal/min",
+   "tol": 0.02,
+   "steps": {
+    "fr": "314 J/s × 60 s = 18 840 J/min = 18,84 kJ/min ; 18,84 / 4,186 ≈ 4,5 kcal/min.",
+    "en": "314 J/s × 60 s = 18 840 J/min = 18.84 kJ/min; 18.84 / 4.186 ≈ 4.5 kcal/min.",
+    "de": "314 J/s × 60 s = 18 840 J/min = 18,84 kJ/min; 18,84 / 4,186 ≈ 4,5 kcal/min."
+   }
+  },
+  {
+   "id": "physio-38-0030",
+   "chapter": {
+    "fr": "Ajustements cardiovasculaires",
+    "en": "Cardiovascular adjustments",
+    "de": "Kardiovaskuläre Anpassungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un muscle qui se contracte comprime ses vaisseaux : en rythme, cela fait une pompe ; en continu, cela fait un obstacle. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "A contracting muscle squeezes its vessels: rhythmically this makes a pump; continuously it makes an obstacle. Answer derived from the course (no answer key in the book).",
+    "de": "Ein kontrahierender Muskel drückt seine Gefäße zusammen: rhythmisch wirkt das als Pumpe, anhaltend als Hindernis. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un mollet travaille en contractions rythmiques puissantes (montée d'escaliers). Que se passe-t-il pour sa circulation ?",
+    "en": "A calf works in powerful rhythmic contractions (stair climbing). What happens to its circulation?",
+    "de": "Eine Wade arbeitet mit kräftigen rhythmischen Kontraktionen (Treppensteigen). Was geschieht mit ihrer Durchblutung?"
+   },
+   "options": [
+    {
+     "fr": "L'entrée de sang artériel est freinée pendant chaque contraction.",
+     "en": "Arterial inflow is hindered during each contraction.",
+     "de": "Der arterielle Einstrom wird bei jeder Kontraktion gebremst."
+    },
+    {
+     "fr": "Le sang veineux est chassé vers le cœur à chaque contraction.",
+     "en": "Venous blood is driven towards the heart at each contraction.",
+     "de": "Venöses Blut wird bei jeder Kontraktion zum Herzen gepresst."
+    },
+    {
+     "fr": "Les valvules veineuses empêchent le reflux et orientent le sang.",
+     "en": "Venous valves prevent backflow and direct the blood.",
+     "de": "Die Venenklappen verhindern den Rückfluss und lenken das Blut."
+    },
+    {
+     "fr": "Le débit moyen du muscle reste celui du repos.",
+     "en": "Mean muscle flow stays at its resting value.",
+     "de": "Die mittlere Muskeldurchblutung bleibt auf dem Ruhewert."
+    },
+    {
+     "fr": "La dilatation des artérioles est surtout due à des nerfs vasodilatateurs.",
+     "en": "Arteriolar dilatation is mainly due to vasodilator nerves.",
+     "de": "Die Arteriolendilatation beruht vor allem auf gefäßerweiternden Nerven."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : le muscle contracté écrase ses propres vaisseaux.",
+     "en": "True: the contracted muscle squeezes its own vessels.",
+     "de": "Richtig: Der kontrahierte Muskel drückt seine eigenen Gefäße zusammen."
+    },
+    {
+     "fr": "Vrai : c'est la pompe musculaire, qui augmente le retour veineux.",
+     "en": "True: this is the muscle pump, which raises venous return.",
+     "de": "Richtig: Das ist die Muskelpumpe, die den venösen Rückstrom erhöht."
+    },
+    {
+     "fr": "Vrai : elles imposent un sens unique vers le cœur.",
+     "en": "True: they impose one-way flow towards the heart.",
+     "de": "Richtig: Sie erzwingen den Fluss in Richtung Herz."
+    },
+    {
+     "fr": "Faux : le débit moyen augmente beaucoup (hyperémie fonctionnelle), puis retombe vite à la récupération.",
+     "en": "False: mean flow rises greatly (functional hyperaemia), then falls quickly in recovery.",
+     "de": "Falsch: Die mittlere Durchblutung steigt stark (funktionelle Hyperämie) und fällt in der Erholung rasch ab."
+    },
+    {
+     "fr": "Faux : elle vient surtout des métabolites locaux, avec l'aide de l'adrénaline circulante.",
+     "en": "False: it comes mainly from local metabolites, helped by circulating adrenaline.",
+     "de": "Falsch: Sie beruht vor allem auf lokalen Metaboliten, unterstützt durch zirkulierendes Adrenalin."
+    }
+   ]
+  },
+  {
+   "id": "physio-38-0031",
+   "chapter": {
+    "fr": "Métabolisme à l'exercice",
+    "en": "Metabolism during exercise",
+    "de": "Stoffwechsel bei Belastung"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le déficit se situe au début de l'effort, la dette après l'arrêt. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The deficit lies at the start of exercise, the debt after it stops. Answer derived from the course (no answer key in the book).",
+    "de": "Das Defizit liegt am Beginn der Belastung, die Schuld nach ihrem Ende. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Déficit en O₂ et dette d'O₂ : quelle différence ?",
+    "en": "O₂ deficit and O₂ debt: what is the difference?",
+    "de": "O₂-Defizit und O₂-Schuld: Worin liegt der Unterschied?"
+   },
+   "back": {
+    "fr": "Déficit : au démarrage, la V̇O₂ met quelques minutes à rejoindre le besoin ; l'écart est couvert sans O₂ (ATP, créatine phosphate, glycolyse). Dette : après l'arrêt, la V̇O₂ reste au-dessus du repos le temps de refaire ATP et créatine phosphate, puis de retraiter le lactate.",
+    "en": "Deficit: at onset V̇O₂ takes a few minutes to catch up with demand; the gap is covered without O₂ (ATP, creatine phosphate, glycolysis). Debt: after stopping, V̇O₂ stays above rest while ATP and creatine phosphate are rebuilt and lactate is reprocessed.",
+    "de": "Defizit: Zu Beginn braucht die V̇O₂ einige Minuten, um den Bedarf einzuholen; die Lücke wird ohne O₂ gedeckt (ATP, Kreatinphosphat, Glykolyse). Schuld: Nach dem Ende bleibt die V̇O₂ über dem Ruhewert, bis ATP und Kreatinphosphat wieder aufgebaut und das Laktat verarbeitet sind."
+   }
+  },
+  {
+   "id": "physio-38-0032",
+   "chapter": {
+    "fr": "Effets de l'entraînement et limites de la performance",
+    "en": "Training effects and limits of performance",
+    "de": "Trainingseffekte und Leistungsgrenzen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Ventilation = fréquence respiratoire × volume courant. À fréquence égale, l'athlète ventile plus parce que chaque cycle déplace plus d'air. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Ventilation = breathing rate × tidal volume. At the same rate the athlete ventilates more because each breath moves more air. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Ventilation = Atemfrequenz × Atemzugvolumen. Bei gleicher Frequenz ventiliert der Athlet mehr, weil jeder Atemzug mehr Luft bewegt. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Une rameuse entraînée ventile 81 L/min à 36 cycles respiratoires par minute. Quel est son volume courant moyen (L) ?",
+    "en": "A trained rower ventilates 81 L/min at 36 breaths per minute. What is her mean tidal volume (L)?",
+    "de": "Eine trainierte Ruderin ventiliert 81 L/min bei 36 Atemzügen pro Minute. Wie groß ist ihr mittleres Atemzugvolumen (L)?"
+   },
+   "answer": 2.25,
+   "unit": "L",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Volume courant = 81 / 36 = 2,25 L.",
+    "en": "Tidal volume = 81 / 36 = 2.25 L.",
+    "de": "Atemzugvolumen = 81 / 36 = 2,25 L."
+   }
+  },
+  {
+   "id": "physio-38-0033",
+   "chapter": {
+    "fr": "Commande centrale et réflexes : ajuster débit et ventilation",
+    "en": "Central command and reflexes: matching output and ventilation",
+    "de": "Zentrale Steuerung und Reflexe: Anpassung von HZV und Ventilation"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le démarrage est nerveux (commande centrale) ; l'ajustement fin fait intervenir chémorécepteurs, K⁺, afférences des membres et température. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The start is neural (central command); fine-tuning involves chemoreceptors, K⁺, limb afferents and temperature. Answer derived from the course (no answer key in the book).",
+    "de": "Der Start ist nerval (zentrale Steuerung); an der Feinabstimmung sind Chemorezeptoren, K⁺, Afferenzen der Gliedmaßen und Temperatur beteiligt. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quels éléments sont avancés pour expliquer que la ventilation suive l'effort alors que les gaz artériels moyens bougent à peine ?",
+    "en": "Which elements are put forward to explain why ventilation tracks exercise although mean arterial gases hardly move?",
+    "de": "Welche Faktoren werden angeführt, um zu erklären, dass die Ventilation der Belastung folgt, obwohl sich die mittleren arteriellen Gase kaum ändern?"
+   },
+   "options": [
+    {
+     "fr": "Des oscillations des gaz artériels à chaque cycle respiratoire, perçues par les chémorécepteurs périphériques",
+     "en": "Breath-by-breath oscillations of arterial gases sensed by peripheral chemoreceptors",
+     "de": "Atemsynchrone Schwankungen der arteriellen Gase, die periphere Chemorezeptoren wahrnehmen"
+    },
+    {
+     "fr": "La montée du potassium plasmatique",
+     "en": "The rise in plasma potassium",
+     "de": "Der Anstieg des Plasmakaliums"
+    },
+    {
+     "fr": "Une forte hausse de la PaCO₂ moyenne dès l'effort léger",
+     "en": "A marked rise in mean PaCO₂ from light exercise onwards",
+     "de": "Ein deutlicher Anstieg des mittleren PaCO₂ schon bei leichter Belastung"
+    },
+    {
+     "fr": "Un réajustement : plus de ventilation pour une même PaCO₂",
+     "en": "A resetting: more ventilation for the same PaCO₂",
+     "de": "Eine Sollwertverstellung: mehr Ventilation bei gleichem PaCO₂"
+    },
+    {
+     "fr": "Les afférences des articulations et des fuseaux neuromusculaires",
+     "en": "Afferents from joints and muscle spindles",
+     "de": "Afferenzen aus Gelenken und Muskelspindeln"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : les valeurs moyennes masquent ces fluctuations, que les corpuscules carotidiens suivent.",
+     "en": "True: mean values hide these fluctuations, which the carotid bodies follow.",
+     "de": "Richtig: Mittelwerte verdecken diese Schwankungen, denen die Glomera carotica folgen."
+    },
+    {
+     "fr": "Vrai : la ventilation d'effort est corrélée à la kaliémie, et le K⁺ stimule les corpuscules carotidiens chez l'animal.",
+     "en": "True: exercise ventilation correlates with plasma K⁺, and K⁺ stimulates the carotid bodies in animals.",
+     "de": "Richtig: Die Belastungsventilation korreliert mit dem Plasma-K⁺, und K⁺ stimuliert beim Tier die Glomera carotica."
+    },
+    {
+     "fr": "Faux : sous le seuil anaérobie, la PaCO₂ reste presque constante.",
+     "en": "False: below the anaerobic threshold PaCO₂ stays almost constant.",
+     "de": "Falsch: Unterhalb der anaeroben Schwelle bleibt der PaCO₂ nahezu konstant."
+    },
+    {
+     "fr": "Vrai : la relation ventilation–PaCO₂ est déplacée à l'effort.",
+     "en": "True: the ventilation–PaCO₂ relationship is shifted during exercise.",
+     "de": "Richtig: Die Beziehung Ventilation–PaCO₂ wird bei Belastung verschoben."
+    },
+    {
+     "fr": "Vrai : elles activent les motoneurones respiratoires.",
+     "en": "True: they activate respiratory motor neurons.",
+     "de": "Richtig: Sie aktivieren die Atemmotoneurone."
+    }
+   ]
+  },
+  {
+   "id": "physio-38-0034",
+   "chapter": {
+    "fr": "Ventilation et gaz du sang à l'exercice",
+    "en": "Ventilation and blood gases during exercise",
+    "de": "Ventilation und Blutgase bei Belastung"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est l'inverse : PCO₂ haute et pH bas diminuent l'affinité de l'hémoglobine pour l'O₂ (effet Bohr), donc le muscle actif en reçoit davantage. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The opposite holds: high PCO₂ and low pH lower haemoglobin's affinity for O₂ (Bohr effect), so active muscle receives more. Answer derived from the course (no answer key in the book).",
+    "de": "Es ist umgekehrt: Hoher PCO₂ und niedriger pH senken die O₂-Affinität des Hämoglobins (Bohr-Effekt), der arbeitende Muskel erhält also mehr. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Dans un muscle actif, la hausse de la PCO₂ et l'acidification locale retiennent l'O₂ sur l'hémoglobine et gênent sa livraison.",
+    "en": "In active muscle the rise in PCO₂ and local acidification hold O₂ on haemoglobin and hamper its delivery.",
+    "de": "Im arbeitenden Muskel halten der PCO₂-Anstieg und die lokale Ansäuerung den O₂ am Hämoglobin fest und behindern seine Abgabe."
+   },
+   "answer": false
+  },
+  {
+   "id": "physio-38-0035",
+   "chapter": {
+    "fr": "Travail, puissance et intensité de l'exercice",
+    "en": "Work, power and exercise intensity",
+    "de": "Arbeit, Leistung und Belastungsintensität"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Au repos, le muscle est un gros tissu peu gourmand ; à l'effort, il devient le premier consommateur d'O₂ et la première destination du débit cardiaque. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "At rest muscle is a large but undemanding tissue; in exercise it becomes the main O₂ consumer and the main destination of cardiac output. Answer derived from the course (no answer key in the book).",
+    "de": "In Ruhe ist der Muskel ein großes, aber genügsames Gewebe; bei Belastung wird er zum Hauptverbraucher von O₂ und zum Hauptziel des Herzzeitvolumens. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Le muscle squelettique d'un adulte, du repos à l'effort maximal :",
+    "en": "Adult skeletal muscle, from rest to maximal exercise:",
+    "de": "Die Skelettmuskulatur eines Erwachsenen, von Ruhe bis Maximalbelastung:"
+   },
+   "options": [
+    {
+     "fr": "représente environ 40 % de la masse corporelle",
+     "en": "makes up about 40 % of body mass",
+     "de": "macht etwa 40 % der Körpermasse aus"
+    },
+    {
+     "fr": "utilise au repos plus de la moitié de l'O₂ capté",
+     "en": "uses more than half of the O₂ taken up at rest",
+     "de": "verbraucht in Ruhe mehr als die Hälfte des aufgenommenen O₂"
+    },
+    {
+     "fr": "reçoit au repos 15 à 20 % du débit cardiaque",
+     "en": "receives 15–20 % of cardiac output at rest",
+     "de": "erhält in Ruhe 15–20 % des Herzzeitvolumens"
+    },
+    {
+     "fr": "peut multiplier sa consommation d'O₂ par 40 environ",
+     "en": "can multiply its O₂ consumption about 40-fold",
+     "de": "kann seinen O₂-Verbrauch etwa vervierzigfachen"
+    },
+    {
+     "fr": "reçoit environ 80 % du débit cardiaque à l'effort intense",
+     "en": "receives about 80 % of cardiac output in intense exercise",
+     "de": "erhält bei intensiver Belastung etwa 80 % des Herzzeitvolumens"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : seulement 20 à 30 %.",
+     "en": "False: only 20–30 %.",
+     "de": "Falsch: nur 20–30 %."
+    },
+    {
+     "fr": "Vrai : 0,75 à 1 L/min sur ≈ 5 L/min.",
+     "en": "True: 0.75–1 L/min out of ≈ 5 L/min.",
+     "de": "Richtig: 0,75–1 L/min von ≈ 5 L/min."
+    },
+    {
+     "fr": "Vrai : d'≈ 75 à ≈ 3 000 mL/min.",
+     "en": "True: from ≈ 75 to ≈ 3000 mL/min.",
+     "de": "Richtig: von ≈ 75 auf ≈ 3000 mL/min."
+    },
+    {
+     "fr": "Vrai : plus de 20 L/min sur 25 L/min ou plus.",
+     "en": "True: over 20 L/min out of 25 L/min or more.",
+     "de": "Richtig: über 20 L/min von 25 L/min oder mehr."
+    }
+   ]
+  },
+  {
+   "id": "physio-38-0036",
+   "chapter": {
+    "fr": "Travail, puissance et intensité de l'exercice",
+    "en": "Work, power and exercise intensity",
+    "de": "Arbeit, Leistung und Belastungsintensität"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Coût d'une activité = métabolisme de repos × valeur en MET ; énergie = puissance × durée. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Cost of an activity = resting metabolism × MET value; energy = power × time. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Kosten einer Tätigkeit = Ruheumsatz × MET-Wert; Energie = Leistung × Zeit. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Une femme dont le métabolisme de repos est de 75 W nage 20 minutes à 6 MET. Quelle énergie totale dépense-t-elle pendant la séance (kJ) ?",
+    "en": "A woman whose resting metabolism is 75 W swims for 20 minutes at 6 MET. How much total energy does she spend during the session (kJ)?",
+    "de": "Eine Frau mit einem Ruheumsatz von 75 W schwimmt 20 Minuten mit 6 MET. Wie viel Energie setzt sie in dieser Zeit insgesamt um (kJ)?"
+   },
+   "answer": 540,
+   "unit": "kJ",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Puissance = 75 × 6 = 450 W ; durée = 20 × 60 = 1 200 s ; énergie = 450 × 1 200 = 540 000 J = 540 kJ.",
+    "en": "Power = 75 × 6 = 450 W; time = 20 × 60 = 1200 s; energy = 450 × 1200 = 540 000 J = 540 kJ.",
+    "de": "Leistung = 75 × 6 = 450 W; Dauer = 20 × 60 = 1200 s; Energie = 450 × 1200 = 540 000 J = 540 kJ."
+   }
+  },
+  {
+   "id": "physio-38-0037",
+   "chapter": {
+    "fr": "Effets de l'entraînement et limites de la performance",
+    "en": "Training effects and limits of performance",
+    "de": "Trainingseffekte und Leistungsgrenzen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La limite ultime est la production d'ATP : les réserves locales dépannent, mais c'est la circulation qui doit livrer glucose et O₂. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The ultimate limit is ATP production: local stores help out, but the circulation must deliver glucose and O₂. Answer derived from the course (no answer key in the book).",
+    "de": "Die letzte Grenze ist die ATP-Bildung: Lokale Vorräte helfen aus, doch der Kreislauf muss Glukose und O₂ liefern. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Qu'est-ce qui limite la capacité à poursuivre un effort ?",
+    "en": "What limits the ability to keep exercising?",
+    "de": "Was begrenzt die Fähigkeit, eine Belastung fortzusetzen?"
+   },
+   "options": [
+    {
+     "fr": "La capacité des muscles à produire assez d'ATP",
+     "en": "The muscles' ability to make enough ATP",
+     "de": "Die Fähigkeit der Muskeln, genug ATP zu bilden"
+    },
+    {
+     "fr": "La myoglobine des fibres lentes constitue une grande réserve d'O₂, suffisante pour des heures",
+     "en": "Myoglobin in slow fibres is a large O₂ store, enough for hours",
+     "de": "Das Myoglobin langsamer Fasern ist ein großer O₂-Speicher, der für Stunden reicht"
+    },
+    {
+     "fr": "L'accumulation de lactate participe à la fatigue de l'effort intense",
+     "en": "Lactate accumulation contributes to fatigue in intense exercise",
+     "de": "Die Laktatanhäufung trägt zur Ermüdung bei intensiver Belastung bei"
+    },
+    {
+     "fr": "La motivation n'a aucun effet sur la performance à haute intensité",
+     "en": "Motivation has no effect on high-intensity performance",
+     "de": "Die Motivation hat keinen Einfluss auf die Leistung bei hoher Intensität"
+    },
+    {
+     "fr": "Âge, sexe, taille, génétique et état de santé modulent la capacité de travail",
+     "en": "Age, sex, size, genetics and health modulate work capacity",
+     "de": "Alter, Geschlecht, Größe, Genetik und Gesundheit beeinflussen die Arbeitsfähigkeit"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c'est la condition de la contraction.",
+     "en": "True: this is the condition for contraction.",
+     "de": "Richtig: Das ist die Voraussetzung der Kontraktion."
+    },
+    {
+     "fr": "Faux : cette réserve est petite ; l'apport par le sang est indispensable.",
+     "en": "False: this store is small; supply by the blood is indispensable.",
+     "de": "Falsch: Dieser Speicher ist klein; die Zufuhr über das Blut ist unverzichtbar."
+    },
+    {
+     "fr": "Vrai, au moins en partie.",
+     "en": "True, at least in part.",
+     "de": "Richtig, zumindest teilweise."
+    },
+    {
+     "fr": "Faux : elle influence fortement la performance.",
+     "en": "False: it strongly influences performance.",
+     "de": "Falsch: Sie beeinflusst die Leistung stark."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "physio-38-0038",
+   "chapter": {
+    "fr": "Effets de l'entraînement et limites de la performance",
+    "en": "Training effects and limits of performance",
+    "de": "Trainingseffekte und Leistungsgrenzen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les bénéfices (capacité aérobie ↑, pressions systolique et diastolique ↓, fréquence de repos ↓, meilleure humeur) sont apparus avec une perte de poids seulement modeste. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The benefits (aerobic capacity ↑, systolic and diastolic pressure ↓, resting heart rate ↓, better mood) appeared with only a modest weight loss. Answer derived from the course (no answer key in the book).",
+    "de": "Die Vorteile (aerobe Kapazität ↑, systolischer und diastolischer Druck ↓, Ruhefrequenz ↓, bessere Stimmung) traten bei nur mäßigem Gewichtsverlust auf. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Chez des sédentaires, trois mois d'activité physique modeste n'abaissent la pression artérielle que si le poids chute fortement.",
+    "en": "In sedentary people, three months of modest physical activity lower blood pressure only if weight falls sharply.",
+    "de": "Bei Inaktiven senken drei Monate mäßiger körperlicher Aktivität den Blutdruck nur, wenn das Gewicht stark sinkt."
+   },
+   "answer": false
   }
  ]
 }

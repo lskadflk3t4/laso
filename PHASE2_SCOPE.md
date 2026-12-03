@@ -55,11 +55,11 @@ Status: ☐ not started · ◐ in progress · ☑ audited
 
 | | Document | Title | Subject | Items | Calc | Self-derived |
 |---|---|---|---|---|---|---|
-| ☐ | `physio-37` | La physiologie de la haute altitude et de la plongée | physiologie | 28 | 5 | 6 |
-| ☐ | `physio-38` | La physiologie de l'exercice | physiologie | 28 | 5 | 4 |
-| ☐ | `physio-46` | Nutrition et contrôle de la prise alimentaire | physiologie | 42 | 5 | 6 |
-| ☐ | `physio-14` | L'œil et les voies optiques | physiologie | 54 | 4 | 4 |
-| ☐ | `physio-24` | Le pancréas endocrine et la régulation de la glycémie | physiologie | 42 | 4 | 7 |
+| ☑ | `physio-37` | La physiologie de la haute altitude et de la plongée | physiologie | 28 | 5 | 6 |
+| ☑ | `physio-38` | La physiologie de l'exercice | physiologie | 28 | 5 | 4 |
+| ☑ | `physio-46` | Nutrition et contrôle de la prise alimentaire | physiologie | 42 | 5 | 6 |
+| ☑ | `physio-14` | L'œil et les voies optiques | physiologie | 54 | 4 | 4 |
+| ☑ | `physio-24` | Le pancréas endocrine et la régulation de la glycémie | physiologie | 42 | 4 | 7 |
 | ☐ | `physio-29` | L'électrocardiogramme | physiologie | 37 | 4 | 5 |
 | ☐ | `physio-42` | Chapitre 42 — La peau et la thermorégulation | physiologie | 59 | 4 | 5 |
 | ☐ | `physio-44` | Le tractus gastro-intestinal | physiologie | 60 | 4 | 4 |
