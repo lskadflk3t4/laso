@@ -10,16 +10,16 @@ Status: ☐ not started · ◐ in progress · ☑ audited
 
 | | Document | Title | Subject | Items | Calc | Self-derived |
 |---|---|---|---|---|---|---|
-| ☐ | `paces-qcm-39` | UE5 — Concours blancs : révision générale d'anatomie | anatomie | 31 | 0 | 3 |
-| ☐ | `paces-qcm-40` | UE6 — Cadre juridique du médicament | pharma | 24 | 2 | 3 |
-| ☐ | `paces-qcm-41` | UE6 — Cycle de vie du médicament | pharma | 32 | 2 | 4 |
-| ☐ | `paces-qcm-42` | UE6 — Pharmacologie générale | pharma | 60 | 5 | 9 |
-| ☐ | `paces-qcm-43` | UE6 — Concours blancs : révision transversale du médicament | pharma | 35 | 4 | 35 |
-| ☐ | `paces-qcm-44` | UE7 — Histoire de la médecine et de la pharmacie | shs | 13 | 0 | 3 |
-| ☐ | `paces-qcm-45` | UE7 — Droit et éthique | shs | 13 | 1 | 1 |
-| ☐ | `paces-qcm-46` | UE7 — Facteurs de risque et société | shs | 24 | 3 | 3 |
-| ☐ | `paces-qcm-47` | UE7 — Organisation des systèmes de soins | shs | 14 | 3 | 3 |
-| ☐ | `paces-qcm-48` | UE7 — Psychologie et concours blanc de synthèse | shs | 20 | 2 | 4 |
+| ☑ | `paces-qcm-39` | UE5 — Concours blancs : révision générale d'anatomie | anatomie | 31 | 0 | 3 |
+| ☑ | `paces-qcm-40` | UE6 — Cadre juridique du médicament | pharma | 24 | 2 | 3 |
+| ☑ | `paces-qcm-41` | UE6 — Cycle de vie du médicament | pharma | 32 | 2 | 4 |
+| ☑ | `paces-qcm-42` | UE6 — Pharmacologie générale | pharma | 60 | 5 | 9 |
+| ☑ | `paces-qcm-43` | UE6 — Concours blancs : révision transversale du médicament | pharma | 35 | 4 | 35 |
+| ☑ | `paces-qcm-44` | UE7 — Histoire de la médecine et de la pharmacie | shs | 13 | 0 | 3 |
+| ☑ | `paces-qcm-45` | UE7 — Droit et éthique | shs | 13 | 1 | 1 |
+| ☑ | `paces-qcm-46` | UE7 — Facteurs de risque et société | shs | 24 | 3 | 3 |
+| ☑ | `paces-qcm-47` | UE7 — Organisation des systèmes de soins | shs | 14 | 3 | 3 |
+| ☑ | `paces-qcm-48` | UE7 — Psychologie et concours blanc de synthèse | shs | 20 | 2 | 4 |
 
 ## Batch 2 — Physiology, most calculation items
 
