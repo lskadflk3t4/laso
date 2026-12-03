@@ -106,3 +106,66 @@ None. (Blind solve matched the stored key on all 48 items; no item was opened in
 - 0016 keeps three propositions close to concours blanc QCM 21 inside a clinical scenario; judged original enough after the previous rewrite.
 - 0004: the book's own definition of "projection" (refusal of diagnosis + aggressiveness) differs from standard usage (denial); item says "selon le livre" only in the explanation.
 - 0021 — blind answer false (tadpole figure at 3-4 years); written correction 97 says 5-6 years. Item already says "Selon le livre" and its explanation mentions the 3-4-year landmark: no change. Erratum decision still with the coordinator.
+
+## physio-05 — Les fonctions de transport de la membrane plasmique
+
+- S6 / §5.3 mitochondrial Ca²⁺ uptake — the book attributes high-affinity/low-capacity uptake to a presumed Ca²⁺/H⁺ antiport and low-affinity/high-capacity uptake to a uniporter. Current literature makes the uniporter (MCU) the main uptake route and treats Ca²⁺/H⁺ exchange mostly as an efflux pathway (a high-affinity uptake role via Letm1 has been proposed but is disputed). Options: leave as taught / add an "imprecise" erratum. Recommendation: leave (the book hedges with "supposed to be").
+- S9 flow / §5.4 secretory-cell example — the book says the resting potential is near EK "about −70 mV", while table 5.1 gives EK = −97 mV (muscle). Different cell types, so not recorded as an erratum; the lesson says "rest ≈ −70 mV" without calling it EK. Recommendation: leave.
+- Fig. 5.2 caption — says symports use ion gradients for secondary active transport, whereas the text also (correctly) describes antiports (Na⁺/H⁺, Na⁺/Ca²⁺) as secondary active. Not recorded (caption is not wrong, only incomplete). Recommendation: leave.
+
+## physio-02 — Concepts clés en chimie
+
+- §2.1 "91 éléments naturels" (kept in lesson) — textbooks variously give 90, 92 or 94 depending on whether trace/transient elements (Tc, Pm, Np, Pu) are counted — recommendation: leave as is, no erratum (convention-dependent, not a clear error).
+- §2.3 the book calls OH⁻ "ion hydroxyle" (lesson fr keeps it; de uses Hydroxidion) — strict IUPAC name is hydroxyde/hydroxide — recommendation: leave, terminology only.
+- §2.3 tonicity: the book says 0.9 % NaCl ≈ 310 mOsmol/kg (ideal 2 × 154 = 308; the measured value is nearer 286–290 because dissociation is not ideal) — recommendation: keep the book's idealised figure, no erratum at this level.
+
+## physio-41 — Équilibre acidobasique
+
+- Item 0027 (order, proximal ammoniagenesis): the last two steps (NHE3 secretion of NH₄⁺, then α-ketoglutarate metabolism with HCO₃⁻ exit) run in parallel in the cell rather than strictly in sequence — options: keep the lesson's flow order as is / merge the two steps into one. Recommendation: keep (it matches the lesson flow the student learns), left unchanged.
+- pH calc items use a relative `tol` of 0.005 (≈ ± 0.04 pH unit) — options: keep / tighten to 0.002. Recommendation: keep; no distractor value falls inside the window. Left unchanged.
+
+## physio-47 — Bilan énergétique et contrôle du métabolisme
+
+- S1, BMR conditions "usually seated … thermoneutral, about 20 °C" (taken from the source §47.3) — most references measure BMR lying down and place thermoneutrality at ≈ 20–25 °C for a lightly clothed subject (higher unclothed). Options: (a) leave as the book states, (b) add an "imprecise" erratum. Recommendation: (a) leave; the book's wording is a simplification, not clearly wrong.
+- Table 47.3 row "washing, dressing": 230 W printed with 13.4 kJ/min (230 W = 13.8 kJ/min). Not taught in the lesson and only a 3 % discrepancy; not recorded as an erratum. Recommendation: leave.
+- Item 0039 is typed `calc` but is really recall of the ≈ 36 h delay (kept, id and type must not change). Recommendation: leave, or let the coordinator retag it as a card later.
+- none. Note: physio-47-0054 option 4 (sedentary work ≈ 8 MJ/day) — I judged it false from general knowledge (many references give ≈ 10 MJ); the source §47.6 states ≈ 8.25 MJ (≈ 2 000 kcal), so the stored answer [0,2,3] is right per the chapter and was left unchanged.
+
+## physio-03 — La composition chimique du corps
+
+- Box 3.2, LDL mutation "serine in place of asparagine": I could not confirm from the source or from memory which specific variant the book means (it may refer to a variant of apolipoprotein B or of the LDL receptor). Options: keep the book's amino-acid change as is (current state) / drop the residue names. Recommendation: keep; the erratum already corrects the LDL vs receptor confusion.
+- Source §3.1 says "about 70 %" water in lean mass, §3.2 says "about 73 %". Both are kept in the lesson (S0 and S1) without an erratum since both are given as approximations. Options: leave / add an inconsistency erratum. Recommendation: leave.
+- Source §3.5 (key-terms list) says all natural amino acids are L; the lesson only claims this for protein amino acids, which is correct. Not recorded as an erratum; could be added as "imprecise" if wanted.
+
+## physio-33 — La mécanique ventilatoire
+
+- Box 33.1 equation [5], OCR reads "CV = CI + CRF" — (a) genuine misprint in the book (CI + CRF is the TLC; correct is CV = CI + VRE), (b) OCR artefact. An OCR confusion VRE→CRF is unlikely, so (a) is probable, but it cannot be confirmed from the text file. Recommendation: check the printed page 540; if it really prints CV = CI + CRF, add an erratum (kind error) with a callout after the equation list in section 2.
+- Facts possibly dated: none relied on; no current values added (nothing verified online, nothing needed).
+
+## physio-39 — Le système rénal
+
+- S3 "en 1921, Wearn et Richards" — the book dates the first micropuncture proof to 1921; from memory the classic paper is Wearn & Richards, Am J Physiol 1924 (work begun in the early 1920s). An online search returned no usable text, so not verified. Options: keep 1921 as in the book / change to 1924 with an erratum. Recommendation: verify, then add an erratum if 1924 is confirmed; left as in the book for now.
+- S12 guarding reflexes: lesson says "when pressure rises, the brainstem sends impulses that prevent voiding". The book's sentence is self-contradictory as translated (brainstem impulses "inhibit the guarding reflexes and avoid micturition"). Options: keep (consistent with the book's later statement that brainstem input inhibits the spinal reflexes during storage) / rewrite as "the brainstem lifts the guarding reflexes to allow voiding". Recommendation: keep.
+- Box 39.5 of the book says plasma flow in experiment 2 is "60 % of normal"; 347/625 = 56 %. Not taught in the lesson, so no erratum recorded. Recommendation: ignore.
+- §39.4 of the book prints the filtered load with the unit mg·ml⁻¹ (should be mg·min⁻¹); it sits next to OCR-converted formula images, so it may be a conversion artefact. Not recorded.
+- Book's summary/key terms say urine output is markedly reduced in chronic as well as acute renal failure (in practice output is often preserved until late chronic disease), and give urine pH ranges that differ slightly between text, table 39.1 and box 39.1. Lesson is cautious on both; not recorded as errata. Recommendation: leave.
+
+## physio-28 — Le cœur
+
+- Treatment erratum: the book's treatment paragraph sits inside a `<!-- picture text -->` block in the converted source (it is legible running prose, not figure labels). Options: keep the erratum / drop it because of the "no errata from picture text alone" rule. Recommendation: keep — the passage is clearly body text mis-tagged by the converter and the lesson reproduces it.
+- §28.1: the book says the pericardium "restreint le mouvement du diaphragme"; the lesson says it limits the movements of the heart. Probably a translation slip in the book (the pericardium anchors/limits the heart), but I could not settle it from the source. Options: add an erratum / leave. Recommendation: leave as is, no erratum.
+- §28.7 calls the chest pain of the coronary thrombosis "angine de poitrine" (the lesson and item 0060 repeat it). Strictly, infarct pain is not angina. Options: add an "imprecise" erratum / leave. Recommendation: leave (terminology nuance beyond first-year level).
+- NYHA table in the lesson pairs I/A, II/B, III/C, IV/D on the same rows although the two axes are independent (the following paragraph says so and gives II D). Options: split into two tables / leave. Recommendation: leave.
+
+## physio-30 — Chapitre 30 — La circulation
+
+- S1 viscosity — the book says blood measured in a viscometer is about 2.5 times as viscous as water and about half that in living tissue; many references give about 3–4 for whole blood at normal haematocrit in a large tube. Options: keep the book's figure (current state) or add an "imprecise" erratum. Recommendation: keep; the figure depends on shear rate and haematocrit and the source cannot settle it.
+- S9 treatment — the book proposes a β-blocker when an ACE inhibitor is not tolerated and a diuretic + ACE inhibitor/ARB as the usual start; current guidelines generally switch to an ARB and no longer favour β-blockers as an early choice. Options: leave as the book's scheme (current state, item 0059 only tests drug ↔ class) or add an "outdated" note. Recommendation: add a short note only if the coordinator wants current therapeutics in a physiology chapter; not verified online.
+- S9 table — the book's table leaves a diastolic of exactly 110 mmHg unassigned (stage 2 = 100–109, severe "> 110"); the lesson writes "≥ 110". Recommendation: keep "≥ 110".
+
+## physio-48 — Fécondation, grossesse et allaitement
+
+- §49.9 neural tube closure "between weeks 3 and 6 of gestation" (lesson §11, item 0050) — the book counts gestation from fertilization, and closure is complete by about day 28 (end of week 4); "week 6" fits only weeks of amenorrhoea. Options: keep the book's range / add an "imprecise" erratum. Recommendation: keep as is (ambiguous counting convention), no erratum.
+- Encadré 49.1 efficacy figures (condom 96 %, diaphragm 98 %, IUD 98.5 %) look like perfect-use or dated estimates and rank the diaphragm above the condom and close to the IUD; kept as the book's figures with "approx." in the table. Recommendation: leave, or add a short note that typical-use figures are lower if the coordinator wants one.
+- §49.6 typo "œstol" for œstriol — trivial name typo, lesson already says œstriol; not recorded as an erratum.
+- Lesson §10 paragraph still opens with the book's "1 à 3 %" for gestational diabetes, immediately followed by the erratum callout; the lesson summary line and keypoint-level mentions also keep the book's figure. Recommendation: acceptable (book's statement visible + correction adjacent).

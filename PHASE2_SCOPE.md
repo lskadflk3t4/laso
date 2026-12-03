@@ -25,16 +25,16 @@ Status: ☐ not started · ◐ in progress · ☑ audited
 
 | | Document | Title | Subject | Items | Calc | Self-derived |
 |---|---|---|---|---|---|---|
-| ☐ | `physio-05` | Les fonctions de transport de la membrane plasmique | physiologie | 56 | 12 | 13 |
-| ☐ | `physio-02` | Concepts clés en chimie | physiologie | 40 | 11 | 11 |
-| ☐ | `physio-41` | Équilibre acidobasique | physiologie | 47 | 11 | 14 |
-| ☐ | `physio-47` | Bilan énergétique et contrôle du métabolisme | physiologie | 47 | 10 | 11 |
-| ☐ | `physio-03` | La composition chimique du corps | physiologie | 45 | 9 | 10 |
-| ☐ | `physio-33` | La mécanique ventilatoire | physiologie | 31 | 9 | 9 |
-| ☐ | `physio-39` | Le système rénal | physiologie | 59 | 9 | 9 |
-| ☐ | `physio-28` | Le cœur | physiologie | 60 | 8 | 8 |
-| ☐ | `physio-30` | Chapitre 30 — La circulation | physiologie | 54 | 8 | 9 |
-| ☐ | `physio-48` | Fécondation, grossesse et allaitement | physiologie | 58 | 8 | 8 |
+| ☑ | `physio-05` | Les fonctions de transport de la membrane plasmique | physiologie | 56 | 12 | 13 |
+| ☑ | `physio-02` | Concepts clés en chimie | physiologie | 40 | 11 | 11 |
+| ☑ | `physio-41` | Équilibre acidobasique | physiologie | 47 | 11 | 14 |
+| ☑ | `physio-47` | Bilan énergétique et contrôle du métabolisme | physiologie | 47 | 10 | 11 |
+| ☑ | `physio-03` | La composition chimique du corps | physiologie | 45 | 9 | 10 |
+| ☑ | `physio-33` | La mécanique ventilatoire | physiologie | 31 | 9 | 9 |
+| ☑ | `physio-39` | Le système rénal | physiologie | 59 | 9 | 9 |
+| ☑ | `physio-28` | Le cœur | physiologie | 60 | 8 | 8 |
+| ☑ | `physio-30` | Chapitre 30 — La circulation | physiologie | 54 | 8 | 9 |
+| ☑ | `physio-48` | Fécondation, grossesse et allaitement | physiologie | 58 | 8 | 8 |
 
 ## Batch 3 — Physiology, calculation-heavy
 

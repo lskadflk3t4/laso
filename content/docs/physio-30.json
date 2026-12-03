@@ -115,14 +115,22 @@
      },
      {
       "t": "formula",
-      "expr": "Débit = (P artérielle − P veineuse) / R",
+      "expr": "Q = (Pa − Pv) / R",
       "where": [
        {
-        "sym": "P artérielle − P veineuse",
+        "sym": "Q",
         "text": {
-         "fr": "pression de perfusion",
-         "en": "perfusion pressure",
-         "de": "Perfusionsdruck"
+         "fr": "débit sanguin",
+         "en": "blood flow",
+         "de": "Blutfluss"
+        }
+       },
+       {
+        "sym": "Pa − Pv",
+        "text": {
+         "fr": "pression de perfusion (artérielle − veineuse)",
+         "en": "perfusion pressure (arterial − venous)",
+         "de": "Perfusionsdruck (arteriell − venös)"
         }
        },
        {
@@ -342,7 +350,7 @@
      },
      {
       "t": "formula",
-      "expr": "R = 8ηl / (πr⁴)   et   Q = ΔP·πr⁴ / (8ηl)",
+      "expr": "R = 8ηl / (πr⁴)  ;  Q = ΔP·πr⁴ / (8ηl)",
       "where": [
        {
         "sym": "η",
@@ -366,6 +374,14 @@
          "fr": "rayon",
          "en": "radius",
          "de": "Radius"
+        }
+       },
+       {
+        "sym": "ΔP",
+        "text": {
+         "fr": "différence de pression entrée − sortie",
+         "en": "inlet − outlet pressure difference",
+         "de": "Druckdifferenz Eingang − Ausgang"
         }
        }
       ],
@@ -721,6 +737,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ L'encadré du livre sur la mesure auscultatoire donne comme systolique normale de l'adulte une valeur « généralement inférieure à 150 mmHg ». Le reste du chapitre (définition de l'hypertension, tableau de classification, objectif du traitement) retient 140 mmHg : c'est ce seuil de 140/90 qu'il faut apprendre.",
+       "en": "⚠ The book's box on auscultatory measurement gives a normal adult systolic pressure as 'generally below 150 mmHg'. The rest of the chapter (definition of hypertension, classification table, treatment target) uses 140 mmHg: the 140/90 threshold is the one to learn.",
+       "de": "⚠ Der Kasten des Buches zur auskultatorischen Messung nennt als normalen systolischen Druck des Erwachsenen „meist unter 150 mmHg“. Der Rest des Kapitels (Definition der Hypertonie, Klassifikationstabelle, Therapieziel) verwendet 140 mmHg: Zu lernen ist die Schwelle 140/90."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Valeurs normales et variations",
@@ -762,14 +787,30 @@
      },
      {
       "t": "formula",
-      "expr": "PAM ≈ P diastolique + ⅓ (P systolique − P diastolique)",
+      "expr": "Pm ≈ Pd + ⅓ (Ps − Pd)",
       "where": [
        {
-        "sym": "PAM",
+        "sym": "Pm",
         "text": {
-         "fr": "pression artérielle moyenne",
-         "en": "mean arterial pressure",
-         "de": "mittlerer arterieller Druck"
+         "fr": "pression artérielle moyenne (PAM)",
+         "en": "mean arterial pressure (MAP)",
+         "de": "mittlerer arterieller Druck (MAD)"
+        }
+       },
+       {
+        "sym": "Ps",
+        "text": {
+         "fr": "pression systolique",
+         "en": "systolic pressure",
+         "de": "systolischer Druck"
+        }
+       },
+       {
+        "sym": "Pd",
+        "text": {
+         "fr": "pression diastolique",
+         "en": "diastolic pressure",
+         "de": "diastolischer Druck"
         }
        }
       ],
@@ -802,6 +843,15 @@
        "fr": "Le débit étant le même tout le long d'un lit vasculaire, la plus forte chute de pression se produit là où la résistance est la plus grande : dans les artérioles. La plupart sont en constriction tonique sous l'effet des nerfs sympathiques, ce qui réduit leur section efficace. La RPT humaine vaut environ 2,6 Pa·ml⁻¹·min (0,02 mmHg·ml⁻¹·min) ; la résistance pulmonaire est bien plus faible (≈ 0,4 Pa·ml⁻¹·min, 0,003 mmHg), d'où une pression pulmonaire basse. Grâce à la loi en r⁴, de petits changements de calibre artériolaire redistribuent fortement le débit cardiaque, par exemple à l'exercice.",
        "en": "Since flow is the same all along a vascular bed, the largest pressure drop occurs where resistance is greatest: in the arterioles. Most are tonically constricted by sympathetic nerves, which reduces their effective cross-section. Human TPR is about 2.6 Pa·ml⁻¹·min (0.02 mmHg·ml⁻¹·min); pulmonary resistance is much lower (≈ 0.4 Pa·ml⁻¹·min, 0.003 mmHg), hence a low pulmonary pressure. Thanks to the r⁴ law, small changes in arteriolar calibre strongly redistribute cardiac output, for example during exercise.",
        "de": "Da der Fluss entlang eines Gefäßbetts überall gleich ist, fällt der Druck dort am stärksten ab, wo der Widerstand am größten ist: in den Arteriolen. Die meisten sind durch sympathische Nerven tonisch verengt, was ihren wirksamen Querschnitt verringert. Der TPR des Menschen beträgt etwa 2,6 Pa·ml⁻¹·min (0,02 mmHg·ml⁻¹·min); der Lungenwiderstand ist viel kleiner (≈ 0,4 Pa·ml⁻¹·min, 0,003 mmHg), daher der niedrige Lungendruck. Dank des r⁴-Gesetzes verteilen kleine Kaliberänderungen der Arteriolen das HZV stark um, z. B. bei Belastung."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit ces résistances en « Pa·ml⁻¹·min⁻¹ » et « mmHg·ml⁻¹·min⁻¹ ». Une résistance est une pression divisée par un débit (ml·min⁻¹) : l'unité correcte est Pa·min·ml⁻¹ (ou mmHg·min·ml⁻¹), comme écrit ci-dessus. Vérification : 100 mmHg / 5 000 ml·min⁻¹ = 0,02 mmHg·min·ml⁻¹.",
+       "en": "⚠ The book writes these resistances in 'Pa·ml⁻¹·min⁻¹' and 'mmHg·ml⁻¹·min⁻¹'. A resistance is a pressure divided by a flow (ml·min⁻¹): the correct unit is Pa·min·ml⁻¹ (or mmHg·min·ml⁻¹), as written above. Check: 100 mmHg / 5,000 ml·min⁻¹ = 0.02 mmHg·min·ml⁻¹.",
+       "de": "⚠ Das Buch gibt diese Widerstände in „Pa·ml⁻¹·min⁻¹“ und „mmHg·ml⁻¹·min⁻¹“ an. Ein Widerstand ist Druck geteilt durch Fluss (ml·min⁻¹): Die richtige Einheit ist Pa·min·ml⁻¹ (bzw. mmHg·min·ml⁻¹), wie oben geschrieben. Probe: 100 mmHg / 5 000 ml·min⁻¹ = 0,02 mmHg·min·ml⁻¹."
       }
      },
      {
@@ -953,9 +1003,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Malgré leur grand volume, les veines ont une pression basse : ≈ 12–20 mmHg à l'entrée des veinules, ≈ 8 mmHg (1 kPa) dans une grosse veine comme la fémorale, et pratiquement 0 dans l'atrium droit. Ce petit gradient suffit au retour vers le cœur.",
-       "en": "Despite their large volume, veins have low pressure: ≈ 12–20 mmHg at the start of venules, ≈ 8 mmHg (1 kPa) in a large vein such as the femoral, and practically 0 in the right atrium. This small gradient is enough for return to the heart.",
-       "de": "Trotz ihres großen Volumens haben Venen einen niedrigen Druck: ≈ 12–20 mmHg am Anfang der Venolen, ≈ 8 mmHg (1 kPa) in einer großen Vene wie der V. femoralis und praktisch 0 im rechten Vorhof. Dieser kleine Gradient genügt für den Rückstrom zum Herzen."
+       "fr": "Malgré leur grand volume, les veines ont une pression basse : en moyenne ≈ 2 mmHg (0,27 kPa) au niveau du cœur, à comparer aux ≈ 100 mmHg (13,3 kPa) de la pression artérielle moyenne. Elle vaut ≈ 12–20 mmHg à l'entrée des veinules, ≈ 8 mmHg (1 kPa) dans une grosse veine comme la fémorale, et pratiquement 0 dans l'atrium droit. Ce petit gradient suffit au retour vers le cœur.",
+       "en": "Despite their large volume, veins have low pressure: on average ≈ 2 mmHg (0.27 kPa) at heart level, compared with the ≈ 100 mmHg (13.3 kPa) of mean arterial pressure. It is ≈ 12–20 mmHg at the start of venules, ≈ 8 mmHg (1 kPa) in a large vein such as the femoral, and practically 0 in the right atrium. This small gradient is enough for return to the heart.",
+       "de": "Trotz ihres großen Volumens haben Venen einen niedrigen Druck: im Mittel ≈ 2 mmHg (0,27 kPa) auf Herzhöhe, verglichen mit den ≈ 100 mmHg (13,3 kPa) des mittleren arteriellen Drucks. Er beträgt ≈ 12–20 mmHg am Anfang der Venolen, ≈ 8 mmHg (1 kPa) in einer großen Vene wie der V. femoralis und praktisch 0 im rechten Vorhof. Dieser kleine Gradient genügt für den Rückstrom zum Herzen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans ce passage, le livre convertit la pression artérielle moyenne de 100 mmHg en « environ 10,3 kPa ». Or 1 mmHg = 0,133 kPa : 100 mmHg = 13,3 kPa (valeur que le livre utilise lui-même ailleurs). 10,3 kPa ne feraient que 77 mmHg.",
+       "en": "⚠ In this passage the book converts the mean arterial pressure of 100 mmHg to 'about 10.3 kPa'. But 1 mmHg = 0.133 kPa: 100 mmHg = 13.3 kPa (the value the book itself uses elsewhere). 10.3 kPa would be only 77 mmHg.",
+       "de": "⚠ An dieser Stelle rechnet das Buch den mittleren arteriellen Druck von 100 mmHg in „etwa 10,3 kPa“ um. Da 1 mmHg = 0,133 kPa, sind 100 mmHg = 13,3 kPa (diesen Wert verwendet das Buch an anderer Stelle selbst). 10,3 kPa wären nur 77 mmHg."
       }
      },
      {
@@ -1575,6 +1634,15 @@
        "en": "Cholinergic sympathetic fibres of sweat glands increase sweating and skin flow (M3 receptors); atropine does not block everything, suggesting a role for VIP. In humans, cholinergic dilator fibres to skeletal muscle are not convincingly shown: muscle dilation comes mainly from adrenaline on β receptors. Parasympathetic fibres (cranial and sacral, ganglia in the organs) are not tonic; their acetylcholine relaxes smooth muscle and increases local flow.",
        "de": "Cholinerge sympathische Fasern der Schweißdrüsen steigern Schweißbildung und Hautdurchblutung (M3-Rezeptoren); Atropin blockiert nicht alles, was auf VIP hindeutet. Beim Menschen sind cholinerge dilatierende Fasern zum Skelettmuskel nicht überzeugend belegt: Die Muskeldilatation stammt vor allem von Adrenalin an β-Rezeptoren. Parasympathische Fasern (kranial und sakral, Ganglien in den Organen) sind nicht tonisch; ihr Acetylcholin entspannt die glatte Muskulatur und steigert die lokale Durchblutung."
       }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre précise que l'acétylcholine des fibres parasympathiques relâche le muscle lisse vasculaire par des récepteurs muscariniques « M2 » avec hyperpolarisation. En pharmacologie classique, la vasodilatation cholinergique passe par des récepteurs M3, surtout endothéliaux, qui font libérer du NO (le livre cite lui-même l'acétylcholine parmi les stimuli du NO et M3 pour la peau) ; M2 est avant tout le récepteur cardiaque. Retenez : récepteur muscarinique, M3 → NO.",
+       "en": "⚠ The book specifies that acetylcholine from parasympathetic fibres relaxes vascular smooth muscle through muscarinic 'M2' receptors with hyperpolarisation. In standard pharmacology, cholinergic vasodilation acts through M3 receptors, mainly endothelial, which release NO (the book itself lists acetylcholine among the stimuli for NO and gives M3 for the skin); M2 is above all the cardiac receptor. Remember: muscarinic receptor, M3 → NO.",
+       "de": "⚠ Das Buch gibt an, dass das Acetylcholin der parasympathischen Fasern die glatte Gefäßmuskulatur über muskarinische „M2“-Rezeptoren mit Hyperpolarisation erschlaffen lässt. Nach klassischer Pharmakologie läuft die cholinerge Vasodilatation über M3-Rezeptoren, vor allem endotheliale, die NO freisetzen (das Buch selbst nennt Acetylcholin als NO-Stimulus und M3 für die Haut); M2 ist vor allem der Herzrezeptor. Merke: muskarinischer Rezeptor, M3 → NO."
+      }
      }
     ]
    },
@@ -1607,6 +1675,15 @@
        "fr": "Lors de tout stress (dont l'exercice), la médullosurrénale sécrète adrénaline (≈ 80 % chez l'homme) et noradrénaline. Sur les récepteurs α elles contractent les vaisseaux, sur les récepteurs β elles les dilatent. La noradrénaline, bien plus affine pour α, est vasoconstrictrice. L'adrénaline active les récepteurs β des vaisseaux du muscle squelettique, du cœur et du foie : lors de l'alerte, ces territoires se dilatent tandis que les autres se contractent, et le sang est redistribué pour « combattre ou fuir ».",
        "en": "During any stress (including exercise) the adrenal medulla secretes adrenaline (≈ 80% in humans) and noradrenaline. On α receptors they constrict vessels, on β receptors they dilate them. Noradrenaline, with much higher affinity for α, is a vasoconstrictor. Adrenaline activates β receptors in vessels of skeletal muscle, heart and liver: during alerting these beds dilate while others constrict, and blood is redistributed for 'fight or flight'.",
        "de": "Bei jedem Stress (auch Belastung) sezerniert das Nebennierenmark Adrenalin (≈ 80 % beim Menschen) und Noradrenalin. An α-Rezeptoren verengen sie Gefäße, an β-Rezeptoren erweitern sie sie. Noradrenalin mit viel höherer α-Affinität wirkt vasokonstriktorisch. Adrenalin aktiviert β-Rezeptoren in Gefäßen von Skelettmuskel, Herz und Leber: In Alarmsituationen erweitern sich diese Gebiete, während andere sich verengen – das Blut wird für „Kampf oder Flucht“ umverteilt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le résumé de cette partie du livre attribue la vasodilatation β des artérioles du muscle, du foie et du cœur à la noradrénaline. Le texte principal dit l'inverse, et il a raison : la noradrénaline, surtout affine pour α, contracte ; c'est l'adrénaline circulante qui dilate ces territoires via les récepteurs β.",
+       "en": "⚠ The book's summary of this part attributes the β-mediated dilation of arterioles in muscle, liver and heart to noradrenaline. The main text says the opposite, and it is right: noradrenaline, with its preference for α, constricts; it is circulating adrenaline that dilates these beds through β receptors.",
+       "de": "⚠ Die Zusammenfassung dieses Buchabschnitts schreibt die β-vermittelte Dilatation der Arteriolen in Muskel, Leber und Herz dem Noradrenalin zu. Der Haupttext sagt das Gegenteil und hat recht: Noradrenalin mit seiner α-Präferenz verengt; es ist das zirkulierende Adrenalin, das diese Gebiete über β-Rezeptoren erweitert."
       }
      },
      {
@@ -2527,6 +2604,33 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Après avoir donné la classification, le livre écrit qu'une systolique supérieure à 160 mmHg est une hypertension « sévère ». Son propre tableau classe 160–179 mmHg en stade 2 (modérée) et réserve « sévère » à ≥ 180 mmHg (ou diastolique ≥ 110) : c'est le tableau qu'il faut suivre.",
+       "en": "⚠ After giving the classification, the book writes that a systolic pressure above 160 mmHg is 'severe' hypertension. Its own table puts 160–179 mmHg in stage 2 (moderate) and keeps 'severe' for ≥ 180 mmHg (or diastolic ≥ 110): follow the table.",
+       "de": "⚠ Nach der Einteilung schreibt das Buch, ein systolischer Druck über 160 mmHg sei eine „schwere“ Hypertonie. Seine eigene Tabelle ordnet 160–179 mmHg der Stufe 2 (mittelschwer) zu und reserviert „schwer“ für ≥ 180 mmHg (oder diastolisch ≥ 110): Maßgeblich ist die Tabelle."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Plusieurs conversions en kPa des pressions diastoliques de cette classification sont fausses dans le livre : 85–90 mmHg y devient « 12–12,6 kPa » (en réalité 11,3–12,0), 100–109 mmHg « 13,3–15,2 kPa » (en réalité 13,3–14,5) et 110 mmHg « 15,2 kPa » (en réalité 14,7). Les valeurs en mmHg, seules utilisées ici, sont justes.",
+       "en": "⚠ Several kPa conversions of the diastolic pressures in this classification are wrong in the book: 85–90 mmHg becomes '12–12.6 kPa' (actually 11.3–12.0), 100–109 mmHg '13.3–15.2 kPa' (actually 13.3–14.5) and 110 mmHg '15.2 kPa' (actually 14.7). The mmHg values, the only ones used here, are right.",
+       "de": "⚠ Mehrere kPa-Umrechnungen der diastolischen Drücke dieser Einteilung sind im Buch falsch: 85–90 mmHg werden zu „12–12,6 kPa“ (richtig 11,3–12,0), 100–109 mmHg zu „13,3–15,2 kPa“ (richtig 13,3–14,5) und 110 mmHg zu „15,2 kPa“ (richtig 14,7). Die mmHg-Werte, die hier allein verwendet werden, stimmen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ La classification « américaine » reproduite par le livre (préhypertension 120–139 ou 80–89 ; stade 1 dès 140/90) est celle d'avant 2017. Depuis les recommandations ACC/AHA de 2017 : normale < 120 et < 80 ; élevée 120–129 et < 80 ; stade 1 130–139 ou 80–89 ; stade 2 ≥ 140 ou ≥ 90. Les seuils européens (hypertension dès 140/90) n'ont pas changé.",
+       "en": "⚠ The 'American' classification reproduced by the book (prehypertension 120–139 or 80–89; stage 1 from 140/90) is the pre-2017 one. Since the 2017 ACC/AHA guideline: normal < 120 and < 80; elevated 120–129 and < 80; stage 1 130–139 or 80–89; stage 2 ≥ 140 or ≥ 90. The European thresholds (hypertension from 140/90) have not changed.",
+       "de": "⚠ Die vom Buch wiedergegebene „amerikanische“ Einteilung (Prähypertonie 120–139 oder 80–89; Stufe 1 ab 140/90) ist die vor 2017 gültige. Seit der ACC/AHA-Leitlinie 2017: normal < 120 und < 80; erhöht 120–129 und < 80; Stufe 1 130–139 oder 80–89; Stufe 2 ≥ 140 oder ≥ 90. Die europäischen Schwellen (Hypertonie ab 140/90) sind unverändert."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Hypertension primaire (≈ 80 %)",
@@ -2548,6 +2652,15 @@
        "fr": "Hypertension secondaire (≈ 20 %)",
        "en": "Secondary hypertension (≈ 20%)",
        "de": "Sekundäre Hypertonie (≈ 20 %)"
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Les proportions du livre (environ 80 % d'hypertensions primaires, 20 % de secondaires) sous-estiment la forme primaire : on enseigne habituellement 90–95 % d'hypertensions essentielles et 5–10 % de secondaires. À retenir dans tous les cas : la forme primaire est de loin la plus fréquente.",
+       "en": "⚠ The book's proportions (about 80% primary, 20% secondary) underestimate the primary form: the figures usually taught are 90–95% essential and 5–10% secondary hypertension. In any case, remember that the primary form is by far the most common.",
+       "de": "⚠ Die Anteile des Buches (etwa 80 % primär, 20 % sekundär) unterschätzen die primäre Form: Üblicherweise werden 90–95 % essentielle und 5–10 % sekundäre Hypertonien gelehrt. In jedem Fall gilt: Die primäre Form ist mit Abstand die häufigste."
       }
      },
      {
@@ -2702,6 +2815,15 @@
        "fr": "Causes rénales, les plus fréquentes des hypertensions secondaires : toute baisse de l'apport sanguin rénal active le système rénine-angiotensine → rétention de sodium et d'eau → volume extracellulaire ↑. Causes vasculaires : artériosclérose (rétrécissement, RPT ↑), coarctation de l'aorte (systolique et débit ↑ surtout dans le haut du corps), polyglobulie (viscosité ↑). Causes nerveuses : surtout réponses brèves à une baisse du débit cérébral (réflexe de Cushing) ; si le tronc cérébral devient trop mal irrigué, le tonus vasoconstricteur s'effondre et la pression chute.",
        "en": "Renal causes, the most frequent of secondary hypertensions: any fall in renal blood supply activates the renin–angiotensin system → sodium and water retention → extracellular volume ↑. Vascular causes: arteriosclerosis (narrowing, TPR ↑), coarctation of the aorta (systolic pressure and flow ↑ mainly in the upper body), polycythaemia (viscosity ↑). Neural causes: mostly brief responses to reduced cerebral flow (Cushing reflex); if the brainstem becomes too poorly perfused, constrictor tone collapses and pressure falls.",
        "de": "Renale Ursachen, die häufigsten sekundären Hypertonien: Jede Abnahme der Nierendurchblutung aktiviert das Renin-Angiotensin-System → Natrium- und Wasserretention → Extrazellulärvolumen ↑. Vaskuläre Ursachen: Arteriosklerose (Verengung, TPR ↑), Aortenisthmusstenose (systolischer Druck und Fluss ↑ vor allem im Oberkörper), Polyglobulie (Viskosität ↑). Neurale Ursachen: meist kurze Antworten auf verminderte Hirndurchblutung (Cushing-Reflex); wird der Hirnstamm zu schlecht durchblutet, bricht der Konstriktortonus zusammen und der Druck fällt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre décrit la coarctation comme un rétrécissement de l'aorte « au sortir du cœur ». Elle siège en réalité sur l'isthme aortique, après la naissance des artères destinées à la tête et aux bras (en aval de la subclavière gauche). C'est ce qui explique l'hypertension limitée au haut du corps, avec des pressions basses aux membres inférieurs ; un rétrécissement à la sortie du cœur serait une sténose aortique.",
+       "en": "⚠ The book describes coarctation as a narrowing of the aorta 'where it leaves the heart'. It actually lies at the aortic isthmus, beyond the origin of the arteries to the head and arms (distal to the left subclavian). This is what explains hypertension confined to the upper body, with low pressures in the legs; a narrowing at the exit of the heart would be aortic stenosis.",
+       "de": "⚠ Das Buch beschreibt die Koarktation als Verengung der Aorta „am Austritt aus dem Herzen“. Tatsächlich liegt sie am Aortenisthmus, hinter dem Abgang der Arterien für Kopf und Arme (distal der linken A. subclavia). Das erklärt die auf den Oberkörper beschränkte Hypertonie mit niedrigen Drücken in den Beinen; eine Verengung am Herzausgang wäre eine Aortenstenose."
       }
      },
      {
@@ -2893,6 +3015,15 @@
        "fr": "Les besoins nutritifs de la peau sont faibles : son débit sert surtout à la thermorégulation. Selon les thermorécepteurs centraux et cutanés, le sympathique est ajusté ; il n'y a pas de fibres parasympathiques vasodilatatrices cutanées. Au froid, l'activité sympathique augmente, les AAV se ferment et les artérioles se contractent : le sang s'éloigne de la surface et la chaleur est conservée. Au chaud, le sympathique diminue, les AAV s'ouvrent, les artérioles se dilatent et la peau perd plus de chaleur. Si cela ne suffit pas, la sudation est déclenchée par les fibres sympathiques cholinergiques ; la sueur contient une enzyme qui forme de la bradykinine, vasodilatatrice locale. Les métabolites dilatent aussi les artérioles cutanées quand la température s'élève, et la température locale de la peau influence fortement le débit (forte hausse au-delà d'environ 30 °C).",
        "en": "Skin's nutritional needs are small: its flow serves mainly thermoregulation. According to central and skin thermoreceptors, sympathetic activity is adjusted; there are no parasympathetic vasodilator fibres to the skin. In the cold, sympathetic activity rises, AVAs close and arterioles constrict: blood moves away from the surface and heat is conserved. In the heat, sympathetic activity falls, AVAs open, arterioles dilate and skin loses more heat. If this is not enough, sweating is triggered by cholinergic sympathetic fibres; sweat contains an enzyme that forms bradykinin, a local vasodilator. Metabolites also dilate skin arterioles as temperature rises, and local skin temperature strongly affects flow (sharp rise above about 30 °C).",
        "de": "Der Nährstoffbedarf der Haut ist gering: Ihre Durchblutung dient vor allem der Thermoregulation. Je nach zentralen und kutanen Thermorezeptoren wird der Sympathikus angepasst; parasympathische Vasodilatatorfasern zur Haut gibt es nicht. Bei Kälte steigt die Sympathikusaktivität, die AVA schließen sich, die Arteriolen verengen sich: Das Blut wird von der Oberfläche ferngehalten, Wärme bleibt erhalten. Bei Hitze sinkt der Sympathikus, die AVA öffnen sich, die Arteriolen erweitern sich und die Haut gibt mehr Wärme ab. Reicht das nicht, wird über cholinerge sympathische Fasern geschwitzt; Schweiß enthält ein Enzym, das das lokal gefäßerweiternde Bradykinin bildet. Auch Metaboliten erweitern Hautarteriolen bei Temperaturanstieg, und die lokale Hauttemperatur beeinflusst den Fluss stark (steiler Anstieg über etwa 30 °C)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le résumé de cette partie et la liste finale des concepts clés du livre disent qu'au froid les anastomoses AV « font passer » ou « détournent » le sang des artérioles vers les veinules, et que pour perdre de la chaleur elles « se ferment ». C'est l'inverse de ce qu'explique le texte principal, qui est correct : au froid, le sympathique contracte (ferme) les anastomoses et le débit cutané chute ; au chaud, elles s'ouvrent et un grand débit gagne les plexus veineux superficiels.",
+       "en": "⚠ The book's summary of this part and its final list of key concepts say that in the cold the AV anastomoses 'pass' or 'divert' blood from arterioles to venules, and that to lose heat they 'close'. This is the reverse of what the main text explains, which is correct: in the cold, sympathetic activity constricts (closes) the anastomoses and skin flow drops; in the heat they open and a large flow reaches the superficial venous plexuses.",
+       "de": "⚠ Die Zusammenfassung dieses Abschnitts und die abschließende Liste der Schlüsselkonzepte des Buches sagen, bei Kälte „leiten“ die AV-Anastomosen das Blut von Arteriolen direkt in Venolen und zur Wärmeabgabe „schließen“ sie sich. Das ist das Gegenteil dessen, was der Haupttext richtig erklärt: Bei Kälte verengt (schließt) der Sympathikus die Anastomosen und die Hautdurchblutung sinkt; bei Wärme öffnen sie sich und viel Blut erreicht die oberflächlichen Venenplexus."
       }
      },
      {
@@ -3299,6 +3430,54 @@
      {
       "t": "p",
       "text": {
+       "fr": "Trajet : produit dans les ventricules latéraux (et aussi dans les 3ᵉ et 4ᵉ ventricules, qui ont leurs propres plexus choroïdes), le LCR gagne le 3ᵉ ventricule par les foramens interventriculaires, puis le 4ᵉ ventricule par l'aqueduc cérébral. Il quitte le système ventriculaire par trois orifices du toit du 4ᵉ ventricule — le foramen médian de Magendie et les deux foramens latéraux de Luschka — et se répand dans l'espace sous-arachnoïdien, entre arachnoïde et pie-mère, autour du cerveau et de la moelle.",
+       "en": "Pathway: produced in the lateral ventricles (and also in the 3rd and 4th ventricles, which have their own choroid plexuses), CSF reaches the 3rd ventricle through the interventricular foramina, then the 4th ventricle through the cerebral aqueduct. It leaves the ventricular system through three openings in the roof of the 4th ventricle — the median foramen of Magendie and the two lateral foramina of Luschka — and spreads into the subarachnoid space, between arachnoid and pia mater, around the brain and spinal cord.",
+       "de": "Weg: Der in den Seitenventrikeln (und auch im 3. und 4. Ventrikel mit ihren eigenen Plexus choroidei) gebildete Liquor gelangt über die Foramina interventricularia in den 3. Ventrikel und durch den Aquaeductus cerebri in den 4. Ventrikel. Er verlässt das Ventrikelsystem durch drei Öffnungen im Dach des 4. Ventrikels — die mediane Apertur (Foramen Magendii) und die beiden lateralen Aperturen (Foramina Luschkae) — und verteilt sich im Subarachnoidalraum zwischen Arachnoidea und Pia mater um Gehirn und Rückenmark."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Circulation du LCR",
+       "en": "CSF circulation",
+       "de": "Liquorzirkulation"
+      },
+      "steps": [
+       {
+        "fr": "Plexus choroïdes des ventricules latéraux",
+        "en": "Choroid plexuses of the lateral ventricles",
+        "de": "Plexus choroidei der Seitenventrikel"
+       },
+       {
+        "fr": "Foramens interventriculaires → 3ᵉ ventricule",
+        "en": "Interventricular foramina → 3rd ventricle",
+        "de": "Foramina interventricularia → 3. Ventrikel"
+       },
+       {
+        "fr": "Aqueduc cérébral → 4ᵉ ventricule",
+        "en": "Cerebral aqueduct → 4th ventricle",
+        "de": "Aquaeductus cerebri → 4. Ventrikel"
+       },
+       {
+        "fr": "Foramens de Magendie (médian) et de Luschka (latéraux)",
+        "en": "Foramina of Magendie (median) and Luschka (lateral)",
+        "de": "Foramen Magendii (median) und Foramina Luschkae (lateral)"
+       },
+       {
+        "fr": "Espace sous-arachnoïdien (cerveau et moelle)",
+        "en": "Subarachnoid space (brain and cord)",
+        "de": "Subarachnoidalraum (Gehirn und Rückenmark)"
+       },
+       {
+        "fr": "Granulations arachnoïdiennes → sinus veineux ; lymphatiques extracrâniens",
+        "en": "Arachnoid granulations → venous sinuses; extracranial lymphatics",
+        "de": "Arachnoidalzotten → venöse Sinus; extrakranielle Lymphgefäße"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
        "fr": "Le LCR retourne au sang veineux par deux voies : les granulations (villosités) arachnoïdiennes, qui s'ouvrent dans les sinus veineux de la dure-mère (sinus sagittal supérieur), et les lymphatiques extracrâniens, en sortant par la lame criblée de l'ethmoïde avec les nerfs olfactifs ; cette seconde voie évacuerait environ la moitié de la production. Les veines « en pont » relient l'espace sous-arachnoïdien aux sinus ; un traumatisme crânien peut les rompre et causer un hématome sous-dural chronique, avec montée progressive de la pression intracrânienne (confusion, céphalées, troubles moteurs).",
        "en": "CSF returns to venous blood by two routes: the arachnoid granulations (villi), which open into the dural venous sinuses (superior sagittal sinus), and extracranial lymphatics, leaving through the cribriform plate of the ethmoid alongside the olfactory nerves; this second route may drain about half the production. 'Bridging' veins connect the subarachnoid space to the sinuses; head injury can tear them and cause a chronic subdural haematoma, with a gradual rise in intracranial pressure (confusion, headache, motor impairment).",
        "de": "Der Liquor gelangt auf zwei Wegen ins venöse Blut: über die Arachnoidalzotten (Granulationes arachnoideae), die in die duralen Sinus (Sinus sagittalis superior) münden, und über extrakranielle Lymphgefäße, durch die Lamina cribrosa des Siebbeins entlang der Riechnerven; dieser zweite Weg soll etwa die Hälfte der Produktion abführen. „Brückenvenen“ verbinden Subarachnoidalraum und Sinus; ein Schädeltrauma kann sie zerreißen und ein chronisches Subduralhämatom verursachen, mit allmählichem Hirndruckanstieg (Verwirrtheit, Kopfschmerz, motorische Störungen)."
@@ -3584,6 +3763,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Pour la pression des sinus veineux, le livre écrit « environ –2 kPa ou –30 mmHg ». Les deux valeurs ne se correspondent pas : –2 kPa = –15 mmHg, et –30 mmHg = –4 kPa. Retenez seulement que cette pression est sous-atmosphérique (négative) en position debout, ce qui favorise le drainage du LCR.",
+       "en": "⚠ For venous sinus pressure the book writes 'about –2 kPa or –30 mmHg'. The two values do not match: –2 kPa = –15 mmHg, and –30 mmHg = –4 kPa. Just remember that this pressure is subatmospheric (negative) when upright, which favours CSF drainage.",
+       "de": "⚠ Für den Druck in den venösen Sinus schreibt das Buch „etwa –2 kPa oder –30 mmHg“. Die beiden Werte passen nicht zusammen: –2 kPa = –15 mmHg, und –30 mmHg = –4 kPa. Zu merken ist nur, dass dieser Druck im Stehen subatmosphärisch (negativ) ist, was den Liquorabfluss begünstigt."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Dans la méningite, virus ou bactéries enflamment les méninges ; le drainage du LCR est gêné et la pression intracrânienne monte : céphalées, vomissements, photophobie, raideur de nuque, voire convulsions et coma. Le LCR circulant librement, une ponction lombaire permet d'identifier le germe.",
@@ -3636,9 +3824,9 @@
     "de": "Der Baroreflex (Karotissinus, Aortenbogen → NTS) regelt den Druck kurzfristig und adaptiert; das renal gesteuerte Volumen regelt langfristig."
    },
    {
-    "fr": "Hypertension : RPT ↑ ; 80 % primaire, 20 % secondaire (rénale surtout) ; cercle vicieux d'hypertrophie artériolaire.",
-    "en": "Hypertension: TPR ↑; 80% primary, 20% secondary (mainly renal); vicious circle of arteriolar hypertrophy.",
-    "de": "Hypertonie: TPR ↑; 80 % primär, 20 % sekundär (meist renal); Teufelskreis der Arteriolenhypertrophie."
+    "fr": "Hypertension : RPT ↑ ; forme primaire largement majoritaire (≈ 80 % selon le livre, 90–95 % classiquement), secondaire surtout rénale ; cercle vicieux d'hypertrophie artériolaire.",
+    "en": "Hypertension: TPR ↑; primary form by far the most common (≈ 80% according to the book, classically 90–95%), secondary mainly renal; vicious circle of arteriolar hypertrophy.",
+    "de": "Hypertonie: TPR ↑; primäre Form weit überwiegend (≈ 80 % laut Buch, klassisch 90–95 %), sekundär meist renal; Teufelskreis der Arteriolenhypertrophie."
    },
    {
     "fr": "Coronaires : perfusion surtout diastolique, extraction d'O₂ maximale, contrôle par l'adénosine.",
@@ -3661,7 +3849,176 @@
     "de": "Liquor: ≈ 130 ml, ≈ 500 ml/Tag aus den Plexus choroidei, eigene Zusammensetzung; Abflusshindernis → Hydrozephalus."
    }
   ],
-  "errata": []
+  "errata": [
+   {
+    "where": "Encadré 30.2 (mesure par auscultation)",
+    "claim": {
+     "fr": "Systolique normale de l'adulte « généralement < 150 mmHg ».",
+     "en": "Normal adult systolic pressure 'generally < 150 mmHg'.",
+     "de": "Normaler systolischer Druck des Erwachsenen „meist < 150 mmHg“."
+    },
+    "fix": {
+     "fr": "Le chapitre définit ailleurs l'hypertension à partir de 140 mmHg de systolique (et 90 de diastolique) et fixe l'objectif thérapeutique à < 140/90 : le seuil cohérent est 140 mmHg.",
+     "en": "Elsewhere the chapter defines hypertension from 140 mmHg systolic (and 90 diastolic) and sets the treatment target at < 140/90: the consistent threshold is 140 mmHg.",
+     "de": "An anderer Stelle definiert das Kapitel die Hypertonie ab 140 mmHg systolisch (und 90 diastolisch) und setzt das Therapieziel auf < 140/90: Die stimmige Schwelle ist 140 mmHg."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§30.2, « Les artérioles sont la principale source de résistance »",
+    "claim": {
+     "fr": "Résistances systémique et pulmonaire exprimées en Pa·ml⁻¹·min⁻¹ (mmHg·ml⁻¹·min⁻¹).",
+     "en": "Systemic and pulmonary resistances expressed in Pa·ml⁻¹·min⁻¹ (mmHg·ml⁻¹·min⁻¹).",
+     "de": "System- und Lungenwiderstand in Pa·ml⁻¹·min⁻¹ (mmHg·ml⁻¹·min⁻¹) angegeben."
+    },
+    "fix": {
+     "fr": "Résistance = pression / débit : l'unité est Pa·min·ml⁻¹ (mmHg·min·ml⁻¹), la minute au numérateur. Les valeurs numériques (2,6 et 0,4 ; 0,02 et 0,003) sont correctes.",
+     "en": "Resistance = pressure / flow: the unit is Pa·min·ml⁻¹ (mmHg·min·ml⁻¹), with the minute in the numerator. The numerical values (2.6 and 0.4; 0.02 and 0.003) are correct.",
+     "de": "Widerstand = Druck / Fluss: Die Einheit ist Pa·min·ml⁻¹ (mmHg·min·ml⁻¹), die Minute steht im Zähler. Die Zahlenwerte (2,6 und 0,4; 0,02 und 0,003) stimmen."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§30.2, « Pression veineuse »",
+    "claim": {
+     "fr": "Pression artérielle moyenne ≈ 10,3 kPa (100 mmHg).",
+     "en": "Mean arterial pressure ≈ 10.3 kPa (100 mmHg).",
+     "de": "Mittlerer arterieller Druck ≈ 10,3 kPa (100 mmHg)."
+    },
+    "fix": {
+     "fr": "100 mmHg = 13,3 kPa (1 mmHg = 0,1333 kPa) ; le livre donne d'ailleurs 13,3 kPa pour 100 mmHg dans les légendes des figures sur l'autorégulation et les barorécepteurs.",
+     "en": "100 mmHg = 13.3 kPa (1 mmHg = 0.1333 kPa); the book itself gives 13.3 kPa for 100 mmHg in the legends of the autoregulation and baroreceptor figures.",
+     "de": "100 mmHg = 13,3 kPa (1 mmHg = 0,1333 kPa); das Buch selbst nennt 13,3 kPa für 100 mmHg in den Legenden der Abbildungen zu Autoregulation und Barorezeptoren."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§30.3, « Nerfs parasympathiques vasodilatateurs »",
+    "claim": {
+     "fr": "L'acétylcholine agit sur des récepteurs muscariniques M2 du muscle lisse vasculaire.",
+     "en": "Acetylcholine acts on M2 muscarinic receptors of vascular smooth muscle.",
+     "de": "Acetylcholin wirkt auf muskarinische M2-Rezeptoren der glatten Gefäßmuskulatur."
+    },
+    "fix": {
+     "fr": "La vasodilatation muscarinique est classiquement attribuée aux récepteurs M3 (endothélium → NO → relaxation du muscle lisse) ; M2 est le sous-type cardiaque. Le même chapitre indique M3 pour la vasodilatation cutanée.",
+     "en": "Muscarinic vasodilation is classically attributed to M3 receptors (endothelium → NO → smooth-muscle relaxation); M2 is the cardiac subtype. The same chapter gives M3 for cutaneous vasodilation.",
+     "de": "Die muskarinische Vasodilatation wird klassisch M3-Rezeptoren zugeschrieben (Endothel → NO → Erschlaffung der glatten Muskulatur); M2 ist der kardiale Subtyp. Dasselbe Kapitel nennt M3 für die Hautvasodilatation."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§30.3, résumé du contrôle extrinsèque",
+    "claim": {
+     "fr": "La noradrénaline, en se liant aux récepteurs β des artérioles du muscle, du foie et du cœur, les dilate.",
+     "en": "Noradrenaline, by binding β receptors of arterioles in muscle, liver and heart, dilates them.",
+     "de": "Noradrenalin erweitert durch Bindung an β-Rezeptoren die Arteriolen von Muskel, Leber und Herz."
+    },
+    "fix": {
+     "fr": "Selon le texte principal (et la pharmacologie), la noradrénaline a une affinité bien plus grande pour α et est vasoconstrictrice ; la vasodilatation β de ces territoires est due à l'adrénaline.",
+     "en": "According to the main text (and pharmacology), noradrenaline has a much higher affinity for α and is a vasoconstrictor; β-mediated dilation of these beds is due to adrenaline.",
+     "de": "Laut Haupttext (und Pharmakologie) hat Noradrenalin eine viel höhere Affinität zu α und wirkt vasokonstriktorisch; die β-Dilatation dieser Gebiete geht auf Adrenalin zurück."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§30.5, « Hypertension primaire » (texte après la liste des stades)",
+    "claim": {
+     "fr": "Une systolique > 160 mmHg est qualifiée d'hypertension sévère.",
+     "en": "A systolic pressure > 160 mmHg is called severe hypertension.",
+     "de": "Ein systolischer Druck > 160 mmHg wird als schwere Hypertonie bezeichnet."
+    },
+    "fix": {
+     "fr": "D'après le tableau 30.2 du même chapitre, 160–179 mmHg correspond au stade 2 (modérée) ; l'hypertension sévère commence à 180 mmHg de systolique ou 110 de diastolique.",
+     "en": "According to table 30.2 of the same chapter, 160–179 mmHg is stage 2 (moderate); severe hypertension starts at 180 mmHg systolic or 110 diastolic.",
+     "de": "Nach Tabelle 30.2 desselben Kapitels entsprechen 160–179 mmHg der Stufe 2 (mittelschwer); die schwere Hypertonie beginnt bei 180 mmHg systolisch oder 110 diastolisch."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§30.5, liste des stades (conversions en kPa)",
+    "claim": {
+     "fr": "Diastoliques : 85–90 mmHg = 12–12,6 kPa ; 100–109 mmHg = 13,3–15,2 kPa ; 110 mmHg = 15,2 kPa.",
+     "en": "Diastolic values: 85–90 mmHg = 12–12.6 kPa; 100–109 mmHg = 13.3–15.2 kPa; 110 mmHg = 15.2 kPa.",
+     "de": "Diastolische Werte: 85–90 mmHg = 12–12,6 kPa; 100–109 mmHg = 13,3–15,2 kPa; 110 mmHg = 15,2 kPa."
+    },
+    "fix": {
+     "fr": "Avec 1 mmHg = 0,1333 kPa : 85–90 mmHg = 11,3–12,0 kPa ; 100–109 mmHg = 13,3–14,5 kPa ; 110 mmHg = 14,7 kPa.",
+     "en": "With 1 mmHg = 0.1333 kPa: 85–90 mmHg = 11.3–12.0 kPa; 100–109 mmHg = 13.3–14.5 kPa; 110 mmHg = 14.7 kPa.",
+     "de": "Mit 1 mmHg = 0,1333 kPa: 85–90 mmHg = 11,3–12,0 kPa; 100–109 mmHg = 13,3–14,5 kPa; 110 mmHg = 14,7 kPa."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Tableau 30.2, classification américaine",
+    "claim": {
+     "fr": "Classification américaine : préhypertension 120–139 ou 80–90 ; stade 1 140–159 ou 90–99 ; stade 2 au-delà de 160 ou 100.",
+     "en": "American classification: prehypertension 120–139 or 80–90; stage 1 140–159 or 90–99; stage 2 above 160 or 100.",
+     "de": "Amerikanische Einteilung: Prähypertonie 120–139 oder 80–90; Stufe 1 140–159 oder 90–99; Stufe 2 über 160 oder 100."
+    },
+    "fix": {
+     "fr": "Classification périmée (JNC 7). Depuis 2017 (ACC/AHA) : élevée 120–129 et < 80 ; stade 1 130–139 ou 80–89 ; stade 2 ≥ 140 ou ≥ 90.",
+     "en": "Outdated classification (JNC 7). Since 2017 (ACC/AHA): elevated 120–129 and < 80; stage 1 130–139 or 80–89; stage 2 ≥ 140 or ≥ 90.",
+     "de": "Veraltete Einteilung (JNC 7). Seit 2017 (ACC/AHA): erhöht 120–129 und < 80; Stufe 1 130–139 oder 80–89; Stufe 2 ≥ 140 oder ≥ 90."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§30.5, « Hypertension primaire » et « Hypertension secondaire »",
+    "claim": {
+     "fr": "Environ 80 % des hypertendus ont une hypertension primaire et 20 % une hypertension secondaire.",
+     "en": "About 80% of hypertensive patients have primary and 20% secondary hypertension.",
+     "de": "Etwa 80 % der Hypertoniker haben eine primäre, 20 % eine sekundäre Hypertonie."
+    },
+    "fix": {
+     "fr": "Les chiffres habituellement admis sont 90–95 % d'hypertension essentielle et 5–10 % d'hypertension secondaire.",
+     "en": "The generally accepted figures are 90–95% essential and 5–10% secondary hypertension.",
+     "de": "Allgemein anerkannt sind 90–95 % essentielle und 5–10 % sekundäre Hypertonie."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§30.5, « Causes vasculaires de l'hypertension »",
+    "claim": {
+     "fr": "La coarctation est un rétrécissement de l'aorte au sortir du cœur.",
+     "en": "Coarctation is a narrowing of the aorta where it leaves the heart.",
+     "de": "Die Koarktation ist eine Verengung der Aorta am Austritt aus dem Herzen."
+    },
+    "fix": {
+     "fr": "La coarctation siège typiquement à l'isthme aortique, en aval de l'artère subclavière gauche, d'où une hypertension du haut du corps seulement.",
+     "en": "Coarctation typically lies at the aortic isthmus, distal to the left subclavian artery, hence hypertension of the upper body only.",
+     "de": "Die Koarktation liegt typischerweise am Aortenisthmus distal der linken A. subclavia, daher Hypertonie nur im Oberkörper."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§30.6, résumé « Circulation cutanée » et liste des concepts clés",
+    "claim": {
+     "fr": "Au froid, les anastomoses AV se contractent pour faire passer le sang directement vers les veinules ; pour perdre de la chaleur, elles se ferment.",
+     "en": "In the cold the AV anastomoses constrict so as to pass blood straight to the venules; to lose heat they close.",
+     "de": "Bei Kälte kontrahieren die AV-Anastomosen, um das Blut direkt in die Venolen zu leiten; zur Wärmeabgabe schließen sie sich."
+    },
+    "fix": {
+     "fr": "Une anastomose contractée ne laisse plus passer le sang. Comme le dit le texte principal : froid → sympathique ↑ → anastomoses fermées, chaleur conservée ; chaud → sympathique ↓ → anastomoses ouvertes, perte de chaleur.",
+     "en": "A constricted anastomosis no longer lets blood through. As the main text says: cold → sympathetic ↑ → anastomoses closed, heat conserved; heat → sympathetic ↓ → anastomoses open, heat lost.",
+     "de": "Eine kontrahierte Anastomose lässt kein Blut mehr durch. Wie der Haupttext sagt: Kälte → Sympathikus ↑ → Anastomosen geschlossen, Wärme bleibt erhalten; Wärme → Sympathikus ↓ → Anastomosen offen, Wärmeabgabe."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§30.6, « Conséquences d'une pression intracrânienne élevée »",
+    "claim": {
+     "fr": "Pression dans les sinus cérébraux : environ –2 kPa ou –30 mmHg.",
+     "en": "Pressure in the cerebral sinuses: about –2 kPa or –30 mmHg.",
+     "de": "Druck in den Hirnsinus: etwa –2 kPa oder –30 mmHg."
+    },
+    "fix": {
+     "fr": "Les deux valeurs sont incompatibles : –2 kPa = –15 mmHg et –30 mmHg = –4 kPa. Seul le caractère sous-atmosphérique est sûr.",
+     "en": "The two values are incompatible: –2 kPa = –15 mmHg and –30 mmHg = –4 kPa. Only the subatmospheric nature is certain.",
+     "de": "Die beiden Werte sind unvereinbar: –2 kPa = –15 mmHg und –30 mmHg = –4 kPa. Sicher ist nur, dass der Druck subatmosphärisch ist."
+    },
+    "kind": "inconsistency"
+   }
+  ]
  },
  "items": [
   {
@@ -3745,9 +4102,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "1 ml = 1 cm³, donc cm³/s ÷ cm² = cm/s.",
-    "en": "1 ml = 1 cm³, so cm³/s ÷ cm² = cm/s.",
-    "de": "1 ml = 1 cm³, also cm³/s ÷ cm² = cm/s."
+    "fr": "1 ml = 1 cm³, donc cm³/s ÷ cm² = cm/s. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "1 ml = 1 cm³, so cm³/s ÷ cm² = cm/s. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "1 ml = 1 cm³, also cm³/s ÷ cm² = cm/s. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un débit de 90 ml/s traverse l'aorte (section 3 cm²). Quelle est la vitesse moyenne (cm/s) ?",
@@ -3775,23 +4132,24 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La puissance 4 du rayon rend de petites variations de calibre très efficaces.",
-    "en": "The fourth power of radius makes small calibre changes very effective.",
-    "de": "Die vierte Potenz des Radius macht kleine Kaliberänderungen sehr wirksam."
+    "fr": "La puissance 4 du rayon rend de petites variations de calibre très efficaces : +50 % de rayon donne 5 fois plus de débit. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "The fourth power of radius makes small calibre changes very effective: +50% radius gives 5 times more flow. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "Die vierte Potenz des Radius macht kleine Kaliberänderungen sehr wirksam: +50 % Radius ergibt den 5-fachen Fluss. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Le rayon d'une artériole diminue de moitié, la pression de perfusion restant constante. Par quel facteur le débit est-il divisé ?",
-    "en": "An arteriole's radius is halved, perfusion pressure staying constant. By what factor is flow divided?",
-    "de": "Der Radius einer Arteriole halbiert sich bei konstantem Perfusionsdruck. Durch welchen Faktor wird der Fluss geteilt?"
+    "fr": "À pression de perfusion constante, une artériole se dilate : son rayon augmente de 50 % (il est multiplié par 1,5). Par quel facteur le débit est-il multiplié ?",
+    "en": "At constant perfusion pressure an arteriole dilates: its radius increases by 50% (multiplied by 1.5). By what factor is flow multiplied?",
+    "de": "Bei konstantem Perfusionsdruck erweitert sich eine Arteriole: Ihr Radius nimmt um 50 % zu (Faktor 1,5). Mit welchem Faktor wird der Fluss multipliziert?"
    },
-   "answer": 16,
+   "answer": 5.06,
    "unit": "",
-   "tol": 0.01,
+   "tol": 0.02,
    "steps": {
-    "fr": "Q ∝ r⁴ : (1/2)⁴ = 1/16, le débit est divisé par 16.",
-    "en": "Q ∝ r⁴: (1/2)⁴ = 1/16, flow is divided by 16.",
-    "de": "Q ∝ r⁴: (1/2)⁴ = 1/16, der Fluss wird durch 16 geteilt."
-   }
+    "fr": "Q ∝ r⁴ : 1,5⁴ = 1,5² × 1,5² = 2,25 × 2,25 ≈ 5,06. Le débit est multiplié par environ 5.",
+    "en": "Q ∝ r⁴: 1.5⁴ = 1.5² × 1.5² = 2.25 × 2.25 ≈ 5.06. Flow is multiplied by about 5.",
+    "de": "Q ∝ r⁴: 1,5⁴ = 1,5² × 1,5² = 2,25 × 2,25 ≈ 5,06. Der Fluss wird etwa verfünffacht."
+   },
+   "derived": true
   },
   {
    "id": "physio-30-0004",
@@ -3804,9 +4162,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "En parallèle on additionne les conductances.",
-    "en": "In parallel, conductances add.",
-    "de": "Parallel addieren sich die Leitfähigkeiten."
+    "fr": "En parallèle on additionne les conductances. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "In parallel, conductances add. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "Parallel addieren sich die Leitfähigkeiten. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un réseau de 25 capillaires en parallèle, chacun de résistance 5 fois celle de l'artériole qui les alimente (résistance artériolaire = 1). Quelle est la résistance totale du réseau ?",
@@ -3989,9 +4347,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Diastolique + un tiers de la pression différentielle.",
-    "en": "Diastolic + one third of pulse pressure.",
-    "de": "Diastolisch + ein Drittel der Amplitude."
+    "fr": "Diastolique + un tiers de la pression différentielle. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Diastolic + one third of pulse pressure. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "Diastolisch + ein Drittel der Amplitude. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Pression brachiale 135/75 mmHg. Calculez la pression artérielle moyenne (mmHg).",
@@ -4019,9 +4377,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "RPT = (PAM − PVC) / DC.",
-    "en": "TPR = (MAP − CVP) / CO.",
-    "de": "TPR = (MAD − ZVD) / HZV."
+    "fr": "RPT = (PAM − PVC) / DC. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "TPR = (MAP − CVP) / CO. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "TPR = (MAD − ZVD) / HZV. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "PAM = 96 mmHg, PVC = 0, débit cardiaque = 6 l/min. Calculez la RPT en mmHg·min·l⁻¹.",
@@ -5484,9 +5842,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "HTA = RPT ↑ ; 80 % primaire ; diagnostic sur mesures répétées.",
-    "en": "HT = TPR ↑; 80% primary; diagnosis on repeated readings.",
-    "de": "HT = TPR ↑; 80 % primär; Diagnose durch wiederholte Messungen."
+    "fr": "HTA = RPT ↑ ; forme primaire largement majoritaire ; diagnostic sur mesures répétées.",
+    "en": "Hypertension = TPR ↑; primary form by far the most common; diagnosis on repeated readings.",
+    "de": "Hypertonie = TPR ↑; primäre Form weit überwiegend; Diagnose durch wiederholte Messungen."
    },
    "stem": {
     "fr": "Concernant l'hypertension artérielle :",
@@ -5500,9 +5858,9 @@
      "de": "Sie beruht meist auf erhöhtem HZV."
     },
     {
-     "fr": "L'hypertension primaire représente environ 80 % des cas.",
-     "en": "Primary hypertension accounts for about 80% of cases.",
-     "de": "Die primäre Hypertonie macht etwa 80 % der Fälle aus."
+     "fr": "L'hypertension primaire (essentielle) est de loin la forme la plus fréquente.",
+     "en": "Primary (essential) hypertension is by far the most common form.",
+     "de": "Die primäre (essentielle) Hypertonie ist mit Abstand die häufigste Form."
     },
     {
      "fr": "Les causes rénales sont les plus fréquentes des hypertensions secondaires.",
@@ -5531,9 +5889,9 @@
      "de": "Falsch: Der TPR steigt."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : environ 80 % des cas selon le livre, 90–95 % selon les chiffres habituels.",
+     "en": "True: about 80% of cases according to the book, 90–95% by the usual figures.",
+     "de": "Richtig: etwa 80 % der Fälle laut Buch, 90–95 % nach den üblichen Zahlen."
     },
     {
      "fr": "Vrai.",
@@ -5668,9 +6026,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "150/95 tombe dans le stade 1.",
-    "en": "150/95 falls in stage 1.",
-    "de": "150/95 fällt in Stufe 1."
+    "fr": "150/95 tombe dans le stade 1. Réponse déduite du cours (cas inventé, pas de corrigé dans le livre).",
+    "en": "150/95 falls in stage 1. Answer derived from the course (invented case, no correction in the book).",
+    "de": "150/95 fällt in Stufe 1. Antwort aus dem Lehrstoff abgeleitet (erfundener Fall, keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Une femme de 34 ans a, sur des mesures répétées, 150/95 mmHg. Selon la classification britannique :",
@@ -5818,9 +6176,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On multiplie le débit spécifique par la masse en centaines de grammes.",
-    "en": "Multiply the specific flow by the mass in hundreds of grams.",
-    "de": "Man multipliziert den spezifischen Fluss mit der Masse in Hundert-Gramm-Einheiten."
+    "fr": "On multiplie le débit spécifique par la masse en centaines de grammes. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Multiply the specific flow by the mass in hundreds of grams. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "Man multipliziert den spezifischen Fluss mit der Masse in Hundert-Gramm-Einheiten. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Le débit coronaire de repos est 75 ml·min⁻¹·100 g⁻¹. Pour un cœur de 300 g, quel est le débit coronaire total (ml/min) ?",
@@ -6052,9 +6410,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Débit spécifique × masse × facteur d'augmentation.",
-    "en": "Specific flow × mass × increase factor.",
-    "de": "Spezifischer Fluss × Masse × Steigerungsfaktor."
+    "fr": "Débit spécifique × masse × facteur d'augmentation. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Specific flow × mass × increase factor. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "Spezifischer Fluss × Masse × Steigerungsfaktor. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un muscle de 2 kg a un débit de repos de 40 ml·min⁻¹·kg⁻¹. Si le débit est multiplié par 30 à l'exercice, quel est le débit total (ml/min) ?",
@@ -6162,9 +6520,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "HTA + bradycardie = alerte pour une lésion intracrânienne expansive.",
-    "en": "HT + bradycardia = warning of an intracranial mass lesion.",
-    "de": "HT + Bradykardie = Warnzeichen einer intrakraniellen Raumforderung."
+    "fr": "HTA + bradycardie = alerte pour une lésion intracrânienne expansive. Réponse déduite du cours (cas inventé, pas de corrigé dans le livre).",
+    "en": "HT + bradycardia = warning of an intracranial mass lesion. Answer derived from the course (invented case, no correction in the book).",
+    "de": "HT + Bradykardie = Warnzeichen einer intrakraniellen Raumforderung. Antwort aus dem Lehrstoff abgeleitet (erfundener Fall, keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Un patient porteur d'une tumeur cérébrale présente une PA à 210/110 mmHg et une FC à 45/min. Quelles affirmations sont exactes ?",
@@ -6394,9 +6752,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Production quotidienne / volume.",
-    "en": "Daily production / volume.",
-    "de": "Tägliche Bildung / Volumen."
+    "fr": "Production quotidienne / volume. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Daily production / volume. Answer derived from the course (original numerical example, no correction in the book).",
+    "de": "Tägliche Bildung / Volumen. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Si 500 ml de LCR sont produits par jour pour un volume total de 125 ml, combien de fois le LCR est-il renouvelé par jour ?",
@@ -6519,6 +6877,481 @@
     "en": "Accumulation of CSF (obstruction or overproduction) with raised intracranial pressure; treated by a valved shunt to the right atrium or abdomen.",
     "de": "Liquoransammlung (Abflusshindernis oder Überproduktion) mit erhöhtem Hirndruck; Behandlung mit einem Ventilshunt in den rechten Vorhof oder das Abdomen."
    }
+  },
+  {
+   "id": "physio-30-0055",
+   "chapter": {
+    "fr": "Hémodynamique : lois de Darcy et de Poiseuille",
+    "en": "Haemodynamics: Darcy's and Poiseuille's laws",
+    "de": "Hämodynamik: Gesetze von Darcy und Poiseuille"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Hématocrite ↑ → viscosité ↑ → résistance et travail cardiaque ↑ ; anémie et hémorragie font l'inverse.",
+    "en": "Haematocrit ↑ → viscosity ↑ → resistance and cardiac work ↑; anaemia and haemorrhage do the opposite.",
+    "de": "Hämatokrit ↑ → Viskosität ↑ → Widerstand und Herzarbeit ↑; Anämie und Blutung bewirken das Gegenteil."
+   },
+   "stem": {
+    "fr": "Viscosité du sang et hématocrite : quelles propositions sont exactes ?",
+    "en": "Blood viscosity and haematocrit: which statements are correct?",
+    "de": "Blutviskosität und Hämatokrit: Welche Aussagen treffen zu?"
+   },
+   "options": [
+    {
+     "fr": "Une polyglobulie augmente la viscosité, donc le travail du cœur.",
+     "en": "Polycythaemia raises viscosity and hence cardiac work.",
+     "de": "Eine Polyglobulie erhöht die Viskosität und damit die Herzarbeit."
+    },
+    {
+     "fr": "Une anémie rend le sang plus visqueux.",
+     "en": "Anaemia makes blood more viscous.",
+     "de": "Eine Anämie macht das Blut zäher."
+    },
+    {
+     "fr": "Au-delà d'environ 60 % d'hématocrite, la viscosité s'élève de plus en plus vite.",
+     "en": "Above a haematocrit of about 60%, viscosity rises ever more steeply.",
+     "de": "Oberhalb eines Hämatokrits von etwa 60 % steigt die Viskosität immer steiler."
+    },
+    {
+     "fr": "À rayon et longueur inchangés, un sang deux fois plus visqueux rencontre une résistance deux fois plus grande.",
+     "en": "With radius and length unchanged, blood twice as viscous meets twice the resistance.",
+     "de": "Bei unverändertem Radius und unveränderter Länge trifft doppelt so zähes Blut auf den doppelten Widerstand."
+    },
+    {
+     "fr": "L'acclimatation à la haute altitude fait baisser l'hématocrite.",
+     "en": "Acclimatisation to high altitude lowers the haematocrit.",
+     "de": "Die Anpassung an große Höhe senkt den Hämatokrit."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : plus de globules rouges, sang plus visqueux ; risque d'hypertension et d'hypertrophie ventriculaire gauche.",
+     "en": "True: more red cells, more viscous blood; risk of hypertension and left ventricular hypertrophy.",
+     "de": "Richtig: mehr Erythrozyten, zäheres Blut; Risiko für Hypertonie und Linksherzhypertrophie."
+    },
+    {
+     "fr": "Faux : la baisse de l'hématocrite diminue la viscosité.",
+     "en": "False: a lower haematocrit reduces viscosity.",
+     "de": "Falsch: Ein niedrigerer Hämatokrit senkt die Viskosität."
+    },
+    {
+     "fr": "Vrai : la relation n'est pas linéaire.",
+     "en": "True: the relation is not linear.",
+     "de": "Richtig: Die Beziehung ist nicht linear."
+    },
+    {
+     "fr": "Vrai : dans la loi de Poiseuille, R est proportionnelle à η.",
+     "en": "True: in Poiseuille's law R is proportional to η.",
+     "de": "Richtig: Im Poiseuille-Gesetz ist R proportional zu η."
+    },
+    {
+     "fr": "Faux : elle l'augmente (adaptation physiologique).",
+     "en": "False: it raises it (physiological adaptation).",
+     "de": "Falsch: Sie erhöht ihn (physiologische Anpassung)."
+    }
+   ]
+  },
+  {
+   "id": "physio-30-0056",
+   "chapter": {
+    "fr": "La pression artérielle et sa mesure",
+    "en": "Arterial pressure and its measurement",
+    "de": "Arterieller Blutdruck und seine Messung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les artères élastiques amortissent l'éjection ; leur rigidification élève la systolique.",
+    "en": "Elastic arteries cushion ejection; their stiffening raises systolic pressure.",
+    "de": "Elastische Arterien dämpfen den Auswurf; ihre Versteifung erhöht den systolischen Druck."
+   },
+   "stem": {
+    "fr": "À propos de l'onde de pression artérielle :",
+    "en": "About the arterial pressure wave:",
+    "de": "Zur arteriellen Druckwelle:"
+   },
+   "options": [
+    {
+     "fr": "La petite onde dicrote apparaît juste après la fermeture de la valve aortique.",
+     "en": "The small dicrotic wave appears just after aortic valve closure.",
+     "de": "Die kleine dikrote Welle erscheint unmittelbar nach dem Schluss der Aortenklappe."
+    },
+    {
+     "fr": "Le pic systolique est un peu plus haut dans les grosses artères que dans l'aorte elle-même.",
+     "en": "The systolic peak is slightly higher in the large arteries than in the aorta itself.",
+     "de": "Der systolische Gipfel ist in den großen Arterien etwas höher als in der Aorta selbst."
+    },
+    {
+     "fr": "La hausse de la systolique avec l'âge vient surtout de la rigidité croissante des artères.",
+     "en": "The rise in systolic pressure with age comes mainly from increasing arterial stiffness.",
+     "de": "Der Anstieg des systolischen Drucks im Alter beruht vor allem auf zunehmender Arteriensteifigkeit."
+    },
+    {
+     "fr": "En diastole, le recul élastique des parois artérielles continue de faire avancer le sang.",
+     "en": "In diastole, elastic recoil of the arterial walls keeps blood moving forward.",
+     "de": "In der Diastole treibt die elastische Rückstellung der Arterienwände das Blut weiter voran."
+    },
+    {
+     "fr": "Chez le jeune adulte, la pression différentielle normale est d'environ 80 mmHg.",
+     "en": "In a young adult, normal pulse pressure is about 80 mmHg.",
+     "de": "Beim jungen Erwachsenen beträgt die normale Blutdruckamplitude etwa 80 mmHg."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : elle suit l'incisure.",
+     "en": "True: it follows the incisura.",
+     "de": "Richtig: Sie folgt der Inzisur."
+    },
+    {
+     "fr": "Vrai : les ondes réfléchies par l'arbre distal renforcent l'onde ; plus loin, la pression décroît.",
+     "en": "True: waves reflected from the distal tree reinforce the wave; further on, pressure declines.",
+     "de": "Richtig: Aus der Peripherie reflektierte Wellen verstärken die Welle; weiter distal fällt der Druck."
+    },
+    {
+     "fr": "Vrai : artériosclérose, perte d'élasticité.",
+     "en": "True: arteriosclerosis, loss of elasticity.",
+     "de": "Richtig: Arteriosklerose, Elastizitätsverlust."
+    },
+    {
+     "fr": "Vrai : l'énergie stockée pendant la systole est restituée.",
+     "en": "True: the energy stored during systole is given back.",
+     "de": "Richtig: Die in der Systole gespeicherte Energie wird zurückgegeben."
+    },
+    {
+     "fr": "Faux : environ 40 mmHg (120 − 80) ; 80 mmHg est la diastolique.",
+     "en": "False: about 40 mmHg (120 − 80); 80 mmHg is the diastolic pressure.",
+     "de": "Falsch: etwa 40 mmHg (120 − 80); 80 mmHg ist der diastolische Druck."
+    }
+   ]
+  },
+  {
+   "id": "physio-30-0057",
+   "chapter": {
+    "fr": "Résistance artériolaire, capillaires et veines",
+    "en": "Arteriolar resistance, capillaries and veins",
+    "de": "Arteriolenwiderstand, Kapillaren und Venen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Sans pompe musculaire : pression veineuse périphérique ↑, retour veineux ↓, stase.",
+    "en": "Without the muscle pump: peripheral venous pressure ↑, venous return ↓, stasis.",
+    "de": "Ohne Muskelpumpe: peripherer Venendruck ↑, Rückstrom ↓, Stase."
+   },
+   "stem": {
+    "fr": "Pompe musculaire et retour veineux :",
+    "en": "Muscle pump and venous return:",
+    "de": "Muskelpumpe und venöser Rückstrom:"
+   },
+   "options": [
+    {
+     "fr": "Les valvules des veines des membres empêchent le reflux, si bien que la compression musculaire chasse le sang vers le cœur.",
+     "en": "Valves in the limb veins prevent backflow, so that muscular compression drives blood towards the heart.",
+     "de": "Die Klappen der Extremitätenvenen verhindern den Rückfluss, sodass die Muskelkompression das Blut herzwärts treibt."
+    },
+    {
+     "fr": "Quand on se met à marcher, la pression mesurée dans une veine du pied baisse.",
+     "en": "When one starts walking, the pressure measured in a foot vein falls.",
+     "de": "Beim Losgehen sinkt der in einer Fußvene gemessene Druck."
+    },
+    {
+     "fr": "Un alitement prolongé expose à la thrombose veineuse profonde.",
+     "en": "Prolonged bed rest predisposes to deep vein thrombosis.",
+     "de": "Längere Bettruhe begünstigt eine tiefe Venenthrombose."
+    },
+    {
+     "fr": "Rester longtemps debout sans bouger augmente le retour veineux et le débit cardiaque.",
+     "en": "Standing motionless for a long time increases venous return and cardiac output.",
+     "de": "Langes regungsloses Stehen erhöht venösen Rückstrom und Herzzeitvolumen."
+    },
+    {
+     "fr": "Les veines qui drainent les muscles squelettiques reçoivent une riche innervation sympathique.",
+     "en": "The veins draining skeletal muscles receive a rich sympathetic innervation.",
+     "de": "Die Venen, die die Skelettmuskeln drainieren, sind reich sympathisch innerviert."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c'est le principe de la pompe musculaire.",
+     "en": "True: this is the principle of the muscle pump.",
+     "de": "Richtig: Das ist das Prinzip der Muskelpumpe."
+    },
+    {
+     "fr": "Vrai : elle se stabilise à un niveau plus bas et remonte à l'arrêt.",
+     "en": "True: it settles at a lower level and rises again on stopping.",
+     "de": "Richtig: Er stabilisiert sich auf niedrigerem Niveau und steigt nach dem Anhalten wieder."
+    },
+    {
+     "fr": "Vrai : pompe peu active, stase veineuse.",
+     "en": "True: little pump activity, venous stasis.",
+     "de": "Richtig: kaum Pumpaktivität, venöse Stase."
+    },
+    {
+     "fr": "Faux : le sang s'accumule dans les jambes, le retour veineux et le débit cardiaque baissent.",
+     "en": "False: blood pools in the legs; venous return and cardiac output fall.",
+     "de": "Falsch: Blut versackt in den Beinen; Rückstrom und Herzzeitvolumen sinken."
+    },
+    {
+     "fr": "Faux : elles n'en reçoivent pas ; les veines sont en général moins innervées que les artères.",
+     "en": "False: they receive none; veins are generally less innervated than arteries.",
+     "de": "Falsch: Sie erhalten keine; Venen sind allgemein schwächer innerviert als Arterien."
+    }
+   ]
+  },
+  {
+   "id": "physio-30-0058",
+   "chapter": {
+    "fr": "Contrôle nerveux des vaisseaux",
+    "en": "Nervous control of vessels",
+    "de": "Nervale Steuerung der Gefäße"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Seules les fibres sympathiques vasoconstrictrices sont toniques ; les fibres dilatatrices, cholinergiques, n'agissent que lorsqu'elles sont stimulées.",
+    "en": "Only sympathetic vasoconstrictor fibres are tonic; the cholinergic dilator fibres act only when stimulated.",
+    "de": "Nur die sympathischen Vasokonstriktorfasern sind tonisch aktiv; die cholinergen Dilatatorfasern wirken nur bei Reizung."
+   },
+   "prompt": {
+    "fr": "Associez chaque commande vasomotrice à sa caractéristique.",
+    "en": "Match each vasomotor control with its characteristic.",
+    "de": "Ordnen Sie jeder vasomotorischen Steuerung ihr Merkmal zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Fibres sympathiques vasoconstrictrices",
+      "en": "Sympathetic vasoconstrictor fibres",
+      "de": "Sympathische Vasokonstriktorfasern"
+     },
+     "right": {
+      "fr": "Noradrénaline sur récepteurs α, activité tonique",
+      "en": "Noradrenaline on α receptors, tonic activity",
+      "de": "Noradrenalin an α-Rezeptoren, tonisch aktiv"
+     }
+    },
+    {
+     "left": {
+      "fr": "Fibres sympathiques cholinergiques",
+      "en": "Sympathetic cholinergic fibres",
+      "de": "Sympathische cholinerge Fasern"
+     },
+     "right": {
+      "fr": "Glandes sudoripares : sueur et vasodilatation cutanée",
+      "en": "Sweat glands: sweating and skin vasodilation",
+      "de": "Schweißdrüsen: Schwitzen und Hautvasodilatation"
+     }
+    },
+    {
+     "left": {
+      "fr": "Fibres parasympathiques vasodilatatrices",
+      "en": "Parasympathetic vasodilator fibres",
+      "de": "Parasympathische Vasodilatatorfasern"
+     },
+     "right": {
+      "fr": "Glandes salivaires, tissu érectile génital",
+      "en": "Salivary glands, genital erectile tissue",
+      "de": "Speicheldrüsen, genitales Schwellkörpergewebe"
+     }
+    },
+    {
+     "left": {
+      "fr": "Adrénaline circulante",
+      "en": "Circulating adrenaline",
+      "de": "Zirkulierendes Adrenalin"
+     },
+     "right": {
+      "fr": "Récepteurs β : dilatation dans le muscle, le cœur et le foie",
+      "en": "β receptors: dilation in muscle, heart and liver",
+      "de": "β-Rezeptoren: Dilatation in Muskel, Herz und Leber"
+     }
+    }
+   ]
+  },
+  {
+   "id": "physio-30-0059",
+   "chapter": {
+    "fr": "L'hypertension artérielle",
+    "en": "Arterial hypertension",
+    "de": "Arterielle Hypertonie"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Diurétique + IEC ou antagoniste de l'angiotensine II en première intention selon le chapitre ; β-bloquant ou inhibiteur calcique dans les situations décrites.",
+    "en": "Diuretic + ACE inhibitor or angiotensin II antagonist first according to the chapter; β-blocker or calcium-channel blocker in the situations described.",
+    "de": "Laut Kapitel zuerst Diuretikum + ACE-Hemmer oder Angiotensin-II-Antagonist; β-Blocker oder Calciumkanalblocker in den beschriebenen Situationen."
+   },
+   "prompt": {
+    "fr": "Associez chaque antihypertenseur à sa classe.",
+    "en": "Match each antihypertensive drug with its class.",
+    "de": "Ordnen Sie jedes Antihypertensivum seiner Klasse zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Captopril",
+      "en": "Captopril",
+      "de": "Captopril"
+     },
+     "right": {
+      "fr": "Inhibiteur de l'enzyme de conversion",
+      "en": "ACE inhibitor",
+      "de": "ACE-Hemmer"
+     }
+    },
+    {
+     "left": {
+      "fr": "Losartan",
+      "en": "Losartan",
+      "de": "Losartan"
+     },
+     "right": {
+      "fr": "Antagoniste du récepteur de l'angiotensine II",
+      "en": "Angiotensin II receptor blocker",
+      "de": "Angiotensin-II-Rezeptorblocker"
+     }
+    },
+    {
+     "left": {
+      "fr": "Propranolol",
+      "en": "Propranolol",
+      "de": "Propranolol"
+     },
+     "right": {
+      "fr": "β-bloquant",
+      "en": "β-blocker",
+      "de": "β-Blocker"
+     }
+    },
+    {
+     "left": {
+      "fr": "Amlodipine",
+      "en": "Amlodipine",
+      "de": "Amlodipin"
+     },
+     "right": {
+      "fr": "Inhibiteur des canaux calciques",
+      "en": "Calcium-channel blocker",
+      "de": "Calciumkanalblocker"
+     }
+    },
+    {
+     "left": {
+      "fr": "Thiazidique",
+      "en": "Thiazide",
+      "de": "Thiazid"
+     },
+     "right": {
+      "fr": "Diurétique : réduit le volume extracellulaire",
+      "en": "Diuretic: reduces extracellular volume",
+      "de": "Diuretikum: senkt das Extrazellulärvolumen"
+     }
+    }
+   ]
+  },
+  {
+   "id": "physio-30-0060",
+   "chapter": {
+    "fr": "L'hypertension artérielle",
+    "en": "Arterial hypertension",
+    "de": "Arterielle Hypertonie"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L'hypertension entretient elle-même la hausse des résistances : d'où l'intérêt de traiter tôt.",
+    "en": "Hypertension itself sustains the rise in resistance: hence the value of early treatment.",
+    "de": "Die Hypertonie unterhält selbst den Widerstandsanstieg: daher der Nutzen früher Behandlung."
+   },
+   "stem": {
+    "fr": "Hypertension de la grossesse et retentissement de l'hypertension chronique :",
+    "en": "Hypertension in pregnancy and consequences of chronic hypertension:",
+    "de": "Schwangerschaftshypertonie und Folgen der chronischen Hypertonie:"
+   },
+   "options": [
+    {
+     "fr": "La prééclampsie réunit hypertension, protéinurie et œdèmes, en général dans la seconde moitié de la grossesse.",
+     "en": "Pre-eclampsia combines hypertension, proteinuria and oedema, usually in the second half of pregnancy.",
+     "de": "Die Präeklampsie vereint Hypertonie, Proteinurie und Ödeme, meist in der zweiten Schwangerschaftshälfte."
+    },
+    {
+     "fr": "Ce sont les convulsions qui font parler d'éclampsie.",
+     "en": "It is the convulsions that define eclampsia.",
+     "de": "Erst die Krampfanfälle machen daraus eine Eklampsie."
+    },
+    {
+     "fr": "L'hypertrophie du ventricule gauche compense durablement et complètement le surcroît de travail.",
+     "en": "Left ventricular hypertrophy durably and completely compensates for the extra work.",
+     "de": "Die Linksherzhypertrophie gleicht die Mehrarbeit dauerhaft und vollständig aus."
+    },
+    {
+     "fr": "La raréfaction vasculaire est une diminution du nombre de vaisseaux par volume de tissu.",
+     "en": "Vascular rarefaction is a decrease in the number of vessels per volume of tissue.",
+     "de": "Vaskuläre Rarefizierung bedeutet weniger Gefäße pro Gewebevolumen."
+    },
+    {
+     "fr": "Une fois la média des artérioles hypertrophiée, un vasodilatateur restaure entièrement le calibre initial.",
+     "en": "Once the arteriolar media has hypertrophied, a vasodilator fully restores the original calibre.",
+     "de": "Ist die Media der Arteriolen hypertrophiert, stellt ein Vasodilatator die ursprüngliche Weite vollständig wieder her."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : après la 20ᵉ semaine.",
+     "en": "True: after the 20th week.",
+     "de": "Richtig: nach der 20. Woche."
+    },
+    {
+     "fr": "Vrai : forme aggravée, avec parfois un coma.",
+     "en": "True: the aggravated form, sometimes with coma.",
+     "de": "Richtig: die verschlimmerte Form, manchmal mit Koma."
+    },
+    {
+     "fr": "Faux : compensation partielle, limitée par la diffusion de l'O₂ ; une insuffisance ventriculaire gauche peut suivre.",
+     "en": "False: partial compensation, limited by O₂ diffusion; left ventricular failure may follow.",
+     "de": "Falsch: nur teilweise, begrenzt durch die O₂-Diffusion; eine Linksherzinsuffizienz kann folgen."
+    },
+    {
+     "fr": "Vrai : observée dans la rétine et l'intestin.",
+     "en": "True: observed in the retina and intestine.",
+     "de": "Richtig: in Retina und Darm beobachtet."
+    },
+    {
+     "fr": "Faux : le rétrécissement devient permanent ; seule la phase myogénique initiale est réversible.",
+     "en": "False: the narrowing becomes permanent; only the initial myogenic phase is reversible.",
+     "de": "Falsch: Die Verengung wird dauerhaft; nur die anfängliche myogene Phase ist reversibel."
+    }
+   ]
   }
  ]
 }
