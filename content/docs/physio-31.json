@@ -476,11 +476,11 @@
       "items": [
        {
         "label": {
-         "fr": "Poumon (≈ 3–4 m²/g)",
-         "en": "Lung (≈ 3–4 m²/g)",
-         "de": "Lunge (≈ 3–4 m²/g)"
+         "fr": "Poumon (≈ 0,35 m²/g)",
+         "en": "Lung (≈ 0.35 m²/g)",
+         "de": "Lunge (≈ 0,35 m²/g)"
         },
-        "value": 35000,
+        "value": 3500,
         "unit": "cm²/g"
        },
        {
@@ -512,6 +512,15 @@
        }
       ],
       "log": true
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre indique pour le poumon une surface d'échange d'environ 3 à 4 m² par gramme de tissu. C'est dix fois trop : l'ordre de grandeur réel est ≈ 3 500 cm²/g, soit ≈ 0,35 m²/g (quelques centaines de grammes de tissu pulmonaire pour une surface capillaire totale de l'ordre de 100 m²).",
+       "en": "⚠ The book gives the lung an exchange surface of about 3–4 m² per gram of tissue. That is ten times too much: the real order of magnitude is ≈ 3500 cm²/g, i.e. ≈ 0.35 m²/g (a few hundred grams of lung tissue for a total capillary surface of the order of 100 m²).",
+       "de": "⚠ Das Buch nennt für die Lunge eine Austauschfläche von etwa 3–4 m² pro Gramm Gewebe. Das ist zehnmal zu viel: Die tatsächliche Größenordnung ist ≈ 3500 cm²/g, also ≈ 0,35 m²/g (einige hundert Gramm Lungengewebe bei einer gesamten Kapillaroberfläche in der Größenordnung von 100 m²)."
+      }
      },
      {
       "t": "h",
@@ -839,9 +848,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Les capillaires du cerveau et de la moelle sont beaucoup moins perméables : jonctions serrées entre cellules endothéliales et pieds des astrocytes forment la barrière hémato-encéphalique. Ions inorganiques, glucose (carburant principal du cerveau) et acides aminés y sont transportés activement. Les grosses molécules (facteurs de croissance) entrent sans doute par transport lié à un récepteur, et le cerveau exporte lactate et molécules liposolubles vers le plasma par des transporteurs spécifiques.",
-       "en": "Capillaries of the brain and spinal cord are much less permeable: tight junctions between endothelial cells and astrocyte end-feet form the blood–brain barrier. Inorganic ions, glucose (the brain's main fuel) and amino acids are actively transported there. Large molecules (growth factors) probably enter by receptor-linked transport, and the brain exports lactate and lipid-soluble molecules to the plasma by specific transporters.",
-       "de": "Die Kapillaren von Gehirn und Rückenmark sind viel weniger durchlässig: Tight Junctions zwischen Endothelzellen und Astrozytenendfüße bilden die Blut-Hirn-Schranke. Anorganische Ionen, Glukose (Hauptbrennstoff des Gehirns) und Aminosäuren werden dort aktiv transportiert. Große Moleküle (Wachstumsfaktoren) gelangen vermutlich über rezeptorvermittelten Transport hinein, und das Gehirn exportiert Laktat und lipidlösliche Moleküle über spezifische Transporter ins Plasma."
+       "fr": "Les capillaires du cerveau et de la moelle sont beaucoup moins perméables : jonctions serrées entre cellules endothéliales et pieds des astrocytes forment la barrière hémato-encéphalique. Ions inorganiques, glucose (carburant principal du cerveau) et acides aminés y franchissent l'endothélium grâce à des transporteurs spécifiques (diffusion facilitée par GLUT1 pour le glucose). Les grosses molécules (facteurs de croissance) entrent sans doute par transport lié à un récepteur, et le cerveau exporte lactate et molécules liposolubles vers le plasma par des transporteurs spécifiques.",
+       "en": "Capillaries of the brain and spinal cord are much less permeable: tight junctions between endothelial cells and astrocyte end-feet form the blood–brain barrier. Inorganic ions, glucose (the brain's main fuel) and amino acids cross the endothelium there on specific carriers (facilitated diffusion via GLUT1 for glucose). Large molecules (growth factors) probably enter by receptor-linked transport, and the brain exports lactate and lipid-soluble molecules to the plasma by specific transporters.",
+       "de": "Die Kapillaren von Gehirn und Rückenmark sind viel weniger durchlässig: Tight Junctions zwischen Endothelzellen und Astrozytenendfüße bilden die Blut-Hirn-Schranke. Anorganische Ionen, Glukose (Hauptbrennstoff des Gehirns) und Aminosäuren passieren das Endothel dort über spezifische Carrier (für Glukose erleichterte Diffusion über GLUT1). Große Moleküle (Wachstumsfaktoren) gelangen vermutlich über rezeptorvermittelten Transport hinein, und das Gehirn exportiert Laktat und lipidlösliche Moleküle über spezifische Transporter ins Plasma."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit que ions, glucose et acides aminés sont « transportés activement » à travers l'endothélium cérébral. Pour le glucose, c'est imprécis : il passe par diffusion facilitée (transporteur GLUT1), dans le sens de son gradient et sans dépense directe d'énergie. Le terme juste est « transport par des transporteurs spécifiques ».",
+       "en": "⚠ The book says that ions, glucose and amino acids are 'actively transported' across brain endothelium. For glucose this is imprecise: it crosses by facilitated diffusion (GLUT1 carrier), down its gradient and without direct energy expenditure. The accurate wording is 'carrier-mediated transport'.",
+       "de": "⚠ Das Buch schreibt, Ionen, Glukose und Aminosäuren würden „aktiv“ durch das Hirnendothel transportiert. Für Glukose ist das ungenau: Sie passiert durch erleichterte Diffusion (Carrier GLUT1), dem Gradienten folgend und ohne direkten Energieverbrauch. Korrekt ist „carriervermittelter Transport“."
       }
      }
     ]
@@ -1311,9 +1329,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Côté artériolaire : Pf = (5 + 0,2) − (3,5 − 2) = +3,7 kPa. Côté veinulaire : Pf = (2 + 0,2) − 1,5 = +0,7 kPa. Dans ce lit, la filtration est donc favorisée sur toute la longueur du capillaire. Si les artérioles se ferment complètement (vasoconstriction intense, hémorragie), Pc tend vers 0 et Pf devient négative (de l'ordre de −1,5 kPa) : il y a absorption, mais elle est brève, car l'eau retirée concentre les protéines interstitielles et πi monte jusqu'à annuler la force motrice.",
-       "en": "Arteriolar end: Pf = (5 + 0.2) − (3.5 − 2) = +3.7 kPa. Venular end: Pf = (2 + 0.2) − 1.5 = +0.7 kPa. In this bed, filtration is therefore favoured along the whole capillary. If the arterioles close completely (intense vasoconstriction, haemorrhage), Pc tends to 0 and Pf becomes negative (around −1.5 kPa): absorption occurs, but briefly, because the water removed concentrates interstitial proteins and πi rises until the driving force vanishes.",
-       "de": "Arterioläres Ende: Pf = (5 + 0,2) − (3,5 − 2) = +3,7 kPa. Venoläres Ende: Pf = (2 + 0,2) − 1,5 = +0,7 kPa. In diesem Bett wird also über die gesamte Kapillarlänge filtriert. Schließen sich die Arteriolen völlig (starke Vasokonstriktion, Blutung), geht Pc gegen 0 und Pf wird negativ (etwa −1,5 kPa): Es kommt zur Absorption, aber nur kurz, denn das entzogene Wasser konzentriert die interstitiellen Proteine und πi steigt, bis die treibende Kraft verschwindet."
+       "fr": "Côté artériolaire : Pf = (5 + 0,2) − (3,5 − 2) = +3,7 kPa. Côté veinulaire : Pf = (2 + 0,2) − 1,5 = +0,7 kPa. Dans ce lit, la filtration est donc favorisée sur toute la longueur du capillaire. Si les artérioles se ferment complètement (vasoconstriction intense, hémorragie), Pc tend vers 0 et Pf devient négative (≈ −1,3 kPa avec les valeurs du tableau) : il y a absorption, mais elle est brève, car l'eau retirée concentre les protéines interstitielles et πi monte jusqu'à annuler la force motrice.",
+       "en": "Arteriolar end: Pf = (5 + 0.2) − (3.5 − 2) = +3.7 kPa. Venular end: Pf = (2 + 0.2) − 1.5 = +0.7 kPa. In this bed, filtration is therefore favoured along the whole capillary. If the arterioles close completely (intense vasoconstriction, haemorrhage), Pc tends to 0 and Pf becomes negative (≈ −1.3 kPa with the values of the table): absorption occurs, but briefly, because the water removed concentrates interstitial proteins and πi rises until the driving force vanishes.",
+       "de": "Arterioläres Ende: Pf = (5 + 0,2) − (3,5 − 2) = +3,7 kPa. Venoläres Ende: Pf = (2 + 0,2) − 1,5 = +0,7 kPa. In diesem Bett wird also über die gesamte Kapillarlänge filtriert. Schließen sich die Arteriolen völlig (starke Vasokonstriktion, Blutung), geht Pc gegen 0 und Pf wird negativ (≈ −1,3 kPa mit den Werten der Tabelle): Es kommt zur Absorption, aber nur kurz, denn das entzogene Wasser konzentriert die interstitiellen Proteine und πi steigt, bis die treibende Kraft verschwindet."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre annonce Pf ≈ −1,5 kPa quand Pc tombe à zéro. Avec ses propres valeurs (Pi = −0,2 kPa ; πp − πi = 1,5 kPa), on trouve Pf = (0 + 0,2) − 1,5 = −1,3 kPa ; −1,5 kPa revient à négliger Pi.",
+       "en": "⚠ The book states Pf ≈ −1.5 kPa when Pc falls to zero. With its own values (Pi = −0.2 kPa; πp − πi = 1.5 kPa) one gets Pf = (0 + 0.2) − 1.5 = −1.3 kPa; −1.5 kPa amounts to ignoring Pi.",
+       "de": "⚠ Das Buch gibt Pf ≈ −1,5 kPa an, wenn Pc auf null fällt. Mit seinen eigenen Werten (Pi = −0,2 kPa; πp − πi = 1,5 kPa) ergibt sich Pf = (0 + 0,2) − 1,5 = −1,3 kPa; −1,5 kPa bedeutet, Pi zu vernachlässigen."
       }
      },
      {
@@ -1323,7 +1350,7 @@
        "en": "Net filtration pressure along a skin capillary",
        "de": "Effektiver Filtrationsdruck entlang einer Hautkapillare"
       },
-      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"70\" y1=\"220\" x2=\"560\" y2=\"220\" stroke-width=\"2\"/><line class=\"s\" x1=\"70\" y1=\"220\" x2=\"70\" y2=\"30\" stroke-width=\"2\"/><line class=\"s\" x1=\"80\" y1=\"50\" x2=\"540\" y2=\"150\" stroke-width=\"3\"/><line class=\"s\" x1=\"80\" y1=\"125\" x2=\"540\" y2=\"125\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polygon class=\"f3\" points=\"80,50 540,150 540,125 80,125\" opacity=\"0.35\"/><text class=\"t\" x=\"90\" y=\"44\" font-size=\"13\" data-k=\"pc\"></text><text class=\"t\" x=\"400\" y=\"118\" font-size=\"13\" data-k=\"op\"></text><text class=\"t\" x=\"140\" y=\"110\" font-size=\"13\" data-k=\"f\"></text><text class=\"tm\" x=\"80\" y=\"240\" font-size=\"12\" data-k=\"art\"></text><text class=\"tm\" x=\"460\" y=\"240\" font-size=\"12\" data-k=\"ven\"></text><text class=\"tm\" x=\"20\" y=\"24\" font-size=\"12\">kPa</text><text class=\"tm\" x=\"40\" y=\"56\" font-size=\"12\">5,2</text><text class=\"tm\" x=\"40\" y=\"130\" font-size=\"12\">1,5</text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"70\" y1=\"220\" x2=\"560\" y2=\"220\" stroke-width=\"2\"/><line class=\"s\" x1=\"70\" y1=\"220\" x2=\"70\" y2=\"30\" stroke-width=\"2\"/><line class=\"s\" x1=\"80\" y1=\"50\" x2=\"540\" y2=\"111\" stroke-width=\"3\"/><line class=\"s\" x1=\"80\" y1=\"125\" x2=\"540\" y2=\"125\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><polygon class=\"f3\" points=\"80,50 540,111 540,125 80,125\" opacity=\"0.35\"/><text class=\"t\" x=\"90\" y=\"44\" font-size=\"13\" data-k=\"pc\"></text><text class=\"t\" x=\"380\" y=\"146\" font-size=\"13\" data-k=\"op\"></text><text class=\"t\" x=\"130\" y=\"112\" font-size=\"13\" data-k=\"f\"></text><text class=\"tm\" x=\"80\" y=\"240\" font-size=\"12\" data-k=\"art\"></text><text class=\"tm\" x=\"460\" y=\"240\" font-size=\"12\" data-k=\"ven\"></text><text class=\"tm\" x=\"20\" y=\"24\" font-size=\"12\">kPa</text><text class=\"tm\" x=\"40\" y=\"56\" font-size=\"12\">5,2</text><text class=\"tm\" x=\"40\" y=\"130\" font-size=\"12\">1,5</text><text class=\"tm\" x=\"546\" y=\"108\" font-size=\"12\">2,2</text></svg>",
       "labels": {
        "pc": {
         "fr": "Pc − Pi (pousse dehors)",
@@ -1374,6 +1401,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit que la pression capillaire des orteils monte à ≈ 13 kPa « au repos ». Il faut lire « debout » : la phrase oppose la position couchée (≈ 4 kPa) à la station debout (≈ 13 kPa).",
+       "en": "⚠ The book says that toe capillary pressure rises to ≈ 13 kPa 'at rest'. Read 'standing': the sentence contrasts lying down (≈ 4 kPa) with standing (≈ 13 kPa).",
+       "de": "⚠ Das Buch schreibt, der Kapillardruck der Zehen steige „in Ruhe“ auf ≈ 13 kPa. Gemeint ist „im Stehen“: Der Satz stellt Liegen (≈ 4 kPa) und Stehen (≈ 13 kPa) gegenüber."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Dans les organes spécialisés dans l'absorption (muqueuse intestinale, capillaires péritubulaires du rein), Pc est basse et le liquide qui traverse l'épithélium voisin emporte les protéines interstitielles, gardant πi bas. Pf y est négative, au moins côté veineux (≈ −0,5 à −1 kPa pour l'intestin absorbant un liquide isotonique) : l'absorption est durable.",
@@ -1418,9 +1454,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "La pression oncotique du plasma vaut environ 3,5 kPa (≈ 25 mmHg). Pourtant les protéines seules n'en expliquent qu'environ 60 % : l'albumine, la plus petite et la plus abondante, fournit ≈ 1,6 kPa ; toutes les autres protéines au plus ≈ 0,5 kPa (elles sont grosses et moins nombreuses : IgG ≈ 150 000, fibrinogène ≈ 340 000 de masse relative).",
-       "en": "Plasma oncotic pressure is about 3.5 kPa (≈ 25 mmHg). Yet proteins alone explain only about 60% of it: albumin, the smallest and most abundant, gives ≈ 1.6 kPa; all other proteins at most ≈ 0.5 kPa (they are large and less numerous: IgG ≈ 150 000, fibrinogen ≈ 340 000 relative mass).",
-       "de": "Der onkotische Druck des Plasmas beträgt etwa 3,5 kPa (≈ 25 mmHg). Proteine allein erklären jedoch nur rund 60 %: Albumin, das kleinste und häufigste, liefert ≈ 1,6 kPa; alle übrigen Proteine höchstens ≈ 0,5 kPa (sie sind groß und weniger zahlreich: IgG ≈ 150 000, Fibrinogen ≈ 340 000 relative Masse)."
+       "fr": "La pression oncotique du plasma vaut environ 3,5 kPa (≈ 26 mmHg). Pourtant les protéines seules n'en expliquent qu'environ 60 % : l'albumine, la plus petite et la plus abondante, fournit ≈ 1,6 kPa ; toutes les autres protéines au plus ≈ 0,5 kPa (elles sont grosses et moins nombreuses : IgG ≈ 150 000, fibrinogène ≈ 340 000 de masse relative).",
+       "en": "Plasma oncotic pressure is about 3.5 kPa (≈ 26 mmHg). Yet proteins alone explain only about 60% of it: albumin, the smallest and most abundant, gives ≈ 1.6 kPa; all other proteins at most ≈ 0.5 kPa (they are large and less numerous: IgG ≈ 150 000, fibrinogen ≈ 340 000 relative mass).",
+       "de": "Der onkotische Druck des Plasmas beträgt etwa 3,5 kPa (≈ 26 mmHg). Proteine allein erklären jedoch nur rund 60 %: Albumin, das kleinste und häufigste, liefert ≈ 1,6 kPa; alle übrigen Proteine höchstens ≈ 0,5 kPa (sie sind groß und weniger zahlreich: IgG ≈ 150 000, Fibrinogen ≈ 340 000 relative Masse)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre convertit 3,5 kPa en 25 mmHg dans l'encadré sur la pression oncotique et en 26 mmHg dans celui sur les forces de Starling. Le calcul donne 3,5 × 7,5 ≈ 26 mmHg ; 25 mmHg est la valeur classique arrondie (≈ 3,3 kPa).",
+       "en": "⚠ The book converts 3.5 kPa to 25 mmHg in the oncotic-pressure box and to 26 mmHg in the Starling box. The calculation gives 3.5 × 7.5 ≈ 26 mmHg; 25 mmHg is the classic rounded value (≈ 3.3 kPa).",
+       "de": "⚠ Das Buch rechnet 3,5 kPa im Kasten zum onkotischen Druck in 25 mmHg und im Starling-Kasten in 26 mmHg um. Rechnerisch gilt 3,5 × 7,5 ≈ 26 mmHg; 25 mmHg ist der klassische gerundete Wert (≈ 3,3 kPa)."
       }
      },
      {
@@ -1602,6 +1647,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre parle des « lactates » de l'intestin grêle. Il s'agit des chylifères (anglais : lacteals), les capillaires lymphatiques borgnes des villosités ; le lactate, lui, est un métabolite sans rapport.",
+       "en": "⚠ The book speaks of the 'lactates' of the small intestine. It means the lacteals (French: chylifères), the blind-ended lymphatic capillaries of the villi; lactate is an unrelated metabolite.",
+       "de": "⚠ Das Buch spricht von den „Laktaten“ des Dünndarms. Gemeint sind die Chylusgefäße (engl. lacteals), die blind beginnenden Lymphkapillaren der Zotten; Laktat ist ein Stoffwechselprodukt ohne Bezug dazu."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Lymphe afférente et efférente",
@@ -1721,9 +1775,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "La lymphe de la moitié inférieure du corps et de l'abdomen se jette dans une dilatation, la citerne du chyle, origine du canal thoracique. Celui-ci monte, reçoit les lymphatiques intercostaux, et se jette dans la veine sous-clavière gauche à sa jonction avec la jugulaire interne gauche. À droite, la partie supérieure du corps se draine par les troncs jugulaire, sous-clavier et bronchomédiastinal droits, parfois réunis en un canal lymphatique droit. Les lymphatiques sont étroits : le canal thoracique, qui draine la plus grande partie du corps, ne fait qu'environ 2 mm de diamètre. Le cerveau et la moelle n'ont pas de lymphatiques : la circulation du LCR joue ce rôle.",
-       "en": "Lymph from the lower half of the body and the abdomen drains into a dilatation, the cisterna chyli, origin of the thoracic duct. The duct ascends, receives the intercostal lymphatics, and empties into the left subclavian vein at its junction with the left internal jugular vein. On the right, the upper body drains via the right jugular, subclavian and bronchomediastinal trunks, sometimes united into a right lymphatic duct. Lymphatics are narrow: the thoracic duct, which drains most of the body, is only about 2 mm in diameter. The brain and spinal cord have no lymphatics: CSF circulation takes this role.",
-       "de": "Die Lymphe der unteren Körperhälfte und des Bauches fließt in eine Erweiterung, die Cisterna chyli, Ursprung des Ductus thoracicus. Dieser steigt auf, nimmt die Interkostallymphgefäße auf und mündet in die linke V. subclavia an ihrer Vereinigung mit der linken V. jugularis interna. Rechts drainiert der Oberkörper über die rechten Trunci jugularis, subclavius und bronchomediastinalis, die sich manchmal zum Ductus lymphaticus dexter vereinigen. Lymphgefäße sind eng: Der Ductus thoracicus, der den größten Teil des Körpers drainiert, misst nur etwa 2 mm. Gehirn und Rückenmark haben keine Lymphgefäße: Die Liquorzirkulation übernimmt diese Aufgabe."
+       "fr": "La lymphe de la moitié inférieure du corps et de l'abdomen se jette dans une dilatation, la citerne du chyle, origine du canal thoracique. Celui-ci monte, reçoit les lymphatiques intercostaux, et se jette dans la veine sous-clavière gauche à sa jonction avec la jugulaire interne gauche. À droite, la partie supérieure du corps se draine par les troncs jugulaire, sous-clavier et bronchomédiastinal droits, parfois réunis en un canal lymphatique droit. Les lymphatiques sont étroits : le canal thoracique, qui draine la plus grande partie du corps, ne fait qu'environ 2 mm de diamètre. Le tissu du cerveau et de la moelle ne contient pas de lymphatiques : la circulation du LCR joue ce rôle.",
+       "en": "Lymph from the lower half of the body and the abdomen drains into a dilatation, the cisterna chyli, origin of the thoracic duct. The duct ascends, receives the intercostal lymphatics, and empties into the left subclavian vein at its junction with the left internal jugular vein. On the right, the upper body drains via the right jugular, subclavian and bronchomediastinal trunks, sometimes united into a right lymphatic duct. Lymphatics are narrow: the thoracic duct, which drains most of the body, is only about 2 mm in diameter. Brain and spinal cord tissue contains no lymphatics: CSF circulation takes this role.",
+       "de": "Die Lymphe der unteren Körperhälfte und des Bauches fließt in eine Erweiterung, die Cisterna chyli, Ursprung des Ductus thoracicus. Dieser steigt auf, nimmt die Interkostallymphgefäße auf und mündet in die linke V. subclavia an ihrer Vereinigung mit der linken V. jugularis interna. Rechts drainiert der Oberkörper über die rechten Trunci jugularis, subclavius und bronchomediastinalis, die sich manchmal zum Ductus lymphaticus dexter vereinigen. Lymphgefäße sind eng: Der Ductus thoracicus, der den größten Teil des Körpers drainiert, misst nur etwa 2 mm. Das Gewebe von Gehirn und Rückenmark enthält keine Lymphgefäße: Die Liquorzirkulation übernimmt diese Aufgabe."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre affirme que cerveau et moelle n'ont aucun drainage lymphatique. C'est vrai pour le tissu nerveux lui-même, mais l'affirmation est dépassée : des vaisseaux lymphatiques méningés (dans la dure-mère), décrits en 2015, drainent une partie du LCR vers les ganglions cervicaux profonds.",
+       "en": "⚠ The book states that brain and spinal cord have no lymphatic drainage. This holds for nervous tissue itself, but the statement is outdated: meningeal lymphatic vessels (in the dura mater), described in 2015, drain part of the CSF to the deep cervical nodes.",
+       "de": "⚠ Das Buch behauptet, Gehirn und Rückenmark hätten keine Lymphdrainage. Für das Nervengewebe selbst stimmt das, die Aussage ist aber überholt: 2015 beschriebene meningeale Lymphgefäße (in der Dura mater) leiten einen Teil des Liquors zu den tiefen Halslymphknoten ab."
       }
      },
      {
@@ -1877,7 +1940,7 @@
      {
       "t": "p",
       "text": {
-       "fr": "Les ganglions sont répartis dans tout le corps sauf le système nerveux central, surtout au cou, à l'aisselle, à l'aine, dans le thorax et l'abdomen. Ovoïdes ou en haricot, ils mesurent de 1 à 25 mm. Une petite encoche, le hile, laisse entrer une artériole et sortir la veine et le lymphatique efférent.",
+       "fr": "Les ganglions sont répartis dans tout le corps sauf le système nerveux central, surtout au cou, à l'aisselle, à l'aine, dans le thorax et l'abdomen. Ovoïdes ou en haricot, ils mesurent de 1 à 25 mm. Une petite encoche, le hile, laisse entrer une petite artère et sortir la veine et le lymphatique efférent.",
        "en": "Nodes are distributed throughout the body except the central nervous system, mainly in the neck, armpit, groin, thorax and abdomen. Ovoid or bean-shaped, they measure 1 to 25 mm. A small notch, the hilum, lets an artery in and the vein and efferent lymphatic out.",
        "de": "Lymphknoten sind im ganzen Körper außer dem ZNS verteilt, vor allem an Hals, Achsel, Leiste, im Thorax und Abdomen. Oval oder bohnenförmig messen sie 1 bis 25 mm. Eine kleine Einkerbung, der Hilus, lässt eine Arterie hinein und Vene sowie efferentes Lymphgefäß hinaus."
       }
@@ -1885,9 +1948,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Une capsule entoure le ganglion et envoie des travées (trabécules) dans le cortex. Sous la capsule, le sinus sous-capsulaire reçoit les lymphatiques afférents. Le cortex contient des follicules primaires (lymphocytes B) et des follicules secondaires ou centres germinatifs (lymphocytes B mémoire). Entre les follicules, le paracortex est peuplé de lymphocytes T. Au centre, la médullaire contient des lymphocytes B, des cellules productrices d'anticorps et des macrophages.",
-       "en": "A capsule surrounds the node and sends trabeculae into the cortex. Beneath the capsule, the subcapsular sinus receives the afferent lymphatics. The cortex contains primary follicles (B lymphocytes) and secondary follicles or germinal centres (memory B cells). Between follicles, the paracortex is populated by T lymphocytes. In the centre, the medulla contains B cells, antibody-producing cells and macrophages.",
-       "de": "Eine Kapsel umgibt den Knoten und sendet Trabekel in die Rinde. Unter der Kapsel nimmt der Randsinus die afferenten Lymphgefäße auf. Die Rinde enthält Primärfollikel (B-Lymphozyten) und Sekundärfollikel bzw. Keimzentren (B-Gedächtniszellen). Zwischen den Follikeln liegt der Parakortex mit T-Lymphozyten. Im Zentrum enthält das Mark B-Zellen, antikörperbildende Zellen und Makrophagen."
+       "fr": "Une capsule entoure le ganglion et envoie des travées (trabécules) dans le cortex. Sous la capsule, le sinus sous-capsulaire reçoit les lymphatiques afférents. Le cortex contient des follicules primaires (lymphocytes B) et des follicules secondaires ou centres germinatifs (lymphocytes B mémoire). Entre les follicules, le paracortex est peuplé de lymphocytes T. Au centre, la médullaire contient des lymphocytes B, des plasmocytes (cellules qui sécrètent les anticorps) et des macrophages.",
+       "en": "A capsule surrounds the node and sends trabeculae into the cortex. Beneath the capsule, the subcapsular sinus receives the afferent lymphatics. The cortex contains primary follicles (B lymphocytes) and secondary follicles or germinal centres (memory B cells). Between follicles, the paracortex is populated by T lymphocytes. In the centre, the medulla contains B cells, plasma cells (the antibody-secreting cells) and macrophages.",
+       "de": "Eine Kapsel umgibt den Knoten und sendet Trabekel in die Rinde. Unter der Kapsel nimmt der Randsinus die afferenten Lymphgefäße auf. Die Rinde enthält Primärfollikel (B-Lymphozyten) und Sekundärfollikel bzw. Keimzentren (B-Gedächtniszellen). Zwischen den Follikeln liegt der Parakortex mit T-Lymphozyten. Im Zentrum enthält das Mark B-Zellen, Plasmazellen (die Antikörper sezernierenden Zellen) und Makrophagen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre place dans la médullaire des « macrophages sécrétant des anticorps ». Les anticorps sont sécrétés par les plasmocytes (lymphocytes B différenciés) ; les macrophages, eux, phagocytent et présentent les antigènes.",
+       "en": "⚠ The book places 'antibody-secreting macrophages' in the medulla. Antibodies are secreted by plasma cells (differentiated B lymphocytes); macrophages phagocytose and present antigens.",
+       "de": "⚠ Das Buch nennt im Mark „Antikörper sezernierende Makrophagen“. Antikörper werden von Plasmazellen (differenzierten B-Lymphozyten) sezerniert; Makrophagen phagozytieren und präsentieren Antigene."
       }
      },
      {
@@ -2119,7 +2191,120 @@
     "de": "Aktiver Transport (glatte Lymphgefäßmuskulatur + Skelettmuskeln) und Klappen; Ödem, wenn Filtration > Lymphkapazität."
    }
   ],
-  "errata": []
+  "errata": [
+   {
+    "where": "§31.3 (surface d'échange du poumon)",
+    "claim": {
+     "fr": "Surface d'échange pulmonaire d'environ 3 à 4 m² par gramme.",
+     "en": "Lung exchange surface of about 3–4 m² per gram.",
+     "de": "Austauschfläche der Lunge etwa 3–4 m² pro Gramm."
+    },
+    "fix": {
+     "fr": "Facteur 10 de trop : ≈ 3 500 cm²/g, soit ≈ 0,35 m²/g. Avec 3–4 m²/g, 400 g de poumon offriraient plus de 1 000 m², alors que la surface capillaire pulmonaire totale est de l'ordre de 100 m².",
+     "en": "Ten times too large: ≈ 3500 cm²/g, i.e. ≈ 0.35 m²/g. With 3–4 m²/g, 400 g of lung would offer more than 1000 m², whereas the total pulmonary capillary surface is of the order of 100 m².",
+     "de": "Um den Faktor 10 zu groß: ≈ 3500 cm²/g, also ≈ 0,35 m²/g. Mit 3–4 m²/g hätten 400 g Lunge über 1000 m², während die gesamte pulmonale Kapillaroberfläche in der Größenordnung von 100 m² liegt."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§31.3 (capillaires du cerveau)",
+    "claim": {
+     "fr": "Le glucose serait transporté activement à travers l'endothélium cérébral.",
+     "en": "Glucose is said to be actively transported across brain endothelium.",
+     "de": "Glukose werde aktiv durch das Hirnendothel transportiert."
+    },
+    "fix": {
+     "fr": "Le glucose franchit la barrière hémato-encéphalique par diffusion facilitée (GLUT1), un transport passif par transporteur ; beaucoup d'acides aminés neutres aussi (LAT1). Parler de transporteurs spécifiques est plus exact.",
+     "en": "Glucose crosses the blood–brain barrier by facilitated diffusion (GLUT1), a passive carrier-mediated process; so do many neutral amino acids (LAT1). 'Specific carriers' is the accurate term.",
+     "de": "Glukose passiert die Blut-Hirn-Schranke durch erleichterte Diffusion (GLUT1), einen passiven carriervermittelten Vorgang; ebenso viele neutrale Aminosäuren (LAT1). „Spezifische Carrier“ ist der korrekte Ausdruck."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§31.4 (effet de la gravité)",
+    "claim": {
+     "fr": "Pression capillaire des orteils ≈ 13 kPa « au repos ».",
+     "en": "Toe capillary pressure ≈ 13 kPa 'at rest'.",
+     "de": "Kapillardruck der Zehen ≈ 13 kPa „in Ruhe“."
+    },
+    "fix": {
+     "fr": "La valeur de 13 kPa est celle de la station debout (colonne de sang entre le cœur et le pied) ; couché, on est aussi au repos et la pression n'est que ≈ 4 kPa. Erreur de traduction probable.",
+     "en": "13 kPa is the standing value (blood column between heart and foot); lying down is also 'at rest' and pressure is only ≈ 4 kPa. Probably a translation slip.",
+     "de": "13 kPa gilt im Stehen (Blutsäule zwischen Herz und Fuß); auch im Liegen ist man in Ruhe, und der Druck beträgt nur ≈ 4 kPa. Vermutlich ein Übersetzungsfehler."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Encadré 31.3 (Pc = 0)",
+    "claim": {
+     "fr": "Si Pc tombe à zéro, Pf ≈ −1,5 kPa.",
+     "en": "If Pc falls to zero, Pf ≈ −1.5 kPa.",
+     "de": "Fällt Pc auf null, ist Pf ≈ −1,5 kPa."
+    },
+    "fix": {
+     "fr": "Avec les valeurs de l'encadré, Pf = (0 − (−0,2)) − (3,5 − 2) = −1,3 kPa. Le chiffre du livre oublie la pression interstitielle négative.",
+     "en": "With the box's values, Pf = (0 − (−0.2)) − (3.5 − 2) = −1.3 kPa. The book's figure forgets the negative interstitial pressure.",
+     "de": "Mit den Werten des Kastens: Pf = (0 − (−0,2)) − (3,5 − 2) = −1,3 kPa. Die Buchangabe vergisst den negativen interstitiellen Druck."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "Encadré 31.2 / encadré 31.3 (πp en mmHg)",
+    "claim": {
+     "fr": "3,5 kPa vaut 25 mmHg dans un encadré, 26 mmHg dans l'autre.",
+     "en": "3.5 kPa equals 25 mmHg in one box and 26 mmHg in the other.",
+     "de": "3,5 kPa entsprechen in einem Kasten 25 mmHg, im anderen 26 mmHg."
+    },
+    "fix": {
+     "fr": "1 kPa = 7,5 mmHg, donc 3,5 kPa = 26,3 mmHg. Les deux valeurs désignent la même pression ; 26 mmHg est la conversion exacte.",
+     "en": "1 kPa = 7.5 mmHg, so 3.5 kPa = 26.3 mmHg. Both figures mean the same pressure; 26 mmHg is the exact conversion.",
+     "de": "1 kPa = 7,5 mmHg, also 3,5 kPa = 26,3 mmHg. Beide Angaben meinen denselben Druck; 26 mmHg ist die exakte Umrechnung."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§31.5 (fonctions ; capillaires lymphatiques)",
+    "claim": {
+     "fr": "Les graisses seraient absorbées via les « lactates » de l'intestin grêle.",
+     "en": "Fats are said to be absorbed via the 'lactates' of the small intestine.",
+     "de": "Fette würden über die „Laktate“ des Dünndarms aufgenommen."
+    },
+    "fix": {
+     "fr": "Le terme correct est chylifères (traduction fautive de l'anglais lacteals), utilisé deux fois à tort dans la section.",
+     "en": "The correct term is lacteals (French chylifères); the mistranslation occurs twice in the section.",
+     "de": "Richtig ist Chylusgefäße (Fehlübersetzung von engl. lacteals), in dem Abschnitt zweimal falsch verwendet."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§31.5 (cerveau et moelle)",
+    "claim": {
+     "fr": "Cerveau et moelle n'auraient pas de drainage lymphatique.",
+     "en": "Brain and spinal cord are said to have no lymphatic drainage.",
+     "de": "Gehirn und Rückenmark hätten keine Lymphdrainage."
+    },
+    "fix": {
+     "fr": "Le parenchyme n'a pas de capillaires lymphatiques, mais les méninges en possèdent (lymphatiques méningés, 2015) et le LCR rejoint en partie les ganglions cervicaux profonds ; s'y ajoute la voie périvasculaire dite glymphatique.",
+     "en": "The parenchyma has no lymphatic capillaries, but the meninges do (meningeal lymphatics, 2015) and part of the CSF reaches the deep cervical nodes; there is also the perivascular 'glymphatic' pathway.",
+     "de": "Das Parenchym hat keine Lymphkapillaren, die Hirnhäute aber schon (meningeale Lymphgefäße, 2015), und ein Teil des Liquors erreicht die tiefen Halslymphknoten; hinzu kommt der perivaskuläre „glymphatische“ Weg."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§31.5 (ganglions lymphatiques, médullaire)",
+    "claim": {
+     "fr": "La médullaire contiendrait des macrophages sécrétant des anticorps.",
+     "en": "The medulla is said to contain antibody-secreting macrophages.",
+     "de": "Das Mark enthalte Antikörper sezernierende Makrophagen."
+    },
+    "fix": {
+     "fr": "Ce sont les plasmocytes qui sécrètent les anticorps ; la médullaire contient lymphocytes B, plasmocytes et macrophages.",
+     "en": "Plasma cells secrete antibodies; the medulla contains B lymphocytes, plasma cells and macrophages.",
+     "de": "Antikörper werden von Plasmazellen sezerniert; das Mark enthält B-Lymphozyten, Plasmazellen und Makrophagen."
+    },
+    "kind": "error"
+   }
+  ]
  },
  "items": [
   {
@@ -2417,9 +2602,9 @@
      "de": "Falsch: Seine relative Permeabilität ist etwa 6000-mal geringer."
     },
     {
-     "fr": "Vrai : le cerveau est l'exception majeure (transports actifs).",
-     "en": "True: the brain is the major exception (active transport).",
-     "de": "Richtig: Das Gehirn ist die große Ausnahme (aktiver Transport)."
+     "fr": "Vrai : le cerveau est l'exception majeure (transporteurs spécifiques).",
+     "en": "True: the brain is the major exception (specific carriers).",
+     "de": "Richtig: Das Gehirn ist die große Ausnahme (spezifische Carrier)."
     }
    ]
   },
@@ -2552,14 +2737,14 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "La densité capillaire reflète les besoins d'échange du tissu.",
-    "en": "Capillary density reflects the tissue's exchange needs.",
-    "de": "Die Kapillardichte spiegelt den Austauschbedarf des Gewebes wider."
+    "fr": "La densité capillaire reflète les besoins d'échange du tissu. Pour le poumon, le livre imprime 3–4 m²/g, valeur dix fois trop élevée (voir l'erratum).",
+    "en": "Capillary density reflects the tissue's exchange needs. For the lung the book prints 3–4 m²/g, ten times too high (see the erratum).",
+    "de": "Die Kapillardichte spiegelt den Austauschbedarf des Gewebes wider. Für die Lunge druckt das Buch 3–4 m²/g, zehnmal zu hoch (siehe Erratum)."
    },
    "prompt": {
-    "fr": "Associez chaque tissu à sa densité capillaire approximative.",
-    "en": "Match each tissue with its approximate capillary density.",
-    "de": "Ordnen Sie jedem Gewebe seine ungefähre Kapillardichte zu."
+    "fr": "Associez chaque tissu à sa densité capillaire ou à sa surface d'échange approximative.",
+    "en": "Match each tissue with its approximate capillary density or exchange surface.",
+    "de": "Ordnen Sie jedem Gewebe seine ungefähre Kapillardichte bzw. Austauschfläche zu."
    },
    "pairs": [
     {
@@ -2593,9 +2778,9 @@
       "de": "Lunge"
      },
      "right": {
-      "fr": "≈ 3–4 m² de surface par gramme",
-      "en": "≈ 3–4 m² of surface per gram",
-      "de": "≈ 3–4 m² Oberfläche pro Gramm"
+      "fr": "≈ 3 500 cm² de surface par gramme, la plus grande",
+      "en": "≈ 3500 cm² of surface per gram, the largest",
+      "de": "≈ 3500 cm² Oberfläche pro Gramm, die größte"
      }
     },
     {
@@ -2623,14 +2808,14 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Les jonctions serrées de la barrière hémato-encéphalique bloquent la voie paracellulaire.",
-    "en": "Tight junctions of the blood–brain barrier block the paracellular route.",
-    "de": "Die Tight Junctions der Blut-Hirn-Schranke blockieren den parazellulären Weg."
+    "fr": "Les jonctions serrées de la barrière hémato-encéphalique bloquent la voie paracellulaire ; le glucose passe par le transporteur GLUT1 (diffusion facilitée, que le livre appelle « transport actif »).",
+    "en": "Tight junctions of the blood–brain barrier block the paracellular route; glucose uses the GLUT1 carrier (facilitated diffusion, which the book calls 'active transport').",
+    "de": "Die Tight Junctions der Blut-Hirn-Schranke blockieren den parazellulären Weg; Glukose nutzt den Carrier GLUT1 (erleichterte Diffusion, im Buch „aktiver Transport“ genannt)."
    },
    "statement": {
-    "fr": "Dans le cerveau, le glucose franchit l'endothélium capillaire grâce à un transport actif/spécifique plutôt que par simple diffusion paracellulaire.",
-    "en": "In the brain, glucose crosses capillary endothelium by active/specific transport rather than simple paracellular diffusion.",
-    "de": "Im Gehirn passiert Glukose das Kapillarendothel durch aktiven/spezifischen Transport statt durch einfache parazelluläre Diffusion."
+    "fr": "Dans le cerveau, le glucose franchit l'endothélium capillaire grâce à un transporteur spécifique plutôt que par simple diffusion paracellulaire.",
+    "en": "In the brain, glucose crosses capillary endothelium on a specific carrier rather than by simple paracellular diffusion.",
+    "de": "Im Gehirn passiert Glukose das Kapillarendothel über einen spezifischen Carrier statt durch einfache parazelluläre Diffusion."
    },
    "answer": true
   },
@@ -2725,9 +2910,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "L'extraction est la différence artério-veineuse rapportée à la concentration artérielle.",
-    "en": "Extraction is the arteriovenous difference divided by arterial concentration.",
-    "de": "Extraktion ist die arteriovenöse Differenz geteilt durch die arterielle Konzentration."
+    "fr": "L'extraction est la différence artério-veineuse rapportée à la concentration artérielle. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Extraction is the arteriovenous difference divided by arterial concentration. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "Extraktion ist die arteriovenöse Differenz geteilt durch die arterielle Konzentration. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Dans un muscle, la concentration artérielle de glucose est 5,0 mmol/l et la concentration veineuse 4,0 mmol/l. Calculez l'extraction (en %).",
@@ -2755,9 +2940,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Quantité échangée = débit × différence artério-veineuse.",
-    "en": "Amount exchanged = flow × arteriovenous difference.",
-    "de": "Ausgetauschte Menge = Fluss × arteriovenöse Differenz."
+    "fr": "Quantité échangée = débit × différence artério-veineuse. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Amount exchanged = flow × arteriovenous difference. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "Ausgetauschte Menge = Fluss × arteriovenöse Differenz. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un organe reçoit 300 ml/min de sang ; la différence artério-veineuse d'une substance vaut 0,04 mg/ml. Quelle quantité est captée par minute (mg/min) ?",
@@ -2887,9 +3072,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Attention au signe de Pi : soustraire une pression négative revient à l'ajouter.",
-    "en": "Watch the sign of Pi: subtracting a negative pressure means adding it.",
-    "de": "Achtung beim Vorzeichen von Pi: Einen negativen Druck abziehen heißt ihn addieren."
+    "fr": "Attention au signe de Pi : soustraire une pression négative revient à l'ajouter. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Watch the sign of Pi: subtracting a negative pressure means adding it. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "Achtung beim Vorzeichen von Pi: Einen negativen Druck abziehen heißt ihn addieren. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Capillaire : Pc = 4,2 kPa, Pi = −0,3 kPa, πp = 3,4 kPa, πi = 1,8 kPa. Calculez la pression nette de filtration (kPa).",
@@ -2917,9 +3102,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Une Pf négative signifie absorption, transitoire car πi va monter.",
-    "en": "A negative Pf means absorption, transient because πi will rise.",
-    "de": "Ein negatives Pf bedeutet Absorption, vorübergehend, da πi steigt."
+    "fr": "Une Pf négative signifie absorption, transitoire car πi va monter. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "A negative Pf means absorption, transient because πi will rise. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "Ein negatives Pf bedeutet Absorption, vorübergehend, da πi steigt. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Même capillaire, mais la pression capillaire tombe à 0,5 kPa lors d'une vasoconstriction intense (Pi = −0,3 ; πp = 3,4 ; πi = 1,8 kPa). Calculez Pf (kPa).",
@@ -3130,9 +3315,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Une fraction minuscule d'un débit énorme donne plusieurs litres par jour.",
-    "en": "A tiny fraction of a huge flow gives several litres a day.",
-    "de": "Ein winziger Anteil eines riesigen Flusses ergibt mehrere Liter pro Tag."
+    "fr": "Une fraction minuscule d'un débit énorme donne plusieurs litres par jour. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "A tiny fraction of a huge flow gives several litres a day. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "Ein winziger Anteil eines riesigen Flusses ergibt mehrere Liter pro Tag. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Si 0,15 % des 4 000 l de plasma qui traversent chaque jour les capillaires systémiques sont filtrés, quel volume (l/j) gagne l'interstitium ?",
@@ -3225,9 +3410,9 @@
    ],
    "why": [
     {
-     "fr": "Vrai (≈ 25 mmHg).",
-     "en": "True (≈ 25 mmHg).",
-     "de": "Richtig (≈ 25 mmHg)."
+     "fr": "Vrai (≈ 26 mmHg).",
+     "en": "True (≈ 26 mmHg).",
+     "de": "Richtig (≈ 26 mmHg)."
     },
     {
      "fr": "Faux : c'est l'albumine, petite et abondante.",
@@ -3262,9 +3447,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le produit Na⁺ × Cl⁻ est le même des deux côtés.",
-    "en": "The Na⁺ × Cl⁻ product is the same on both sides.",
-    "de": "Das Produkt Na⁺ × Cl⁻ ist auf beiden Seiten gleich."
+    "fr": "Le produit Na⁺ × Cl⁻ est le même des deux côtés. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "The Na⁺ × Cl⁻ product is the same on both sides. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "Das Produkt Na⁺ × Cl⁻ ist auf beiden Seiten gleich. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Équilibre de Donnan : côté I (protéines), [Na⁺] = 150 mmol/l ; côté II, [Na⁺] = [Cl⁻] = 147 mmol/l. Calculez [Cl⁻] côté I (mmol/l, 1 décimale).",
@@ -3530,14 +3715,14 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "D'après le cours, cerveau et moelle n'ont pas de drainage lymphatique ; le LCR remplit ce rôle.",
-    "en": "According to the course, brain and cord have no lymphatic drainage; CSF fills this role.",
-    "de": "Laut Kurs haben Gehirn und Rückenmark keine Lymphdrainage; der Liquor übernimmt diese Rolle."
+    "fr": "Le tissu nerveux central n'a pas de capillaires lymphatiques ; la circulation du LCR remplit ce rôle. (Depuis 2015, on connaît toutefois des lymphatiques dans les méninges.)",
+    "en": "Central nervous tissue has no lymphatic capillaries; CSF circulation fills this role. (Since 2015, however, lymphatics have been known in the meninges.)",
+    "de": "Das zentrale Nervengewebe hat keine Lymphkapillaren; die Liquorzirkulation übernimmt diese Rolle. (Seit 2015 kennt man allerdings Lymphgefäße in den Hirnhäuten.)"
    },
    "statement": {
-    "fr": "Le cerveau possède un réseau lymphatique classique drainé vers les ganglions cervicaux.",
-    "en": "The brain has a classic lymphatic network draining to the cervical nodes.",
-    "de": "Das Gehirn besitzt ein klassisches Lymphnetz mit Abfluss zu den Halslymphknoten."
+    "fr": "Le tissu du cerveau et de la moelle épinière contient des capillaires lymphatiques, comme la plupart des autres tissus.",
+    "en": "Brain and spinal cord tissue contains lymphatic capillaries, like most other tissues.",
+    "de": "Das Gewebe von Gehirn und Rückenmark enthält Lymphkapillaren wie die meisten anderen Gewebe."
    },
    "answer": false
   },
@@ -3786,6 +3971,435 @@
      }
     }
    ]
+  },
+  {
+   "id": "physio-31-0036",
+   "chapter": {
+    "fr": "Échange de solutés : diffusion et voies de passage",
+    "en": "Solute exchange: diffusion and routes",
+    "de": "Stoffaustausch: Diffusion und Wege"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Loi de Fick : la quantité diffusée croît avec la surface, le gradient de concentration et le coefficient de diffusion ; la diffusion ne consomme pas d'énergie.",
+    "en": "Fick's law: the amount diffused rises with area, concentration gradient and diffusion coefficient; diffusion uses no energy.",
+    "de": "Ficksches Gesetz: Die diffundierte Menge steigt mit Fläche, Konzentrationsgradient und Diffusionskoeffizient; Diffusion verbraucht keine Energie."
+   },
+   "stem": {
+    "fr": "D'après la loi de Fick, quelles modifications augmentent la quantité d'un soluté qui diffuse par unité de temps vers le tissu ?",
+    "en": "According to Fick's law, which changes increase the amount of a solute diffusing per unit time into the tissue?",
+    "de": "Welche Änderungen erhöhen nach dem Fickschen Gesetz die pro Zeiteinheit ins Gewebe diffundierende Stoffmenge?"
+   },
+   "options": [
+    {
+     "fr": "Perfuser deux fois plus de capillaires (surface doublée)",
+     "en": "Perfusing twice as many capillaries (doubled area)",
+     "de": "Doppelt so viele Kapillaren durchbluten (doppelte Fläche)"
+    },
+    {
+     "fr": "Creuser l'écart de concentration entre plasma et tissu",
+     "en": "Widening the concentration difference between plasma and tissue",
+     "de": "Den Konzentrationsunterschied zwischen Plasma und Gewebe vergrößern"
+    },
+    {
+     "fr": "Remplacer le soluté par une molécule nettement plus grosse",
+     "en": "Replacing the solute by a much larger molecule",
+     "de": "Den Stoff durch ein deutlich größeres Molekül ersetzen"
+    },
+    {
+     "fr": "Raccourcir la distance entre le capillaire et les cellules",
+     "en": "Shortening the distance between capillary and cells",
+     "de": "Den Abstand zwischen Kapillare und Zellen verkürzen"
+    },
+    {
+     "fr": "Fournir davantage d'ATP aux cellules endothéliales",
+     "en": "Supplying more ATP to the endothelial cells",
+     "de": "Den Endothelzellen mehr ATP zuführen"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : le flux est proportionnel à la surface A.",
+     "en": "True: flux is proportional to area A.",
+     "de": "Richtig: Der Fluss ist proportional zur Fläche A."
+    },
+    {
+     "fr": "Vrai : le gradient dC/dx est le moteur de la diffusion.",
+     "en": "True: the gradient dC/dx drives diffusion.",
+     "de": "Richtig: Der Gradient dC/dx treibt die Diffusion."
+    },
+    {
+     "fr": "Faux : le coefficient de diffusion diminue quand la taille augmente.",
+     "en": "False: the diffusion coefficient falls as size increases.",
+     "de": "Falsch: Der Diffusionskoeffizient sinkt mit zunehmender Größe."
+    },
+    {
+     "fr": "Vrai : pour un même écart de concentration, un trajet plus court donne un gradient plus raide.",
+     "en": "True: for the same concentration difference a shorter path gives a steeper gradient.",
+     "de": "Richtig: Bei gleichem Konzentrationsunterschied ergibt ein kürzerer Weg einen steileren Gradienten."
+    },
+    {
+     "fr": "Faux : la diffusion est passive.",
+     "en": "False: diffusion is passive.",
+     "de": "Falsch: Diffusion ist passiv."
+    }
+   ]
+  },
+  {
+   "id": "physio-31-0037",
+   "chapter": {
+    "fr": "Échange de liquide : les forces de Starling",
+    "en": "Fluid exchange: Starling forces",
+    "de": "Flüssigkeitsaustausch: Starling-Kräfte"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "σ ne pondère que le terme oncotique : avec σ < 1, les protéines retiennent un peu moins bien l'eau. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "σ weights only the oncotic term: with σ < 1 proteins hold water slightly less well. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "σ gewichtet nur den onkotischen Term: Bei σ < 1 halten Proteine das Wasser etwas schlechter zurück. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+   },
+   "prompt": {
+    "fr": "Capillaire : Pc = 3,0 kPa, Pi = −0,2 kPa, πp = 3,5 kPa, πi = 1,5 kPa, σ = 0,9. Calculez la pression motrice effective (Pc − Pi) − σ(πp − πi), en kPa.",
+    "en": "Capillary: Pc = 3.0 kPa, Pi = −0.2 kPa, πp = 3.5 kPa, πi = 1.5 kPa, σ = 0.9. Calculate the effective driving pressure (Pc − Pi) − σ(πp − πi), in kPa.",
+    "de": "Kapillare: Pc = 3,0 kPa, Pi = −0,2 kPa, πp = 3,5 kPa, πi = 1,5 kPa, σ = 0,9. Berechnen Sie den effektiven treibenden Druck (Pc − Pi) − σ(πp − πi) in kPa."
+   },
+   "answer": 1.4,
+   "unit": "kPa",
+   "tol": 0.03,
+   "steps": {
+    "fr": "(3,0 + 0,2) − 0,9 × (3,5 − 1,5) = 3,2 − 1,8 = 1,4 kPa : filtration.",
+    "en": "(3.0 + 0.2) − 0.9 × (3.5 − 1.5) = 3.2 − 1.8 = 1.4 kPa: filtration.",
+    "de": "(3,0 + 0,2) − 0,9 × (3,5 − 1,5) = 3,2 − 1,8 = 1,4 kPa: Filtration."
+   },
+   "derived": true
+  },
+  {
+   "id": "physio-31-0038",
+   "chapter": {
+    "fr": "Le système lymphatique : rôles et organisation",
+    "en": "The lymphatic system: roles and organisation",
+    "de": "Das Lymphsystem: Aufgaben und Aufbau"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Trois rôles : équilibre des liquides, défense immunitaire, absorption des graisses.",
+    "en": "Three roles: fluid balance, immune defence, fat absorption.",
+    "de": "Drei Aufgaben: Flüssigkeitshaushalt, Immunabwehr, Fettresorption."
+   },
+   "stem": {
+    "fr": "Quels rôles reviennent au système lymphatique ?",
+    "en": "Which roles belong to the lymphatic system?",
+    "de": "Welche Aufgaben hat das Lymphsystem?"
+   },
+   "options": [
+    {
+     "fr": "Rendre au sang le liquide filtré en excès dans les tissus",
+     "en": "Returning excess filtered tissue fluid to the blood",
+     "de": "Überschüssig filtrierte Gewebsflüssigkeit ins Blut zurückführen"
+    },
+    {
+     "fr": "Conduire les antigènes des tissus vers les ganglions",
+     "en": "Carrying antigens from tissues to the nodes",
+     "de": "Antigene aus dem Gewebe zu den Lymphknoten leiten"
+    },
+    {
+     "fr": "Prendre en charge les graisses absorbées dans l'intestin grêle",
+     "en": "Taking up fats absorbed in the small intestine",
+     "de": "Im Dünndarm resorbierte Fette aufnehmen"
+    },
+    {
+     "fr": "Livrer l'oxygène aux tissus pauvres en capillaires",
+     "en": "Delivering oxygen to tissues with few capillaries",
+     "de": "Kapillararme Gewebe mit Sauerstoff versorgen"
+    },
+    {
+     "fr": "Drainer le tissu du cerveau par un réseau de capillaires lymphatiques",
+     "en": "Draining brain tissue through a network of lymphatic capillaries",
+     "de": "Das Hirngewebe über ein Netz von Lymphkapillaren drainieren"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : sans ce retour, un œdème apparaît.",
+     "en": "True: without this return, oedema develops.",
+     "de": "Richtig: Ohne diesen Rückfluss entsteht ein Ödem."
+    },
+    {
+     "fr": "Vrai : toute lymphe traverse au moins un ganglion.",
+     "en": "True: all lymph passes through at least one node.",
+     "de": "Richtig: Jede Lymphe passiert mindestens einen Lymphknoten."
+    },
+    {
+     "fr": "Vrai : par les chylifères des villosités.",
+     "en": "True: via the lacteals of the villi.",
+     "de": "Richtig: über die Chylusgefäße der Zotten."
+    },
+    {
+     "fr": "Faux : la lymphe ne transporte pas l'oxygène vers les tissus.",
+     "en": "False: lymph does not carry oxygen to tissues.",
+     "de": "Falsch: Lymphe transportiert keinen Sauerstoff ins Gewebe."
+    },
+    {
+     "fr": "Faux : le tissu nerveux central n'a pas de capillaires lymphatiques.",
+     "en": "False: central nervous tissue has no lymphatic capillaries.",
+     "de": "Falsch: Das zentrale Nervengewebe hat keine Lymphkapillaren."
+    }
+   ]
+  },
+  {
+   "id": "physio-31-0039",
+   "chapter": {
+    "fr": "Échange de liquide : les forces de Starling",
+    "en": "Fluid exchange: Starling forces",
+    "de": "Flüssigkeitsaustausch: Starling-Kräfte"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Ce qui n'est pas repris dans les ganglions repart avec la lymphe efférente. Réponse déduite du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "What is not taken back in the nodes leaves with efferent lymph. Answer derived from the course (original numeric example, no worked answer in the book).",
+    "de": "Was nicht in den Lymphknoten aufgenommen wird, fließt mit der efferenten Lymphe ab. Antwort aus dem Kurs abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+   },
+   "prompt": {
+    "fr": "Chez un sujet, 5 l de liquide passent chaque jour des capillaires vers l'interstitium et 60 % de ce volume sont réabsorbés dans les ganglions lymphatiques. Quel volume rejoint le sang par la lymphe efférente (l/j) ?",
+    "en": "In one subject, 5 l of fluid pass daily from capillaries to the interstitium and 60% of this volume is reabsorbed in the lymph nodes. What volume returns to the blood with efferent lymph (l/day)?",
+    "de": "Bei einer Person gelangen täglich 5 l Flüssigkeit aus den Kapillaren ins Interstitium, 60 % davon werden in den Lymphknoten reabsorbiert. Welches Volumen kehrt mit der efferenten Lymphe ins Blut zurück (l/Tag)?"
+   },
+   "answer": 2,
+   "unit": "l/j",
+   "tol": 0.02,
+   "steps": {
+    "fr": "5 × (1 − 0,60) = 2 l par jour.",
+    "en": "5 × (1 − 0.60) = 2 l per day.",
+    "de": "5 × (1 − 0,60) = 2 l pro Tag."
+   },
+   "derived": true
+  },
+  {
+   "id": "physio-31-0040",
+   "chapter": {
+    "fr": "Les ganglions lymphatiques",
+    "en": "Lymph nodes",
+    "de": "Lymphknoten"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Afférents par la capsule, efférent par le hile ; anticorps = plasmocytes. Ce dernier point est déduit des connaissances générales (le livre l'attribue à tort aux macrophages).",
+    "en": "Afferents through the capsule, efferent through the hilum; antibodies = plasma cells. This last point is derived from general knowledge (the book wrongly attributes it to macrophages).",
+    "de": "Afferente Gefäße durch die Kapsel, efferentes durch den Hilus; Antikörper = Plasmazellen. Letzteres ist aus Allgemeinwissen abgeleitet (das Buch schreibt es fälschlich Makrophagen zu)."
+   },
+   "stem": {
+    "fr": "Concernant la structure d'un ganglion lymphatique :",
+    "en": "Regarding the structure of a lymph node:",
+    "de": "Zum Aufbau eines Lymphknotens:"
+   },
+   "options": [
+    {
+     "fr": "Le lymphatique efférent quitte le ganglion par le hile, près de l'artère et de la veine.",
+     "en": "The efferent lymphatic leaves the node at the hilum, next to the artery and vein.",
+     "de": "Das efferente Lymphgefäß verlässt den Knoten am Hilus neben Arterie und Vene."
+    },
+    {
+     "fr": "Les lymphatiques afférents entrent eux aussi par le hile.",
+     "en": "The afferent lymphatics also enter at the hilum.",
+     "de": "Auch die afferenten Lymphgefäße treten am Hilus ein."
+    },
+    {
+     "fr": "Dans la médullaire, les anticorps sont sécrétés par des plasmocytes.",
+     "en": "In the medulla, antibodies are secreted by plasma cells.",
+     "de": "Im Mark werden Antikörper von Plasmazellen sezerniert."
+    },
+    {
+     "fr": "Les plus gros ganglions atteignent environ 25 mm.",
+     "en": "The largest nodes reach about 25 mm.",
+     "de": "Die größten Lymphknoten erreichen etwa 25 mm."
+    },
+    {
+     "fr": "Un ganglion ne change pas de taille, même en cas d'infection.",
+     "en": "A node does not change size, even during infection.",
+     "de": "Ein Lymphknoten ändert seine Größe nicht, auch nicht bei Infektion."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : le hile livre passage à l'artère, à la veine et au lymphatique efférent.",
+     "en": "True: the hilum gives passage to the artery, vein and efferent lymphatic.",
+     "de": "Richtig: Durch den Hilus ziehen Arterie, Vene und efferentes Lymphgefäß."
+    },
+    {
+     "fr": "Faux : ils abordent la capsule et se jettent dans le sinus sous-capsulaire.",
+     "en": "False: they reach the capsule and open into the subcapsular sinus.",
+     "de": "Falsch: Sie erreichen die Kapsel und münden in den Randsinus."
+    },
+    {
+     "fr": "Vrai : les macrophages phagocytent, ils ne fabriquent pas d'anticorps.",
+     "en": "True: macrophages phagocytose; they do not make antibodies.",
+     "de": "Richtig: Makrophagen phagozytieren, sie bilden keine Antikörper."
+    },
+    {
+     "fr": "Vrai : de 1 mm pour les plus petits à 25 mm.",
+     "en": "True: from 1 mm for the smallest up to 25 mm.",
+     "de": "Richtig: von 1 mm bei den kleinsten bis 25 mm."
+    },
+    {
+     "fr": "Faux : il gonfle face à un antigène ou s'il est envahi par des cellules cancéreuses.",
+     "en": "False: it swells when meeting an antigen or when invaded by cancer cells.",
+     "de": "Falsch: Er schwillt bei Antigenkontakt oder Befall durch Krebszellen an."
+    }
+   ],
+   "derived": true
+  },
+  {
+   "id": "physio-31-0041",
+   "chapter": {
+    "fr": "Débit sanguin et transfert de solutés",
+    "en": "Blood flow and solute transfer",
+    "de": "Durchblutung und Stofftransfer"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un échange passif s'arrête à l'équilibre : la concentration veineuse rejoint au mieux celle du liquide interstitiel, sans passer en dessous.",
+    "en": "Passive exchange stops at equilibrium: venous concentration can at best reach the interstitial one, never go below it.",
+    "de": "Passiver Austausch endet im Gleichgewicht: Die venöse Konzentration erreicht bestenfalls die interstitielle, unterschreitet sie aber nicht."
+   },
+   "statement": {
+    "fr": "Quand un tissu capte passivement un soluté, la concentration veineuse de ce soluté peut descendre en dessous de sa concentration dans le liquide interstitiel.",
+    "en": "When a tissue takes up a solute passively, the venous concentration of that solute can fall below its concentration in interstitial fluid.",
+    "de": "Nimmt ein Gewebe einen Stoff passiv auf, kann dessen venöse Konzentration unter seine Konzentration in der interstitiellen Flüssigkeit sinken."
+   },
+   "answer": false
+  },
+  {
+   "id": "physio-31-0042",
+   "chapter": {
+    "fr": "Organisation de la microcirculation",
+    "en": "Organisation of the microcirculation",
+    "de": "Aufbau der Mikrozirkulation"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Globule rouge et capillaire ont presque le même diamètre : passage un par un, avec déformation due au profil de vitesse.",
+    "en": "Red cell and capillary have almost the same diameter: one-by-one passage, with deformation caused by the velocity profile.",
+    "de": "Erythrozyt und Kapillare haben fast denselben Durchmesser: Passage einzeln, mit Verformung durch das Geschwindigkeitsprofil."
+   },
+   "stem": {
+    "fr": "Dans un capillaire, les globules rouges :",
+    "en": "In a capillary, red blood cells:",
+    "de": "In einer Kapillare:"
+   },
+   "options": [
+    {
+     "fr": "ont un diamètre proche de celui du vaisseau.",
+     "en": "have a diameter close to that of the vessel.",
+     "de": "haben Erythrozyten einen Durchmesser nahe dem des Gefäßes."
+    },
+    {
+     "fr": "avancent l'un derrière l'autre.",
+     "en": "move one behind the other.",
+     "de": "bewegen sich Erythrozyten hintereinander."
+    },
+    {
+     "fr": "se déforment parce que le plasma va plus vite au centre que le long de la paroi.",
+     "en": "deform because plasma moves faster in the centre than along the wall.",
+     "de": "verformen sich Erythrozyten, weil das Plasma in der Mitte schneller fließt als an der Wand."
+    },
+    {
+     "fr": "sortent par les fentes intercellulaires pour apporter l'oxygène aux cellules.",
+     "en": "leave through the intercellular clefts to bring oxygen to the cells.",
+     "de": "treten Erythrozyten durch die Interzellularspalten aus, um Sauerstoff zu den Zellen zu bringen."
+    },
+    {
+     "fr": "sont freinés par le muscle lisse de la paroi capillaire.",
+     "en": "are slowed by the smooth muscle of the capillary wall.",
+     "de": "werden Erythrozyten von der glatten Muskulatur der Kapillarwand gebremst."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : 7–8 μm pour le globule, 5–8 μm pour le capillaire.",
+     "en": "True: 7–8 μm for the cell, 5–8 μm for the capillary.",
+     "de": "Richtig: 7–8 μm für die Zelle, 5–8 μm für die Kapillare."
+    },
+    {
+     "fr": "Vrai : en file indienne.",
+     "en": "True: in single file.",
+     "de": "Richtig: im Gänsemarsch."
+    },
+    {
+     "fr": "Vrai : d'où la forme en « parapluie ».",
+     "en": "True: hence the 'umbrella' shape.",
+     "de": "Richtig: daher die „Schirmform“."
+    },
+    {
+     "fr": "Faux : seul l'O₂ diffuse à travers la paroi ; les globules restent dans le vaisseau.",
+     "en": "False: only O₂ diffuses across the wall; the cells stay in the vessel.",
+     "de": "Falsch: Nur O₂ diffundiert durch die Wand; die Zellen bleiben im Gefäß."
+    },
+    {
+     "fr": "Faux : la paroi capillaire n'a pas de muscle lisse.",
+     "en": "False: the capillary wall has no smooth muscle.",
+     "de": "Falsch: Die Kapillarwand hat keine glatte Muskulatur."
+    }
+   ]
+  },
+  {
+   "id": "physio-31-0043",
+   "chapter": {
+    "fr": "Échange de liquide : les forces de Starling",
+    "en": "Fluid exchange: Starling forces",
+    "de": "Flüssigkeitsaustausch: Starling-Kräfte"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Sans ces phases, la filtration continue ferait gonfler l'interstitium plus vite.",
+    "en": "Without these phases, continuous filtration would swell the interstitium faster.",
+    "de": "Ohne diese Phasen würde die ständige Filtration das Interstitium schneller anschwellen lassen."
+   },
+   "front": {
+    "fr": "Quel rôle la vasomotricité joue-t-elle probablement dans l'équilibre des liquides tissulaires ?",
+    "en": "What role does vasomotion probably play in tissue fluid balance?",
+    "de": "Welche Rolle spielt die Vasomotion vermutlich im Gewebsflüssigkeitshaushalt?"
+   },
+   "back": {
+    "fr": "À chaque constriction artériolaire, Pc chute et Pf devient brièvement négative : un peu de liquide interstitiel est réabsorbé, ce qui limite son accumulation.",
+    "en": "With each arteriolar constriction Pc falls and Pf briefly turns negative: some interstitial fluid is reabsorbed, limiting its accumulation.",
+    "de": "Bei jeder Arteriolenkonstriktion fällt Pc und Pf wird kurz negativ: Etwas interstitielle Flüssigkeit wird reabsorbiert, was ihre Ansammlung begrenzt."
+   }
   }
  ]
 }

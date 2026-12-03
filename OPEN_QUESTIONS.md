@@ -213,3 +213,42 @@ None. (Blind solve matched the stored key on all 48 items; no item was opened in
 - S1 scale / §4.2 — mitochondrial diameter "about 0.2 μm" (book) is at the low end; 0.5–1 μm is more usual. Kept as the book's value. Recommendation: leave.
 - physio-04-0023 (order, cell crawling): agreed with the key, but the place of "Hydrolyse lente de l'ATP dans le filament" relative to "Fixation au substrat, traction" is not fixed by biology (both follow polymerisation); solved by guess. Possible rewording, not done.
 - physio-04-0006 option 3 (extrinsic proteins anchoring the cell to the extracellular matrix): agreed with the key, but hesitated — matrix anchoring is usually ascribed to integrins (intrinsic). Not changed.
+
+## physio-15 — L’oreille et les voies auditives
+
+- Item 0033 option 4 (Rinne with a 35 dB air–bone gap: fork "heard again" on the mastoid) — kept true, consistent with the course's rule; clinically the tuning-fork Rinne reverses only from roughly 20–30 dB of gap, so 35 dB is safely above. No change recommended.
+- S2 / summary: the book's "27-fold ≈ 29 dB" (21 × 1.3 = 27.3 → 28.6 dB) is kept as printed; rounding only, not an erratum.
+
+## physio-31 — Chapitre 31 — La microcirculation et le système lymphatique
+
+- Fig. 31.1 labels "34 cmH₂O (env. 330 Pa)" and "15 cmH₂O (env. 150 Pa)": the Pa equivalents are a factor 10 too small (34 cmH₂O ≈ 3.3 kPa), but they come from garbled figure text only → no erratum per the rules. The lesson SVG shows only the cmH₂O values. Recommendation: leave.
+- Share of filtrate reabsorbed in lymph nodes: "half to two-thirds" (§31.4) vs "half" (§31.5, experimental). Lesson gives both in their places. Recommendation: leave, compatible approximations.
+- §31.3 "outside the brain, solute exchange is entirely passive" while protein passage is attributed to vesicular transport (which needs cell energy): kept as the book's simplification (lesson and item 0006 option 4). Options: add an "imprecise" erratum / leave. Recommendation: leave.
+- Germinal centres described as containing "memory B cells" (they are sites of B-cell proliferation and selection that generate memory and plasma cells): lesson and item 0035 follow the book. Recommendation: leave (acceptable first-year simplification).
+- Erratum 1 relies on a remembered reference value; if the coordinator prefers, downgrade its kind from "error" to "imprecise" — the order-of-magnitude argument stands either way.
+
+## physio-07 — Les cellules nerveuses et leurs connexions
+
+- §7.5 numbered list of neuromuscular steps: step "6" is printed before step "5" in the converted source. Almost certainly a layout/conversion artefact, so no erratum; the lesson and item 0045 use the logical order. Recommendation: leave.
+- §7.5 / S8 and item 0050 option 1: the book says the end-plate region itself becomes "less sensitive" to ACh after denervation. I could not confirm or refute this; kept as the book's statement (key: true). Options: leave / mark the option derived / drop the claim. Recommendation: leave until checked against a reference.
+- §7.3 / S3: the book explains the relative refractory period only by sodium channels not all having recovered; the usual account also involves the still-raised potassium conductance. Not wrong, only incomplete. Recommendation: leave.
+- Table 7.1 vs text: C fibres 0.5–2.0 m/s in the table, "less than 0.5 m/s" for small unmyelinated fibres in the text, and 1–1.5 m/s in the caption of fig. 7.9. The lesson gives each value where the book gives it. Recommendation: leave (ranges overlap).
+- Key-terms list: threshold described as "a depolarisation of the membrane potential of about −55 mV" (ambiguous wording: −55 mV is the potential reached, not the size of the depolarisation). The lesson says it correctly. Recommendation: leave.
+- Item 0056 (card) asks for "three agents" and the back lists four (three viruses and tetanus toxin). Harmless. Recommendation: leave.
+
+## physio-08 — Chapitre 8 — Les muscles
+
+- Box 8.3, phase 2 — the book lists IK1 among the outward K⁺ currents activated during the plateau; in standard electrophysiology IK1 conducts little at plateau potentials and contributes to late phase 3 and rest. The lesson table (S14) follows the book. Options: leave / add an "imprecise" erratum. Recommendation: leave (too fine for first year).
+- §8.6 — smooth-muscle action potentials of bladder and ureter said to depend on Na⁺ entry "as in skeletal muscle"; much of the literature describes mainly Ca²⁺-dependent action potentials there. Lesson and item 0057 do not test this point. Recommendation: leave, do not add a question on it.
+- §8.4 summary / key terms — type 2 fibres said to "fatigue quickly" without distinguishing 2A (fairly fatigue-resistant in the body text). The lesson teaches the 2A/2B distinction. Recommendation: leave, no erratum.
+- §8.3 — ATP concentration "about 3 mmol/L" is on the low side of usual textbook values (≈ 5–8 mmol/kg); kept as the book states. Recommendation: leave.
+
+## physio-32 — Introduction au système respiratoire
+
+- Box 32.2, STPD worked example — the book says "same ambient temperature and pressure as the previous example" (which was 20 °C = 293 K), but the formula image appears to use 298 K and gives 0.89 L (with 293 K it would be 0.90 L). The numbers exist only inside a `<!-- picture text -->` block (garbled OCR), so no erratum was recorded. Options: (a) genuine slip in the book (298 instead of 293), (b) OCR artefact. Recommendation: check the printed page 529; if it prints 298, add an erratum (kind inconsistency) with a callout after the STPD formula in section 4 of the lesson.
+- Box 32.2 title says "BTPS → STPD" while its content converts ATP → BTPS and ATP → STPD; purely a heading issue, not recorded.
+- §32.2 respiratory quotient — the book uses "quotient respiratoire (R)" for the ratio measured at the mouth and "quotient respiratoire métabolique (QR)" for the tissue value (English: respiratory exchange ratio vs respiratory quotient). Left as is, since French usage accepts both; no erratum.
+- Facts possibly dated: Avogadro constant and pleural drainage, as stated above (both from memory).
+- physio-32-0007 — the prompt does not give PH₂O at 37 °C (the book itself uses 6.2, 6 and 6.3 kPa); with 6.3 the result is 0.672 L and the stored answer agrees within tolerance, so left unchanged.
+- (coordinator) physio-32-0029: tolerance restored to 0.02 — the app applies tol as a relative margin, so 18.648 is accepted; the blind-check script had wrongly treated it as absolute (script fixed).
+- (coordinator) physio-32-0007: prompt now gives PH₂O at 37 °C (6.2 kPa), which the BTPS conversion needs; answer 0.672 L unchanged.

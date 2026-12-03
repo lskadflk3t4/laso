@@ -756,6 +756,15 @@
        "en": "Going further: in skeletal muscle, the T-tubule voltage sensor (dihydropyridine receptor, L-type Ca²⁺ channel) is mechanically coupled to the reticulum release channel (ryanodine receptor RyR1); entry of extracellular Ca²⁺ is not required.",
        "de": "Vertiefung: Im Skelettmuskel ist der Spannungssensor des T-Tubulus (Dihydropyridinrezeptor, L-Typ-Ca²⁺-Kanal) mechanisch an den Freisetzungskanal des Retikulums (Ryanodinrezeptor RyR1) gekoppelt; ein Einstrom von extrazellulärem Ca²⁺ ist nicht nötig."
       }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre parle de canaux Ca²⁺ « voltage-dépendants » du réticulum sarcoplasmique. En réalité, la membrane du réticulum ne « voit » pas le potentiel d’action : le capteur de voltage est dans le tubule T (récepteur aux dihydropyridines) et il ouvre mécaniquement le canal du réticulum (récepteur à la ryanodine RyR1).",
+       "en": "⚠ Erratum: the book speaks of ‘voltage-gated’ Ca²⁺ channels of the sarcoplasmic reticulum. In fact the reticulum membrane does not ‘see’ the action potential: the voltage sensor is in the T tubule (dihydropyridine receptor) and mechanically opens the reticulum channel (ryanodine receptor RyR1).",
+       "de": "⚠ Erratum: Das Buch spricht von „spannungsabhängigen“ Ca²⁺-Kanälen des sarkoplasmatischen Retikulums. Tatsächlich „sieht“ die Retikulummembran das Aktionspotenzial nicht: Der Spannungssensor liegt im T-Tubulus (Dihydropyridinrezeptor) und öffnet mechanisch den Kanal des Retikulums (Ryanodinrezeptor RyR1)."
+      }
      }
     ]
    },
@@ -903,7 +912,7 @@
        "en": "Active tension versus sarcomere length",
        "de": "Aktive Spannung in Abhängigkeit von der Sarkomerlänge"
       },
-      "svg": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"190\" x2=\"570\" y2=\"190\"/><line class=\"s\" x1=\"60\" y1=\"190\" x2=\"60\" y2=\"20\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"3\" points=\"110,190 168,94 227,30 268,30 502,190\"/><circle class=\"f3\" cx=\"168\" cy=\"94\" r=\"5\"/><circle class=\"f3\" cx=\"247\" cy=\"30\" r=\"5\"/><circle class=\"f3\" cx=\"502\" cy=\"190\" r=\"5\"/><text class=\"tm\" x=\"100\" y=\"208\" font-size=\"12\">1,5</text><text class=\"tm\" x=\"215\" y=\"208\" font-size=\"12\">2,0–2,25</text><text class=\"tm\" x=\"490\" y=\"208\" font-size=\"12\">3,65</text><text class=\"t\" x=\"230\" y=\"235\" font-size=\"13\" data-k=\"x\"></text><text class=\"t\" x=\"8\" y=\"16\" font-size=\"13\" data-k=\"y\"></text><text class=\"t\" x=\"280\" y=\"40\" font-size=\"12\" data-k=\"opt\"></text><text class=\"t\" x=\"70\" y=\"80\" font-size=\"12\" data-k=\"short\"></text><text class=\"t\" x=\"380\" y=\"150\" font-size=\"12\" data-k=\"long\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 250\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"190\" x2=\"570\" y2=\"190\"/><line class=\"s\" x1=\"60\" y1=\"190\" x2=\"60\" y2=\"20\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"3\" points=\"68,190 137,70 201,30 247,30 502,190\"/><circle class=\"f3\" cx=\"137\" cy=\"70\" r=\"5\"/><circle class=\"f3\" cx=\"224\" cy=\"30\" r=\"5\"/><circle class=\"f3\" cx=\"502\" cy=\"190\" r=\"5\"/><text class=\"tm\" x=\"56\" y=\"208\" font-size=\"12\">1,27</text><text class=\"tm\" x=\"198\" y=\"208\" font-size=\"12\">2,0–2,25</text><text class=\"tm\" x=\"490\" y=\"208\" font-size=\"12\">3,65</text><text class=\"t\" x=\"230\" y=\"235\" font-size=\"13\" data-k=\"x\"></text><text class=\"t\" x=\"8\" y=\"16\" font-size=\"13\" data-k=\"y\"></text><text class=\"t\" x=\"280\" y=\"40\" font-size=\"12\" data-k=\"opt\"></text><text class=\"t\" x=\"150\" y=\"150\" font-size=\"12\" data-k=\"short\"></text><text class=\"t\" x=\"395\" y=\"95\" font-size=\"12\" data-k=\"long\"></text></svg>",
       "labels": {
        "x": {
         "fr": "longueur du sarcomère (µm)",
@@ -932,9 +941,9 @@
        }
       },
       "caption": {
-       "fr": "Courbe schématique : plateau vers 2,0–2,25 µm, tension nulle vers 3,65 µm quand les filaments ne se recouvrent plus.",
-       "en": "Schematic curve: plateau around 2.0–2.25 µm, zero tension near 3.65 µm when filaments no longer overlap.",
-       "de": "Schematische Kurve: Plateau bei etwa 2,0–2,25 µm, keine Spannung bei etwa 3,65 µm, wenn sich die Filamente nicht mehr überlappen."
+       "fr": "Courbe schématique : la tension apparaît vers 1,27 µm, plateau vers 2,0–2,25 µm, tension nulle vers 3,65 µm quand les filaments ne se recouvrent plus.",
+       "en": "Schematic curve: tension appears near 1.27 µm, plateau around 2.0–2.25 µm, zero tension near 3.65 µm when the filaments no longer overlap.",
+       "de": "Schematische Kurve: Spannung ab etwa 1,27 µm, Plateau bei etwa 2,0–2,25 µm, keine Spannung bei etwa 3,65 µm, wenn sich die Filamente nicht mehr überlappen."
       }
      },
      {
@@ -973,14 +982,30 @@
      },
      {
       "t": "formula",
-      "expr": "phosphocréatine + ADP + H⁺ ⇌ créatine + ATP",
+      "expr": "PCr + ADP + H⁺ ⇌ Cr + ATP",
       "where": [
        {
-        "sym": "créatine kinase",
+        "sym": "PCr",
         "text": {
-         "fr": "enzyme qui catalyse le transfert du phosphate (CK, créatine phosphokinase)",
-         "en": "enzyme catalysing the phosphate transfer (CK, creatine phosphokinase)",
-         "de": "Enzym, das die Phosphatübertragung katalysiert (CK, Kreatinphosphokinase)"
+         "fr": "phosphocréatine (créatine phosphate)",
+         "en": "phosphocreatine (creatine phosphate)",
+         "de": "Kreatinphosphat (Phosphokreatin)"
+        }
+       },
+       {
+        "sym": "Cr",
+        "text": {
+         "fr": "créatine",
+         "en": "creatine",
+         "de": "Kreatin"
+        }
+       },
+       {
+        "sym": "CK",
+        "text": {
+         "fr": "créatine kinase (créatine phosphokinase) : l’enzyme qui catalyse ce transfert de phosphate",
+         "en": "creatine kinase (creatine phosphokinase): the enzyme catalysing this phosphate transfer",
+         "de": "Kreatinkinase (Kreatinphosphokinase): das Enzym, das diese Phosphatübertragung katalysiert"
         }
        }
       ],
@@ -1681,14 +1706,30 @@
      },
      {
       "t": "formula",
-      "expr": "Rendement (%) = 100 × travail réalisé / énergie dépensée pour la tâche",
+      "expr": "η (%) = 100 × W / E",
       "where": [
        {
-        "sym": "énergie dépensée",
+        "sym": "η",
         "text": {
-         "fr": "augmentation de la dépense métabolique due aux muscles qui travaillent",
-         "en": "rise in metabolic expenditure due to the working muscles",
-         "de": "Zunahme des Energieumsatzes durch die arbeitenden Muskeln"
+         "fr": "rendement mécanique",
+         "en": "mechanical efficiency",
+         "de": "mechanischer Wirkungsgrad"
+        }
+       },
+       {
+        "sym": "W",
+        "text": {
+         "fr": "travail réalisé",
+         "en": "work done",
+         "de": "geleistete Arbeit"
+        }
+       },
+       {
+        "sym": "E",
+        "text": {
+         "fr": "énergie dépensée pour la tâche = augmentation de la dépense métabolique due aux muscles qui travaillent",
+         "en": "energy spent on the task = rise in metabolic expenditure due to the working muscles",
+         "de": "für die Aufgabe aufgewendete Energie = Zunahme des Energieumsatzes durch die arbeitenden Muskeln"
         }
        }
       ],
@@ -1705,6 +1746,15 @@
        "fr": "Force maximale (isométrique) ≠ puissance maximale (≈ 1/3 de la vitesse maximale). En isométrique, le muscle consomme de l’énergie mais son rendement mécanique est nul.",
        "en": "Maximal force (isometric) ≠ maximal power (≈ 1/3 of maximal velocity). In isometric contraction the muscle uses energy but its mechanical efficiency is zero.",
        "de": "Maximale Kraft (isometrisch) ≠ maximale Leistung (≈ 1/3 der Maximalgeschwindigkeit). Isometrisch verbraucht der Muskel Energie, sein mechanischer Wirkungsgrad ist aber null."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre écrit qu’un muscle « se raccourcit de façon isométrique ». C’est une contradiction dans les termes : en isométrique, le muscle développe une tension SANS se raccourcir (longueur constante).",
+       "en": "⚠ Erratum: the book writes that a muscle ‘shortens isometrically’. This is a contradiction in terms: in an isometric contraction the muscle develops tension WITHOUT shortening (constant length).",
+       "de": "⚠ Erratum: Das Buch schreibt, ein Muskel „verkürze sich isometrisch“. Das ist ein Widerspruch in sich: Isometrisch entwickelt der Muskel Spannung OHNE Verkürzung (gleichbleibende Länge)."
       }
      }
     ]
@@ -1758,6 +1808,15 @@
      },
      {
       "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre qualifie ces ≈ 60 N·cm⁻² de force « isotonique » maximale. Or la force maximale s’obtient en contraction isométrique (vitesse nulle sur la courbe force-vitesse) : il faut lire force isométrique maximale par cm² de section.",
+       "en": "⚠ Erratum: the book calls these ≈ 60 N·cm⁻² a maximal ‘isotonic’ force. Maximal force is obtained in isometric contraction (zero velocity on the force–velocity curve): read maximal isometric force per cm² of cross-section.",
+       "de": "⚠ Erratum: Das Buch nennt diese ≈ 60 N·cm⁻² eine maximale „isotonische“ Kraft. Die Maximalkraft wird jedoch isometrisch erreicht (Geschwindigkeit null auf der Kraft-Geschwindigkeits-Kurve): gemeint ist die maximale isometrische Kraft pro cm² Querschnitt."
+      }
+     },
+     {
+      "t": "callout",
       "kind": "trap",
       "text": {
        "fr": "Hypertrophie d’entraînement = plus de myofibrilles par fibre, PAS plus de fibres.",
@@ -1783,8 +1842,16 @@
      },
      {
       "t": "formula",
-      "expr": "v(muscle) = N(sarcomères en série) × Δl(sarcomère) / t",
+      "expr": "v = N × Δl / t",
       "where": [
+       {
+        "sym": "v",
+        "text": {
+         "fr": "vitesse de raccourcissement du muscle",
+         "en": "shortening velocity of the muscle",
+         "de": "Verkürzungsgeschwindigkeit des Muskels"
+        }
+       },
        {
         "sym": "N",
         "text": {
@@ -1962,9 +2029,9 @@
          },
          {
           "label": {
-           "fr": "Enzymatiques : McArdle, hyperthermie maligne",
-           "en": "Enzyme defects: McArdle, malignant hyperthermia",
-           "de": "Enzymdefekte: McArdle, maligne Hyperthermie"
+           "fr": "Métaboliques : McArdle (enzyme), hyperthermie maligne (canal RyR1)",
+           "en": "Metabolic: McArdle (enzyme), malignant hyperthermia (RyR1 channel)",
+           "de": "Metabolisch: McArdle (Enzym), maligne Hyperthermie (RyR1-Kanal)"
           }
          }
         ]
@@ -2026,11 +2093,29 @@
         "de": "Kanalopathien (selten): Episoden mit Tonusverlust. Hypokaliämische periodische Lähmung (Plasma-K⁺ < 3 mmol/L; häufigster Defekt: dihydropyridinsensitiver L-Typ-Ca²⁺-Kanal). Hyperkaliämische periodische Lähmung (K⁺ > 5 mmol/L; Mutation eines spannungsabhängigen Na⁺-Kanals)."
        },
        {
-        "fr": "Déficits enzymatiques : maladie de McArdle (phosphorylase musculaire déficiente, le glycogène du muscle ne peut pas fournir de glucose) ; hyperthermie maligne (rigidité généralisée et forte fièvre déclenchées par certains anesthésiques généraux, par défaut du récepteur à la ryanodine qui libère le Ca²⁺ du réticulum).",
-        "en": "Enzyme deficits: McArdle disease (deficient muscle phosphorylase, muscle glycogen cannot supply glucose); malignant hyperthermia (generalised rigidity and high fever triggered by certain general anaesthetics, due to a defect of the ryanodine receptor that releases Ca²⁺ from the reticulum).",
-        "de": "Enzymdefekte: McArdle-Krankheit (Mangel an Muskelphosphorylase, Muskelglykogen kann keine Glucose liefern); maligne Hyperthermie (generalisierte Rigidität und hohes Fieber, ausgelöst durch bestimmte Allgemeinanästhetika, durch Defekt des Ryanodinrezeptors, der Ca²⁺ aus dem Retikulum freisetzt)."
+        "fr": "Troubles métaboliques : maladie de McArdle (phosphorylase musculaire déficiente, le glycogène du muscle ne peut pas fournir de glucose) ; hyperthermie maligne (rigidité généralisée et forte fièvre déclenchées par certains anesthésiques généraux, par défaut du récepteur à la ryanodine qui libère le Ca²⁺ du réticulum).",
+        "en": "Metabolic disorders: McArdle disease (deficient muscle phosphorylase, muscle glycogen cannot supply glucose); malignant hyperthermia (generalised rigidity and high fever triggered by certain general anaesthetics, due to a defect of the ryanodine receptor that releases Ca²⁺ from the reticulum).",
+        "de": "Stoffwechselstörungen: McArdle-Krankheit (Mangel an Muskelphosphorylase, Muskelglykogen kann keine Glucose liefern); maligne Hyperthermie (generalisierte Rigidität und hohes Fieber, ausgelöst durch bestimmte Allgemeinanästhetika, durch Defekt des Ryanodinrezeptors, der Ca²⁺ aus dem Retikulum freisetzt)."
        }
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre place la mutation de la forme hyperkaliémique « dans la jonction neuromusculaire ». En réalité, elle touche le canal Na⁺ voltage-dépendant du sarcolemme de la fibre musculaire (Nav1.4), sur toute la fibre : c’est une canalopathie de la membrane musculaire, pas une maladie de la jonction.",
+       "en": "⚠ Erratum: the book places the mutation of the hyperkalaemic form ‘in the neuromuscular junction’. In fact it affects the voltage-gated Na⁺ channel of the muscle fibre sarcolemma (Nav1.4), all along the fibre: a channelopathy of the muscle membrane, not a junction disease.",
+       "de": "⚠ Erratum: Das Buch verortet die Mutation der hyperkaliämischen Form „in der neuromuskulären Endplatte“. Tatsächlich betrifft sie den spannungsabhängigen Na⁺-Kanal des Sarkolemms der Muskelfaser (Nav1.4) entlang der ganzen Faser: eine Kanalopathie der Muskelmembran, keine Endplattenerkrankung."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre classe l’hyperthermie maligne dans le groupe des déficits enzymatiques, avec McArdle. Son mécanisme (qu’il décrit correctement) est un défaut du récepteur à la ryanodine RyR1, qui est un canal Ca²⁺ et non une enzyme : c’est donc plutôt une canalopathie.",
+       "en": "⚠ Erratum: the book files malignant hyperthermia under enzyme deficiencies, with McArdle disease. Its mechanism (correctly described there) is a defect of the ryanodine receptor RyR1, which is a Ca²⁺ channel and not an enzyme: it is really a channelopathy.",
+       "de": "⚠ Erratum: Das Buch ordnet die maligne Hyperthermie zusammen mit McArdle den Enzymdefekten zu. Ihr (dort richtig beschriebener) Mechanismus ist ein Defekt des Ryanodinrezeptors RyR1, eines Ca²⁺-Kanals und keines Enzyms: Es handelt sich eher um eine Kanalopathie."
+      }
      },
      {
       "t": "callout",
@@ -2244,6 +2329,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre attribue au nœud AV un temps de montée « rapide ». En réalité, les cellules du nœud AV, comme celles du nœud SA, ont une montée lente dépendante du Ca²⁺ ; c’est pour cela que la conduction y est ralentie. Le tableau ci-dessus donne la version correcte.",
+       "en": "⚠ Erratum: the book gives the AV node a ‘rapid’ upstroke. In fact AV-node cells, like SA-node cells, have a slow Ca²⁺-dependent upstroke; that is why conduction is slowed there. The table above gives the correct version.",
+       "de": "⚠ Erratum: Das Buch schreibt dem AV-Knoten einen „schnellen“ Aufstrich zu. Tatsächlich haben AV-Knoten-Zellen wie Sinusknotenzellen einen langsamen, Ca²⁺-abhängigen Aufstrich; deshalb ist die Überleitung dort verzögert. Die Tabelle oben zeigt die richtige Fassung."
+      }
+     },
+     {
       "t": "scale",
       "title": {
        "fr": "Durée des potentiels d’action",
@@ -2339,6 +2433,15 @@
        "fr": "Vers −50 mV s’ouvrent des canaux Ca²⁺ de type T, qui accélèrent la dépolarisation, puis des canaux Ca²⁺ de type L : la phase de montée est due au Ca²⁺ (pas au Na⁺, contrairement aux myocytes auriculaires et ventriculaires). Comme le potentiel d’équilibre du Ca²⁺ est positif, le potentiel s’inverse. Ensuite la perméabilité au Ca²⁺ diminue et celle au K⁺ augmente (courants IKr et IKs) : la membrane se repolarise vers −60 mV, ce qui réactive If, et le cycle recommence. Dans les cellules pacemaker, il n’y a pas de phase 1.",
        "en": "Near −50 mV, T-type Ca²⁺ channels open and speed up depolarisation, then L-type Ca²⁺ channels: the upstroke is due to Ca²⁺ (not Na⁺, unlike atrial and ventricular myocytes). Since the Ca²⁺ equilibrium potential is positive, the potential reverses. Then Ca²⁺ permeability falls and K⁺ permeability rises (IKr and IKs currents): the membrane repolarises towards −60 mV, which reactivates If, and the cycle repeats. Pacemaker cells have no phase 1.",
        "de": "Um −50 mV öffnen sich T-Typ-Ca²⁺-Kanäle, die die Depolarisation beschleunigen, dann L-Typ-Ca²⁺-Kanäle: Der Aufstrich beruht auf Ca²⁺ (nicht auf Na⁺, anders als bei Vorhof- und Ventrikelmyozyten). Da das Ca²⁺-Gleichgewichtspotenzial positiv ist, kehrt sich das Potenzial um. Dann sinkt die Ca²⁺- und steigt die K⁺-Leitfähigkeit (Ströme IKr und IKs): Die Membran repolarisiert gegen −60 mV, If wird reaktiviert, und der Zyklus beginnt neu. Schrittmacherzellen haben keine Phase 1."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : dans sa liste de concepts clés, le livre écrit que la « descente » du potentiel d’action du nœud SA est lente et due au calcium. Il faut lire la montée : une entrée de Ca²⁺ dépolarise ; la descente (repolarisation) est due aux courants K⁺ sortants.",
+       "en": "⚠ Erratum: in its key-concept list the book writes that the ‘downstroke’ of the SA-node action potential is slow and due to calcium. Read upstroke: Ca²⁺ entry depolarises; the downstroke (repolarisation) is due to outward K⁺ currents.",
+       "de": "⚠ Erratum: In der Liste der Schlüsselbegriffe schreibt das Buch, der „Abfall“ des Sinusknoten-Aktionspotenzials sei langsam und calciumbedingt. Gemeint ist der Aufstrich: Ca²⁺-Einstrom depolarisiert; der Abfall (Repolarisation) beruht auf auswärts gerichteten K⁺-Strömen."
       }
      },
      {
@@ -3058,6 +3161,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre situe le myomètre à « la face interne » de l’utérus. La couche interne est l’endomètre (muqueuse) ; le myomètre est la couche musculaire moyenne de la paroi.",
+       "en": "⚠ Erratum: the book places the myometrium on the ‘inner surface’ of the uterus. The inner layer is the endometrium (mucosa); the myometrium is the middle, muscular layer of the wall.",
+       "de": "⚠ Erratum: Das Buch verlegt das Myometrium an die „Innenseite“ des Uterus. Die innere Schicht ist das Endometrium (Schleimhaut); das Myometrium ist die mittlere, muskuläre Wandschicht."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Muscle lisse multi-unitaire : il ne se contracte pas spontanément et dépend de ses nerfs moteurs, organisés en unités motrices comme le muscle squelettique mais plus diffuses. Exemples : muscles intrinsèques de l’œil (iris), muscles arrecteurs des poils, muscle lisse des gros vaisseaux. La frontière n’est pas stricte : certaines artères et veines ont une activité spontanée tout en répondant aux nerfs sympathiques.",
@@ -3227,6 +3339,15 @@
        "fr": "La régulation diffère aussi : les filaments fins n’ont pas de troponine. Dans la plupart des muscles lisses, le Ca²⁺ se lie à la calmoduline ; le complexe Ca²⁺-calmoduline active la kinase des chaînes légères de myosine (MLCK), qui phosphoryle les chaînes légères régulatrices : les têtes de myosine peuvent alors former des ponts avec l’actine. Dans d’autres muscles lisses, des protéines du filament fin comme la caldesmone interviennent de façon plus complexe. La myosine lisse hydrolyse lentement l’ATP, d’où une contraction lente mais économe : de la tension est maintenue longtemps pour peu d’énergie. Quand le Ca²⁺ baisse, la MLCK s’arrête et une phosphatase (phosphatase des chaînes légères de myosine) déphosphoryle la myosine : relaxation.",
        "en": "Regulation also differs: thin filaments have no troponin. In most smooth muscles Ca²⁺ binds calmodulin; the Ca²⁺–calmodulin complex activates myosin light-chain kinase (MLCK), which phosphorylates the regulatory light chains: myosin heads can then form bridges with actin. In other smooth muscles, thin-filament proteins such as caldesmon act in a more complex way. Smooth myosin hydrolyses ATP slowly, hence a slow but economical contraction: tension is kept up for long at little energy cost. When Ca²⁺ falls, MLCK stops and a phosphatase (myosin light-chain phosphatase) dephosphorylates myosin: relaxation.",
        "de": "Auch die Regulation unterscheidet sich: Die dünnen Filamente besitzen kein Troponin. In den meisten glatten Muskeln bindet Ca²⁺ an Calmodulin; der Ca²⁺-Calmodulin-Komplex aktiviert die Myosin-Leichtketten-Kinase (MLCK), die die regulatorischen leichten Ketten phosphoryliert: Dann können die Myosinköpfe Brücken mit Aktin bilden. In anderen glatten Muskeln wirken Proteine des dünnen Filaments wie Caldesmon auf komplexere Weise mit. Glattes Myosin hydrolysiert ATP langsam; daher ist die Kontraktion langsam, aber sparsam: Spannung wird lange mit wenig Energie gehalten. Sinkt Ca²⁺, stoppt die MLCK, und eine Phosphatase (Myosin-Leichtketten-Phosphatase) dephosphoryliert das Myosin: Erschlaffung."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre écrit que la baisse du Ca²⁺ conduit à la déphosphorylation de la KINASE des chaînes légères de myosine. C’est le substrat qui est déphosphorylé : la phosphatase retire le phosphate des chaînes légères de myosine, tandis que la kinase s’arrête faute de Ca²⁺-calmoduline.",
+       "en": "⚠ Erratum: the book writes that the fall in Ca²⁺ leads to dephosphorylation of myosin light-chain KINASE. It is the substrate that is dephosphorylated: the phosphatase removes the phosphate from the myosin light chains, while the kinase stops for lack of Ca²⁺–calmodulin.",
+       "de": "⚠ Erratum: Das Buch schreibt, der Ca²⁺-Abfall führe zur Dephosphorylierung der Myosin-Leichtketten-KINASE. Dephosphoryliert wird das Substrat: Die Phosphatase entfernt das Phosphat von den leichten Myosinketten, während die Kinase mangels Ca²⁺-Calmodulin stoppt."
       }
      },
      {
@@ -3540,6 +3661,15 @@
        "fr": "Modélisons une vessie sphérique contenant 400 mL : sa circonférence est d’environ 29 cm. Pour qu’il ne reste que 1 % du volume (4 mL), la circonférence doit tomber à environ 6 cm, soit un raccourcissement d’environ 80 % : seul le muscle lisse en est capable. Avec un raccourcissement maximal d’environ 30 % (muscle strié), le volume ne pourrait descendre qu’à 0,7³ ≈ 34 % du volume initial : il resterait plus de 100 mL d’urine après la miction.",
        "en": "Model a spherical bladder holding 400 mL: its circumference is about 29 cm. For only 1 % of the volume (4 mL) to remain, the circumference must fall to about 6 cm, a shortening of about 80 %: only smooth muscle can do this. With a maximal shortening of about 30 % (striated muscle), volume could only fall to 0.7³ ≈ 34 % of the initial volume: over 100 mL of urine would remain after voiding.",
        "de": "Man modelliert eine kugelförmige Blase mit 400 mL: Ihr Umfang beträgt etwa 29 cm. Damit nur 1 % des Volumens (4 mL) verbleibt, muss der Umfang auf etwa 6 cm sinken, eine Verkürzung um etwa 80 %: Das schafft nur glatte Muskulatur. Bei maximal etwa 30 % Verkürzung (quergestreifter Muskel) könnte das Volumen nur auf 0,7³ ≈ 34 % sinken: Nach der Miktion blieben über 100 mL Urin zurück."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Erratum : le livre conclut qu’avec 30 % de raccourcissement le contenu ne diminuerait que d’environ 70 % et qu’il resterait environ 120 mL. Le calcul exact avec le cube donne 0,7³ ≈ 34 % du volume, soit ≈ 137 mL restants (réduction ≈ 66 %). L’ordre de grandeur et la conclusion sont les mêmes.",
+       "en": "⚠ Erratum: the book concludes that with 30 % shortening the content would fall by only about 70 %, leaving about 120 mL. The exact cube calculation gives 0.7³ ≈ 34 % of the volume, i.e. ≈ 137 mL left (reduction ≈ 66 %). The order of magnitude and the conclusion are the same.",
+       "de": "⚠ Erratum: Das Buch folgert, bei 30 % Verkürzung nähme der Inhalt nur um etwa 70 % ab und es blieben etwa 120 mL. Die genaue Rechnung mit der dritten Potenz ergibt 0,7³ ≈ 34 % des Volumens, also ≈ 137 mL Rest (Abnahme ≈ 66 %). Größenordnung und Schlussfolgerung bleiben gleich."
       }
      },
      {
@@ -3992,7 +4122,148 @@
     "de": "Glatte Muskulatur: Ca²⁺-Calmodulin → MLCK → phosphoryliertes Myosin; langsame, sparsame Kontraktion, Tonus, Plastizität, Verkürzung > 2/3."
    }
   ],
-  "errata": []
+  "errata": [
+   {
+    "where": "§8.3 (couplage excitation-contraction)",
+    "claim": {
+     "fr": "Les canaux Ca²⁺ du réticulum sarcoplasmique sont qualifiés de voltage-dépendants.",
+     "en": "The Ca²⁺ channels of the sarcoplasmic reticulum are described as voltage-gated.",
+     "de": "Die Ca²⁺-Kanäle des sarkoplasmatischen Retikulums werden als spannungsabhängig bezeichnet."
+    },
+    "fix": {
+     "fr": "Le capteur de voltage est dans la membrane du tubule T (récepteur aux dihydropyridines) ; le canal du réticulum (récepteur à la ryanodine RyR1) n’est pas voltage-dépendant, il est ouvert par couplage mécanique avec ce capteur.",
+     "en": "The voltage sensor sits in the T-tubule membrane (dihydropyridine receptor); the reticulum channel (ryanodine receptor RyR1) is not voltage-gated but is opened by mechanical coupling to that sensor.",
+     "de": "Der Spannungssensor liegt in der T-Tubulus-Membran (Dihydropyridinrezeptor); der Kanal des Retikulums (Ryanodinrezeptor RyR1) ist nicht spannungsabhängig, sondern wird durch mechanische Kopplung an diesen Sensor geöffnet."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§8.4 (puissance et vitesse de raccourcissement)",
+    "claim": {
+     "fr": "Le texte parle d’un muscle qui « se raccourcit » de façon isométrique.",
+     "en": "The text speaks of a muscle that ‘shortens’ isometrically.",
+     "de": "Der Text spricht von einem Muskel, der sich isometrisch „verkürzt“."
+    },
+    "fix": {
+     "fr": "Par définition, une contraction isométrique se fait sans raccourcissement : le muscle se contracte (développe une tension) à longueur constante.",
+     "en": "By definition an isometric contraction involves no shortening: the muscle contracts (develops tension) at constant length.",
+     "de": "Definitionsgemäß erfolgt eine isometrische Kontraktion ohne Verkürzung: Der Muskel kontrahiert (entwickelt Spannung) bei gleichbleibender Länge."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§8.4 (surface de section transversale)",
+    "claim": {
+     "fr": "La valeur d’environ 60 N·cm⁻² des fléchisseurs est présentée comme une force « isotonique » maximale.",
+     "en": "The value of about 60 N·cm⁻² for the flexors is presented as a maximal ‘isotonic’ force.",
+     "de": "Der Wert von etwa 60 N·cm⁻² für die Beuger wird als maximale „isotonische“ Kraft bezeichnet."
+    },
+    "fix": {
+     "fr": "La force maximale d’un muscle est par définition isométrique (le livre le dit lui-même à propos de la courbe force-vitesse) ; une force maximale par unité de section se mesure en contraction isométrique.",
+     "en": "A muscle’s maximal force is by definition isometric (the book says so itself for the force–velocity curve); maximal force per unit cross-section is measured in isometric contraction.",
+     "de": "Die Maximalkraft eines Muskels ist definitionsgemäß isometrisch (das sagt das Buch selbst bei der Kraft-Geschwindigkeits-Kurve); eine Maximalkraft pro Querschnittsfläche wird isometrisch gemessen."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Encadré 8.2 (canalopathies)",
+    "claim": {
+     "fr": "Dans la paralysie périodique hyperkaliémique, la mutation du canal sodique voltage-dépendant est située « dans la jonction neuromusculaire ».",
+     "en": "In hyperkalaemic periodic paralysis the voltage-gated sodium-channel mutation is located ‘in the neuromuscular junction’.",
+     "de": "Bei der hyperkaliämischen periodischen Lähmung wird die Mutation des spannungsabhängigen Natriumkanals „in der neuromuskulären Endplatte“ verortet."
+    },
+    "fix": {
+     "fr": "Le canal muté est le canal Na⁺ voltage-dépendant du sarcolemme de la fibre musculaire squelettique (Nav1.4, gène SCN4A), présent sur toute la membrane de la fibre ; ce n’est pas une maladie de la jonction neuromusculaire.",
+     "en": "The mutated channel is the voltage-gated Na⁺ channel of the skeletal muscle fibre sarcolemma (Nav1.4, gene SCN4A), present over the whole fibre membrane; it is not a disease of the neuromuscular junction.",
+     "de": "Mutiert ist der spannungsabhängige Na⁺-Kanal des Sarkolemms der Skelettmuskelfaser (Nav1.4, Gen SCN4A), der auf der gesamten Fasermembran vorkommt; es ist keine Erkrankung der neuromuskulären Endplatte."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Encadré 8.2 (troubles métaboliques)",
+    "claim": {
+     "fr": "L’hyperthermie (hyperpyrexie) maligne est rangée avec la maladie de McArdle parmi les troubles dus à des déficits d’enzymes spécifiques.",
+     "en": "Malignant hyperthermia (hyperpyrexia) is grouped with McArdle disease among disorders due to specific enzyme deficiencies.",
+     "de": "Die maligne Hyperthermie (Hyperpyrexie) wird zusammen mit der McArdle-Krankheit unter die Störungen durch spezifische Enzymdefekte eingeordnet."
+    },
+    "fix": {
+     "fr": "Le récepteur à la ryanodine (RyR1) est un canal calcique du réticulum, pas une enzyme : l’hyperthermie maligne est une canalopathie (le livre décrit d’ailleurs lui-même ce défaut du récepteur).",
+     "en": "The ryanodine receptor (RyR1) is a calcium channel of the reticulum, not an enzyme: malignant hyperthermia is a channelopathy (the book itself describes this receptor defect).",
+     "de": "Der Ryanodinrezeptor (RyR1) ist ein Calciumkanal des Retikulums, kein Enzym: Die maligne Hyperthermie ist eine Kanalopathie (das Buch beschreibt diesen Rezeptordefekt selbst)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§8.5 (liste des potentiels d’action, nœud AV)",
+    "claim": {
+     "fr": "Le potentiel d’action du nœud atrioventriculaire aurait un temps de montée rapide.",
+     "en": "The action potential of the atrioventricular node is said to have a rapid upstroke.",
+     "de": "Das Aktionspotenzial des AV-Knotens soll einen schnellen Aufstrich haben."
+    },
+    "fix": {
+     "fr": "Comme celui du nœud SA, le potentiel d’action du nœud AV a une montée lente, portée par des canaux Ca²⁺ (réponse lente) ; c’est ce qui ralentit la conduction entre oreillettes et ventricules.",
+     "en": "Like that of the SA node, the AV-node action potential has a slow upstroke carried by Ca²⁺ channels (slow response); this is what slows conduction between atria and ventricles.",
+     "de": "Wie im Sinusknoten hat das Aktionspotenzial des AV-Knotens einen langsamen, von Ca²⁺-Kanälen getragenen Aufstrich (langsame Antwort); das verzögert die Überleitung von den Vorhöfen auf die Ventrikel."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Liste des termes et concepts clés (muscle cardiaque)",
+    "claim": {
+     "fr": "C’est la « descente » du potentiel d’action du nœud SA qui serait lente et due à une entrée de calcium.",
+     "en": "It is the ‘downstroke’ of the SA-node action potential that is said to be slow and due to calcium entry.",
+     "de": "Der „Abstrich“ (Abfall) des Sinusknoten-Aktionspotenzials soll langsam sein und auf Calciumeinstrom beruhen."
+    },
+    "fix": {
+     "fr": "C’est la montée (phase 0, dépolarisation) qui est lente et due à l’entrée de Ca²⁺, comme le dit le texte du §8.5 ; la descente (repolarisation) est due à la sortie de K⁺.",
+     "en": "It is the upstroke (phase 0, depolarisation) that is slow and due to Ca²⁺ entry, as the text of §8.5 states; the downstroke (repolarisation) is due to K⁺ efflux.",
+     "de": "Langsam und durch Ca²⁺-Einstrom bedingt ist der Aufstrich (Phase 0, Depolarisation), wie der Text in §8.5 sagt; der Abfall (Repolarisation) beruht auf K⁺-Ausstrom."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§8.6 (muscle lisse unitaire, utérus)",
+    "claim": {
+     "fr": "Le myomètre est décrit comme la couche musculaire de la face interne de l’utérus.",
+     "en": "The myometrium is described as the muscular layer of the inner surface of the uterus.",
+     "de": "Das Myometrium wird als Muskelschicht der Innenseite des Uterus beschrieben."
+    },
+    "fix": {
+     "fr": "La couche interne de l’utérus est l’endomètre (muqueuse) ; le myomètre est la couche musculaire moyenne, épaisse, entre l’endomètre et le périmètre (séreuse).",
+     "en": "The inner layer of the uterus is the endometrium (mucosa); the myometrium is the thick middle muscular layer, between the endometrium and the perimetrium (serosa).",
+     "de": "Die innere Schicht des Uterus ist das Endometrium (Schleimhaut); das Myometrium ist die dicke mittlere Muskelschicht zwischen Endometrium und Perimetrium (Serosa)."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§8.6 (relaxation du muscle lisse)",
+    "claim": {
+     "fr": "À la relaxation, une phosphatase spécifique déphosphorylerait la kinase des chaînes légères de myosine.",
+     "en": "On relaxation, a specific phosphatase is said to dephosphorylate myosin light-chain kinase.",
+     "de": "Bei der Erschlaffung soll eine spezifische Phosphatase die Myosin-Leichtketten-Kinase dephosphorylieren."
+    },
+    "fix": {
+     "fr": "Ce sont les chaînes légères de myosine qui sont déphosphorylées, par la phosphatase des chaînes légères de myosine ; la kinase, elle, s’inactive simplement quand le Ca²⁺ baisse et que le complexe Ca²⁺-calmoduline se dissocie.",
+     "en": "It is the myosin light chains that are dephosphorylated, by myosin light-chain phosphatase; the kinase simply switches off when Ca²⁺ falls and the Ca²⁺–calmodulin complex dissociates.",
+     "de": "Dephosphoryliert werden die leichten Myosinketten, und zwar durch die Myosin-Leichtketten-Phosphatase; die Kinase wird lediglich inaktiv, wenn Ca²⁺ sinkt und der Ca²⁺-Calmodulin-Komplex zerfällt."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§8.6 (calcul de la vessie)",
+    "claim": {
+     "fr": "Avec un raccourcissement maximal de 30 %, la vessie ne réduirait son contenu que d’environ 70 % et garderait environ 120 mL sur 400 mL.",
+     "en": "With a maximal shortening of 30 %, the bladder would reduce its content by only about 70 % and retain about 120 mL out of 400 mL.",
+     "de": "Bei maximal 30 % Verkürzung würde die Blase ihren Inhalt nur um etwa 70 % verringern und etwa 120 mL von 400 mL behalten."
+    },
+    "fix": {
+     "fr": "Avec la loi du cube que le livre vient d’énoncer : 0,7³ ≈ 0,34, soit une réduction d’environ 66 % et un résidu d’environ 137 mL. La conclusion (un muscle strié viderait mal la vessie) reste valable.",
+     "en": "With the cube law the book has just stated: 0.7³ ≈ 0.34, i.e. a reduction of about 66 % and a residue of about 137 mL. The conclusion (striated muscle would empty the bladder poorly) still holds.",
+     "de": "Nach dem eben vom Buch genannten Kubikgesetz: 0,7³ ≈ 0,34, also eine Verringerung um etwa 66 % und ein Rest von etwa 137 mL. Die Schlussfolgerung (quergestreifter Muskel würde die Blase schlecht entleeren) bleibt gültig."
+    },
+    "kind": "imprecise"
+   }
+  ]
  },
  "items": [
   {
@@ -4219,9 +4490,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "C’est l’inverse : la bande A (longueur des filaments épais) reste constante ; la bande I et la zone H raccourcissent car le recouvrement augmente.",
-    "en": "It is the other way round: the A band (length of thick filaments) stays constant; the I band and H zone shorten as overlap increases.",
-    "de": "Umgekehrt: Die A-Bande (Länge der dicken Filamente) bleibt gleich; I-Bande und H-Zone verkürzen sich, weil die Überlappung zunimmt."
+    "fr": "C’est l’inverse : la bande A (longueur des filaments épais) reste constante ; la bande I et la zone H raccourcissent car le recouvrement augmente. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "It is the other way round: the A band (length of thick filaments) stays constant; the I band and H zone shorten as overlap increases. Answer derived from the course (no worked answer in the book).",
+    "de": "Umgekehrt: Die A-Bande (Länge der dicken Filamente) bleibt gleich; I-Bande und H-Zone verkürzen sich, weil die Überlappung zunimmt. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "statement": {
     "fr": "Pendant la contraction, la bande A raccourcit, tandis que la bande I et la zone H gardent leur longueur.",
@@ -5105,9 +5376,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Même avec la phosphocréatine, les réserves immédiates ne durent que quelques secondes : le métabolisme (glycolyse, oxydation) doit prendre le relais.",
-    "en": "Even with phosphocreatine, the immediate stores last only seconds: metabolism (glycolysis, oxidation) must take over.",
-    "de": "Auch mit Kreatinphosphat reichen die Sofortspeicher nur Sekunden: Der Stoffwechsel (Glykolyse, Oxidation) muss übernehmen."
+    "fr": "Même avec la phosphocréatine, les réserves immédiates ne durent que quelques secondes : le métabolisme (glycolyse, oxydation) doit prendre le relais. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Even with phosphocreatine, the immediate stores last only seconds: metabolism (glycolysis, oxidation) must take over. Answer derived from the course (no worked answer in the book).",
+    "de": "Auch mit Kreatinphosphat reichen die Sofortspeicher nur Sekunden: Der Stoffwechsel (Glykolyse, Oxidation) muss übernehmen. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
     "fr": "Un muscle contient 3 mmol/L d’ATP et 18 mmol/L de phosphocréatine. Supposons qu’il consomme 6 mmol/L d’ATP par seconde et que toute la phosphocréatine serve à refaire de l’ATP. Combien de secondes ces deux réserves peuvent-elles couvrir au total ?",
@@ -5798,9 +6069,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On applique successivement F = m·a, W = F·d et P = W/t.",
-    "en": "Apply F = m·a, W = F·d and P = W/t in turn.",
-    "de": "Nacheinander F = m·a, W = F·d und P = W/t anwenden."
+    "fr": "On applique successivement F = m·a, W = F·d et P = W/t. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Apply F = m·a, W = F·d and P = W/t in turn. Answer derived from the course (no worked answer in the book).",
+    "de": "Nacheinander F = m·a, W = F·d und P = W/t anwenden. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
     "fr": "Un muscle soulève une charge de 12 kg de 0,5 m en 0,4 s (g = 10 m·s⁻²). Quelle puissance mécanique moyenne développe-t-il ?",
@@ -5828,9 +6099,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Valeur cohérente avec les 20–25 % typiques des activités comme monter un escalier ou pédaler.",
-    "en": "Consistent with the typical 20–25 % for activities such as stair climbing or cycling.",
-    "de": "Passt zu den typischen 20–25 % bei Tätigkeiten wie Treppensteigen oder Radfahren."
+    "fr": "Valeur cohérente avec les 20–25 % typiques des activités comme monter un escalier ou pédaler. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Consistent with the typical 20–25 % for activities such as stair climbing or cycling. Answer derived from the course (no worked answer in the book).",
+    "de": "Passt zu den typischen 20–25 % bei Tätigkeiten wie Treppensteigen oder Radfahren. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
     "fr": "Pour monter un escalier, une personne fournit un travail mécanique de 4,5 kJ alors que sa dépense énergétique due à l’effort augmente de 20 kJ. Quel est le rendement (en %) ?",
@@ -5939,9 +6210,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Les raccourcissements des sarcomères en série s’additionnent : la vitesse est proportionnelle à la longueur du muscle.",
-    "en": "Shortenings of sarcomeres in series add up: velocity is proportional to muscle length.",
-    "de": "Die Verkürzungen der Sarkomere in Serie addieren sich: Die Geschwindigkeit ist proportional zur Muskellänge."
+    "fr": "Les raccourcissements des sarcomères en série s’additionnent : la vitesse est proportionnelle à la longueur du muscle. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Shortenings of sarcomeres in series add up: velocity is proportional to muscle length. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Verkürzungen der Sarkomere in Serie addieren sich: Die Geschwindigkeit ist proportional zur Muskellänge. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
     "fr": "Un muscle de 6 cm a des fibres qui en parcourent toute la longueur, faites de sarcomères de 2,5 µm. Chaque sarcomère raccourcit à 2,0 µm en 0,1 s. Quelle est la vitesse de raccourcissement du muscle (cm/s) ?",
@@ -6415,9 +6686,9 @@
     "de": "If → langsame Depolarisation → T-Typ-Ca²⁺ → L-Typ-Ca²⁺ (Aufstrich) → K⁺ (Repolarisation) → wieder If."
    },
    "prompt": {
-    "fr": "Remettez dans l’ordre les événements d’un cycle de cellule pacemaker du nœud SA, en partant de la fin d’un potentiel d’action.",
-    "en": "Order the events of one SA-node pacemaker cycle, starting at the end of an action potential.",
-    "de": "Ordnen Sie die Ereignisse eines Sinusknoten-Schrittmacherzyklus, beginnend am Ende eines Aktionspotenzials."
+    "fr": "Remettez dans l’ordre les événements d’un cycle de cellule pacemaker du nœud SA, en partant de l’instant où la membrane vient d’être repolarisée (potentiel le plus négatif).",
+    "en": "Order the events of one SA-node pacemaker cycle, starting from the moment the membrane has just been repolarised (most negative potential).",
+    "de": "Ordnen Sie die Ereignisse eines Sinusknoten-Schrittmacherzyklus, beginnend in dem Moment, in dem die Membran gerade repolarisiert ist (negativstes Potenzial)."
    },
    "steps": [
     {
@@ -7292,9 +7563,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Quand le Ca²⁺ baisse, la MLCK s’inactive et la phosphatase des chaînes légères de myosine retire le phosphate : les ponts ne se forment plus.",
-    "en": "When Ca²⁺ falls, MLCK switches off and myosin light-chain phosphatase removes the phosphate: bridges no longer form.",
-    "de": "Sinkt Ca²⁺, wird die MLCK inaktiv, und die Myosin-Leichtketten-Phosphatase entfernt das Phosphat: Es bilden sich keine Brücken mehr."
+    "fr": "Quand le Ca²⁺ baisse, la MLCK s’inactive et la phosphatase des chaînes légères de myosine retire le phosphate : les ponts ne se forment plus. Réponse déduite du cours (pas de corrigé dans le livre). Le livre parle à tort d’une déphosphorylation de la kinase (voir erratum).",
+    "en": "When Ca²⁺ falls, MLCK switches off and myosin light-chain phosphatase removes the phosphate: bridges no longer form. Answer derived from the course (no worked answer in the book). The book wrongly speaks of dephosphorylation of the kinase (see erratum).",
+    "de": "Sinkt Ca²⁺, wird die MLCK inaktiv, und die Myosin-Leichtketten-Phosphatase entfernt das Phosphat: Es bilden sich keine Brücken mehr. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch). Das Buch spricht fälschlich von einer Dephosphorylierung der Kinase (siehe Erratum)."
    },
    "statement": {
     "fr": "La relaxation du muscle lisse résulte de la déphosphorylation des chaînes légères de myosine par une phosphatase lorsque le Ca²⁺ cytosolique baisse.",
@@ -7476,9 +7747,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le volume varie avec le cube de la longueur des fibres : un raccourcissement modeste produit une forte baisse de volume, mais vider presque entièrement l’organe exige un raccourcissement d’environ 80 %.",
-    "en": "Volume varies with the cube of fibre length: modest shortening causes a large drop in volume, but emptying the organ almost completely requires about 80 % shortening.",
-    "de": "Das Volumen ändert sich mit der dritten Potenz der Faserlänge: Mäßige Verkürzung senkt das Volumen stark, fast vollständige Entleerung erfordert aber etwa 80 % Verkürzung."
+    "fr": "Le volume varie avec le cube de la longueur des fibres : un raccourcissement modeste produit une forte baisse de volume, mais vider presque entièrement l’organe exige un raccourcissement d’environ 80 %. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Volume varies with the cube of fibre length: modest shortening causes a large drop in volume, but emptying the organ almost completely requires about 80 % shortening. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Volumen ändert sich mit der dritten Potenz der Faserlänge: Mäßige Verkürzung senkt das Volumen stark, fast vollständige Entleerung erfordert aber etwa 80 % Verkürzung. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
     "fr": "On assimile un organe creux à une sphère. Ses fibres pariétales raccourcissent de 50 % (la circonférence est divisée par 2). Quel pourcentage du volume initial reste-t-il ?",

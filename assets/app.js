@@ -574,8 +574,8 @@ function showDrill(){
     body = `<p class="stem">${H(it.prompt)}</p><div class="calc"><input type="text" inputmode="decimal" id="cv" placeholder="${esc(u('calcPh'))}" value="${esc(q.val)}" ${q.checked ? 'disabled' : ''} autocomplete="off"><span class="u">${esc(it.unit)}</span></div>
       ${q.checked ? `<div class="card-b"><strong>${u('sol')} : ${esc(fmtNum(it.answer))} ${esc(it.unit)}</strong><div style="margin-top:6px">${H(it.steps)}</div></div>` : ''}`;
   } else if (it.type === 'match'){
-    body = `<p class="stem">${H(it.prompt)}</p>${it.pairs.map((p, i) => { const st = q.checked ? (q.match[i] === i ? 'ok' : 'no') : '';
-      return `<div class="mrow ${st}"><div>${H(p.left)}</div><select data-m="${i}" ${q.checked ? 'disabled' : ''}><option value="-1">${u('matchPick')}</option>${q.rights.map(r => `<option value="${r}" ${q.match[i] === r ? 'selected' : ''}>${esc(T(it.pairs[r].right))}</option>`).join('')}</select>${q.checked && q.match[i] !== i ? `<span class="fix">→ ${H(p.right)}</span>` : ''}</div>`; }).join('')}`;
+    body = `<p class="stem">${H(it.prompt)}</p>${it.pairs.map((p, i) => { const st = q.checked ? (mOk(it, q, i) ? 'ok' : 'no') : '';
+      return `<div class="mrow ${st}"><div>${H(p.left)}</div><select data-m="${i}" ${q.checked ? 'disabled' : ''}><option value="-1">${u('matchPick')}</option>${q.rights.map(r => `<option value="${r}" ${q.match[i] === r ? 'selected' : ''}>${esc(T(it.pairs[r].right))}</option>`).join('')}</select>${q.checked && !mOk(it, q, i) ? `<span class="fix">→ ${H(p.right)}</span>` : ''}</div>`; }).join('')}`;
   }
   let fb = '';
   if (q.checked && !ex){
@@ -598,6 +598,8 @@ function showDrill(){
   if (D.end) tickTimer();
   bindDrill();
 }
+// A match pick is right if it is the pair's own right side, or one worded identically (duplicate labels).
+function mOk(it, q, i){ const m = q.match[i]; return m === i || (m >= 0 && T(it.pairs[m].right).trim() === T(it.pairs[i].right).trim()); }
 function canCheck(){
   const q = D.q, it = q.it;
   if (it.type === 'qcm') return true;
@@ -630,7 +632,7 @@ function check(){
   else if (it.type === 'tf') ok = q.ans === it.answer;
   else if (it.type === 'order') ok = q.seq.every((si, k) => si === k);
   else if (it.type === 'calc'){ const v = parseNum(q.val), a = it.answer, tol = Math.max(it.tol || 0.02, 1e-9); ok = a === 0 ? Math.abs(v) <= tol : Math.abs(v - a) <= tol * Math.abs(a); }
-  else if (it.type === 'match') ok = q.match.every((m, i) => m === i);
+  else if (it.type === 'match') ok = q.match.every((m, i) => mOk(it, q, i));
   q.ok = ok; q.checked = true; record(it.id, ok); D.res.push({id: it.id, ok, disc: q.disc});
   if (D.opt.exam && it.type === 'qcm') return next();
   showDrill(); const fb = document.querySelector('.fb'); fb && fb.scrollIntoView({block: 'nearest', behavior: 'smooth'});
