@@ -1,0 +1,1940 @@
+{
+ "id": "paces-qcm-24",
+ "file": "Toute la PACES en QCM (UE1–UE7) — UE4 — Probabilités",
+ "collection": "livres",
+ "book": {
+  "id": "paces-qcm",
+  "title": "Toute la PACES en QCM (UE1–UE7)",
+  "n": 24
+ },
+ "subject": "biostat",
+ "kind": "livre",
+ "title": {
+  "fr": "UE4 — Probabilités",
+  "en": "UE4 — Probability",
+  "de": "UE4 — Wahrscheinlichkeitsrechnung"
+ },
+ "keypoints": [
+  {
+   "fr": "Une expérience en deux étapes à 3 issues chacune possède 9 résultats ordonnés.",
+   "en": "A two-step experiment with 3 outcomes each has 9 ordered outcomes.",
+   "de": "Ein zweistufiges Experiment mit je 3 Ausgängen hat 9 geordnete Ergebnisse."
+  },
+  {
+   "fr": "P(A|B) se calcule en divisant P(A ∩ B) par P(B), la probabilité de la condition.",
+   "en": "P(A|B) is computed by dividing P(A ∩ B) by P(B), the probability of the condition.",
+   "de": "P(A|B) berechnet man, indem man P(A ∩ B) durch P(B), die Wahrscheinlichkeit der Bedingung, teilt."
+  },
+  {
+   "fr": "Incompatibles avec probabilités non nulles ⇒ jamais indépendants.",
+   "en": "Mutually exclusive with non-zero probabilities ⇒ never independent.",
+   "de": "Unvereinbar mit Wahrscheinlichkeiten ungleich null ⇒ nie unabhängig."
+  },
+  {
+   "fr": "P(Ā|B) = 1 − P(A|B), mais P(A|B̄) ne se déduit pas ainsi.",
+   "en": "P(Ā|B) = 1 − P(A|B), but P(A|B̄) cannot be deduced that way.",
+   "de": "P(Ā|B) = 1 − P(A|B), aber P(A|B̄) lässt sich so nicht ableiten."
+  },
+  {
+   "fr": "Arbre : produit le long des branches, somme entre chemins.",
+   "en": "Tree: product along branches, sum across paths.",
+   "de": "Baum: Produkt entlang der Äste, Summe über die Pfade."
+  },
+  {
+   "fr": "Un tableau d'effectifs fictifs résout la plupart des problèmes de Bayes.",
+   "en": "A table of fictitious counts solves most Bayes problems.",
+   "de": "Eine Tabelle fiktiver Häufigkeiten löst die meisten Bayes-Aufgaben."
+  },
+  {
+   "fr": "Binomiale = nombre de succès sur n épreuves indépendantes de même probabilité.",
+   "en": "Binomial = number of successes in n independent trials with the same probability.",
+   "de": "Binomial = Zahl der Erfolge in n unabhängigen Versuchen mit gleicher Wahrscheinlichkeit."
+  },
+  {
+   "fr": "Pour Poisson, le paramètre est la moyenne.",
+   "en": "For Poisson, the parameter is the mean.",
+   "de": "Bei Poisson ist der Parameter der Mittelwert."
+  },
+  {
+   "fr": "Dans une loi continue, la probabilité est une aire et un point isolé pèse zéro.",
+   "en": "In a continuous distribution probability is an area and a single point weighs zero.",
+   "de": "Bei stetiger Verteilung ist Wahrscheinlichkeit eine Fläche, und ein einzelner Punkt wiegt null."
+  },
+  {
+   "fr": "Exponentielle de moyenne m : P(T > m) = e⁻¹ ≈ 0,37.",
+   "en": "Exponential with mean m: P(T > m) = e⁻¹ ≈ 0.37.",
+   "de": "Exponential mit Mittelwert m: P(T > m) = e⁻¹ ≈ 0,37."
+  },
+  {
+   "fr": "Loi normale : 95 % des valeurs entre µ − 2σ et µ + 2σ environ.",
+   "en": "Normal distribution: about 95 % of values between µ − 2σ and µ + 2σ.",
+   "de": "Normalverteilung: etwa 95 % der Werte zwischen µ − 2σ und µ + 2σ."
+  },
+  {
+   "fr": "La variable centrée réduite a pour moyenne 0, pour écart type 1 et pas d'unité.",
+   "en": "The standardised variable has mean 0, standard deviation 1 and no unit.",
+   "de": "Die standardisierte Variable hat Mittelwert 0, Standardabweichung 1 und keine Einheit."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "UE4 — Probabilités",
+   "en": "UE4 — Probability",
+   "de": "UE4 — Wahrscheinlichkeitsrechnung"
+  },
+  "intro": {
+   "fr": "Les probabilités fournissent le langage de toute la biostatistique : sans elles, ni test diagnostique ni test statistique. Ce chapitre va de l'expérience aléatoire aux lois usuelles (binomiale, Poisson, uniforme, exponentielle, normale) en insistant sur les confusions classiques : incompatible et indépendant, P(A|B) et P(B|A), loi discrète et loi continue.",
+   "en": "Probability supplies the language of all biostatistics: without it there is neither diagnostic test nor statistical test. This chapter goes from the random experiment to the usual distributions (binomial, Poisson, uniform, exponential, normal), stressing the classic confusions: mutually exclusive versus independent, P(A|B) versus P(B|A), discrete versus continuous distributions.",
+   "de": "Die Wahrscheinlichkeitsrechnung liefert die Sprache der gesamten Biostatistik: Ohne sie gibt es weder diagnostische noch statistische Tests. Dieses Kapitel führt vom Zufallsexperiment zu den üblichen Verteilungen (Binomial, Poisson, Gleichverteilung, Exponential, Normal) und betont die klassischen Verwechslungen: unvereinbar und unabhängig, P(A|B) und P(B|A), diskrete und stetige Verteilung."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Expérience aléatoire et événements",
+     "en": "Random experiment and events",
+     "de": "Zufallsexperiment und Ereignisse"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une expérience est aléatoire quand on connaît la liste de ses résultats possibles sans pouvoir dire lequel va sortir. Cette liste s'appelle l'univers, ou ensemble fondamental. Un événement est une partie de l'univers ; un événement élémentaire ne contient qu'un seul résultat.",
+       "en": "An experiment is random when the list of its possible outcomes is known but not which one will occur. This list is called the sample space. An event is a subset of the sample space; an elementary event contains a single outcome.",
+       "de": "Ein Experiment ist zufällig, wenn man die Liste seiner möglichen Ergebnisse kennt, aber nicht weiß, welches eintritt. Diese Liste heißt Ergebnismenge. Ein Ereignis ist eine Teilmenge davon; ein Elementarereignis enthält nur ein Ergebnis."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour dénombrer l'univers d'une expérience en plusieurs étapes, on multiplie le nombre de possibilités de chaque étape, en tenant compte de l'ordre s'il importe. Deux prélèvements successifs pouvant chacun être positif, négatif ou ininterprétable donnent 3 × 3 = 9 résultats ordonnés.",
+       "en": "To count the sample space of a multi-step experiment, multiply the number of possibilities of each step, taking order into account if it matters. Two successive samples that can each be positive, negative or uninterpretable give 3 × 3 = 9 ordered outcomes.",
+       "de": "Um die Ergebnismenge eines mehrstufigen Experiments abzuzählen, multipliziert man die Möglichkeiten jeder Stufe und beachtet die Reihenfolge, wenn sie zählt. Zwei aufeinanderfolgende Proben, die jeweils positiv, negativ oder nicht auswertbar sein können, ergeben 3 × 3 = 9 geordnete Ergebnisse."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Tirer au hasard un objet dans un lot n'est une expérience aléatoire que si les objets ne peuvent pas être distingués au moment du tirage, et s'il existe réellement plusieurs issues possibles. Il n'est pas nécessaire que les issues soient en nombre égal ni que les objets soient rigoureusement identiques.",
+       "en": "Drawing an object at random from a batch is a random experiment only if the objects cannot be told apart at the time of drawing, and if several outcomes are really possible. The outcomes need not be equally numerous, nor the objects strictly identical.",
+       "de": "Das zufällige Ziehen eines Objekts aus einer Menge ist nur dann ein Zufallsexperiment, wenn die Objekte beim Ziehen nicht unterscheidbar sind und tatsächlich mehrere Ausgänge möglich sind. Die Ausgänge müssen weder gleich häufig noch die Objekte völlig identisch sein."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Notation",
+        "en": "Notation",
+        "de": "Schreibweise"
+       },
+       {
+        "fr": "Lecture",
+        "en": "Reading",
+        "de": "Lesart"
+       },
+       {
+        "fr": "Probabilité",
+        "en": "Probability",
+        "de": "Wahrscheinlichkeit"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Ā",
+         "en": "Ā",
+         "de": "Ā"
+        },
+        {
+         "fr": "contraire de A",
+         "en": "complement of A",
+         "de": "Gegenereignis von A"
+        },
+        {
+         "fr": "1 − P(A)",
+         "en": "1 − P(A)",
+         "de": "1 − P(A)"
+        }
+       ],
+       [
+        {
+         "fr": "A ∩ B",
+         "en": "A ∩ B",
+         "de": "A ∩ B"
+        },
+        {
+         "fr": "A et B",
+         "en": "A and B",
+         "de": "A und B"
+        },
+        {
+         "fr": "P(A|B) × P(B)",
+         "en": "P(A|B) × P(B)",
+         "de": "P(A|B) × P(B)"
+        }
+       ],
+       [
+        {
+         "fr": "A ∪ B",
+         "en": "A ∪ B",
+         "de": "A ∪ B"
+        },
+        {
+         "fr": "A ou B (au moins un)",
+         "en": "A or B (at least one)",
+         "de": "A oder B (mindestens eines)"
+        },
+        {
+         "fr": "P(A) + P(B) − P(A ∩ B)",
+         "en": "P(A) + P(B) − P(A ∩ B)",
+         "de": "P(A) + P(B) − P(A ∩ B)"
+        }
+       ],
+       [
+        {
+         "fr": "A|B",
+         "en": "A|B",
+         "de": "A|B"
+        },
+        {
+         "fr": "A sachant B",
+         "en": "A given B",
+         "de": "A unter der Bedingung B"
+        },
+        {
+         "fr": "P(A ∩ B) / P(B)",
+         "en": "P(A ∩ B) / P(B)",
+         "de": "P(A ∩ B) / P(B)"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Probabilité conditionnelle, indépendance, incompatibilité",
+     "en": "Conditional probability, independence, mutual exclusion",
+     "de": "Bedingte Wahrscheinlichkeit, Unabhängigkeit, Unvereinbarkeit"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La probabilité conditionnelle P(A|B) mesure la probabilité de A quand on sait déjà que B est réalisé : on restreint l'univers à B. De la définition découle la règle de multiplication, que l'on peut écrire dans les deux sens puisque A ∩ B et B ∩ A désignent le même événement.",
+       "en": "The conditional probability P(A|B) measures the probability of A when B is already known to have occurred: the sample space is restricted to B. The multiplication rule follows from the definition and can be written both ways, since A ∩ B and B ∩ A denote the same event.",
+       "de": "Die bedingte Wahrscheinlichkeit P(A|B) misst die Wahrscheinlichkeit von A, wenn bereits bekannt ist, dass B eingetreten ist: Man beschränkt die Ergebnismenge auf B. Aus der Definition folgt die Multiplikationsregel, die man in beide Richtungen schreiben kann, da A ∩ B und B ∩ A dasselbe Ereignis bezeichnen."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "P(A|B) = P(A ∩ B) / P(B)      P(A ∩ B) = P(A|B) P(B) = P(B|A) P(A)",
+      "where": [
+       {
+        "sym": "P(A|B)",
+        "text": {
+         "fr": "probabilité de A sachant B, avec P(B) ≠ 0",
+         "en": "probability of A given B, with P(B) ≠ 0",
+         "de": "Wahrscheinlichkeit von A gegeben B, mit P(B) ≠ 0"
+        }
+       }
+      ],
+      "note": {
+       "fr": "À conditionnement égal, les contraires se complètent : P(Ā|B) = 1 − P(A|B). En revanche P(A|B̄) n'est pas 1 − P(A|B).",
+       "en": "With the same condition, complements add to one: P(Ā|B) = 1 − P(A|B). However P(A|B̄) is not 1 − P(A|B).",
+       "de": "Bei gleicher Bedingung ergänzen sich Gegenereignisse: P(Ā|B) = 1 − P(A|B). Dagegen ist P(A|B̄) nicht 1 − P(A|B)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Propriété",
+        "en": "Property",
+        "de": "Eigenschaft"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       },
+       {
+        "fr": "Conséquence",
+        "en": "Consequence",
+        "de": "Folge"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Incompatibles",
+         "en": "Mutually exclusive",
+         "de": "Unvereinbar"
+        },
+        {
+         "fr": "A ∩ B = ∅ : ne peuvent pas se produire ensemble",
+         "en": "A ∩ B = ∅: cannot occur together",
+         "de": "A ∩ B = ∅: können nicht zusammen eintreten"
+        },
+        {
+         "fr": "P(A ∪ B) = P(A) + P(B)",
+         "en": "P(A ∪ B) = P(A) + P(B)",
+         "de": "P(A ∪ B) = P(A) + P(B)"
+        }
+       ],
+       [
+        {
+         "fr": "Indépendants",
+         "en": "Independent",
+         "de": "Unabhängig"
+        },
+        {
+         "fr": "P(A ∩ B) = P(A) × P(B)",
+         "en": "P(A ∩ B) = P(A) × P(B)",
+         "de": "P(A ∩ B) = P(A) × P(B)"
+        },
+        {
+         "fr": "P(A|B) = P(A) : savoir B n'apprend rien sur A",
+         "en": "P(A|B) = P(A): knowing B tells nothing about A",
+         "de": "P(A|B) = P(A): B zu kennen sagt nichts über A"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Deux événements incompatibles de probabilités non nulles ne sont jamais indépendants : si l'un se produit, l'autre est exclu, donc ils s'influencent au maximum. Ils ne peuvent pas non plus être inclus l'un dans l'autre. Enfin P(A|Ā) = 0.",
+       "en": "Two mutually exclusive events with non-zero probabilities are never independent: if one occurs the other is ruled out, so they influence each other as much as possible. Nor can one be included in the other. Finally P(A|Ā) = 0.",
+       "de": "Zwei unvereinbare Ereignisse mit Wahrscheinlichkeiten ungleich null sind nie unabhängig: Tritt eines ein, ist das andere ausgeschlossen, sie beeinflussen sich also maximal. Auch kann keines im anderen enthalten sein. Schließlich gilt P(A|Ā) = 0."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple avec un jeu de 52 cartes : A « tirer une figure (valet, dame ou roi) » a pour probabilité 12/52 = 3/13 ; B « tirer un pique » a pour probabilité 13/52 = 1/4. Il y a trois figures à pique, donc P(A ∩ B) = 3/52, exactement 3/13 × 1/4. A et B sont indépendants, et comme leur intersection n'est pas vide ils ne sont pas incompatibles.",
+       "en": "Example with a 52-card deck: A 'drawing a face card (jack, queen or king)' has probability 12/52 = 3/13; B 'drawing a spade' has probability 13/52 = 1/4. There are three spade face cards, so P(A ∩ B) = 3/52, exactly 3/13 × 1/4. A and B are independent, and since their intersection is not empty they are not mutually exclusive.",
+       "de": "Beispiel mit 52 Karten: A «eine Bildkarte ziehen (Bube, Dame oder König)» hat die Wahrscheinlichkeit 12/52 = 3/13; B «ein Pik ziehen» hat 13/52 = 1/4. Es gibt drei Pik-Bildkarten, also P(A ∩ B) = 3/52, genau 3/13 × 1/4. A und B sind unabhängig, und da ihr Durchschnitt nicht leer ist, sind sie nicht unvereinbar."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple médical : deux maladies indépendantes de prévalences 4 % et 20 %. Avoir les deux : 0,04 × 0,20 = 0,8 %. Avoir au moins l'une : 4 % + 20 % − 0,8 % = 23,2 %. Parmi 250 porteurs de la première, on attend 20 % de porteurs de la seconde, soit 50 personnes.",
+       "en": "Medical example: two independent diseases with prevalences 4 % and 20 %. Having both: 0.04 × 0.20 = 0.8 %. Having at least one: 4 % + 20 % − 0.8 % = 23.2 %. Among 250 people with the first, 20 % are expected to have the second, i.e. 50 people.",
+       "de": "Medizinisches Beispiel: zwei unabhängige Krankheiten mit Prävalenzen 4 % und 20 %. Beide haben: 0,04 × 0,20 = 0,8 %. Mindestens eine: 4 % + 20 % − 0,8 % = 23,2 %. Unter 250 Trägern der ersten erwartet man 20 % Träger der zweiten, also 50 Personen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Probabilités totales et formule de Bayes",
+     "en": "Total probability and Bayes' formula",
+     "de": "Totale Wahrscheinlichkeit und Satz von Bayes"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Quand une population se découpe en groupes qui ne se chevauchent pas (B et son contraire, par exemple), la probabilité d'un événement A s'obtient en additionnant ce qui se passe dans chaque groupe, pondéré par le poids du groupe. La formule de Bayes fait ensuite le chemin inverse : elle remonte de l'effet observé vers le groupe d'origine.",
+       "en": "When a population splits into non-overlapping groups (B and its complement, for instance), the probability of an event A is obtained by adding what happens in each group, weighted by the group's share. Bayes' formula then goes the other way: from the observed effect back to the group of origin.",
+       "de": "Zerfällt eine Population in nicht überlappende Gruppen (etwa B und sein Gegenereignis), erhält man die Wahrscheinlichkeit eines Ereignisses A, indem man addiert, was in jeder Gruppe geschieht, gewichtet mit dem Anteil der Gruppe. Der Satz von Bayes geht dann den umgekehrten Weg: von der beobachteten Wirkung zurück zur Herkunftsgruppe."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "P(A) = P(A|B) P(B) + P(A|B̄) P(B̄)      P(B|A) = P(A|B) P(B) / P(A)",
+      "where": [
+       {
+        "sym": "P(A)",
+        "text": {
+         "fr": "probabilité totale de A",
+         "en": "total probability of A",
+         "de": "totale Wahrscheinlichkeit von A"
+        }
+       },
+       {
+        "sym": "P(B|A)",
+        "text": {
+         "fr": "probabilité « inversée » (Bayes)",
+         "en": "'reversed' probability (Bayes)",
+         "de": "«umgekehrte» Wahrscheinlichkeit (Bayes)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Arbre de probabilités",
+       "en": "Probability tree",
+       "de": "Wahrscheinlichkeitsbaum"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"40\" cy=\"130\" r=\"6\" class=\"f1\"/><line x1=\"40\" y1=\"130\" x2=\"220\" y2=\"65\" class=\"s\" stroke-width=\"2\"/><line x1=\"40\" y1=\"130\" x2=\"220\" y2=\"195\" class=\"s\" stroke-width=\"2\"/><rect x=\"220\" y=\"45\" width=\"90\" height=\"40\" rx=\"6\" class=\"fl\"/><text class=\"t\" x=\"265\" y=\"70\" text-anchor=\"middle\" font-size=\"14\" data-k=\"f\"></text><rect x=\"220\" y=\"175\" width=\"90\" height=\"40\" rx=\"6\" class=\"fl\"/><text class=\"t\" x=\"265\" y=\"200\" text-anchor=\"middle\" font-size=\"14\" data-k=\"nf\"></text><text class=\"tm\" x=\"115\" y=\"80\" font-size=\"13\">0,40</text><text class=\"tm\" x=\"115\" y=\"185\" font-size=\"13\">0,60</text><line x1=\"310\" y1=\"65\" x2=\"450\" y2=\"35\" class=\"s\" stroke-width=\"2\"/><line x1=\"310\" y1=\"65\" x2=\"450\" y2=\"95\" class=\"s\" stroke-width=\"2\"/><line x1=\"310\" y1=\"195\" x2=\"450\" y2=\"165\" class=\"s\" stroke-width=\"2\"/><line x1=\"310\" y1=\"195\" x2=\"450\" y2=\"225\" class=\"s\" stroke-width=\"2\"/><text class=\"tm\" x=\"360\" y=\"38\" font-size=\"13\">0,25</text><text class=\"tm\" x=\"360\" y=\"100\" font-size=\"13\">0,75</text><text class=\"tm\" x=\"360\" y=\"168\" font-size=\"13\">1/12</text><text class=\"tm\" x=\"360\" y=\"230\" font-size=\"13\">11/12</text><text class=\"t\" x=\"458\" y=\"40\" font-size=\"13\">C → 0,40 × 0,25 = 0,10</text><text class=\"t\" x=\"458\" y=\"100\" font-size=\"13\">C̄</text><text class=\"t\" x=\"458\" y=\"170\" font-size=\"13\">C → 0,60 × 1/12 = 0,05</text><text class=\"t\" x=\"458\" y=\"230\" font-size=\"13\">C̄</text></svg>",
+      "labels": {
+       "f": {
+        "fr": "fumeur",
+        "en": "smoker",
+        "de": "Raucher"
+       },
+       "nf": {
+        "fr": "non-fumeur",
+        "en": "non-smoker",
+        "de": "Nichtraucher"
+       }
+      },
+      "caption": {
+       "fr": "On multiplie le long d'un chemin et on additionne les chemins qui mènent à C : P(C) = 0,10 + 0,05 = 0,15.",
+       "en": "Multiply along a path and add the paths leading to C: P(C) = 0.10 + 0.05 = 0.15.",
+       "de": "Entlang eines Pfades multiplizieren und die Pfade zu C addieren: P(C) = 0,10 + 0,05 = 0,15."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Lecture de l'arbre : 40 % des opérés fument ; une complication C survient chez 25 % des fumeurs et chez 1 sur 12 des non-fumeurs. La probabilité totale de complication est 0,15. Bayes donne alors la part de fumeurs parmi les patients compliqués : P(fumeur|C) = 0,10 / 0,15 ≈ 0,67.",
+       "en": "Reading the tree: 40 % of operated patients smoke; a complication C occurs in 25 % of smokers and in 1 in 12 non-smokers. The total probability of a complication is 0.15. Bayes then gives the share of smokers among patients with complications: P(smoker|C) = 0.10 / 0.15 ≈ 0.67.",
+       "de": "Lesart des Baums: 40 % der Operierten rauchen; eine Komplikation C tritt bei 25 % der Raucher und bei 1 von 12 Nichtrauchern auf. Die totale Komplikationswahrscheinlichkeit ist 0,15. Bayes liefert den Raucheranteil unter den Patienten mit Komplikation: P(Raucher|C) = 0,10 / 0,15 ≈ 0,67."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La même formule sert à retrouver une probabilité conditionnelle manquante. Si 30 % des candidats réussissent, que 20 % ont suivi une préparation et que 70 % de ceux-ci réussissent, alors 0,30 = 0,20 × 0,70 + 0,80 × x, d'où x = 0,16 / 0,80 = 0,20 pour les autres.",
+       "en": "The same formula serves to recover a missing conditional probability. If 30 % of candidates pass, 20 % attended a preparation course and 70 % of those pass, then 0.30 = 0.20 × 0.70 + 0.80 × x, hence x = 0.16 / 0.80 = 0.20 for the others.",
+       "de": "Dieselbe Formel dient dazu, eine fehlende bedingte Wahrscheinlichkeit zu bestimmen. Bestehen 30 % der Kandidaten, haben 20 % einen Vorbereitungskurs besucht und bestehen 70 % von diesen, so gilt 0,30 = 0,20 × 0,70 + 0,80 × x, also x = 0,16 / 0,80 = 0,20 für die übrigen."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Trois façons équivalentes de résoudre",
+       "en": "Three equivalent ways to solve",
+       "de": "Drei gleichwertige Lösungswege"
+      },
+      "steps": [
+       {
+        "fr": "Formules : probabilités totales puis Bayes",
+        "en": "Formulas: total probability then Bayes",
+        "de": "Formeln: totale Wahrscheinlichkeit, dann Bayes"
+       },
+       {
+        "fr": "Arbre : produit sur les branches, somme des chemins",
+        "en": "Tree: product along branches, sum of paths",
+        "de": "Baum: Produkt entlang der Äste, Summe der Pfade"
+       },
+       {
+        "fr": "Tableau d'effectifs sur 1 000 ou 10 000 sujets fictifs",
+        "en": "Table of counts for 1,000 or 10,000 fictitious subjects",
+        "de": "Häufigkeitstabelle für 1 000 oder 10 000 fiktive Personen"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Le tableau d'effectifs est souvent le plus sûr : on choisit un total qui donne des nombres entiers, on remplit les marges avec les pourcentages connus, puis les cases manquantes par soustraction.",
+       "en": "The table of counts is often the safest: choose a total that yields whole numbers, fill the margins with the known percentages, then the missing cells by subtraction.",
+       "de": "Die Häufigkeitstabelle ist oft am sichersten: Man wählt eine Gesamtzahl, die ganze Zahlen ergibt, füllt die Ränder mit den bekannten Prozentsätzen und die fehlenden Felder durch Subtraktion."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Variables aléatoires discrètes",
+     "en": "Discrete random variables",
+     "de": "Diskrete Zufallsvariablen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une variable aléatoire X associe un nombre à chaque résultat de l'expérience. Elle est discrète quand ses valeurs sont isolées (par exemple un comptage). Sa loi de probabilité est la liste des valeurs possibles avec leurs probabilités, dont la somme vaut 1. Tirer un entier au hasard entre 1 et 10 est une expérience quantitative discrète.",
+       "en": "A random variable X assigns a number to each outcome of the experiment. It is discrete when its values are isolated (a count, for example). Its probability distribution is the list of possible values with their probabilities, which sum to 1. Drawing a whole number at random between 1 and 10 is a discrete quantitative experiment.",
+       "de": "Eine Zufallsvariable X ordnet jedem Ergebnis des Experiments eine Zahl zu. Sie ist diskret, wenn ihre Werte isoliert sind (z. B. eine Zählung). Ihre Wahrscheinlichkeitsverteilung ist die Liste der möglichen Werte mit ihren Wahrscheinlichkeiten, deren Summe 1 ist. Eine ganze Zahl zwischen 1 und 10 zufällig zu ziehen ist ein diskretes quantitatives Experiment."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "E(X) = Σ xᵢ pᵢ      Var(X) = E(X²) − [E(X)]²      σ = √Var(X)",
+      "where": [
+       {
+        "sym": "E(X)",
+        "text": {
+         "fr": "espérance : moyenne théorique",
+         "en": "expectation: theoretical mean",
+         "de": "Erwartungswert: theoretischer Mittelwert"
+        }
+       },
+       {
+        "sym": "Var(X)",
+        "text": {
+         "fr": "variance : dispersion autour de l'espérance",
+         "en": "variance: spread around the expectation",
+         "de": "Varianz: Streuung um den Erwartungswert"
+        }
+       }
+      ],
+      "note": {
+       "fr": "E(aX + b) = a E(X) + b et Var(aX + b) = a² Var(X).",
+       "en": "E(aX + b) = a E(X) + b and Var(aX + b) = a² Var(X).",
+       "de": "E(aX + b) = a E(X) + b und Var(aX + b) = a² Var(X)."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple : Y vaut 0, 1 ou 3 avec les probabilités 0,2 ; 0,5 ; 0,3. Alors E(Y) = 0,5 + 0,9 = 1,4 ; E(Y²) = 0,5 + 2,7 = 3,2 ; Var(Y) = 3,2 − 1,96 = 1,24. Si deux variables X et Y sont indépendantes, connaître la valeur de Y ne change pas la loi de X : P(X = a | Y = b) = P(X = a).",
+       "en": "Example: Y equals 0, 1 or 3 with probabilities 0.2, 0.5, 0.3. Then E(Y) = 0.5 + 0.9 = 1.4; E(Y²) = 0.5 + 2.7 = 3.2; Var(Y) = 3.2 − 1.96 = 1.24. If two variables X and Y are independent, knowing the value of Y does not change the distribution of X: P(X = a | Y = b) = P(X = a).",
+       "de": "Beispiel: Y nimmt die Werte 0, 1 oder 3 mit den Wahrscheinlichkeiten 0,2; 0,5; 0,3 an. Dann gilt E(Y) = 0,5 + 0,9 = 1,4; E(Y²) = 0,5 + 2,7 = 3,2; Var(Y) = 3,2 − 1,96 = 1,24. Sind zwei Variablen X und Y unabhängig, ändert die Kenntnis von Y die Verteilung von X nicht: P(X = a | Y = b) = P(X = a)."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Lois discrètes usuelles",
+       "en": "Usual discrete distributions",
+       "de": "Übliche diskrete Verteilungen"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Loi",
+        "en": "Distribution",
+        "de": "Verteilung"
+       },
+       {
+        "fr": "Situation",
+        "en": "Situation",
+        "de": "Situation"
+       },
+       {
+        "fr": "P(X = k)",
+        "en": "P(X = k)",
+        "de": "P(X = k)"
+       },
+       {
+        "fr": "Espérance",
+        "en": "Expectation",
+        "de": "Erwartungswert"
+       },
+       {
+        "fr": "Variance",
+        "en": "Variance",
+        "de": "Varianz"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Bernoulli(π)",
+         "en": "Bernoulli(π)",
+         "de": "Bernoulli(π)"
+        },
+        {
+         "fr": "une seule épreuve, succès ou échec",
+         "en": "a single trial, success or failure",
+         "de": "ein einziger Versuch, Erfolg oder Misserfolg"
+        },
+        {
+         "fr": "π pour k = 1, 1 − π pour k = 0",
+         "en": "π for k = 1, 1 − π for k = 0",
+         "de": "π für k = 1, 1 − π für k = 0"
+        },
+        {
+         "fr": "π",
+         "en": "π",
+         "de": "π"
+        },
+        {
+         "fr": "π(1 − π)",
+         "en": "π(1 − π)",
+         "de": "π(1 − π)"
+        }
+       ],
+       [
+        {
+         "fr": "Binomiale B(n ; π)",
+         "en": "Binomial B(n; π)",
+         "de": "Binomial B(n; π)"
+        },
+        {
+         "fr": "nombre de succès sur n épreuves identiques et indépendantes",
+         "en": "number of successes in n identical independent trials",
+         "de": "Zahl der Erfolge in n gleichen unabhängigen Versuchen"
+        },
+        {
+         "fr": "C(n,k) πᵏ (1 − π)ⁿ⁻ᵏ",
+         "en": "C(n,k) πᵏ (1 − π)ⁿ⁻ᵏ",
+         "de": "C(n,k) πᵏ (1 − π)ⁿ⁻ᵏ"
+        },
+        {
+         "fr": "nπ",
+         "en": "nπ",
+         "de": "nπ"
+        },
+        {
+         "fr": "nπ(1 − π)",
+         "en": "nπ(1 − π)",
+         "de": "nπ(1 − π)"
+        }
+       ],
+       [
+        {
+         "fr": "Poisson P(λ)",
+         "en": "Poisson P(λ)",
+         "de": "Poisson P(λ)"
+        },
+        {
+         "fr": "nombre d'événements rares sur une durée ou une surface",
+         "en": "number of rare events over a time or an area",
+         "de": "Zahl seltener Ereignisse in einer Zeit oder Fläche"
+        },
+        {
+         "fr": "e^(−λ) λᵏ / k!",
+         "en": "e^(−λ) λᵏ / k!",
+         "de": "e^(−λ) λᵏ / k!"
+        },
+        {
+         "fr": "λ",
+         "en": "λ",
+         "de": "λ"
+        },
+        {
+         "fr": "λ",
+         "en": "λ",
+         "de": "λ"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Binomiale : quatre lancers d'une pièce équilibrée donnent deux « pile » avec la probabilité C(4,2) / 2⁴ = 6/16. La probabilité de n'observer aucun succès est simplement (1 − π)ⁿ : avec une prévalence de 2 % et 100 personnes tirées au hasard, 0,98¹⁰⁰ ≈ 0,13. La proportion observée X/n a pour espérance π, alors que le nombre X a pour espérance nπ et une variance qui dépend de n.",
+       "en": "Binomial: four tosses of a fair coin give two heads with probability C(4,2) / 2⁴ = 6/16. The probability of observing no success at all is simply (1 − π)ⁿ: with a prevalence of 2 % and 100 people drawn at random, 0.98¹⁰⁰ ≈ 0.13. The observed proportion X/n has expectation π, whereas the count X has expectation nπ and a variance that depends on n.",
+       "de": "Binomial: Vier Würfe einer fairen Münze ergeben zweimal «Zahl» mit der Wahrscheinlichkeit C(4,2) / 2⁴ = 6/16. Die Wahrscheinlichkeit, keinen Erfolg zu beobachten, ist einfach (1 − π)ⁿ: Bei einer Prävalenz von 2 % und 100 zufällig gezogenen Personen 0,98¹⁰⁰ ≈ 0,13. Der beobachtete Anteil X/n hat den Erwartungswert π, während die Anzahl X den Erwartungswert nπ und eine von n abhängige Varianz hat."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Poisson : son unique paramètre λ est à la fois sa moyenne et sa variance. Avec λ = 2 appels par nuit, P(0) = e⁻² ≈ 0,135, P(1) = 2e⁻² ≈ 0,271, P(2) = 2e⁻² ≈ 0,271, donc P(X ≤ 2) = 5e⁻² ≈ 0,677 et P(X ≥ 3) ≈ 0,323. Si un second soignant n'est appelé qu'à partir de trois appels, le nombre moyen de soignants mobilisés est 1 × 0,677 + 2 × 0,323 ≈ 1,32.",
+       "en": "Poisson: its single parameter λ is both its mean and its variance. With λ = 2 calls per night, P(0) = e⁻² ≈ 0.135, P(1) = 2e⁻² ≈ 0.271, P(2) = 2e⁻² ≈ 0.271, so P(X ≤ 2) = 5e⁻² ≈ 0.677 and P(X ≥ 3) ≈ 0.323. If a second caregiver is called only from three calls on, the mean number of caregivers mobilised is 1 × 0.677 + 2 × 0.323 ≈ 1.32.",
+       "de": "Poisson: Ihr einziger Parameter λ ist zugleich Mittelwert und Varianz. Mit λ = 2 Anrufen pro Nacht gilt P(0) = e⁻² ≈ 0,135, P(1) = 2e⁻² ≈ 0,271, P(2) = 2e⁻² ≈ 0,271, also P(X ≤ 2) = 5e⁻² ≈ 0,677 und P(X ≥ 3) ≈ 0,323. Wird eine zweite Pflegekraft erst ab drei Anrufen gerufen, ist die mittlere Zahl eingesetzter Kräfte 1 × 0,677 + 2 × 0,323 ≈ 1,32."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Deux tentatives indépendantes, chacune réussie avec la probabilité x : la probabilité de réussir au moins une fois est x + (1 − x) x = x(2 − x), ou encore 1 − (1 − x)². Avec x = 0,3 on trouve 0,51.",
+       "en": "Two independent attempts, each successful with probability x: the probability of succeeding at least once is x + (1 − x) x = x(2 − x), or 1 − (1 − x)². With x = 0.3 you get 0.51.",
+       "de": "Zwei unabhängige Versuche, jeder mit Erfolgswahrscheinlichkeit x: Die Wahrscheinlichkeit, mindestens einmal Erfolg zu haben, ist x + (1 − x) x = x(2 − x) bzw. 1 − (1 − x)². Mit x = 0,3 ergibt sich 0,51."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Variables aléatoires continues",
+     "en": "Continuous random variables",
+     "de": "Stetige Zufallsvariablen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une variable continue peut prendre toutes les valeurs d'un intervalle. On ne lui attribue plus des probabilités point par point mais une densité f : la probabilité de tomber entre a et b est l'aire sous la courbe de f entre a et b. Deux conditions font d'une fonction une densité : elle n'est jamais négative, et l'aire totale sous sa courbe vaut 1.",
+       "en": "A continuous variable can take every value in an interval. Probabilities are no longer assigned point by point but through a density f: the probability of falling between a and b is the area under the curve of f between a and b. Two conditions make a function a density: it is never negative, and the total area under its curve equals 1.",
+       "de": "Eine stetige Variable kann jeden Wert eines Intervalls annehmen. Man ordnet ihr keine Wahrscheinlichkeiten Punkt für Punkt zu, sondern eine Dichte f: Die Wahrscheinlichkeit, zwischen a und b zu liegen, ist die Fläche unter der Kurve von f zwischen a und b. Zwei Bedingungen machen eine Funktion zur Dichte: Sie ist nie negativ, und die Gesamtfläche unter der Kurve ist 1."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "P(a ≤ X ≤ b) = ∫ₐᵇ f(x) dx      ∫ f(x) dx = 1 (sur ℝ)      f(x) ≥ 0",
+      "where": [
+       {
+        "sym": "f",
+        "text": {
+         "fr": "densité de probabilité",
+         "en": "probability density",
+         "de": "Wahrscheinlichkeitsdichte"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Exemple : f(x) = k x sur [0 ; 4] et 0 ailleurs. L'aire vaut k × 4² / 2 = 8k, donc k = 1/8.",
+       "en": "Example: f(x) = k x on [0; 4] and 0 elsewhere. The area is k × 4² / 2 = 8k, so k = 1/8.",
+       "de": "Beispiel: f(x) = k x auf [0; 4] und 0 sonst. Die Fläche ist k × 4² / 2 = 8k, also k = 1/8."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Pour une loi continue, la probabilité d'une valeur exacte est nulle : P(X = a) = 0. Les inégalités larges ou strictes donnent donc la même probabilité.",
+       "en": "For a continuous distribution the probability of one exact value is zero: P(X = a) = 0. Weak and strict inequalities therefore give the same probability.",
+       "de": "Bei einer stetigen Verteilung ist die Wahrscheinlichkeit eines exakten Wertes null: P(X = a) = 0. Schwache und strenge Ungleichungen ergeben daher dieselbe Wahrscheinlichkeit."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Loi",
+        "en": "Distribution",
+        "de": "Verteilung"
+       },
+       {
+        "fr": "Densité",
+        "en": "Density",
+        "de": "Dichte"
+       },
+       {
+        "fr": "Espérance",
+        "en": "Expectation",
+        "de": "Erwartungswert"
+       },
+       {
+        "fr": "À retenir",
+        "en": "Remember",
+        "de": "Merke"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Uniforme sur [a ; b]",
+         "en": "Uniform on [a; b]",
+         "de": "Gleichverteilung auf [a; b]"
+        },
+        {
+         "fr": "1 / (b − a) sur l'intervalle",
+         "en": "1 / (b − a) on the interval",
+         "de": "1 / (b − a) im Intervall"
+        },
+        {
+         "fr": "(a + b) / 2",
+         "en": "(a + b) / 2",
+         "de": "(a + b) / 2"
+        },
+        {
+         "fr": "probabilité = longueur du segment / (b − a)",
+         "en": "probability = length of the segment / (b − a)",
+         "de": "Wahrscheinlichkeit = Länge des Abschnitts / (b − a)"
+        }
+       ],
+       [
+        {
+         "fr": "Exponentielle(λ)",
+         "en": "Exponential(λ)",
+         "de": "Exponential(λ)"
+        },
+        {
+         "fr": "λ e^(−λt) pour t ≥ 0",
+         "en": "λ e^(−λt) for t ≥ 0",
+         "de": "λ e^(−λt) für t ≥ 0"
+        },
+        {
+         "fr": "1 / λ",
+         "en": "1 / λ",
+         "de": "1 / λ"
+        },
+        {
+         "fr": "P(T > t) = e^(−λt) ; sans mémoire",
+         "en": "P(T > t) = e^(−λt); memoryless",
+         "de": "P(T > t) = e^(−λt); gedächtnislos"
+        }
+       ],
+       [
+        {
+         "fr": "Normale N(µ ; σ)",
+         "en": "Normal N(µ; σ)",
+         "de": "Normal N(µ; σ)"
+        },
+        {
+         "fr": "courbe en cloche symétrique",
+         "en": "symmetric bell curve",
+         "de": "symmetrische Glockenkurve"
+        },
+        {
+         "fr": "µ",
+         "en": "µ",
+         "de": "µ"
+        },
+        {
+         "fr": "moyenne = médiane = mode",
+         "en": "mean = median = mode",
+         "de": "Mittelwert = Median = Modus"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Uniforme : remplacer un tirage d'entiers équiprobables par une loi uniforme continue sur le même intervalle modifie les probabilités. Sur [0 ; 20], P(X ≥ 15) = 5/20 = 0,25, et P(X = 15) = 0.",
+       "en": "Uniform: replacing a draw of equally likely whole numbers by a continuous uniform distribution on the same interval changes the probabilities. On [0; 20], P(X ≥ 15) = 5/20 = 0.25, and P(X = 15) = 0.",
+       "de": "Gleichverteilung: Ersetzt man das Ziehen gleich wahrscheinlicher ganzer Zahlen durch eine stetige Gleichverteilung auf demselben Intervall, ändern sich die Wahrscheinlichkeiten. Auf [0; 20] gilt P(X ≥ 15) = 5/20 = 0,25 und P(X = 15) = 0."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exponentielle : elle décrit un temps d'attente. Si la moyenne est donnée, le paramètre est connu : λ = 1 / moyenne. Pour une durée moyenne de 8 jours, P(T > 8) = e⁻¹ ≈ 0,37 (et non 0,5 : la moyenne n'est pas la médiane), P(T ≤ 4) = 1 − e^(−0,5) ≈ 0,39 et P(4 < T ≤ 8) = e^(−0,5) − e⁻¹ ≈ 0,24. Absence de mémoire : sachant que l'on a déjà attendu 4 jours, la probabilité d'attendre au plus 4 jours de plus est encore 0,39.",
+       "en": "Exponential: it describes a waiting time. If the mean is given, the parameter is known: λ = 1 / mean. For a mean duration of 8 days, P(T > 8) = e⁻¹ ≈ 0.37 (not 0.5: the mean is not the median), P(T ≤ 4) = 1 − e^(−0.5) ≈ 0.39 and P(4 < T ≤ 8) = e^(−0.5) − e⁻¹ ≈ 0.24. Memorylessness: given that 4 days have already passed, the probability of waiting at most 4 more days is still 0.39.",
+       "de": "Exponential: Sie beschreibt eine Wartezeit. Ist der Mittelwert gegeben, ist der Parameter bekannt: λ = 1 / Mittelwert. Bei einer mittleren Dauer von 8 Tagen gilt P(T > 8) = e⁻¹ ≈ 0,37 (nicht 0,5: Der Mittelwert ist nicht der Median), P(T ≤ 4) = 1 − e^(−0,5) ≈ 0,39 und P(4 < T ≤ 8) = e^(−0,5) − e⁻¹ ≈ 0,24. Gedächtnislosigkeit: Hat man schon 4 Tage gewartet, ist die Wahrscheinlichkeit, höchstens 4 weitere Tage zu warten, immer noch 0,39."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Densité exponentielle",
+       "en": "Exponential density",
+       "de": "Exponentialdichte"
+      },
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"220,210 220,147 236,153 252,159 268,164 284,168 300,172 316,176 332,179 348,182 364,185 380,187 396,189 412,191 428,193 444,195 460,196 476,197 492,199 508,200 524,201 540,202 540,210\" class=\"fl\"/><line x1=\"60\" y1=\"210\" x2=\"570\" y2=\"210\" class=\"s\" stroke-width=\"1.5\"/><line x1=\"60\" y1=\"210\" x2=\"60\" y2=\"20\" class=\"s\" stroke-width=\"1.5\"/><polyline points=\"60,40 76,56 92,71 108,84 124,96 140,107 156,117 172,126 188,134 204,141 220,147 236,153 252,159 268,164 284,168 300,172 316,176 332,179 348,182 364,185 380,187 396,189 412,191 428,193 444,195 460,196 476,197 492,199 508,200 524,201 540,202\" class=\"s\" fill=\"none\" stroke-width=\"3\"/><line x1=\"220\" y1=\"147\" x2=\"220\" y2=\"210\" class=\"s\" stroke-dasharray=\"4 4\"/><text class=\"t\" x=\"220\" y=\"232\" text-anchor=\"middle\" font-size=\"13\">1/λ</text><text class=\"t\" x=\"560\" y=\"232\" text-anchor=\"end\" font-size=\"13\">t</text><text class=\"t\" x=\"70\" y=\"35\" font-size=\"13\">λ e^(−λt)</text><text class=\"t\" x=\"330\" y=\"180\" font-size=\"13\" data-k=\"a\"></text><text class=\"tm\" x=\"100\" y=\"190\" font-size=\"12\" data-k=\"b\"></text></svg>",
+      "labels": {
+       "a": {
+        "fr": "aire = e⁻¹ ≈ 0,37",
+        "en": "area = e⁻¹ ≈ 0.37",
+        "de": "Fläche = e⁻¹ ≈ 0,37"
+       },
+       "b": {
+        "fr": "aire ≈ 0,63",
+        "en": "area ≈ 0.63",
+        "de": "Fläche ≈ 0,63"
+       }
+      },
+      "caption": {
+       "fr": "Au-delà de la moyenne 1/λ, il ne reste que 37 % de la probabilité.",
+       "en": "Beyond the mean 1/λ only 37 % of the probability remains.",
+       "de": "Jenseits des Mittelwerts 1/λ bleiben nur 37 % der Wahrscheinlichkeit."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le corrigé du QCM 53 (loi exponentielle de moyenne 5, proportion de durées supérieures à 5) aboutit à 0,632, soit environ 65 %. Cette valeur est P(X ≤ 5) = 1 − e⁻¹. La probabilité demandée est P(X > 5) = e⁻¹ ≈ 0,368, soit environ 35 %.",
+       "en": "⚠ The answer to QCM 53 (exponential distribution with mean 5, share of durations above 5) ends at 0.632, about 65 %. That value is P(X ≤ 5) = 1 − e⁻¹. The requested probability is P(X > 5) = e⁻¹ ≈ 0.368, about 35 %.",
+       "de": "⚠ Die Lösung zu QCM 53 (Exponentialverteilung mit Mittelwert 5, Anteil der Dauern über 5) kommt auf 0,632, also etwa 65 %. Dieser Wert ist P(X ≤ 5) = 1 − e⁻¹. Die gefragte Wahrscheinlichkeit ist P(X > 5) = e⁻¹ ≈ 0,368, also etwa 35 %."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La loi normale",
+     "en": "The normal distribution",
+     "de": "Die Normalverteilung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La loi normale N(µ ; σ) est entièrement décrite par sa moyenne µ et son écart type σ. Sa densité est une cloche symétrique autour de µ, si bien que moyenne et médiane coïncident et que P(X > µ) = 0,5. Pour calculer une probabilité, on centre et on réduit : Z = (X − µ) / σ suit la loi normale centrée réduite N(0 ; 1), de moyenne 0 et d'écart type 1, sans unité, dont on lit les valeurs dans une table.",
+       "en": "The normal distribution N(µ; σ) is fully described by its mean µ and standard deviation σ. Its density is a bell symmetric about µ, so that mean and median coincide and P(X > µ) = 0.5. To compute a probability you centre and scale: Z = (X − µ) / σ follows the standard normal distribution N(0; 1), with mean 0 and standard deviation 1, unitless, whose values are read from a table.",
+       "de": "Die Normalverteilung N(µ; σ) ist durch Mittelwert µ und Standardabweichung σ vollständig beschrieben. Ihre Dichte ist eine um µ symmetrische Glocke, sodass Mittelwert und Median zusammenfallen und P(X > µ) = 0,5 gilt. Zur Berechnung einer Wahrscheinlichkeit standardisiert man: Z = (X − µ) / σ folgt der Standardnormalverteilung N(0; 1) mit Mittelwert 0 und Standardabweichung 1, ohne Einheit, deren Werte man einer Tabelle entnimmt."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Courbe normale et intervalles usuels",
+       "en": "Normal curve and usual intervals",
+       "de": "Normalkurve und übliche Intervalle"
+      },
+      "svg": "<svg viewBox=\"0 0 600 290\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"140,220 140,196 156,184 172,170 188,152 204,132 220,111 236,89 252,70 268,54 284,44 300,40 316,44 332,54 348,70 364,89 380,111 396,132 412,152 428,170 444,184 460,196 460,220\" class=\"fl\"/><polygon points=\"220,220 220,111 228,100 236,89 244,79 252,70 260,61 268,54 276,48 284,44 292,41 300,40 308,41 316,44 324,48 332,54 340,61 348,70 356,79 364,89 372,100 380,111 380,220\" class=\"f2\" opacity=\"0.6\"/><polyline points=\"44,219 60,218 76,216 92,214 108,210 124,204 140,196 156,184 172,170 188,152 204,132 220,111 236,89 252,70 268,54 284,44 300,40 316,44 332,54 348,70 364,89 380,111 396,132 412,152 428,170 444,184 460,196 476,204 492,210 508,214 524,216 540,218 556,219\" class=\"s\" fill=\"none\" stroke-width=\"3\"/><line x1=\"30\" y1=\"220\" x2=\"570\" y2=\"220\" class=\"s\" stroke-width=\"1.5\"/><line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"220\" class=\"s\" stroke-dasharray=\"4 4\"/><text class=\"t\" x=\"300\" y=\"240\" text-anchor=\"middle\" font-size=\"13\">µ</text><text class=\"t\" x=\"220\" y=\"240\" text-anchor=\"middle\" font-size=\"13\">µ−σ</text><text class=\"t\" x=\"380\" y=\"240\" text-anchor=\"middle\" font-size=\"13\">µ+σ</text><text class=\"t\" x=\"140\" y=\"240\" text-anchor=\"middle\" font-size=\"13\">µ−2σ</text><text class=\"t\" x=\"460\" y=\"240\" text-anchor=\"middle\" font-size=\"13\">µ+2σ</text><text class=\"t\" x=\"300\" y=\"150\" text-anchor=\"middle\" font-size=\"14\">≈ 68 %</text><text class=\"t\" x=\"300\" y=\"265\" text-anchor=\"middle\" font-size=\"13\" data-k=\"c\"></text><text class=\"tm\" x=\"500\" y=\"205\" font-size=\"12\">2,5 %</text><text class=\"tm\" x=\"70\" y=\"205\" font-size=\"12\">2,5 %</text></svg>",
+      "labels": {
+       "c": {
+        "fr": "≈ 95 % entre µ − 2σ et µ + 2σ",
+        "en": "≈ 95 % between µ − 2σ and µ + 2σ",
+        "de": "≈ 95 % zwischen µ − 2σ und µ + 2σ"
+       }
+      },
+      "caption": {
+       "fr": "Environ 68 % des valeurs à moins d'un écart type de la moyenne, 95 % à moins de deux, 99,7 % à moins de trois.",
+       "en": "About 68 % of values within one standard deviation of the mean, 95 % within two, 99.7 % within three.",
+       "de": "Etwa 68 % der Werte liegen innerhalb einer Standardabweichung vom Mittelwert, 95 % innerhalb von zwei, 99,7 % innerhalb von drei."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Probabilité centrale P(−a < Z < a)",
+        "en": "Central probability P(−a < Z < a)",
+        "de": "Zentrale Wahrscheinlichkeit P(−a < Z < a)"
+       },
+       {
+        "fr": "Valeur de a",
+        "en": "Value of a",
+        "de": "Wert von a"
+       },
+       {
+        "fr": "Probabilité dans chaque queue",
+        "en": "Probability in each tail",
+        "de": "Wahrscheinlichkeit in jedem Schwanz"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "50 %",
+         "en": "50 %",
+         "de": "50 %"
+        },
+        {
+         "fr": "0,674",
+         "en": "0.674",
+         "de": "0,674"
+        },
+        {
+         "fr": "25 %",
+         "en": "25 %",
+         "de": "25 %"
+        }
+       ],
+       [
+        {
+         "fr": "68 %",
+         "en": "68 %",
+         "de": "68 %"
+        },
+        {
+         "fr": "1",
+         "en": "1",
+         "de": "1"
+        },
+        {
+         "fr": "16 %",
+         "en": "16 %",
+         "de": "16 %"
+        }
+       ],
+       [
+        {
+         "fr": "90 %",
+         "en": "90 %",
+         "de": "90 %"
+        },
+        {
+         "fr": "1,645",
+         "en": "1.645",
+         "de": "1,645"
+        },
+        {
+         "fr": "5 %",
+         "en": "5 %",
+         "de": "5 %"
+        }
+       ],
+       [
+        {
+         "fr": "95 %",
+         "en": "95 %",
+         "de": "95 %"
+        },
+        {
+         "fr": "1,96 (≈ 2)",
+         "en": "1.96 (≈ 2)",
+         "de": "1,96 (≈ 2)"
+        },
+        {
+         "fr": "2,5 %",
+         "en": "2.5 %",
+         "de": "2,5 %"
+        }
+       ],
+       [
+        {
+         "fr": "99 %",
+         "en": "99 %",
+         "de": "99 %"
+        },
+        {
+         "fr": "2,576",
+         "en": "2.576",
+         "de": "2,576"
+        },
+        {
+         "fr": "0,5 %",
+         "en": "0.5 %",
+         "de": "0,5 %"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Exemple : une pression artérielle systolique distribuée selon N(120 ; 15) en mmHg. Environ 68 % des sujets sont entre 105 et 135, environ 95 % entre 90 et 150. La probabilité de dépasser 150 est P(Z > 2) ≈ 2,5 %. Une valeur de 195 correspond à Z = 5 : la probabilité de la dépasser est pratiquement nulle. Si Z est dans [−3 ; 3], X est dans [75 ; 165].",
+       "en": "Example: a systolic blood pressure distributed as N(120; 15) in mmHg. About 68 % of subjects lie between 105 and 135, about 95 % between 90 and 150. The probability of exceeding 150 is P(Z > 2) ≈ 2.5 %. A value of 195 corresponds to Z = 5: the probability of exceeding it is practically zero. If Z is in [−3; 3], X is in [75; 165].",
+       "de": "Beispiel: ein systolischer Blutdruck, verteilt nach N(120; 15) in mmHg. Etwa 68 % der Personen liegen zwischen 105 und 135, etwa 95 % zwischen 90 und 150. Die Wahrscheinlichkeit, 150 zu überschreiten, ist P(Z > 2) ≈ 2,5 %. Ein Wert von 195 entspricht Z = 5: Die Wahrscheinlichkeit, ihn zu überschreiten, ist praktisch null. Liegt Z in [−3; 3], liegt X in [75; 165]."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Calculer une probabilité normale",
+       "en": "Computing a normal probability",
+       "de": "Eine Normalwahrscheinlichkeit berechnen"
+      },
+      "steps": [
+       {
+        "fr": "Écrire l'événement sur X",
+        "en": "Write the event on X",
+        "de": "Ereignis für X aufschreiben"
+       },
+       {
+        "fr": "Centrer et réduire : z = (x − µ) / σ",
+        "en": "Centre and scale: z = (x − µ) / σ",
+        "de": "Standardisieren: z = (x − µ) / σ"
+       },
+       {
+        "fr": "Lire la table de N(0 ; 1)",
+        "en": "Read the N(0; 1) table",
+        "de": "Tabelle von N(0; 1) ablesen"
+       },
+       {
+        "fr": "Utiliser la symétrie pour les queues",
+        "en": "Use symmetry for the tails",
+        "de": "Symmetrie für die Schwänze nutzen"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Univers = ensemble des résultats possibles ; expérience en étapes : on multiplie les possibilités.",
+    "en": "Sample space = set of possible outcomes; multi-step experiment: multiply the possibilities.",
+    "de": "Ergebnismenge = Menge der möglichen Ergebnisse; mehrstufiges Experiment: Möglichkeiten multiplizieren."
+   },
+   {
+    "fr": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B) ; P(A|B) = P(A ∩ B) / P(B).",
+    "en": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B); P(A|B) = P(A ∩ B) / P(B).",
+    "de": "P(A ∪ B) = P(A) + P(B) − P(A ∩ B); P(A|B) = P(A ∩ B) / P(B)."
+   },
+   {
+    "fr": "Indépendants : P(A ∩ B) = P(A)P(B). Incompatibles : A ∩ B = ∅. Deux notions différentes.",
+    "en": "Independent: P(A ∩ B) = P(A)P(B). Mutually exclusive: A ∩ B = ∅. Two different notions.",
+    "de": "Unabhängig: P(A ∩ B) = P(A)P(B). Unvereinbar: A ∩ B = ∅. Zwei verschiedene Begriffe."
+   },
+   {
+    "fr": "Probabilités totales : somme pondérée sur les groupes ; Bayes inverse le conditionnement.",
+    "en": "Total probability: weighted sum over the groups; Bayes reverses the conditioning.",
+    "de": "Totale Wahrscheinlichkeit: gewichtete Summe über die Gruppen; Bayes kehrt die Bedingung um."
+   },
+   {
+    "fr": "E(X) = Σ xᵢpᵢ ; Var(X) = E(X²) − E(X)².",
+    "en": "E(X) = Σ xᵢpᵢ; Var(X) = E(X²) − E(X)².",
+    "de": "E(X) = Σ xᵢpᵢ; Var(X) = E(X²) − E(X)²."
+   },
+   {
+    "fr": "Binomiale : nπ et nπ(1 − π) ; aucun succès : (1 − π)ⁿ.",
+    "en": "Binomial: nπ and nπ(1 − π); no success: (1 − π)ⁿ.",
+    "de": "Binomial: nπ und nπ(1 − π); kein Erfolg: (1 − π)ⁿ."
+   },
+   {
+    "fr": "Poisson : moyenne = variance = λ ; P(0) = e^(−λ).",
+    "en": "Poisson: mean = variance = λ; P(0) = e^(−λ).",
+    "de": "Poisson: Mittelwert = Varianz = λ; P(0) = e^(−λ)."
+   },
+   {
+    "fr": "Densité : positive, aire totale 1 ; P(X = a) = 0 pour une loi continue.",
+    "en": "Density: non-negative, total area 1; P(X = a) = 0 for a continuous distribution.",
+    "de": "Dichte: nicht negativ, Gesamtfläche 1; P(X = a) = 0 bei stetiger Verteilung."
+   },
+   {
+    "fr": "Exponentielle : moyenne 1/λ, P(T > t) = e^(−λt), sans mémoire.",
+    "en": "Exponential: mean 1/λ, P(T > t) = e^(−λt), memoryless.",
+    "de": "Exponential: Mittelwert 1/λ, P(T > t) = e^(−λt), gedächtnislos."
+   },
+   {
+    "fr": "Normale : Z = (X − µ)/σ ; 68 % à ±σ, 95 % à ±1,96σ ; médiane = moyenne.",
+    "en": "Normal: Z = (X − µ)/σ; 68 % within ±σ, 95 % within ±1.96σ; median = mean.",
+    "de": "Normal: Z = (X − µ)/σ; 68 % innerhalb ±σ, 95 % innerhalb ±1,96σ; Median = Mittelwert."
+   }
+  ],
+  "errata": [
+   {
+    "where": "QCM 53 (corrigé)",
+    "claim": {
+     "fr": "Pour une loi exponentielle de moyenne 5, le corrigé donne P(X > 5) ≈ 0,632 et retient la réponse voisine de 65 %.",
+     "en": "For an exponential distribution with mean 5, the answer gives P(X > 5) ≈ 0.632 and picks the option near 65 %.",
+     "de": "Für eine Exponentialverteilung mit Mittelwert 5 gibt die Lösung P(X > 5) ≈ 0,632 an und wählt die Antwort nahe 65 %."
+    },
+    "fix": {
+     "fr": "0,632 = 1 − e⁻¹ est P(X ≤ 5). La probabilité de dépasser la moyenne est e⁻¹ ≈ 0,368, donc environ 35 % ; le corrigé du QCM 54 utilise d'ailleurs bien e⁻¹ ≈ 0,368 pour le même type de calcul.",
+     "en": "0.632 = 1 − e⁻¹ is P(X ≤ 5). The probability of exceeding the mean is e⁻¹ ≈ 0.368, so about 35 %; the answer to QCM 54 does use e⁻¹ ≈ 0.368 for the same kind of calculation.",
+     "de": "0,632 = 1 − e⁻¹ ist P(X ≤ 5). Die Wahrscheinlichkeit, den Mittelwert zu überschreiten, ist e⁻¹ ≈ 0,368, also etwa 35 %; die Lösung zu QCM 54 verwendet für dieselbe Rechnung richtig e⁻¹ ≈ 0,368."
+    },
+    "kind": "key"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "paces-qcm-24-0001",
+   "chapter": {
+    "fr": "Expérience aléatoire et événements",
+    "en": "Random experiment and events",
+    "de": "Zufallsexperiment und Ereignisse"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "On multiplie les possibilités de chaque étape.",
+    "en": "Multiply the possibilities of each step.",
+    "de": "Man multipliziert die Möglichkeiten jeder Stufe."
+   },
+   "prompt": {
+    "fr": "Deux prélèvements successifs peuvent chacun être positif, négatif ou ininterprétable. Combien de résultats ordonnés l'univers contient-il ?",
+    "en": "Two successive samples can each be positive, negative or uninterpretable. How many ordered outcomes does the sample space contain?",
+    "de": "Zwei aufeinanderfolgende Proben können jeweils positiv, negativ oder nicht auswertbar sein. Wie viele geordnete Ergebnisse enthält die Ergebnismenge?"
+   },
+   "answer": 9,
+   "unit": "",
+   "tol": 0.001,
+   "steps": {
+    "fr": "3 possibilités pour le premier × 3 pour le second = 9.",
+    "en": "3 possibilities for the first × 3 for the second = 9.",
+    "de": "3 Möglichkeiten für die erste × 3 für die zweite = 9."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0002",
+   "chapter": {
+    "fr": "Expérience aléatoire et événements",
+    "en": "Random experiment and events",
+    "de": "Zufallsexperiment und Ereignisse"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Aléatoire = issues connues, résultat imprévisible.",
+    "en": "Random = known outcomes, unpredictable result.",
+    "de": "Zufällig = bekannte Ausgänge, unvorhersehbares Ergebnis."
+   },
+   "stem": {
+    "fr": "Un tiroir contient des seringues de deux produits. Pour que « prendre une seringue et noter le produit » soit une expérience aléatoire, il faut nécessairement :",
+    "en": "A drawer contains syringes of two products. For 'taking a syringe and noting the product' to be a random experiment, it is necessary that:",
+    "de": "Eine Schublade enthält Spritzen zweier Präparate. Damit «eine Spritze nehmen und das Präparat notieren» ein Zufallsexperiment ist, muss zwingend gelten:"
+   },
+   "options": [
+    {
+     "fr": "qu'on ne puisse pas distinguer les seringues au moment de les prendre",
+     "en": "that the syringes cannot be told apart when taken",
+     "de": "dass die Spritzen beim Greifen nicht unterscheidbar sind"
+    },
+    {
+     "fr": "qu'il y ait au moins une seringue de chaque produit",
+     "en": "that there is at least one syringe of each product",
+     "de": "dass es von jedem Präparat mindestens eine Spritze gibt"
+    },
+    {
+     "fr": "qu'il y ait autant de seringues de chaque produit",
+     "en": "that there are as many syringes of each product",
+     "de": "dass es von jedem Präparat gleich viele Spritzen gibt"
+    },
+    {
+     "fr": "que les deux produits soient chimiquement identiques",
+     "en": "that the two products be chemically identical",
+     "de": "dass beide Präparate chemisch identisch sind"
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "Sinon le résultat serait choisi, pas tiré au sort.",
+     "en": "Otherwise the result would be chosen, not drawn.",
+     "de": "Sonst wäre das Ergebnis gewählt, nicht gezogen."
+    },
+    {
+     "fr": "Il faut plusieurs issues possibles.",
+     "en": "Several outcomes must be possible.",
+     "de": "Es müssen mehrere Ausgänge möglich sein."
+    },
+    {
+     "fr": "L'équiprobabilité n'est pas requise.",
+     "en": "Equal probability is not required.",
+     "de": "Gleichwahrscheinlichkeit ist nicht nötig."
+    },
+    {
+     "fr": "Il suffit qu'ils soient indiscernables à l'œil lors du tirage.",
+     "en": "It is enough that they look the same when drawn.",
+     "de": "Es genügt, dass sie beim Ziehen gleich aussehen."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-24-0003",
+   "chapter": {
+    "fr": "Probabilité conditionnelle, indépendance, incompatibilité",
+    "en": "Conditional probability, independence, mutual exclusion",
+    "de": "Bedingte Wahrscheinlichkeit, Unabhängigkeit, Unvereinbarkeit"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Tout vient de la définition P(A|B) = P(A ∩ B) / P(B).",
+    "en": "Everything follows from the definition P(A|B) = P(A ∩ B) / P(B).",
+    "de": "Alles folgt aus der Definition P(A|B) = P(A ∩ B) / P(B)."
+   },
+   "stem": {
+    "fr": "A et B sont deux événements de probabilités non nulles et non indépendants. Quelles relations sont toujours vraies ?",
+    "en": "A and B are two events with non-zero probabilities that are not independent. Which relations are always true?",
+    "de": "A und B sind zwei nicht unabhängige Ereignisse mit Wahrscheinlichkeiten ungleich null. Welche Beziehungen gelten immer?"
+   },
+   "options": [
+    {
+     "fr": "P(A ∩ B) = P(A|B) × P(B)",
+     "en": "P(A ∩ B) = P(A|B) × P(B)",
+     "de": "P(A ∩ B) = P(A|B) × P(B)"
+    },
+    {
+     "fr": "P(A|B) × P(B) = P(B|A) × P(A)",
+     "en": "P(A|B) × P(B) = P(B|A) × P(A)",
+     "de": "P(A|B) × P(B) = P(B|A) × P(A)"
+    },
+    {
+     "fr": "P(A|B) = P(A)",
+     "en": "P(A|B) = P(A)",
+     "de": "P(A|B) = P(A)"
+    },
+    {
+     "fr": "P(A|B) = P(A ∩ B) / P(A)",
+     "en": "P(A|B) = P(A ∩ B) / P(A)",
+     "de": "P(A|B) = P(A ∩ B) / P(A)"
+    },
+    {
+     "fr": "P(Ā|A) = 0",
+     "en": "P(Ā|A) = 0",
+     "de": "P(Ā|A) = 0"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Règle de multiplication.",
+     "en": "Multiplication rule.",
+     "de": "Multiplikationsregel."
+    },
+    {
+     "fr": "Les deux membres valent P(A ∩ B).",
+     "en": "Both sides equal P(A ∩ B).",
+     "de": "Beide Seiten sind P(A ∩ B)."
+    },
+    {
+     "fr": "Ce serait l'indépendance.",
+     "en": "That would be independence.",
+     "de": "Das wäre Unabhängigkeit."
+    },
+    {
+     "fr": "On divise par la probabilité de la condition, P(B).",
+     "en": "Divide by the probability of the condition, P(B).",
+     "de": "Man teilt durch die Wahrscheinlichkeit der Bedingung, P(B)."
+    },
+    {
+     "fr": "Un événement et son contraire ne se réalisent jamais ensemble.",
+     "en": "An event and its complement never occur together.",
+     "de": "Ein Ereignis und sein Gegenereignis treten nie gemeinsam ein."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-24-0004",
+   "chapter": {
+    "fr": "Probabilité conditionnelle, indépendance, incompatibilité",
+    "en": "Conditional probability, independence, mutual exclusion",
+    "de": "Bedingte Wahrscheinlichkeit, Unabhängigkeit, Unvereinbarkeit"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "P(A ∩ B) = 0 alors que P(A) × P(B) > 0 : l'égalité d'indépendance est impossible.",
+    "en": "P(A ∩ B) = 0 whereas P(A) × P(B) > 0: the independence equality is impossible.",
+    "de": "P(A ∩ B) = 0, während P(A) × P(B) > 0: Die Unabhängigkeitsgleichung ist unmöglich."
+   },
+   "statement": {
+    "fr": "Deux événements incompatibles, chacun de probabilité non nulle, peuvent être indépendants.",
+    "en": "Two mutually exclusive events, each with non-zero probability, can be independent.",
+    "de": "Zwei unvereinbare Ereignisse mit je einer Wahrscheinlichkeit ungleich null können unabhängig sein."
+   },
+   "answer": false
+  },
+  {
+   "id": "paces-qcm-24-0005",
+   "chapter": {
+    "fr": "Probabilité conditionnelle, indépendance, incompatibilité",
+    "en": "Conditional probability, independence, mutual exclusion",
+    "de": "Bedingte Wahrscheinlichkeit, Unabhängigkeit, Unvereinbarkeit"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Indépendance : on compare P(A ∩ B) au produit P(A)P(B).",
+    "en": "Independence: compare P(A ∩ B) with the product P(A)P(B).",
+    "de": "Unabhängigkeit: P(A ∩ B) mit dem Produkt P(A)P(B) vergleichen."
+   },
+   "stem": {
+    "fr": "On tire une carte dans un jeu de 52. A : « c'est une figure (valet, dame, roi) » ; B : « c'est un pique ».",
+    "en": "One card is drawn from a 52-card deck. A: 'it is a face card (jack, queen, king)'; B: 'it is a spade'.",
+    "de": "Aus 52 Karten wird eine gezogen. A: «es ist eine Bildkarte (Bube, Dame, König)»; B: «es ist ein Pik»."
+   },
+   "options": [
+    {
+     "fr": "P(A) = 3/13",
+     "en": "P(A) = 3/13",
+     "de": "P(A) = 3/13"
+    },
+    {
+     "fr": "P(A ∩ B) = 3/52",
+     "en": "P(A ∩ B) = 3/52",
+     "de": "P(A ∩ B) = 3/52"
+    },
+    {
+     "fr": "A et B sont indépendants",
+     "en": "A and B are independent",
+     "de": "A und B sind unabhängig"
+    },
+    {
+     "fr": "A et B sont incompatibles",
+     "en": "A and B are mutually exclusive",
+     "de": "A und B sind unvereinbar"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "12 figures sur 52.",
+     "en": "12 face cards out of 52.",
+     "de": "12 Bildkarten von 52."
+    },
+    {
+     "fr": "Trois figures à pique.",
+     "en": "Three spade face cards.",
+     "de": "Drei Pik-Bildkarten."
+    },
+    {
+     "fr": "3/13 × 1/4 = 3/52.",
+     "en": "3/13 × 1/4 = 3/52.",
+     "de": "3/13 × 1/4 = 3/52."
+    },
+    {
+     "fr": "Leur intersection n'est pas vide.",
+     "en": "Their intersection is not empty.",
+     "de": "Ihr Durchschnitt ist nicht leer."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-24-0006",
+   "chapter": {
+    "fr": "Probabilité conditionnelle, indépendance, incompatibilité",
+    "en": "Conditional probability, independence, mutual exclusion",
+    "de": "Bedingte Wahrscheinlichkeit, Unabhängigkeit, Unvereinbarkeit"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Il faut retirer l'intersection, comptée deux fois dans la somme.",
+    "en": "Remove the intersection, counted twice in the sum.",
+    "de": "Der Durchschnitt, in der Summe doppelt gezählt, muss abgezogen werden."
+   },
+   "prompt": {
+    "fr": "Deux maladies indépendantes ont pour prévalences 4 % et 20 %. Quelle est la probabilité (en %) d'avoir au moins l'une des deux ?",
+    "en": "Two independent diseases have prevalences 4 % and 20 %. What is the probability (in %) of having at least one of them?",
+    "de": "Zwei unabhängige Krankheiten haben Prävalenzen von 4 % und 20 %. Wie groß ist die Wahrscheinlichkeit (in %), mindestens eine davon zu haben?"
+   },
+   "answer": 23.2,
+   "unit": "%",
+   "tol": 0.01,
+   "steps": {
+    "fr": "P(les deux) = 0,04 × 0,20 = 0,008. P(au moins une) = 0,04 + 0,20 − 0,008 = 0,232.",
+    "en": "P(both) = 0.04 × 0.20 = 0.008. P(at least one) = 0.04 + 0.20 − 0.008 = 0.232.",
+    "de": "P(beide) = 0,04 × 0,20 = 0,008. P(mindestens eine) = 0,04 + 0,20 − 0,008 = 0,232."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0007",
+   "chapter": {
+    "fr": "Probabilités totales et formule de Bayes",
+    "en": "Total probability and Bayes' formula",
+    "de": "Totale Wahrscheinlichkeit und Satz von Bayes"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Formule des probabilités totales ; ne surtout pas écrire 1 − 0,70.",
+    "en": "Total probability formula; never write 1 − 0.70.",
+    "de": "Formel der totalen Wahrscheinlichkeit; keinesfalls 1 − 0,70 schreiben."
+   },
+   "prompt": {
+    "fr": "30 % des candidats réussissent un examen. 20 % ont suivi une préparation, et parmi eux 70 % réussissent. Quelle est la probabilité de réussite de ceux qui n'ont pas suivi la préparation ?",
+    "en": "30 % of candidates pass an exam. 20 % attended a preparation course, and 70 % of those pass. What is the pass probability of those who did not attend?",
+    "de": "30 % der Kandidaten bestehen eine Prüfung. 20 % haben einen Vorbereitungskurs besucht, und von diesen bestehen 70 %. Wie groß ist die Erfolgswahrscheinlichkeit derer ohne Kurs?"
+   },
+   "answer": 0.2,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "0,30 = 0,20 × 0,70 + 0,80 × x, donc 0,80 x = 0,16 et x = 0,20.",
+    "en": "0.30 = 0.20 × 0.70 + 0.80 × x, so 0.80 x = 0.16 and x = 0.20.",
+    "de": "0,30 = 0,20 × 0,70 + 0,80 × x, also 0,80 x = 0,16 und x = 0,20."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0008",
+   "chapter": {
+    "fr": "Probabilités totales et formule de Bayes",
+    "en": "Total probability and Bayes' formula",
+    "de": "Totale Wahrscheinlichkeit und Satz von Bayes"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Formule de Bayes : on inverse le conditionnement.",
+    "en": "Bayes' formula: the conditioning is reversed.",
+    "de": "Satz von Bayes: Die Bedingung wird umgekehrt."
+   },
+   "prompt": {
+    "fr": "40 % des opérés fument. Une complication survient chez 25 % des fumeurs et la fréquence globale des complications est de 15 %. Quelle est la probabilité qu'un patient compliqué soit fumeur ?",
+    "en": "40 % of operated patients smoke. A complication occurs in 25 % of smokers and the overall complication rate is 15 %. What is the probability that a patient with a complication is a smoker?",
+    "de": "40 % der Operierten rauchen. Eine Komplikation tritt bei 25 % der Raucher auf, und die Gesamtkomplikationsrate beträgt 15 %. Wie groß ist die Wahrscheinlichkeit, dass ein Patient mit Komplikation Raucher ist?"
+   },
+   "answer": 0.667,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "P(F|C) = P(F) × P(C|F) / P(C) = 0,40 × 0,25 / 0,15 = 0,667.",
+    "en": "P(S|C) = P(S) × P(C|S) / P(C) = 0.40 × 0.25 / 0.15 = 0.667.",
+    "de": "P(R|K) = P(R) × P(K|R) / P(K) = 0,40 × 0,25 / 0,15 = 0,667."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0009",
+   "chapter": {
+    "fr": "Variables aléatoires discrètes",
+    "en": "Discrete random variables",
+    "de": "Diskrete Zufallsvariablen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Variance = moyenne des carrés − carré de la moyenne.",
+    "en": "Variance = mean of squares − square of the mean.",
+    "de": "Varianz = Mittel der Quadrate − Quadrat des Mittels."
+   },
+   "prompt": {
+    "fr": "Y prend les valeurs 0, 1 et 3 avec les probabilités 0,2 ; 0,5 et 0,3. Calculez sa variance.",
+    "en": "Y takes the values 0, 1 and 3 with probabilities 0.2, 0.5 and 0.3. Compute its variance.",
+    "de": "Y nimmt die Werte 0, 1 und 3 mit den Wahrscheinlichkeiten 0,2; 0,5 und 0,3 an. Berechnen Sie die Varianz."
+   },
+   "answer": 1.24,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "E(Y) = 0,5 + 0,9 = 1,4. E(Y²) = 0,5 + 9 × 0,3 = 3,2. Var = 3,2 − 1,4² = 1,24.",
+    "en": "E(Y) = 0.5 + 0.9 = 1.4. E(Y²) = 0.5 + 9 × 0.3 = 3.2. Var = 3.2 − 1.4² = 1.24.",
+    "de": "E(Y) = 0,5 + 0,9 = 1,4. E(Y²) = 0,5 + 9 × 0,3 = 3,2. Var = 3,2 − 1,4² = 1,24."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0010",
+   "chapter": {
+    "fr": "Variables aléatoires discrètes",
+    "en": "Discrete random variables",
+    "de": "Diskrete Zufallsvariablen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Binomiale B(200 ; 0,03) : espérance nπ, variance nπ(1 − π).",
+    "en": "Binomial B(200; 0.03): expectation nπ, variance nπ(1 − π).",
+    "de": "Binomial B(200; 0,03): Erwartungswert nπ, Varianz nπ(1 − π)."
+   },
+   "stem": {
+    "fr": "Dans une population où 3 % des personnes portent une mutation, on tire 200 personnes au hasard ; X est le nombre de porteurs.",
+    "en": "In a population where 3 % of people carry a mutation, 200 people are drawn at random; X is the number of carriers.",
+    "de": "In einer Population, in der 3 % eine Mutation tragen, werden 200 Personen zufällig gezogen; X ist die Zahl der Träger."
+   },
+   "options": [
+    {
+     "fr": "X suit une loi binomiale",
+     "en": "X follows a binomial distribution",
+     "de": "X folgt einer Binomialverteilung"
+    },
+    {
+     "fr": "X suit une loi de Bernoulli",
+     "en": "X follows a Bernoulli distribution",
+     "de": "X folgt einer Bernoulli-Verteilung"
+    },
+    {
+     "fr": "E(X) = 6",
+     "en": "E(X) = 6",
+     "de": "E(X) = 6"
+    },
+    {
+     "fr": "Var(X) = 5,82",
+     "en": "Var(X) = 5.82",
+     "de": "Var(X) = 5,82"
+    },
+    {
+     "fr": "La proportion observée X/200 a pour espérance 6",
+     "en": "The observed proportion X/200 has expectation 6",
+     "de": "Der beobachtete Anteil X/200 hat den Erwartungswert 6"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "200 épreuves indépendantes de même probabilité.",
+     "en": "200 independent trials with the same probability.",
+     "de": "200 unabhängige Versuche mit gleicher Wahrscheinlichkeit."
+    },
+    {
+     "fr": "Bernoulli décrit une seule épreuve.",
+     "en": "Bernoulli describes a single trial.",
+     "de": "Bernoulli beschreibt einen einzigen Versuch."
+    },
+    {
+     "fr": "200 × 0,03.",
+     "en": "200 × 0.03.",
+     "de": "200 × 0,03."
+    },
+    {
+     "fr": "200 × 0,03 × 0,97.",
+     "en": "200 × 0.03 × 0.97.",
+     "de": "200 × 0,03 × 0,97."
+    },
+    {
+     "fr": "Son espérance est π = 0,03.",
+     "en": "Its expectation is π = 0.03.",
+     "de": "Sein Erwartungswert ist π = 0,03."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-24-0011",
+   "chapter": {
+    "fr": "Variables aléatoires discrètes",
+    "en": "Discrete random variables",
+    "de": "Diskrete Zufallsvariablen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Aucun événement = échec répété n fois : (1 − π)ⁿ.",
+    "en": "No event = failure repeated n times: (1 − π)ⁿ.",
+    "de": "Kein Ereignis = n-mal wiederholter Misserfolg: (1 − π)ⁿ."
+   },
+   "prompt": {
+    "fr": "Un effet indésirable touche 2 % des patients traités. Quelle est la probabilité de n'en observer aucun parmi 100 patients indépendants ?",
+    "en": "A side effect affects 2 % of treated patients. What is the probability of observing none among 100 independent patients?",
+    "de": "Eine Nebenwirkung betrifft 2 % der behandelten Patienten. Wie groß ist die Wahrscheinlichkeit, bei 100 unabhängigen Patienten keine zu beobachten?"
+   },
+   "answer": 0.133,
+   "unit": "",
+   "tol": 0.03,
+   "steps": {
+    "fr": "P(X = 0) = 0,98¹⁰⁰ ≈ 0,133 (l'approximation de Poisson e⁻² ≈ 0,135 est très proche).",
+    "en": "P(X = 0) = 0.98¹⁰⁰ ≈ 0.133 (the Poisson approximation e⁻² ≈ 0.135 is very close).",
+    "de": "P(X = 0) = 0,98¹⁰⁰ ≈ 0,133 (die Poisson-Näherung e⁻² ≈ 0,135 liegt sehr nahe)."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0012",
+   "chapter": {
+    "fr": "Variables aléatoires discrètes",
+    "en": "Discrete random variables",
+    "de": "Diskrete Zufallsvariablen"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "On passe par l'événement contraire.",
+    "en": "Go through the complementary event.",
+    "de": "Man geht über das Gegenereignis."
+   },
+   "prompt": {
+    "fr": "Le nombre d'appels nocturnes suit une loi de Poisson de moyenne 2. Quelle est la probabilité de recevoir au moins 3 appels ?",
+    "en": "The number of night calls follows a Poisson distribution with mean 2. What is the probability of receiving at least 3 calls?",
+    "de": "Die Zahl nächtlicher Anrufe folgt einer Poisson-Verteilung mit Mittelwert 2. Wie groß ist die Wahrscheinlichkeit, mindestens 3 Anrufe zu erhalten?"
+   },
+   "answer": 0.323,
+   "unit": "",
+   "tol": 0.03,
+   "steps": {
+    "fr": "P(X ≤ 2) = e⁻²(1 + 2 + 2) = 5e⁻² ≈ 0,677 ; P(X ≥ 3) = 1 − 0,677 = 0,323.",
+    "en": "P(X ≤ 2) = e⁻²(1 + 2 + 2) = 5e⁻² ≈ 0.677; P(X ≥ 3) = 1 − 0.677 = 0.323.",
+    "de": "P(X ≤ 2) = e⁻²(1 + 2 + 2) = 5e⁻² ≈ 0,677; P(X ≥ 3) = 1 − 0,677 = 0,323."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0013",
+   "chapter": {
+    "fr": "Variables aléatoires discrètes",
+    "en": "Discrete random variables",
+    "de": "Diskrete Zufallsvariablen"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Réussir d'emblée, ou échouer puis réussir.",
+    "en": "Succeed at once, or fail then succeed.",
+    "de": "Sofort Erfolg haben oder erst scheitern und dann Erfolg haben."
+   },
+   "front": {
+    "fr": "Deux tentatives indépendantes, chacune réussie avec la probabilité x. Probabilité de réussir au moins une fois ?",
+    "en": "Two independent attempts, each successful with probability x. Probability of succeeding at least once?",
+    "de": "Zwei unabhängige Versuche, jeder mit Erfolgswahrscheinlichkeit x. Wahrscheinlichkeit, mindestens einmal Erfolg zu haben?"
+   },
+   "back": {
+    "fr": "p = x + (1 − x) x = x (2 − x) = 1 − (1 − x)².",
+    "en": "p = x + (1 − x) x = x (2 − x) = 1 − (1 − x)².",
+    "de": "p = x + (1 − x) x = x (2 − x) = 1 − (1 − x)²."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0014",
+   "chapter": {
+    "fr": "Variables aléatoires continues",
+    "en": "Continuous random variables",
+    "de": "Stetige Zufallsvariablen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L'aire totale sous une densité vaut 1.",
+    "en": "The total area under a density equals 1.",
+    "de": "Die Gesamtfläche unter einer Dichte ist 1."
+   },
+   "prompt": {
+    "fr": "f(x) = k x sur [0 ; 4] et f(x) = 0 ailleurs. Quelle valeur de k fait de f une densité de probabilité ?",
+    "en": "f(x) = k x on [0; 4] and f(x) = 0 elsewhere. Which value of k makes f a probability density?",
+    "de": "f(x) = k x auf [0; 4] und f(x) = 0 sonst. Welcher Wert von k macht f zu einer Wahrscheinlichkeitsdichte?"
+   },
+   "answer": 0.125,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "∫₀⁴ k x dx = 8k = 1, donc k = 1/8.",
+    "en": "∫₀⁴ k x dx = 8k = 1, so k = 1/8.",
+    "de": "∫₀⁴ k x dx = 8k = 1, also k = 1/8."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0015",
+   "chapter": {
+    "fr": "Variables aléatoires continues",
+    "en": "Continuous random variables",
+    "de": "Stetige Zufallsvariablen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Loi continue : probabilité = aire.",
+    "en": "Continuous distribution: probability = area.",
+    "de": "Stetige Verteilung: Wahrscheinlichkeit = Fläche."
+   },
+   "stem": {
+    "fr": "X suit une loi uniforme continue sur [0 ; 20].",
+    "en": "X follows a continuous uniform distribution on [0; 20].",
+    "de": "X folgt einer stetigen Gleichverteilung auf [0; 20]."
+   },
+   "options": [
+    {
+     "fr": "P(X = 15) = 1/20",
+     "en": "P(X = 15) = 1/20",
+     "de": "P(X = 15) = 1/20"
+    },
+    {
+     "fr": "P(X ≥ 15) = 0,25",
+     "en": "P(X ≥ 15) = 0.25",
+     "de": "P(X ≥ 15) = 0,25"
+    },
+    {
+     "fr": "P(X > 15) = P(X ≥ 15)",
+     "en": "P(X > 15) = P(X ≥ 15)",
+     "de": "P(X > 15) = P(X ≥ 15)"
+    },
+    {
+     "fr": "La densité vaut 1/20 sur l'intervalle",
+     "en": "The density is 1/20 on the interval",
+     "de": "Die Dichte ist 1/20 im Intervall"
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Un point isolé a une probabilité nulle.",
+     "en": "A single point has zero probability.",
+     "de": "Ein einzelner Punkt hat die Wahrscheinlichkeit null."
+    },
+    {
+     "fr": "Longueur 5 sur 20.",
+     "en": "Length 5 out of 20.",
+     "de": "Länge 5 von 20."
+    },
+    {
+     "fr": "La borne ne pèse rien.",
+     "en": "The bound weighs nothing.",
+     "de": "Die Grenze wiegt nichts."
+    },
+    {
+     "fr": "1 / (b − a).",
+     "en": "1 / (b − a).",
+     "de": "1 / (b − a)."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-24-0016",
+   "chapter": {
+    "fr": "Variables aléatoires continues",
+    "en": "Continuous random variables",
+    "de": "Stetige Zufallsvariablen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Dépasser la moyenne d'une exponentielle : toujours e⁻¹, et non 1 − e⁻¹.",
+    "en": "Exceeding the mean of an exponential: always e⁻¹, not 1 − e⁻¹.",
+    "de": "Den Mittelwert einer Exponentialverteilung überschreiten: immer e⁻¹, nicht 1 − e⁻¹."
+   },
+   "prompt": {
+    "fr": "Une durée d'attente suit une loi exponentielle de moyenne 8 jours. Quelle est la probabilité d'attendre plus de 8 jours ?",
+    "en": "A waiting time follows an exponential distribution with mean 8 days. What is the probability of waiting more than 8 days?",
+    "de": "Eine Wartezeit folgt einer Exponentialverteilung mit Mittelwert 8 Tage. Wie groß ist die Wahrscheinlichkeit, länger als 8 Tage zu warten?"
+   },
+   "answer": 0.368,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "λ = 1/8 ; P(T > 8) = e^(−8/8) = e⁻¹ ≈ 0,368.",
+    "en": "λ = 1/8; P(T > 8) = e^(−8/8) = e⁻¹ ≈ 0.368.",
+    "de": "λ = 1/8; P(T > 8) = e^(−8/8) = e⁻¹ ≈ 0,368."
+   }
+  },
+  {
+   "id": "paces-qcm-24-0017",
+   "chapter": {
+    "fr": "Variables aléatoires continues",
+    "en": "Continuous random variables",
+    "de": "Stetige Zufallsvariablen"
+   },
+   "type": "tf",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "La loi exponentielle est sans mémoire : les deux probabilités valent 1 − e^(−0,5) ≈ 0,39.",
+    "en": "The exponential distribution is memoryless: both probabilities equal 1 − e^(−0.5) ≈ 0.39.",
+    "de": "Die Exponentialverteilung ist gedächtnislos: Beide Wahrscheinlichkeiten sind 1 − e^(−0,5) ≈ 0,39."
+   },
+   "statement": {
+    "fr": "Pour une loi exponentielle de moyenne 8 jours, la probabilité de répondre entre le 4ᵉ et le 8ᵉ jour, sachant qu'on n'a pas répondu avant le 4ᵉ, est égale à la probabilité de répondre dans les 4 premiers jours.",
+    "en": "For an exponential distribution with mean 8 days, the probability of answering between day 4 and day 8, given no answer before day 4, equals the probability of answering within the first 4 days.",
+    "de": "Bei einer Exponentialverteilung mit Mittelwert 8 Tage ist die Wahrscheinlichkeit, zwischen Tag 4 und Tag 8 zu antworten, wenn bis Tag 4 keine Antwort kam, gleich der Wahrscheinlichkeit, in den ersten 4 Tagen zu antworten."
+   },
+   "answer": true
+  },
+  {
+   "id": "paces-qcm-24-0018",
+   "chapter": {
+    "fr": "La loi normale",
+    "en": "The normal distribution",
+    "de": "Die Normalverteilung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Retenir 68 % à ±σ et 95 % à ±2σ.",
+    "en": "Remember 68 % within ±σ and 95 % within ±2σ.",
+    "de": "68 % innerhalb ±σ und 95 % innerhalb ±2σ merken."
+   },
+   "stem": {
+    "fr": "Une pression systolique suit la loi normale N(120 ; 15) en mmHg. Quelles affirmations sont exactes ?",
+    "en": "A systolic pressure follows the normal distribution N(120; 15) in mmHg. Which statements are correct?",
+    "de": "Ein systolischer Druck folgt der Normalverteilung N(120; 15) in mmHg. Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Environ 95 % des valeurs sont entre 90 et 150",
+     "en": "About 95 % of values lie between 90 and 150",
+     "de": "Etwa 95 % der Werte liegen zwischen 90 und 150"
+    },
+    {
+     "fr": "Environ 68 % des valeurs sont entre 120 et 135",
+     "en": "About 68 % of values lie between 120 and 135",
+     "de": "Etwa 68 % der Werte liegen zwischen 120 und 135"
+    },
+    {
+     "fr": "La médiane vaut 120",
+     "en": "The median is 120",
+     "de": "Der Median ist 120"
+    },
+    {
+     "fr": "La probabilité de dépasser 150 est voisine de 2,5 %",
+     "en": "The probability of exceeding 150 is close to 2.5 %",
+     "de": "Die Wahrscheinlichkeit, 150 zu überschreiten, liegt nahe 2,5 %"
+    },
+    {
+     "fr": "La variable centrée réduite a pour écart type 15 mmHg",
+     "en": "The standardised variable has standard deviation 15 mmHg",
+     "de": "Die standardisierte Variable hat die Standardabweichung 15 mmHg"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "µ ± 2σ.",
+     "en": "µ ± 2σ.",
+     "de": "µ ± 2σ."
+    },
+    {
+     "fr": "68 % correspond à [105 ; 135] ; entre 120 et 135 il y a 34 %.",
+     "en": "68 % corresponds to [105; 135]; between 120 and 135 there is 34 %.",
+     "de": "68 % entspricht [105; 135]; zwischen 120 und 135 liegen 34 %."
+    },
+    {
+     "fr": "Symétrie : médiane = moyenne.",
+     "en": "Symmetry: median = mean.",
+     "de": "Symmetrie: Median = Mittelwert."
+    },
+    {
+     "fr": "P(Z > 2).",
+     "en": "P(Z > 2).",
+     "de": "P(Z > 2)."
+    },
+    {
+     "fr": "Son écart type est 1, sans unité.",
+     "en": "Its standard deviation is 1, with no unit.",
+     "de": "Ihre Standardabweichung ist 1, ohne Einheit."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-24-0019",
+   "chapter": {
+    "fr": "La loi normale",
+    "en": "The normal distribution",
+    "de": "Die Normalverteilung"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Ces quatre valeurs de la table de l'écart réduit reviennent sans cesse.",
+    "en": "These four values from the standard normal table come up constantly.",
+    "de": "Diese vier Tabellenwerte der Standardnormalverteilung kommen ständig vor."
+   },
+   "prompt": {
+    "fr": "Pour Z suivant N(0 ; 1), associez chaque probabilité centrale P(−a < Z < a) à la valeur de a.",
+    "en": "For Z following N(0; 1), match each central probability P(−a < Z < a) with the value of a.",
+    "de": "Ordnen Sie für Z nach N(0; 1) jeder zentralen Wahrscheinlichkeit P(−a < Z < a) den Wert von a zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "50 %",
+      "en": "50 %",
+      "de": "50 %"
+     },
+     "right": {
+      "fr": "0,674",
+      "en": "0.674",
+      "de": "0,674"
+     }
+    },
+    {
+     "left": {
+      "fr": "90 %",
+      "en": "90 %",
+      "de": "90 %"
+     },
+     "right": {
+      "fr": "1,645",
+      "en": "1.645",
+      "de": "1,645"
+     }
+    },
+    {
+     "left": {
+      "fr": "95 %",
+      "en": "95 %",
+      "de": "95 %"
+     },
+     "right": {
+      "fr": "1,96",
+      "en": "1.96",
+      "de": "1,96"
+     }
+    },
+    {
+     "left": {
+      "fr": "99 %",
+      "en": "99 %",
+      "de": "99 %"
+     },
+     "right": {
+      "fr": "2,576",
+      "en": "2.576",
+      "de": "2,576"
+     }
+    }
+   ]
+  }
+ ]
+}

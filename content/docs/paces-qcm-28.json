@@ -1,0 +1,3323 @@
+{
+ "id": "paces-qcm-28",
+ "file": "Toute la PACES en QCM (UE1–UE7) — UE4 — Concours blancs",
+ "collection": "livres",
+ "book": {
+  "id": "paces-qcm",
+  "title": "Toute la PACES en QCM (UE1–UE7)",
+  "n": 28
+ },
+ "subject": "biostat",
+ "kind": "livre",
+ "title": {
+  "fr": "UE4 — Concours blancs : la boîte à outils",
+  "en": "UE4 — Mock exams: the toolbox",
+  "de": "UE4 — Probeklausuren: der Werkzeugkasten"
+ },
+ "keypoints": [
+  {
+   "fr": "Incertitude relative d'un produit ou d'une puissance : somme des incertitudes relatives pondérées par les exposants, jamais de signe moins.",
+   "en": "Relative uncertainty of a product or power: sum of relative uncertainties weighted by the exponents, never a minus sign.",
+   "de": "Relative Unsicherheit eines Produkts oder einer Potenz: Summe der mit den Exponenten gewichteten relativen Unsicherheiten, nie ein Minuszeichen."
+  },
+  {
+   "fr": "y′ + ky = 0 ⇒ y = y₀e^(−kt) ; demi-vie = ln 2 / k ; deux points suffisent pour trouver K par quotient.",
+   "en": "y′ + ky = 0 ⇒ y = y₀e^(−kt); half-life = ln 2 / k; two points suffice to find K by taking the ratio.",
+   "de": "y′ + ky = 0 ⇒ y = y₀e^(−kt); Halbwertszeit = ln 2 / k; zwei Punkte genügen, um K per Quotient zu finden."
+  },
+  {
+   "fr": "Écart type : même unité que la variable ; estimation par n − 1 ; multiplié par |a| si Y = aX + b.",
+   "en": "Standard deviation: same unit as the variable; estimated with n − 1; multiplied by |a| if Y = aX + b.",
+   "de": "Standardabweichung: gleiche Einheit wie die Variable; Schätzung mit n − 1; mal |a| bei Y = aX + b."
+  },
+  {
+   "fr": "Incompatibles : P(A∩B) = 0. Indépendants : P(A∩B) = P(A)P(B). Ce sont deux notions différentes.",
+   "en": "Mutually exclusive: P(A∩B) = 0. Independent: P(A∩B) = P(A)P(B). These are two different notions.",
+   "de": "Unvereinbar: P(A∩B) = 0. Unabhängig: P(A∩B) = P(A)P(B). Das sind zwei verschiedene Begriffe."
+  },
+  {
+   "fr": "Binomiale : P(0) = (1 − p)ⁿ, espérance np, variance np(1 − p). Poisson : P(0) = e^(−λ). « Au moins un » = 1 − P(0).",
+   "en": "Binomial: P(0) = (1 − p)ⁿ, mean np, variance np(1 − p). Poisson: P(0) = e^(−λ). 'At least one' = 1 − P(0).",
+   "de": "Binomial: P(0) = (1 − p)ⁿ, Erwartungswert np, Varianz np(1 − p). Poisson: P(0) = e^(−λ). „Mindestens einer“ = 1 − P(0)."
+  },
+  {
+   "fr": "Se et Sp appartiennent au test ; VPP et VPN changent avec la prévalence. Seuil plus haut : Sp monte, Se baisse.",
+   "en": "Se and Sp belong to the test; PPV and NPV change with prevalence. Higher threshold: Sp rises, Se falls.",
+   "de": "Se und Sp gehören zum Test; PPW und NPW ändern sich mit der Prävalenz. Höhere Schwelle: Sp steigt, Se sinkt."
+  },
+  {
+   "fr": "Dépistage : test sensible d'abord, test spécifique ensuite ; la prévalence chez les positifs est la VPP du premier test.",
+   "en": "Screening: sensitive test first, specific test next; prevalence among positives is the PPV of the first test.",
+   "de": "Screening: zuerst sensitiver, dann spezifischer Test; die Prävalenz unter den Positiven ist der PPW des ersten Tests."
+  },
+  {
+   "fr": "H₁ et α se fixent avant les données ; on rejette H₀ si la statistique dépasse le seuil (p < α).",
+   "en": "H₁ and α are set before the data; H₀ is rejected if the statistic exceeds the threshold (p < α).",
+   "de": "H₁ und α werden vor den Daten festgelegt; H₀ wird verworfen, wenn die Prüfgröße die Schwelle überschreitet (p < α)."
+  },
+  {
+   "fr": "χ² : effectif théorique = ligne × colonne / total ; ddl = (l − 1)(c − 1) en homogénéité, classes − 1 − paramètres estimés en ajustement.",
+   "en": "χ²: expected count = row × column / total; df = (r − 1)(c − 1) for homogeneity, classes − 1 − estimated parameters for goodness of fit.",
+   "de": "χ²: erwartete Häufigkeit = Zeile × Spalte / gesamt; FG = (z − 1)(s − 1) bei Homogenität, Klassen − 1 − geschätzte Parameter bei Anpassung."
+  },
+  {
+   "fr": "Séries appariées : on teste la moyenne des différences contre 0 (Student n − 1 ddl) ou, sans normalité, Wilcoxon apparié.",
+   "en": "Paired series: test the mean of the differences against 0 (Student n − 1 df) or, without normality, paired Wilcoxon.",
+   "de": "Verbundene Reihen: Mittelwert der Differenzen gegen 0 testen (Student, n − 1 FG) oder ohne Normalverteilung Wilcoxon-Vorzeichenrangtest."
+  },
+  {
+   "fr": "Corrélation : t = r√(n − 2)/√(1 − r²), Student à n − 2 ddl ; le signe de r donne le sens de la liaison.",
+   "en": "Correlation: t = r√(n − 2)/√(1 − r²), Student with n − 2 df; the sign of r gives the direction of the link.",
+   "de": "Korrelation: t = r√(n − 2)/√(1 − r²), Student mit n − 2 FG; das Vorzeichen von r gibt die Richtung an."
+  },
+  {
+   "fr": "Rétrospectif : OR seulement. Prospectif : RR possible. Le tirage au sort neutralise les biais de confusion.",
+   "en": "Retrospective: OR only. Prospective: RR possible. Random allocation neutralises confounding bias.",
+   "de": "Retrospektiv: nur OR. Prospektiv: RR möglich. Die Zufallszuteilung neutralisiert Confounding."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "UE4 — Concours blancs : la boîte à outils",
+   "en": "UE4 — Mock exams: the toolbox",
+   "de": "UE4 — Probeklausuren: der Werkzeugkasten"
+  },
+  "intro": {
+   "fr": "Deux concours blancs d'une heure balaient tout le programme de l'UE4 : calculs avec logarithmes et exponentielles, incertitudes, probabilités, tests diagnostiques, tests statistiques, corrélation et épidémiologie. Ce chapitre reprend, dans l'ordre où ces sujets tombent, la méthode à appliquer et les pièges de rédaction. L'objectif est de reconnaître en dix secondes à quel outil une question fait appel, puis de dérouler le calcul sans hésiter.",
+   "en": "Two one-hour mock exams sweep the whole UE4 syllabus: calculations with logarithms and exponentials, uncertainties, probability, diagnostic tests, statistical tests, correlation and epidemiology. This chapter goes through, in the order these topics come up, the method to apply and the wording traps. The aim is to recognise within ten seconds which tool a question calls for, then to run the calculation without hesitation.",
+   "de": "Zwei einstündige Probeklausuren decken den gesamten Stoff der UE4 ab: Rechnen mit Logarithmen und Exponentialfunktionen, Messunsicherheiten, Wahrscheinlichkeit, diagnostische Tests, statistische Tests, Korrelation und Epidemiologie. Dieses Kapitel geht in der Reihenfolge der Themen die jeweilige Methode und die Formulierungsfallen durch. Ziel ist, in zehn Sekunden zu erkennen, welches Werkzeug eine Frage verlangt, und die Rechnung dann ohne Zögern durchzuführen."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Logarithmes, exponentielles et incertitudes",
+     "en": "Logarithms, exponentials and uncertainties",
+     "de": "Logarithmen, Exponentialfunktionen und Unsicherheiten"
+    },
+    "blocks": [
+     {
+      "t": "h",
+      "text": {
+       "fr": "Isoler une concentration dans une formule de pH",
+       "en": "Isolating a concentration in a pH formula",
+       "de": "Eine Konzentration aus einer pH-Formel freistellen"
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "pH = ½ pKa − ½ log C   ⇒   log C = pKa − 2 pH   ⇒   C = 10^(pKa − 2pH)",
+      "where": [
+       {
+        "sym": "C",
+        "text": {
+         "fr": "concentration de l'acide faible, en mol·L⁻¹",
+         "en": "concentration of the weak acid, in mol·L⁻¹",
+         "de": "Konzentration der schwachen Säure in mol·L⁻¹"
+        }
+       },
+       {
+        "sym": "log",
+        "text": {
+         "fr": "logarithme décimal",
+         "en": "decimal logarithm",
+         "de": "dekadischer Logarithmus"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Sans calculatrice : 10^(−3,3) = 10^(0,7) × 10⁻⁴ ≈ 5 × 10⁻⁴, car log 5 ≈ 0,7 et log 2 ≈ 0,3.",
+       "en": "Without a calculator: 10^(−3.3) = 10^(0.7) × 10⁻⁴ ≈ 5 × 10⁻⁴, since log 5 ≈ 0.7 and log 2 ≈ 0.3.",
+       "de": "Ohne Taschenrechner: 10^(−3,3) = 10^(0,7) × 10⁻⁴ ≈ 5 × 10⁻⁴, denn log 5 ≈ 0,7 und log 2 ≈ 0,3."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Incertitude d'un produit, d'un quotient, d'une puissance",
+       "en": "Uncertainty of a product, quotient or power",
+       "de": "Unsicherheit von Produkt, Quotient und Potenz"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On prend le logarithme de la formule puis on différentie : chaque facteur apporte son erreur relative multipliée par son exposant. Comme une incertitude est une borne supérieure de l'erreur et que les erreurs peuvent s'ajouter dans le pire des cas, tous les signes moins deviennent des plus.",
+       "en": "Take the logarithm of the formula, then differentiate: each factor contributes its relative error multiplied by its exponent. Since an uncertainty is an upper bound of the error and errors may add up in the worst case, every minus sign becomes a plus.",
+       "de": "Man logarithmiert die Formel und differenziert: Jeder Faktor liefert seinen relativen Fehler mal seinem Exponenten. Da eine Unsicherheit eine obere Schranke des Fehlers ist und sich Fehler im ungünstigsten Fall addieren, werden alle Minus- zu Pluszeichen."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "G = k · x^a · y^b   ⇒   ΔG/G = |a| Δx/x + |b| Δy/y",
+      "where": [
+       {
+        "sym": "ΔG/G",
+        "text": {
+         "fr": "incertitude relative sur G (sans unité)",
+         "en": "relative uncertainty on G (unitless)",
+         "de": "relative Unsicherheit von G (ohne Einheit)"
+        }
+       },
+       {
+        "sym": "a, b",
+        "text": {
+         "fr": "exposants ; une racine carrée vaut un exposant ½",
+         "en": "exponents; a square root counts as exponent ½",
+         "de": "Exponenten; eine Wurzel entspricht dem Exponenten ½"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Pendule T = 2π√(L/g) : ΔT/T = ½ ΔL/L + ½ Δg/g. Volume V = L·l·h : ΔV/V = ΔL/L + Δl/l + Δh/h.",
+       "en": "Pendulum T = 2π√(L/g): ΔT/T = ½ ΔL/L + ½ Δg/g. Volume V = L·l·h: ΔV/V = ΔL/L + Δl/l + Δh/h.",
+       "de": "Pendel T = 2π√(L/g): ΔT/T = ½ ΔL/L + ½ Δg/g. Volumen V = L·l·h: ΔV/V = ΔL/L + Δl/l + Δh/h."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Pour comparer deux méthodes de mesure, exprimez les deux incertitudes dans la même unité : la plus précise est celle dont l'incertitude est la plus petite. Trois longueurs lues à la règle donnent vite un volume moins précis qu'une lecture directe sur éprouvette.",
+       "en": "To compare two measurement methods, express both uncertainties in the same unit: the more precise one has the smaller uncertainty. Three lengths read on a ruler quickly give a less precise volume than a direct reading on a measuring cylinder.",
+       "de": "Um zwei Messverfahren zu vergleichen, drückt man beide Unsicherheiten in derselben Einheit aus: Genauer ist das Verfahren mit der kleineren Unsicherheit. Drei mit dem Lineal gemessene Längen ergeben schnell ein ungenaueres Volumen als eine direkte Ablesung am Messzylinder."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Croissance et décroissance exponentielles",
+       "en": "Exponential growth and decay",
+       "de": "Exponentielles Wachstum und exponentieller Zerfall"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Quand la vitesse de variation d'une quantité est proportionnelle à cette quantité, l'équation est y′ = Ky (croissance bactérienne) ou y′ + ky = 0 (élimination d'un médicament). La famille de solutions est y = λe^(Kt) ou y = λe^(−kt) ; la solution ne devient unique qu'avec une condition initiale, et λ est alors la valeur à t = 0 (nombre initial de bactéries, dose administrée).",
+       "en": "When the rate of change of a quantity is proportional to that quantity, the equation is y′ = Ky (bacterial growth) or y′ + ky = 0 (drug elimination). The family of solutions is y = λe^(Kt) or y = λe^(−kt); the solution becomes unique only with an initial condition, and λ is then the value at t = 0 (initial number of bacteria, dose given).",
+       "de": "Ist die Änderungsrate einer Größe proportional zu dieser Größe, lautet die Gleichung y′ = Ky (Bakterienwachstum) oder y′ + ky = 0 (Arzneimittelelimination). Die Lösungsschar ist y = λe^(Kt) bzw. y = λe^(−kt); eindeutig wird die Lösung erst mit einer Anfangsbedingung, und λ ist dann der Wert bei t = 0 (Anfangszahl der Bakterien, verabreichte Dosis)."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Retrouver K et la valeur initiale à partir de deux points",
+       "en": "Finding K and the initial value from two points",
+       "de": "K und den Anfangswert aus zwei Punkten bestimmen"
+      },
+      "steps": [
+       {
+        "fr": "Écrire B(t₁) = B₀e^(Kt₁) et B(t₂) = B₀e^(Kt₂)",
+        "en": "Write B(t₁) = B₀e^(Kt₁) and B(t₂) = B₀e^(Kt₂)",
+        "de": "B(t₁) = B₀e^(Kt₁) und B(t₂) = B₀e^(Kt₂) aufschreiben"
+       },
+       {
+        "fr": "Diviser : B(t₂)/B(t₁) = e^(K(t₂−t₁)), B₀ disparaît",
+        "en": "Divide: B(t₂)/B(t₁) = e^(K(t₂−t₁)), B₀ cancels",
+        "de": "Dividieren: B(t₂)/B(t₁) = e^(K(t₂−t₁)), B₀ fällt weg"
+       },
+       {
+        "fr": "K = ln[B(t₂)/B(t₁)] / (t₂ − t₁)",
+        "en": "K = ln[B(t₂)/B(t₁)] / (t₂ − t₁)",
+        "de": "K = ln[B(t₂)/B(t₁)] / (t₂ − t₁)"
+       },
+       {
+        "fr": "B₀ = B(t₁) · e^(−Kt₁)",
+        "en": "B₀ = B(t₁) · e^(−Kt₁)",
+        "de": "B₀ = B(t₁) · e^(−Kt₁)"
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "T½ = ln 2 / k        t(fraction restante f) = ln(1/f) / k",
+      "where": [
+       {
+        "sym": "T½",
+        "text": {
+         "fr": "demi-vie : temps au bout duquel il reste la moitié",
+         "en": "half-life: time after which half remains",
+         "de": "Halbwertszeit: Zeit, nach der die Hälfte übrig ist"
+        }
+       },
+       {
+        "sym": "k",
+        "text": {
+         "fr": "constante d'élimination, en h⁻¹ si t est en heures",
+         "en": "elimination constant, in h⁻¹ if t is in hours",
+         "de": "Eliminationskonstante, in h⁻¹ bei t in Stunden"
+        }
+       }
+      ],
+      "note": {
+       "fr": "ln 2 = −ln 0,5 : les deux écritures de k sont identiques. Il reste 10 % après ln 10 / ln 2 ≈ 3,32 demi-vies.",
+       "en": "ln 2 = −ln 0.5: both ways of writing k are identical. 10 % remains after ln 10 / ln 2 ≈ 3.32 half-lives.",
+       "de": "ln 2 = −ln 0,5: beide Schreibweisen von k sind gleich. 10 % bleiben nach ln 10 / ln 2 ≈ 3,32 Halbwertszeiten."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Le modèle exponentiel de croissance ne tient pas indéfiniment : il suppose un milieu nutritif qui ne s'épuise pas et ne se dégrade pas.",
+       "en": "The exponential growth model does not hold for ever: it assumes a nutrient medium that neither runs out nor deteriorates.",
+       "de": "Das exponentielle Wachstumsmodell gilt nicht unbegrenzt: Es setzt ein Nährmedium voraus, das weder erschöpft noch verdirbt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Écart type et transformations",
+     "en": "Standard deviation and transformations",
+     "de": "Standardabweichung und Transformationen"
+    },
+    "blocks": [
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "L'écart type s'exprime dans l'unité de la variable, comme la moyenne ; la variance est dans l'unité au carré.",
+        "en": "The standard deviation is expressed in the unit of the variable, like the mean; the variance is in squared units.",
+        "de": "Die Standardabweichung hat die Einheit der Variablen, wie der Mittelwert; die Varianz hat die Einheit zum Quadrat."
+       },
+       {
+        "fr": "Écart type « de l'échantillon » : on divise la somme des carrés des écarts (SCE) par n. Écart type « estimé » de la population : on divise par n − 1. Le second est donc toujours le plus grand, et les deux se confondent quand n est grand.",
+        "en": "'Sample' standard deviation: the sum of squared deviations (SS) is divided by n. 'Estimated' population standard deviation: divide by n − 1. The latter is therefore always the larger, and the two merge when n is large.",
+        "de": "Standardabweichung „der Stichprobe“: Die Summe der Abweichungsquadrate wird durch n geteilt. „Geschätzte“ Standardabweichung der Grundgesamtheit: Division durch n − 1. Letztere ist also immer größer; bei großem n fallen beide zusammen."
+       },
+       {
+        "fr": "Si Y = aX + b : moyenne(Y) = a·moyenne(X) + b, mais écart type(Y) = |a|·écart type(X). L'ajout de b ne change pas la dispersion, et un écart type ne peut pas être négatif.",
+        "en": "If Y = aX + b: mean(Y) = a·mean(X) + b, but SD(Y) = |a|·SD(X). Adding b does not change the spread, and a standard deviation cannot be negative.",
+        "de": "Für Y = aX + b gilt: Mittelwert(Y) = a·Mittelwert(X) + b, aber SD(Y) = |a|·SD(X). Die Addition von b ändert die Streuung nicht, und eine Standardabweichung kann nicht negativ sein."
+       },
+       {
+        "fr": "Quand on fusionne deux séries, l'écart type global n'est pas la moyenne des deux écarts types : il dépend aussi des effectifs et de l'écart entre les moyennes.",
+        "en": "When two series are merged, the overall SD is not the mean of the two SDs: it also depends on the sizes and on the gap between the means.",
+        "de": "Beim Zusammenlegen zweier Reihen ist die Gesamtstandardabweichung nicht der Mittelwert der beiden: Sie hängt auch von den Umfängen und vom Abstand der Mittelwerte ab."
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "s² = SCE / (n − 1)        s = σ_échantillon × √(n / (n − 1))",
+      "where": [
+       {
+        "sym": "SCE",
+        "text": {
+         "fr": "somme des carrés des écarts à la moyenne",
+         "en": "sum of squared deviations from the mean",
+         "de": "Summe der Abweichungsquadrate vom Mittelwert"
+        }
+       },
+       {
+        "sym": "s²",
+        "text": {
+         "fr": "variance estimée de la population",
+         "en": "estimated population variance",
+         "de": "geschätzte Varianz der Grundgesamtheit"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Probabilités et lois usuelles",
+     "en": "Probability and usual distributions",
+     "de": "Wahrscheinlichkeit und gängige Verteilungen"
+    },
+    "blocks": [
+     {
+      "t": "h",
+      "text": {
+       "fr": "Le tableau fictif",
+       "en": "The imaginary table",
+       "de": "Die gedachte Vierfeldertafel"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dès qu'un énoncé donne des fréquences dans des sous-groupes, imaginez 1 000 ou 10 000 personnes et remplissez un tableau à deux entrées. Exemple inventé : une maladie touche 2 % d'une population faite pour moitié de fumeurs, et 3 % des fumeurs. Sur 1 000 personnes : 20 malades dont 15 fumeurs, donc 5 non-fumeurs sur 500, soit 1 %. On lit alors tout : la maladie est trois fois plus fréquente chez les fumeurs, un quart des malades ne fument pas, et maladie et tabac ne sont pas indépendants.",
+       "en": "Whenever a question gives frequencies in subgroups, imagine 1,000 or 10,000 people and fill a two-way table. Invented example: a disease affects 2 % of a population made up half of smokers, and 3 % of smokers. Out of 1,000 people: 20 patients of whom 15 smokers, hence 5 non-smokers out of 500, i.e. 1 %. Everything can then be read: the disease is three times as frequent in smokers, a quarter of patients do not smoke, and disease and smoking are not independent.",
+       "de": "Sobald eine Aufgabe Häufigkeiten in Untergruppen angibt, stellt man sich 1 000 oder 10 000 Personen vor und füllt eine Kreuztabelle. Erfundenes Beispiel: Eine Krankheit betrifft 2 % einer Bevölkerung, die zur Hälfte raucht, und 3 % der Raucher. Von 1 000 Personen: 20 Kranke, davon 15 Raucher, also 5 Nichtraucher unter 500, d. h. 1 %. Nun lässt sich alles ablesen: Die Krankheit ist bei Rauchern dreimal so häufig, ein Viertel der Kranken raucht nicht, Krankheit und Rauchen sind nicht unabhängig."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mot de l'énoncé",
+        "en": "Word in the question",
+        "de": "Begriff"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       },
+       {
+        "fr": "Exemple avec un dé",
+        "en": "Example with a die",
+        "de": "Beispiel mit einem Würfel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Incompatibles (disjoints)",
+         "en": "Mutually exclusive (disjoint)",
+         "de": "Unvereinbar (disjunkt)"
+        },
+        {
+         "fr": "ne peuvent pas se produire ensemble : P(A∩B) = 0",
+         "en": "cannot occur together: P(A∩B) = 0",
+         "de": "können nicht gemeinsam eintreten: P(A∩B) = 0"
+        },
+        {
+         "fr": "« pair » et « impair »",
+         "en": "'even' and 'odd'",
+         "de": "„gerade“ und „ungerade“"
+        }
+       ],
+       [
+        {
+         "fr": "Indépendants",
+         "en": "Independent",
+         "de": "Unabhängig"
+        },
+        {
+         "fr": "P(A∩B) = P(A)·P(B)",
+         "en": "P(A∩B) = P(A)·P(B)",
+         "de": "P(A∩B) = P(A)·P(B)"
+        },
+        {
+         "fr": "« pair » (1/2) et « au plus 4 » (2/3) : intersection {2,4}, 1/3",
+         "en": "'even' (1/2) and 'at most 4' (2/3): intersection {2,4}, 1/3",
+         "de": "„gerade“ (1/2) und „höchstens 4“ (2/3): Schnitt {2,4}, 1/3"
+        }
+       ],
+       [
+        {
+         "fr": "Équiprobables",
+         "en": "Equally likely",
+         "de": "Gleich wahrscheinlich"
+        },
+        {
+         "fr": "même probabilité",
+         "en": "same probability",
+         "de": "gleiche Wahrscheinlichkeit"
+        },
+        {
+         "fr": "« pair » et « impair » (1/2 chacun)",
+         "en": "'even' and 'odd' (1/2 each)",
+         "de": "„gerade“ und „ungerade“ (je 1/2)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Deux événements incompatibles de probabilité non nulle ne sont jamais indépendants : si l'un se produit, on sait que l'autre ne s'est pas produit.",
+       "en": "Two mutually exclusive events with non-zero probability are never independent: if one occurs, we know the other did not.",
+       "de": "Zwei unvereinbare Ereignisse mit positiver Wahrscheinlichkeit sind nie unabhängig: Tritt eines ein, weiß man, dass das andere nicht eingetreten ist."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Loi binomiale, loi de Poisson, loi normale",
+       "en": "Binomial, Poisson and normal distributions",
+       "de": "Binomial-, Poisson- und Normalverteilung"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Loi",
+        "en": "Distribution",
+        "de": "Verteilung"
+       },
+       {
+        "fr": "Quand",
+        "en": "When",
+        "de": "Wann"
+       },
+       {
+        "fr": "Espérance ; variance",
+        "en": "Mean; variance",
+        "de": "Erwartungswert; Varianz"
+       },
+       {
+        "fr": "Formule utile",
+        "en": "Useful formula",
+        "de": "Nützliche Formel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Binomiale B(n ; p)",
+         "en": "Binomial B(n; p)",
+         "de": "Binomial B(n; p)"
+        },
+        {
+         "fr": "n épreuves indépendantes, même probabilité p de succès (tirage avec remise ou grande population)",
+         "en": "n independent trials, same success probability p (drawing with replacement or large population)",
+         "de": "n unabhängige Versuche mit gleicher Erfolgswahrscheinlichkeit p (Ziehen mit Zurücklegen oder große Grundgesamtheit)"
+        },
+        {
+         "fr": "np ; np(1 − p)",
+         "en": "np; np(1 − p)",
+         "de": "np; np(1 − p)"
+        },
+        {
+         "fr": "P(X = k) = C(n,k) pᵏ (1 − p)ⁿ⁻ᵏ ; P(X = 0) = (1 − p)ⁿ",
+         "en": "P(X = k) = C(n,k) pᵏ (1 − p)ⁿ⁻ᵏ; P(X = 0) = (1 − p)ⁿ",
+         "de": "P(X = k) = C(n,k) pᵏ (1 − p)ⁿ⁻ᵏ; P(X = 0) = (1 − p)ⁿ"
+        }
+       ],
+       [
+        {
+         "fr": "Poisson P(λ)",
+         "en": "Poisson P(λ)",
+         "de": "Poisson P(λ)"
+        },
+        {
+         "fr": "comptage d'événements rares par unité de temps ou de volume",
+         "en": "count of rare events per unit of time or volume",
+         "de": "Zählung seltener Ereignisse je Zeit- oder Volumeneinheit"
+        },
+        {
+         "fr": "λ ; λ",
+         "en": "λ; λ",
+         "de": "λ; λ"
+        },
+        {
+         "fr": "P(X = 0) = e^(−λ) ; P(X ≥ 1) = 1 − e^(−λ)",
+         "en": "P(X = 0) = e^(−λ); P(X ≥ 1) = 1 − e^(−λ)",
+         "de": "P(X = 0) = e^(−λ); P(X ≥ 1) = 1 − e^(−λ)"
+        }
+       ],
+       [
+        {
+         "fr": "Normale N(μ ; σ)",
+         "en": "Normal N(μ; σ)",
+         "de": "Normal N(μ; σ)"
+        },
+        {
+         "fr": "variable continue en cloche ; approximation de B(n ; p) si np et n(1 − p) sont assez grands",
+         "en": "continuous bell-shaped variable; approximation of B(n; p) if np and n(1 − p) are large enough",
+         "de": "stetige glockenförmige Variable; Näherung für B(n; p), wenn np und n(1 − p) groß genug sind"
+        },
+        {
+         "fr": "μ ; σ²",
+         "en": "μ; σ²",
+         "de": "μ; σ²"
+        },
+        {
+         "fr": "Z = (X − μ)/σ suit N(0 ; 1)",
+         "en": "Z = (X − μ)/σ follows N(0; 1)",
+         "de": "Z = (X − μ)/σ folgt N(0; 1)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "« Au moins un » : passez par le contraire, 1 − P(aucun).",
+        "en": "'At least one': go through the complement, 1 − P(none).",
+        "de": "„Mindestens einer“: über das Gegenteil rechnen, 1 − P(keiner)."
+       },
+       {
+        "fr": "Deux tirages : P(les deux atteints) = p² ; P(exactement un atteint) = 2p(1 − p), le facteur 2 comptant les deux ordres possibles.",
+        "en": "Two draws: P(both affected) = p²; P(exactly one affected) = 2p(1 − p), the factor 2 counting the two possible orders.",
+        "de": "Zwei Ziehungen: P(beide betroffen) = p²; P(genau einer betroffen) = 2p(1 − p), der Faktor 2 zählt beide Reihenfolgen."
+       },
+       {
+        "fr": "Taille d'échantillon pour que P(aucun cas) ≤ α : (1 − p)ⁿ ≤ α, donc n ≥ ln α / ln(1 − p). L'inégalité s'inverse parce que ln(1 − p) est négatif.",
+        "en": "Sample size so that P(no case) ≤ α: (1 − p)ⁿ ≤ α, hence n ≥ ln α / ln(1 − p). The inequality flips because ln(1 − p) is negative.",
+        "de": "Stichprobenumfang, damit P(kein Fall) ≤ α: (1 − p)ⁿ ≤ α, also n ≥ ln α / ln(1 − p). Die Ungleichung dreht sich um, weil ln(1 − p) negativ ist."
+       },
+       {
+        "fr": "Une binomiale avec np inférieur à 5 (par exemple n = 100, p = 0,008) ne s'approche pas par une loi normale.",
+        "en": "A binomial with np below 5 (e.g. n = 100, p = 0.008) cannot be approximated by a normal distribution.",
+        "de": "Eine Binomialverteilung mit np unter 5 (z. B. n = 100, p = 0,008) lässt sich nicht durch eine Normalverteilung annähern."
+       },
+       {
+        "fr": "Fratrie de n enfants, sexes équiprobables : B(n ; ½), chaque configuration pèse 1/2ⁿ et l'on compte les combinaisons (pour n = 5 : 1, 5, 10, 10, 5, 1).",
+        "en": "Sibship of n children, sexes equally likely: B(n; ½), each configuration weighs 1/2ⁿ and one counts combinations (for n = 5: 1, 5, 10, 10, 5, 1).",
+        "de": "Geschwisterreihe mit n Kindern, Geschlechter gleich wahrscheinlich: B(n; ½), jede Konstellation wiegt 1/2ⁿ, man zählt die Kombinationen (für n = 5: 1, 5, 10, 10, 5, 1)."
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Trouver un seuil avec la loi normale",
+       "en": "Finding a cut-off with the normal distribution",
+       "de": "Einen Grenzwert mit der Normalverteilung finden"
+      },
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"fl s\" d=\"M40 190 C160 190 210 40 300 40 C390 40 440 190 560 190 Z\"/><path class=\"f3\" d=\"M370 190 L370 82 C410 130 440 190 560 190 Z\"/><line class=\"s\" x1=\"40\" y1=\"190\" x2=\"560\" y2=\"190\"/><line class=\"s\" x1=\"300\" y1=\"40\" x2=\"300\" y2=\"190\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"370\" y1=\"60\" x2=\"370\" y2=\"200\" stroke-width=\"2\"/><text class=\"t\" x=\"300\" y=\"212\" text-anchor=\"middle\" font-size=\"13\">μ</text><text class=\"t\" x=\"370\" y=\"218\" text-anchor=\"middle\" font-size=\"13\">h</text><text class=\"t\" x=\"215\" y=\"140\" text-anchor=\"middle\" font-size=\"13\" data-k=\"g\"></text><text class=\"t\" x=\"480\" y=\"150\" text-anchor=\"middle\" font-size=\"13\" data-k=\"d\"></text><text class=\"tm\" x=\"300\" y=\"22\" text-anchor=\"middle\" font-size=\"12\" data-k=\"z\"></text></svg>",
+      "labels": {
+       "g": {
+        "fr": "refusés : proportion connue",
+        "en": "rejected: known proportion",
+        "de": "abgelehnt: bekannter Anteil"
+       },
+       "d": {
+        "fr": "acceptés",
+        "en": "accepted",
+        "de": "angenommen"
+       },
+       "z": {
+        "fr": "on lit z dans la table, puis h = μ + zσ",
+        "en": "read z in the table, then h = μ + zσ",
+        "de": "z aus der Tabelle ablesen, dann h = μ + zσ"
+       }
+      },
+      "caption": {
+       "fr": "Si 75,8 % des valeurs sont sous le seuil, la table donne z ≈ 0,70 : le seuil est à 0,7 écart type au-dessus de la moyenne.",
+       "en": "If 75.8 % of values lie below the cut-off, the table gives z ≈ 0.70: the cut-off is 0.7 standard deviation above the mean.",
+       "de": "Liegen 75,8 % der Werte unter dem Grenzwert, liefert die Tabelle z ≈ 0,70: Der Grenzwert liegt 0,7 Standardabweichungen über dem Mittelwert."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Intervalle de confiance quand on n'observe aucun cas",
+       "en": "Confidence interval when no case is observed",
+       "de": "Konfidenzintervall, wenn kein Fall beobachtet wird"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Avec zéro cas sur n sujets, la formule habituelle f ± z√(f(1 − f)/n) donne un intervalle réduit à 0 : elle est inutilisable. On revient à la définition : la borne supérieure pₛ est la plus grande fréquence encore compatible avec l'observation « aucun cas », c'est-à-dire celle pour laquelle (1 − pₛ)ⁿ égale le risque retenu (α, ou α/2 si l'on raisonne en bilatéral). Pour 95 %, cela donne à peu près 3/n : c'est la « règle de trois ». Plus on accepte un risque élevé, plus la borne se rapproche de 0.",
+       "en": "With zero cases out of n subjects, the usual formula f ± z√(f(1 − f)/n) gives an interval reduced to 0: it cannot be used. One goes back to the definition: the upper limit pₛ is the largest frequency still compatible with the observation 'no case', i.e. the one for which (1 − pₛ)ⁿ equals the chosen risk (α, or α/2 with two-sided reasoning). For 95 % this gives roughly 3/n: the 'rule of three'. The higher the accepted risk, the closer the limit gets to 0.",
+       "de": "Bei null Fällen unter n Personen liefert die übliche Formel f ± z√(f(1 − f)/n) ein auf 0 geschrumpftes Intervall: Sie ist unbrauchbar. Man geht auf die Definition zurück: Die Obergrenze pₛ ist die größte Häufigkeit, die mit der Beobachtung „kein Fall“ noch vereinbar ist, also jene, für die (1 − pₛ)ⁿ dem gewählten Risiko entspricht (α, oder α/2 bei zweiseitiger Betrachtung). Für 95 % ergibt das etwa 3/n: die „Dreierregel“. Je höher das akzeptierte Risiko, desto näher rückt die Grenze an 0."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le corrigé du QCM 9 calcule la borne supérieure en supposant que la fréquence inconnue vaut 0,008, valeur d'une autre population, et trouve 0,022 puis 0,033. C'est un raisonnement circulaire : on ne peut pas borner p en le supposant connu. Avec n = 90 et aucun cas, (1 − pₛ)⁹⁰ = 0,025 donne pₛ ≈ 0,040 et (1 − pₛ)⁹⁰ = 0,005 donne pₛ ≈ 0,057, valeurs qui figurent dans les propositions de l'énoncé.",
+       "en": "The key to MCQ 9 computes the upper limit by assuming that the unknown frequency equals 0.008, the value of another population, and finds 0.022 then 0.033. This is circular reasoning: p cannot be bounded by assuming it known. With n = 90 and no case, (1 − pₛ)⁹⁰ = 0.025 gives pₛ ≈ 0.040 and (1 − pₛ)⁹⁰ = 0.005 gives pₛ ≈ 0.057, values that appear among the proposed answers.",
+       "de": "Die Lösung zu Frage 9 berechnet die Obergrenze unter der Annahme, die unbekannte Häufigkeit betrage 0,008, den Wert einer anderen Population, und erhält 0,022 bzw. 0,033. Das ist ein Zirkelschluss: p lässt sich nicht eingrenzen, indem man es als bekannt annimmt. Mit n = 90 und keinem Fall ergibt (1 − pₛ)⁹⁰ = 0,025 den Wert pₛ ≈ 0,040 und (1 − pₛ)⁹⁰ = 0,005 den Wert pₛ ≈ 0,057; beide stehen unter den Antwortvorschlägen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Tests diagnostiques",
+     "en": "Diagnostic tests",
+     "de": "Diagnostische Tests"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Indice",
+        "en": "Index",
+        "de": "Kennzahl"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       },
+       {
+        "fr": "Dépend de la prévalence ?",
+        "en": "Depends on prevalence?",
+        "de": "Von der Prävalenz abhängig?"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Sensibilité Se",
+         "en": "Sensitivity Se",
+         "de": "Sensitivität Se"
+        },
+        {
+         "fr": "P(test + | malade) = VP / malades",
+         "en": "P(test + | diseased) = TP / diseased",
+         "de": "P(Test + | krank) = RP / Kranke"
+        },
+        {
+         "fr": "non : propriété du test",
+         "en": "no: property of the test",
+         "de": "nein: Eigenschaft des Tests"
+        }
+       ],
+       [
+        {
+         "fr": "Spécificité Sp",
+         "en": "Specificity Sp",
+         "de": "Spezifität Sp"
+        },
+        {
+         "fr": "P(test − | non malade) = VN / non-malades",
+         "en": "P(test − | not diseased) = TN / non-diseased",
+         "de": "P(Test − | gesund) = RN / Gesunde"
+        },
+        {
+         "fr": "non",
+         "en": "no",
+         "de": "nein"
+        }
+       ],
+       [
+        {
+         "fr": "Valeur prédictive positive VPP",
+         "en": "Positive predictive value PPV",
+         "de": "Positiver Vorhersagewert PPW"
+        },
+        {
+         "fr": "P(malade | test +) = VP / tests positifs",
+         "en": "P(diseased | test +) = TP / positive tests",
+         "de": "P(krank | Test +) = RP / positive Tests"
+        },
+        {
+         "fr": "oui : monte avec la prévalence",
+         "en": "yes: rises with prevalence",
+         "de": "ja: steigt mit der Prävalenz"
+        }
+       ],
+       [
+        {
+         "fr": "Valeur prédictive négative VPN",
+         "en": "Negative predictive value NPV",
+         "de": "Negativer Vorhersagewert NPW"
+        },
+        {
+         "fr": "P(non malade | test −) = VN / tests négatifs",
+         "en": "P(not diseased | test −) = TN / negative tests",
+         "de": "P(gesund | Test −) = RN / negative Tests"
+        },
+        {
+         "fr": "oui : baisse quand la prévalence monte",
+         "en": "yes: falls when prevalence rises",
+         "de": "ja: sinkt bei steigender Prävalenz"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "VPP = Se·p / [Se·p + (1 − Sp)(1 − p)]        VPN = Sp(1 − p) / [Sp(1 − p) + (1 − Se)·p]",
+      "where": [
+       {
+        "sym": "p",
+        "text": {
+         "fr": "prévalence dans la population où le test est utilisé",
+         "en": "prevalence in the population where the test is used",
+         "de": "Prävalenz in der Population, in der der Test eingesetzt wird"
+        }
+       }
+      ],
+      "note": {
+       "fr": "C'est la formule de Bayes. Un test parfait a Se = Sp = 1 : ni faux positif ni faux négatif.",
+       "en": "This is Bayes' formula. A perfect test has Se = Sp = 1: neither false positives nor false negatives.",
+       "de": "Das ist die Bayes-Formel. Ein perfekter Test hat Se = Sp = 1: weder falsch Positive noch falsch Negative."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Dans une étude cas-témoins, le nombre de malades et de témoins est fixé par l'enquêteur (souvent moitié-moitié). On peut y lire Se et Sp, mais pas les valeurs prédictives : il faut reconstruire un tableau avec la vraie prévalence. Exemple : Se 90 %, Sp 80 %, prévalence 10 % → sur 1 000 sujets, 90 vrais positifs et 180 faux positifs, donc VPP = 90/270 = 1/3.",
+       "en": "In a case-control study the numbers of patients and controls are fixed by the investigator (often half and half). Se and Sp can be read from it, but not the predictive values: a table must be rebuilt with the true prevalence. Example: Se 90 %, Sp 80 %, prevalence 10 % → out of 1,000 subjects, 90 true positives and 180 false positives, so PPV = 90/270 = 1/3.",
+       "de": "In einer Fall-Kontroll-Studie legt der Untersucher die Zahl der Kranken und Kontrollen fest (oft je die Hälfte). Se und Sp lassen sich ablesen, die Vorhersagewerte aber nicht: Man muss eine Tafel mit der wahren Prävalenz neu aufbauen. Beispiel: Se 90 %, Sp 80 %, Prävalenz 10 % → unter 1 000 Personen 90 richtig und 180 falsch Positive, also PPW = 90/270 = 1/3."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Dépistage en deux temps",
+       "en": "Two-step screening",
+       "de": "Zweistufiges Screening"
+      },
+      "steps": [
+       {
+        "fr": "Test 1 très sensible : il ne laisse échapper presque aucun malade",
+        "en": "Very sensitive test 1: it misses almost no patient",
+        "de": "Sehr sensitiver Test 1: Er übersieht fast keinen Kranken"
+       },
+       {
+        "fr": "Chez les positifs, la fréquence de la maladie est la VPP du test 1",
+        "en": "Among positives the disease frequency is the PPV of test 1",
+        "de": "Unter den Positiven ist die Krankheitshäufigkeit der PPW von Test 1"
+       },
+       {
+        "fr": "Test 2 très spécifique, appliqué aux seuls positifs",
+        "en": "Very specific test 2, applied to positives only",
+        "de": "Sehr spezifischer Test 2, nur bei Positiven"
+       },
+       {
+        "fr": "On recalcule VPP et VPN du test 2 avec cette nouvelle prévalence",
+        "en": "Recompute PPV and NPV of test 2 with this new prevalence",
+        "de": "PPW und NPW von Test 2 mit dieser neuen Prävalenz neu berechnen"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Si le test de confirmation est invasif, ses complications frappent aussi les faux positifs du premier test : leur nombre vaut (1 − Sp) × nombre de non-malades, et il suffit de le multiplier par le taux de complication.",
+       "en": "If the confirmatory test is invasive, its complications also strike the false positives of the first test: their number is (1 − Sp) × number of non-diseased, to be multiplied by the complication rate.",
+       "de": "Ist der Bestätigungstest invasiv, treffen seine Komplikationen auch die falsch Positiven des ersten Tests: Ihre Zahl beträgt (1 − Sp) × Zahl der Gesunden, multipliziert mit der Komplikationsrate."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Déplacer le seuil de positivité",
+       "en": "Moving the positivity threshold",
+       "de": "Den Positivitätsschwellenwert verschieben"
+      },
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"fl s\" d=\"M30 190 C110 190 150 50 220 50 C290 50 330 190 410 190 Z\"/><path class=\"f2 s\" opacity=\"0.6\" d=\"M190 190 C270 190 310 70 380 70 C450 70 490 190 570 190 Z\"/><line class=\"s\" x1=\"30\" y1=\"190\" x2=\"570\" y2=\"190\"/><line class=\"s\" x1=\"320\" y1=\"30\" x2=\"320\" y2=\"200\" stroke-width=\"3\"/><text class=\"t\" x=\"220\" y=\"40\" text-anchor=\"middle\" font-size=\"13\" data-k=\"nm\"></text><text class=\"t\" x=\"400\" y=\"60\" text-anchor=\"middle\" font-size=\"13\" data-k=\"m\"></text><text class=\"t\" x=\"320\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" data-k=\"seuil\"></text><text class=\"tm\" x=\"150\" y=\"215\" text-anchor=\"middle\" font-size=\"12\" data-k=\"neg\"></text><text class=\"tm\" x=\"460\" y=\"215\" text-anchor=\"middle\" font-size=\"12\" data-k=\"pos\"></text><text class=\"tm\" x=\"352\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" data-k=\"fp\"></text><text class=\"tm\" x=\"285\" y=\"182\" text-anchor=\"middle\" font-size=\"11\" data-k=\"fn\"></text></svg>",
+      "labels": {
+       "nm": {
+        "fr": "Non-malades",
+        "en": "Non-diseased",
+        "de": "Gesunde"
+       },
+       "m": {
+        "fr": "Malades",
+        "en": "Diseased",
+        "de": "Kranke"
+       },
+       "seuil": {
+        "fr": "seuil",
+        "en": "threshold",
+        "de": "Schwelle"
+       },
+       "neg": {
+        "fr": "test négatif",
+        "en": "negative test",
+        "de": "Test negativ"
+       },
+       "pos": {
+        "fr": "test positif",
+        "en": "positive test",
+        "de": "Test positiv"
+       },
+       "fp": {
+        "fr": "FP",
+        "en": "FP",
+        "de": "FP"
+       },
+       "fn": {
+        "fr": "FN",
+        "en": "FN",
+        "de": "FN"
+       }
+      },
+      "caption": {
+       "fr": "Seuil déplacé vers la droite : moins de faux positifs (Sp ↑) mais plus de faux négatifs (Se ↓). Vers la gauche : l'inverse.",
+       "en": "Threshold moved to the right: fewer false positives (Sp ↑) but more false negatives (Se ↓). To the left: the reverse.",
+       "de": "Schwelle nach rechts: weniger falsch Positive (Sp ↑), aber mehr falsch Negative (Se ↓). Nach links: umgekehrt."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La logique d'un test statistique",
+     "en": "The logic of a statistical test",
+     "de": "Die Logik eines statistischen Tests"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux échantillons ne donnent jamais exactement le même résultat, même s'ils viennent de la même population : c'est la fluctuation d'échantillonnage. Un test sert à décider si l'écart observé dépasse ce que le hasard seul explique raisonnablement.",
+       "en": "Two samples never give exactly the same result, even when drawn from the same population: this is sampling fluctuation. A test serves to decide whether the observed gap exceeds what chance alone reasonably explains.",
+       "de": "Zwei Stichproben liefern nie genau dasselbe Ergebnis, selbst wenn sie aus derselben Grundgesamtheit stammen: die Stichprobenschwankung. Ein Test entscheidet, ob der beobachtete Unterschied über das hinausgeht, was der Zufall allein vernünftigerweise erklärt."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les étapes, dans l'ordre",
+       "en": "The steps, in order",
+       "de": "Die Schritte in der richtigen Reihenfolge"
+      },
+      "steps": [
+       {
+        "fr": "Poser H₀ (pas de différence, pas de lien) et H₁, uni- ou bilatérale, avant de regarder les données",
+        "en": "State H₀ (no difference, no link) and H₁, one- or two-sided, before looking at the data",
+        "de": "H₀ (kein Unterschied, kein Zusammenhang) und H₁, ein- oder zweiseitig, vor Sichtung der Daten festlegen"
+       },
+       {
+        "fr": "Fixer le risque α",
+        "en": "Set the risk α",
+        "de": "Risiko α festlegen"
+       },
+       {
+        "fr": "Choisir le test et vérifier ses conditions",
+        "en": "Choose the test and check its conditions",
+        "de": "Test wählen und Voraussetzungen prüfen"
+       },
+       {
+        "fr": "Calculer la statistique",
+        "en": "Compute the statistic",
+        "de": "Prüfgröße berechnen"
+       },
+       {
+        "fr": "Comparer au seuil de la table, ou encadrer p",
+        "en": "Compare with the table threshold, or bracket p",
+        "de": "Mit dem Tabellenwert vergleichen oder p eingrenzen"
+       },
+       {
+        "fr": "Conclure : rejet de H₀, ou absence de différence démontrée",
+        "en": "Conclude: rejection of H₀, or no demonstrated difference",
+        "de": "Schlussfolgern: H₀ verwerfen oder kein Unterschied nachgewiesen"
+       }
+      ]
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "α (première espèce) : risque de rejeter H₀ alors qu'elle est vraie. β (deuxième espèce) : risque de ne pas la rejeter alors qu'elle est fausse. Puissance = 1 − β.",
+        "en": "α (type I): risk of rejecting H₀ when it is true. β (type II): risk of not rejecting it when it is false. Power = 1 − β.",
+        "de": "α (Fehler 1. Art): Risiko, H₀ zu verwerfen, obwohl sie stimmt. β (Fehler 2. Art): Risiko, sie nicht zu verwerfen, obwohl sie falsch ist. Power = 1 − β."
+       },
+       {
+        "fr": "Le degré de signification p est le plus petit α pour lequel on rejetterait H₀ avec ces données. On rejette si p < α.",
+        "en": "The p-value is the smallest α for which H₀ would be rejected with these data. Reject if p < α.",
+        "de": "Der p-Wert ist das kleinste α, bei dem H₀ mit diesen Daten verworfen würde. Verworfen wird bei p < α."
+       },
+       {
+        "fr": "Ne pas rejeter H₀ ne prouve pas qu'elle est vraie : on écrit « on ne met pas en évidence de différence ».",
+        "en": "Not rejecting H₀ does not prove it true: write 'no difference is shown'.",
+        "de": "H₀ nicht zu verwerfen beweist sie nicht: Man schreibt „kein Unterschied nachweisbar“."
+       },
+       {
+        "fr": "Une différence constatée dans l'échantillon est un fait certain ; l'incertitude ne porte que sur les populations.",
+        "en": "A difference seen in the sample is a certain fact; uncertainty concerns populations only.",
+        "de": "Ein in der Stichprobe festgestellter Unterschied ist eine Tatsache; die Unsicherheit betrifft nur die Grundgesamtheiten."
+       },
+       {
+        "fr": "Lisez bien quelle hypothèse est en jeu : si l'énoncé appelle « hypothèse » l'existence d'un effet, rejeter H₀ revient à l'accepter.",
+        "en": "Read carefully which hypothesis is at stake: if the question calls 'hypothesis' the existence of an effect, rejecting H₀ amounts to accepting it.",
+        "de": "Genau lesen, um welche Hypothese es geht: Nennt die Aufgabe das Vorliegen eines Effekts „Hypothese“, bedeutet das Verwerfen von H₀ ihre Annahme."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le corrigé du QCM 13 admet que l'hypothèse alternative puisse être choisie après coup. C'est contraire à la règle : le caractère uni- ou bilatéral se décide avant de voir les résultats, sinon le risque α réel est doublé.",
+       "en": "The key to MCQ 13 accepts that the alternative hypothesis may be chosen afterwards. This goes against the rule: whether the test is one- or two-sided is decided before seeing the results, otherwise the real α risk is doubled.",
+       "de": "Die Lösung zu Frage 13 lässt zu, dass die Alternativhypothese nachträglich gewählt wird. Das widerspricht der Regel: Ob ein- oder zweiseitig getestet wird, legt man vor Kenntnis der Ergebnisse fest, sonst verdoppelt sich das tatsächliche α-Risiko."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Quel test pour quelle question ?",
+       "en": "Which test for which question?",
+       "de": "Welcher Test für welche Frage?"
+      },
+      "root": {
+       "fr": "Nature des variables",
+       "en": "Nature of the variables",
+       "de": "Art der Variablen"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Deux variables qualitatives",
+         "en": "Two qualitative variables",
+         "de": "Zwei qualitative Variablen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "2 pourcentages, échantillons indépendants : écart réduit z ou χ² à 1 ddl",
+           "en": "2 percentages, independent samples: z-test or χ² with 1 df",
+           "de": "2 Anteile, unabhängige Stichproben: z-Test oder χ² mit 1 FG"
+          }
+         },
+         {
+          "label": {
+           "fr": "plusieurs groupes ou classes : χ² d'homogénéité / d'indépendance",
+           "en": "several groups or classes: χ² of homogeneity / independence",
+           "de": "mehrere Gruppen oder Klassen: χ²-Homogenitäts-/Unabhängigkeitstest"
+          }
+         },
+         {
+          "label": {
+           "fr": "distribution observée contre loi théorique : χ² d'ajustement",
+           "en": "observed distribution versus theoretical law: goodness-of-fit χ²",
+           "de": "beobachtete Verteilung gegen theoretische: χ²-Anpassungstest"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Une qualitative à 2 classes, une quantitative",
+         "en": "One 2-class qualitative, one quantitative",
+         "de": "Eine qualitative mit 2 Klassen, eine quantitative"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "groupes indépendants : Student (ou z si grands effectifs) ; sinon Mann-Whitney",
+           "en": "independent groups: Student (or z if large samples); otherwise Mann-Whitney",
+           "de": "unabhängige Gruppen: Student (oder z bei großen Umfängen); sonst Mann-Whitney"
+          }
+         },
+         {
+          "label": {
+           "fr": "séries appariées : Student sur les différences ; sinon Wilcoxon apparié",
+           "en": "paired series: Student on the differences; otherwise paired Wilcoxon",
+           "de": "verbundene Reihen: Student auf den Differenzen; sonst Wilcoxon-Vorzeichenrangtest"
+          }
+         },
+         {
+          "label": {
+           "fr": "comparer deux variances : F de Fisher-Snedecor",
+           "en": "comparing two variances: Fisher-Snedecor F",
+           "de": "zwei Varianzen vergleichen: F-Test nach Fisher-Snedecor"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Deux variables quantitatives",
+         "en": "Two quantitative variables",
+         "de": "Zwei quantitative Variablen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "corrélation linéaire r, testée par Student à n − 2 ddl",
+           "en": "linear correlation r, tested by Student with n − 2 df",
+           "de": "lineare Korrelation r, getestet mit Student bei n − 2 FG"
+          }
+         },
+         {
+          "label": {
+           "fr": "sans normalité : corrélation des rangs de Spearman",
+           "en": "without normality: Spearman rank correlation",
+           "de": "ohne Normalverteilung: Rangkorrelation nach Spearman"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Table",
+        "en": "Table",
+        "de": "Tabelle"
+       },
+       {
+        "fr": "α = 5 %",
+        "en": "α = 5 %",
+        "de": "α = 5 %"
+       },
+       {
+        "fr": "α = 1 %",
+        "en": "α = 1 %",
+        "de": "α = 1 %"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Écart réduit, bilatéral",
+         "en": "Standard normal, two-sided",
+         "de": "Standardnormal, zweiseitig"
+        },
+        {
+         "fr": "1,96",
+         "en": "1.96",
+         "de": "1,96"
+        },
+        {
+         "fr": "2,576",
+         "en": "2.576",
+         "de": "2,576"
+        }
+       ],
+       [
+        {
+         "fr": "Écart réduit, unilatéral",
+         "en": "Standard normal, one-sided",
+         "de": "Standardnormal, einseitig"
+        },
+        {
+         "fr": "1,645",
+         "en": "1.645",
+         "de": "1,645"
+        },
+        {
+         "fr": "2,326",
+         "en": "2.326",
+         "de": "2,326"
+        }
+       ],
+       [
+        {
+         "fr": "χ² à 1 ddl",
+         "en": "χ² with 1 df",
+         "de": "χ² mit 1 FG"
+        },
+        {
+         "fr": "3,84",
+         "en": "3.84",
+         "de": "3,84"
+        },
+        {
+         "fr": "6,63",
+         "en": "6.63",
+         "de": "6,63"
+        }
+       ],
+       [
+        {
+         "fr": "χ² à 2 ddl",
+         "en": "χ² with 2 df",
+         "de": "χ² mit 2 FG"
+        },
+        {
+         "fr": "5,99",
+         "en": "5.99",
+         "de": "5,99"
+        },
+        {
+         "fr": "9,21",
+         "en": "9.21",
+         "de": "9,21"
+        }
+       ],
+       [
+        {
+         "fr": "χ² à 4 ddl",
+         "en": "χ² with 4 df",
+         "de": "χ² mit 4 FG"
+        },
+        {
+         "fr": "9,49",
+         "en": "9.49",
+         "de": "9,49"
+        },
+        {
+         "fr": "13,28",
+         "en": "13.28",
+         "de": "13,28"
+        }
+       ],
+       [
+        {
+         "fr": "χ² à 5 ddl",
+         "en": "χ² with 5 df",
+         "de": "χ² mit 5 FG"
+        },
+        {
+         "fr": "11,07",
+         "en": "11.07",
+         "de": "11,07"
+        },
+        {
+         "fr": "15,09",
+         "en": "15.09",
+         "de": "15,09"
+        }
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Comparer des pourcentages : écart réduit et χ²",
+     "en": "Comparing percentages: z-test and χ²",
+     "de": "Anteile vergleichen: z-Test und χ²"
+    },
+    "blocks": [
+     {
+      "t": "formula",
+      "expr": "z = (p₁ − p₂) / √[ p(1 − p)(1/n₁ + 1/n₂) ]     avec p = (k₁ + k₂)/(n₁ + n₂)",
+      "where": [
+       {
+        "sym": "p₁, p₂",
+        "text": {
+         "fr": "pourcentages observés dans chaque groupe",
+         "en": "percentages observed in each group",
+         "de": "in jeder Gruppe beobachtete Anteile"
+        }
+       },
+       {
+        "sym": "p",
+        "text": {
+         "fr": "pourcentage commun estimé sous H₀ ; il n'est pas connu d'avance",
+         "en": "common percentage estimated under H₀; it is not known in advance",
+         "de": "unter H₀ geschätzter gemeinsamer Anteil; er ist nicht vorab bekannt"
+        }
+       }
+      ],
+      "note": {
+       "fr": "z² est égal au χ² à 1 ddl calculé sur le même tableau 2 × 2. Conditions : effectifs théoriques n·p et n·(1 − p) au moins égaux à 5 dans chaque groupe.",
+       "en": "z² equals the χ² with 1 df computed on the same 2 × 2 table. Conditions: expected counts n·p and n·(1 − p) at least 5 in each group.",
+       "de": "z² entspricht dem χ² mit 1 FG aus derselben Vierfeldertafel. Voraussetzung: erwartete Häufigkeiten n·p und n·(1 − p) mindestens 5 in jeder Gruppe."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "χ² d'homogénéité ou d'indépendance",
+       "en": "χ² of homogeneity or independence",
+       "de": "χ²-Homogenitäts- oder Unabhängigkeitstest"
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "C(ligne, colonne) = total ligne × total colonne / total général     χ² = Σ (O − C)² / C     ddl = (lignes − 1)(colonnes − 1)",
+      "where": [
+       {
+        "sym": "O",
+        "text": {
+         "fr": "effectif observé",
+         "en": "observed count",
+         "de": "beobachtete Häufigkeit"
+        }
+       },
+       {
+        "sym": "C",
+        "text": {
+         "fr": "effectif théorique (calculé) sous H₀",
+         "en": "expected (calculated) count under H₀",
+         "de": "erwartete (berechnete) Häufigkeit unter H₀"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Trois groupes × deux réponses : 2 ddl. La correction de Yates ne concerne que le tableau 2 × 2 à petits effectifs théoriques.",
+       "en": "Three groups × two answers: 2 df. Yates' correction only concerns the 2 × 2 table with small expected counts.",
+       "de": "Drei Gruppen × zwei Antworten: 2 FG. Die Yates-Korrektur betrifft nur die Vierfeldertafel mit kleinen erwarteten Häufigkeiten."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "χ² d'ajustement (conformité à une loi)",
+       "en": "Goodness-of-fit χ²",
+       "de": "χ²-Anpassungstest"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "On compare des effectifs observés par classe aux effectifs que prévoit une loi théorique (binomiale, Poisson, répartition uniforme). Le nombre de degrés de liberté vaut : nombre de classes − 1 − nombre de paramètres estimés à partir des données. Si la loi est entièrement donnée (pièces équilibrées : B(5 ; 0,5), six classes), ddl = 5. Si l'on doit estimer le paramètre λ d'une loi de Poisson par la moyenne observée, on retire un degré de plus. Indice en faveur d'une loi de Poisson : moyenne et variance observées voisines. Les classes d'effectif théorique trop faible se regroupent avant le calcul.",
+       "en": "Observed counts per class are compared with the counts predicted by a theoretical law (binomial, Poisson, uniform). The number of degrees of freedom is: number of classes − 1 − number of parameters estimated from the data. If the law is fully specified (fair coins: B(5; 0.5), six classes), df = 5. If the parameter λ of a Poisson law has to be estimated by the observed mean, one more degree is removed. A clue in favour of a Poisson law: observed mean and variance close to each other. Classes with too small an expected count are pooled before the calculation.",
+       "de": "Beobachtete Klassenhäufigkeiten werden mit den von einer theoretischen Verteilung (Binomial, Poisson, Gleichverteilung) vorhergesagten verglichen. Die Zahl der Freiheitsgrade ist: Zahl der Klassen − 1 − Zahl der aus den Daten geschätzten Parameter. Ist die Verteilung vollständig vorgegeben (faire Münzen: B(5; 0,5), sechs Klassen), gilt FG = 5. Muss der Parameter λ einer Poisson-Verteilung durch den beobachteten Mittelwert geschätzt werden, fällt ein weiterer Grad weg. Hinweis auf eine Poisson-Verteilung: beobachteter Mittelwert und Varianz liegen nah beieinander. Klassen mit zu kleiner erwarteter Häufigkeit werden vor der Rechnung zusammengelegt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Concordance entre deux observateurs : le taux observé est la somme des cases de la diagonale divisée par le total. L'effectif attendu par hasard dans une case s'obtient comme dans un χ² : total ligne × total colonne / total.",
+       "en": "Agreement between two observers: the observed rate is the sum of the diagonal cells divided by the total. The count expected by chance in a cell is obtained as in a χ²: row total × column total / total.",
+       "de": "Übereinstimmung zweier Beobachter: Die beobachtete Rate ist die Summe der Diagonalfelder geteilt durch die Gesamtzahl. Die zufällig erwartete Häufigkeit eines Feldes ergibt sich wie beim χ²: Zeilensumme × Spaltensumme / Gesamtzahl."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Comparer des moyennes ou des variances",
+     "en": "Comparing means or variances",
+     "de": "Mittelwerte oder Varianzen vergleichen"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Situation",
+        "en": "Situation",
+        "de": "Situation"
+       },
+       {
+        "fr": "Statistique",
+        "en": "Statistic",
+        "de": "Prüfgröße"
+       },
+       {
+        "fr": "Loi et ddl",
+        "en": "Law and df",
+        "de": "Verteilung und FG"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Deux variances",
+         "en": "Two variances",
+         "de": "Zwei Varianzen"
+        },
+        {
+         "fr": "F = plus grande variance estimée / plus petite",
+         "en": "F = larger estimated variance / smaller",
+         "de": "F = größere geschätzte Varianz / kleinere"
+        },
+        {
+         "fr": "Fisher-Snedecor à (n du numérateur − 1 ; n du dénominateur − 1) ddl",
+         "en": "Fisher-Snedecor with (numerator n − 1; denominator n − 1) df",
+         "de": "Fisher-Snedecor mit (Zähler-n − 1; Nenner-n − 1) FG"
+        }
+       ],
+       [
+        {
+         "fr": "Deux moyennes, petits échantillons indépendants, populations normales de même variance",
+         "en": "Two means, small independent samples, normal populations with equal variance",
+         "de": "Zwei Mittelwerte, kleine unabhängige Stichproben, normalverteilt mit gleicher Varianz"
+        },
+        {
+         "fr": "t = (m₁ − m₂) / √[s²(1/n₁ + 1/n₂)], s² = variance commune",
+         "en": "t = (m₁ − m₂) / √[s²(1/n₁ + 1/n₂)], s² = pooled variance",
+         "de": "t = (m₁ − m₂) / √[s²(1/n₁ + 1/n₂)], s² = gemeinsame Varianz"
+        },
+        {
+         "fr": "Student à n₁ + n₂ − 2 ddl",
+         "en": "Student with n₁ + n₂ − 2 df",
+         "de": "Student mit n₁ + n₂ − 2 FG"
+        }
+       ],
+       [
+        {
+         "fr": "Séries appariées (avant/après, deux techniques sur les mêmes sujets)",
+         "en": "Paired series (before/after, two techniques on the same subjects)",
+         "de": "Verbundene Reihen (vorher/nachher, zwei Verfahren an denselben Personen)"
+        },
+        {
+         "fr": "t = d̄ / (s_d / √n) : moyenne des différences comparée à 0",
+         "en": "t = d̄ / (s_d / √n): mean of differences compared with 0",
+         "de": "t = d̄ / (s_d / √n): Mittelwert der Differenzen gegen 0"
+        },
+        {
+         "fr": "Student à n − 1 ddl ; écart réduit si n ≥ 30",
+         "en": "Student with n − 1 df; z if n ≥ 30",
+         "de": "Student mit n − 1 FG; z bei n ≥ 30"
+        }
+       ],
+       [
+        {
+         "fr": "Indépendants, conditions non remplies",
+         "en": "Independent, conditions not met",
+         "de": "Unabhängig, Voraussetzungen nicht erfüllt"
+        },
+        {
+         "fr": "somme des rangs",
+         "en": "rank sum",
+         "de": "Rangsumme"
+        },
+        {
+         "fr": "Mann-Whitney (= Wilcoxon pour séries indépendantes)",
+         "en": "Mann-Whitney (= Wilcoxon for independent series)",
+         "de": "Mann-Whitney (= Wilcoxon für unabhängige Reihen)"
+        }
+       ],
+       [
+        {
+         "fr": "Appariés, conditions non remplies",
+         "en": "Paired, conditions not met",
+         "de": "Verbunden, Voraussetzungen nicht erfüllt"
+        },
+        {
+         "fr": "W = min(W₊, W₋)",
+         "en": "W = min(W₊, W₋)",
+         "de": "W = min(W₊, W₋)"
+        },
+        {
+         "fr": "Wilcoxon apparié : H₀ rejetée si W ≤ seuil de la table",
+         "en": "paired Wilcoxon: H₀ rejected if W ≤ table threshold",
+         "de": "Wilcoxon-Vorzeichenrangtest: H₀ verworfen, wenn W ≤ Tabellenwert"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Les degrés de liberté d'un F permettent de retrouver un effectif manquant : F à 10 et 20 ddl signifie des groupes de 11 et 21 sujets. Avec la SCE, on en tire la variance estimée (SCE/(n − 1)), puis l'autre variance en multipliant ou divisant par F. Un F est bilatéral par nature : pour un risque global de 5 % on lit la table à 2,5 %.",
+       "en": "The degrees of freedom of an F allow a missing sample size to be recovered: F with 10 and 20 df means groups of 11 and 21 subjects. With the sum of squares one derives the estimated variance (SS/(n − 1)), then the other variance by multiplying or dividing by F. An F is two-sided by nature: for an overall 5 % risk the table is read at 2.5 %.",
+       "de": "Aus den Freiheitsgraden eines F lässt sich ein fehlender Umfang rekonstruieren: F mit 10 und 20 FG bedeutet Gruppen von 11 und 21 Personen. Mit der Quadratsumme erhält man die geschätzte Varianz (SQ/(n − 1)) und dann die andere Varianz durch Multiplikation oder Division mit F. Ein F-Test ist von Natur aus zweiseitig: Für ein Gesamtrisiko von 5 % liest man die Tabelle bei 2,5 %."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Wilcoxon pour séries appariées, pas à pas",
+       "en": "Paired Wilcoxon step by step",
+       "de": "Wilcoxon-Vorzeichenrangtest Schritt für Schritt"
+      },
+      "steps": [
+       {
+        "fr": "Calculer chaque différence et écarter les différences nulles",
+        "en": "Compute each difference and discard zero differences",
+        "de": "Jede Differenz berechnen, Nulldifferenzen streichen"
+       },
+       {
+        "fr": "Classer les valeurs absolues de la plus petite à la plus grande",
+        "en": "Rank absolute values from smallest to largest",
+        "de": "Beträge der Größe nach ordnen"
+       },
+       {
+        "fr": "Donner aux ex æquo la moyenne de leurs rangs",
+        "en": "Give ties the mean of their ranks",
+        "de": "Bindungen den mittleren Rang geben"
+       },
+       {
+        "fr": "Additionner les rangs des différences positives (W₊) et négatives (W₋)",
+        "en": "Add ranks of positive (W₊) and negative (W₋) differences",
+        "de": "Ränge positiver (W₊) und negativer (W₋) Differenzen summieren"
+       },
+       {
+        "fr": "Vérifier W₊ + W₋ = N(N + 1)/2",
+        "en": "Check W₊ + W₋ = N(N + 1)/2",
+        "de": "Prüfen: W₊ + W₋ = N(N + 1)/2"
+       },
+       {
+        "fr": "Retenir la plus petite des deux sommes et la comparer à la table",
+        "en": "Keep the smaller sum and compare it with the table",
+        "de": "Kleinere Summe nehmen und mit der Tabelle vergleichen"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Corrélation linéaire",
+     "en": "Linear correlation",
+     "de": "Lineare Korrelation"
+    },
+    "blocks": [
+     {
+      "t": "formula",
+      "expr": "r = [ moy(xy) − moy(x)·moy(y) ] / √[ var(x)·var(y) ]        t = r √(n − 2) / √(1 − r²)",
+      "where": [
+       {
+        "sym": "r",
+        "text": {
+         "fr": "coefficient de corrélation, entre −1 et +1",
+         "en": "correlation coefficient, between −1 and +1",
+         "de": "Korrelationskoeffizient zwischen −1 und +1"
+        }
+       },
+       {
+        "sym": "var(x)",
+        "text": {
+         "fr": "moy(x²) − [moy(x)]²",
+         "en": "mean(x²) − [mean(x)]²",
+         "de": "Mittel(x²) − [Mittel(x)]²"
+        }
+       },
+       {
+        "sym": "t",
+        "text": {
+         "fr": "suit sous H₀ une loi de Student à n − 2 ddl",
+         "en": "follows under H₀ a Student law with n − 2 df",
+         "de": "folgt unter H₀ einer Student-Verteilung mit n − 2 FG"
+        }
+       }
+      ],
+      "note": {
+       "fr": "H₀ : pas de liaison linéaire entre les deux variables dans la population.",
+       "en": "H₀: no linear link between the two variables in the population.",
+       "de": "H₀: kein linearer Zusammenhang zwischen den beiden Variablen in der Grundgesamtheit."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le signe de r donne le sens de la liaison : positif, les deux variables varient dans le même sens. Attention à ne pas mélanger deux questions posées sur les mêmes données appariées : « les deux mesures sont-elles liées ? » relève de la corrélation (n − 2 ddl), « les deux mesures donnent-elles en moyenne la même valeur ? » relève de la comparaison de moyennes appariées (n − 1 ddl). Deux techniques peuvent être très corrélées tout en différant systématiquement.",
+       "en": "The sign of r gives the direction of the link: positive, both variables vary in the same direction. Beware of mixing two questions asked on the same paired data: 'are the two measurements related?' is a matter of correlation (n − 2 df), 'do the two measurements give the same value on average?' is a comparison of paired means (n − 1 df). Two techniques may be highly correlated while differing systematically.",
+       "de": "Das Vorzeichen von r gibt die Richtung an: positiv heißt, beide Variablen ändern sich gleichsinnig. Zwei Fragen an denselben verbundenen Daten nicht verwechseln: „Hängen die beiden Messungen zusammen?“ ist eine Korrelationsfrage (n − 2 FG), „Liefern beide Messungen im Mittel denselben Wert?“ ist ein Vergleich verbundener Mittelwerte (n − 1 FG). Zwei Verfahren können hoch korrelieren und sich dennoch systematisch unterscheiden."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Épidémiologie et essais",
+     "en": "Epidemiology and trials",
+     "de": "Epidemiologie und Studien"
+    },
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type d'étude",
+        "en": "Study type",
+        "de": "Studientyp"
+       },
+       {
+        "fr": "Point de départ",
+        "en": "Starting point",
+        "de": "Ausgangspunkt"
+       },
+       {
+        "fr": "Mesure d'association",
+        "en": "Measure of association",
+        "de": "Assoziationsmaß"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Cas-témoins (rétrospective)",
+         "en": "Case-control (retrospective)",
+         "de": "Fall-Kontroll (retrospektiv)"
+        },
+        {
+         "fr": "malades et non-malades déjà connus ; on recherche l'exposition passée",
+         "en": "patients and non-patients already known; past exposure is sought",
+         "de": "Kranke und Gesunde bereits bekannt; frühere Exposition wird erfragt"
+        },
+        {
+         "fr": "odds ratio seulement",
+         "en": "odds ratio only",
+         "de": "nur Odds Ratio"
+        }
+       ],
+       [
+        {
+         "fr": "Cohorte (prospective)",
+         "en": "Cohort (prospective)",
+         "de": "Kohorte (prospektiv)"
+        },
+        {
+         "fr": "exposés et non-exposés suivis jusqu'à la maladie",
+         "en": "exposed and unexposed followed until disease",
+         "de": "Exponierte und Nichtexponierte bis zur Erkrankung verfolgt"
+        },
+        {
+         "fr": "risque relatif (et odds ratio)",
+         "en": "relative risk (and odds ratio)",
+         "de": "relatives Risiko (und Odds Ratio)"
+        }
+       ],
+       [
+        {
+         "fr": "Essai randomisé",
+         "en": "Randomised trial",
+         "de": "Randomisierte Studie"
+        },
+        {
+         "fr": "traitement attribué par tirage au sort",
+         "en": "treatment allocated by random draw",
+         "de": "Behandlung per Los zugeteilt"
+        },
+        {
+         "fr": "risque relatif, différence de risques",
+         "en": "relative risk, risk difference",
+         "de": "relatives Risiko, Risikodifferenz"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "OR = (a × d) / (b × c)        RR = [a/(a + b)] / [c/(c + d)]",
+      "where": [
+       {
+        "sym": "a, b",
+        "text": {
+         "fr": "exposés (ou traités) : malades, non-malades",
+         "en": "exposed (or treated): diseased, non-diseased",
+         "de": "Exponierte (oder Behandelte): krank, gesund"
+        }
+       },
+       {
+        "sym": "c, d",
+        "text": {
+         "fr": "non-exposés (ou référence) : malades, non-malades",
+         "en": "unexposed (or reference): diseased, non-diseased",
+         "de": "Nichtexponierte (oder Referenz): krank, gesund"
+        }
+       }
+      ],
+      "note": {
+       "fr": "OR < 1 : l'événement est moins fréquent chez les exposés (effet protecteur) ; OR = 1 : pas d'association ; OR > 1 : facteur de risque.",
+       "en": "OR < 1: the event is less frequent in the exposed (protective effect); OR = 1: no association; OR > 1: risk factor.",
+       "de": "OR < 1: Das Ereignis ist bei Exponierten seltener (Schutzeffekt); OR = 1: keine Assoziation; OR > 1: Risikofaktor."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Un OR calculé sur un échantillon doit être accompagné d'un test ou d'un intervalle de confiance : l'écart à 1 peut n'être qu'une fluctuation d'échantillonnage.",
+        "en": "An OR computed on a sample must come with a test or a confidence interval: the departure from 1 may be mere sampling fluctuation.",
+        "de": "Ein aus einer Stichprobe berechnetes OR braucht einen Test oder ein Konfidenzintervall: Die Abweichung von 1 kann bloße Stichprobenschwankung sein."
+       },
+       {
+        "fr": "Dans une étude d'observation, le médecin choisit le traitement selon le profil du patient : les groupes diffèrent d'emblée, ce qui crée des biais de confusion.",
+        "en": "In an observational study the physician chooses the treatment according to the patient's profile: the groups differ from the start, which creates confounding bias.",
+        "de": "In einer Beobachtungsstudie wählt der Arzt die Behandlung nach dem Patientenprofil: Die Gruppen unterscheiden sich von Anfang an, was Confounding erzeugt."
+       },
+       {
+        "fr": "Le tirage au sort rend les groupes comparables au départ, y compris pour les facteurs inconnus ; c'est la raison d'être de l'essai randomisé.",
+        "en": "Random allocation makes the groups comparable at baseline, including for unknown factors; this is the whole point of the randomised trial.",
+        "de": "Die Zufallszuteilung macht die Gruppen zu Beginn vergleichbar, auch für unbekannte Faktoren; das ist der Sinn der randomisierten Studie."
+       },
+       {
+        "fr": "Quand on veut montrer la supériorité d'un traitement sur un autre, l'hypothèse alternative est orientée : test unilatéral de comparaison de deux proportions sur échantillons indépendants.",
+        "en": "When one wants to show that one treatment is superior to another, the alternative hypothesis is directed: one-sided test comparing two proportions on independent samples.",
+        "de": "Will man die Überlegenheit einer Behandlung zeigen, ist die Alternativhypothese gerichtet: einseitiger Vergleich zweier Anteile bei unabhängigen Stichproben."
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "n par groupe = [ z_α √(2π(1 − π)) + z_2β √(π₁(1 − π₁) + π₂(1 − π₂)) ]² / (π₁ − π₂)²",
+      "where": [
+       {
+        "sym": "π₁, π₂",
+        "text": {
+         "fr": "proportions attendues dans chaque groupe",
+         "en": "expected proportions in each group",
+         "de": "erwartete Anteile in jeder Gruppe"
+        }
+       },
+       {
+        "sym": "π",
+        "text": {
+         "fr": "leur moyenne",
+         "en": "their mean",
+         "de": "ihr Mittelwert"
+        }
+       },
+       {
+        "sym": "z_2β",
+        "text": {
+         "fr": "0,842 pour une puissance de 80 %",
+         "en": "0.842 for 80 % power",
+         "de": "0,842 für 80 % Power"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Le nombre de sujets augmente quand la différence attendue diminue, quand α diminue ou quand la puissance voulue augmente.",
+       "en": "The number of subjects increases when the expected difference shrinks, when α decreases or when the desired power increases.",
+       "de": "Die Fallzahl steigt, wenn der erwartete Unterschied kleiner wird, α sinkt oder die gewünschte Power steigt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Dans le corrigé du QCM 46, le nombre de sujets est calculé avec z = 1,96, valeur bilatérale, alors que les QCM 43 et 44 ont retenu un test unilatéral (seuil 1,645). Avec 1,645 on obtiendrait environ 172 sujets par groupe au lieu de 219.",
+       "en": "In the key to MCQ 46 the number of subjects is computed with z = 1.96, a two-sided value, whereas MCQs 43 and 44 chose a one-sided test (threshold 1.645). With 1.645 one would get about 172 subjects per group instead of 219.",
+       "de": "In der Lösung zu Frage 46 wird die Fallzahl mit z = 1,96, einem zweiseitigen Wert, berechnet, obwohl die Fragen 43 und 44 einen einseitigen Test (Schwelle 1,645) gewählt hatten. Mit 1,645 ergäben sich etwa 172 statt 219 Personen je Gruppe."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Incertitude relative d'un produit ou d'une puissance : somme des incertitudes relatives pondérées par les exposants, jamais de signe moins.",
+    "en": "Relative uncertainty of a product or power: sum of relative uncertainties weighted by the exponents, never a minus sign.",
+    "de": "Relative Unsicherheit eines Produkts oder einer Potenz: Summe der mit den Exponenten gewichteten relativen Unsicherheiten, nie ein Minuszeichen."
+   },
+   {
+    "fr": "y′ + ky = 0 ⇒ y = y₀e^(−kt) ; demi-vie = ln 2 / k ; deux points suffisent pour trouver K par quotient.",
+    "en": "y′ + ky = 0 ⇒ y = y₀e^(−kt); half-life = ln 2 / k; two points suffice to find K by taking the ratio.",
+    "de": "y′ + ky = 0 ⇒ y = y₀e^(−kt); Halbwertszeit = ln 2 / k; zwei Punkte genügen, um K per Quotient zu finden."
+   },
+   {
+    "fr": "Écart type : même unité que la variable ; estimation par n − 1 ; multiplié par |a| si Y = aX + b.",
+    "en": "Standard deviation: same unit as the variable; estimated with n − 1; multiplied by |a| if Y = aX + b.",
+    "de": "Standardabweichung: gleiche Einheit wie die Variable; Schätzung mit n − 1; mal |a| bei Y = aX + b."
+   },
+   {
+    "fr": "Incompatibles : P(A∩B) = 0. Indépendants : P(A∩B) = P(A)P(B). Ce sont deux notions différentes.",
+    "en": "Mutually exclusive: P(A∩B) = 0. Independent: P(A∩B) = P(A)P(B). These are two different notions.",
+    "de": "Unvereinbar: P(A∩B) = 0. Unabhängig: P(A∩B) = P(A)P(B). Das sind zwei verschiedene Begriffe."
+   },
+   {
+    "fr": "Binomiale : P(0) = (1 − p)ⁿ, espérance np, variance np(1 − p). Poisson : P(0) = e^(−λ). « Au moins un » = 1 − P(0).",
+    "en": "Binomial: P(0) = (1 − p)ⁿ, mean np, variance np(1 − p). Poisson: P(0) = e^(−λ). 'At least one' = 1 − P(0).",
+    "de": "Binomial: P(0) = (1 − p)ⁿ, Erwartungswert np, Varianz np(1 − p). Poisson: P(0) = e^(−λ). „Mindestens einer“ = 1 − P(0)."
+   },
+   {
+    "fr": "Se et Sp appartiennent au test ; VPP et VPN changent avec la prévalence. Seuil plus haut : Sp monte, Se baisse.",
+    "en": "Se and Sp belong to the test; PPV and NPV change with prevalence. Higher threshold: Sp rises, Se falls.",
+    "de": "Se und Sp gehören zum Test; PPW und NPW ändern sich mit der Prävalenz. Höhere Schwelle: Sp steigt, Se sinkt."
+   },
+   {
+    "fr": "Dépistage : test sensible d'abord, test spécifique ensuite ; la prévalence chez les positifs est la VPP du premier test.",
+    "en": "Screening: sensitive test first, specific test next; prevalence among positives is the PPV of the first test.",
+    "de": "Screening: zuerst sensitiver, dann spezifischer Test; die Prävalenz unter den Positiven ist der PPW des ersten Tests."
+   },
+   {
+    "fr": "H₁ et α se fixent avant les données ; on rejette H₀ si la statistique dépasse le seuil (p < α).",
+    "en": "H₁ and α are set before the data; H₀ is rejected if the statistic exceeds the threshold (p < α).",
+    "de": "H₁ und α werden vor den Daten festgelegt; H₀ wird verworfen, wenn die Prüfgröße die Schwelle überschreitet (p < α)."
+   },
+   {
+    "fr": "χ² : effectif théorique = ligne × colonne / total ; ddl = (l − 1)(c − 1) en homogénéité, classes − 1 − paramètres estimés en ajustement.",
+    "en": "χ²: expected count = row × column / total; df = (r − 1)(c − 1) for homogeneity, classes − 1 − estimated parameters for goodness of fit.",
+    "de": "χ²: erwartete Häufigkeit = Zeile × Spalte / gesamt; FG = (z − 1)(s − 1) bei Homogenität, Klassen − 1 − geschätzte Parameter bei Anpassung."
+   },
+   {
+    "fr": "Séries appariées : on teste la moyenne des différences contre 0 (Student n − 1 ddl) ou, sans normalité, Wilcoxon apparié.",
+    "en": "Paired series: test the mean of the differences against 0 (Student n − 1 df) or, without normality, paired Wilcoxon.",
+    "de": "Verbundene Reihen: Mittelwert der Differenzen gegen 0 testen (Student, n − 1 FG) oder ohne Normalverteilung Wilcoxon-Vorzeichenrangtest."
+   },
+   {
+    "fr": "Corrélation : t = r√(n − 2)/√(1 − r²), Student à n − 2 ddl ; le signe de r donne le sens de la liaison.",
+    "en": "Correlation: t = r√(n − 2)/√(1 − r²), Student with n − 2 df; the sign of r gives the direction of the link.",
+    "de": "Korrelation: t = r√(n − 2)/√(1 − r²), Student mit n − 2 FG; das Vorzeichen von r gibt die Richtung an."
+   },
+   {
+    "fr": "Rétrospectif : OR seulement. Prospectif : RR possible. Le tirage au sort neutralise les biais de confusion.",
+    "en": "Retrospective: OR only. Prospective: RR possible. Random allocation neutralises confounding bias.",
+    "de": "Retrospektiv: nur OR. Prospektiv: RR möglich. Die Zufallszuteilung neutralisiert Confounding."
+   }
+  ],
+  "errata": [
+   {
+    "where": "QCM 9 (corrigé)",
+    "claim": {
+     "fr": "La borne supérieure de l'intervalle de confiance, après zéro cas sur 90, est obtenue en posant que la fréquence inconnue vaut 0,008 ; résultat annoncé 0,022 à 5 % et 0,033 à 1 %.",
+     "en": "The upper confidence limit, after zero cases out of 90, is obtained by setting the unknown frequency to 0.008; announced result 0.022 at 5 % and 0.033 at 1 %.",
+     "de": "Die obere Konfidenzgrenze nach null Fällen unter 90 wird ermittelt, indem die unbekannte Häufigkeit auf 0,008 gesetzt wird; angegebenes Ergebnis 0,022 bei 5 % und 0,033 bei 1 %."
+    },
+    "fix": {
+     "fr": "La borne se définit par (1 − pₛ)ⁿ = α/2 (ou α en unilatéral), sans supposer p connu : pour n = 90 on trouve environ 0,040 à 5 % et 0,057 à 1 % (0,033 et 0,050 en unilatéral).",
+     "en": "The limit is defined by (1 − pₛ)ⁿ = α/2 (or α one-sided), without assuming p known: for n = 90 one finds about 0.040 at 5 % and 0.057 at 1 % (0.033 and 0.050 one-sided).",
+     "de": "Die Grenze ist durch (1 − pₛ)ⁿ = α/2 (einseitig α) definiert, ohne p als bekannt anzunehmen: Für n = 90 ergeben sich etwa 0,040 bei 5 % und 0,057 bei 1 % (einseitig 0,033 und 0,050)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "QCM 13 (corrigé)",
+    "claim": {
+     "fr": "Choisir l'hypothèse alternative a posteriori serait acceptable, puisqu'elle ne servirait qu'au moment de conclure.",
+     "en": "Choosing the alternative hypothesis a posteriori is said to be acceptable, since it would only matter when concluding.",
+     "de": "Die Alternativhypothese nachträglich zu wählen sei zulässig, da sie erst beim Schlussfolgern eine Rolle spiele."
+    },
+    "fix": {
+     "fr": "L'hypothèse alternative (et donc le caractère uni- ou bilatéral) se fixe avant l'examen des données ; la choisir après revient à doubler le risque α.",
+     "en": "The alternative hypothesis (hence one- or two-sidedness) is fixed before the data are examined; choosing it afterwards amounts to doubling the α risk.",
+     "de": "Die Alternativhypothese (und damit Ein- oder Zweiseitigkeit) wird vor Sichtung der Daten festgelegt; eine nachträgliche Wahl verdoppelt das α-Risiko."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "QCM 46 (corrigé)",
+    "claim": {
+     "fr": "Le calcul du nombre de sujets emploie 1,96 pour le risque α de 5 %.",
+     "en": "The sample-size calculation uses 1.96 for the 5 % α risk.",
+     "de": "Die Fallzahlberechnung verwendet 1,96 für das α-Risiko von 5 %."
+    },
+    "fix": {
+     "fr": "1,96 est le seuil bilatéral ; les questions précédentes ayant posé un test unilatéral, la valeur cohérente serait 1,645 (environ 172 sujets par groupe).",
+     "en": "1.96 is the two-sided threshold; since the preceding questions set a one-sided test, the consistent value would be 1.645 (about 172 subjects per group).",
+     "de": "1,96 ist die zweiseitige Schwelle; da die vorangehenden Fragen einseitig testen, wäre 1,645 folgerichtig (etwa 172 Personen je Gruppe)."
+    },
+    "kind": "inconsistency"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "paces-qcm-28-0001",
+   "chapter": {
+    "fr": "Logarithmes, exponentielles et incertitudes",
+    "en": "Logarithms, exponentials and uncertainties",
+    "de": "Logarithmen, Exponentialfunktionen und Unsicherheiten"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On isole le logarithme avant de passer à la puissance de dix.",
+    "en": "Isolate the logarithm before taking the power of ten.",
+    "de": "Erst den Logarithmus freistellen, dann die Zehnerpotenz bilden."
+   },
+   "prompt": {
+    "fr": "Un acide faible vérifie pH = ½ pKa − ½ log C. Sa solution a un pH de 3,4 et son pKa vaut 4,8. Quelle est sa concentration C ?",
+    "en": "A weak acid obeys pH = ½ pKa − ½ log C. Its solution has pH 3.4 and its pKa is 4.8. What is its concentration C?",
+    "de": "Für eine schwache Säure gilt pH = ½ pKa − ½ log C. Ihre Lösung hat pH 3,4, ihr pKa beträgt 4,8. Wie groß ist die Konzentration C?"
+   },
+   "answer": 0.01,
+   "unit": "mol/L",
+   "tol": 0.02,
+   "steps": {
+    "fr": "log C = pKa − 2 pH = 4,8 − 6,8 = −2, donc C = 10⁻² mol/L.",
+    "en": "log C = pKa − 2 pH = 4.8 − 6.8 = −2, hence C = 10⁻² mol/L.",
+    "de": "log C = pKa − 2 pH = 4,8 − 6,8 = −2, also C = 10⁻² mol/L."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0002",
+   "chapter": {
+    "fr": "Logarithmes, exponentielles et incertitudes",
+    "en": "Logarithms, exponentials and uncertainties",
+    "de": "Logarithmen, Exponentialfunktionen und Unsicherheiten"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Racine carrée = exposant ½ ; une incertitude se majore, donc pas de soustraction.",
+    "en": "Square root = exponent ½; an uncertainty is an upper bound, so no subtraction.",
+    "de": "Wurzel = Exponent ½; eine Unsicherheit ist eine obere Schranke, also keine Subtraktion."
+   },
+   "prompt": {
+    "fr": "La période d'un pendule est T = 2π√(L/g). L'incertitude relative vaut 4 % sur L et 1 % sur g. Quelle est l'incertitude relative sur T, en % ?",
+    "en": "The period of a pendulum is T = 2π√(L/g). The relative uncertainty is 4 % on L and 1 % on g. What is the relative uncertainty on T, in %?",
+    "de": "Die Periode eines Pendels ist T = 2π√(L/g). Die relative Unsicherheit beträgt 4 % für L und 1 % für g. Wie groß ist die relative Unsicherheit von T in %?"
+   },
+   "answer": 2.5,
+   "unit": "%",
+   "tol": 0.02,
+   "steps": {
+    "fr": "ΔT/T = ½ ΔL/L + ½ Δg/g = ½ (4 + 1) = 2,5 %. Les deux termes s'ajoutent même si g est au dénominateur.",
+    "en": "ΔT/T = ½ ΔL/L + ½ Δg/g = ½ (4 + 1) = 2.5 %. Both terms add even though g is in the denominator.",
+    "de": "ΔT/T = ½ ΔL/L + ½ Δg/g = ½ (4 + 1) = 2,5 %. Beide Terme addieren sich, obwohl g im Nenner steht."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0003",
+   "chapter": {
+    "fr": "Logarithmes, exponentielles et incertitudes",
+    "en": "Logarithms, exponentials and uncertainties",
+    "de": "Logarithmen, Exponentialfunktionen und Unsicherheiten"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Pour un produit, les incertitudes relatives s'additionnent ; la plus petite longueur pèse le plus.",
+    "en": "For a product, relative uncertainties add up; the smallest length weighs most.",
+    "de": "Bei einem Produkt addieren sich die relativen Unsicherheiten; die kleinste Länge wiegt am meisten."
+   },
+   "prompt": {
+    "fr": "Un pavé mesure 4,0 cm × 2,0 cm × 5,0 cm, chaque longueur étant connue à 0,1 cm près. Quelle est l'incertitude absolue sur son volume ?",
+    "en": "A block measures 4.0 cm × 2.0 cm × 5.0 cm, each length known to within 0.1 cm. What is the absolute uncertainty on its volume?",
+    "de": "Ein Quader misst 4,0 cm × 2,0 cm × 5,0 cm, jede Länge auf 0,1 cm genau. Wie groß ist die absolute Unsicherheit des Volumens?"
+   },
+   "answer": 3.8,
+   "unit": "cm³",
+   "tol": 0.03,
+   "steps": {
+    "fr": "V = 40 cm³. ΔV/V = 0,1/4 + 0,1/2 + 0,1/5 = 0,025 + 0,05 + 0,02 = 0,095. ΔV = 0,095 × 40 = 3,8 cm³.",
+    "en": "V = 40 cm³. ΔV/V = 0.1/4 + 0.1/2 + 0.1/5 = 0.025 + 0.05 + 0.02 = 0.095. ΔV = 0.095 × 40 = 3.8 cm³.",
+    "de": "V = 40 cm³. ΔV/V = 0,1/4 + 0,1/2 + 0,1/5 = 0,025 + 0,05 + 0,02 = 0,095. ΔV = 0,095 × 40 = 3,8 cm³."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0004",
+   "chapter": {
+    "fr": "Logarithmes, exponentielles et incertitudes",
+    "en": "Logarithms, exponentials and uncertainties",
+    "de": "Logarithmen, Exponentialfunktionen und Unsicherheiten"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le quotient de deux mesures élimine la valeur initiale.",
+    "en": "The ratio of two measurements eliminates the initial value.",
+    "de": "Der Quotient zweier Messungen eliminiert den Anfangswert."
+   },
+   "prompt": {
+    "fr": "Une culture suit N(t) = N₀e^(Kt), t en heures. On relève N(2) = 400 et N(6) = 6 400. Que vaut K ?",
+    "en": "A culture follows N(t) = N₀e^(Kt), t in hours. One reads N(2) = 400 and N(6) = 6,400. What is K?",
+    "de": "Eine Kultur folgt N(t) = N₀e^(Kt), t in Stunden. Man liest N(2) = 400 und N(6) = 6 400 ab. Wie groß ist K?"
+   },
+   "answer": 0.693,
+   "unit": "h⁻¹",
+   "tol": 0.02,
+   "steps": {
+    "fr": "N(6)/N(2) = e^(4K) = 16, donc K = ln 16 / 4 = 4 ln 2 / 4 = ln 2 ≈ 0,693 h⁻¹. On en tire N₀ = 400 / e^(2K) = 400/4 = 100.",
+    "en": "N(6)/N(2) = e^(4K) = 16, so K = ln 16 / 4 = 4 ln 2 / 4 = ln 2 ≈ 0.693 h⁻¹. Hence N₀ = 400 / e^(2K) = 400/4 = 100.",
+    "de": "N(6)/N(2) = e^(4K) = 16, also K = ln 16 / 4 = 4 ln 2 / 4 = ln 2 ≈ 0,693 h⁻¹. Daraus N₀ = 400 / e^(2K) = 400/4 = 100."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0005",
+   "chapter": {
+    "fr": "Logarithmes, exponentielles et incertitudes",
+    "en": "Logarithms, exponentials and uncertainties",
+    "de": "Logarithmen, Exponentialfunktionen und Unsicherheiten"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Entre deux et trois demi-vies : il reste 25 % à 16 h et 12,5 % à 24 h.",
+    "en": "Between two and three half-lives: 25 % remains at 16 h and 12.5 % at 24 h.",
+    "de": "Zwischen zwei und drei Halbwertszeiten: 25 % bei 16 h, 12,5 % bei 24 h."
+   },
+   "prompt": {
+    "fr": "Un médicament s'élimine selon y′ + ky = 0 avec une demi-vie de 8 h. Au bout de combien d'heures ne reste-t-il que 20 % de la dose ?",
+    "en": "A drug is eliminated according to y′ + ky = 0 with a half-life of 8 h. After how many hours does only 20 % of the dose remain?",
+    "de": "Ein Arzneimittel wird nach y′ + ky = 0 mit einer Halbwertszeit von 8 h eliminiert. Nach wie vielen Stunden sind nur noch 20 % der Dosis vorhanden?"
+   },
+   "answer": 18.6,
+   "unit": "h",
+   "tol": 0.02,
+   "steps": {
+    "fr": "k = ln 2 / 8. e^(−kt) = 0,2 ⇒ t = ln 5 / k = 8 × ln 5 / ln 2 = 8 × 2,32 ≈ 18,6 h.",
+    "en": "k = ln 2 / 8. e^(−kt) = 0.2 ⇒ t = ln 5 / k = 8 × ln 5 / ln 2 = 8 × 2.32 ≈ 18.6 h.",
+    "de": "k = ln 2 / 8. e^(−kt) = 0,2 ⇒ t = ln 5 / k = 8 × ln 5 / ln 2 = 8 × 2,32 ≈ 18,6 h."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0006",
+   "chapter": {
+    "fr": "Logarithmes, exponentielles et incertitudes",
+    "en": "Logarithms, exponentials and uncertainties",
+    "de": "Logarithmen, Exponentialfunktionen und Unsicherheiten"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Décroissance exponentielle : y = y₀e^(−kt) et T½ = ln 2 / k.",
+    "en": "Exponential decay: y = y₀e^(−kt) and T½ = ln 2 / k.",
+    "de": "Exponentieller Zerfall: y = y₀e^(−kt) und T½ = ln 2 / k."
+   },
+   "stem": {
+    "fr": "L'équation y′ + ky = 0 (k > 0) modélise la quantité d'un médicament dans l'organisme. Quelles propositions sont exactes ?",
+    "en": "The equation y′ + ky = 0 (k > 0) models the amount of a drug in the body. Which statements are correct?",
+    "de": "Die Gleichung y′ + ky = 0 (k > 0) beschreibt die Arzneimittelmenge im Körper. Welche Aussagen stimmen?"
+   },
+   "options": [
+    {
+     "fr": "Ses solutions s'écrivent y = λe^(−kt).",
+     "en": "Its solutions are written y = λe^(−kt).",
+     "de": "Ihre Lösungen lauten y = λe^(−kt)."
+    },
+    {
+     "fr": "Sans condition initiale, la solution est unique.",
+     "en": "Without an initial condition the solution is unique.",
+     "de": "Ohne Anfangsbedingung ist die Lösung eindeutig."
+    },
+    {
+     "fr": "λ représente la quantité présente à t = 0.",
+     "en": "λ represents the amount present at t = 0.",
+     "de": "λ ist die bei t = 0 vorhandene Menge."
+    },
+    {
+     "fr": "k = −ln(0,5) / T½.",
+     "en": "k = −ln(0.5) / T½.",
+     "de": "k = −ln(0,5) / T½."
+    },
+    {
+     "fr": "Doubler k double la demi-vie.",
+     "en": "Doubling k doubles the half-life.",
+     "de": "Verdoppelt man k, verdoppelt sich die Halbwertszeit."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "La dérivée vaut −kλe^(−kt) = −ky.",
+     "en": "The derivative is −kλe^(−kt) = −ky.",
+     "de": "Die Ableitung ist −kλe^(−kt) = −ky."
+    },
+    {
+     "fr": "Il y a une infinité de solutions, une par valeur de λ.",
+     "en": "There are infinitely many solutions, one per value of λ.",
+     "de": "Es gibt unendlich viele Lösungen, eine je Wert von λ."
+    },
+    {
+     "fr": "y(0) = λe⁰ = λ.",
+     "en": "y(0) = λe⁰ = λ.",
+     "de": "y(0) = λe⁰ = λ."
+    },
+    {
+     "fr": "−ln 0,5 = ln 2.",
+     "en": "−ln 0.5 = ln 2.",
+     "de": "−ln 0,5 = ln 2."
+    },
+    {
+     "fr": "La demi-vie est inversement proportionnelle à k.",
+     "en": "Half-life is inversely proportional to k.",
+     "de": "Die Halbwertszeit ist umgekehrt proportional zu k."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0007",
+   "chapter": {
+    "fr": "Écart type et transformations",
+    "en": "Standard deviation and transformations",
+    "de": "Standardabweichung und Transformationen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Unité de la variable, facteur |a|, correction n/(n − 1) négligeable pour n grand.",
+    "en": "Unit of the variable, factor |a|, n/(n − 1) correction negligible for large n.",
+    "de": "Einheit der Variablen, Faktor |a|, Korrektur n/(n − 1) bei großem n vernachlässigbar."
+   },
+   "stem": {
+    "fr": "À propos de l'écart type :",
+    "en": "About the standard deviation:",
+    "de": "Zur Standardabweichung:"
+   },
+   "options": [
+    {
+     "fr": "Il s'exprime dans la même unité que la moyenne.",
+     "en": "It is expressed in the same unit as the mean.",
+     "de": "Sie hat dieselbe Einheit wie der Mittelwert."
+    },
+    {
+     "fr": "L'estimation par n − 1 est toujours inférieure à la valeur calculée avec n.",
+     "en": "The n − 1 estimate is always smaller than the value computed with n.",
+     "de": "Die Schätzung mit n − 1 ist immer kleiner als der mit n berechnete Wert."
+    },
+    {
+     "fr": "Si Y = −3X + 7, l'écart type de Y vaut 3 fois celui de X.",
+     "en": "If Y = −3X + 7, the SD of Y is 3 times that of X.",
+     "de": "Für Y = −3X + 7 ist die SD von Y das Dreifache der SD von X."
+    },
+    {
+     "fr": "L'écart type de deux séries réunies est la moyenne de leurs écarts types.",
+     "en": "The SD of two pooled series is the mean of their SDs.",
+     "de": "Die SD zweier zusammengelegter Reihen ist der Mittelwert ihrer SDs."
+    },
+    {
+     "fr": "Avec 500 valeurs, diviser par n ou par n − 1 change très peu le résultat.",
+     "en": "With 500 values, dividing by n or by n − 1 changes the result very little.",
+     "de": "Bei 500 Werten ändert die Division durch n oder n − 1 das Ergebnis kaum."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "C'est la racine d'une variance en unité au carré.",
+     "en": "It is the root of a variance in squared units.",
+     "de": "Sie ist die Wurzel einer Varianz in quadrierter Einheit."
+    },
+    {
+     "fr": "Diviser par un nombre plus petit donne un résultat plus grand.",
+     "en": "Dividing by a smaller number gives a larger result.",
+     "de": "Division durch eine kleinere Zahl ergibt ein größeres Ergebnis."
+    },
+    {
+     "fr": "On multiplie par |a| = 3 ; la constante 7 ne joue pas.",
+     "en": "Multiply by |a| = 3; the constant 7 plays no role.",
+     "de": "Man multipliziert mit |a| = 3; die Konstante 7 spielt keine Rolle."
+    },
+    {
+     "fr": "Il dépend aussi des effectifs et de l'écart entre les moyennes.",
+     "en": "It also depends on the sizes and the gap between the means.",
+     "de": "Sie hängt auch von den Umfängen und vom Abstand der Mittelwerte ab."
+    },
+    {
+     "fr": "√(500/499) ≈ 1,001.",
+     "en": "√(500/499) ≈ 1.001.",
+     "de": "√(500/499) ≈ 1,001."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0008",
+   "chapter": {
+    "fr": "Écart type et transformations",
+    "en": "Standard deviation and transformations",
+    "de": "Standardabweichung und Transformationen"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Estimer la population : toujours n − 1 au dénominateur.",
+    "en": "Estimating the population: always n − 1 in the denominator.",
+    "de": "Schätzung der Grundgesamtheit: immer n − 1 im Nenner."
+   },
+   "prompt": {
+    "fr": "Sur 5 mesures, la somme des carrés des écarts à la moyenne vaut 80. Quelle est la variance estimée de la population ?",
+    "en": "For 5 measurements the sum of squared deviations from the mean is 80. What is the estimated population variance?",
+    "de": "Bei 5 Messungen beträgt die Summe der Abweichungsquadrate 80. Wie groß ist die geschätzte Varianz der Grundgesamtheit?"
+   },
+   "answer": 20,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "s² = SCE / (n − 1) = 80 / 4 = 20 (alors que la variance de l'échantillon serait 80/5 = 16).",
+    "en": "s² = SS / (n − 1) = 80 / 4 = 20 (whereas the sample variance would be 80/5 = 16).",
+    "de": "s² = SQ / (n − 1) = 80 / 4 = 20 (die Stichprobenvarianz wäre 80/5 = 16)."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0009",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Indépendance : le produit des probabilités égale celle de l'intersection. Incompatibilité : intersection vide.",
+    "en": "Independence: the product of probabilities equals that of the intersection. Exclusivity: empty intersection.",
+    "de": "Unabhängigkeit: Produkt der Wahrscheinlichkeiten gleich der des Schnitts. Unvereinbarkeit: leerer Schnitt."
+   },
+   "stem": {
+    "fr": "On lance un dé équilibré à six faces. A : « obtenir un multiple de 3 » ; B : « obtenir un nombre pair ». Quelles propositions sont exactes ?",
+    "en": "A fair six-sided die is thrown. A: 'a multiple of 3'; B: 'an even number'. Which statements are correct?",
+    "de": "Ein fairer sechsseitiger Würfel wird geworfen. A: „Vielfaches von 3“; B: „gerade Zahl“. Welche Aussagen stimmen?"
+   },
+   "options": [
+    {
+     "fr": "A et B sont incompatibles.",
+     "en": "A and B are mutually exclusive.",
+     "de": "A und B sind unvereinbar."
+    },
+    {
+     "fr": "A et B sont indépendants.",
+     "en": "A and B are independent.",
+     "de": "A und B sind unabhängig."
+    },
+    {
+     "fr": "A et B sont équiprobables.",
+     "en": "A and B are equally likely.",
+     "de": "A und B sind gleich wahrscheinlich."
+    },
+    {
+     "fr": "« Pair » et « impair » sont indépendants.",
+     "en": "'Even' and 'odd' are independent.",
+     "de": "„Gerade“ und „ungerade“ sind unabhängig."
+    }
+   ],
+   "correct": [
+    1
+   ],
+   "why": [
+    {
+     "fr": "Le 6 réalise les deux.",
+     "en": "6 fulfils both.",
+     "de": "Die 6 erfüllt beide."
+    },
+    {
+     "fr": "P(A∩B) = 1/6 = 1/3 × 1/2.",
+     "en": "P(A∩B) = 1/6 = 1/3 × 1/2.",
+     "de": "P(A∩B) = 1/6 = 1/3 × 1/2."
+    },
+    {
+     "fr": "1/3 contre 1/2.",
+     "en": "1/3 versus 1/2.",
+     "de": "1/3 gegenüber 1/2."
+    },
+    {
+     "fr": "Ils sont incompatibles : P(A∩B) = 0 ≠ 1/4.",
+     "en": "They are mutually exclusive: P(A∩B) = 0 ≠ 1/4.",
+     "de": "Sie sind unvereinbar: P(A∩B) = 0 ≠ 1/4."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0010",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Oublier le facteur 2 est l'erreur classique.",
+    "en": "Forgetting the factor 2 is the classic mistake.",
+    "de": "Den Faktor 2 zu vergessen ist der klassische Fehler."
+   },
+   "prompt": {
+    "fr": "Une anomalie touche 1 % d'une très grande population. On tire deux personnes au hasard. Quelle est la probabilité, en pour mille, qu'exactement une des deux soit atteinte ?",
+    "en": "An anomaly affects 1 % of a very large population. Two people are drawn at random. What is the probability, per thousand, that exactly one of the two is affected?",
+    "de": "Eine Anomalie betrifft 1 % einer sehr großen Bevölkerung. Zwei Personen werden zufällig gezogen. Wie groß ist die Wahrscheinlichkeit in Promille, dass genau eine betroffen ist?"
+   },
+   "answer": 19.8,
+   "unit": "‰",
+   "tol": 0.01,
+   "steps": {
+    "fr": "2 × 0,01 × 0,99 = 0,0198, soit 19,8 ‰. Le facteur 2 compte les deux ordres (atteint puis sain, sain puis atteint).",
+    "en": "2 × 0.01 × 0.99 = 0.0198, i.e. 19.8 ‰. The factor 2 counts both orders (affected then healthy, healthy then affected).",
+    "de": "2 × 0,01 × 0,99 = 0,0198, also 19,8 ‰. Der Faktor 2 zählt beide Reihenfolgen (betroffen–gesund, gesund–betroffen)."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0011",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Diviser par un logarithme négatif renverse l'inégalité ; on arrondit à l'entier supérieur.",
+    "en": "Dividing by a negative logarithm reverses the inequality; round up to the next integer.",
+    "de": "Division durch einen negativen Logarithmus kehrt die Ungleichung um; man rundet auf."
+   },
+   "prompt": {
+    "fr": "Une maladie a une fréquence de 2 %. Quel est le plus petit effectif n d'un échantillon pour que la probabilité de n'y trouver aucun malade soit au plus de 5 % ?",
+    "en": "A disease has a frequency of 2 %. What is the smallest sample size n for the probability of finding no patient in it to be at most 5 %?",
+    "de": "Eine Krankheit hat eine Häufigkeit von 2 %. Wie groß muss eine Stichprobe mindestens sein, damit die Wahrscheinlichkeit, darin keinen Kranken zu finden, höchstens 5 % beträgt?"
+   },
+   "answer": 149,
+   "unit": "",
+   "tol": 0.005,
+   "steps": {
+    "fr": "0,98ⁿ ≤ 0,05 ⇔ n ≥ ln 0,05 / ln 0,98 = (−2,996)/(−0,0202) ≈ 148,3. Il faut donc n = 149.",
+    "en": "0.98ⁿ ≤ 0.05 ⇔ n ≥ ln 0.05 / ln 0.98 = (−2.996)/(−0.0202) ≈ 148.3. So n = 149 is needed.",
+    "de": "0,98ⁿ ≤ 0,05 ⇔ n ≥ ln 0,05 / ln 0,98 = (−2,996)/(−0,0202) ≈ 148,3. Also n = 149."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0012",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Binomiale : espérance np, variance np(1 − p), P(0) = (1 − p)ⁿ ; approximation normale seulement si np est assez grand.",
+    "en": "Binomial: mean np, variance np(1 − p), P(0) = (1 − p)ⁿ; normal approximation only if np is large enough.",
+    "de": "Binomial: Erwartungswert np, Varianz np(1 − p), P(0) = (1 − p)ⁿ; Normalnäherung nur bei genügend großem np."
+   },
+   "stem": {
+    "fr": "Dans un échantillon de 200 personnes tirées d'une population où une maladie touche 1 % des sujets, le nombre X de malades :",
+    "en": "In a sample of 200 people drawn from a population where a disease affects 1 % of subjects, the number X of patients:",
+    "de": "In einer Stichprobe von 200 Personen aus einer Bevölkerung, in der 1 % erkrankt ist, gilt für die Zahl X der Kranken:"
+   },
+   "options": [
+    {
+     "fr": "suit une loi binomiale B(200 ; 0,01).",
+     "en": "follows a binomial law B(200; 0.01).",
+     "de": "folgt einer Binomialverteilung B(200; 0,01)."
+    },
+    {
+     "fr": "a pour espérance 2.",
+     "en": "has mean 2.",
+     "de": "hat den Erwartungswert 2."
+    },
+    {
+     "fr": "a pour écart type 1,98.",
+     "en": "has standard deviation 1.98.",
+     "de": "hat die Standardabweichung 1,98."
+    },
+    {
+     "fr": "s'approche correctement par une loi normale.",
+     "en": "is well approximated by a normal law.",
+     "de": "lässt sich gut durch eine Normalverteilung annähern."
+    },
+    {
+     "fr": "vérifie P(X = 0) = 0,99²⁰⁰ ≈ 0,13.",
+     "en": "satisfies P(X = 0) = 0.99²⁰⁰ ≈ 0.13.",
+     "de": "erfüllt P(X = 0) = 0,99²⁰⁰ ≈ 0,13."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "200 tirages indépendants de même probabilité.",
+     "en": "200 independent draws with the same probability.",
+     "de": "200 unabhängige Ziehungen gleicher Wahrscheinlichkeit."
+    },
+    {
+     "fr": "np = 200 × 0,01.",
+     "en": "np = 200 × 0.01.",
+     "de": "np = 200 × 0,01."
+    },
+    {
+     "fr": "1,98 est la variance ; l'écart type vaut √1,98 ≈ 1,41.",
+     "en": "1.98 is the variance; the SD is √1.98 ≈ 1.41.",
+     "de": "1,98 ist die Varianz; die SD ist √1,98 ≈ 1,41."
+    },
+    {
+     "fr": "np = 2 est trop petit ; on penserait plutôt à une loi de Poisson.",
+     "en": "np = 2 is too small; a Poisson law would rather come to mind.",
+     "de": "np = 2 ist zu klein; eher käme eine Poisson-Verteilung in Frage."
+    },
+    {
+     "fr": "e^(200 × ln 0,99) = e^(−2,01) ≈ 0,134.",
+     "en": "e^(200 × ln 0.99) = e^(−2.01) ≈ 0.134.",
+     "de": "e^(200 × ln 0,99) = e^(−2,01) ≈ 0,134."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0013",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "« Au moins un » : toujours par l'événement contraire.",
+    "en": "'At least one': always through the complementary event.",
+    "de": "„Mindestens einer“: immer über das Gegenereignis."
+   },
+   "prompt": {
+    "fr": "Un standard reçoit en moyenne 1,5 appel par minute, selon une loi de Poisson. Quelle est la probabilité de recevoir au moins un appel pendant une minute donnée ?",
+    "en": "A switchboard receives on average 1.5 calls per minute, following a Poisson law. What is the probability of receiving at least one call during a given minute?",
+    "de": "Eine Telefonzentrale erhält im Mittel 1,5 Anrufe pro Minute nach einer Poisson-Verteilung. Wie groß ist die Wahrscheinlichkeit, in einer bestimmten Minute mindestens einen Anruf zu erhalten?"
+   },
+   "answer": 0.777,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "P(X ≥ 1) = 1 − P(X = 0) = 1 − e^(−1,5) = 1 − 0,223 = 0,777.",
+    "en": "P(X ≥ 1) = 1 − P(X = 0) = 1 − e^(−1.5) = 1 − 0.223 = 0.777.",
+    "de": "P(X ≥ 1) = 1 − P(X = 0) = 1 − e^(−1,5) = 1 − 0,223 = 0,777."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0014",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "B(4 ; ½) : coefficients 1, 4, 6, 4, 1 sur 16.",
+    "en": "B(4; ½): coefficients 1, 4, 6, 4, 1 over 16.",
+    "de": "B(4; ½): Koeffizienten 1, 4, 6, 4, 1 von 16."
+   },
+   "stem": {
+    "fr": "Dans une fratrie de 4 enfants (filles et garçons équiprobables), quelles probabilités sont exactes ?",
+    "en": "In a sibship of 4 children (girls and boys equally likely), which probabilities are correct?",
+    "de": "Bei 4 Geschwistern (Mädchen und Jungen gleich wahrscheinlich): Welche Wahrscheinlichkeiten stimmen?"
+   },
+   "options": [
+    {
+     "fr": "Exactement 2 filles : 6/16.",
+     "en": "Exactly 2 girls: 6/16.",
+     "de": "Genau 2 Mädchen: 6/16."
+    },
+    {
+     "fr": "Au moins 2 filles : 11/16.",
+     "en": "At least 2 girls: 11/16.",
+     "de": "Mindestens 2 Mädchen: 11/16."
+    },
+    {
+     "fr": "Au plus 1 fille : 4/16.",
+     "en": "At most 1 girl: 4/16.",
+     "de": "Höchstens 1 Mädchen: 4/16."
+    },
+    {
+     "fr": "Aucune fille : 1/16.",
+     "en": "No girl: 1/16.",
+     "de": "Kein Mädchen: 1/16."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "C(4,2) = 6 configurations sur 16.",
+     "en": "C(4,2) = 6 configurations out of 16.",
+     "de": "C(4,2) = 6 von 16 Konstellationen."
+    },
+    {
+     "fr": "(6 + 4 + 1)/16.",
+     "en": "(6 + 4 + 1)/16.",
+     "de": "(6 + 4 + 1)/16."
+    },
+    {
+     "fr": "(1 + 4)/16 = 5/16 : il faut compter aussi « aucune fille ».",
+     "en": "(1 + 4)/16 = 5/16: 'no girl' must also be counted.",
+     "de": "(1 + 4)/16 = 5/16: „kein Mädchen“ zählt mit."
+    },
+    {
+     "fr": "(1/2)⁴.",
+     "en": "(1/2)⁴.",
+     "de": "(1/2)⁴."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0015",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On centre et on réduit, puis on revient à l'unité de départ.",
+    "en": "Centre and standardise, then return to the original unit.",
+    "de": "Zentrieren und standardisieren, dann zurück zur Ausgangseinheit."
+   },
+   "prompt": {
+    "fr": "Le poids d'une population suit une loi normale de moyenne 70 kg et d'écart type 8 kg. On écarte les 15,9 % les plus lourds (z = 1,00 dans la table). Quel est le poids limite ?",
+    "en": "The weight of a population follows a normal law with mean 70 kg and SD 8 kg. The heaviest 15.9 % are excluded (z = 1.00 in the table). What is the weight limit?",
+    "de": "Das Gewicht einer Bevölkerung ist normalverteilt mit Mittelwert 70 kg und SD 8 kg. Die schwersten 15,9 % werden ausgeschlossen (z = 1,00 laut Tabelle). Wo liegt die Gewichtsgrenze?"
+   },
+   "answer": 78,
+   "unit": "kg",
+   "tol": 0.01,
+   "steps": {
+    "fr": "h = μ + zσ = 70 + 1,00 × 8 = 78 kg.",
+    "en": "h = μ + zσ = 70 + 1.00 × 8 = 78 kg.",
+    "de": "h = μ + zσ = 70 + 1,00 × 8 = 78 kg."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0016",
+   "chapter": {
+    "fr": "Probabilités et lois usuelles",
+    "en": "Probability and usual distributions",
+    "de": "Wahrscheinlichkeit und gängige Verteilungen"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Zéro cas observé ne veut pas dire fréquence nulle : l'intervalle va de 0 à environ 3/n.",
+    "en": "Zero observed cases does not mean zero frequency: the interval runs from 0 to about 3/n.",
+    "de": "Null beobachtete Fälle heißt nicht Häufigkeit null: Das Intervall reicht von 0 bis etwa 3/n."
+   },
+   "prompt": {
+    "fr": "Aucun effet indésirable n'est observé chez 60 patients. En utilisant (1 − pₛ)ⁿ = 0,05, quelle est la borne supérieure pₛ de la fréquence de cet effet, en % ?",
+    "en": "No adverse effect is observed in 60 patients. Using (1 − pₛ)ⁿ = 0.05, what is the upper limit pₛ of the frequency of this effect, in %?",
+    "de": "Bei 60 Patienten wird keine Nebenwirkung beobachtet. Wie groß ist mit (1 − pₛ)ⁿ = 0,05 die Obergrenze pₛ der Häufigkeit dieser Nebenwirkung in %?"
+   },
+   "answer": 4.87,
+   "unit": "%",
+   "tol": 0.03,
+   "steps": {
+    "fr": "pₛ = 1 − 0,05^(1/60) = 1 − e^(−2,996/60) = 1 − e^(−0,0499) ≈ 0,0487, soit 4,87 %. La règle de trois donne 3/60 = 5 %.",
+    "en": "pₛ = 1 − 0.05^(1/60) = 1 − e^(−2.996/60) = 1 − e^(−0.0499) ≈ 0.0487, i.e. 4.87 %. The rule of three gives 3/60 = 5 %.",
+    "de": "pₛ = 1 − 0,05^(1/60) = 1 − e^(−2,996/60) = 1 − e^(−0,0499) ≈ 0,0487, also 4,87 %. Die Dreierregel ergibt 3/60 = 5 %."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0017",
+   "chapter": {
+    "fr": "Tests diagnostiques",
+    "en": "Diagnostic tests",
+    "de": "Diagnostische Tests"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Avec une prévalence faible, les faux positifs dépassent les vrais positifs même pour un bon test.",
+    "en": "With low prevalence, false positives outnumber true positives even for a good test.",
+    "de": "Bei niedriger Prävalenz überwiegen die falsch Positiven selbst bei einem guten Test."
+   },
+   "prompt": {
+    "fr": "Un test a une sensibilité de 95 % et une spécificité de 90 %. Il est utilisé dans une population où la prévalence est de 5 %. Quelle est sa valeur prédictive positive ?",
+    "en": "A test has 95 % sensitivity and 90 % specificity. It is used in a population where prevalence is 5 %. What is its positive predictive value?",
+    "de": "Ein Test hat 95 % Sensitivität und 90 % Spezifität. Er wird in einer Bevölkerung mit 5 % Prävalenz eingesetzt. Wie groß ist der positive Vorhersagewert?"
+   },
+   "answer": 0.333,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Sur 10 000 sujets : 500 malades dont 475 positifs ; 9 500 non-malades dont 950 faux positifs. VPP = 475 / (475 + 950) = 1/3.",
+    "en": "Out of 10,000 subjects: 500 patients of whom 475 positive; 9,500 non-patients of whom 950 false positives. PPV = 475 / (475 + 950) = 1/3.",
+    "de": "Von 10 000 Personen: 500 Kranke, davon 475 positiv; 9 500 Gesunde, davon 950 falsch positiv. PPW = 475 / (475 + 950) = 1/3."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0018",
+   "chapter": {
+    "fr": "Tests diagnostiques",
+    "en": "Diagnostic tests",
+    "de": "Diagnostische Tests"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Se/Sp : intrinsèques. VPP/VPN : dépendent de la prévalence. Le seuil échange sensibilité contre spécificité.",
+    "en": "Se/Sp: intrinsic. PPV/NPV: depend on prevalence. The threshold trades sensitivity for specificity.",
+    "de": "Se/Sp: testeigen. PPW/NPW: prävalenzabhängig. Die Schwelle tauscht Sensitivität gegen Spezifität."
+   },
+   "stem": {
+    "fr": "Quelles affirmations sur les indices d'un test diagnostique sont exactes ?",
+    "en": "Which statements about the indices of a diagnostic test are correct?",
+    "de": "Welche Aussagen zu den Kennzahlen eines diagnostischen Tests stimmen?"
+   },
+   "options": [
+    {
+     "fr": "La sensibilité change quand on passe d'un service spécialisé à la population générale, uniquement parce que la prévalence change.",
+     "en": "Sensitivity changes when moving from a specialised unit to the general population, solely because prevalence changes.",
+     "de": "Die Sensitivität ändert sich beim Wechsel von der Spezialabteilung zur Allgemeinbevölkerung allein wegen der Prävalenz."
+    },
+    {
+     "fr": "La VPP augmente quand la prévalence augmente.",
+     "en": "PPV increases when prevalence increases.",
+     "de": "Der PPW steigt mit der Prävalenz."
+    },
+    {
+     "fr": "Un test parfait ne donne aucun vrai positif.",
+     "en": "A perfect test gives no true positive.",
+     "de": "Ein perfekter Test liefert keine richtig Positiven."
+    },
+    {
+     "fr": "Dans une étude avec 100 malades et 100 témoins, on peut lire directement la VPP dans le tableau.",
+     "en": "In a study with 100 patients and 100 controls, PPV can be read directly from the table.",
+     "de": "In einer Studie mit 100 Kranken und 100 Kontrollen lässt sich der PPW direkt aus der Tafel ablesen."
+    },
+    {
+     "fr": "Relever le seuil de positivité diminue les faux positifs.",
+     "en": "Raising the positivity threshold reduces false positives.",
+     "de": "Eine höhere Positivitätsschwelle verringert die falsch Positiven."
+    }
+   ],
+   "correct": [
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Se et Sp sont des propriétés du test, indépendantes de la prévalence.",
+     "en": "Se and Sp are properties of the test, independent of prevalence.",
+     "de": "Se und Sp sind Testeigenschaften, unabhängig von der Prävalenz."
+    },
+    {
+     "fr": "Plus de malades, donc plus de vrais positifs parmi les positifs.",
+     "en": "More patients, hence more true positives among positives.",
+     "de": "Mehr Kranke, also mehr richtig Positive unter den Positiven."
+    },
+    {
+     "fr": "Il ne donne aucun faux résultat ; tous les malades sont vrais positifs.",
+     "en": "It gives no false result; all patients are true positives.",
+     "de": "Er liefert keine falschen Ergebnisse; alle Kranken sind richtig positiv."
+    },
+    {
+     "fr": "La proportion de malades y est artificielle (50 %).",
+     "en": "The proportion of patients there is artificial (50 %).",
+     "de": "Der Krankenanteil ist dort künstlich (50 %)."
+    },
+    {
+     "fr": "La spécificité monte, au prix d'une sensibilité plus basse.",
+     "en": "Specificity rises, at the cost of lower sensitivity.",
+     "de": "Die Spezifität steigt auf Kosten der Sensitivität."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0019",
+   "chapter": {
+    "fr": "Tests diagnostiques",
+    "en": "Diagnostic tests",
+    "de": "Diagnostische Tests"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le coût humain d'un dépistage se mesure aussi chez ceux qui n'avaient rien.",
+    "en": "The human cost of screening is also measured in those who had nothing.",
+    "de": "Die Kosten eines Screenings zeigen sich auch bei denen, die gesund waren."
+   },
+   "prompt": {
+    "fr": "Dépistage en deux temps. Test A : Se 96 %, Sp 90 % ; prévalence 10 %. Les positifs à A passent un test B dont le taux de complications graves est de 2 pour 1 000. Dans une ville de 50 000 habitants, combien de complications graves frapperont des sujets non malades ?",
+    "en": "Two-step screening. Test A: Se 96 %, Sp 90 %; prevalence 10 %. Those positive on A undergo test B, whose rate of serious complications is 2 per 1,000. In a town of 50,000 inhabitants, how many serious complications will strike non-diseased subjects?",
+    "de": "Zweistufiges Screening. Test A: Se 96 %, Sp 90 %; Prävalenz 10 %. Die A-Positiven erhalten Test B mit einer Rate schwerer Komplikationen von 2 pro 1 000. Wie viele schwere Komplikationen treffen in einer Stadt mit 50 000 Einwohnern Gesunde?"
+   },
+   "answer": 9,
+   "unit": "",
+   "tol": 0.03,
+   "steps": {
+    "fr": "Non-malades : 45 000. Faux positifs de A : 10 % × 45 000 = 4 500. Complications : 4 500 × 2/1 000 = 9.",
+    "en": "Non-diseased: 45,000. False positives of A: 10 % × 45,000 = 4,500. Complications: 4,500 × 2/1,000 = 9.",
+    "de": "Gesunde: 45 000. Falsch Positive von A: 10 % × 45 000 = 4 500. Komplikationen: 4 500 × 2/1 000 = 9."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0020",
+   "chapter": {
+    "fr": "Tests diagnostiques",
+    "en": "Diagnostic tests",
+    "de": "Diagnostische Tests"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est l'inverse : sensible d'abord pour ne manquer personne, spécifique ensuite pour écarter les faux positifs.",
+    "en": "It is the reverse: sensitive first so as to miss nobody, specific next to rule out false positives.",
+    "de": "Umgekehrt: zuerst sensitiv, um niemanden zu übersehen, dann spezifisch, um falsch Positive auszuschließen."
+   },
+   "statement": {
+    "fr": "Pour un dépistage suivi d'une confirmation, on choisit d'abord le test le plus spécifique, puis le plus sensible.",
+    "en": "For screening followed by confirmation, the most specific test is chosen first, then the most sensitive.",
+    "de": "Bei Screening mit anschließender Bestätigung wählt man zuerst den spezifischsten, dann den sensitivsten Test."
+   },
+   "answer": false
+  },
+  {
+   "id": "paces-qcm-28-0021",
+   "chapter": {
+    "fr": "La logique d'un test statistique",
+    "en": "The logic of a statistical test",
+    "de": "Die Logik eines statistischen Tests"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Tout ce qui est choix (hypothèses, risque, test) précède le calcul.",
+    "en": "Everything that is a choice (hypotheses, risk, test) precedes the calculation.",
+    "de": "Alles, was eine Wahl ist (Hypothesen, Risiko, Test), kommt vor der Rechnung."
+   },
+   "prompt": {
+    "fr": "Remettez dans l'ordre les étapes d'un test statistique.",
+    "en": "Put the steps of a statistical test in order.",
+    "de": "Bringen Sie die Schritte eines statistischen Tests in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Formuler H₀ et H₁",
+     "en": "State H₀ and H₁",
+     "de": "H₀ und H₁ formulieren"
+    },
+    {
+     "fr": "Fixer α",
+     "en": "Set α",
+     "de": "α festlegen"
+    },
+    {
+     "fr": "Choisir le test et vérifier ses conditions",
+     "en": "Choose the test and check its conditions",
+     "de": "Test wählen und Voraussetzungen prüfen"
+    },
+    {
+     "fr": "Calculer la statistique sur les données",
+     "en": "Compute the statistic on the data",
+     "de": "Prüfgröße aus den Daten berechnen"
+    },
+    {
+     "fr": "Comparer au seuil et conclure",
+     "en": "Compare with the threshold and conclude",
+     "de": "Mit der Schwelle vergleichen und schlussfolgern"
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0022",
+   "chapter": {
+    "fr": "La logique d'un test statistique",
+    "en": "The logic of a statistical test",
+    "de": "Die Logik eines statistischen Tests"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On choisit d'après la nature des variables, l'appariement et les conditions de normalité.",
+    "en": "The choice depends on the nature of the variables, pairing and normality conditions.",
+    "de": "Die Wahl richtet sich nach Variablentyp, Paarung und Normalverteilungsannahme."
+   },
+   "prompt": {
+    "fr": "Associez chaque situation au test adapté.",
+    "en": "Match each situation with the appropriate test.",
+    "de": "Ordnen Sie jeder Situation den passenden Test zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Pression artérielle avant et après traitement chez 12 patients, distribution non normale",
+      "en": "Blood pressure before and after treatment in 12 patients, non-normal distribution",
+      "de": "Blutdruck vor und nach Behandlung bei 12 Patienten, nicht normalverteilt"
+     },
+     "right": {
+      "fr": "Wilcoxon pour séries appariées",
+      "en": "Paired Wilcoxon",
+      "de": "Wilcoxon-Vorzeichenrangtest"
+     }
+    },
+    {
+     "left": {
+      "fr": "Taux de guérison dans quatre hôpitaux",
+      "en": "Cure rates in four hospitals",
+      "de": "Heilungsraten in vier Krankenhäusern"
+     },
+     "right": {
+      "fr": "χ² d'homogénéité à 3 ddl",
+      "en": "χ² of homogeneity with 3 df",
+      "de": "χ²-Homogenitätstest mit 3 FG"
+     }
+    },
+    {
+     "left": {
+      "fr": "Répartition observée des groupes sanguins contre la répartition nationale",
+      "en": "Observed blood-group distribution versus national distribution",
+      "de": "Beobachtete Blutgruppenverteilung gegen die nationale"
+     },
+     "right": {
+      "fr": "χ² d'ajustement",
+      "en": "Goodness-of-fit χ²",
+      "de": "χ²-Anpassungstest"
+     }
+    },
+    {
+     "left": {
+      "fr": "Lien entre âge et clairance de la créatinine",
+      "en": "Link between age and creatinine clearance",
+      "de": "Zusammenhang zwischen Alter und Kreatinin-Clearance"
+     },
+     "right": {
+      "fr": "Corrélation linéaire, Student à n − 2 ddl",
+      "en": "Linear correlation, Student with n − 2 df",
+      "de": "Lineare Korrelation, Student mit n − 2 FG"
+     }
+    },
+    {
+     "left": {
+      "fr": "Dispersion du dosage par deux automates",
+      "en": "Spread of an assay on two analysers",
+      "de": "Streuung einer Bestimmung auf zwei Analysegeräten"
+     },
+     "right": {
+      "fr": "F de Fisher-Snedecor",
+      "en": "Fisher-Snedecor F",
+      "de": "F-Test nach Fisher-Snedecor"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0023",
+   "chapter": {
+    "fr": "La logique d'un test statistique",
+    "en": "The logic of a statistical test",
+    "de": "Die Logik eines statistischen Tests"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "α : rejeter à tort. β : ne pas rejeter à tort. Les hypothèses se posent avant de voir les résultats.",
+    "en": "α: wrongly rejecting. β: wrongly not rejecting. Hypotheses are set before seeing the results.",
+    "de": "α: fälschlich verwerfen. β: fälschlich nicht verwerfen. Hypothesen stehen vor den Ergebnissen fest."
+   },
+   "stem": {
+    "fr": "À propos des risques et de la conclusion d'un test :",
+    "en": "About the risks and the conclusion of a test:",
+    "de": "Zu den Risiken und zur Schlussfolgerung eines Tests:"
+   },
+   "options": [
+    {
+     "fr": "α est la probabilité de rejeter H₀ alors qu'elle est vraie.",
+     "en": "α is the probability of rejecting H₀ when it is true.",
+     "de": "α ist die Wahrscheinlichkeit, H₀ zu verwerfen, obwohl sie stimmt."
+    },
+    {
+     "fr": "Si p = 0,08, on rejette H₀ au risque 5 %.",
+     "en": "If p = 0.08, H₀ is rejected at the 5 % risk.",
+     "de": "Bei p = 0,08 wird H₀ auf dem 5-%-Niveau verworfen."
+    },
+    {
+     "fr": "Un test non significatif démontre que les deux traitements sont équivalents.",
+     "en": "A non-significant test demonstrates that the two treatments are equivalent.",
+     "de": "Ein nicht signifikanter Test beweist die Gleichwertigkeit zweier Behandlungen."
+    },
+    {
+     "fr": "Le seuil de l'écart réduit à 5 % est plus bas en unilatéral (1,645) qu'en bilatéral (1,96).",
+     "en": "The z threshold at 5 % is lower one-sided (1.645) than two-sided (1.96).",
+     "de": "Die z-Schwelle bei 5 % ist einseitig (1,645) niedriger als zweiseitig (1,96)."
+    },
+    {
+     "fr": "On peut décider du caractère unilatéral après avoir vu de quel côté penche la différence.",
+     "en": "One may decide on one-sidedness after seeing which way the difference leans.",
+     "de": "Man darf nach Kenntnis der Richtung des Unterschieds über die Einseitigkeit entscheiden."
+    }
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Risque de première espèce.",
+     "en": "Type I risk.",
+     "de": "Fehler 1. Art."
+    },
+    {
+     "fr": "On ne rejette que si p < α.",
+     "en": "Rejection requires p < α.",
+     "de": "Verworfen wird nur bei p < α."
+    },
+    {
+     "fr": "Il peut simplement manquer de puissance.",
+     "en": "It may simply lack power.",
+     "de": "Ihm kann schlicht die Power fehlen."
+    },
+    {
+     "fr": "Tout le risque est placé d'un seul côté.",
+     "en": "All the risk is placed on one side.",
+     "de": "Das ganze Risiko liegt auf einer Seite."
+    },
+    {
+     "fr": "Ce choix se fait avant les données, sinon α est faussé.",
+     "en": "This choice is made before the data, otherwise α is distorted.",
+     "de": "Diese Wahl erfolgt vor den Daten, sonst wird α verfälscht."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0024",
+   "chapter": {
+    "fr": "Comparer des pourcentages : écart réduit et χ²",
+    "en": "Comparing percentages: z-test and χ²",
+    "de": "Anteile vergleichen: z-Test und χ²"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Sous H₀ on utilise le pourcentage commun, pas les deux pourcentages séparés.",
+    "en": "Under H₀ the pooled percentage is used, not the two separate ones.",
+    "de": "Unter H₀ verwendet man den gemeinsamen Anteil, nicht die beiden einzelnen."
+   },
+   "prompt": {
+    "fr": "Deux traitements sont tirés au sort chez 100 patients (50 par groupe). Des nausées surviennent chez 30 patients du groupe A et 18 du groupe B. Calculez l'écart réduit z.",
+    "en": "Two treatments are randomly allocated to 100 patients (50 per group). Nausea occurs in 30 patients of group A and 18 of group B. Compute the z statistic.",
+    "de": "Zwei Behandlungen werden 100 Patienten zugelost (50 je Gruppe). Übelkeit tritt bei 30 Patienten der Gruppe A und 18 der Gruppe B auf. Berechnen Sie die Prüfgröße z."
+   },
+   "answer": 2.4,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "p₁ = 0,60 ; p₂ = 0,36 ; p = 48/100 = 0,48. z = 0,24 / √(0,48 × 0,52 × (1/50 + 1/50)) = 0,24 / √0,009984 = 0,24 / 0,0999 ≈ 2,40. Comme 1,96 < 2,40 < 2,576 : significatif à 5 % en bilatéral, pas à 1 %.",
+    "en": "p₁ = 0.60; p₂ = 0.36; p = 48/100 = 0.48. z = 0.24 / √(0.48 × 0.52 × (1/50 + 1/50)) = 0.24 / √0.009984 = 0.24 / 0.0999 ≈ 2.40. Since 1.96 < 2.40 < 2.576: significant at 5 % two-sided, not at 1 %.",
+    "de": "p₁ = 0,60; p₂ = 0,36; p = 48/100 = 0,48. z = 0,24 / √(0,48 × 0,52 × (1/50 + 1/50)) = 0,24 / √0,009984 = 0,24 / 0,0999 ≈ 2,40. Da 1,96 < 2,40 < 2,576: zweiseitig signifikant bei 5 %, nicht bei 1 %."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0025",
+   "chapter": {
+    "fr": "Comparer des pourcentages : écart réduit et χ²",
+    "en": "Comparing percentages: z-test and χ²",
+    "de": "Anteile vergleichen: z-Test und χ²"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "χ² d'indépendance : ddl = (lignes − 1)(colonnes − 1) ; seuils 5,99 et 9,21 pour 2 ddl.",
+    "en": "χ² of independence: df = (rows − 1)(columns − 1); thresholds 5.99 and 9.21 for 2 df.",
+    "de": "χ²-Unabhängigkeitstest: FG = (Zeilen − 1)(Spalten − 1); Schwellen 5,99 und 9,21 bei 2 FG."
+   },
+   "stem": {
+    "fr": "Un tableau croise 3 niveaux d'activité physique et la présence ou non d'une lombalgie chez 240 personnes. Le χ² calculé vaut 7,4. Quelles propositions sont exactes ?",
+    "en": "A table crosses 3 levels of physical activity with presence or absence of low-back pain in 240 people. The computed χ² is 7.4. Which statements are correct?",
+    "de": "Eine Tabelle kreuzt 3 Aktivitätsniveaus mit Vorliegen oder Fehlen von Kreuzschmerzen bei 240 Personen. Das berechnete χ² beträgt 7,4. Welche Aussagen stimmen?"
+   },
+   "options": [
+    {
+     "fr": "Le nombre de degrés de liberté est 2.",
+     "en": "The number of degrees of freedom is 2.",
+     "de": "Die Zahl der Freiheitsgrade ist 2."
+    },
+    {
+     "fr": "L'effectif théorique d'une case vaut total ligne × total colonne / 240.",
+     "en": "The expected count of a cell is row total × column total / 240.",
+     "de": "Die erwartete Häufigkeit eines Feldes ist Zeilensumme × Spaltensumme / 240."
+    },
+    {
+     "fr": "Au risque 5 %, on rejette l'hypothèse d'absence de lien.",
+     "en": "At the 5 % risk the hypothesis of no link is rejected.",
+     "de": "Auf dem 5-%-Niveau wird die Hypothese „kein Zusammenhang“ verworfen."
+    },
+    {
+     "fr": "Au risque 1 %, on rejette aussi.",
+     "en": "At the 1 % risk it is rejected too.",
+     "de": "Auf dem 1-%-Niveau wird ebenfalls verworfen."
+    },
+    {
+     "fr": "La correction de Yates s'impose.",
+     "en": "Yates' correction is mandatory.",
+     "de": "Die Yates-Korrektur ist zwingend."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "(3 − 1)(2 − 1).",
+     "en": "(3 − 1)(2 − 1).",
+     "de": "(3 − 1)(2 − 1)."
+    },
+    {
+     "fr": "Définition sous l'hypothèse d'indépendance.",
+     "en": "Definition under the independence hypothesis.",
+     "de": "Definition unter der Unabhängigkeitshypothese."
+    },
+    {
+     "fr": "7,4 > 5,99.",
+     "en": "7.4 > 5.99.",
+     "de": "7,4 > 5,99."
+    },
+    {
+     "fr": "7,4 < 9,21.",
+     "en": "7.4 < 9.21.",
+     "de": "7,4 < 9,21."
+    },
+    {
+     "fr": "Elle ne concerne que les tableaux 2 × 2 à faibles effectifs théoriques.",
+     "en": "It only concerns 2 × 2 tables with small expected counts.",
+     "de": "Sie betrifft nur Vierfeldertafeln mit kleinen erwarteten Häufigkeiten."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0026",
+   "chapter": {
+    "fr": "Comparer des pourcentages : écart réduit et χ²",
+    "en": "Comparing percentages: z-test and χ²",
+    "de": "Anteile vergleichen: z-Test und χ²"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Aucun paramètre n'est estimé : ddl = nombre de classes − 1.",
+    "en": "No parameter is estimated: df = number of classes − 1.",
+    "de": "Kein Parameter wird geschätzt: FG = Zahl der Klassen − 1."
+   },
+   "prompt": {
+    "fr": "On lance un dé 120 fois ; les faces 1 à 6 sortent 25, 17, 15, 23, 24 et 16 fois. Calculez le χ² d'ajustement à l'hypothèse d'un dé équilibré.",
+    "en": "A die is thrown 120 times; faces 1 to 6 come up 25, 17, 15, 23, 24 and 16 times. Compute the goodness-of-fit χ² for the hypothesis of a fair die.",
+    "de": "Ein Würfel wird 120-mal geworfen; die Seiten 1 bis 6 fallen 25-, 17-, 15-, 23-, 24- und 16-mal. Berechnen Sie das χ² der Anpassung an die Hypothese eines fairen Würfels."
+   },
+   "answer": 5.0,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Effectif théorique : 20 par face. χ² = (25 + 9 + 25 + 9 + 16 + 16)/20 = 100/20 = 5,0. Avec 6 − 1 = 5 ddl, le seuil à 5 % est 11,07 : on ne rejette pas l'hypothèse.",
+    "en": "Expected count: 20 per face. χ² = (25 + 9 + 25 + 9 + 16 + 16)/20 = 100/20 = 5.0. With 6 − 1 = 5 df the 5 % threshold is 11.07: the hypothesis is not rejected.",
+    "de": "Erwartete Häufigkeit: 20 je Seite. χ² = (25 + 9 + 25 + 9 + 16 + 16)/20 = 100/20 = 5,0. Bei 6 − 1 = 5 FG liegt die 5-%-Schwelle bei 11,07: Die Hypothese wird nicht verworfen."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0027",
+   "chapter": {
+    "fr": "Comparer des pourcentages : écart réduit et χ²",
+    "en": "Comparing percentages: z-test and χ²",
+    "de": "Anteile vergleichen: z-Test und χ²"
+   },
+   "type": "tf",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "7 − 1 − 1 = 5 : on retire un degré pour le paramètre estimé.",
+    "en": "7 − 1 − 1 = 5: one degree is removed for the estimated parameter.",
+    "de": "7 − 1 − 1 = 5: Für den geschätzten Parameter fällt ein Grad weg."
+   },
+   "statement": {
+    "fr": "Pour tester l'ajustement d'une série de comptages répartis en 7 classes à une loi de Poisson dont on estime le paramètre par la moyenne observée, le χ² a 6 degrés de liberté.",
+    "en": "To test the fit of a series of counts in 7 classes to a Poisson law whose parameter is estimated by the observed mean, the χ² has 6 degrees of freedom.",
+    "de": "Um die Anpassung von Zähldaten in 7 Klassen an eine Poisson-Verteilung zu testen, deren Parameter durch den beobachteten Mittelwert geschätzt wird, hat das χ² 6 Freiheitsgrade."
+   },
+   "answer": false
+  },
+  {
+   "id": "paces-qcm-28-0028",
+   "chapter": {
+    "fr": "Comparer des pourcentages : écart réduit et χ²",
+    "en": "Comparing percentages: z-test and χ²",
+    "de": "Anteile vergleichen: z-Test und χ²"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Même calcul que l'effectif théorique d'un χ² : produit des marges divisé par le total.",
+    "en": "Same calculation as the expected count of a χ²: product of the margins divided by the total.",
+    "de": "Gleiche Rechnung wie die erwartete Häufigkeit beim χ²: Produkt der Randsummen durch die Gesamtzahl."
+   },
+   "prompt": {
+    "fr": "Deux radiologues lisent 100 clichés. Ils s'accordent sur « normal » pour 50 clichés et sur « anormal » pour 30. Le premier a classé 60 clichés normaux, le second 65. Quel effectif de clichés « normal pour les deux » attendrait-on si leurs lectures étaient indépendantes ?",
+    "en": "Two radiologists read 100 films. They agree on 'normal' for 50 films and on 'abnormal' for 30. The first classified 60 films as normal, the second 65. What count of films 'normal for both' would be expected if their readings were independent?",
+    "de": "Zwei Radiologen befunden 100 Aufnahmen. Sie stimmen bei 50 Aufnahmen in „normal“ und bei 30 in „auffällig“ überein. Der erste stufte 60 Aufnahmen als normal ein, der zweite 65. Welche Zahl von „bei beiden normal“ wäre bei unabhängigen Befunden zu erwarten?"
+   },
+   "answer": 39,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "60 × 65 / 100 = 39. La concordance observée vaut (50 + 30)/100 = 80 %.",
+    "en": "60 × 65 / 100 = 39. Observed agreement is (50 + 30)/100 = 80 %.",
+    "de": "60 × 65 / 100 = 39. Die beobachtete Übereinstimmung beträgt (50 + 30)/100 = 80 %."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0029",
+   "chapter": {
+    "fr": "Comparer des moyennes ou des variances",
+    "en": "Comparing means or variances",
+    "de": "Mittelwerte oder Varianzen vergleichen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "En apparié, on travaille sur une seule série : celle des différences.",
+    "en": "In a paired design one works on a single series: that of the differences.",
+    "de": "Bei verbundenen Daten arbeitet man mit einer einzigen Reihe: den Differenzen."
+   },
+   "prompt": {
+    "fr": "Chez 16 patients, la différence de glycémie avant/après a pour moyenne 2,0 mmol/L et pour écart type estimé 3,2 mmol/L. Calculez la statistique t du test apparié.",
+    "en": "In 16 patients the before/after blood-glucose difference has mean 2.0 mmol/L and estimated SD 3.2 mmol/L. Compute the t statistic of the paired test.",
+    "de": "Bei 16 Patienten hat die Blutzuckerdifferenz vorher/nachher den Mittelwert 2,0 mmol/L und die geschätzte SD 3,2 mmol/L. Berechnen Sie die t-Prüfgröße des verbundenen Tests."
+   },
+   "answer": 2.5,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "t = d̄ / (s_d/√n) = 2,0 / (3,2/4) = 2,0 / 0,8 = 2,5, à comparer au Student à 15 ddl (seuil bilatéral 5 % : 2,131) : différence significative.",
+    "en": "t = d̄ / (s_d/√n) = 2.0 / (3.2/4) = 2.0 / 0.8 = 2.5, to be compared with Student at 15 df (two-sided 5 % threshold: 2.131): significant difference.",
+    "de": "t = d̄ / (s_d/√n) = 2,0 / (3,2/4) = 2,0 / 0,8 = 2,5, zu vergleichen mit Student bei 15 FG (zweiseitige 5-%-Schwelle: 2,131): signifikanter Unterschied."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0030",
+   "chapter": {
+    "fr": "Comparer des moyennes ou des variances",
+    "en": "Comparing means or variances",
+    "de": "Mittelwerte oder Varianzen vergleichen"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Les deux « 2 » ex æquo se partagent les rangs 2 et 3 ; contrôle : 8 × 9 / 2 = 36.",
+    "en": "The two tied '2's share ranks 2 and 3; check: 8 × 9 / 2 = 36.",
+    "de": "Die beiden gebundenen „2“ teilen sich die Ränge 2 und 3; Kontrolle: 8 × 9 / 2 = 36."
+   },
+   "prompt": {
+    "fr": "Huit sujets sont mesurés avant et après une intervention. Les différences (avant − après) valent +3, −1, +4, +2, +6, −2, +5, +8. Quelle est la valeur de la statistique de Wilcoxon W = min(W₊, W₋) ?",
+    "en": "Eight subjects are measured before and after an intervention. The differences (before − after) are +3, −1, +4, +2, +6, −2, +5, +8. What is the value of the Wilcoxon statistic W = min(W₊, W₋)?",
+    "de": "Acht Personen werden vor und nach einer Intervention gemessen. Die Differenzen (vorher − nachher) betragen +3, −1, +4, +2, +6, −2, +5, +8. Welchen Wert hat die Wilcoxon-Prüfgröße W = min(W₊, W₋)?"
+   },
+   "answer": 3.5,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Valeurs absolues classées : 1, 2, 2, 3, 4, 5, 6, 8 → rangs 1 ; 2,5 ; 2,5 ; 4 ; 5 ; 6 ; 7 ; 8. Différences négatives : −1 (rang 1) et −2 (rang 2,5), donc W₋ = 3,5 et W₊ = 36 − 3,5 = 32,5. W = 3,5.",
+    "en": "Ranked absolute values: 1, 2, 2, 3, 4, 5, 6, 8 → ranks 1; 2.5; 2.5; 4; 5; 6; 7; 8. Negative differences: −1 (rank 1) and −2 (rank 2.5), so W₋ = 3.5 and W₊ = 36 − 3.5 = 32.5. W = 3.5.",
+    "de": "Geordnete Beträge: 1, 2, 2, 3, 4, 5, 6, 8 → Ränge 1; 2,5; 2,5; 4; 5; 6; 7; 8. Negative Differenzen: −1 (Rang 1) und −2 (Rang 2,5), also W₋ = 3,5 und W₊ = 36 − 3,5 = 32,5. W = 3,5."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0031",
+   "chapter": {
+    "fr": "Comparer des moyennes ou des variances",
+    "en": "Comparing means or variances",
+    "de": "Mittelwerte oder Varianzen vergleichen"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Les ddl du F redonnent les effectifs ; variance = SCE/(n − 1).",
+    "en": "The df of F give back the sample sizes; variance = SS/(n − 1).",
+    "de": "Die FG des F liefern die Umfänge; Varianz = SQ/(n − 1)."
+   },
+   "stem": {
+    "fr": "On compare les variances de deux groupes par un F = 3,0 à 12 et 24 degrés de liberté, le groupe de 13 sujets ayant la plus grande variance. La SCE de l'autre groupe vaut 480. Quelles propositions sont exactes ?",
+    "en": "The variances of two groups are compared by an F = 3.0 with 12 and 24 degrees of freedom, the group of 13 subjects having the larger variance. The sum of squares of the other group is 480. Which statements are correct?",
+    "de": "Die Varianzen zweier Gruppen werden mit F = 3,0 bei 12 und 24 Freiheitsgraden verglichen; die Gruppe mit 13 Personen hat die größere Varianz. Die Quadratsumme der anderen Gruppe beträgt 480. Welche Aussagen stimmen?"
+   },
+   "options": [
+    {
+     "fr": "L'autre groupe compte 25 sujets.",
+     "en": "The other group has 25 subjects.",
+     "de": "Die andere Gruppe umfasst 25 Personen."
+    },
+    {
+     "fr": "Sa variance estimée vaut 20.",
+     "en": "Its estimated variance is 20.",
+     "de": "Ihre geschätzte Varianz beträgt 20."
+    },
+    {
+     "fr": "La variance estimée du groupe de 13 sujets vaut 60.",
+     "en": "The estimated variance of the group of 13 subjects is 60.",
+     "de": "Die geschätzte Varianz der 13er-Gruppe beträgt 60."
+    },
+    {
+     "fr": "Un test de Student classique reste valable quelles que soient les variances.",
+     "en": "A classical Student test remains valid whatever the variances.",
+     "de": "Ein klassischer Student-Test bleibt bei beliebigen Varianzen gültig."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "24 ddl = n − 1.",
+     "en": "24 df = n − 1.",
+     "de": "24 FG = n − 1."
+    },
+    {
+     "fr": "480 / 24.",
+     "en": "480 / 24.",
+     "de": "480 / 24."
+    },
+    {
+     "fr": "3,0 × 20.",
+     "en": "3.0 × 20.",
+     "de": "3,0 × 20."
+    },
+    {
+     "fr": "Il suppose des variances égales et utilise une variance commune.",
+     "en": "It assumes equal variances and uses a pooled variance.",
+     "de": "Er setzt gleiche Varianzen voraus und nutzt eine gemeinsame Varianz."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0032",
+   "chapter": {
+    "fr": "Corrélation linéaire",
+    "en": "Linear correlation",
+    "de": "Lineare Korrelation"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Deux paramètres (pente et ordonnée) sont estimés : n − 2 degrés de liberté.",
+    "en": "Two parameters (slope and intercept) are estimated: n − 2 degrees of freedom.",
+    "de": "Zwei Parameter (Steigung und Achsenabschnitt) werden geschätzt: n − 2 Freiheitsgrade."
+   },
+   "prompt": {
+    "fr": "Sur 27 sujets, le coefficient de corrélation entre deux dosages vaut r = 0,60. Calculez la statistique t du test de la liaison.",
+    "en": "In 27 subjects the correlation coefficient between two assays is r = 0.60. Compute the t statistic of the test of association.",
+    "de": "Bei 27 Personen beträgt der Korrelationskoeffizient zweier Bestimmungen r = 0,60. Berechnen Sie die t-Prüfgröße des Zusammenhangstests."
+   },
+   "answer": 3.75,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "t = r√(n − 2)/√(1 − r²) = 0,60 × 5 / 0,80 = 3,75, à 25 ddl. Le seuil à 5 % est 2,060 : liaison significative, positive puisque r > 0.",
+    "en": "t = r√(n − 2)/√(1 − r²) = 0.60 × 5 / 0.80 = 3.75, with 25 df. The 5 % threshold is 2.060: significant link, positive since r > 0.",
+    "de": "t = r√(n − 2)/√(1 − r²) = 0,60 × 5 / 0,80 = 3,75 bei 25 FG. Die 5-%-Schwelle ist 2,060: signifikanter, wegen r > 0 positiver Zusammenhang."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0033",
+   "chapter": {
+    "fr": "Corrélation linéaire",
+    "en": "Linear correlation",
+    "de": "Lineare Korrelation"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La corrélation mesure la liaison, pas l'accord : un décalage constant laisse r intact.",
+    "en": "Correlation measures association, not agreement: a constant shift leaves r intact.",
+    "de": "Die Korrelation misst den Zusammenhang, nicht die Übereinstimmung: Eine konstante Verschiebung lässt r unverändert."
+   },
+   "statement": {
+    "fr": "Deux techniques de dosage appliquées aux mêmes prélèvements peuvent être fortement corrélées et donner pourtant des moyennes significativement différentes.",
+    "en": "Two assay techniques applied to the same samples may be strongly correlated and yet give significantly different means.",
+    "de": "Zwei Messverfahren an denselben Proben können stark korrelieren und dennoch signifikant verschiedene Mittelwerte liefern."
+   },
+   "answer": true
+  },
+  {
+   "id": "paces-qcm-28-0034",
+   "chapter": {
+    "fr": "Épidémiologie et essais",
+    "en": "Epidemiology and trials",
+    "de": "Epidemiologie und Studien"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Produit des cases concordantes (exposé-malade, non exposé-sain) sur produit des cases discordantes.",
+    "en": "Product of concordant cells (exposed-diseased, unexposed-healthy) over product of discordant cells.",
+    "de": "Produkt der konkordanten Felder (exponiert-krank, nicht exponiert-gesund) durch Produkt der diskordanten."
+   },
+   "prompt": {
+    "fr": "Étude cas-témoins : 40 des 100 cas et 20 des 100 témoins ont été exposés. Calculez l'odds ratio.",
+    "en": "Case-control study: 40 of 100 cases and 20 of 100 controls were exposed. Compute the odds ratio.",
+    "de": "Fall-Kontroll-Studie: 40 von 100 Fällen und 20 von 100 Kontrollen waren exponiert. Berechnen Sie das Odds Ratio."
+   },
+   "answer": 2.67,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "OR = (40 × 80) / (20 × 60) = 3 200 / 1 200 ≈ 2,67.",
+    "en": "OR = (40 × 80) / (20 × 60) = 3,200 / 1,200 ≈ 2.67.",
+    "de": "OR = (40 × 80) / (20 × 60) = 3 200 / 1 200 ≈ 2,67."
+   }
+  },
+  {
+   "id": "paces-qcm-28-0035",
+   "chapter": {
+    "fr": "Épidémiologie et essais",
+    "en": "Epidemiology and trials",
+    "de": "Epidemiologie und Studien"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Rétrospectif → OR ; prospectif → RR ; randomisation → comparabilité.",
+    "en": "Retrospective → OR; prospective → RR; randomisation → comparability.",
+    "de": "Retrospektiv → OR; prospektiv → RR; Randomisierung → Vergleichbarkeit."
+   },
+   "stem": {
+    "fr": "Quelles propositions sur les schémas d'étude sont exactes ?",
+    "en": "Which statements about study designs are correct?",
+    "de": "Welche Aussagen zu Studiendesigns stimmen?"
+   },
+   "options": [
+    {
+     "fr": "Dans une étude rétrospective, on mesure l'exposition alors que la maladie est déjà survenue.",
+     "en": "In a retrospective study exposure is measured when the disease has already occurred.",
+     "de": "In einer retrospektiven Studie wird die Exposition erfasst, wenn die Krankheit bereits eingetreten ist."
+    },
+    {
+     "fr": "Une étude cas-témoins permet de calculer directement un risque relatif.",
+     "en": "A case-control study allows a relative risk to be computed directly.",
+     "de": "Eine Fall-Kontroll-Studie erlaubt die direkte Berechnung eines relativen Risikos."
+    },
+    {
+     "fr": "Un OR de 0,6 pour un traitement signifie que l'événement est moins fréquent chez les traités de l'échantillon.",
+     "en": "An OR of 0.6 for a treatment means the event is less frequent among the treated in the sample.",
+     "de": "Ein OR von 0,6 für eine Behandlung bedeutet, dass das Ereignis bei den Behandelten der Stichprobe seltener ist."
+    },
+    {
+     "fr": "Le tirage au sort sert avant tout à augmenter la puissance.",
+     "en": "Random allocation serves above all to increase power.",
+     "de": "Die Zufallszuteilung dient vor allem der Erhöhung der Power."
+    },
+    {
+     "fr": "Le nombre de sujets nécessaires augmente quand la différence attendue entre les groupes diminue.",
+     "en": "The required number of subjects increases when the expected difference between groups decreases.",
+     "de": "Die nötige Fallzahl steigt, wenn der erwartete Gruppenunterschied kleiner wird."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "On part des cas et des témoins et l'on remonte le temps.",
+     "en": "One starts from cases and controls and goes back in time.",
+     "de": "Man geht von Fällen und Kontrollen aus und blickt zurück."
+    },
+    {
+     "fr": "On n'y connaît pas l'incidence chez les exposés ; seul l'OR est accessible.",
+     "en": "The incidence among the exposed is unknown; only the OR is available.",
+     "de": "Die Inzidenz unter Exponierten ist unbekannt; nur das OR ist zugänglich."
+    },
+    {
+     "fr": "OR < 1 : association protectrice, à confirmer par un test.",
+     "en": "OR < 1: protective association, to be confirmed by a test.",
+     "de": "OR < 1: protektive Assoziation, durch einen Test zu bestätigen."
+    },
+    {
+     "fr": "Il sert à rendre les groupes comparables et à éviter les biais de confusion.",
+     "en": "It serves to make groups comparable and avoid confounding bias.",
+     "de": "Sie macht die Gruppen vergleichbar und vermeidet Confounding."
+    },
+    {
+     "fr": "La différence est au carré au dénominateur de la formule.",
+     "en": "The difference is squared in the denominator of the formula.",
+     "de": "Der Unterschied steht quadriert im Nenner der Formel."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-28-0036",
+   "chapter": {
+    "fr": "Épidémiologie et essais",
+    "en": "Epidemiology and trials",
+    "de": "Epidemiologie und Studien"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Comparabilité initiale = condition pour conclure à une relation causale.",
+    "en": "Baseline comparability = condition for concluding to a causal relation.",
+    "de": "Anfängliche Vergleichbarkeit = Voraussetzung für einen kausalen Schluss."
+   },
+   "front": {
+    "fr": "Pourquoi un essai randomisé vaut-il mieux qu'une cohorte observationnelle pour comparer deux traitements ?",
+    "en": "Why is a randomised trial better than an observational cohort for comparing two treatments?",
+    "de": "Warum ist eine randomisierte Studie besser als eine Beobachtungskohorte, um zwei Behandlungen zu vergleichen?"
+   },
+   "back": {
+    "fr": "Dans une cohorte, le traitement est choisi selon le profil du patient : les deux groupes diffèrent au départ (biais de confusion). Le tirage au sort répartit au hasard tous les facteurs, connus ou non, et rend les groupes comparables ; la différence observée peut alors être attribuée au traitement.",
+    "en": "In a cohort the treatment is chosen according to the patient's profile: the two groups differ at baseline (confounding bias). Random allocation spreads all factors, known or not, at random and makes the groups comparable; the observed difference can then be attributed to the treatment.",
+    "de": "In einer Kohorte wird die Behandlung nach dem Patientenprofil gewählt: Die Gruppen unterscheiden sich schon zu Beginn (Confounding). Die Zufallszuteilung verteilt alle bekannten und unbekannten Faktoren zufällig und macht die Gruppen vergleichbar; der beobachtete Unterschied lässt sich dann der Behandlung zuschreiben."
+   }
+  }
+ ]
+}
