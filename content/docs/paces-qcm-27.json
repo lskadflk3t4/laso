@@ -1,0 +1,1516 @@
+{
+ "id": "paces-qcm-27",
+ "file": "Toute la PACES en QCM (UE1–UE7) — UE4 — Informatique médicale",
+ "collection": "livres",
+ "book": {
+  "id": "paces-qcm",
+  "title": "Toute la PACES en QCM (UE1–UE7)",
+  "n": 27
+ },
+ "subject": "biostat",
+ "kind": "livre",
+ "title": {
+  "fr": "UE4 — Informatique médicale",
+  "en": "UE4 — Medical informatics",
+  "de": "UE4 — Medizinische Informatik"
+ },
+ "keypoints": [
+  {
+   "fr": "Une signature électronique prouve qui a signé et que le texte n'a pas changé.",
+   "en": "An electronic signature proves who signed and that the text has not changed.",
+   "de": "Eine elektronische Signatur beweist, wer signiert hat und dass der Text unverändert ist."
+  },
+  {
+   "fr": "Elle ne dit rien sur la personne qui reçoit le message.",
+   "en": "It says nothing about the person receiving the message.",
+   "de": "Sie sagt nichts über die Person, die die Nachricht erhält."
+  },
+  {
+   "fr": "Un système clé publique / clé privée a besoin de certificats pour être sûr des identités.",
+   "en": "A public/private key system needs certificates to be sure of identities.",
+   "de": "Ein System mit öffentlichem und privatem Schlüssel braucht Zertifikate, um Identitäten zu sichern."
+  },
+  {
+   "fr": "La CPS est la carte du soignant ; la carte Vitale est celle de l'assuré.",
+   "en": "The CPS is the caregiver's card; the Vitale card is the insured person's.",
+   "de": "Die CPS ist die Karte der Behandelnden; die Carte Vitale ist die der Versicherten."
+  },
+  {
+   "fr": "La carte Vitale a une puce, vient de la caisse d'assurance maladie et ne sert pas à payer.",
+   "en": "The Vitale card has a chip, comes from the health insurance fund and is not used to pay.",
+   "de": "Die Carte Vitale hat einen Chip, kommt von der Krankenkasse und dient nicht zum Bezahlen."
+  },
+  {
+   "fr": "FSE = CPS + carte Vitale.",
+   "en": "FSE = CPS + Vitale card.",
+   "de": "FSE = CPS + Carte Vitale."
+  },
+  {
+   "fr": "Le PMSI couvre MCO, SSR, psychiatrie et HAD.",
+   "en": "The PMSI covers MCO, SSR, psychiatry and HAD.",
+   "de": "Das PMSI umfasst MCO, SSR, Psychiatrie und HAD."
+  },
+  {
+   "fr": "La CIM classe les maladies au niveau mondial ; la CCAM classe les actes en France.",
+   "en": "The ICD classifies diseases worldwide; the CCAM classifies procedures in France.",
+   "de": "Die ICD ordnet Krankheiten weltweit; die CCAM ordnet Eingriffe in Frankreich."
+  }
+ ],
+ "lesson": {
+  "title": {
+   "fr": "UE4 — Informatique médicale",
+   "en": "UE4 — Medical informatics",
+   "de": "UE4 — Medizinische Informatik"
+  },
+  "intro": {
+   "fr": "Ce chapitre résume ce qu'il faut savoir sur l'informatique de santé en France : comment on sécurise un échange électronique, à quoi servent les deux cartes à puce du système de soins, comment l'hôpital décrit son activité (PMSI) et avec quelles classifications on code maladies et actes. Ce sont des questions de pure mémoire, très rentables au concours si les sigles ne sont pas confondus.",
+   "en": "This chapter sums up what you must know about health informatics in France: how an electronic exchange is secured, what the two smart cards of the care system are for, how hospitals describe their activity (PMSI) and which classifications code diseases and procedures. These are pure memory questions, very rewarding in the exam as long as the acronyms are not mixed up.",
+   "de": "Dieses Kapitel fasst zusammen, was man über Gesundheitsinformatik in Frankreich wissen muss: wie ein elektronischer Austausch gesichert wird, wozu die beiden Chipkarten des Versorgungssystems dienen, wie Krankenhäuser ihre Tätigkeit beschreiben (PMSI) und mit welchen Klassifikationen Krankheiten und Leistungen kodiert werden. Es sind reine Gedächtnisfragen, die in der Prüfung viel bringen, wenn man die Abkürzungen nicht verwechselt."
+  },
+  "sections": [
+   {
+    "title": {
+     "fr": "Sécuriser un échange électronique",
+     "en": "Securing an electronic exchange",
+     "de": "Einen elektronischen Austausch sichern"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Quand un document médical circule sur un réseau, quatre questions se posent : qui l'a écrit, a-t-il été modifié en route, qui peut le lire, et l'auteur peut-il nier l'avoir envoyé ? Chaque outil de sécurité répond à une partie de ces questions, et les pièges d'examen consistent à attribuer à un outil ce que fait l'autre.",
+       "en": "When a medical document travels over a network, four questions arise: who wrote it, was it altered on the way, who can read it, and can the author deny having sent it? Each security tool answers part of these questions, and exam traps consist in crediting one tool with what another one does.",
+       "de": "Wenn ein medizinisches Dokument über ein Netz läuft, stellen sich vier Fragen: Wer hat es verfasst, wurde es unterwegs verändert, wer darf es lesen, und kann der Verfasser den Versand abstreiten? Jedes Sicherheitswerkzeug beantwortet einen Teil davon, und die Prüfungsfallen bestehen darin, einem Werkzeug die Leistung eines anderen zuzuschreiben."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Besoin",
+        "en": "Need",
+        "de": "Bedarf"
+       },
+       {
+        "fr": "Question posée",
+        "en": "Question asked",
+        "de": "Gestellte Frage"
+       },
+       {
+        "fr": "Outil",
+        "en": "Tool",
+        "de": "Werkzeug"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Authentification",
+         "en": "Authentication",
+         "de": "Authentifizierung"
+        },
+        {
+         "fr": "Qui est l'émetteur ?",
+         "en": "Who is the sender?",
+         "de": "Wer ist der Absender?"
+        },
+        {
+         "fr": "Signature électronique + certificat",
+         "en": "Electronic signature + certificate",
+         "de": "Elektronische Signatur + Zertifikat"
+        }
+       ],
+       [
+        {
+         "fr": "Intégrité",
+         "en": "Integrity",
+         "de": "Integrität"
+        },
+        {
+         "fr": "Le contenu est-il intact ?",
+         "en": "Is the content intact?",
+         "de": "Ist der Inhalt unverändert?"
+        },
+        {
+         "fr": "Signature électronique",
+         "en": "Electronic signature",
+         "de": "Elektronische Signatur"
+        }
+       ],
+       [
+        {
+         "fr": "Confidentialité",
+         "en": "Confidentiality",
+         "de": "Vertraulichkeit"
+        },
+        {
+         "fr": "Qui peut lire ?",
+         "en": "Who can read it?",
+         "de": "Wer darf lesen?"
+        },
+        {
+         "fr": "Chiffrement avec la clé publique du destinataire",
+         "en": "Encryption with the recipient's public key",
+         "de": "Verschlüsselung mit dem öffentlichen Schlüssel des Empfängers"
+        }
+       ],
+       [
+        {
+         "fr": "Non-répudiation",
+         "en": "Non-repudiation",
+         "de": "Nichtabstreitbarkeit"
+        },
+        {
+         "fr": "L'auteur peut-il nier ?",
+         "en": "Can the author deny it?",
+         "de": "Kann der Verfasser es abstreiten?"
+        },
+        {
+         "fr": "Signature électronique",
+         "en": "Electronic signature",
+         "de": "Elektronische Signatur"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "La signature électronique",
+       "en": "The electronic signature",
+       "de": "Die elektronische Signatur"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Signer numériquement, c'est attacher au document une empreinte calculée avec la clé privée de l'auteur. Celui qui reçoit vérifie cette empreinte avec la clé publique correspondante. Deux garanties en sortent : le texte n'a pas bougé depuis la signature, et il vient bien du titulaire de la clé.",
+       "en": "Signing digitally means attaching to the document a fingerprint computed with the author's private key. Whoever receives it checks this fingerprint with the matching public key. Two guarantees follow: the text has not changed since it was signed, and it really comes from the key holder.",
+       "de": "Digital signieren heißt, dem Dokument einen Fingerabdruck anzuhängen, der mit dem privaten Schlüssel des Verfassers berechnet wurde. Der Empfänger prüft ihn mit dem passenden öffentlichen Schlüssel. Daraus folgen zwei Garantien: Der Text ist seit der Signatur unverändert, und er stammt wirklich vom Schlüsselinhaber."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "La signature renseigne sur le signataire, jamais sur le destinataire : elle ne prouve pas que le message est arrivé chez la bonne personne.",
+       "en": "The signature tells you about the signer, never about the recipient: it does not prove that the message reached the right person.",
+       "de": "Die Signatur sagt etwas über den Unterzeichner, nie über den Empfänger: Sie beweist nicht, dass die Nachricht bei der richtigen Person angekommen ist."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Clé publique, clé privée, certificat",
+       "en": "Public key, private key, certificate",
+       "de": "Öffentlicher Schlüssel, privater Schlüssel, Zertifikat"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Dans le chiffrement asymétrique, chacun possède une paire de clés. La clé publique est diffusée à tous ; la clé privée ne quitte jamais son propriétaire. Un message chiffré avec la clé publique de quelqu'un ne peut être ouvert qu'avec sa clé privée : seul le destinataire prévu le lira.",
+       "en": "In asymmetric encryption everyone owns a pair of keys. The public key is given to everybody; the private key never leaves its owner. A message encrypted with someone's public key can only be opened with that person's private key: only the intended recipient will read it.",
+       "de": "Bei der asymmetrischen Verschlüsselung besitzt jeder ein Schlüsselpaar. Der öffentliche Schlüssel wird an alle verteilt; der private verlässt seinen Besitzer nie. Eine mit dem öffentlichen Schlüssel einer Person verschlüsselte Nachricht lässt sich nur mit deren privatem Schlüssel öffnen: Nur der vorgesehene Empfänger kann sie lesen."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Reste un problème : comment savoir que la clé publique affichée appartient vraiment à la personne annoncée ? C'est le rôle du certificat, un document numérique délivré par une autorité de certification qui relie une identité à une clé publique. Sans certificat, un système à deux clés ne garantit pas l'identité du correspondant.",
+       "en": "One problem remains: how do you know that the displayed public key really belongs to the announced person? That is the job of the certificate, a digital document issued by a certification authority that links an identity to a public key. Without a certificate, a two-key system does not guarantee who the correspondent is.",
+       "de": "Es bleibt ein Problem: Woher weiß man, dass der angezeigte öffentliche Schlüssel wirklich der genannten Person gehört? Das leistet das Zertifikat, ein digitales Dokument einer Zertifizierungsstelle, das eine Identität mit einem öffentlichen Schlüssel verknüpft. Ohne Zertifikat garantiert ein Zwei-Schlüssel-System die Identität des Partners nicht."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Chiffrement asymétrique",
+       "en": "Asymmetric encryption",
+       "de": "Asymmetrische Verschlüsselung"
+      },
+      "svg": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" class=\"f1\"/></marker></defs><rect x=\"15\" y=\"60\" width=\"130\" height=\"60\" rx=\"8\" class=\"fl\"/><text class=\"t\" x=\"80\" y=\"95\" text-anchor=\"middle\" font-size=\"14\" data-k=\"s\"></text><rect x=\"235\" y=\"60\" width=\"130\" height=\"60\" rx=\"8\" class=\"f2\"/><text class=\"t\" x=\"300\" y=\"95\" text-anchor=\"middle\" font-size=\"14\" data-k=\"c\"></text><rect x=\"455\" y=\"60\" width=\"130\" height=\"60\" rx=\"8\" class=\"fl\"/><text class=\"t\" x=\"520\" y=\"95\" text-anchor=\"middle\" font-size=\"14\" data-k=\"r\"></text><line x1=\"145\" y1=\"90\" x2=\"232\" y2=\"90\" class=\"s\" stroke-width=\"2\" /><line x1=\"365\" y1=\"90\" x2=\"452\" y2=\"90\" class=\"s\" stroke-width=\"2\" /><text class=\"tm\" x=\"190\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" data-k=\"pub\"></text><text class=\"tm\" x=\"410\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" data-k=\"priv\"></text><text class=\"tm\" x=\"300\" y=\"160\" text-anchor=\"middle\" font-size=\"12\" data-k=\"cert\"></text></svg>",
+      "labels": {
+       "s": {
+        "fr": "Émetteur",
+        "en": "Sender",
+        "de": "Absender"
+       },
+       "c": {
+        "fr": "Message chiffré",
+        "en": "Encrypted message",
+        "de": "Verschlüsselte Nachricht"
+       },
+       "r": {
+        "fr": "Destinataire",
+        "en": "Recipient",
+        "de": "Empfänger"
+       },
+       "pub": {
+        "fr": "clé publique du destinataire →",
+        "en": "recipient's public key →",
+        "de": "öffentl. Schlüssel des Empfängers →"
+       },
+       "priv": {
+        "fr": "clé privée du destinataire →",
+        "en": "recipient's private key →",
+        "de": "privater Schlüssel des Empfängers →"
+       },
+       "cert": {
+        "fr": "Le certificat atteste à qui appartient la clé publique",
+        "en": "The certificate attests whose public key it is",
+        "de": "Das Zertifikat bestätigt, wem der öffentliche Schlüssel gehört"
+       }
+      },
+      "caption": {
+       "fr": "On chiffre avec la clé publique du destinataire, il déchiffre avec sa clé privée.",
+       "en": "You encrypt with the recipient's public key; the recipient decrypts with the private key.",
+       "de": "Man verschlüsselt mit dem öffentlichen Schlüssel des Empfängers; er entschlüsselt mit seinem privaten."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les cartes à puce : CPS et carte Vitale",
+     "en": "The smart cards: CPS and Vitale card",
+     "de": "Die Chipkarten: CPS und Carte Vitale"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le système français repose sur deux cartes à microprocesseur qui ne s'adressent pas au même public. La CPS (carte de professionnel de santé) est une pièce d'identité professionnelle électronique : elle authentifie le soignant, lui ouvre l'accès aux données médicales et lui permet de signer électroniquement.",
+       "en": "The French system relies on two microprocessor cards meant for different people. The CPS (health professional card) is an electronic professional identity card: it authenticates the caregiver, opens access to medical data and allows electronic signing.",
+       "de": "Das französische System beruht auf zwei Mikroprozessorkarten für unterschiedliche Personen. Die CPS (Karte für Gesundheitsberufe) ist ein elektronischer Berufsausweis: Sie authentifiziert die behandelnde Person, öffnet den Zugang zu medizinischen Daten und erlaubt das elektronische Signieren."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La carte Vitale appartient à l'assuré social. Elle contient des renseignements administratifs qui prouvent ses droits à l'assurance maladie. Elle est remise par la caisse d'assurance maladie, ne fonctionne qu'en France, et n'a rien d'un moyen de paiement.",
+       "en": "The Vitale card belongs to the insured person. It holds administrative information proving entitlement to health insurance. It is handed out by the health insurance fund, works only in France and is in no way a means of payment.",
+       "de": "Die Carte Vitale gehört der versicherten Person. Sie enthält Verwaltungsdaten, die den Anspruch auf Krankenversicherung belegen. Sie wird von der Krankenkasse ausgegeben, funktioniert nur in Frankreich und ist kein Zahlungsmittel."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "CPS",
+        "en": "CPS",
+        "de": "CPS"
+       },
+       {
+        "fr": "Carte Vitale",
+        "en": "Vitale card",
+        "de": "Carte Vitale"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Titulaire",
+         "en": "Holder",
+         "de": "Inhaber"
+        },
+        {
+         "fr": "Professionnel de santé",
+         "en": "Health professional",
+         "de": "Angehörige der Gesundheitsberufe"
+        },
+        {
+         "fr": "Assuré social",
+         "en": "Insured person",
+         "de": "Versicherte Person"
+        }
+       ],
+       [
+        {
+         "fr": "Technologie",
+         "en": "Technology",
+         "de": "Technik"
+        },
+        {
+         "fr": "Carte à puce",
+         "en": "Smart card",
+         "de": "Chipkarte"
+        },
+        {
+         "fr": "Carte à puce (pas une simple piste magnétique)",
+         "en": "Smart card (not a mere magnetic stripe)",
+         "de": "Chipkarte (kein bloßer Magnetstreifen)"
+        }
+       ],
+       [
+        {
+         "fr": "Rôle",
+         "en": "Role",
+         "de": "Aufgabe"
+        },
+        {
+         "fr": "Identifier, authentifier, signer",
+         "en": "Identify, authenticate, sign",
+         "de": "Identifizieren, authentifizieren, signieren"
+        },
+        {
+         "fr": "Justifier les droits à l'assurance maladie",
+         "en": "Prove health insurance entitlement",
+         "de": "Versicherungsanspruch nachweisen"
+        }
+       ],
+       [
+        {
+         "fr": "Délivrée par",
+         "en": "Issued by",
+         "de": "Ausgegeben von"
+        },
+        {
+         "fr": "Organisme public chargé du numérique en santé",
+         "en": "Public body in charge of digital health",
+         "de": "Öffentliche Stelle für digitale Gesundheit"
+        },
+        {
+         "fr": "Caisses d'assurance maladie (pas l'Ordre des médecins)",
+         "en": "Health insurance funds (not the medical council)",
+         "de": "Krankenkassen (nicht die Ärztekammer)"
+        }
+       ],
+       [
+        {
+         "fr": "Territoire",
+         "en": "Territory",
+         "de": "Geltungsbereich"
+        },
+        {
+         "fr": "France",
+         "en": "France",
+         "de": "Frankreich"
+        },
+        {
+         "fr": "France uniquement",
+         "en": "France only",
+         "de": "Nur Frankreich"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "La feuille de soins électronique (FSE)",
+       "en": "The electronic claim form (FSE)",
+       "de": "Der elektronische Behandlungsschein (FSE)"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La FSE remplace la feuille de soins papier. Pour la produire, il faut insérer les deux cartes dans le lecteur : la CPS signe pour le professionnel, la carte Vitale apporte l'identité et les droits du patient. Le fichier part ensuite par télétransmission vers l'assurance maladie, ce qui accélère le remboursement.",
+       "en": "The FSE replaces the paper claim form. To produce it, both cards go into the reader: the CPS signs for the professional, the Vitale card supplies the patient's identity and entitlement. The file is then sent electronically to the health insurance, which speeds up reimbursement.",
+       "de": "Die FSE ersetzt den Behandlungsschein auf Papier. Dazu werden beide Karten ins Lesegerät gesteckt: Die CPS signiert für die Fachperson, die Carte Vitale liefert Identität und Ansprüche des Patienten. Die Datei geht dann elektronisch an die Krankenversicherung, was die Erstattung beschleunigt."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Circuit d'une feuille de soins électronique",
+       "en": "Path of an electronic claim form",
+       "de": "Weg eines elektronischen Behandlungsscheins"
+      },
+      "steps": [
+       {
+        "fr": "Consultation ou acte",
+        "en": "Consultation or procedure",
+        "de": "Konsultation oder Leistung"
+       },
+       {
+        "fr": "CPS + carte Vitale dans le lecteur",
+        "en": "CPS + Vitale card in the reader",
+        "de": "CPS + Carte Vitale im Lesegerät"
+       },
+       {
+        "fr": "FSE signée",
+        "en": "Signed FSE",
+        "de": "Signierte FSE"
+       },
+       {
+        "fr": "Télétransmission à la caisse",
+        "en": "Electronic transmission to the fund",
+        "de": "Elektronische Übermittlung an die Kasse"
+       },
+       {
+        "fr": "Remboursement de l'assuré",
+        "en": "Reimbursement of the insured",
+        "de": "Erstattung an Versicherte"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Carte Vitale = carte de l'assuré, à puce, limitée à la France, sans fonction bancaire. Toute proposition qui en fait une carte de soignant, une carte magnétique ou une carte de paiement est fausse.",
+       "en": "Vitale card = the insured person's card, with a chip, limited to France, with no banking function. Any statement making it a caregiver's card, a magnetic card or a payment card is false.",
+       "de": "Carte Vitale = Karte der Versicherten, mit Chip, auf Frankreich beschränkt, ohne Bankfunktion. Jede Aussage, die daraus eine Karte für Behandelnde, eine Magnetkarte oder eine Zahlungskarte macht, ist falsch."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le PMSI",
+     "en": "The PMSI",
+     "de": "Das PMSI"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le programme de médicalisation des systèmes d'information (PMSI) sert à décrire, de façon standardisée, ce que fait un établissement de santé : quels patients, quels diagnostics, quels actes. Cette description médicalisée de l'activité permet de mesurer la production de soins et d'ajuster les ressources allouées.",
+       "en": "The programme for the medicalisation of information systems (PMSI) describes in a standard way what a health facility does: which patients, which diagnoses, which procedures. This medical description of activity makes it possible to measure care output and to adjust allocated resources.",
+       "de": "Das Programm zur Medikalisierung der Informationssysteme (PMSI) beschreibt standardisiert, was eine Gesundheitseinrichtung leistet: welche Patienten, welche Diagnosen, welche Eingriffe. Diese medizinische Beschreibung der Tätigkeit erlaubt es, die Versorgungsleistung zu messen und die Mittel anzupassen."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Champs hospitaliers couverts par le PMSI",
+       "en": "Hospital fields covered by the PMSI",
+       "de": "Vom PMSI erfasste Krankenhausbereiche"
+      },
+      "root": {
+       "fr": "PMSI",
+       "en": "PMSI",
+       "de": "PMSI"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Court séjour : médecine, chirurgie, obstétrique (MCO)",
+         "en": "Short stay: medicine, surgery, obstetrics (MCO)",
+         "de": "Kurzaufenthalt: Innere, Chirurgie, Geburtshilfe (MCO)"
+        }
+       },
+       {
+        "label": {
+         "fr": "Soins de suite et de réadaptation (SSR)",
+         "en": "Follow-up and rehabilitation care (SSR)",
+         "de": "Nachsorge und Rehabilitation (SSR)"
+        }
+       },
+       {
+        "label": {
+         "fr": "Psychiatrie",
+         "en": "Psychiatry",
+         "de": "Psychiatrie"
+        }
+       },
+       {
+        "label": {
+         "fr": "Hospitalisation à domicile (HAD)",
+         "en": "Hospital at home (HAD)",
+         "de": "Krankenhausbehandlung zu Hause (HAD)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le champ qui reste en dehors du PMSI dans la liste classique est celui des soins de longue durée.",
+       "en": "The field left outside the PMSI in the classic list is long-term care.",
+       "de": "Der Bereich, der in der klassischen Liste außerhalb des PMSI bleibt, ist die Langzeitpflege."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le corrigé du QCM 148 désigne les soins de courte durée comme champ non couvert. En réalité le court séjour (MCO) est le champ historique du PMSI ; ce sont les unités de soins de longue durée qui n'en relèvent pas.",
+       "en": "⚠ The answer to QCM 148 names short-stay care as the field not covered. In fact short stay (MCO) is the PMSI's historical field; it is the long-term care units that fall outside it.",
+       "de": "⚠ Die Lösung zu QCM 148 nennt die Kurzzeitversorgung als nicht erfassten Bereich. Tatsächlich ist der Kurzaufenthalt (MCO) das ursprüngliche Feld des PMSI; nicht erfasst sind die Langzeitpflegeeinheiten."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les fichiers PMSI, rendus anonymes, sont déposés par chaque établissement sur la plateforme e-PMSI, qui les met à disposition des autorités de tutelle. L'expéditeur est donc une structure et non une personne : ce dépôt ne passe pas par la CPS, qui identifie un professionnel individuel.",
+       "en": "PMSI files, once anonymised, are uploaded by each facility to the e-PMSI platform, which makes them available to the supervisory authorities. The sender is therefore an organisation, not a person: this upload does not go through the CPS, which identifies an individual professional.",
+       "de": "Die anonymisierten PMSI-Dateien lädt jede Einrichtung auf die Plattform e-PMSI, die sie den Aufsichtsbehörden bereitstellt. Absender ist also eine Einrichtung und keine Person: Dieser Upload läuft nicht über die CPS, die eine einzelne Fachperson identifiziert."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Du séjour au fichier e-PMSI",
+       "en": "From the stay to the e-PMSI file",
+       "de": "Vom Aufenthalt zur e-PMSI-Datei"
+      },
+      "steps": [
+       {
+        "fr": "Séjour du patient",
+        "en": "Patient stay",
+        "de": "Patientenaufenthalt"
+       },
+       {
+        "fr": "Codage des diagnostics (CIM) et des actes (CCAM)",
+        "en": "Coding of diagnoses (ICD) and procedures (CCAM)",
+        "de": "Kodierung der Diagnosen (ICD) und Eingriffe (CCAM)"
+       },
+       {
+        "fr": "Résumé standardisé anonymisé",
+        "en": "Anonymised standard summary",
+        "de": "Anonymisierte Standardzusammenfassung"
+       },
+       {
+        "fr": "Dépôt par l'établissement sur e-PMSI",
+        "en": "Upload by the facility to e-PMSI",
+        "de": "Upload durch die Einrichtung auf e-PMSI"
+       },
+       {
+        "fr": "Analyse par la tutelle",
+        "en": "Analysis by the authorities",
+        "de": "Auswertung durch die Aufsicht"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Coder : CIM et CCAM",
+     "en": "Coding: ICD and CCAM",
+     "de": "Kodieren: ICD und CCAM"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Deux nomenclatures reviennent sans cesse. La CIM, classification internationale des maladies, est tenue par l'Organisation mondiale de la santé. Elle attribue un code à chaque maladie ou motif de recours aux soins, et sert partout dans le monde à enregistrer ce dont les gens souffrent (morbidité) et ce dont ils meurent (mortalité).",
+       "en": "Two nomenclatures keep coming back. The ICD, international classification of diseases, is maintained by the World Health Organization. It assigns a code to every disease or reason for seeking care, and is used worldwide to record what people suffer from (morbidity) and what they die of (mortality).",
+       "de": "Zwei Nomenklaturen kehren immer wieder. Die ICD, die internationale Klassifikation der Krankheiten, wird von der Weltgesundheitsorganisation gepflegt. Sie gibt jeder Krankheit oder jedem Behandlungsanlass einen Code und dient weltweit dazu, festzuhalten, woran Menschen leiden (Morbidität) und woran sie sterben (Mortalität)."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "analyser les causes de décès ;",
+        "en": "analysing causes of death;",
+        "de": "Todesursachen auswerten;"
+       },
+       {
+        "fr": "mener des études épidémiologiques ;",
+        "en": "carrying out epidemiological studies;",
+        "de": "epidemiologische Studien durchführen;"
+       },
+       {
+        "fr": "délimiter des groupes de patients comparables pour la recherche clinique ;",
+        "en": "defining comparable patient groups for clinical research;",
+        "de": "vergleichbare Patientengruppen für die klinische Forschung abgrenzen;"
+       },
+       {
+        "fr": "comparer l'état de santé et l'espérance de vie entre pays ou régions.",
+        "en": "comparing health status and life expectancy between countries or regions.",
+        "de": "Gesundheitszustand und Lebenserwartung zwischen Ländern oder Regionen vergleichen."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le corrigé du QCM 149 développe le sigle CIM avec le mot « malades ». Le bon intitulé est classification internationale des maladies.",
+       "en": "⚠ The answer to QCM 149 spells out CIM with the word for 'patients'. The right name is international classification of diseases.",
+       "de": "⚠ Die Lösung zu QCM 149 löst CIM mit dem Wort für «Kranke» auf. Richtig ist: internationale Klassifikation der Krankheiten."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La CCAM, classification commune des actes médicaux, est au contraire purement française. Elle code les gestes techniques réalisés par les médecins, à l'hôpital (description des séjours dans le PMSI) comme en ville (tarification). Elle est régulièrement mise à jour et a vocation à s'élargir aux actes d'autres professions de santé.",
+       "en": "The CCAM, common classification of medical procedures, is by contrast purely French. It codes the technical procedures performed by physicians, in hospital (description of stays in the PMSI) and in private practice (fees). It is regularly updated and is meant to extend to the procedures of other health professions.",
+       "de": "Die CCAM, die gemeinsame Klassifikation ärztlicher Leistungen, ist dagegen rein französisch. Sie kodiert die technischen Eingriffe der Ärzte, im Krankenhaus (Beschreibung der Aufenthalte im PMSI) wie in der Praxis (Vergütung). Sie wird regelmäßig aktualisiert und soll auf Leistungen anderer Gesundheitsberufe ausgeweitet werden."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "CIM",
+        "en": "ICD",
+        "de": "ICD"
+       },
+       {
+        "fr": "CCAM",
+        "en": "CCAM",
+        "de": "CCAM"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Ce qui est codé",
+         "en": "What is coded",
+         "de": "Was kodiert wird"
+        },
+        {
+         "fr": "Maladies, causes de décès",
+         "en": "Diseases, causes of death",
+         "de": "Krankheiten, Todesursachen"
+        },
+        {
+         "fr": "Actes pratiqués",
+         "en": "Procedures performed",
+         "de": "Durchgeführte Eingriffe"
+        }
+       ],
+       [
+        {
+         "fr": "Portée",
+         "en": "Scope",
+         "de": "Reichweite"
+        },
+        {
+         "fr": "Internationale (OMS)",
+         "en": "International (WHO)",
+         "de": "International (WHO)"
+        },
+        {
+         "fr": "Nationale (France)",
+         "en": "National (France)",
+         "de": "National (Frankreich)"
+        }
+       ],
+       [
+        {
+         "fr": "Lien entre les deux",
+         "en": "Link between them",
+         "de": "Beziehung"
+        },
+        {
+         "fr": "Indépendante",
+         "en": "Independent",
+         "de": "Unabhängig"
+        },
+        {
+         "fr": "N'est pas une subdivision de la CIM",
+         "en": "Not a subdivision of the ICD",
+         "de": "Keine Untergliederung der ICD"
+        }
+       ],
+       [
+        {
+         "fr": "Évolution",
+         "en": "Evolution",
+         "de": "Entwicklung"
+        },
+        {
+         "fr": "Révisions successives",
+         "en": "Successive revisions",
+         "de": "Aufeinanderfolgende Revisionen"
+        },
+        {
+         "fr": "Évolutive, mises à jour fréquentes",
+         "en": "Evolving, frequent updates",
+         "de": "Wird laufend aktualisiert"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "mnemonic",
+      "text": {
+       "fr": "CIM = « de quoi souffre le patient ? » ; CCAM = « qu'a fait le médecin ? ».",
+       "en": "ICD = 'what does the patient suffer from?'; CCAM = 'what did the physician do?'.",
+       "de": "ICD = «Woran leidet der Patient?»; CCAM = «Was hat der Arzt getan?»."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "La signature électronique garantit l'intégrité du document et l'identité du signataire, pas celle du destinataire.",
+    "en": "The electronic signature guarantees the integrity of the document and the identity of the signer, not of the recipient.",
+    "de": "Die elektronische Signatur garantiert die Integrität des Dokuments und die Identität des Unterzeichners, nicht die des Empfängers."
+   },
+   {
+    "fr": "Chiffrement asymétrique : clé publique pour chiffrer, clé privée du destinataire pour déchiffrer ; le certificat relie clé publique et identité.",
+    "en": "Asymmetric encryption: public key to encrypt, recipient's private key to decrypt; the certificate links public key and identity.",
+    "de": "Asymmetrische Verschlüsselung: öffentlicher Schlüssel zum Verschlüsseln, privater Schlüssel des Empfängers zum Entschlüsseln; das Zertifikat verknüpft Schlüssel und Identität."
+   },
+   {
+    "fr": "CPS : carte à puce du professionnel, qui authentifie et signe.",
+    "en": "CPS: the professional's smart card, which authenticates and signs.",
+    "de": "CPS: Chipkarte der Fachperson, die authentifiziert und signiert."
+   },
+   {
+    "fr": "Carte Vitale : carte à puce de l'assuré, délivrée par les caisses, valable en France seulement, sans fonction de paiement.",
+    "en": "Vitale card: the insured person's smart card, issued by the funds, valid in France only, with no payment function.",
+    "de": "Carte Vitale: Chipkarte der Versicherten, von den Kassen ausgegeben, nur in Frankreich gültig, ohne Zahlungsfunktion."
+   },
+   {
+    "fr": "La feuille de soins électronique exige les deux cartes ensemble.",
+    "en": "The electronic claim form requires both cards together.",
+    "de": "Der elektronische Behandlungsschein erfordert beide Karten zusammen."
+   },
+   {
+    "fr": "PMSI : description médico-économique de l'activité hospitalière en MCO, SSR, psychiatrie et HAD ; pas les soins de longue durée.",
+    "en": "PMSI: medico-economic description of hospital activity in MCO, SSR, psychiatry and HAD; not long-term care.",
+    "de": "PMSI: medizinisch-ökonomische Beschreibung der Krankenhaustätigkeit in MCO, SSR, Psychiatrie und HAD; nicht die Langzeitpflege."
+   },
+   {
+    "fr": "e-PMSI : dépôt fait par l'établissement, sans CPS.",
+    "en": "e-PMSI: upload made by the facility, without the CPS.",
+    "de": "e-PMSI: Upload durch die Einrichtung, ohne CPS."
+   },
+   {
+    "fr": "CIM : internationale, code les maladies ; CCAM : française, évolutive, code les actes.",
+    "en": "ICD: international, codes diseases; CCAM: French, evolving, codes procedures.",
+    "de": "ICD: international, kodiert Krankheiten; CCAM: französisch, wird fortentwickelt, kodiert Eingriffe."
+   }
+  ],
+  "errata": [
+   {
+    "where": "QCM 148 (corrigé)",
+    "claim": {
+     "fr": "Le corrigé retient les soins de courte durée comme champ non couvert par le PMSI.",
+     "en": "The answer picks short-stay care as the field not covered by the PMSI.",
+     "de": "Die Lösung wählt die Kurzzeitversorgung als nicht vom PMSI erfassten Bereich."
+    },
+    "fix": {
+     "fr": "Le PMSI couvre le court séjour (MCO), le SSR, la psychiatrie et l'HAD. Le champ non couvert de la liste est celui des soins de longue durée.",
+     "en": "The PMSI covers short stay (MCO), SSR, psychiatry and HAD. The field of the list that is not covered is long-term care.",
+     "de": "Das PMSI umfasst Kurzaufenthalt (MCO), SSR, Psychiatrie und HAD. Nicht erfasst ist aus der Liste die Langzeitpflege."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "QCM 149 (corrigé)",
+    "claim": {
+     "fr": "Le sigle CIM est développé avec « malades » au lieu de « maladies ».",
+     "en": "The acronym CIM is spelled out with 'patients' instead of 'diseases'.",
+     "de": "Die Abkürzung CIM wird mit «Kranke» statt «Krankheiten» aufgelöst."
+    },
+    "fix": {
+     "fr": "CIM signifie classification internationale des maladies (ICD en anglais).",
+     "en": "CIM stands for international classification of diseases (ICD in English).",
+     "de": "CIM bedeutet internationale Klassifikation der Krankheiten (englisch ICD)."
+    },
+    "kind": "imprecise"
+   }
+  ]
+ },
+ "items": [
+  {
+   "id": "paces-qcm-27-0001",
+   "chapter": {
+    "fr": "Sécuriser un échange électronique",
+    "en": "Securing an electronic exchange",
+    "de": "Einen elektronischen Austausch sichern"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Signer = intégrité + authentification du signataire. Pour cacher le contenu, il faut chiffrer.",
+    "en": "Signing = integrity + authentication of the signer. To hide the content you must encrypt.",
+    "de": "Signieren = Integrität + Authentifizierung des Unterzeichners. Um den Inhalt zu verbergen, muss man verschlüsseln."
+   },
+   "stem": {
+    "fr": "Que garantit une signature électronique apposée sur un compte rendu ?",
+    "en": "What does an electronic signature on a report guarantee?",
+    "de": "Was garantiert eine elektronische Signatur auf einem Bericht?"
+   },
+   "options": [
+    {
+     "fr": "Que le texte n'a pas été modifié depuis la signature",
+     "en": "That the text has not been altered since signing",
+     "de": "Dass der Text seit der Signatur nicht verändert wurde"
+    },
+    {
+     "fr": "L'identité de celui qui a signé",
+     "en": "The identity of the person who signed",
+     "de": "Die Identität des Unterzeichners"
+    },
+    {
+     "fr": "L'identité de celui qui lira le document",
+     "en": "The identity of whoever will read the document",
+     "de": "Die Identität dessen, der das Dokument lesen wird"
+    },
+    {
+     "fr": "Que personne d'autre ne peut lire le document",
+     "en": "That nobody else can read the document",
+     "de": "Dass niemand sonst das Dokument lesen kann"
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "C'est la garantie d'intégrité.",
+     "en": "This is the integrity guarantee.",
+     "de": "Das ist die Integritätsgarantie."
+    },
+    {
+     "fr": "La signature authentifie son auteur.",
+     "en": "The signature authenticates its author.",
+     "de": "Die Signatur authentifiziert ihren Urheber."
+    },
+    {
+     "fr": "Elle ne dit rien du destinataire.",
+     "en": "It says nothing about the recipient.",
+     "de": "Sie sagt nichts über den Empfänger."
+    },
+    {
+     "fr": "La confidentialité relève du chiffrement, pas de la signature.",
+     "en": "Confidentiality comes from encryption, not from the signature.",
+     "de": "Vertraulichkeit entsteht durch Verschlüsselung, nicht durch die Signatur."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-27-0002",
+   "chapter": {
+    "fr": "Sécuriser un échange électronique",
+    "en": "Securing an electronic exchange",
+    "de": "Einen elektronischen Austausch sichern"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est précisément le certificat, émis par une autorité de certification, qui relie une clé publique à une identité.",
+    "en": "It is precisely the certificate, issued by a certification authority, that links a public key to an identity.",
+    "de": "Gerade das Zertifikat einer Zertifizierungsstelle verknüpft einen öffentlichen Schlüssel mit einer Identität."
+   },
+   "statement": {
+    "fr": "Dans un système à clé publique et clé privée, les certificats sont inutiles pour s'assurer de l'identité du correspondant.",
+    "en": "In a public/private key system, certificates are useless for making sure of the correspondent's identity.",
+    "de": "In einem System mit öffentlichem und privatem Schlüssel sind Zertifikate unnötig, um die Identität des Partners zu sichern."
+   },
+   "answer": false
+  },
+  {
+   "id": "paces-qcm-27-0003",
+   "chapter": {
+    "fr": "Sécuriser un échange électronique",
+    "en": "Securing an electronic exchange",
+    "de": "Einen elektronischen Austausch sichern"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La clé publique est connue de tous, la clé privée reste secrète.",
+    "en": "The public key is known to all, the private key stays secret.",
+    "de": "Der öffentliche Schlüssel ist allen bekannt, der private bleibt geheim."
+   },
+   "front": {
+    "fr": "Avec quelle clé chiffre-t-on un message confidentiel, et avec laquelle le lit-on ?",
+    "en": "With which key do you encrypt a confidential message, and with which is it read?",
+    "de": "Mit welchem Schlüssel verschlüsselt man eine vertrauliche Nachricht, und mit welchem liest man sie?"
+   },
+   "back": {
+    "fr": "On chiffre avec la clé publique du destinataire ; lui seul déchiffre avec sa clé privée.",
+    "en": "You encrypt with the recipient's public key; only the recipient decrypts with the private key.",
+    "de": "Man verschlüsselt mit dem öffentlichen Schlüssel des Empfängers; nur er entschlüsselt mit seinem privaten."
+   }
+  },
+  {
+   "id": "paces-qcm-27-0004",
+   "chapter": {
+    "fr": "Sécuriser un échange électronique",
+    "en": "Securing an electronic exchange",
+    "de": "Einen elektronischen Austausch sichern"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Quatre besoins distincts : ne pas les fusionner.",
+    "en": "Four distinct needs: do not merge them.",
+    "de": "Vier verschiedene Bedürfnisse: nicht vermischen."
+   },
+   "prompt": {
+    "fr": "Associez chaque besoin de sécurité à sa définition.",
+    "en": "Match each security need with its definition.",
+    "de": "Ordnen Sie jedem Sicherheitsbedarf seine Definition zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Intégrité",
+      "en": "Integrity",
+      "de": "Integrität"
+     },
+     "right": {
+      "fr": "Le contenu n'a pas été altéré",
+      "en": "The content has not been altered",
+      "de": "Der Inhalt wurde nicht verändert"
+     }
+    },
+    {
+     "left": {
+      "fr": "Confidentialité",
+      "en": "Confidentiality",
+      "de": "Vertraulichkeit"
+     },
+     "right": {
+      "fr": "Seul le destinataire prévu peut lire",
+      "en": "Only the intended recipient can read",
+      "de": "Nur der vorgesehene Empfänger kann lesen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Authentification",
+      "en": "Authentication",
+      "de": "Authentifizierung"
+     },
+     "right": {
+      "fr": "L'identité de l'émetteur est prouvée",
+      "en": "The sender's identity is proven",
+      "de": "Die Identität des Absenders ist belegt"
+     }
+    },
+    {
+     "left": {
+      "fr": "Non-répudiation",
+      "en": "Non-repudiation",
+      "de": "Nichtabstreitbarkeit"
+     },
+     "right": {
+      "fr": "L'auteur ne peut pas nier son envoi",
+      "en": "The author cannot deny sending it",
+      "de": "Der Verfasser kann den Versand nicht abstreiten"
+     }
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-27-0005",
+   "chapter": {
+    "fr": "Les cartes à puce : CPS et carte Vitale",
+    "en": "The smart cards: CPS and Vitale card",
+    "de": "Die Chipkarten: CPS und Carte Vitale"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Carte de l'assuré, à puce, française, administrative.",
+    "en": "The insured person's card: chip, French, administrative.",
+    "de": "Karte der Versicherten: Chip, französisch, administrativ."
+   },
+   "stem": {
+    "fr": "À propos de la carte Vitale, quelles affirmations sont exactes ?",
+    "en": "Which statements about the Vitale card are correct?",
+    "de": "Welche Aussagen zur Carte Vitale sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Elle comporte un microprocesseur",
+     "en": "It contains a microprocessor",
+     "de": "Sie enthält einen Mikroprozessor"
+    },
+    {
+     "fr": "Elle atteste les droits de l'assuré",
+     "en": "It certifies the insured person's entitlement",
+     "de": "Sie belegt den Anspruch der Versicherten"
+    },
+    {
+     "fr": "Elle est remise par le conseil de l'Ordre",
+     "en": "It is handed out by the medical council",
+     "de": "Sie wird von der Ärztekammer ausgegeben"
+    },
+    {
+     "fr": "Elle peut servir dans tout pays de l'Union européenne",
+     "en": "It can be used in any EU country",
+     "de": "Sie kann in jedem EU-Land benutzt werden"
+    },
+    {
+     "fr": "Elle permet de régler un achat comme une carte bancaire",
+     "en": "It can pay for a purchase like a bank card",
+     "de": "Man kann damit wie mit einer Bankkarte bezahlen"
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "C'est une carte à puce.",
+     "en": "It is a smart card.",
+     "de": "Sie ist eine Chipkarte."
+    },
+    {
+     "fr": "C'est sa fonction.",
+     "en": "That is its function.",
+     "de": "Das ist ihre Aufgabe."
+    },
+    {
+     "fr": "Ce sont les caisses d'assurance maladie qui la délivrent.",
+     "en": "The health insurance funds issue it.",
+     "de": "Die Krankenkassen geben sie aus."
+    },
+    {
+     "fr": "Son usage est limité à la France.",
+     "en": "Its use is limited to France.",
+     "de": "Ihre Nutzung ist auf Frankreich beschränkt."
+    },
+    {
+     "fr": "Aucune fonction de paiement.",
+     "en": "No payment function.",
+     "de": "Keine Zahlungsfunktion."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-27-0006",
+   "chapter": {
+    "fr": "Les cartes à puce : CPS et carte Vitale",
+    "en": "The smart cards: CPS and Vitale card",
+    "de": "Die Chipkarten: CPS und Carte Vitale"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La CPS est une carte d'identité professionnelle électronique : authentification et signature.",
+    "en": "The CPS is an electronic professional identity card: authentication and signature.",
+    "de": "Die CPS ist ein elektronischer Berufsausweis: Authentifizierung und Signatur."
+   },
+   "statement": {
+    "fr": "La CPS permet à un professionnel de santé de signer électroniquement un document.",
+    "en": "The CPS lets a health professional sign a document electronically.",
+    "de": "Mit der CPS kann eine Fachperson ein Dokument elektronisch signieren."
+   },
+   "answer": true
+  },
+  {
+   "id": "paces-qcm-27-0007",
+   "chapter": {
+    "fr": "Les cartes à puce : CPS et carte Vitale",
+    "en": "The smart cards: CPS and Vitale card",
+    "de": "Die Chipkarten: CPS und Carte Vitale"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Système à double carte, puis télétransmission.",
+    "en": "Double-card system, then electronic transmission.",
+    "de": "Doppelkartensystem, dann elektronische Übermittlung."
+   },
+   "front": {
+    "fr": "Quelles cartes faut-il pour établir une feuille de soins électronique ?",
+    "en": "Which cards are needed to produce an electronic claim form?",
+    "de": "Welche Karten braucht man für einen elektronischen Behandlungsschein?"
+   },
+   "back": {
+    "fr": "Deux cartes à la fois : la CPS du professionnel et la carte Vitale du patient.",
+    "en": "Two cards at once: the professional's CPS and the patient's Vitale card.",
+    "de": "Zwei Karten zugleich: die CPS der Fachperson und die Carte Vitale des Patienten."
+   }
+  },
+  {
+   "id": "paces-qcm-27-0008",
+   "chapter": {
+    "fr": "Le PMSI",
+    "en": "The PMSI",
+    "de": "Das PMSI"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Quatre champs : MCO, SSR, psychiatrie, HAD.",
+    "en": "Four fields: MCO, SSR, psychiatry, HAD.",
+    "de": "Vier Bereiche: MCO, SSR, Psychiatrie, HAD."
+   },
+   "stem": {
+    "fr": "Quel champ ne relève pas du PMSI ?",
+    "en": "Which field does not fall under the PMSI?",
+    "de": "Welcher Bereich fällt nicht unter das PMSI?"
+   },
+   "options": [
+    {
+     "fr": "Médecine, chirurgie, obstétrique",
+     "en": "Medicine, surgery, obstetrics",
+     "de": "Innere Medizin, Chirurgie, Geburtshilfe"
+    },
+    {
+     "fr": "Soins de suite et de réadaptation",
+     "en": "Follow-up and rehabilitation care",
+     "de": "Nachsorge und Rehabilitation"
+    },
+    {
+     "fr": "Psychiatrie",
+     "en": "Psychiatry",
+     "de": "Psychiatrie"
+    },
+    {
+     "fr": "Soins de longue durée",
+     "en": "Long-term care",
+     "de": "Langzeitpflege"
+    },
+    {
+     "fr": "Hospitalisation à domicile",
+     "en": "Hospital at home",
+     "de": "Krankenhausbehandlung zu Hause"
+    }
+   ],
+   "correct": [
+    3
+   ],
+   "why": [
+    {
+     "fr": "C'est le champ MCO, le premier couvert.",
+     "en": "This is the MCO field, the first one covered.",
+     "de": "Das ist der MCO-Bereich, der zuerst erfasste."
+    },
+    {
+     "fr": "Couvert (SSR).",
+     "en": "Covered (SSR).",
+     "de": "Erfasst (SSR)."
+    },
+    {
+     "fr": "Couvert.",
+     "en": "Covered.",
+     "de": "Erfasst."
+    },
+    {
+     "fr": "Ce champ reste hors PMSI.",
+     "en": "This field stays outside the PMSI.",
+     "de": "Dieser Bereich bleibt außerhalb des PMSI."
+    },
+    {
+     "fr": "Couvert (HAD).",
+     "en": "Covered (HAD).",
+     "de": "Erfasst (HAD)."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-27-0009",
+   "chapter": {
+    "fr": "Le PMSI",
+    "en": "The PMSI",
+    "de": "Das PMSI"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est l'établissement qui transmet ; la CPS identifie une personne, pas une structure.",
+    "en": "The facility does the transmitting; the CPS identifies a person, not an organisation.",
+    "de": "Die Einrichtung übermittelt; die CPS identifiziert eine Person, keine Einrichtung."
+   },
+   "statement": {
+    "fr": "Le dépôt des fichiers sur e-PMSI est sécurisé par la CPS du médecin qui a soigné le patient.",
+    "en": "Uploading files to e-PMSI is secured by the CPS of the physician who treated the patient.",
+    "de": "Der Upload der Dateien auf e-PMSI wird durch die CPS des behandelnden Arztes gesichert."
+   },
+   "answer": false
+  },
+  {
+   "id": "paces-qcm-27-0010",
+   "chapter": {
+    "fr": "Le PMSI",
+    "en": "The PMSI",
+    "de": "Das PMSI"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On code, on anonymise, puis l'établissement transmet.",
+    "en": "Code, anonymise, then the facility transmits.",
+    "de": "Kodieren, anonymisieren, dann übermittelt die Einrichtung."
+   },
+   "prompt": {
+    "fr": "Remettez dans l'ordre le trajet de l'information PMSI.",
+    "en": "Put the path of PMSI information in order.",
+    "de": "Bringen Sie den Weg der PMSI-Information in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Hospitalisation du patient",
+     "en": "Patient is hospitalised",
+     "de": "Patient wird stationär aufgenommen"
+    },
+    {
+     "fr": "Codage des diagnostics et des actes",
+     "en": "Diagnoses and procedures are coded",
+     "de": "Diagnosen und Eingriffe werden kodiert"
+    },
+    {
+     "fr": "Anonymisation du résumé de séjour",
+     "en": "The stay summary is anonymised",
+     "de": "Die Aufenthaltszusammenfassung wird anonymisiert"
+    },
+    {
+     "fr": "Dépôt sur la plateforme e-PMSI",
+     "en": "Upload to the e-PMSI platform",
+     "de": "Upload auf die Plattform e-PMSI"
+    },
+    {
+     "fr": "Exploitation par les tutelles",
+     "en": "Use by the authorities",
+     "de": "Auswertung durch die Aufsichtsbehörden"
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-27-0011",
+   "chapter": {
+    "fr": "Coder : CIM et CCAM",
+    "en": "Coding: ICD and CCAM",
+    "de": "Kodieren: ICD und CCAM"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "CCAM : actes, France, évolutive, distincte de la CIM.",
+    "en": "CCAM: procedures, France, evolving, separate from the ICD.",
+    "de": "CCAM: Eingriffe, Frankreich, wird fortentwickelt, getrennt von der ICD."
+   },
+   "stem": {
+    "fr": "La CCAM :",
+    "en": "The CCAM:",
+    "de": "Die CCAM:"
+   },
+   "options": [
+    {
+     "fr": "sert à coder des gestes médicaux",
+     "en": "is used to code medical procedures",
+     "de": "dient zur Kodierung ärztlicher Eingriffe"
+    },
+    {
+     "fr": "est partagée par tous les pays de l'OMS",
+     "en": "is shared by all WHO countries",
+     "de": "wird von allen WHO-Ländern geteilt"
+    },
+    {
+     "fr": "est révisée régulièrement",
+     "en": "is regularly revised",
+     "de": "wird regelmäßig überarbeitet"
+    },
+    {
+     "fr": "décrit les actes des séjours hospitaliers en France",
+     "en": "describes the procedures of hospital stays in France",
+     "de": "beschreibt die Eingriffe bei Krankenhausaufenthalten in Frankreich"
+    },
+    {
+     "fr": "forme un chapitre de la CIM",
+     "en": "forms a chapter of the ICD",
+     "de": "bildet ein Kapitel der ICD"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "C'est une classification d'actes.",
+     "en": "It is a classification of procedures.",
+     "de": "Sie ist eine Klassifikation von Eingriffen."
+    },
+    {
+     "fr": "Elle est française.",
+     "en": "It is French.",
+     "de": "Sie ist französisch."
+    },
+    {
+     "fr": "Elle est évolutive.",
+     "en": "It keeps evolving.",
+     "de": "Sie wird fortlaufend weiterentwickelt."
+    },
+    {
+     "fr": "Elle alimente le PMSI.",
+     "en": "It feeds the PMSI.",
+     "de": "Sie speist das PMSI."
+    },
+    {
+     "fr": "Les deux classifications sont indépendantes.",
+     "en": "The two classifications are independent.",
+     "de": "Beide Klassifikationen sind unabhängig."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-27-0012",
+   "chapter": {
+    "fr": "Coder : CIM et CCAM",
+    "en": "Coding: ICD and CCAM",
+    "de": "Kodieren: ICD und CCAM"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La CIM code des maladies et des causes de décès, pas des actes.",
+    "en": "The ICD codes diseases and causes of death, not procedures.",
+    "de": "Die ICD kodiert Krankheiten und Todesursachen, keine Eingriffe."
+   },
+   "stem": {
+    "fr": "Les données codées avec la CIM sont utilisées directement pour :",
+    "en": "Data coded with the ICD are used directly to:",
+    "de": "Mit der ICD kodierte Daten dienen unmittelbar dazu:"
+   },
+   "options": [
+    {
+     "fr": "étudier de quoi meurt une population",
+     "en": "study what a population dies of",
+     "de": "zu untersuchen, woran eine Bevölkerung stirbt"
+    },
+    {
+     "fr": "conduire des travaux d'épidémiologie",
+     "en": "conduct epidemiological work",
+     "de": "epidemiologische Arbeiten durchzuführen"
+    },
+    {
+     "fr": "définir la population visée par un essai clinique",
+     "en": "define the population targeted by a clinical trial",
+     "de": "die Zielpopulation einer klinischen Studie festzulegen"
+    },
+    {
+     "fr": "coder le geste chirurgical réalisé",
+     "en": "code the surgical procedure performed",
+     "de": "den durchgeführten chirurgischen Eingriff zu kodieren"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Statistiques de mortalité.",
+     "en": "Mortality statistics.",
+     "de": "Mortalitätsstatistik."
+    },
+    {
+     "fr": "Fréquence des maladies.",
+     "en": "Frequency of diseases.",
+     "de": "Häufigkeit von Krankheiten."
+    },
+    {
+     "fr": "Groupes homogènes de patients.",
+     "en": "Homogeneous patient groups.",
+     "de": "Homogene Patientengruppen."
+    },
+    {
+     "fr": "C'est le rôle de la CCAM.",
+     "en": "That is the CCAM's role.",
+     "de": "Das ist Aufgabe der CCAM."
+    }
+   ]
+  },
+  {
+   "id": "paces-qcm-27-0013",
+   "chapter": {
+    "fr": "Coder : CIM et CCAM",
+    "en": "Coding: ICD and CCAM",
+    "de": "Kodieren: ICD und CCAM"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Cinq sigles à ne pas confondre.",
+    "en": "Five acronyms not to be confused.",
+    "de": "Fünf Abkürzungen, die man nicht verwechseln darf."
+   },
+   "prompt": {
+    "fr": "Reliez chaque sigle à ce qu'il désigne.",
+    "en": "Link each acronym to what it stands for.",
+    "de": "Verbinden Sie jede Abkürzung mit ihrer Bedeutung."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "CPS",
+      "en": "CPS",
+      "de": "CPS"
+     },
+     "right": {
+      "fr": "Carte du professionnel de santé",
+      "en": "Health professional's card",
+      "de": "Karte der Gesundheitsfachperson"
+     }
+    },
+    {
+     "left": {
+      "fr": "FSE",
+      "en": "FSE",
+      "de": "FSE"
+     },
+     "right": {
+      "fr": "Feuille de soins dématérialisée",
+      "en": "Paperless claim form",
+      "de": "Papierloser Behandlungsschein"
+     }
+    },
+    {
+     "left": {
+      "fr": "PMSI",
+      "en": "PMSI",
+      "de": "PMSI"
+     },
+     "right": {
+      "fr": "Description de l'activité hospitalière",
+      "en": "Description of hospital activity",
+      "de": "Beschreibung der Krankenhaustätigkeit"
+     }
+    },
+    {
+     "left": {
+      "fr": "CIM",
+      "en": "CIM (ICD)",
+      "de": "CIM (ICD)"
+     },
+     "right": {
+      "fr": "Nomenclature mondiale des maladies",
+      "en": "Worldwide nomenclature of diseases",
+      "de": "Weltweite Nomenklatur der Krankheiten"
+     }
+    },
+    {
+     "left": {
+      "fr": "CCAM",
+      "en": "CCAM",
+      "de": "CCAM"
+     },
+     "right": {
+      "fr": "Nomenclature française des actes",
+      "en": "French nomenclature of procedures",
+      "de": "Französische Nomenklatur der Eingriffe"
+     }
+    }
+   ]
+  }
+ ]
+}
