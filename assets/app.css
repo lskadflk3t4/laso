@@ -24,6 +24,16 @@
   --vio:light-dark(#6b3fa0,#c4a5f2); --vio-bg:light-dark(#f2ebfa,#271f3b);
   --r:12px; --fd:"Schibsted Grotesk",system-ui,sans-serif; --fb:"Atkinson Hyperlegible",system-ui,sans-serif}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* Soft warm light theme: cream paper, brown ink, terracotta accent, less blue light */
+:root[data-theme=warm]{color-scheme:light;
+  --bg:#fbf5ea; --paper:#f4ead8; --card:#fffaf1;
+  --ink:#2e2418; --muted:#76664f; --line:#e6d8bf;
+  --pen:#a94f1d; --pen-ink:#fffaf1; --pen-bg:#f6e2d0;
+  --ok:#2f7347; --ok-bg:#e4efd9;
+  --no:#b0371b; --no-bg:#f8e0d4;
+  --warn:#835400; --warn-bg:#f7eac6;
+  --vio:#774687; --vio-bg:#efe2ec}
+.themebtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;min-height:40px;min-width:40px;padding:0 10px;cursor:pointer;font-size:17px;line-height:1}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--fb);overflow-x:clip;-webkit-font-smoothing:antialiased}

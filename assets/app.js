@@ -154,10 +154,32 @@ function paintChrome(){
   $('#fr2').checked = S.fr2; $('#fr2lbl').textContent = u('fr2');
   $('#net').textContent = u('offline'); $('#net').classList.toggle('hide', navigator.onLine);
   $('#inst').textContent = u('install');
+  if (typeof applyTheme === 'function') applyTheme();
 }
 $('#langseg').addEventListener('click', e => { const l = e.target.dataset?.l; if (!l) return; S.lang = l; store.set('l3.lang', l); paintChrome(); rerender(); });
 $('#fr2').addEventListener('change', e => { S.fr2 = e.target.checked; store.set('l3.fr2', S.fr2); rerender(); });
 $('#home-btn').addEventListener('click', () => go('home'));
+
+/* ---------- interface theme (auto / light / warm / dark) ---------- */
+const THEMES = ['auto','light','warm','dark'];
+const THEME_ICON = {auto:'◐', light:'☀', warm:'☕', dark:'☾'};
+const THEME_NAME = {
+  fr:{auto:'Thème : automatique',light:'Thème : clair',warm:'Thème : clair chaud',dark:'Thème : sombre'},
+  en:{auto:'Theme: automatic',light:'Theme: light',warm:'Theme: warm light',dark:'Theme: dark'},
+  de:{auto:'Design: automatisch',light:'Design: hell',warm:'Design: warm hell',dark:'Design: dunkel'}};
+let theme = store.get('l3.theme', 'auto'); if (!THEMES.includes(theme)) theme = 'auto';
+function applyTheme(){
+  const root = document.documentElement;
+  if (theme === 'auto') delete root.dataset.theme; else root.dataset.theme = theme;
+  const metas = document.querySelectorAll('meta[name=theme-color]');
+  const fixed = {light:'#1f4fd8', warm:'#f4ead8', dark:'#0d1220'}[theme];
+  metas.forEach((m, i) => { if (!m.dataset.orig) m.dataset.orig = m.content; m.content = fixed || m.dataset.orig; });
+  const b = $('#themebtn'); if (!b) return;
+  const name = (THEME_NAME[S.lang] || THEME_NAME.fr)[theme];
+  b.textContent = THEME_ICON[theme]; b.title = name; b.setAttribute('aria-label', name);
+}
+$('#themebtn').addEventListener('click', () => { theme = THEMES[(THEMES.indexOf(theme) + 1) % THEMES.length]; store.set('l3.theme', theme); applyTheme(); });
+applyTheme();
 addEventListener('online', paintChrome); addEventListener('offline', paintChrome);
 let deferredInstall = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredInstall = e; $('#inst').classList.remove('hide'); });
