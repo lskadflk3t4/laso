@@ -169,3 +169,47 @@ None. (Blind solve matched the stored key on all 48 items; no item was opened in
 - Encadré 49.1 efficacy figures (condom 96 %, diaphragm 98 %, IUD 98.5 %) look like perfect-use or dated estimates and rank the diaphragm above the condom and close to the IUD; kept as the book's figures with "approx." in the table. Recommendation: leave, or add a short note that typical-use figures are lower if the coordinator wants one.
 - §49.6 typo "œstol" for œstriol — trivial name typo, lesson already says œstriol; not recorded as an erratum.
 - Lesson §10 paragraph still opens with the book's "1 à 3 %" for gestational diabetes, immediately followed by the erratum callout; the lesson summary line and keypoint-level mentions also keep the book's figure. Recommendation: acceptable (book's statement visible + correction adjacent).
+
+## physio-25 — Les propriétés du sang
+
+- §25.8 heparin as an endothelial anticoagulant "present in plasma and on endothelial cells" (lesson §10 repeats it): strictly the endothelial surface carries heparan sulfate; heparin itself comes from mast cells. Options: add an "imprecise" erratum / leave. Recommendation: leave (common textbook simplification).
+- §25.8 scurvy explained by "lack of adhesion between endothelial cells" (lesson repeats "mauvaise cohésion endothéliale"): the accepted mechanism is defective collagen synthesis. Options: erratum / leave. Recommendation: add a short "imprecise" erratum in a later pass if wanted; not done because the book's wording is an older but not strictly wrong description.
+- §25.7 sickle-cell P50 "≥ 50 mmHg" (lesson and item 0040 why[1]): direction (right shift) is correct, the figure looks high (values around 30–45 mmHg are usually quoted). Could not settle from the source. Recommendation: leave.
+- §25.6 CO half-life: the book's "about 4 h at ambient pressure" is ambiguous (room air vs 100 % O₂ at 1 atm); the lesson reads it as room air, which matches usual figures. Recommendation: leave.
+- §25.2 table: fasting glucose range 2.9–4.8 mmol/L with mean 4.5 looks low/odd (usual 3.9–5.5); the lesson only uses ≈ 4.5. Recommendation: leave.
+- Lesson §6 exam callout reuses the book's anaemia example value (Hb 7.5 g/dL → ≈ 10 mL/dL) as teaching text (no item uses it). Recommendation: leave.
+- No online verification was done; all corrections beyond the book's own internal contradictions are standard physiology/haematology stated from memory.
+
+## physio-34 — Ventilation alvéolaire et échanges gazeux entre les alvéoles et le sang
+
+- §34.7 mean pulmonary arterial pressure "≈ 1.5 kPa (12 mmHg)": slightly low against the book's own 25/8 mmHg (mean ≈ 14 mmHg ≈ 1.8 kPa) and 1.5 kPa = 11.3 mmHg — (a) add an "imprecise" erratum, (b) leave as rounding. Recommendation: leave; lesson keeps the book's value.
+- Item 0024 keeps the book's key (noradrenaline counted as removed) under "Selon le livre" — alternative: drop noradrenaline from `correct` and follow the erratum. Recommendation: keep as is unless the coordinator prefers erratum-based keys.
+- Facts possibly dated: none relied on; nothing verified online.
+- physio-34-0024: a learner who has absorbed the chapter erratum (noradrenaline ≈ 30 % only) may still tick [0,2] as the blind solver did. Options: keep the "selon le livre" key, or drop noradrenaline from `correct` and follow the erratum. Left unchanged (same open point as in the earlier pass).
+
+## physio-40 — Équilibre hydroélectrolytique
+
+- S12 hypermagnesaemia erratum: the ≈ 2 mmol/l symptom threshold is from memory and could not be verified online in this run. Options: keep / soften to "well above the normal range" / drop. Recommendation: keep after a quick check against a clinical reference.
+- S4 salt appetite: the book says animals seek salt "quand ils manquent de nourriture" (when short of food); the lesson says salt-deprived animals seek salt, which is what makes physiological sense and is probably what the original English meant. Not recorded as an erratum because it rests on a guess about the translation. Options: leave / add an "imprecise" erratum. Recommendation: leave.
+- S11 intracellular K⁺ "≈ 100 mmol/l": the lesson keeps the book's figure (with "selon le type cellulaire"); most references give ≈ 140–150 mmol/l for muscle. The book hedges it, so no erratum. Recommendation: leave, or add "(souvent ≈ 140–150 dans le muscle)".
+- §40.5 summary of the book says fainting occurs beyond 20–30 % loss while the text says about 20 %; the lesson teaches ≈ 20 %. Too minor for an erratum. Recommendation: ignore.
+- Box 40.1 class II: the book attributes the raised diastolic pressure to tachycardia (usually explained by vasoconstriction). The lesson only states "diastolique ↑" without the cause. Recommendation: leave.
+
+## physio-49 — La physiologie fœtale et néonatale
+
+- Pulmonary share of flow: §50.2 says 15–25 % of right-ventricular output, the §50.2 summary 20 % of RV output, §50.4 "no more than 20 % of cardiac output" (different denominator). Lesson §1 uses 15–25 % of RV output and §8 "at most 20 % of cardiac output". Options: erratum (inconsistency) / leave. Recommendation: leave — the figures are compatible approximations.
+- Fetal aortic PaO₂: ≈ 20 mmHg (2.6 kPa) in §50.2 vs "normal PaO₂ 3.0 kPa (≈ 23 mmHg)" at term in §50.3. Both kept in the lesson (§4 and §7) as approximate values. Recommendation: no erratum.
+- Key terms say central chemoreceptors are active "towards mid-gestation" whereas the text says from the onset of fetal breathing movements (week 10); key terms say glucose reabsorption is "comparable" to the adult's relative to GFR whereas the text says Tm (GFR-corrected) and threshold are higher. Lesson follows the body text. Recommendation: leave, or add two small "inconsistency" errata if the coordinator wants every text/key-term mismatch recorded.
+- Fig. 50.9 label "Protéine kinase C" (cAMP activates protein kinase A): figure OCR text only, so no erratum per the rules; the lesson flow does not name the kinase.
+- Brown fat "≈ 200 g" in a 3.3 kg newborn (≈ 6 % of body mass) is at the top of usual estimates (2–5 %); kept as the book's figure. Recommendation: leave.
+- Fig. 50.6 caption says RA pressure exceeds LA pressure "although" the lungs are not functional (clearly "as long as") — translation slip, no teaching impact, not recorded.
+
+## physio-04 — Les cellules et les tissus
+
+- S4 exam callout + item 0016 / §4.2 Tay-Sachs — the book says death "usually before age 3"; my recollection is that the infantile form is usually fatal by about 4–5 years. A web search returned only page titles, no readable text, so this is unverified. Options: leave / add an "imprecise" erratum. Recommendation: leave as taught until someone checks a reference.
+- S7 cycle diagram / §4.4 — the book calls S phase "generally short" yet gives it 10–20 h, longer than its own G2 (1–12 h) and M (1–2 h); typical textbook S phase is nearer 6–10 h. The lesson gives the durations without the word "short". Options: leave / inconsistency erratum. Recommendation: leave (wording, not a wrong fact).
+- S12 / §4.6 — the book says "the F1 subcomplex makes ATP by moving protons down their gradient"; strictly the protons pass through F0 and F1 is the catalytic part. The lesson and item 0055 already say it correctly ("F0/F1 lets protons flow back, F1 makes ATP"). Not recorded as an erratum because the book hedges with "in essence". Recommendation: leave.
+- Captions of fig. 4.12 (pseudostratified called panel "(iv)" where figure and text use "(vi)"; panels "(c) and (d)" for (b) and (c)) and fig. 4.15 ("FADH" for FADH₂) — real slips in the caption text, but of no use to a reader of the lesson, which does not reproduce the figures. Not recorded. Recommendation: leave.
+- S1 scale / §4.2 — mitochondrial diameter "about 0.2 μm" (book) is at the low end; 0.5–1 μm is more usual. Kept as the book's value. Recommendation: leave.
+- physio-04-0023 (order, cell crawling): agreed with the key, but the place of "Hydrolyse lente de l'ATP dans le filament" relative to "Fixation au substrat, traction" is not fixed by biology (both follow polymerisation); solved by guess. Possible rewording, not done.
+- physio-04-0006 option 3 (extrinsic proteins anchoring the cell to the extracellular matrix): agreed with the key, but hesitated — matrix anchoring is usually ascribed to integrins (intrinsic). Not changed.

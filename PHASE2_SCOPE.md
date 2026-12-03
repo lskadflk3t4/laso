@@ -40,11 +40,11 @@ Status: ☐ not started · ◐ in progress · ☑ audited
 
 | | Document | Title | Subject | Items | Calc | Self-derived |
 |---|---|---|---|---|---|---|
-| ☐ | `physio-25` | Les propriétés du sang | physiologie | 60 | 7 | 9 |
-| ☐ | `physio-34` | Ventilation alvéolaire et échanges gazeux entre les alvéoles et le sang | physiologie | 26 | 7 | 8 |
-| ☐ | `physio-40` | Équilibre hydroélectrolytique | physiologie | 60 | 7 | 10 |
-| ☐ | `physio-49` | La physiologie fœtale et néonatale | physiologie | 58 | 7 | 10 |
-| ☐ | `physio-04` | Les cellules et les tissus | physiologie | 60 | 6 | 10 |
+| ☑ | `physio-25` | Les propriétés du sang | physiologie | 60 | 7 | 9 |
+| ☑ | `physio-34` | Ventilation alvéolaire et échanges gazeux entre les alvéoles et le sang | physiologie | 26 | 7 | 8 |
+| ☑ | `physio-40` | Équilibre hydroélectrolytique | physiologie | 60 | 7 | 10 |
+| ☑ | `physio-49` | La physiologie fœtale et néonatale | physiologie | 58 | 7 | 10 |
+| ☑ | `physio-04` | Les cellules et les tissus | physiologie | 60 | 6 | 10 |
 | ☐ | `physio-15` | L’oreille et les voies auditives | physiologie | 39 | 6 | 6 |
 | ☐ | `physio-31` | Chapitre 31 — La microcirculation et le système lymphatique | physiologie | 35 | 6 | 6 |
 | ☐ | `physio-07` | Les cellules nerveuses et leurs connexions | physiologie | 56 | 5 | 6 |

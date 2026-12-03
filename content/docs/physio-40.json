@@ -41,9 +41,9 @@
    "de": "Niedriges Volumen: Sympathikus, Renin-Angiotensin-Aldosteron, ADH, Durst; hohes Volumen: ANP und Hemmung dieser Systeme."
   },
   {
-   "fr": "Il faut au moins ≈ 700 ml d'urine et ≈ 1,75 l de boisson par jour en climat tempéré.",
-   "en": "At least ≈ 700 ml of urine and ≈ 1.75 l of drink per day are needed in a temperate climate.",
-   "de": "In gemäßigtem Klima sind mindestens ≈ 700 ml Harn und ≈ 1,75 l Trinkmenge pro Tag nötig."
+   "fr": "En climat tempéré, il faut au moins ≈ 700 ml d'urine par jour et ≈ 1,75 l d'eau au total (boissons + aliments + eau métabolique).",
+   "en": "In a temperate climate at least ≈ 700 ml of urine per day and ≈ 1.75 l of water in total (drinks + food + metabolic water) are needed.",
+   "de": "In gemäßigtem Klima sind mindestens ≈ 700 ml Harn pro Tag und insgesamt ≈ 1,75 l Wasser (Getränke + Nahrung + Oxidationswasser) nötig."
   },
   {
    "fr": "Une perte isotonique (sueur, diarrhée) se remplace par du sel ET de l'eau ; la réhydratation orale utilise le cotransport glucose-sodium.",
@@ -304,7 +304,7 @@
      },
      {
       "t": "formula",
-      "expr": "V = Q injectée / C équilibre",
+      "expr": "V = Q / C",
       "where": [
        {
         "sym": "V",
@@ -528,7 +528,7 @@
        "en": "The two water boundaries",
        "de": "Die beiden Wassergrenzen"
       },
-      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"40\" width=\"150\" height=\"140\" rx=\"12\" class=\"f1\" opacity=\"0.35\"/><rect x=\"225\" y=\"40\" width=\"150\" height=\"140\" rx=\"12\" class=\"f2\" opacity=\"0.35\"/><rect x=\"430\" y=\"40\" width=\"150\" height=\"140\" rx=\"12\" class=\"fl\"/><text class=\"t\" x=\"95\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" data-k=\"pl\"></text><text class=\"t\" x=\"300\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" data-k=\"is\"></text><text class=\"t\" x=\"505\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" data-k=\"ce\"></text><line x1=\"197\" y1=\"40\" x2=\"197\" y2=\"180\" class=\"s\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><line x1=\"402\" y1=\"40\" x2=\"402\" y2=\"180\" class=\"s\" stroke-width=\"3\"/><line x1=\"150\" y1=\"90\" x2=\"245\" y2=\"90\" class=\"s\" stroke-width=\"2\"/><line x1=\"245\" y1=\"130\" x2=\"150\" y2=\"130\" class=\"s\" stroke-width=\"2\"/><line x1=\"355\" y1=\"110\" x2=\"450\" y2=\"110\" class=\"s\" stroke-width=\"2\"/><line x1=\"450\" y1=\"125\" x2=\"355\" y2=\"125\" class=\"s\" stroke-width=\"2\"/><polygon points=\"245,90 235,85 235,95\" class=\"f3\"/><polygon points=\"150,130 160,125 160,135\" class=\"f3\"/><polygon points=\"450,110 440,105 440,115\" class=\"f3\"/><polygon points=\"355,125 365,120 365,130\" class=\"f3\"/><text class=\"tm\" x=\"197\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" data-k=\"st\"></text><text class=\"tm\" x=\"402\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" data-k=\"os\"></text><text class=\"tm\" x=\"197\" y=\"82\" text-anchor=\"middle\" font-size=\"12\">Pc</text><text class=\"tm\" x=\"197\" y=\"148\" text-anchor=\"middle\" font-size=\"12\">πp</text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 230\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"40\" width=\"150\" height=\"140\" rx=\"12\" class=\"f1\" opacity=\"0.35\"/><rect x=\"225\" y=\"40\" width=\"150\" height=\"140\" rx=\"12\" class=\"f2\" opacity=\"0.35\"/><rect x=\"430\" y=\"40\" width=\"150\" height=\"140\" rx=\"12\" class=\"fl\"/><text class=\"t\" x=\"95\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" data-k=\"pl\"></text><text class=\"t\" x=\"300\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" data-k=\"is\"></text><text class=\"t\" x=\"505\" y=\"30\" text-anchor=\"middle\" font-size=\"14\" data-k=\"ce\"></text><line x1=\"197\" y1=\"40\" x2=\"197\" y2=\"180\" class=\"s\" stroke-width=\"3\" stroke-dasharray=\"6 4\"/><line x1=\"402\" y1=\"40\" x2=\"402\" y2=\"180\" class=\"s\" stroke-width=\"3\"/><line x1=\"150\" y1=\"90\" x2=\"245\" y2=\"90\" class=\"s\" stroke-width=\"2\"/><line x1=\"245\" y1=\"130\" x2=\"150\" y2=\"130\" class=\"s\" stroke-width=\"2\"/><line x1=\"355\" y1=\"110\" x2=\"450\" y2=\"110\" class=\"s\" stroke-width=\"2\"/><line x1=\"450\" y1=\"125\" x2=\"355\" y2=\"125\" class=\"s\" stroke-width=\"2\"/><polygon points=\"245,90 235,85 235,95\" class=\"f3\"/><polygon points=\"150,130 160,125 160,135\" class=\"f3\"/><polygon points=\"450,110 440,105 440,115\" class=\"f3\"/><polygon points=\"355,125 365,120 365,130\" class=\"f3\"/><text class=\"tm\" x=\"197\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" data-k=\"st\"></text><text class=\"tm\" x=\"402\" y=\"205\" text-anchor=\"middle\" font-size=\"12\" data-k=\"os\"></text><text class=\"tm\" x=\"172\" y=\"82\" text-anchor=\"middle\" font-size=\"12\">Pc</text><text class=\"tm\" x=\"222\" y=\"148\" text-anchor=\"middle\" font-size=\"12\">πp</text></svg>",
       "labels": {
        "pl": {
         "fr": "Plasma",
@@ -580,22 +580,30 @@
      },
      {
       "t": "formula",
-      "expr": "Osm finale = Osm initiale × V initial / (V initial + V ajouté)",
+      "expr": "Osm₂ = Osm₁ × V₁ / (V₁ + ΔV)",
       "where": [
        {
-        "sym": "Osm",
+        "sym": "Osm₁, Osm₂",
         "text": {
-         "fr": "osmolalité (mOsm/kg), solutés inchangés",
-         "en": "osmolality (mOsm/kg), solutes unchanged",
-         "de": "Osmolalität (mOsm/kg), gelöste Teilchen unverändert"
+         "fr": "osmolalité avant et après (mOsm/kg), solutés inchangés",
+         "en": "osmolality before and after (mOsm/kg), solutes unchanged",
+         "de": "Osmolalität vorher und nachher (mOsm/kg), gelöste Teilchen unverändert"
         }
        },
        {
-        "sym": "V",
+        "sym": "V₁",
         "text": {
-         "fr": "volume d'eau dans lequel l'eau ajoutée se répartit (eau totale si les cellules participent)",
-         "en": "water volume in which the added water spreads (total water if cells take part)",
-         "de": "Wasservolumen, auf das sich das zugeführte Wasser verteilt (Gesamtwasser, wenn die Zellen beteiligt sind)"
+         "fr": "volume d'eau initial dans lequel l'eau ajoutée se répartit (eau totale si les cellules participent)",
+         "en": "initial water volume in which the added water spreads (total water if cells take part)",
+         "de": "anfängliches Wasservolumen, auf das sich das zugeführte Wasser verteilt (Gesamtwasser, wenn die Zellen beteiligt sind)"
+        }
+       },
+       {
+        "sym": "ΔV",
+        "text": {
+         "fr": "volume d'eau ajouté (négatif en cas de perte)",
+         "en": "volume of water added (negative for a loss)",
+         "de": "zugeführtes Wasservolumen (negativ bei Verlust)"
         }
        }
       ],
@@ -603,6 +611,15 @@
        "fr": "Valable quand seule de l'eau est ajoutée ou retirée.",
        "en": "Valid when only water is added or removed.",
        "de": "Gilt, wenn nur Wasser zugeführt oder entzogen wird."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre traite le même cas avec 1 l d'eau et 285 mOsm/kg : il annonce 270 mOsm/kg si l'eau restait dans le LEC (14 → 15 l) et une baisse de seulement 2 mOsm/kg après répartition dans 43 l. Ces chiffres sont faux : 285 × 14/15 = 266 mOsm/kg, et 285 × 42/43 ≈ 278 mOsm/kg, soit une baisse d'environ 7 mOsm/kg. L'idée reste exacte : la baisse est environ trois fois plus faible quand les cellules participent.",
+       "en": "The book works the same case with 1 l of water and 285 mOsm/kg: it gives 270 mOsm/kg if the water stayed in the ECF (14 → 15 l) and a fall of only 2 mOsm/kg after spreading through 43 l. These figures are wrong: 285 × 14/15 = 266 mOsm/kg, and 285 × 42/43 ≈ 278 mOsm/kg, a fall of about 7 mOsm/kg. The idea still holds: the fall is about three times smaller when the cells take part.",
+       "de": "Das Buch rechnet denselben Fall mit 1 l Wasser und 285 mOsm/kg: Es nennt 270 mOsm/kg, falls das Wasser in der EZF bliebe (14 → 15 l), und einen Abfall um nur 2 mOsm/kg nach Verteilung auf 43 l. Diese Zahlen sind falsch: 285 × 14/15 = 266 mOsm/kg und 285 × 42/43 ≈ 278 mOsm/kg, also ein Abfall um etwa 7 mOsm/kg. Der Gedanke bleibt richtig: Der Abfall ist etwa dreimal kleiner, wenn die Zellen beteiligt sind."
       }
      },
      {
@@ -982,17 +999,25 @@
      {
       "t": "p",
       "text": {
-       "fr": "Les pertes par la peau (sans transpiration) et par les poumons forment la perte insensible : on ne peut pas la réduire. Toute restriction de boisson doit donc être compensée par une baisse de la diurèse — mais celle-ci a un plancher. Le rein ne concentre pas l'urine au-delà d'environ 1 250 mOsm/kg et doit éliminer chaque jour 50 à 70 g de solides (surtout NaCl et urée) : il faut au minimum environ 700 ml d'urine par jour. Au total, un adulte de 70 kg doit boire au moins environ 1,75 l/j en climat tempéré ; à la chaleur, la sueur peut ajouter plusieurs litres.",
-       "en": "Losses through skin (without sweating) and lungs make up insensible loss, which cannot be reduced. Any restriction of drinking must therefore be offset by lower urine output — but urine output has a floor. The kidney cannot concentrate urine above about 1,250 mOsm/kg and must excrete 50–70 g of solids daily (mainly NaCl and urea), so at least about 700 ml of urine per day is needed. Overall, a 70 kg adult must drink at least about 1.75 l/day in a temperate climate; in heat, sweat can add several litres.",
-       "de": "Die Verluste über die Haut (ohne Schwitzen) und die Lunge bilden die Perspiratio insensibilis, die nicht reduziert werden kann. Jede Trinkeinschränkung muss daher durch weniger Harn ausgeglichen werden – doch der Harnfluss hat eine Untergrenze. Die Niere konzentriert den Harn nicht über etwa 1 250 mOsm/kg und muss täglich 50–70 g feste Stoffe (v. a. NaCl und Harnstoff) ausscheiden: Mindestens etwa 700 ml Harn pro Tag sind nötig. Insgesamt muss ein 70-kg-Erwachsener in gemäßigtem Klima mindestens etwa 1,75 l/Tag trinken; bei Hitze kann Schweiß mehrere Liter hinzufügen."
+       "fr": "Les pertes par la peau (sans transpiration) et par les poumons forment la perte insensible : on ne peut pas la réduire. Toute restriction de boisson doit donc être compensée par une baisse de la diurèse — mais celle-ci a un plancher. Le rein ne concentre pas l'urine au-delà d'environ 1 250 mOsm/kg et doit éliminer chaque jour 50 à 70 g de solides (surtout NaCl et urée) : il faut au minimum environ 700 ml d'urine par jour. Avec les ≈ 1 100 ml perdus par la peau, les poumons et les fèces, les sorties incompressibles d'un adulte de 70 kg en climat tempéré atteignent environ 1,75 à 1,8 l/j : c'est l'apport minimal d'eau, toutes sources confondues (boissons, aliments, eau métabolique). À la chaleur, la sueur peut ajouter plusieurs litres.",
+       "en": "Losses through skin (without sweating) and lungs make up insensible loss, which cannot be reduced. Any restriction of drinking must therefore be offset by lower urine output — but urine output has a floor. The kidney cannot concentrate urine above about 1,250 mOsm/kg and must excrete 50–70 g of solids daily (mainly NaCl and urea), so at least about 700 ml of urine per day is needed. With the ≈ 1,100 ml lost through skin, lungs and faeces, the unavoidable output of a 70 kg adult in a temperate climate comes to about 1.75–1.8 l/day: this is the minimal water supply from all sources together (drinks, food, metabolic water). In heat, sweat can add several litres.",
+       "de": "Die Verluste über die Haut (ohne Schwitzen) und die Lunge bilden die Perspiratio insensibilis, die nicht reduziert werden kann. Jede Trinkeinschränkung muss daher durch weniger Harn ausgeglichen werden – doch der Harnfluss hat eine Untergrenze. Die Niere konzentriert den Harn nicht über etwa 1 250 mOsm/kg und muss täglich 50–70 g feste Stoffe (v. a. NaCl und Harnstoff) ausscheiden: Mindestens etwa 700 ml Harn pro Tag sind nötig. Zusammen mit den ≈ 1 100 ml über Haut, Lunge und Stuhl betragen die unvermeidbaren Verluste eines 70-kg-Erwachsenen in gemäßigtem Klima etwa 1,75–1,8 l/Tag: Das ist die minimale Wasserzufuhr aus allen Quellen zusammen (Getränke, Nahrung, Oxidationswasser). Bei Hitze kann Schweiß mehrere Liter hinzufügen."
       }
      },
      {
       "t": "formula",
-      "expr": "V urine min = charge osmotique / Uosm max",
+      "expr": "V min = n osm / U max",
       "where": [
        {
-        "sym": "charge osmotique",
+        "sym": "V min",
+        "text": {
+         "fr": "volume d'urine minimal (l/j)",
+         "en": "minimal urine volume (l/day)",
+         "de": "minimale Harnmenge (l/Tag)"
+        }
+       },
+       {
+        "sym": "n osm",
         "text": {
          "fr": "osmoles à excréter par jour",
          "en": "osmoles to excrete per day",
@@ -1000,7 +1025,7 @@
         }
        },
        {
-        "sym": "Uosm max",
+        "sym": "U max",
         "text": {
          "fr": "osmolalité urinaire maximale ≈ 1 250 mOsm/kg",
          "en": "maximal urine osmolality ≈ 1,250 mOsm/kg",
@@ -1012,6 +1037,15 @@
        "fr": "Ex. : 900 mOsm/j ÷ 1 200 mOsm/l = 0,75 l/j.",
        "en": "E.g. 900 mOsm/day ÷ 1,200 mOsm/l = 0.75 l/day.",
        "de": "Bsp.: 900 mOsm/Tag ÷ 1 200 mOsm/l = 0,75 l/Tag."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre écrit qu'il faut « consommer » au moins 1,75 l d'eau par jour. D'après son propre bilan, ce chiffre est le total des sorties minimales (≈ 700 + 500 + 500 + 100 ml). L'eau métabolique en couvre déjà ≈ 500 ml : boissons et aliments ne doivent donc apporter qu'environ 1,3 l/j.",
+       "en": "The book says at least 1.75 l of water must be 'consumed' per day. By its own balance sheet, this figure is the total of the minimal outputs (≈ 700 + 500 + 500 + 100 ml). Metabolic water already covers ≈ 500 ml of it, so drinks and food need to bring only about 1.3 l/day.",
+       "de": "Das Buch schreibt, man müsse mindestens 1,75 l Wasser pro Tag 'aufnehmen'. Nach seiner eigenen Bilanz ist diese Zahl die Summe der Mindestverluste (≈ 700 + 500 + 500 + 100 ml). Das Oxidationswasser deckt davon bereits ≈ 500 ml: Getränke und Nahrung müssen also nur etwa 1,3 l/Tag liefern."
       }
      },
      {
@@ -1880,7 +1914,7 @@
        {
         "fr": "La chute du VEC donne une soif intense (angiotensine II probablement) : on boit davantage.",
         "en": "The fall in ECF volume causes intense thirst (probably angiotensin II): drinking increases.",
-        "de": "Der Abfall des EZV verursacht starken Durst (wahrscheinlich Angiotensin II): Man trinkt mehr."
+        "de": "Der Abfall des EZF-Volumens verursacht starken Durst (wahrscheinlich Angiotensin II): Man trinkt mehr."
        }
       ],
       "ordered": true
@@ -1890,7 +1924,7 @@
       "text": {
        "fr": "Si le saignement est arrêté, le VEC se restaure assez vite. Angiotensine et ADH accélèrent la récupération ; des antagonistes de ces hormones la retardent. Les jours suivants, le foie remplace les protéines plasmatiques, tandis que l'entrée de liquide interstitiel dilue encore l'hémoglobine (hémodilution). Les réticulocytes augmentent pendant les deux premières semaines (production accrue sous l'effet de l'érythropoïétine rénale, libérée en réponse à l'hypoxie tissulaire) ; le nombre de globules rouges revient lentement à la normale en quelques semaines.",
        "en": "If bleeding has stopped, ECF volume recovers fairly quickly. Angiotensin and ADH speed recovery; antagonists of these hormones delay it. Over the following days the liver replaces plasma proteins, while the entry of interstitial fluid further dilutes haemoglobin (haemodilution). Reticulocytes rise during the first two weeks (increased production driven by renal erythropoietin, released in response to tissue hypoxia); the red cell count returns slowly to normal over several weeks.",
-       "de": "Ist die Blutung gestillt, erholt sich das EZV relativ rasch. Angiotensin und ADH beschleunigen die Erholung; Antagonisten dieser Hormone verzögern sie. In den folgenden Tagen ersetzt die Leber die Plasmaproteine, während der Einstrom interstitieller Flüssigkeit das Hämoglobin weiter verdünnt (Hämodilution). Die Retikulozyten steigen in den ersten zwei Wochen (gesteigerte Bildung durch renales Erythropoetin, das bei Gewebehypoxie freigesetzt wird); die Erythrozytenzahl normalisiert sich langsam über einige Wochen."
+       "de": "Ist die Blutung gestillt, erholt sich das EZF-Volumen relativ rasch. Angiotensin und ADH beschleunigen die Erholung; Antagonisten dieser Hormone verzögern sie. In den folgenden Tagen ersetzt die Leber die Plasmaproteine, während der Einstrom interstitieller Flüssigkeit das Hämoglobin weiter verdünnt (Hämodilution). Die Retikulozyten steigen in den ersten zwei Wochen (gesteigerte Bildung durch renales Erythropoetin, das bei Gewebehypoxie freigesetzt wird); die Erythrozytenzahl normalisiert sich langsam über einige Wochen."
       }
      },
      {
@@ -1902,7 +1936,7 @@
       },
       "events": [
        {
-        "date": "minutes",
+        "date": "min",
         "text": {
          "fr": "réflexes sympathiques, vasoconstriction, tachycardie",
          "en": "sympathetic reflexes, vasoconstriction, tachycardia",
@@ -1910,7 +1944,7 @@
         }
        },
        {
-        "date": "heures",
+        "date": "h",
         "text": {
          "fr": "entrée de liquide interstitiel, oligurie, rétention de Na⁺, soif",
          "en": "interstitial fluid shift, oliguria, Na⁺ retention, thirst",
@@ -1926,7 +1960,7 @@
         }
        },
        {
-        "date": "jours",
+        "date": "2–7 d",
         "text": {
          "fr": "le foie remplace les protéines plasmatiques",
          "en": "the liver replaces plasma proteins",
@@ -1934,7 +1968,7 @@
         }
        },
        {
-        "date": "≤ 2 semaines",
+        "date": "≤ 14 d",
         "text": {
          "fr": "pic de réticulocytes (EPO)",
          "en": "reticulocyte peak (EPO)",
@@ -1942,7 +1976,7 @@
         }
        },
        {
-        "date": "semaines",
+        "date": "> 14 d",
         "text": {
          "fr": "globules rouges revenus à la normale",
          "en": "red cells back to normal",
@@ -2258,7 +2292,7 @@
       "text": {
        "fr": "En cas de suspicion de classe IV, on mesure la pression veineuse centrale (PVC) et on observe la réponse à 100–200 ml de soluté salé perfusés rapidement : chez l'hypovolémique, la PVC bouge peu mais la FC baisse et la PA monte. Les brûlures étendues font perdre un liquide riche en protéines, équivalent à du plasma : l'hématocrite monte quand le VEC baisse, et un choc hypovolémique peut survenir, traité par perfusion de plasma.",
        "en": "If class IV is suspected, central venous pressure (CVP) is measured and the response to 100–200 ml of rapidly infused saline is observed: in hypovolaemia, CVP changes little but HR falls and BP rises. Extensive burns cause loss of protein-rich fluid, equivalent to plasma: haematocrit rises as ECF volume falls, and hypovolaemic shock can occur, treated with plasma infusion.",
-       "de": "Bei Verdacht auf Klasse IV misst man den zentralvenösen Druck (ZVD) und beobachtet die Reaktion auf 100–200 ml rasch infundierte Kochsalzlösung: Bei Hypovolämie ändert sich der ZVD kaum, aber die HF sinkt und der Blutdruck steigt. Ausgedehnte Verbrennungen führen zum Verlust proteinreicher Flüssigkeit, gleichwertig mit Plasma: Der Hämatokrit steigt mit fallendem EZV, und ein hypovolämischer Schock kann entstehen, der mit Plasmainfusion behandelt wird."
+       "de": "Bei Verdacht auf Klasse IV misst man den zentralvenösen Druck (ZVD) und beobachtet die Reaktion auf 100–200 ml rasch infundierte Kochsalzlösung: Bei Hypovolämie ändert sich der ZVD kaum, aber die HF sinkt und der Blutdruck steigt. Ausgedehnte Verbrennungen führen zum Verlust proteinreicher Flüssigkeit, gleichwertig mit Plasma: Der Hämatokrit steigt mit fallendem EZF-Volumen, und ein hypovolämischer Schock kann entstehen, der mit Plasmainfusion behandelt wird."
       }
      },
      {
@@ -2541,6 +2575,15 @@
        "fr": "Exemple chiffré (valeurs choisies pour l'exercice) : Pa = 90 mmHg, Pv = 6 mmHg, Ra/Rv = 4 → Pc = (90 + 24)/5 = 22,8 mmHg. Si Pv double à 12 mmHg → Pc = (90 + 48)/5 = 27,6 mmHg. Pc a monté de 4,8 mmHg, soit 80 % de la hausse veineuse (4/5). Avec Pi = −1, πp = 25 et πi = 12 mmHg, Pf passe de 10,8 à 15,6 mmHg : la filtration augmente d'autant, et si la lymphe est débordée l'œdème apparaît.",
        "en": "Worked example (values chosen for the exercise): Pa = 90 mmHg, Pv = 6 mmHg, Ra/Rv = 4 → Pc = (90 + 24)/5 = 22.8 mmHg. If Pv doubles to 12 mmHg → Pc = (90 + 48)/5 = 27.6 mmHg. Pc rose by 4.8 mmHg, i.e. 80% of the venous rise (4/5). With Pi = −1, πp = 25 and πi = 12 mmHg, Pf goes from 10.8 to 15.6 mmHg: filtration rises accordingly, and if lymph is overwhelmed oedema appears.",
        "de": "Rechenbeispiel (für die Übung gewählte Werte): Pa = 90 mmHg, Pv = 6 mmHg, Ra/Rv = 4 → Pc = (90 + 24)/5 = 22,8 mmHg. Verdoppelt sich Pv auf 12 mmHg → Pc = (90 + 48)/5 = 27,6 mmHg. Pc stieg um 4,8 mmHg, also 80 % des Venenanstiegs (4/5). Mit Pi = −1, πp = 25 und πi = 12 mmHg steigt Pf von 10,8 auf 15,6 mmHg: Die Filtration nimmt entsprechend zu, und ist die Lymphe überlastet, entsteht ein Ödem."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Dans l'exemple du livre (Pa 13,3 kPa, Pv 0,67 puis 1,33 kPa), la pression nette de filtration est donnée comme « 1,9 kPa (14 mmHg) » puis « 1,9 kPa (18 mmHg) ». La seconde valeur en kPa est une coquille : (3,73 + 0,2) − (3,5 − 2) = 2,43 kPa ≈ 18 mmHg. Retenir 1,9 → 2,4 kPa (14 → 18 mmHg).",
+       "en": "In the book's example (Pa 13.3 kPa, Pv 0.67 then 1.33 kPa), net filtration pressure is given as '1.9 kPa (14 mmHg)' and then '1.9 kPa (18 mmHg)'. The second kPa value is a slip: (3.73 + 0.2) − (3.5 − 2) = 2.43 kPa ≈ 18 mmHg. Remember 1.9 → 2.4 kPa (14 → 18 mmHg).",
+       "de": "Im Beispiel des Buchs (Pa 13,3 kPa, Pv 0,67 dann 1,33 kPa) wird der effektive Filtrationsdruck mit '1,9 kPa (14 mmHg)' und dann '1,9 kPa (18 mmHg)' angegeben. Der zweite kPa-Wert ist ein Druckfehler: (3,73 + 0,2) − (3,5 − 2) = 2,43 kPa ≈ 18 mmHg. Merke 1,9 → 2,4 kPa (14 → 18 mmHg)."
       }
      },
      {
@@ -2877,7 +2920,7 @@
        "en": "Sites of diuretic action along the nephron",
        "de": "Angriffsorte der Diuretika entlang des Nephrons"
       },
-      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"60\" r=\"28\" class=\"f2\" opacity=\"0.5\"/><path d=\"M108 60 L200 60 L200 250 L240 250 L240 80 L330 80 L330 60 L420 60 L420 270\" class=\"s\" fill=\"none\" stroke-width=\"5\"/><text class=\"tm\" x=\"80\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" data-k=\"glom\"></text><text class=\"t\" x=\"150\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" data-k=\"prox\"></text><text class=\"t\" x=\"150\" y=\"130\" text-anchor=\"middle\" font-size=\"12\" data-k=\"osm\"></text><text class=\"t\" x=\"150\" y=\"150\" text-anchor=\"middle\" font-size=\"12\" data-k=\"ac\"></text><text class=\"t\" x=\"290\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" data-k=\"loop\"></text><text class=\"t\" x=\"375\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" data-k=\"thz\"></text><text class=\"t\" x=\"510\" y=\"180\" text-anchor=\"middle\" font-size=\"12\" data-k=\"ks\"></text><text class=\"tm\" x=\"510\" y=\"200\" text-anchor=\"middle\" font-size=\"12\" data-k=\"cd\"></text><line x1=\"240\" y1=\"200\" x2=\"255\" y2=\"200\" class=\"s\" stroke-width=\"1.5\"/><line x1=\"425\" y1=\"180\" x2=\"455\" y2=\"180\" class=\"s\" stroke-width=\"1.5\"/></svg>",
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"80\" cy=\"60\" r=\"28\" class=\"f2\" opacity=\"0.5\"/><path d=\"M108 60 L200 60 L200 250 L240 250 L240 80 L330 80 L330 60 L420 60 L420 270\" class=\"s\" fill=\"none\" stroke-width=\"5\"/><text class=\"tm\" x=\"80\" y=\"105\" text-anchor=\"middle\" font-size=\"12\" data-k=\"glom\"></text><text class=\"t\" x=\"150\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" data-k=\"prox\"></text><text class=\"t\" x=\"190\" y=\"130\" text-anchor=\"end\" font-size=\"12\" data-k=\"osm\"></text><text class=\"t\" x=\"190\" y=\"150\" text-anchor=\"end\" font-size=\"12\" data-k=\"ac\"></text><text class=\"t\" x=\"260\" y=\"204\" font-size=\"12\" data-k=\"loop\"></text><text class=\"t\" x=\"375\" y=\"45\" text-anchor=\"middle\" font-size=\"12\" data-k=\"thz\"></text><text class=\"t\" x=\"440\" y=\"176\" font-size=\"12\" data-k=\"ks\"></text><text class=\"t\" x=\"440\" y=\"193\" font-size=\"12\" data-k=\"sp\"></text><text class=\"tm\" x=\"432\" y=\"262\" font-size=\"12\" data-k=\"cd\"></text><line x1=\"240\" y1=\"200\" x2=\"255\" y2=\"200\" class=\"s\" stroke-width=\"1.5\"/><line x1=\"424\" y1=\"180\" x2=\"436\" y2=\"180\" class=\"s\" stroke-width=\"1.5\"/></svg>",
       "labels": {
        "glom": {
         "fr": "glomérule",
@@ -2910,14 +2953,19 @@
         "de": "distaler Tubulus: Thiazide"
        },
        "ks": {
-        "fr": "épargneurs de K⁺, spironolactone",
-        "en": "K⁺-sparing, spironolactone",
-        "de": "K⁺-sparend, Spironolacton"
+        "fr": "épargneurs de K⁺ :",
+        "en": "K⁺-sparing:",
+        "de": "kaliumsparend:"
        },
        "cd": {
         "fr": "canal collecteur",
         "en": "collecting duct",
         "de": "Sammelrohr"
+       },
+       "sp": {
+        "fr": "amiloride, spironolactone",
+        "en": "amiloride, spironolactone",
+        "de": "Amilorid, Spironolacton"
        }
       }
      },
@@ -3001,6 +3049,15 @@
         "unit": "mmol/l"
        }
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre place les seuils à < 130 et > 150 mmol/l alors qu'il donne une normale de 135–145 : les valeurs 130–135 et 145–150 ne seraient alors ni normales ni pathologiques. Les définitions usuelles sont hyponatrémie < 135 mmol/l et hypernatrémie > 145 mmol/l ; retenez-les, en sachant que le livre utilise 130 et 150.",
+       "en": "The book sets the thresholds at < 130 and > 150 mmol/l although it gives a normal range of 135–145: values of 130–135 and 145–150 would then be neither normal nor abnormal. The usual definitions are hyponatraemia < 135 mmol/l and hypernatraemia > 145 mmol/l; learn these, knowing that the book uses 130 and 150.",
+       "de": "Das Buch setzt die Grenzwerte bei < 130 und > 150 mmol/l an, obwohl es einen Normbereich von 135–145 nennt: Werte von 130–135 und 145–150 wären dann weder normal noch krankhaft. Üblich sind Hyponatriämie < 135 mmol/l und Hypernatriämie > 145 mmol/l; diese merken, im Wissen, dass das Buch 130 und 150 verwendet."
+      }
      },
      {
       "t": "table",
@@ -3108,6 +3165,15 @@
         }
        ]
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre termine en affirmant que l'envie de boire serait faible au cours d'une hypernatrémie hypovolémique, avec la mention « (hypernatrémie hypervolémique) ». La phrase se contredit. En réalité, toute hypernatrémie donne normalement une soif intense ; la soif ne manque que dans le cas particulier où les osmorécepteurs hypothalamiques sont perdus (ou quand le patient ne peut pas boire).",
+       "en": "The book ends by writing that in hypovolaemic hypernatraemia there is little appetite for water '(hypervolaemic hypernatraemia)'. The sentence contradicts itself. In reality any hypernatraemia normally causes intense thirst; thirst is missing only in the special case where the hypothalamic osmoreceptors are lost (or when the patient cannot drink).",
+       "de": "Das Buch schreibt am Ende, bei hypovolämischer Hypernatriämie bestehe wenig Appetit auf Wasser '(hypervolämische Hypernatriämie)'. Der Satz widerspricht sich. Tatsächlich verursacht jede Hypernatriämie normalerweise starken Durst; er fehlt nur im Sonderfall des Verlusts der hypothalamischen Osmorezeptoren (oder wenn der Patient nicht trinken kann)."
+      }
      },
      {
       "t": "flow",
@@ -3278,6 +3344,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre donne une kaliémie normale de 3,5 à 4,5 mmol/l mais ne définit l'hyperkaliémie qu'au-dessus de 5,0 : les deux bornes ne s'accordent pas. L'intervalle de référence habituel est 3,5–5,0 mmol/l.",
+       "en": "The book gives normal plasma potassium as 3.5–4.5 mmol/l but defines hyperkalaemia only above 5.0: the two limits do not match. The usual reference range is 3.5–5.0 mmol/l.",
+       "de": "Das Buch nennt ein normales Plasmakalium von 3,5–4,5 mmol/l, definiert die Hyperkaliämie aber erst über 5,0: Die beiden Grenzen passen nicht zusammen. Der übliche Referenzbereich ist 3,5–5,0 mmol/l."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Pourquoi l'aldostérone fait perdre du K⁺ : dans le tube distal et le canal collecteur, elle augmente l'absorption de Na⁺ et la sécrétion de K⁺, d'où la fuite urinaire de K⁺ du syndrome de Conn. Les pertes digestives sont riches en K⁺ surtout dans les selles (50 à 100 mmol/l, contre ≈ 10 mmol/l dans le suc gastrique).",
@@ -3342,9 +3417,9 @@
      {
       "t": "p",
       "text": {
-       "fr": "Maladies héréditaires rares, dues à des mutations de canaux ioniques de la jonction neuromusculaire et du muscle squelettique. Des épisodes de faiblesse, voire de paralysie, de certains groupes musculaires durent quelques heures à quelques jours ; le déclencheur fréquent est le repos après un effort intense.",
-       "en": "Rare inherited diseases caused by mutations of ion channels of the neuromuscular junction and skeletal muscle. Episodes of weakness or even paralysis of certain muscle groups last hours to days; a frequent trigger is rest after intense exercise.",
-       "de": "Seltene Erbkrankheiten durch Mutationen von Ionenkanälen der neuromuskulären Endplatte und des Skelettmuskels. Episoden von Schwäche bis Lähmung bestimmter Muskelgruppen dauern Stunden bis Tage; häufiger Auslöser ist Ruhe nach intensiver Belastung."
+       "fr": "Maladies héréditaires rares, dues à des mutations de canaux ioniques de la membrane de la fibre musculaire squelettique. Des épisodes de faiblesse, voire de paralysie, de certains groupes musculaires durent quelques heures à quelques jours ; le déclencheur fréquent est le repos après un effort intense.",
+       "en": "Rare inherited diseases caused by mutations of ion channels in the skeletal muscle fibre membrane. Episodes of weakness or even paralysis of certain muscle groups last hours to days; a frequent trigger is rest after intense exercise.",
+       "de": "Seltene Erbkrankheiten durch Mutationen von Ionenkanälen in der Membran der Skelettmuskelfaser. Episoden von Schwäche bis Lähmung bestimmter Muskelgruppen dauern Stunden bis Tage; häufiger Auslöser ist Ruhe nach intensiver Belastung."
       }
      },
      {
@@ -3425,17 +3500,26 @@
          "de": "Betroffene Kanäle"
         },
         {
-         "fr": "canal sodique Naᵥ1.4 et canal calcique Caᵥ1.1 (tubules T)",
-         "en": "sodium channel Naᵥ1.4 and calcium channel Caᵥ1.1 (T tubules)",
-         "de": "Natriumkanal Naᵥ1.4 und Calciumkanal Caᵥ1.1 (T-Tubuli)"
+         "fr": "canal sodique Naᵥ1.4 (sarcolemme) et canal calcique Caᵥ1.1 (tubules T)",
+         "en": "sodium channel Naᵥ1.4 (sarcolemma) and calcium channel Caᵥ1.1 (T tubules)",
+         "de": "Natriumkanal Naᵥ1.4 (Sarkolemm) und Calciumkanal Caᵥ1.1 (T-Tubuli)"
         },
         {
-         "fr": "canal sodique Naᵥ1.4",
-         "en": "sodium channel Naᵥ1.4",
-         "de": "Natriumkanal Naᵥ1.4"
+         "fr": "canal sodique Naᵥ1.4 (sarcolemme)",
+         "en": "sodium channel Naᵥ1.4 (sarcolemma)",
+         "de": "Natriumkanal Naᵥ1.4 (Sarkolemm)"
         }
        ]
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre écrit que le canal Naᵥ1.4 « se trouve à la jonction neuromusculaire ». C'est imprécis : Naᵥ1.4 est le canal sodique de toute la membrane de la fibre musculaire squelettique (sarcolemme et tubules T), simplement plus dense près de la plaque motrice. Les paralysies périodiques sont des maladies de la membrane musculaire, pas de la synapse.",
+       "en": "The book says the Naᵥ1.4 channel 'is found at the neuromuscular junction'. This is imprecise: Naᵥ1.4 is the sodium channel of the whole skeletal muscle fibre membrane (sarcolemma and T tubules), merely denser near the end-plate. Periodic paralyses are diseases of the muscle membrane, not of the synapse.",
+       "de": "Das Buch schreibt, der Kanal Naᵥ1.4 'befinde sich an der neuromuskulären Endplatte'. Das ist ungenau: Naᵥ1.4 ist der Natriumkanal der gesamten Membran der Skelettmuskelfaser (Sarkolemm und T-Tubuli), nahe der Endplatte nur dichter. Periodische Lähmungen sind Erkrankungen der Muskelmembran, nicht der Synapse."
+      }
      },
      {
       "t": "callout",
@@ -3537,6 +3621,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre situe l'apparition des symptômes dès 1,2 mmol/l, soit à peine au-dessus de la normale. En pratique, une hypermagnésémie aussi légère est en général silencieuse : les signes (hyporéflexie, faiblesse, troubles de conduction) apparaissent habituellement au-delà d'environ 2 mmol/l.",
+       "en": "The book places the onset of symptoms at 1.2 mmol/l, barely above normal. In practice such mild hypermagnesaemia is usually silent: the signs (hyporeflexia, weakness, conduction defects) generally appear above about 2 mmol/l.",
+       "de": "Das Buch setzt den Symptombeginn bei 1,2 mmol/l an, kaum über der Norm. In der Praxis bleibt eine so leichte Hypermagnesiämie meist stumm: Die Zeichen (Hyporeflexie, Schwäche, Leitungsstörungen) treten gewöhnlich erst über etwa 2 mmol/l auf."
+      }
+     },
+     {
       "t": "scale",
       "title": {
        "fr": "Valeurs plasmatiques normales (mmol/l)",
@@ -3621,9 +3714,9 @@
     "de": "EZV-Abfall: renaler Sympathikus, Renin-Angiotensin-Aldosteron, ADH, Durst; EZV-Anstieg: ANP, Hemmung dieser Systeme."
    },
    {
-    "fr": "Diurèse minimale ≈ 700 ml/j ; boire au moins ≈ 1,75 l/j en climat tempéré.",
-    "en": "Minimal urine output ≈ 700 ml/day; drink at least ≈ 1.75 l/day in a temperate climate.",
-    "de": "Minimale Harnmenge ≈ 700 ml/Tag; in gemäßigtem Klima mindestens ≈ 1,75 l/Tag trinken."
+    "fr": "Diurèse minimale ≈ 700 ml/j ; apport d'eau minimal ≈ 1,75 l/j toutes sources confondues en climat tempéré.",
+    "en": "Minimal urine output ≈ 700 ml/day; minimal water supply ≈ 1.75 l/day from all sources in a temperate climate.",
+    "de": "Minimale Harnmenge ≈ 700 ml/Tag; minimale Wasserzufuhr ≈ 1,75 l/Tag aus allen Quellen in gemäßigtem Klima."
    },
    {
     "fr": "Pertes isotoniques (diarrhée, sueur) : remplacer sel ET eau ; réhydratation orale par cotransport glucose-Na⁺.",
@@ -3666,7 +3759,120 @@
     "de": "Normales Magnesium 0,7–1,1 mmol/l: Hypo → Übererregbarkeit, langes QT; Hyper (Niereninsuffizienz) → neuromuskuläre und kardiale Dämpfung."
    }
   ],
-  "errata": []
+  "errata": [
+   {
+    "where": "§40.2 (exemple du litre d'eau bu)",
+    "claim": {
+     "fr": "Pour 1 l d'eau bu par un homme de 70 kg (LEC 14 l, eau totale 42 l, 285 mOsm/kg), le livre annonce 270 mOsm/kg si l'eau restait dans le LEC, et une baisse limitée à 2 mOsm/kg une fois l'eau répartie dans 43 l.",
+     "en": "For 1 l of water drunk by a 70 kg man (ECF 14 l, total water 42 l, 285 mOsm/kg), the book gives 270 mOsm/kg if the water stayed in the ECF, and a fall limited to 2 mOsm/kg once the water has spread through 43 l.",
+     "de": "Für 1 l getrunkenes Wasser bei einem 70-kg-Mann (EZF 14 l, Gesamtwasser 42 l, 285 mOsm/kg) nennt das Buch 270 mOsm/kg, falls das Wasser in der EZF bliebe, und einen auf 2 mOsm/kg begrenzten Abfall nach Verteilung auf 43 l."
+    },
+    "fix": {
+     "fr": "Le calcul donne 285 × 14/15 = 266 mOsm/kg (baisse de 19, pas de 15) dans le LEC seul, et 285 × 42/43 ≈ 278 mOsm/kg après répartition : la baisse est d'environ 7 mOsm/kg, pas 2. Le raisonnement du livre reste juste, seuls les chiffres sont faux.",
+     "en": "The arithmetic gives 285 × 14/15 = 266 mOsm/kg (a fall of 19, not 15) for the ECF alone, and 285 × 42/43 ≈ 278 mOsm/kg after redistribution: a fall of about 7 mOsm/kg, not 2. The book's reasoning is right; only its figures are wrong.",
+     "de": "Die Rechnung ergibt 285 × 14/15 = 266 mOsm/kg (Abfall um 19, nicht 15) für die EZF allein und 285 × 42/43 ≈ 278 mOsm/kg nach Verteilung: ein Abfall um etwa 7 mOsm/kg, nicht 2. Die Überlegung des Buchs stimmt, nur die Zahlen sind falsch."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§40.3 (bilan hydrique, apport minimal)",
+    "claim": {
+     "fr": "Le livre écrit qu'il faut consommer au moins 1,75 l d'eau par jour pour rester en équilibre.",
+     "en": "The book says at least 1.75 l of water must be consumed per day to stay in balance.",
+     "de": "Das Buch schreibt, man müsse mindestens 1,75 l Wasser pro Tag aufnehmen, um im Gleichgewicht zu bleiben."
+    },
+    "fix": {
+     "fr": "D'après son propre tableau, 1,75–1,8 l est le total des sorties minimales (≈ 700 ml d'urine + 500 peau + 500 poumons + 100 fèces). Comme l'eau métabolique en fournit ≈ 500 ml, boissons et aliments ne doivent apporter qu'environ 1,3 l/j.",
+     "en": "By its own table, 1.75–1.8 l is the total of the minimal outputs (≈ 700 ml urine + 500 skin + 500 lungs + 100 faeces). Since metabolic water supplies ≈ 500 ml, drinks and food need to bring only about 1.3 l/day.",
+     "de": "Nach der eigenen Tabelle sind 1,75–1,8 l die Summe der Mindestverluste (≈ 700 ml Harn + 500 Haut + 500 Lunge + 100 Stuhl). Da das Oxidationswasser ≈ 500 ml liefert, müssen Getränke und Nahrung nur etwa 1,3 l/Tag beisteuern."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Encadré 40.2 (exemple pratique)",
+    "claim": {
+     "fr": "Pour une pression capillaire de 3,73 kPa (28 mmHg), le livre donne une pression nette de filtration de « 1,9 kPa (18 mmHg) », soit la même valeur en kPa que pour 3,2 kPa.",
+     "en": "For a capillary pressure of 3.73 kPa (28 mmHg), the book gives a net filtration pressure of '1.9 kPa (18 mmHg)', the same kPa value as for 3.2 kPa.",
+     "de": "Für einen Kapillardruck von 3,73 kPa (28 mmHg) nennt das Buch einen effektiven Filtrationsdruck von '1,9 kPa (18 mmHg)', also denselben kPa-Wert wie bei 3,2 kPa."
+    },
+    "fix": {
+     "fr": "(3,73 + 0,2) − (3,5 − 2) = 2,43 kPa, soit ≈ 18 mmHg. La valeur en mmHg est juste ; la valeur en kPa doit être ≈ 2,4 (le 1,9 est recopié du premier cas).",
+     "en": "(3.73 + 0.2) − (3.5 − 2) = 2.43 kPa, i.e. ≈ 18 mmHg. The mmHg value is right; the kPa value should be ≈ 2.4 (the 1.9 was copied from the first case).",
+     "de": "(3,73 + 0,2) − (3,5 − 2) = 2,43 kPa, also ≈ 18 mmHg. Der mmHg-Wert stimmt; der kPa-Wert muss ≈ 2,4 lauten (die 1,9 stammt aus dem ersten Fall)."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§40.7 (sodium, seuils)",
+    "claim": {
+     "fr": "Le livre donne une natrémie normale de 135–145 mmol/l mais ne parle d'hyponatrémie qu'en dessous de 130 et d'hypernatrémie qu'au-dessus de 150 mmol/l.",
+     "en": "The book gives normal plasma sodium as 135–145 mmol/l but speaks of hyponatraemia only below 130 and of hypernatraemia only above 150 mmol/l.",
+     "de": "Das Buch gibt das normale Plasmanatrium mit 135–145 mmol/l an, spricht aber erst unter 130 von Hyponatriämie und erst über 150 mmol/l von Hypernatriämie."
+    },
+    "fix": {
+     "fr": "Les définitions usuelles suivent les bornes de la normale : hyponatrémie < 135 mmol/l, hypernatrémie > 145 mmol/l. Avec les seuils du livre, les valeurs 130–135 et 145–150 ne seraient ni normales ni pathologiques.",
+     "en": "The usual definitions follow the limits of the normal range: hyponatraemia < 135 mmol/l, hypernatraemia > 145 mmol/l. With the book's thresholds, values of 130–135 and 145–150 would be neither normal nor abnormal.",
+     "de": "Die üblichen Definitionen folgen den Normgrenzen: Hyponatriämie < 135 mmol/l, Hypernatriämie > 145 mmol/l. Mit den Grenzwerten des Buchs wären 130–135 und 145–150 weder normal noch krankhaft."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§40.7 (hypernatrémie hypovolémique, dernière phrase)",
+    "claim": {
+     "fr": "Le livre conclut que l'envie de boire serait faible au cours d'une hypernatrémie hypovolémique, en ajoutant entre parenthèses « hypernatrémie hypervolémique ».",
+     "en": "The book concludes that in hypovolaemic hypernatraemia there is little appetite for water, adding 'hypervolaemic hypernatraemia' in brackets.",
+     "de": "Das Buch schließt, bei hypovolämischer Hypernatriämie bestehe wenig Appetit auf Wasser, und setzt 'hypervolämische Hypernatriämie' in Klammern dahinter."
+    },
+    "fix": {
+     "fr": "La phrase se contredit et ne vaut pas en général : une hypernatrémie stimule normalement fortement la soif (le livre le dit lui-même pour la forme hypervolémique). La soif ne manque que si les osmorécepteurs hypothalamiques sont détruits, ou si le patient ne peut pas boire.",
+     "en": "The sentence contradicts itself and is not true in general: hypernatraemia normally stimulates thirst strongly (the book says so itself for the hypervolaemic form). Thirst is absent only when the hypothalamic osmoreceptors are destroyed, or the patient cannot drink.",
+     "de": "Der Satz widerspricht sich und gilt nicht allgemein: Eine Hypernatriämie regt den Durst normalerweise stark an (das Buch sagt es selbst für die hypervolämische Form). Der Durst fehlt nur, wenn die hypothalamischen Osmorezeptoren zerstört sind oder der Patient nicht trinken kann."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§40.7 (potassium, valeurs normales)",
+    "claim": {
+     "fr": "La kaliémie normale est donnée de 3,5 à 4,5 mmol/l, mais l'hyperkaliémie n'est définie qu'au-dessus de 5,0 mmol/l.",
+     "en": "Normal plasma potassium is given as 3.5–4.5 mmol/l, but hyperkalaemia is defined only above 5.0 mmol/l.",
+     "de": "Das normale Plasmakalium wird mit 3,5–4,5 mmol/l angegeben, die Hyperkaliämie aber erst über 5,0 mmol/l definiert."
+    },
+    "fix": {
+     "fr": "Les deux bornes ne s'accordent pas (4,5–5,0 ne serait ni normal ni élevé). L'intervalle de référence habituel est 3,5–5,0 mmol/l, cohérent avec le seuil d'hyperkaliémie > 5,0.",
+     "en": "The two limits do not match (4.5–5.0 would be neither normal nor raised). The usual reference range is 3.5–5.0 mmol/l, consistent with the hyperkalaemia threshold of > 5.0.",
+     "de": "Die beiden Grenzen passen nicht zusammen (4,5–5,0 wäre weder normal noch erhöht). Der übliche Referenzbereich ist 3,5–5,0 mmol/l, passend zur Hyperkaliämie-Grenze > 5,0."
+    },
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§40.7 (paralysies périodiques, canal Naᵥ1.4)",
+    "claim": {
+     "fr": "Le livre situe le canal sodique Naᵥ1.4 « à la jonction neuromusculaire ».",
+     "en": "The book places the sodium channel Naᵥ1.4 'at the neuromuscular junction'.",
+     "de": "Das Buch verortet den Natriumkanal Naᵥ1.4 'an der neuromuskulären Endplatte'."
+    },
+    "fix": {
+     "fr": "Naᵥ1.4 est le canal sodique voltage-dépendant de la fibre musculaire squelettique : il est réparti sur tout le sarcolemme et les tubules T (il est seulement plus dense près de la plaque motrice). Ces paralysies sont des maladies de la membrane musculaire, pas de la transmission neuromusculaire.",
+     "en": "Naᵥ1.4 is the voltage-gated sodium channel of the skeletal muscle fibre: it is spread over the whole sarcolemma and the T tubules (merely denser near the end-plate). These paralyses are diseases of the muscle membrane, not of neuromuscular transmission.",
+     "de": "Naᵥ1.4 ist der spannungsabhängige Natriumkanal der Skelettmuskelfaser: Er liegt im gesamten Sarkolemm und in den T-Tubuli (nahe der Endplatte nur dichter). Diese Lähmungen sind Erkrankungen der Muskelmembran, nicht der neuromuskulären Übertragung."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§40.7 (hypermagnésémie, seuil des symptômes)",
+    "claim": {
+     "fr": "Le livre indique que les symptômes de l'hypermagnésémie deviennent évidents dès que le magnésium plasmatique dépasse 1,2 mmol/l.",
+     "en": "The book states that symptoms of hypermagnesaemia become obvious once plasma magnesium exceeds 1.2 mmol/l.",
+     "de": "Das Buch gibt an, die Symptome der Hypermagnesiämie würden deutlich, sobald das Plasmamagnesium 1,2 mmol/l übersteigt."
+    },
+    "fix": {
+     "fr": "1,2 mmol/l est à peine au-dessus de la normale (0,7–1,1) et reste en général sans symptôme. Les signes cliniques apparaissent habituellement au-delà d'environ 2 mmol/l ; l'abolition des réflexes et les troubles de conduction surviennent à des valeurs encore plus hautes.",
+     "en": "1.2 mmol/l is barely above normal (0.7–1.1) and is usually symptom-free. Clinical signs generally appear above about 2 mmol/l; loss of reflexes and conduction defects occur at still higher values.",
+     "de": "1,2 mmol/l liegt kaum über der Norm (0,7–1,1) und bleibt meist symptomlos. Klinische Zeichen treten gewöhnlich erst über etwa 2 mmol/l auf; Reflexverlust und Leitungsstörungen bei noch höheren Werten."
+    },
+    "kind": "imprecise"
+   }
+  ]
  },
  "items": [
   {
@@ -3831,9 +4037,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Principe de dilution : la quantité injectée se répartit dans le volume inconnu.",
-    "en": "Dilution principle: the injected amount spreads through the unknown volume.",
-    "de": "Verdünnungsprinzip: Die injizierte Menge verteilt sich im unbekannten Volumen."
+    "fr": "Principe de dilution : la quantité injectée se répartit dans le volume inconnu. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Dilution principle: the injected amount spreads through the unknown volume. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Verdünnungsprinzip: Die injizierte Menge verteilt sich im unbekannten Volumen. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "On injecte 12 mg d'un colorant qui reste dans les vaisseaux. Après mélange, sa concentration plasmatique vaut 4 mg/l (aucune perte urinaire). Quel est le volume plasmatique (en l) ?",
@@ -3861,9 +4067,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Il n'existe pas de marqueur restant uniquement dans les cellules.",
-    "en": "There is no marker confined to cells.",
-    "de": "Es gibt keinen ausschließlich intrazellulären Marker."
+    "fr": "Il n'existe pas de marqueur restant uniquement dans les cellules. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "There is no marker confined to cells. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Es gibt keinen ausschließlich intrazellulären Marker. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Chez un sujet, l'eau tritiée donne une eau totale de 40 l et l'inuline un LEC de 13 l. Quel est le volume du LIC (en l) ?",
@@ -3993,9 +4199,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Comme l'eau entre dans les cellules, la dilution porte sur toute l'eau du corps, pas seulement sur le LEC.",
-    "en": "Because water enters cells, dilution involves all body water, not just the ECF.",
-    "de": "Da Wasser in die Zellen strömt, betrifft die Verdünnung das gesamte Körperwasser, nicht nur die EZF."
+    "fr": "Comme l'eau entre dans les cellules, la dilution porte sur toute l'eau du corps, pas seulement sur le LEC. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Because water enters cells, dilution involves all body water, not just the ECF. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Da Wasser in die Zellen strömt, betrifft die Verdünnung das gesamte Körperwasser, nicht nur die EZF. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un homme a 40 l d'eau totale à 290 mOsm/kg. Il boit 2 l d'eau pure, qui se répartit dans toute l'eau corporelle (solutés inchangés). Quelle est sa nouvelle osmolalité (mOsm/kg) ?",
@@ -4184,9 +4390,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La concentration maximale limite la baisse de la diurèse ; d'où un volume urinaire obligatoire.",
-    "en": "Maximal concentration limits how far urine output can fall, hence an obligatory urine volume.",
-    "de": "Die maximale Konzentration begrenzt die Harnreduktion; daraus folgt eine obligatorische Harnmenge."
+    "fr": "La concentration maximale limite la baisse de la diurèse ; d'où un volume urinaire obligatoire. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Maximal concentration limits how far urine output can fall, hence an obligatory urine volume. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Die maximale Konzentration begrenzt die Harnreduktion; daraus folgt eine obligatorische Harnmenge. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un sujet doit excréter 840 mOsm de solutés par jour et son rein concentre l'urine au maximum à 1 200 mOsm/kg. Quel est le volume minimal d'urine (en ml/j) ?",
@@ -5379,9 +5585,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Classer le choc selon son mécanisme : volume, contenant, obstacle ou pompe.",
-    "en": "Classify shock by mechanism: volume, container, obstruction or pump.",
-    "de": "Schock nach Mechanismus einordnen: Volumen, Gefäßbett, Hindernis oder Pumpe."
+    "fr": "Classer le choc selon son mécanisme : volume, contenant, obstacle ou pompe. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "Classify shock by mechanism: volume, container, obstruction or pump. Answer derived from the course and general knowledge (no worked answer in the book).",
+    "de": "Schock nach Mechanismus einordnen: Volumen, Gefäßbett, Hindernis oder Pumpe. Antwort aus dem Kurs und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Associez chaque situation au type de choc.",
@@ -5396,9 +5602,9 @@
       "de": "Perikardtamponade"
      },
      "right": {
-      "fr": "Choc obstructif",
-      "en": "Obstructive shock",
-      "de": "Obstruktiver Schock"
+      "fr": "Choc obstructif (remplissage du cœur gêné)",
+      "en": "Obstructive shock (cardiac filling hindered)",
+      "de": "Obstruktiver Schock (Herzfüllung behindert)"
      }
     },
     {
@@ -5444,9 +5650,9 @@
       "de": "Massive Lungenembolie"
      },
      "right": {
-      "fr": "Choc obstructif",
-      "en": "Obstructive shock",
-      "de": "Obstruktiver Schock"
+      "fr": "Choc obstructif (retour veineux vers le cœur gauche bloqué)",
+      "en": "Obstructive shock (venous return to the left heart blocked)",
+      "de": "Obstruktiver Schock (Rückstrom zum linken Herzen blockiert)"
      }
     }
    ],
@@ -5544,9 +5750,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La classe I correspond à moins de 15 % du volume sanguin, sans signe de choc.",
-    "en": "Class I is less than 15% of blood volume, without signs of shock.",
-    "de": "Klasse I entspricht weniger als 15 % des Blutvolumens, ohne Schockzeichen."
+    "fr": "La classe I correspond à moins de 15 % du volume sanguin, sans signe de choc. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Class I is less than 15% of blood volume, without signs of shock. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Klasse I entspricht weniger als 15 % des Blutvolumens, ohne Schockzeichen. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un adulte a un volume sanguin de 5,2 l. Quelle perte (en ml) marque la limite supérieure de la classe I (15 %) ?",
@@ -5698,9 +5904,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Comme la résistance précapillaire domine, Pc est plus sensible à Pv qu'on ne le croit : 4/5 d'une hausse veineuse passent au capillaire.",
-    "en": "Because pre-capillary resistance dominates, Pc is more sensitive to Pv than expected: 4/5 of a venous rise reaches the capillary.",
-    "de": "Da der präkapilläre Widerstand überwiegt, reagiert Pc empfindlich auf Pv: 4/5 eines Venenanstiegs erreichen die Kapillare."
+    "fr": "Comme la résistance précapillaire domine, Pc est plus sensible à Pv qu'on ne le croit : 4/5 d'une hausse veineuse passent au capillaire. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Because pre-capillary resistance dominates, Pc is more sensitive to Pv than expected: 4/5 of a venous rise reaches the capillary. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Da der präkapilläre Widerstand überwiegt, reagiert Pc empfindlich auf Pv: 4/5 eines Venenanstiegs erreichen die Kapillare. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Pa = 100 mmHg, Pv = 8 mmHg, Ra/Rv = 4. Calculez la pression capillaire moyenne Pc (mmHg).",
@@ -5728,9 +5934,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Une Pi négative ajoute à la filtration ; πi s'oppose à πp.",
-    "en": "A negative Pi adds to filtration; πi opposes πp.",
-    "de": "Ein negatives Pi verstärkt die Filtration; πi wirkt πp entgegen."
+    "fr": "Une Pi négative ajoute à la filtration ; πi s'oppose à πp. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "A negative Pi adds to filtration; πi opposes πp. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Ein negatives Pi verstärkt die Filtration; πi wirkt πp entgegen. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Pc = 25 mmHg, Pi = −2 mmHg, πp = 26 mmHg, πi = 10 mmHg. Calculez la pression nette de filtration (mmHg).",
@@ -6433,9 +6639,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Hyponatrémie normovolémique + urine concentrée = ADH inappropriée.",
-    "en": "Normovolaemic hyponatraemia + concentrated urine = inappropriate ADH.",
-    "de": "Normovolämische Hyponatriämie + konzentrierter Harn = inadäquates ADH."
+    "fr": "Hyponatrémie normovolémique + urine concentrée = ADH inappropriée. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "Normovolaemic hyponatraemia + concentrated urine = inappropriate ADH. Answer derived from the course and general knowledge (no worked answer in the book).",
+    "de": "Normovolämische Hyponatriämie + konzentrierter Harn = inadäquates ADH. Antwort aus dem Kurs und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Patient non déshydraté, sans œdème, hyponatrémique, avec une urine très concentrée (> 500 mOsm/kg). Quelle est l'hypothèse principale ?",
@@ -6847,9 +7053,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Sans aldostérone : perte de Na⁺, rétention de K⁺, hypovolémie avec urée élevée.",
-    "en": "Without aldosterone: Na⁺ loss, K⁺ retention, hypovolaemia with raised urea.",
-    "de": "Ohne Aldosteron: Na⁺-Verlust, K⁺-Retention, Hypovolämie mit erhöhtem Harnstoff."
+    "fr": "Sans aldostérone : perte de Na⁺, rétention de K⁺, hypovolémie avec urée élevée. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "Without aldosterone: Na⁺ loss, K⁺ retention, hypovolaemia with raised urea. Answer derived from the course and general knowledge (no worked answer in the book).",
+    "de": "Ohne Aldosteron: Na⁺-Verlust, K⁺-Retention, Hypovolämie mit erhöhtem Harnstoff. Antwort aus dem Kurs und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Quel tableau biologique évoque une maladie d'Addison ?",
@@ -6904,6 +7110,459 @@
     }
    ],
    "derived": true
+  },
+  {
+   "id": "physio-40-0061",
+   "chapter": {
+    "fr": "Troubles du sodium",
+    "en": "Sodium disorders",
+    "de": "Natriumstörungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La natrémie mesure un rapport sodium/eau. Les seuils du livre sont 130 et 150 mmol/l ; les seuils usuels sont 135 et 145.",
+    "en": "Plasma sodium measures a sodium-to-water ratio. The book's thresholds are 130 and 150 mmol/l; the usual ones are 135 and 145.",
+    "de": "Das Plasmanatrium misst ein Natrium-Wasser-Verhältnis. Die Grenzwerte des Buchs sind 130 und 150 mmol/l; üblich sind 135 und 145."
+   },
+   "stem": {
+    "fr": "Concernant les repères de natrémie, quelles propositions sont exactes ?",
+    "en": "About plasma sodium landmarks, which statements are correct?",
+    "de": "Welche Aussagen zu den Natrium-Richtwerten treffen zu?"
+   },
+   "options": [
+    {
+     "fr": "La natrémie normale se situe entre 135 et 145 mmol/l.",
+     "en": "Normal plasma sodium lies between 135 and 145 mmol/l.",
+     "de": "Das normale Plasmanatrium liegt zwischen 135 und 145 mmol/l."
+    },
+    {
+     "fr": "Une natrémie de 112 mmol/l est une hyponatrémie sévère.",
+     "en": "A plasma sodium of 112 mmol/l is severe hyponatraemia.",
+     "de": "Ein Plasmanatrium von 112 mmol/l ist eine schwere Hyponatriämie."
+    },
+    {
+     "fr": "Une natrémie de 158 mmol/l est une hypernatrémie.",
+     "en": "A plasma sodium of 158 mmol/l is hypernatraemia.",
+     "de": "Ein Plasmanatrium von 158 mmol/l ist eine Hypernatriämie."
+    },
+    {
+     "fr": "L'hyponatrémie modérée est exceptionnelle chez les patients hospitalisés.",
+     "en": "Moderate hyponatraemia is exceptional in hospital patients.",
+     "de": "Eine mäßige Hyponatriämie ist bei Klinikpatienten eine Ausnahme."
+    },
+    {
+     "fr": "Une hyponatrémie prouve que le sodium total de l'organisme est abaissé.",
+     "en": "Hyponatraemia proves that total body sodium is reduced.",
+     "de": "Eine Hyponatriämie beweist, dass das Gesamtkörpernatrium vermindert ist."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : sévère en dessous de 115 mmol/l.",
+     "en": "True: severe below 115 mmol/l.",
+     "de": "Richtig: schwer unter 115 mmol/l."
+    },
+    {
+     "fr": "Vrai : au-dessus de 150 (seuil du livre) comme de 145 (seuil usuel).",
+     "en": "True: above 150 (book's threshold) and above 145 (usual threshold).",
+     "de": "Richtig: über 150 (Grenzwert des Buchs) wie über 145 (üblicher Grenzwert)."
+    },
+    {
+     "fr": "Faux : elle touche environ 1 patient hospitalisé sur 20.",
+     "en": "False: it affects about 1 hospital patient in 20.",
+     "de": "Falsch: Sie betrifft etwa 1 von 20 Klinikpatienten."
+    },
+    {
+     "fr": "Faux : le déficit est relatif à l'eau ; un excès d'eau suffit (SIAD, insuffisance cardiaque).",
+     "en": "False: the deficit is relative to water; water excess is enough (SIAD, heart failure).",
+     "de": "Falsch: Das Defizit ist relativ zum Wasser; ein Wasserüberschuss genügt (SIAD, Herzinsuffizienz)."
+    }
+   ]
+  },
+  {
+   "id": "physio-40-0062",
+   "chapter": {
+    "fr": "Œdème",
+    "en": "Oedema",
+    "de": "Ödem"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "explain": {
+    "fr": "Avec Ra/Rv = 4, quatre cinquièmes de toute hausse veineuse se retrouvent dans le capillaire : c'est pourquoi une pression veineuse élevée donne si facilement un œdème. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "With Ra/Rv = 4, four fifths of any venous rise reach the capillary: this is why raised venous pressure so readily causes oedema. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Bei Ra/Rv = 4 kommen vier Fünftel jedes Venendruckanstiegs in der Kapillare an: Deshalb führt ein erhöhter Venendruck so leicht zum Ödem. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+   },
+   "prompt": {
+    "fr": "Chez un patient, Ra/Rv = 4. La pression artérielle ne change pas, mais la pression veineuse monte de 10 mmHg (thrombose). De combien de mmHg la pression capillaire moyenne augmente-t-elle ?",
+    "en": "In a patient, Ra/Rv = 4. Arterial pressure does not change, but venous pressure rises by 10 mmHg (thrombosis). By how many mmHg does mean capillary pressure rise?",
+    "de": "Bei einem Patienten ist Ra/Rv = 4. Der arterielle Druck bleibt gleich, der Venendruck steigt aber um 10 mmHg (Thrombose). Um wie viele mmHg steigt der mittlere Kapillardruck?"
+   },
+   "answer": 8,
+   "unit": "mmHg",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Pc = (Pa + Pv × Ra/Rv)/(1 + Ra/Rv). Pa constante → ΔPc = ΔPv × (Ra/Rv)/(1 + Ra/Rv) = 10 × 4/5 = 8 mmHg.",
+    "en": "Pc = (Pa + Pv × Ra/Rv)/(1 + Ra/Rv). Pa constant → ΔPc = ΔPv × (Ra/Rv)/(1 + Ra/Rv) = 10 × 4/5 = 8 mmHg.",
+    "de": "Pc = (Pa + Pv × Ra/Rv)/(1 + Ra/Rv). Pa konstant → ΔPc = ΔPv × (Ra/Rv)/(1 + Ra/Rv) = 10 × 4/5 = 8 mmHg."
+   }
+  },
+  {
+   "id": "physio-40-0063",
+   "chapter": {
+    "fr": "Choc circulatoire",
+    "en": "Circulatory shock",
+    "de": "Kreislaufschock"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Classe IV (> 40 %) : systolique effondrée, tachycardie, peau pâle et froide, quasi-anurie, troubles de conscience ; urgence vitale.",
+    "en": "Class IV (> 40%): collapsed systolic pressure, tachycardia, pale cold skin, near-anuria, impaired consciousness; life-threatening emergency.",
+    "de": "Klasse IV (> 40 %): systolischer Druck stark erniedrigt, Tachykardie, blasse kalte Haut, fast Anurie, Bewusstseinsstörung; lebensbedrohlicher Notfall."
+   },
+   "stem": {
+    "fr": "Un polytraumatisé a perdu environ 45 % de son volume sanguin. Quelles propositions sont exactes ?",
+    "en": "A multiple-trauma patient has lost about 45% of his blood volume. Which statements are correct?",
+    "de": "Ein Polytrauma-Patient hat etwa 45 % seines Blutvolumens verloren. Welche Aussagen treffen zu?"
+   },
+   "options": [
+    {
+     "fr": "Il s'agit d'une hypovolémie de classe IV.",
+     "en": "This is class IV hypovolaemia.",
+     "de": "Es handelt sich um eine Hypovolämie der Klasse IV."
+    },
+    {
+     "fr": "La diurèse est inférieure à 10 ml/h et peut s'arrêter.",
+     "en": "Urine output is below 10 ml/h and may stop.",
+     "de": "Die Diurese liegt unter 10 ml/h und kann versiegen."
+    },
+    {
+     "fr": "La pression systolique est encore normale, seule la différentielle est pincée.",
+     "en": "Systolic pressure is still normal; only pulse pressure is narrowed.",
+     "de": "Der systolische Druck ist noch normal, nur der Pulsdruck ist vermindert."
+    },
+    {
+     "fr": "Sans remplissage urgent, le choc peut vite devenir irréversible.",
+     "en": "Without urgent volume replacement, shock can quickly become irreversible.",
+     "de": "Ohne dringenden Volumenersatz kann der Schock rasch irreversibel werden."
+    },
+    {
+     "fr": "Le patient reste alerte et bien orienté.",
+     "en": "The patient remains alert and well oriented.",
+     "de": "Der Patient bleibt wach und gut orientiert."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : perte > 40 %.",
+     "en": "True: loss > 40%.",
+     "de": "Richtig: Verlust > 40 %."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : c'est le tableau de la classe II ; ici la systolique est très basse.",
+     "en": "False: that is the class II picture; here systolic pressure is very low.",
+     "de": "Falsch: Das ist das Bild der Klasse II; hier ist der systolische Druck sehr niedrig."
+    },
+    {
+     "fr": "Vrai : risque de collapsus circulatoire.",
+     "en": "True: risk of circulatory collapse.",
+     "de": "Richtig: Gefahr des Kreislaufkollapses."
+    },
+    {
+     "fr": "Faux : il est somnolent, confus, parfois inconscient.",
+     "en": "False: he is drowsy, confused, sometimes unconscious.",
+     "de": "Falsch: Er ist somnolent, verwirrt, manchmal bewusstlos."
+    }
+   ]
+  },
+  {
+   "id": "physio-40-0064",
+   "chapter": {
+    "fr": "Osmolalité et volume : deux régulations distinctes",
+    "en": "Osmolality and volume: two separate controls",
+    "de": "Osmolalität und Volumen: zwei getrennte Regelkreise"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les échanges internes (≈ 7–8 l digestifs, ≈ 180 l filtrés) dépassent de loin le bilan externe : un petit défaut de réabsorption déshydrate vite.",
+    "en": "Internal exchanges (≈ 7–8 l in the gut, ≈ 180 l filtered) far exceed the external balance: a small reabsorption defect dehydrates quickly.",
+    "de": "Die inneren Umsätze (≈ 7–8 l im Darm, ≈ 180 l filtriert) übersteigen die äußere Bilanz bei Weitem: Schon ein kleiner Resorptionsdefekt dehydriert rasch."
+   },
+   "stem": {
+    "fr": "Concernant les mouvements d'eau internes de chaque jour, quelles propositions sont exactes ?",
+    "en": "About the body's internal water movements each day, which statements are correct?",
+    "de": "Welche Aussagen zu den täglichen inneren Wasserumsätzen treffen zu?"
+   },
+   "options": [
+    {
+     "fr": "Le tube digestif sécrète puis réabsorbe 7 à 8 l de liquide.",
+     "en": "The gut secretes and then reabsorbs 7 to 8 l of fluid.",
+     "de": "Der Darm sezerniert und resorbiert 7 bis 8 l Flüssigkeit."
+    },
+    {
+     "fr": "Les reins filtrent environ 180 l.",
+     "en": "The kidneys filter about 180 l.",
+     "de": "Die Nieren filtrieren etwa 180 l."
+    },
+    {
+     "fr": "Plus de 99 % du filtrat glomérulaire est réabsorbé.",
+     "en": "More than 99% of the glomerular filtrate is reabsorbed.",
+     "de": "Mehr als 99 % des Glomerulusfiltrats werden resorbiert."
+    },
+    {
+     "fr": "Une baisse de 1 % de la réabsorption rénale changerait à peine la diurèse.",
+     "en": "A 1% fall in renal reabsorption would barely change urine output.",
+     "de": "Ein Rückgang der renalen Resorption um 1 % würde die Diurese kaum verändern."
+    },
+    {
+     "fr": "Ces volumes sont faibles comparés aux 2,6 l du bilan externe.",
+     "en": "These volumes are small compared with the 2.6 l of the external balance.",
+     "de": "Diese Mengen sind klein gegenüber den 2,6 l der äußeren Bilanz."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : 178,5/180 ≈ 99,2 %.",
+     "en": "True: 178.5/180 ≈ 99.2%.",
+     "de": "Richtig: 178,5/180 ≈ 99,2 %."
+    },
+    {
+     "fr": "Faux : 1 % de 178,5 l ≈ 1,8 l d'urine en plus, soit plus du double.",
+     "en": "False: 1% of 178.5 l ≈ 1.8 l of extra urine, more than double.",
+     "de": "Falsch: 1 % von 178,5 l ≈ 1,8 l zusätzlicher Harn, mehr als das Doppelte."
+    },
+    {
+     "fr": "Faux : ils le dépassent très largement.",
+     "en": "False: they exceed it by far.",
+     "de": "Falsch: Sie übersteigen sie bei Weitem."
+    }
+   ]
+  },
+  {
+   "id": "physio-40-0065",
+   "chapter": {
+    "fr": "Hémorragie : réponses selon l'importance de la perte",
+    "en": "Haemorrhage: responses according to the size of the loss",
+    "de": "Blutung: Reaktionen je nach Ausmaß des Verlusts"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Hémorragie : sang total perdu, hématocrite d'abord inchangé. Brûlure : plasma perdu, hématocrite en hausse. Dans les deux cas, il faut rendre un liquide qui reste dans les vaisseaux.",
+    "en": "Haemorrhage: whole blood is lost, haematocrit unchanged at first. Burn: plasma is lost, haematocrit rises. In both cases a fluid that stays in the vessels must be given back.",
+    "de": "Blutung: Vollblut geht verloren, Hämatokrit zunächst unverändert. Verbrennung: Plasma geht verloren, Hämatokrit steigt. In beiden Fällen muss eine Flüssigkeit ersetzt werden, die in den Gefäßen bleibt."
+   },
+   "stem": {
+    "fr": "Concernant le remplissage vasculaire et l'évaluation d'une perte de volume, quelles propositions sont exactes ?",
+    "en": "About volume replacement and the assessment of volume loss, which statements are correct?",
+    "de": "Welche Aussagen zum Volumenersatz und zur Beurteilung eines Volumenverlusts treffen zu?"
+   },
+   "options": [
+    {
+     "fr": "La solution de Hartmann est isotonique et contient du NaCl et du lactate de sodium.",
+     "en": "Hartmann's solution is isotonic and contains NaCl and sodium lactate.",
+     "de": "Hartmann-Lösung ist isoton und enthält NaCl und Natriumlactat."
+    },
+    {
+     "fr": "Un substitut du plasma associe du sérum salé à 0,9 % et un colloïde comme le dextran 70.",
+     "en": "A plasma substitute combines 0.9% saline with a colloid such as dextran 70.",
+     "de": "Ein Plasmaersatz kombiniert 0,9 %ige NaCl-Lösung mit einem Kolloid wie Dextran 70."
+    },
+    {
+     "fr": "Dans les brûlures étendues, l'hématocrite s'élève.",
+     "en": "In extensive burns the haematocrit rises.",
+     "de": "Bei ausgedehnten Verbrennungen steigt der Hämatokrit."
+    },
+    {
+     "fr": "Après une hémorragie aiguë, l'hématocrite chute en quelques minutes.",
+     "en": "After acute haemorrhage the haematocrit falls within minutes.",
+     "de": "Nach akuter Blutung fällt der Hämatokrit innerhalb von Minuten."
+    },
+    {
+     "fr": "Un antagoniste de l'angiotensine accélère la récupération spontanée du volume.",
+     "en": "An angiotensin antagonist speeds spontaneous volume recovery.",
+     "de": "Ein Angiotensinantagonist beschleunigt die spontane Volumenerholung."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : ≈ 0,6 % de NaCl et ≈ 0,32 % de lactate de sodium.",
+     "en": "True: ≈ 0.6% NaCl and ≈ 0.32% sodium lactate.",
+     "de": "Richtig: ≈ 0,6 % NaCl und ≈ 0,32 % Natriumlactat."
+    },
+    {
+     "fr": "Vrai : le colloïde retient le liquide dans les vaisseaux.",
+     "en": "True: the colloid holds the fluid within the vessels.",
+     "de": "Richtig: Das Kolloid hält die Flüssigkeit in den Gefäßen."
+    },
+    {
+     "fr": "Vrai : on perd un liquide proche du plasma, les globules rouges restent.",
+     "en": "True: a plasma-like fluid is lost while the red cells remain.",
+     "de": "Richtig: Plasmaähnliche Flüssigkeit geht verloren, die Erythrozyten bleiben."
+    },
+    {
+     "fr": "Faux : il ne baisse qu'après l'entrée de liquide interstitiel, en 24 à 36 h.",
+     "en": "False: it falls only after interstitial fluid has moved in, over 24 to 36 h.",
+     "de": "Falsch: Er sinkt erst nach dem Einstrom interstitieller Flüssigkeit, in 24 bis 36 h."
+    },
+    {
+     "fr": "Faux : il la retarde, car l'angiotensine favorise la rétention de sodium et la soif.",
+     "en": "False: it delays it, because angiotensin promotes sodium retention and thirst.",
+     "de": "Falsch: Er verzögert sie, denn Angiotensin fördert Natriumretention und Durst."
+    }
+   ]
+  },
+  {
+   "id": "physio-40-0066",
+   "chapter": {
+    "fr": "Œdème",
+    "en": "Oedema",
+    "de": "Ödem"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Sur ≈ 8 l filtrés par jour, environ la moitié est reprise directement par le sang (dans les tissus ou les ganglions) ; l'autre moitié revient par la lymphe, surtout via le canal thoracique et la veine sous-clavière gauche. D'où l'œdème quand la lymphe est bloquée.",
+    "en": "Of ≈ 8 l filtered per day, about half is taken back directly by the blood (in tissues or lymph nodes); the other half returns as lymph, mainly through the thoracic duct into the left subclavian vein. Hence oedema when lymph flow is blocked.",
+    "de": "Von ≈ 8 l, die täglich filtriert werden, nimmt das Blut etwa die Hälfte direkt wieder auf (im Gewebe oder in Lymphknoten); die andere Hälfte kehrt als Lymphe zurück, vor allem über den Ductus thoracicus in die linke V. subclavia. Daher das Ödem bei Lymphstau."
+   },
+   "statement": {
+    "fr": "La quasi-totalité des ≈ 8 l de liquide qui quittent chaque jour les capillaires regagne le sang sous forme de lymphe.",
+    "en": "Almost all of the ≈ 8 l of fluid leaving the capillaries each day returns to the blood as lymph.",
+    "de": "Fast die gesamten ≈ 8 l Flüssigkeit, die täglich die Kapillaren verlassen, kehren als Lymphe ins Blut zurück."
+   },
+   "answer": false
+  },
+  {
+   "id": "physio-40-0067",
+   "chapter": {
+    "fr": "Troubles du potassium et paralysies périodiques",
+    "en": "Potassium disorders and periodic paralyses",
+    "de": "Kaliumstörungen und periodische Lähmungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le K⁺ est surtout intracellulaire ; de petites variations plasmatiques changent l'excitabilité. Urgences : < 2,5 et > 6,5 mmol/l.",
+    "en": "K⁺ is mainly intracellular; small plasma changes alter excitability. Emergencies: < 2.5 and > 6.5 mmol/l.",
+    "de": "K⁺ ist überwiegend intrazellulär; kleine Plasmaänderungen verändern die Erregbarkeit. Notfälle: < 2,5 und > 6,5 mmol/l."
+   },
+   "stem": {
+    "fr": "Concernant le potassium, quelles propositions sont exactes ?",
+    "en": "About potassium, which statements are correct?",
+    "de": "Welche Aussagen zum Kalium treffen zu?"
+   },
+   "options": [
+    {
+     "fr": "La plus grande partie du potassium de l'organisme est dans les cellules.",
+     "en": "Most of the body's potassium is inside cells.",
+     "de": "Der größte Teil des Körperkaliums befindet sich in den Zellen."
+    },
+    {
+     "fr": "Le rapport K⁺ intracellulaire / extracellulaire conditionne le potentiel de membrane.",
+     "en": "The intracellular/extracellular K⁺ ratio governs the membrane potential.",
+     "de": "Das Verhältnis von intra- zu extrazellulärem K⁺ bestimmt das Membranpotenzial."
+    },
+    {
+     "fr": "Une kaliémie de 2,3 mmol/l impose un traitement urgent.",
+     "en": "A plasma potassium of 2.3 mmol/l requires urgent treatment.",
+     "de": "Ein Plasmakalium von 2,3 mmol/l erfordert eine dringende Behandlung."
+    },
+    {
+     "fr": "Une kaliémie de 6,8 mmol/l est une urgence médicale.",
+     "en": "A plasma potassium of 6.8 mmol/l is a medical emergency.",
+     "de": "Ein Plasmakalium von 6,8 mmol/l ist ein medizinischer Notfall."
+    },
+    {
+     "fr": "À volume égal, des vomissements font perdre plus de K⁺ qu'une diarrhée.",
+     "en": "Volume for volume, vomiting loses more K⁺ than diarrhoea.",
+     "de": "Bei gleichem Volumen geht durch Erbrechen mehr K⁺ verloren als durch Durchfall."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai : d'où l'effet des dyskaliémies sur nerfs, muscles et cœur.",
+     "en": "True: hence the effect of potassium disorders on nerves, muscles and heart.",
+     "de": "Richtig: daher die Wirkung von Kaliumstörungen auf Nerven, Muskeln und Herz."
+    },
+    {
+     "fr": "Vrai : hypokaliémie sévère (< 2,5 mmol/l).",
+     "en": "True: severe hypokalaemia (< 2.5 mmol/l).",
+     "de": "Richtig: schwere Hypokaliämie (< 2,5 mmol/l)."
+    },
+    {
+     "fr": "Vrai : au-delà de 6,5 mmol/l, risque d'arrêt cardiaque.",
+     "en": "True: above 6.5 mmol/l there is a risk of cardiac arrest.",
+     "de": "Richtig: Über 6,5 mmol/l droht ein Herzstillstand."
+    },
+    {
+     "fr": "Faux : ≈ 10 mmol/l dans le suc gastrique contre 50 à 100 mmol/l dans les selles.",
+     "en": "False: ≈ 10 mmol/l in gastric juice versus 50 to 100 mmol/l in stools.",
+     "de": "Falsch: ≈ 10 mmol/l im Magensaft gegenüber 50 bis 100 mmol/l im Stuhl."
+    }
+   ]
   }
  ]
 }
