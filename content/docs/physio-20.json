@@ -591,6 +591,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre appelle la TRH « hormone thyréotrope ». Ce nom désigne en fait la TSH (thyréostimuline) de l’antéhypophyse ; la TRH est la thyrolibérine, le tripeptide hypothalamique qui commande la sécrétion de TSH.",
+       "en": "⚠ The book calls TRH \"thyrotrophic hormone\". That name actually denotes TSH (thyrotropin) from the anterior pituitary; TRH is thyroliberin, the hypothalamic tripeptide that drives TSH secretion.",
+       "de": "⚠ Das Buch nennt TRH „thyreotropes Hormon“. Dieser Name bezeichnet jedoch das TSH (Thyreotropin) des Hypophysenvorderlappens; TRH ist das Thyreoliberin, das hypothalamische Tripeptid, das die TSH-Sekretion steuert."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "La chimie détermine le mode de transport. Peptides et catécholamines, hydrosolubles, circulent librement dissous dans le plasma. Stéroïdes et hormones thyroïdiennes, très hydrophobes, voyagent fixés à des protéines plasmatiques : l’albumine, peu spécifique, et des globulines de forte affinité comme la SHBG (hormones sexuelles), la CBG ou transcortine (cortisol) et la TBG (hormones thyroïdiennes).",
@@ -920,7 +929,7 @@
        "en": "Schematic circadian profile of plasma cortisol",
        "de": "Schematisches zirkadianes Profil des Plasmacortisols"
       },
-      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"570\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"30\" stroke-width=\"2\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M80 150 C130 175 170 195 220 205 C260 215 290 225 330 235 C360 238 370 230 390 170 C410 100 430 70 450 70 C480 72 500 110 530 135 L560 145\"/><circle class=\"f3\" cx=\"335\" cy=\"236\" r=\"6\"/><circle class=\"f1\" cx=\"450\" cy=\"70\" r=\"6\"/><text class=\"tm\" x=\"70\" y=\"272\">11 h</text><text class=\"tm\" x=\"190\" y=\"272\">17 h</text><text class=\"tm\" x=\"300\" y=\"272\">03 h</text><text class=\"tm\" x=\"430\" y=\"272\">08 h</text><text class=\"tm\" x=\"530\" y=\"272\">11 h</text><text class=\"t\" x=\"260\" y=\"225\" data-k=\"low\"></text><text class=\"t\" x=\"465\" y=\"62\" data-k=\"peak\"></text><text class=\"t\" x=\"70\" y=\"25\" data-k=\"y\"></text><text class=\"t\" x=\"420\" y=\"295\" data-k=\"x\"></text><text class=\"tm\" x=\"360\" y=\"140\" data-k=\"wake\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"575\" y2=\"250\" stroke-width=\"2\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"35\" stroke-width=\"2\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M80 140 C160 170 240 200 320 222 C360 234 385 240 400 240 C425 240 445 205 465 140 C480 92 492 72 500 72 C520 74 540 100 560 118\"/><circle class=\"f3\" cx=\"400\" cy=\"240\" r=\"6\"/><circle class=\"f1\" cx=\"500\" cy=\"72\" r=\"6\"/><line class=\"s\" x1=\"80\" y1=\"250\" x2=\"80\" y2=\"256\"/><text class=\"tm\" x=\"80\" y=\"272\" text-anchor=\"middle\">11:00</text><line class=\"s\" x1=\"160\" y1=\"250\" x2=\"160\" y2=\"256\"/><text class=\"tm\" x=\"160\" y=\"272\" text-anchor=\"middle\">15:00</text><line class=\"s\" x1=\"240\" y1=\"250\" x2=\"240\" y2=\"256\"/><text class=\"tm\" x=\"240\" y=\"272\" text-anchor=\"middle\">19:00</text><line class=\"s\" x1=\"320\" y1=\"250\" x2=\"320\" y2=\"256\"/><text class=\"tm\" x=\"320\" y=\"272\" text-anchor=\"middle\">23:00</text><line class=\"s\" x1=\"400\" y1=\"250\" x2=\"400\" y2=\"256\"/><text class=\"tm\" x=\"400\" y=\"272\" text-anchor=\"middle\">03:00</text><line class=\"s\" x1=\"480\" y1=\"250\" x2=\"480\" y2=\"256\"/><text class=\"tm\" x=\"480\" y=\"272\" text-anchor=\"middle\">07:00</text><line class=\"s\" x1=\"560\" y1=\"250\" x2=\"560\" y2=\"256\"/><text class=\"tm\" x=\"560\" y=\"272\" text-anchor=\"middle\">11:00</text><text class=\"t\" x=\"300\" y=\"190\" data-k=\"low\"></text><text class=\"t\" x=\"488\" y=\"55\" text-anchor=\"end\" data-k=\"peak\"></text><text class=\"tm\" x=\"478\" y=\"175\" data-k=\"wake\"></text><text class=\"t\" x=\"70\" y=\"25\" data-k=\"y\"></text><text class=\"t\" x=\"320\" y=\"295\" text-anchor=\"middle\" data-k=\"x\"></text></svg>",
       "labels": {
        "low": {
         "fr": "minimum ≈ 3 h",
@@ -1141,7 +1150,22 @@
     "de": "Negative Rückkopplung ist die Regel; positive ist selten (LH-Gipfel, Oxytocin bei der Geburt)."
    }
   ],
-  "errata": []
+  "errata": [
+   {
+    "where": "§20.2 (taille des peptides) et tableau 20.1",
+    "claim": {
+     "fr": "Le livre appelle la TRH hypothalamique « hormone thyréotrope » (§20.2 et tableau 20.1).",
+     "en": "The book calls hypothalamic TRH \"thyrotrophic hormone\" (§20.2 and Table 20.1).",
+     "de": "Das Buch nennt das hypothalamische TRH „thyreotropes Hormon“ (§20.2 und Tabelle 20.1)."
+    },
+    "fix": {
+     "fr": "« Hormone thyréotrope » (thyréostimuline) est le nom de la TSH de l’antéhypophyse ; la TRH est la thyrolibérine, tripeptide hypothalamique qui stimule la sécrétion de TSH.",
+     "en": "\"Thyrotrophic hormone\" (thyrotropin) is the name of anterior pituitary TSH; TRH is thyroliberin, the hypothalamic tripeptide that stimulates TSH secretion.",
+     "de": "„Thyreotropes Hormon“ (Thyreotropin) ist der Name des TSH aus dem Hypophysenvorderlappen; TRH ist das Thyreoliberin, ein hypothalamisches Tripeptid, das die TSH-Sekretion anregt."
+    },
+    "kind": "error"
+   }
+  ]
  },
  "items": [
   {
@@ -1536,9 +1560,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Chaque globuline porte un groupe d’hormones avec une forte affinité ; l’albumine fixe beaucoup d’hormones de façon peu spécifique.",
-    "en": "Each globulin carries one group of hormones with high affinity; albumin binds many hormones with little specificity.",
-    "de": "Jedes Globulin trägt eine Hormongruppe mit hoher Affinität; Albumin bindet viele Hormone wenig spezifisch."
+    "fr": "Chaque globuline porte un groupe d’hormones avec une forte affinité ; l’albumine fixe beaucoup d’hormones de façon peu spécifique. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "Each globulin carries one group of hormones with high affinity; albumin binds many hormones with little specificity. Answer derived from the course and general knowledge (no answer key in the book).",
+    "de": "Jedes Globulin trägt eine Hormongruppe mit hoher Affinität; Albumin bindet viele Hormone wenig spezifisch. Antwort aus dem Kurs und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Associez chaque protéine de transport à son hormone principale.",
@@ -1594,7 +1618,8 @@
       "de": "Viele hydrophobe Hormone, geringe Affinität"
      }
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "physio-20-0009",
@@ -1687,9 +1712,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "L’effet passe par l’expression des gènes, d’où sa latence.",
-    "en": "The effect goes through gene expression, hence its latency.",
-    "de": "Die Wirkung läuft über die Genexpression, daher die Latenz."
+    "fr": "L’effet passe par l’expression des gènes, d’où sa latence. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "The effect goes through gene expression, hence its latency. Answer derived from the course and general knowledge (no answer key in the book).",
+    "de": "Die Wirkung läuft über die Genexpression, daher die Latenz. Antwort aus dem Kurs und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Remettez dans l’ordre l’action génomique d’une hormone stéroïde.",
@@ -1864,9 +1889,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "À chaque demi-vie, la concentration est divisée par deux.",
-    "en": "At each half-life the concentration is halved.",
-    "de": "Mit jeder Halbwertszeit halbiert sich die Konzentration."
+    "fr": "À chaque demi-vie, la concentration est divisée par deux. Exemple numérique original (pas de corrigé dans le livre).",
+    "en": "At each half-life the concentration is halved. Original numerical example (no worked answer in the book).",
+    "de": "Mit jeder Halbwertszeit halbiert sich die Konzentration. Eigenes Zahlenbeispiel (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une hormone a une demi-vie plasmatique de 20 min. Sa sécrétion s’arrête brutalement alors que sa concentration est de 80 ng/mL. Quelle concentration reste-t-il 1 h plus tard (en ng/mL), en supposant une élimination exponentielle ?",
@@ -2101,6 +2126,214 @@
     "de": "Negative Rückkopplung ist die häufigste Form endokriner Regulation."
    },
    "answer": true
+  },
+  {
+   "id": "physio-20-0019",
+   "chapter": {
+    "fr": "Glandes endocrines, hormones et tissus cibles",
+    "en": "Endocrine glands, hormones and target tissues",
+    "de": "Endokrine Drüsen, Hormone und Zielgewebe"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Ces organes ont une autre fonction principale mais sécrètent aussi des hormones : ce sont des tissus endocriniens « non classiques ».",
+    "en": "These organs have another main function but also secrete hormones: they are 'non-classical' endocrine tissues.",
+    "de": "Diese Organe haben eine andere Hauptfunktion, sezernieren aber auch Hormone: Sie sind „nicht-klassische“ endokrine Gewebe."
+   },
+   "prompt": {
+    "fr": "Associez chaque organe ou tissu à une hormone qu’il sécrète.",
+    "en": "Match each organ or tissue to a hormone it secretes.",
+    "de": "Ordnen Sie jedem Organ oder Gewebe ein Hormon zu, das es sezerniert."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Foie",
+      "en": "Liver",
+      "de": "Leber"
+     },
+     "right": {
+      "fr": "Hepcidine",
+      "en": "Hepcidin",
+      "de": "Hepcidin"
+     }
+    },
+    {
+     "left": {
+      "fr": "Plaquettes",
+      "en": "Platelets",
+      "de": "Thrombozyten"
+     },
+     "right": {
+      "fr": "PDGF",
+      "en": "PDGF",
+      "de": "PDGF"
+     }
+    },
+    {
+     "left": {
+      "fr": "Lymphocytes",
+      "en": "Lymphocytes",
+      "de": "Lymphozyten"
+     },
+     "right": {
+      "fr": "Interleukines",
+      "en": "Interleukins",
+      "de": "Interleukine"
+     }
+    },
+    {
+     "left": {
+      "fr": "Tube digestif",
+      "en": "Gut",
+      "de": "Magen-Darm-Trakt"
+     },
+     "right": {
+      "fr": "Sécrétine",
+      "en": "Secretin",
+      "de": "Sekretin"
+     }
+    },
+    {
+     "left": {
+      "fr": "Glande pinéale (épiphyse)",
+      "en": "Pineal gland",
+      "de": "Zirbeldrüse (Epiphyse)"
+     },
+     "right": {
+      "fr": "Mélatonine",
+      "en": "Melatonin",
+      "de": "Melatonin"
+     }
+    }
+   ]
+  },
+  {
+   "id": "physio-20-0020",
+   "chapter": {
+    "fr": "Organisation temporelle de la sécrétion : rythmes et rétrocontrôle",
+    "en": "Temporal organisation of secretion: rhythms and feedback",
+    "de": "Zeitliche Organisation der Sekretion: Rhythmen und Rückkopplung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un rythme circadien dure environ 24 h ; certains suivent l’environnement, d’autres une horloge interne. Le cortisol suit l’ACTH : creux nocturne, montée brusque au réveil.",
+    "en": "A circadian rhythm lasts about 24 h; some follow the environment, others an internal clock. Cortisol follows ACTH: night-time trough, sharp rise on waking.",
+    "de": "Ein zirkadianer Rhythmus dauert etwa 24 h; manche folgen der Umwelt, andere einer inneren Uhr. Cortisol folgt dem ACTH: nächtliches Tief, steiler Anstieg beim Erwachen."
+   },
+   "stem": {
+    "fr": "À propos des rythmes circadiens de la sécrétion hormonale :",
+    "en": "About circadian rhythms of hormone secretion:",
+    "de": "Zu zirkadianen Rhythmen der Hormonsekretion:"
+   },
+   "options": [
+    {
+     "fr": "Certains rythmes sont entretenus par une horloge interne, même sans repère extérieur.",
+     "en": "Some rhythms are maintained by an internal clock, even without external cues.",
+     "de": "Manche Rhythmen werden auch ohne äußere Zeitgeber von einer inneren Uhr aufrechterhalten."
+    },
+    {
+     "fr": "Un rythme circadien a une période d’environ une semaine.",
+     "en": "A circadian rhythm has a period of about one week.",
+     "de": "Ein zirkadianer Rhythmus hat eine Periode von etwa einer Woche."
+    },
+    {
+     "fr": "Le profil du cortisol plasmatique reflète celui de l’ACTH hypophysaire.",
+     "en": "The plasma cortisol profile mirrors that of pituitary ACTH.",
+     "de": "Der Verlauf des Plasmacortisols spiegelt den des hypophysären ACTH."
+    },
+    {
+     "fr": "La cortisolémie augmente brusquement au moment du réveil.",
+     "en": "Plasma cortisol rises sharply at waking.",
+     "de": "Das Plasmacortisol steigt beim Erwachen steil an."
+    },
+    {
+     "fr": "Tous les rythmes hormonaux sont de simples réponses passives à l’alternance lumière-obscurité.",
+     "en": "All hormonal rhythms are mere passive responses to the light–dark cycle.",
+     "de": "Alle Hormonrhythmen sind bloß passive Antworten auf den Hell-Dunkel-Wechsel."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : horloge biologique interne.",
+     "en": "True: internal biological clock.",
+     "de": "Richtig: innere biologische Uhr."
+    },
+    {
+     "fr": "Faux : environ 24 heures.",
+     "en": "False: about 24 hours.",
+     "de": "Falsch: etwa 24 Stunden."
+    },
+    {
+     "fr": "Vrai : l’ACTH commande la sécrétion de cortisol.",
+     "en": "True: ACTH drives cortisol secretion.",
+     "de": "Richtig: ACTH steuert die Cortisolsekretion."
+    },
+    {
+     "fr": "Vrai : minimum vers 3 h, pic entre 7 h et 9 h.",
+     "en": "True: lowest around 3 a.m., peak between 7 and 9 a.m.",
+     "de": "Richtig: Minimum gegen 3 Uhr, Gipfel zwischen 7 und 9 Uhr."
+    },
+    {
+     "fr": "Faux : certains suivent l’environnement, d’autres une horloge interne.",
+     "en": "False: some follow the environment, others an internal clock.",
+     "de": "Falsch: manche folgen der Umwelt, andere einer inneren Uhr."
+    }
+   ]
+  },
+  {
+   "id": "physio-20-0021",
+   "chapter": {
+    "fr": "Nature chimique des hormones et transport sanguin",
+    "en": "Chemical nature of hormones and blood transport",
+    "de": "Chemische Natur der Hormone und Bluttransport"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les hormones thyroïdiennes dérivent de la tyrosine mais sont très hydrophobes : comme les stéroïdes, elles voyagent liées à des protéines (TBG, albumine). Les catécholamines, elles, circulent libres.",
+    "en": "Thyroid hormones derive from tyrosine but are very hydrophobic: like steroids, they travel bound to proteins (TBG, albumin). Catecholamines, by contrast, circulate free.",
+    "de": "Schilddrüsenhormone stammen vom Tyrosin ab, sind aber stark hydrophob: Wie Steroide werden sie proteingebunden transportiert (TBG, Albumin). Katecholamine zirkulieren dagegen frei."
+   },
+   "statement": {
+    "fr": "Bien qu’elles dérivent d’un acide aminé, les hormones thyroïdiennes circulent surtout liées à des protéines plasmatiques, comme les stéroïdes.",
+    "en": "Although they derive from an amino acid, thyroid hormones circulate mainly bound to plasma proteins, like steroids.",
+    "de": "Obwohl sie von einer Aminosäure abstammen, zirkulieren Schilddrüsenhormone wie Steroide überwiegend an Plasmaproteine gebunden."
+   },
+   "answer": true
+  },
+  {
+   "id": "physio-20-0022",
+   "chapter": {
+    "fr": "Nature chimique des hormones et transport sanguin",
+    "en": "Chemical nature of hormones and blood transport",
+    "de": "Chemische Natur der Hormone und Bluttransport"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "derived": true,
+   "explain": {
+    "fr": "Faux : le tripeptide hypothalamique est la TRH (thyrolibérine) ; la TSH (hormone thyréotrope) est une glycoprotéine bien plus grosse sécrétée par l’antéhypophyse. Le livre appelle à tort la TRH « hormone thyréotrope ». Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "False: the hypothalamic tripeptide is TRH (thyroliberin); TSH (thyrotrophic hormone) is a much larger glycoprotein secreted by the anterior pituitary. The book wrongly calls TRH \"thyrotrophic hormone\". Answer derived from the course and general knowledge (no answer key in the book).",
+    "de": "Falsch: Das hypothalamische Tripeptid ist TRH (Thyreoliberin); TSH (thyreotropes Hormon) ist ein viel größeres Glykoprotein aus dem Hypophysenvorderlappen. Das Buch nennt TRH fälschlich „thyreotropes Hormon“. Antwort aus dem Kurs und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
+   },
+   "statement": {
+    "fr": "La TSH (hormone thyréotrope) est un tripeptide sécrété par l’hypothalamus.",
+    "en": "TSH (thyrotrophic hormone) is a tripeptide secreted by the hypothalamus.",
+    "de": "TSH (thyreotropes Hormon) ist ein vom Hypothalamus sezerniertes Tripeptid."
+   },
+   "answer": false
   }
  ]
 }

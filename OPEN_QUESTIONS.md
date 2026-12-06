@@ -386,3 +386,72 @@ None.
 - §6.5 TXA2 — the book says TXA2 is synthesised "from DAG" and calls its self-amplification "autocoïde". Arachidonic acid (via DAG lipase) and COX are the missing intermediates, and "autocrine" is the usual term. The lesson says "le DAG libéré sert à fabriquer le TXA2" and "action autocrine". Options: leave / add "(via l'acide arachidonique et la cyclo-oxygénase)". Recommendation: optional clarification, no erratum (the book's §6.5 already says arachidonic acid can come indirectly from DAG).
 - §6.6 aldosterone latency 2–4 h (book; kept in timeline and item 0042) — other texts often give about 1 h for the onset of the genomic effect. The value depends on the endpoint measured. Recommendation: leave.
 None.
+
+## physio-09 — Chapitre 9 — Introduction au système nerveux
+
+- §9.2 segmental motor innervation — book: S4, S5 and the coccygeal nerve form the "pudendal and coccygeal plexuses". Modern anatomy gives the pudendal nerve/plexus S2–S4 and the coccygeal plexus S4–Co; but some older texts use "pudendal plexus" for roughly the coccygeal plexus (checked online: Wikipedia "Pudendal plexus (nerves)" and "Coccygeal plexus", WebSearch/WebFetch). Lesson table and item 0017 follow the book. Options: leave / add an "imprecise" erratum noting pudendal = S2–S4. Recommendation: add the imprecise erratum if the coordinator wants modern nomenclature; otherwise leave.
+- Table 9.1, XI — book: accessory nerve controls neck and larynx muscles; modern texts attribute laryngeal muscles to the vagus (the "cranial root" of XI joins X). Lesson and item 0010 follow the book. Recommendation: leave (classical description, too fine for first year).
+- §9.3 — book calls astrocytes the most numerous glial cells while giving oligodendrocytes ≈ 75 % of white-matter glia; not contradictory (different scopes), item 0021 follows the book. Recommendation: leave.
+
+## physio-10 — Physiologie du système moteur
+
+- §10.3 muscle spindle size — the book gives a capsule of ≈ 1.5 mm length and ≈ 0.5 mm maximum diameter. Many textbooks give several mm in length (≈ 3–10 mm) and a smaller diameter. Lesson and items follow the book (no item tests the size). Options: leave / add an "imprecise" erratum after checking a reference. Recommendation: leave unless a reference is checked (from memory only).
+- §10.11 nigrostriatal dopamine described as "mainly inhibitory" on striatal neurons. That is the older simplification: dopamine excites the direct (D1) pathway and inhibits the indirect (D2) pathway, and the net effect makes movement easier. The lesson already hedges ("effet décrit comme surtout inhibiteur") and no item tests it. Recommendation: leave, or add a one-line tip on D1/D2 if the coordinator wants that depth.
+- §10.7 — the book says corticospinal lesions in humans cause relatively few obvious deficits (hand weakness + Babinski), while box 10.1 describes upper motor neuron lesions as spastic paralysis. The difference is a pure pyramidal lesion vs a capsular/cortical lesion that also damages extrapyramidal fibres. The lesson gives both, as the book does. Recommendation: leave; a "tip" callout could explain the difference.
+- §10.10 — the vestibular-like syndrome (vertigo, standing difficulty, staggering gait) is attributed to "posterior cerebellum" lesions. Classically this is the flocculonodular lobe (vestibulocerebellum). The lesson keeps "cervelet postérieur". Recommendation: low priority; could add "(lobe floculonodulaire)".
+- §10.7 — "≈ 40 % of corticospinal fibres from the motor cortex": classic texts give ≈ 30 % from M1 (and ≈ 30 % from premotor/SMA). This depends on whether "motor cortex" includes area 6. The lesson and item 0028 follow the book. Recommendation: leave.
+- §10.10 — flocculus and nodulus said to project to the lateral vestibular nucleus (Deiters). The lateral nucleus mainly receives from the vermis; the flocculonodular lobe projects mostly to the medial/superior nuclei. This is too fine for first year. Recommendation: leave.
+- Facts that may have changed since printing: none relied on or added (no epidemiological figures, laws or guidelines).
+
+## physio-11 — Le système nerveux autonome
+
+- Fig. 11.7 legend — says VIP enhances ACh-evoked salivary secretion "by binding to M3 receptors". VIP acts on its own (VPAC) receptors; the phrase may be a translation garble of "potentiates the M3 response". Options: (a) erratum kind error; (b) leave. The lesson only says VIP enhances the ACh effect. Recommendation: leave, no erratum.
+- §11.3 adrenoceptor list — β1 said to relax intestinal sphincters, while the chapter elsewhere says sympathetic activation contracts sphincters (α). Different receptors can act oppositely, so not strictly contradictory; not taught. Recommendation: leave.
+- §11.3 M1 receptors — book places M1 on gastric parietal cells; parietal cells are usually described as M3, with M1 on intramural neurons/ECL cells (a quick online check found papers citing both M1 and M3 on parietal cells). Items 0010/0017 link vagal acid secretion ↔ M1, which stays defensible. Recommendation: leave, no erratum.
+- Table 11.1 — erection attributed to M2 and M3; erection is mainly nitrergic (NO, NANC). Recommendation: leave (table value taught as the book's).
+None.
+
+## physio-13 — Le système somatosensoriel (somesthésie)
+
+- §13.5 descending control: the book calls the nucleus raphe magnus "the largest" of the raphe nuclei; the dorsal raphe nucleus (midbrain) is usually described as the largest serotonergic raphe nucleus, while magnus is the largest of the medullary ones. Options: (a) erratum kind imprecise; (b) leave. Recommendation: leave. The lesson repeats the phrase, but no item tests it.
+- §13.5 trigeminal neuralgia: "tic douloureux de Trousseau". The term "tic douloureux" is classically credited to N. André (1756), and Trousseau described the "névralgie épileptiforme". Options: erratum or leave. Recommendation: leave (eponym usage varies in French teaching; 0047 option 4 keyed true as in the book).
+- Prostate pain route (see the cervix/prostate erratum): kept neutral ("both routes described") because the source can't settle it.
+
+## physio-17 — Les sens chimiques – olfaction et gustation
+
+- Table 17.1 lists "Chlorine" (anglicism for chlore, Cl₂); not used in the lesson, so no erratum recorded. Recommendation: leave.
+- §17.2 E_Cl "+12 mV" in olfactory neurons kept as printed (published estimates vary and cluster near 0 mV, from memory, not verified; the conclusion — Cl⁻ efflux depolarises — are correct). No change recommended.
+
+## physio-18 — Émotion, apprentissage et mémoire
+
+- §18.3 Amygdale — the book says loss of aggression "is also seen after destruction of the septal nuclei". In rats, septal lesions classically cause a (transient) hyperreactivity/"septal rage" syndrome. I partly verified this online (a Springer chapter on "septal hyperreactivity"), but the effect depends on species and on the type of aggression, and long-term effects can include reduced offensive aggression. Options: (a) erratum (imprecise: septal lesions in rodents cause hyperreactivity), (b) leave it. Recommendation: (b), no erratum. The lesson keeps the book's statement, and no item tests it.
+- Encadré 18.1 — "about 10 % of cases are familial". Autosomal-dominant early-onset forms are below about 1–5 %, while a family history is found in a larger share. The figure depends on the definition. Recommendation: leave it (item 0008 option 3 follows the book).
+- none (blind-solve doubts on physio-18-0031 opt 3 « lésions de l'hypothalamus augmentent l'agressivité » settled by source §18 : « des lésions dans ces zones réduisent l'agressivité » → stored False correct)
+
+## physio-20 — Introduction au système endocrinien
+
+- §20.5 — cortisol nadir "around 3 a.m."; many sources put the nadir nearer midnight (≈ 23 h–2 h) — options: add an "imprecise" erratum or keep — recommendation: keep (the book's figure supports it, values vary between studies; not checked online).
+- §20.4 — RIA "now available for all hormones" is dated (routine labs now mostly use non-radioactive immunometric assays and LC-MS/MS for steroids) — options: add an "imprecise" erratum or keep — recommendation: keep (not wrong as written; the book itself mentions chemiluminescence and GC-MS; from memory, not checked online).
+
+## physio-27 — Introduction au système cardiovasculaire
+
+- Table 27.1, muscular artery column — composition sums to 85 % (10 + 40 + 10 + 25) while every other column sums to 100 % — possibly a misprint or a conversion loss; the lesson only uses "smooth muscle ~40 %" — recommendation: no erratum (cannot tell which value is wrong).
+- §27.4 cardiac sympathetic supply "from the superior, middle and inferior cervical ganglia" — anatomy texts also list thoracic cardiac nerves from the upper thoracic ganglia (T1–T4/5); the book's statement is incomplete rather than wrong — recommendation: leave, or add an "imprecise" erratum if the coordinator wants anatomical completeness.
+- §27.3 capillaries described as surrounded by an "adventice" made of "la lame basale" — the basal lamina is an extracellular layer, not an adventitia of connective tissue; the lesson already says only "entourée d’une lame basale" — recommendation: no erratum (wording issue; lesson correct).
+- §27.3 fenestrated capillaries located in "exocrine glands and kidney" — standard lists also give endocrine glands, intestinal mucosa and choroid plexus; not wrong, incomplete — recommendation: leave.
+- Nothing time-sensitive was added or relied on; no online verification needed.
+
+## physio-35 — Le contrôle de la respiration
+
+- §35.5 summary, "a modest reduction (< 5 %) of the partial pressure of oxygen has little effect" — unclear what the 5 % refers to (the book's own example, 15 % O₂ instead of 21 %, is a 6-point drop in FIO₂ and ~30 % drop in PO₂ and still has little effect) — options: leave / add an "imprecise" erratum — recommendation: leave (the lesson teaches the 8 kPa threshold and the 15 % O₂ example, not the "< 5 %").
+- §35.4 carotid body size "about 7 × 5 mm" (kept in the lesson) — anatomy texts usually give a few mm (from memory, not verified online) — recommendation: leave, no erratum.
+- Caption of fig. 35.6b, "normal pH (7.35)" — normal arterial pH is 7.40 (7.35 is the lower limit); experimental figure value, not used in the lesson — recommendation: no erratum.
+- Caption of fig. 35.11, "6.5 kPa (50 mmHg)" — 50 mmHg = 6.7 kPa; rounding only — recommendation: no erratum.
+- none (blind-solve doubt on physio-35-0023 opt 4 « apnée prolongée » settled by source : « Si de l'eau est aspirée dans le larynx, il se produit une apnée prolongée » → stored True correct; note source summary line « eupnée est sous contrôle volontaire » contradicts main text (automatic) — physio-35-0026 follows main text, stored False)
+
+## physio-16 — Le système vestibulaire et le sens de l’équilibre
+
+- §16.4 macular polarity (utricle: outer zone excited towards centre, central zone opposite; saccule: towards edges) — the book's simplification of striola-based polarity; standard texts describe utricular hair cells as facing the striola and saccular ones facing away. Kept as printed (consistent with the standard pattern at this level), no erratum. Recommendation: no change.
+- §16.6 caloric test — book mentions only warm water; clinically warm and cold irrigations are compared (ice water for brain-death testing). Not wrong as stated, so no erratum; could be added as a tip if wanted.
+- §16.5 — book mentions only the lateral vestibulospinal tract (the medial tract also exists). Omission, not an error; left as is.
+- none (physio-16-0017 recomputed in Python: 90 − 30 = 60°, agrees)

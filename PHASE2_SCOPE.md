@@ -85,13 +85,13 @@ Status: ☐ not started · ◐ in progress · ☑ audited
 
 | | Document | Title | Subject | Items | Calc | Self-derived |
 |---|---|---|---|---|---|---|
-| ☐ | `physio-09` | Chapitre 9 — Introduction au système nerveux | physiologie | 21 | 1 | 1 |
-| ☐ | `physio-10` | Physiologie du système moteur | physiologie | 52 | 1 | 1 |
-| ☐ | `physio-11` | Le système nerveux autonome | physiologie | 27 | 1 | 3 |
-| ☐ | `physio-13` | Le système somatosensoriel (somesthésie) | physiologie | 56 | 1 | 3 |
-| ☐ | `physio-17` | Les sens chimiques – olfaction et gustation | physiologie | 19 | 1 | 1 |
-| ☐ | `physio-18` | Émotion, apprentissage et mémoire | physiologie | 28 | 1 | 2 |
-| ☐ | `physio-20` | Introduction au système endocrinien | physiologie | 18 | 1 | 2 |
-| ☐ | `physio-27` | Introduction au système cardiovasculaire | physiologie | 23 | 1 | 1 |
-| ☐ | `physio-35` | Le contrôle de la respiration | physiologie | 22 | 1 | 1 |
-| ☐ | `physio-16` | Le système vestibulaire et le sens de l’équilibre | physiologie | 16 | 0 | 1 |
+| ☑ | `physio-09` | Chapitre 9 — Introduction au système nerveux | physiologie | 21 | 1 | 1 |
+| ☑ | `physio-10` | Physiologie du système moteur | physiologie | 52 | 1 | 1 |
+| ☑ | `physio-11` | Le système nerveux autonome | physiologie | 27 | 1 | 3 |
+| ☑ | `physio-13` | Le système somatosensoriel (somesthésie) | physiologie | 56 | 1 | 3 |
+| ☑ | `physio-17` | Les sens chimiques – olfaction et gustation | physiologie | 19 | 1 | 1 |
+| ☑ | `physio-18` | Émotion, apprentissage et mémoire | physiologie | 28 | 1 | 2 |
+| ☑ | `physio-20` | Introduction au système endocrinien | physiologie | 18 | 1 | 2 |
+| ☑ | `physio-27` | Introduction au système cardiovasculaire | physiologie | 23 | 1 | 1 |
+| ☑ | `physio-35` | Le contrôle de la respiration | physiologie | 22 | 1 | 1 |
+| ☑ | `physio-16` | Le système vestibulaire et le sens de l’équilibre | physiologie | 16 | 0 | 1 |
