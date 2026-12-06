@@ -287,3 +287,37 @@ None. (Blind solve matched the stored key on all 48 items; no item was opened in
 - §24.6 hypoglycaemia threshold — the book defines hypoglycaemia as < 2.5 mmol/l; current clinical practice uses < 3.9 mmol/l (alert) / < 3.0 mmol/l (clinically significant) in diabetics — options: add an "imprecise" erratum or keep the book's value — recommendation: keep (definitions vary by context; 0040 keys the book's value).
 - §24.5 — the book gives 3–4 mmol/l before a meal but calls ≈ 4 mmol/l "slightly below the normal fasting value" — options: erratum (inconsistency) or leave — recommendation: leave, too vague to pin down.
 - Keypoint 1 / summary line 1 still quote the book's 3.5–7.5 mmol/l (the erratum callout sits in §1) — recommendation: keep as the book's value.
+
+## physio-29 — L'électrocardiogramme
+
+- Encadré 29.1 LVH voltage criteria: the book requires both an R > 2.7 mV in V4–V6 AND an S > 3 mV in the right precordial leads; usual criteria differ (e.g. Sokolow–Lyon S V1 + R V5/V6 > 3.5 mV, either sign alone may suffice) — from memory, not verified online. Options: add an "imprecise" erratum / leave. Recommendation: leave (several criteria sets exist; the book's is not clearly wrong).
+- Fig. 29.14 legend says the flutter trace shows "complexes QRS larges"; flutter usually has narrow QRS unless conduction is aberrant. It describes one specific printed trace that cannot be checked. Options: erratum / leave. Recommendation: leave (not used in the lesson).
+- Fig. 29.10 legend places "no man's land" "between −90° and +150°", which is ambiguous about direction; the lesson already says "from −90° to +150° via ±180°". Recommendation: leave.
+- §29.5 lists atrial fibrillation among pacemaker indications (lesson repeats it). In practice pacing in AF is for slow ventricular response or after AV-node ablation. Options: imprecise erratum / leave. Recommendation: leave (statement not wrong as written).
+
+## physio-42 — Chapitre 42 — La peau et la thermorégulation
+
+- §42.11 transferrin erratum — rests on general knowledge (apotransferrin is bacteriostatic; iron or iron-saturated transferrin raises virulence) and could not be confirmed against the English original. Options: keep as "imprecise" / downgrade to a neutral note / drop. Recommendation: keep.
+- §42.3 nails erratum — "modified hair" may be the original author's deliberate simplification. Options: keep / drop. Recommendation: keep (low cost, the fix is standard histology).
+- §42.5 sweat-gland secretion "inhibited by ouabain and amiloride" — amiloride acts mainly on duct Na⁺ reabsorption (ENaC), not on the secretory coil. The lesson keeps the book's wording; it is not recorded as an erratum because the claim cannot be settled from the source. Recommendation: leave, or add an "imprecise" erratum after checking a physiology reference.
+- §42.2 MSH "secreted by the anterior pituitary" — acceptable for humans (POMC processing in the anterior lobe; pars intermedia rudimentary). Recommendation: leave.
+
+## physio-44 — Le tractus gastro-intestinal
+
+- §44.9 basal pancreatic HCO₃⁻ "80–100 mmol/L" (watch-list second half) — several textbooks give lower basal values (well under 80 mmol/L at low flow), but the figures vary between sources and species and the book's numbers are internally consistent (80–100 basal vs ≈ 140 maximal) — options: keep / add an "imprecise" erratum — recommendation: keep as is (lesson teaches the book value), unless the coordinator has a reference value.
+- §44.8 MMC period "every 70–90 min" — many sources give ≈ 90–120 min — recommendation: keep (book value, used in KP8 and items 0035), no erratum.
+- §44.3 vitamin B12 after gastrectomy — book: lifelong IM injections; today high-dose oral B12 is also used — handled in the 0014 why; recommendation: no erratum (the book's statement is not wrong).
+
+## physio-45 — Le foie et la vésicule biliaire
+
+- §45.4 vs table 45.2 — bile volume 600–1000 ml/day in text vs 250–1100 ml/day in the table — overlapping ranges, not a clear error — recommendation: leave (lesson uses 600–1000).
+- §45.6 albumin called "the smallest" plasma protein — true only among the major fractions (transthyretin, RBP are smaller) — recommendation: leave, common textbook simplification.
+- §45.3 "≈ 5 mmHg (0,6 kPa)" — exact 0.67 kPa — recommendation: leave (given as approximate).
+
+## physio-50 — La physiologie de l'os et le contrôle de la croissance
+
+- §51.2 composition: "60 % hydroxyapatite … et 25 % du tissu restant est du collagène … eau ≈ 15 %, le reste étant cellules et protéines". Read as 25 % of total, the three figures already sum to 100 % (nothing left for cells/proteins); read as 25 % of the remaining 40 % (= 10 %), it is consistent but implausibly low for collagen. Lesson scale and item 0007 use 60/25/15. Options: inconsistency erratum / leave. Recommendation: leave (approximate figures; collagen ≈ 90 % of an organic fraction of ≈ 25 % by weight is physiologically reasonable).
+- §51.8 cancer figures (> 250 000 new cases/yr in the UK, ≈ 400 000 in France, ≈ 20 % of people in wealthy countries die of cancer): dated. From memory (NOT verified online) the UK is now ≈ 385 000/yr and France ≈ 430 000/yr, and cancer causes ≈ 25–30 % of deaths in high-income countries. "More than 250 000" is still literally true. Recommendation: leave, or add an "imprecise (outdated)" erratum after online verification.
+- §51.3 remodelling rates (≈ 5 %/yr cortical, 10–20 %/yr trabecular): classic values are closer to 2–5 % and ≈ 25 %; book's figures are within textbook spread. Recommendation: leave.
+- §51.3 exercise sentence in the book ("normal exercise helps maintain bone density but does not significantly affect density") is self-contradictory as worded; lesson already phrases it coherently (maintains without increasing). Recommendation: no erratum.
+- §51.3 "les ostéoclastes dans l'œuf" (translation slip for "in the bud") — no teaching impact, not recorded.

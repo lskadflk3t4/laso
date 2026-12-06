@@ -60,11 +60,11 @@ Status: ☐ not started · ◐ in progress · ☑ audited
 | ☑ | `physio-46` | Nutrition et contrôle de la prise alimentaire | physiologie | 42 | 5 | 6 |
 | ☑ | `physio-14` | L'œil et les voies optiques | physiologie | 54 | 4 | 4 |
 | ☑ | `physio-24` | Le pancréas endocrine et la régulation de la glycémie | physiologie | 42 | 4 | 7 |
-| ☐ | `physio-29` | L'électrocardiogramme | physiologie | 37 | 4 | 5 |
-| ☐ | `physio-42` | Chapitre 42 — La peau et la thermorégulation | physiologie | 59 | 4 | 5 |
-| ☐ | `physio-44` | Le tractus gastro-intestinal | physiologie | 60 | 4 | 4 |
-| ☐ | `physio-45` | Le foie et la vésicule biliaire | physiologie | 44 | 4 | 5 |
-| ☐ | `physio-50` | La physiologie de l'os et le contrôle de la croissance | physiologie | 60 | 4 | 5 |
+| ☑ | `physio-29` | L'électrocardiogramme | physiologie | 37 | 4 | 5 |
+| ☑ | `physio-42` | Chapitre 42 — La peau et la thermorégulation | physiologie | 59 | 4 | 5 |
+| ☑ | `physio-44` | Le tractus gastro-intestinal | physiologie | 60 | 4 | 4 |
+| ☑ | `physio-45` | Le foie et la vésicule biliaire | physiologie | 44 | 4 | 5 |
+| ☑ | `physio-50` | La physiologie de l'os et le contrôle de la croissance | physiologie | 60 | 4 | 5 |
 
 ## Batch 5 — Physiology, few calculations
 
