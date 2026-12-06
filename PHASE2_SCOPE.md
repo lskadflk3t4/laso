@@ -70,16 +70,16 @@ Status: ☐ not started · ◐ in progress · ☑ audited
 
 | | Document | Title | Subject | Items | Calc | Self-derived |
 |---|---|---|---|---|---|---|
-| ☐ | `physio-19` | Cortex cérébral, sommeil et rythmes circadiens | physiologie | 41 | 3 | 5 |
-| ☐ | `physio-21` | L’hypophyse et l’hypothalamus | physiologie | 34 | 3 | 5 |
-| ☐ | `physio-22` | Les glandes thyroïde et parathyroïdes | physiologie | 47 | 3 | 4 |
-| ☐ | `physio-26` | Défense contre l’infection : le système immunitaire | physiologie | 57 | 3 | 4 |
-| ☐ | `physio-43` | Chapitre 43 — Introduction au système digestif | physiologie | 29 | 3 | 4 |
-| ☐ | `physio-12` | Principes généraux de physiologie sensorielle | physiologie | 21 | 2 | 2 |
-| ☐ | `physio-23` | Les glandes surrénales | physiologie | 29 | 2 | 3 |
-| ☐ | `physio-36` | Mécanismes de défense pulmonaire et maladies du système respiratoire | physiologie | 29 | 2 | 3 |
-| ☐ | `physio-01` | Qu'est-ce que la physiologie ? | physiologie | 39 | 1 | 3 |
-| ☐ | `physio-06` | Principes de la signalisation cellulaire | physiologie | 48 | 1 | 1 |
+| ☑ | `physio-19` | Cortex cérébral, sommeil et rythmes circadiens | physiologie | 41 | 3 | 5 |
+| ☑ | `physio-21` | L’hypophyse et l’hypothalamus | physiologie | 34 | 3 | 5 |
+| ☑ | `physio-22` | Les glandes thyroïde et parathyroïdes | physiologie | 47 | 3 | 4 |
+| ☑ | `physio-26` | Défense contre l’infection : le système immunitaire | physiologie | 57 | 3 | 4 |
+| ☑ | `physio-43` | Chapitre 43 — Introduction au système digestif | physiologie | 29 | 3 | 4 |
+| ☑ | `physio-12` | Principes généraux de physiologie sensorielle | physiologie | 21 | 2 | 2 |
+| ☑ | `physio-23` | Les glandes surrénales | physiologie | 29 | 2 | 3 |
+| ☑ | `physio-36` | Mécanismes de défense pulmonaire et maladies du système respiratoire | physiologie | 29 | 2 | 3 |
+| ☑ | `physio-01` | Qu'est-ce que la physiologie ? | physiologie | 39 | 1 | 3 |
+| ☑ | `physio-06` | Principes de la signalisation cellulaire | physiologie | 48 | 1 | 1 |
 
 ## Batch 6 — Physiology, fewest calculations
 

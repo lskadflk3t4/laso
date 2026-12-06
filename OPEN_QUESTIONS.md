@@ -321,3 +321,68 @@ None. (Blind solve matched the stored key on all 48 items; no item was opened in
 - §51.3 remodelling rates (≈ 5 %/yr cortical, 10–20 %/yr trabecular): classic values are closer to 2–5 % and ≈ 25 %; book's figures are within textbook spread. Recommendation: leave.
 - §51.3 exercise sentence in the book ("normal exercise helps maintain bone density but does not significantly affect density") is self-contradictory as worded; lesson already phrases it coherently (maintains without increasing). Recommendation: no erratum.
 - §51.3 "les ostéoclastes dans l'œuf" (translation slip for "in the bud") — no teaching impact, not recorded.
+
+## physio-19 — Cortex cérébral, sommeil et rythmes circadiens
+
+- Fig. 19.5 caption — says the right-hand image ("chapeau") is ignored in the spoken answer, while the text puts CHAPEAU in the LEFT visual field. Options: (a) caption error (droite ↔ gauche), (b) "right" refers to a viewpoint not stated. The figure itself is garbled OCR, so it cannot settle this. Recommendation: no erratum; the lesson follows the text (left field → right hemisphere → not spoken).
+- §19.4 Wada test — the book's "quelques secondes ou plusieurs minutes, selon que la parole est localisée ou pas du côté injecté" can be read in respective order (seconds if speech is on that side), which would be backwards. The lesson teaches the physiological reading (long arrest = speech hemisphere). Recommendation: no erratum (wording ambiguous rather than wrong).
+
+## physio-21 — L’hypophyse et l’hypothalamus
+
+- Table 21.1 / §21.5 — prolactin given as 198 aa and POMC (pre-pro) as 265 aa; human mature PRL is usually given as 199 aa and human pre-POMC as 267 aa (265 is the bovine figure) — options: add "imprecise" errata or keep — recommendation: keep (textbooks vary; not checked online; no item depends on them).
+- §21.7 — α subunit described as the "effector region" activating adenylate cyclase — current view is that both subunits contact the receptor (α glycosylation matters for signalling) — the lesson already hedges ("serait"); 0007 card states it plainly — recommendation: leave as the course's teaching.
+
+## physio-22 — Les glandes thyroïde et parathyroïdes
+
+- §22.2 Troubles / lesson §8 — the book says TSH "and possibly TRH" are monitored; TRH is not measured in routine practice — options: imprecise erratum or leave — recommendation: leave (hedged "parfois" in the lesson; low exam impact).
+- §22.2 Iodine — "minimal requirement ≈ 75 μg/day" vs WHO recommended intake 150 μg/day for adults (from memory) — options: erratum or leave — recommendation: leave (minimum need and recommended intake are different notions).
+- §22.3 Other hormones — oestrogen therapy presented as slowing postmenopausal osteoporosis; menopausal hormone therapy is no longer first-line for osteoporosis alone — options: imprecise erratum or leave — recommendation: leave (statement is physiologically true).
+
+## physio-26 — Défense contre l’infection : le système immunitaire
+
+- §26.5 eosinophils said to secrete "perforines" (lesson §6 and table repeat it): eosinophils are better known for pore-forming cationic protein (ECP) than for perforin. Options: erratum / leave. Recommendation: leave (not clear-cut; no item depends on it).
+- §26.6 rheumatoid arthritis "the most common autoimmune disease (~1 %)" (lesson §9 repeats it): debatable (autoimmune thyroiditis is often cited as more common). Recommendation: leave.
+- §26.8 self-tolerance: T cells reacting with "unchanged self MHC" are destroyed (lesson §17, item 0053 option 0 keyed true): simplified; negative selection removes cells reacting strongly to self MHC + self peptide, while weak recognition of self MHC is required (positive selection). Options: imprecise erratum + reword 0053 / leave. Recommendation: leave for first-year level, or add a short "imprecise" erratum in a later pass.
+- §26.5 complement: "C3 convertase cleaves C5" once C3b binds — strictly the C3 convertase + C3b forms a C5 convertase. Recommendation: leave (lesson says "the convertase cuts C5", acceptable).
+- §26.5 mannose/fucose "not normally present" on mammalian cells (lesson §7): simplification (mammalian glycans contain mannose but not in the repeated exposed patterns MBL binds). Recommendation: leave; lesson already says "in repeated patterns".
+- §26.8 lupus complexes cause "acute" renal failure: lupus nephritis can be acute or chronic. Recommendation: leave.
+
+## physio-43 — Chapitre 43 — Introduction au système digestif
+
+- Fig. 43.2 caption, which sits inside a `<!-- picture text -->` block, speaks of a four-level basic organisation, while the text and summary list five layers (the muscularis counted as two). This is not recorded as an erratum because it rests on OCR figure text only. Options: leave / add a tip that the classic histology count is four tunics (mucosa, submucosa, muscularis externa, serosa). Recommendation: leave. The lesson already groups the two muscle layers as the muscularis externa.
+- §43.3 "jusqu'à 70 % des fibres splanchniques sont afférentes" — this is higher than the ≈ 50 % often quoted, but I could not settle it from the source. Recommendation: leave as the book's figure.
+- §43.3 the inhibitory transmitter list (NO, ATP, GABA, NPY) leaves out VIP, a classic inhibitory co-transmitter (the book lists VIP only among the short-loop transmitters). Recommendation: leave. It is an omission, not an error.
+
+## physio-12 — Principes généraux de physiologie sensorielle
+
+- §12.2 adaptation, Merkel endings: the book says these slowly adapting receptors "show 'on' and 'off' responses" yet fall silent right after removal, while two sentences earlier "on/off" signalling is the hallmark of rapidly adapting receptors. Options: (a) erratum (kind inconsistency); (b) leave. The lesson avoids the wording (Merkel = sustained pressure, continuous intensity) and item 0023 tests only the uncontroversial part (silent after removal). Recommendation: leave, no erratum.
+- §12.2 fig. 12.3 caption mentions 200 ms flashes for a "brief flash" experiment; could not verify against the original paper and it is not taught. Recommendation: leave.
+None.
+
+## physio-23 — Les glandes surrénales
+
+- §Transport du cortisol — 70–80 % on transcortin + ≈ 15 % on albumin implies 5–15 % free, but the book says 5–10 %. Options: (a) leave as approximate figures; (b) add an "inconsistency" erratum. Recommendation: (a). These are rounded values, and the commonly cited free fraction (~5–10 %) is right.
+- §Corticosurrénale, zone proportions (glomerulosa ≈ 10 %, reticularis ≈ 15 %) — several references give the reverse (≈ 15 % / ≈ 10 %). The source cannot settle it, so it was kept as printed. Recommendation: leave unless the English original shows a translation swap.
+None.
+
+## physio-36 — Mécanismes de défense pulmonaire et maladies du système respiratoire
+
+- §36.3 mucoviscidose — the book says Na⁺ and Cl⁻ secretion are reduced; the classic airway model stresses reduced Cl⁻ secretion plus Na⁺ hyper-absorption (ENaC) — options: leave / add erratum — recommendation: leave (Na⁺ does follow Cl⁻ paracellularly, so not clearly wrong at this level).
+- §36.3 asthme — the book keeps vital capacity "normal" during an attack; in severe attacks VC is often reduced as RV rises — recommendation: leave (book statement is a reasonable simplification; lesson and item 0007 follow it).
+- §36.3 emphysème/BPCO comparison table — shows FEV₁/PEF "↓" vs "↓↓" in asthma attack, which may suggest COPD is milder; the book says COPD FEV₁ is "markedly" low — recommendation: optional tweak to "↓ (durable)", left unchanged as not a factual error.
+None.
+
+## physio-01 — Qu'est-ce que la physiologie ?
+
+- §1.5 Claude Bernard "1857" (kept) — sources date the milieu intérieur idea anywhere from 1849/1854–57 lectures to 1865/1878 publications — recommendation: leave, convention-dependent, no erratum.
+- §1.2 paraffin section thickness "10–20 μm" (kept in lesson flow and summary) — routine paraffin sections for light microscopy are usually ~3–10 μm; 10–20 μm is more typical of cryostat sections — recommendation: leave (technique-dependent), or add an "imprecise" erratum if the coordinator wants it.
+- §1.3 table 1.1 efferent example "vessels carrying blood away from the hypothalamus" (not used in the lesson) — likely the hypophyseal portal vessels; odd but not clearly wrong — recommendation: no erratum.
+- §1.4 the question "Comment les aliments sont-ils ingérés ?" is listed among the respiratory-system questions (belongs to digestion; possibly a layout/conversion slip) — not taught under respiration in the lesson — recommendation: no erratum.
+None.
+
+## physio-06 — Principes de la signalisation cellulaire
+
+- Table 6.1 / lesson S2 catalytic receptors — the book says insulin raises glucose uptake by liver, fat and muscle. Hepatic glucose entry (GLUT2) is not insulin-dependent; insulin acts on the liver mainly by promoting glucose trapping and storage. The lesson's sentence "Son activation … accélère l'entrée du glucose" follows the book. Options: leave / add an imprecise erratum / reword as "in muscle and fat". Recommendation: reword to muscle and fat in a later pass. Low priority: it is a simplification, not a contradiction.
+- §6.5 TXA2 — the book says TXA2 is synthesised "from DAG" and calls its self-amplification "autocoïde". Arachidonic acid (via DAG lipase) and COX are the missing intermediates, and "autocrine" is the usual term. The lesson says "le DAG libéré sert à fabriquer le TXA2" and "action autocrine". Options: leave / add "(via l'acide arachidonique et la cyclo-oxygénase)". Recommendation: optional clarification, no erratum (the book's §6.5 already says arachidonic acid can come indirectly from DAG).
+- §6.6 aldosterone latency 2–4 h (book; kept in timeline and item 0042) — other texts often give about 1 h for the onset of the genomic effect. The value depends on the endpoint measured. Recommendation: leave.
+None.
