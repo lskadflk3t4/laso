@@ -122,7 +122,15 @@ const u = k => (UI[S.lang]||UI.fr)[k] ?? UI.fr[k];
 const T = o => o == null ? '' : (typeof o === 'string' ? o : (o[S.lang] || o.fr || o.en || ''));
 const H = o => { const m = esc(T(o)); return (S.fr2 && S.lang !== 'fr' && o && o.fr && o.fr !== o[S.lang]) ? m + `<span class="gl" lang="fr">${esc(o.fr)}</span>` : m; };
 const saveProg = () => store.set('l3.prog.v1', S.prog);
-const record = (id, ok) => { const p = S.prog[id] || {n:0, ok:0}; p.n++; if (ok) p.ok++; p.last = ok ? 1 : 0; p.t = Date.now(); S.prog[id] = p; saveProg(); };
+// spaced repetition: box 0–6; right answers push the next review further out, a wrong one resets it
+const SR_DAYS = [0, 1, 3, 7, 14, 30, 60], DAY = 864e5;
+const record = (id, ok) => { const p = S.prog[id] || {n:0, ok:0}; p.n++; if (ok) p.ok++; p.last = ok ? 1 : 0; p.t = Date.now();
+  p.b = ok ? Math.min(6, (p.b ?? (p.n > 1 ? 1 : 0)) + 1) : 0; p.d = p.t + (p.b ? SR_DAYS[p.b] * DAY : 10 * 6e4);
+  S.prog[id] = p; saveProg(); };
+const dueAt = p => p.d ?? (p.t || 0) + (p.last === 1 ? DAY : 0);
+let ALLIDS = null;
+const dueIds = () => { ALLIDS ||= new Set(S.cat.docs.flatMap(d => d.ids || [])); const now = Date.now();
+  return Object.keys(S.prog).filter(id => ALLIDS.has(id) && dueAt(S.prog[id]) <= now).sort((a, b) => dueAt(S.prog[a]) - dueAt(S.prog[b])); };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const pct = x => Math.round(x * 100) + '%';
 const docMastery = d => { if (!d.n) return 0; let k = 0; for (const id of (S.cat.docItems[d.i] || [])) if (S.prog[id]?.last === 1) k++; return k / d.n; };
@@ -218,7 +226,7 @@ function showHome(){
   const bookLib = (S.cat.books || []).map(b => { const ds = docsOfBook(b.id); if (!ds.length) return '';
     const n = ds.reduce((a, d) => a + d.n, 0), m = ds.reduce((a, d) => a + docMastery(d) * d.n, 0) / (n || 1);
     return `<details class="bookbox"><summary><span class="t">${esc(b.title)}</span><span class="pct">${ds.length} ${u('chaptersOf')} · ${n} ${u('items')} · ${pct(m)}</span></summary><div class="listcol">${ds.map(docLine).join('')}</div></details>`; }).join('');
-  const nCh = S.cat.docs.filter(d => d.lesson).length;
+  const nCh = S.cat.docs.filter(d => d.lesson).length, nDue = dueIds().length;
   app.innerHTML = `
   <section class="band hero hero2">
     <div class="hero-t"><h1>LASO</h1><p>${esc(u('tag'))}</p></div>
@@ -232,6 +240,7 @@ function showHome(){
   ${mapHTML()}
   <div class="modes">
     <button class="mode main" data-mode="mixed"><strong>${u('mixed')}</strong><span>${u('mixedD')}</span></button>
+    <button class="mode due" data-mode="due"><strong>${esc(xu('due'))} · ${nDue}</strong><span>${esc(nDue ? xu('dueD') : xu('dueNone'))}</span></button>
     <button class="mode" data-mode="new"><strong>${u('new')}</strong><span>${u('newD')}</span></button>
     <button class="mode" data-mode="errors"><strong>${u('errors')}</strong><span>${u('errorsD')}</span></button>
     <button class="mode" data-mode="exam"><strong>${u('exam')}</strong><span>${u('examD')}</span></button>
@@ -241,7 +250,12 @@ function showHome(){
   <div id="sres"></div>
   <section class="sec"><h2>${u('subjects')}</h2><div class="subj">${subjCards}</div></section>
   ${bookLib ? `<section class="sec"><h2>${u('books')}</h2><p class="muted" style="margin:-6px 0 12px">${esc(u('booksD'))}</p>${bookLib}</section>` : ''}
-  <section class="sec"><h2>${u('library')} · ${u('courses')}</h2>${lib}<p class="small" style="margin-top:24px"><button class="btn" id="reset">${u('reset')}</button></p></section>`;
+  <section class="sec"><h2>${u('library')} · ${u('courses')}</h2>${lib}</section>
+  <section class="sec backup"><h2>${esc(xu('backup'))}</h2><p class="muted" style="margin:-4px 0 12px">${esc(xu('backupD'))}</p>
+    <div class="row"><button class="btn p" id="bsave" title="${esc(xu('saveD'))}">⤓ ${esc(xu('save'))}</button>
+    <label class="btn" style="cursor:pointer">⤒ ${esc(xu('load'))}<input type="file" id="bload" accept=".json,application/json" hidden></label></div>
+    <p class="small" style="margin-top:18px"><button class="btn" id="reset">${u('reset')}</button></p></section>`;
+  $('#bload').onchange = e => { const f = e.target.files[0]; if (f) importProgress(f); };
   app.onclick = homeClick;
   mountMap();
   $('#sf').onsubmit = e => { e.preventDefault(); doSearch($('#q').value); };
@@ -257,7 +271,10 @@ async function homeClick(e){
   if (b.id === 'reset') return (b.parentElement.innerHTML = `${esc(u('resetQ'))} <button class="btn" data-yes="1">${u('yes')}</button> <button class="btn" data-no="1">${u('no')}</button>`);
   if (b.dataset.yes){ S.prog = {}; S.read = {}; saveProg(); store.set('l3.read.v1', {}); return showHome(); }
   if (b.dataset.no) return showHome();
+  if (b.id === 'bsave') return exportProgress();
   const m = b.dataset.mode; if (!m) return;
+  if (m === 'due'){ const ids = dueIds(); if (!ids.length) return toast(xu('dueNone')); await withLoading(loadAll);
+    return startDrill(ids.map(id => S.byId.get(id)).filter(Boolean).slice(0, 30), {title: xu('due'), back: 'home'}); }
   if (m === 'errors' || m === 'exam' || m === 'errata') return go(m);
   await withLoading(loadAll);
   let pool = [...S.byId.values()];
@@ -670,6 +687,26 @@ function showEnd(){
 }
 addEventListener('popstate', () => { if (D.active && location.hash !== '#drill'){ D.active = false; clearInterval(D.tick); } });
 
+/* ---------- progress backup (file) ---------- */
+function exportProgress(){
+  const data = {app: 'laso', v: 1, saved: new Date().toISOString(), prog: S.prog, read: S.read,
+    prefs: {lang: S.lang, fr2: S.fr2, theme: store.get('l3.theme', 'auto'), examSubs: store.get('l3.examSubs', null), examN: store.get('l3.examN', null), examCols: store.get('l3.examCols', null)}};
+  const url = URL.createObjectURL(new Blob([JSON.stringify(data)], {type: 'application/json'}));
+  const a = document.createElement('a'); a.href = url; a.download = `laso-progression-${new Date().toISOString().slice(0, 10)}.json`;
+  document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+async function importProgress(file){
+  let data; try { data = JSON.parse(await file.text()); } catch (e) { return toast(xu('badFile')); }
+  if (!data || data.app !== 'laso' || typeof data.prog !== 'object') return toast(xu('badFile'));
+  let n = 0;
+  for (const [id, p] of Object.entries(data.prog)){ if (!p || typeof p !== 'object') continue; const cur = S.prog[id]; if (!cur || (p.t || 0) > (cur.t || 0)){ S.prog[id] = p; n++; } }
+  for (const [id, r] of Object.entries(data.read || {})) S.read[id] = Object.assign({}, r, S.read[id]);
+  saveProg(); store.set('l3.read.v1', S.read);
+  toast(xu('loaded').replace('{n}', n)); if (S.view === showHome) showHome();
+}
+// ask the browser not to evict our storage (progress lives in localStorage / IndexedDB)
+try { navigator.storage?.persist?.(); } catch (e) {}
+
 /* ---------- home: neural-network map of the whole content ---------- */
 const MU = {
   fr:{title:"La carte de tes cours",hint:"Chaque neurone est un chapitre, relié à sa matière. Les synapses relient des chapitres de matières différentes qui enseignent les mêmes notions. Rempli = maîtrisé.",
@@ -686,6 +723,19 @@ const MU = {
     book:"Buch",course:"Kurs",tapAgain:"Nochmal tippen zum Öffnen",map:"Neuronale Karte des Inhalts",reset:"Alles zeigen"}
 };
 const mu = k => (MU[S.lang] || MU.fr)[k];
+const XU = {
+  fr:{due:"À revoir aujourd'hui",dueD:"Les questions qui reviennent juste avant que tu les oublies",dueNone:"Rien à revoir pour l'instant — reviens demain ou fais une révision mixte.",
+    save:"Sauvegarder ma progression",saveD:"Télécharge un fichier avec toutes tes réponses (à garder ou à ouvrir sur un autre appareil).",load:"Restaurer depuis un fichier",
+    loaded:"Progression restaurée : {n} questions.",badFile:"Ce fichier n'est pas une sauvegarde LASO.",backup:"Ta progression",backupD:"Elle reste dans ce navigateur. Sauvegarde-la de temps en temps : effacer les données du site ou changer d'appareil la ferait disparaître."},
+  en:{due:"Due today",dueD:"Questions brought back just before you would forget them",dueNone:"Nothing due right now — come back tomorrow or do a mixed review.",
+    save:"Save my progress",saveD:"Downloads a file with all your answers (keep it, or open it on another device).",load:"Restore from a file",
+    loaded:"Progress restored: {n} questions.",badFile:"This file is not a LASO backup.",backup:"Your progress",backupD:"It stays in this browser. Save it now and then: clearing site data or changing device would erase it."},
+  de:{due:"Heute fällig",dueD:"Fragen kommen zurück, kurz bevor du sie vergessen würdest",dueNone:"Gerade nichts fällig — komm morgen wieder oder mach eine gemischte Wiederholung.",
+    save:"Fortschritt sichern",saveD:"Lädt eine Datei mit all deinen Antworten herunter (aufbewahren oder auf einem anderen Gerät öffnen).",load:"Aus Datei wiederherstellen",
+    loaded:"Fortschritt wiederhergestellt: {n} Fragen.",badFile:"Diese Datei ist keine LASO-Sicherung.",backup:"Dein Fortschritt",backupD:"Er bleibt in diesem Browser. Sichere ihn ab und zu: Websitedaten löschen oder Gerätewechsel würde ihn löschen."}
+};
+const xu = k => (XU[S.lang] || XU.fr)[k];
+
 const NET = {data: null, q: '', sel: null};
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
