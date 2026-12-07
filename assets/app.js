@@ -209,7 +209,6 @@ const docsOfBook = id => S.cat.docs.filter(d => isBook(d) && d.book.id === id);
 function showHome(){
   S.view = showHome; scrollTo(0, 0);
   const t = totals();
-  const rows = S.cat.subjects.filter(s => docsOf(s).length).map(s => `<div class="srow"><button data-sub="${s}">${esc(T(SUBN[s]))}</button><div class="bub">${docsOf(s).map(d => `<button data-d="${d.id}" style="--m:${docMastery(d).toFixed(3)}" title="${esc(T(d.title))}" aria-label="${esc(T(d.title))} · ${pct(docMastery(d))}"></button>`).join('')}</div></div>`).join('');
   const subjCards = S.cat.subjects.map(s => {
     const ds = S.cat.docs.filter(d => d.subject === s), n = ds.reduce((a, d) => a + d.n, 0), m = ds.reduce((a, d) => a + docMastery(d) * d.n, 0) / (n || 1);
     const ch = ds.filter(d => d.lesson).length;
@@ -221,19 +220,16 @@ function showHome(){
     return `<details class="bookbox"><summary><span class="t">${esc(b.title)}</span><span class="pct">${ds.length} ${u('chaptersOf')} · ${n} ${u('items')} · ${pct(m)}</span></summary><div class="listcol">${ds.map(docLine).join('')}</div></details>`; }).join('');
   const nCh = S.cat.docs.filter(d => d.lesson).length;
   app.innerHTML = `
-  <section class="band hero">
-    <div><h1>LASO</h1><p>${esc(u('tag'))}</p>
-      <div class="stats">
-        <div class="stat"><b>${S.cat.docs.length}</b><span>${u('docs')}</span></div>
-        <div class="stat"><b>${nCh}</b><span>${u('chapters')}</span></div>
-        <div class="stat"><b>${t.n.toLocaleString()}</b><span>${u('items')}</span></div>
-        <div class="stat"><b>${t.done ? pct(t.ok / t.done) : '–'}</b><span>${u('acc')}</span></div>
-      </div></div>
-    <div class="sheet" aria-label="${esc(u('sheet'))}">
-      <div class="sheet-h"><span>${esc(u('sheet'))}</span><span>${esc(u('sheetHint'))}</span></div>${rows}
-      <div class="legend"><span class="bub"><button style="--m:0"></button></span>0% <span class="bub"><button style="--m:.5"></button></span>50% <span class="bub"><button style="--m:1"></button></span>100% ${esc(u('mastery'))}</div>
+  <section class="band hero hero2">
+    <div class="hero-t"><h1>LASO</h1><p>${esc(u('tag'))}</p></div>
+    <div class="stats">
+      <div class="stat"><b>${S.cat.docs.length}</b><span>${u('docs')}</span></div>
+      <div class="stat"><b>${nCh}</b><span>${u('chapters')}</span></div>
+      <div class="stat"><b>${t.n.toLocaleString()}</b><span>${u('items')}</span></div>
+      <div class="stat"><b>${t.done ? pct(t.ok / t.done) : '–'}</b><span>${u('acc')}</span></div>
     </div>
   </section>
+  ${mapHTML()}
   <div class="modes">
     <button class="mode main" data-mode="mixed"><strong>${u('mixed')}</strong><span>${u('mixedD')}</span></button>
     <button class="mode" data-mode="new"><strong>${u('new')}</strong><span>${u('newD')}</span></button>
@@ -247,6 +243,7 @@ function showHome(){
   ${bookLib ? `<section class="sec"><h2>${u('books')}</h2><p class="muted" style="margin:-6px 0 12px">${esc(u('booksD'))}</p>${bookLib}</section>` : ''}
   <section class="sec"><h2>${u('library')} · ${u('courses')}</h2>${lib}<p class="small" style="margin-top:24px"><button class="btn" id="reset">${u('reset')}</button></p></section>`;
   app.onclick = homeClick;
+  mountMap();
   $('#sf').onsubmit = e => { e.preventDefault(); doSearch($('#q').value); };
 }
 function docLine(d){
@@ -672,6 +669,197 @@ function showEnd(){
     if (b.dataset.k != null){ const r = D.res[+b.dataset.k]; startDrill([S.byId.get(r.id)], {title: opt.title, back: opt.back}); } };
 }
 addEventListener('popstate', () => { if (D.active && location.hash !== '#drill'){ D.active = false; clearInterval(D.tick); } });
+
+/* ---------- home: neural-network map of the whole content ---------- */
+const MU = {
+  fr:{title:"La carte de tes cours",hint:"Chaque neurone est un chapitre, relié à sa matière. Les synapses relient des chapitres de matières différentes qui enseignent les mêmes notions. Rempli = maîtrisé.",
+    find:"Allumer une notion (ex. : membrane, Kant, ATP)…",found:"chapitres allumés",none:"Aucun chapitre ne parle de ça.",open:"Ouvrir le chapitre",linked:"Relié à",shared:"notions communes",
+    lobes:["Sciences fondamentales","Biologie du vivant","Corps humain","Médicament & société"],legNeuron:"chapitre",legHub:"matière",legSyn:"notions partagées",legFill:"rempli = maîtrisé",
+    book:"Livre",course:"Cours",tapAgain:"Touche encore pour ouvrir",map:"Carte neuronale du contenu",reset:"Tout afficher"},
+  en:{title:"The map of your courses",hint:"Each neuron is a chapter, wired to its subject. Synapses join chapters from different subjects that teach the same concepts. Filled = mastered.",
+    find:"Light up a concept (e.g. membrane, Kant, ATP)…",found:"chapters lit",none:"No chapter covers that.",open:"Open the chapter",linked:"Linked to",shared:"shared concepts",
+    lobes:["Core sciences","Life sciences","Human body","Drugs & society"],legNeuron:"chapter",legHub:"subject",legSyn:"shared concepts",legFill:"filled = mastered",
+    book:"Book",course:"Course",tapAgain:"Tap again to open",map:"Neural map of the content",reset:"Show all"},
+  de:{title:"Die Karte deiner Kurse",hint:"Jedes Neuron ist ein Kapitel, verbunden mit seinem Fach. Synapsen verbinden Kapitel verschiedener Fächer, die dieselben Begriffe lehren. Gefüllt = beherrscht.",
+    find:"Einen Begriff aufleuchten lassen (z. B. Membran, Kant, ATP)…",found:"Kapitel leuchten",none:"Kein Kapitel behandelt das.",open:"Kapitel öffnen",linked:"Verbunden mit",shared:"gemeinsame Begriffe",
+    lobes:["Grundlagenwissenschaften","Biowissenschaften","Menschlicher Körper","Arzneimittel & Gesellschaft"],legNeuron:"Kapitel",legHub:"Fach",legSyn:"gemeinsame Begriffe",legFill:"gefüllt = beherrscht",
+    book:"Buch",course:"Kurs",tapAgain:"Nochmal tippen zum Öffnen",map:"Neuronale Karte des Inhalts",reset:"Alles zeigen"}
+};
+const mu = k => (MU[S.lang] || MU.fr)[k];
+const NET = {data: null, q: '', sel: null};
+const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+function mapHTML(){
+  const L = mu('lobes');
+  return `<section class="nmap" aria-label="${esc(mu('map'))}">
+    <div class="nmap-h"><div><h2>${esc(mu('title'))}</h2><p class="muted">${esc(mu('hint'))}</p></div>
+      <form class="nmap-find" id="nmf"><input type="search" id="nmq" value="${esc(NET.q)}" placeholder="${esc(mu('find'))}" aria-label="${esc(mu('find'))}"><span id="nmc" class="small muted" aria-live="polite"></span></form></div>
+    <div class="nmap-stage" id="nms"><canvas id="nmcv" role="img" aria-label="${esc(mu('map'))}"></canvas><div class="nmap-labels" id="nml"></div><div class="nmap-tip hide" id="nmt" role="status"></div></div>
+    <div class="nmap-leg">${L.map((l, k) => `<span><i class="lb" style="--c:var(--lobe${k})"></i>${esc(l)}</span>`).join('')}
+      <span class="sep"></span><span><i class="nd"></i>${esc(mu('legNeuron'))}</span><span><i class="nd full"></i>${esc(mu('legFill'))}</span><span><i class="nd bk"></i>${esc(mu('book'))}</span><span><i class="syn"></i>${esc(mu('legSyn'))}</span></div>
+  </section>`;
+}
+
+async function mountMap(){
+  const stage = $('#nms'); if (!stage) return;
+  if (!NET.data){ try { NET.data = await getJSON('data/netmap.json'); } catch (e) { $('.nmap')?.remove(); return; } }
+  if (!$('#nms')) return;  // navigated away while loading
+  const M = NET.data, docs = S.cat.docs, cv = $('#nmcv'), lab = $('#nml'), tip = $('#nmt');
+  const ctx = cv.getContext('2d');
+  // adjacency + search text
+  const adj = docs.map(() => []);
+  M.links.forEach((l, k) => { adj[l[0]].push(k); adj[l[1]].push(k); });
+  const txt = docs.map(d => norm([...LS(d.title), d.file, ...(d.sections || []).flatMap(LS), ...(d.keypoints || []).flatMap(LS)].join(' ')));
+  let W = 0, Hh = 0, dpr = 1, portrait = false, pts = [], hubs = [], col = [], base = null, hover = -1, raf = 0, visible = true, lit = null;
+  const lobeOf = n => M.subjects[M.nodes[n].s].lobe;
+  const P = xy => portrait ? [xy[1], 1 - xy[0]] : xy;
+  // resolve theme colours to rgb (custom properties may hold light-dark(), which canvas can't parse)
+  const probe = document.createElement('i'); probe.style.display = 'none'; stage.append(probe);
+  const rgb = v => { probe.style.color = ''; probe.style.color = v; const m = getComputedStyle(probe).color.match(/[\d.]+/g) || [0, 0, 0]; return m.slice(0, 3).map(Number); };
+  function readColors(){ col = [0, 1, 2, 3].map(k => rgb(`var(--lobe${k})`)); NET.bg = rgb('var(--card)'); }
+  function layout(){
+    const w = stage.clientWidth; portrait = w < 640;
+    const asp = portrait ? 1 / M.aspect : M.aspect;
+    W = w; Hh = Math.round(Math.min(w / asp, portrait ? 760 : 640));
+    dpr = Math.min(2, devicePixelRatio || 1);
+    cv.width = W * dpr; cv.height = Hh * dpr; cv.style.height = Hh + 'px'; stage.style.height = Hh + 'px';
+    // drawing units: landscape A × 1, portrait (rotated) 1 × A
+    const A = M.aspect, wu = portrait ? 1 : A, hu = portrait ? A : 1, pad = portrait ? 22 : 34;
+    const s = Math.min((W - 2 * pad) / wu, (Hh - 2 * pad) / hu), ox = (W - s * wu) / 2, oy = (Hh - s * hu) / 2;
+    const map = xy => { const [x, y] = P(xy); return [ox + x * s * wu, oy + y * s * hu]; };
+    const nmax = Math.max(...docs.map(d => d.n));
+    const k = Math.max(.75, Math.min(1.25, W / 1000));
+    pts = M.nodes.map(n => { const [x, y] = map(n.xy); return {x, y, r: (3.2 + 4.3 * Math.sqrt(docs[n.i].n / nmax)) * k}; });
+    hubs = M.subjects.map(h => { const [x, y] = map(h.xy); return {x, y, r: 9 * k}; });
+    lab.innerHTML = M.subjects.map((h, k2) => `<button data-sub="${h.id}" style="left:${hubs[k2].x}px;top:${hubs[k2].y}px;--c:var(--lobe${h.lobe})">${esc(T(SUBN[h.id]))}</button>`).join('');
+    // nudge subject labels apart so none overlap (small screens)
+    const bs = [...lab.children], rs = bs.map((el, k) => ({k, w: el.offsetWidth, h: el.offsetHeight, x: hubs[k].x, y: hubs[k].y - el.offsetHeight / 2 - (portrait ? 11 : 15)}));
+    for (let it = 0; it < 60; it++){ let moved = false;
+      for (const r1 of rs) for (const r2 of rs){ if (r1.k >= r2.k) continue;
+        const ox2 = (r1.w + r2.w) / 2 + 4 - Math.abs(r1.x - r2.x), oy2 = (r1.h + r2.h) / 2 + 2 - Math.abs(r1.y - r2.y);
+        if (ox2 > 0 && oy2 > 0){ const d = (oy2 / 2 + .5) * (r1.y <= r2.y ? 1 : -1); r1.y -= d; r2.y += d; moved = true; } }
+      for (const r of rs){ r.x = Math.max(r.w / 2 + 4, Math.min(W - r.w / 2 - 4, r.x)); r.y = Math.max(r.h / 2 + 2, Math.min(Hh - r.h / 2 - 2, r.y)); }
+      if (!moved) break; }
+    rs.forEach(r => { const el = bs[r.k]; el.style.left = r.x + 'px'; el.style.top = r.y + 'px'; });
+    drawBase();
+  }
+  // gentle curve: control point pushed sideways, side fixed per edge so the drawing is stable
+  const bend = (a, b, f, sgn) => { const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dx = b.x - a.x, dy = b.y - a.y; return [mx - dy * f * sgn, my + dx * f * sgn]; };
+  const alpha = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${Math.max(0, Math.min(1, a)).toFixed(3)})`;
+  function drawBase(){
+    base = document.createElement('canvas'); base.width = cv.width; base.height = cv.height;
+    const g = base.getContext('2d'); g.scale(dpr, dpr); g.lineCap = 'round';
+    const focus = hover >= 0 ? new Set([hover, ...adj[hover].flatMap(k => [M.links[k][0], M.links[k][1]])]) : null;
+    const on = n => (!lit || lit.has(n)) && (!focus || focus.has(n));
+    const dim = lit || focus;
+    // dendrites: hub → neuron
+    M.nodes.forEach((n, i) => { const h = hubs[n.s], p = pts[i], c = col[lobeOf(i)];
+      const [cx, cy] = bend(h, p, .18, i % 2 ? 1 : -1);
+      g.strokeStyle = alpha(c, on(i) ? .38 : .07); g.lineWidth = on(i) && dim ? 1.1 : .8;
+      g.beginPath(); g.moveTo(h.x, h.y); g.quadraticCurveTo(cx, cy, p.x, p.y); g.stroke(); });
+    // synapses
+    M.links.forEach((l, k) => { const a = pts[l[0]], b = pts[l[1]];
+      const act = on(l[0]) && on(l[1]) && (!focus || l[0] === hover || l[1] === hover);
+      const grad = g.createLinearGradient(a.x, a.y, b.x, b.y);
+      const aa = act ? (dim ? .75 : .16 + l[2] * .35) : .04;
+      grad.addColorStop(0, alpha(col[lobeOf(l[0])], aa)); grad.addColorStop(1, alpha(col[lobeOf(l[1])], aa));
+      g.strokeStyle = grad; g.lineWidth = (act && dim ? 1.3 : .55) + l[2] * 1.2;
+      const [cx, cy] = bend(a, b, .12, k % 2 ? 1 : -1);
+      g.beginPath(); g.moveTo(a.x, a.y); g.quadraticCurveTo(cx, cy, b.x, b.y); g.stroke(); });
+    // hubs (somas)
+    hubs.forEach((h, k) => { const c = col[M.subjects[k].lobe];
+      const rg = g.createRadialGradient(h.x, h.y, 0, h.x, h.y, h.r * 3.2); rg.addColorStop(0, alpha(c, .32)); rg.addColorStop(1, alpha(c, 0));
+      g.fillStyle = rg; g.beginPath(); g.arc(h.x, h.y, h.r * 3.2, 0, 7); g.fill();
+      g.fillStyle = alpha(c, 1); g.beginPath(); g.arc(h.x, h.y, h.r, 0, 7); g.fill();
+      g.fillStyle = alpha(NET.bg, 1); g.beginPath(); g.arc(h.x, h.y, h.r * .42, 0, 7); g.fill(); });
+    // neurons: ring + pie filled by mastery (like the answer-sheet bubbles)
+    M.nodes.forEach((n, i) => { const p = pts[i], c = col[lobeOf(i)], d = docs[n.i], m = docMastery(d), o = on(i);
+      g.globalAlpha = o ? 1 : .22;
+      if (o && dim){ const rg = g.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3); rg.addColorStop(0, alpha(c, .45)); rg.addColorStop(1, alpha(c, 0)); g.fillStyle = rg; g.beginPath(); g.arc(p.x, p.y, p.r * 3, 0, 7); g.fill(); }
+      g.fillStyle = alpha(NET.bg, 1); g.beginPath(); g.arc(p.x, p.y, p.r, 0, 7); g.fill();
+      g.fillStyle = alpha(c, .16); g.fill();
+      if (m > 0){ g.fillStyle = alpha(c, 1); g.beginPath(); g.moveTo(p.x, p.y); g.arc(p.x, p.y, p.r, -Math.PI / 2, -Math.PI / 2 + m * 2 * Math.PI); g.closePath(); g.fill(); }
+      g.strokeStyle = alpha(c, 1); g.lineWidth = i === hover ? 2.6 : 1.5; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 7); g.stroke();
+      if (isBook(d)){ g.fillStyle = alpha(c, 1); g.beginPath(); g.arc(p.x, p.y, Math.max(1.1, p.r * .22), 0, 7); g.fill(); }
+      g.globalAlpha = 1; });
+    paint(performance.now());
+  }
+  // travelling signals along synapses
+  const pulses = [];
+  function spawn(now){
+    const pool = hover >= 0 ? adj[hover] : (lit ? M.links.map((l, k) => k).filter(k => lit.has(M.links[k][0]) && lit.has(M.links[k][1])) : null);
+    const k = pool ? pool[Math.floor(Math.random() * pool.length)] : Math.floor(Math.random() * M.links.length);
+    if (k == null || !M.links[k]) return;
+    const l = M.links[k], fwd = hover >= 0 ? l[0] === hover : Math.random() < .5;
+    pulses.push({k, t0: now, dur: 900 + Math.random() * 900, fwd});
+  }
+  function paint(now){
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.clearRect(0, 0, cv.width, cv.height);
+    if (base) ctx.drawImage(base, 0, 0);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    for (let j = pulses.length - 1; j >= 0; j--){
+      const q = pulses[j], t = (now - q.t0) / q.dur; if (t >= 1){ pulses.splice(j, 1); continue; }
+      const l = M.links[q.k], a = pts[q.fwd ? l[0] : l[1]], b = pts[q.fwd ? l[1] : l[0]];
+      const [cx, cy] = bend(pts[l[0]], pts[l[1]], .12, q.k % 2 ? 1 : -1), u2 = 1 - t;
+      const x = u2 * u2 * a.x + 2 * u2 * t * cx + t * t * b.x, y = u2 * u2 * a.y + 2 * u2 * t * cy + t * t * b.y;
+      const c = col[lobeOf(q.fwd ? l[1] : l[0])], fade = Math.sin(Math.PI * t);
+      const rg = ctx.createRadialGradient(x, y, 0, x, y, 7); rg.addColorStop(0, alpha(c, .9 * fade)); rg.addColorStop(1, alpha(c, 0));
+      ctx.fillStyle = rg; ctx.beginPath(); ctx.arc(x, y, 7, 0, 7); ctx.fill();
+      ctx.fillStyle = alpha(NET.bg, fade); ctx.beginPath(); ctx.arc(x, y, 1.4, 0, 7); ctx.fill();
+    }
+  }
+  let last = 0;
+  function frame(now){
+    raf = 0; if (!cv.isConnected) return stop();
+    if (visible && !document.hidden){
+      const want = hover >= 0 ? 6 : (lit ? 10 : 16);
+      if (now - last > 120 && pulses.length < want){ spawn(now); last = now; }
+      paint(now);
+    }
+    raf = requestAnimationFrame(frame);
+  }
+  function start(){ if (!raf && !reduceMotion()) raf = requestAnimationFrame(frame); }
+  function stop(){ if (raf) cancelAnimationFrame(raf); raf = 0; ro.disconnect(); io.disconnect(); mo.disconnect(); }
+  // hit testing + tooltip
+  function hit(e){ const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = -1, bd = 1e9;
+    pts.forEach((p, i) => { const d = Math.hypot(p.x - x, p.y - y); if (d < p.r + (e.pointerType === 'touch' ? 12 : 6) && d < bd){ bd = d; best = i; } }); return best; }
+  function showTip(i){
+    if (i < 0){ tip.classList.add('hide'); return; }
+    const d = docs[M.nodes[i].i], p = pts[i], m = docMastery(d);
+    const nb = adj[i].map(k => M.links[k]).sort((a, b) => b[2] - a[2]).slice(0, 3)
+      .map(l => { const o = l[0] === i ? l[1] : l[0]; return `<li><span style="--c:var(--lobe${lobeOf(o)})"></span>${esc(T(docs[M.nodes[o].i].title))}${l[3]?.length ? ` <em>${esc(l[3].join(', '))}</em>` : ''}</li>`; }).join('');
+    tip.innerHTML = `<div class="k" style="--c:var(--lobe${lobeOf(i)})">${esc(T(SUBN[d.subject]))} · ${esc(isBook(d) ? mu('book') : mu('course'))}</div>
+      <b>${esc(T(d.title))}</b><div class="m">${d.n} ${esc(u('items'))} · ${esc(u('mastery'))} ${pct(m)}${d.nErr ? ` · ⚠ ${d.nErr}` : ''}</div>
+      ${nb ? `<div class="m">${esc(mu('linked'))} :</div><ul>${nb}</ul>` : ''}
+      <button class="btn p" data-open="${d.id}">${esc(mu('open'))} →</button>`;
+    tip.classList.remove('hide');
+    const tw = tip.offsetWidth, th = tip.offsetHeight;
+    let x = p.x + 14, y = p.y + 14; if (x + tw > W - 6) x = p.x - tw - 14; if (x < 6) x = 6; if (y + th > Hh - 6) y = Math.max(6, p.y - th - 14);
+    tip.style.left = x + 'px'; tip.style.top = y + 'px';
+  }
+  function setHover(i){ if (i === hover) return; hover = i; pulses.length = 0; drawBase(); cv.style.cursor = i >= 0 ? 'pointer' : 'default'; }
+  cv.addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; const i = hit(e); setHover(i); showTip(i); });
+  cv.addEventListener('pointerleave', e => { if (e.pointerType === 'touch') return; setHover(-1); showTip(-1); });
+  cv.addEventListener('click', e => { const i = hit(e);
+    if (e.pointerType === 'mouse' || e.pointerType === 'pen'){ if (i >= 0) go('d-' + docs[M.nodes[i].i].id); return; }
+    if (i >= 0 && i === NET.sel) return go('d-' + docs[M.nodes[i].i].id);
+    NET.sel = i; setHover(i); showTip(i); });
+  tip.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) go('d-' + b.dataset.open); });
+  lab.addEventListener('pointerover', e => { const b = e.target.closest('[data-sub]'); if (!b) return; const k = M.subjects.findIndex(h => h.id === b.dataset.sub); lit = new Set(M.nodes.map((n, i) => n.s === k ? i : -1).filter(i => i >= 0)); drawBase(); });
+  lab.addEventListener('pointerout', e => { if (!e.target.closest('[data-sub]')) return; lit = NET.q ? lit0() : null; drawBase(); });
+  // concept search lights matching neurons
+  const lit0 = () => { const ws = norm(NET.q.trim()).split(/\s+/).filter(w => w.length > 1); if (!ws.length) return null; return new Set(M.nodes.map((n, i) => ws.every(w => txt[n.i].includes(w)) ? i : -1).filter(i => i >= 0)); };
+  function applyFind(){ lit = lit0(); const c = $('#nmc'); if (c) c.textContent = lit ? (lit.size ? `${lit.size} ${mu('found')}` : mu('none')) : ''; pulses.length = 0; drawBase(); }
+  $('#nmq').addEventListener('input', e => { NET.q = e.target.value; applyFind(); });
+  $('#nmf').addEventListener('submit', e => { e.preventDefault(); if (lit && lit.size === 1) go('d-' + docs[M.nodes[[...lit][0]].i].id); });
+  // keep sharp on resize, follow theme changes, pause off-screen
+  const ro = new ResizeObserver(() => { if (!cv.isConnected) return stop(); if (stage.clientWidth !== W) layout(); });
+  const io = new IntersectionObserver(es => { visible = es[0].isIntersecting; });
+  const mo = new MutationObserver(() => { if (!cv.isConnected) return stop(); readColors(); drawBase(); });
+  ro.observe(stage); io.observe(stage); mo.observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (cv.isConnected){ readColors(); drawBase(); } });
+  readColors(); layout(); if (NET.q) applyFind(); start();
+}
 
 /* ---------- boot + offline ---------- */
 paintChrome();

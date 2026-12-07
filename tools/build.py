@@ -93,12 +93,17 @@ def main():
     books_meta = [b for b in books_meta if b["id"] in have]
     cat = {"subjects": subjects, "nItems": sum(d["n"] for d in catalog_docs), "nErrata": len(errata), "docs": catalog_docs, "books": books_meta}
     json.dump(cat, open(os.path.join(out, "catalog.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # home-page neural map (layout + concept links between chapters)
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import netmap
+    nm = netmap.build(cat, {d["id"]: d for d in docs})
+    json.dump(nm, open(os.path.join(out, "netmap.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
     files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/app.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
-    files += ["data/catalog.json", "data/errata.json"]
+    files += ["data/catalog.json", "data/errata.json", "data/netmap.json"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "items", "*.json")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "lessons", "*.json")))
     h = hashlib.sha256()

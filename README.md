@@ -2,6 +2,7 @@
 
 An offline-first web app (PWA) for first-year French health studies (LAS, médecine / pharmacie). It is built from all **83 course documents** of the L3-LAS folder and has **83 textbook chapters, 2,556 drill questions and 642 errata**:
 
+- **Front page map:** a neural-network map of all content. Each neuron is a chapter wired to its subject; synapses join chapters of different subjects that teach the same concepts; neurons fill in as you master them. Hover or tap to see a chapter and its links, type a concept to light up every chapter that covers it. It is rebuilt by `tools/build.py` (`tools/netmap.py`), so new documents appear on it automatically.
 - **Textbook (Manuel):** one illustrated chapter per course document. It has flow, cycle and tree diagrams, timelines, scales, tables, formulas and custom drawings, plus traps, exam tips and a "remember" summary.
 - **Drills:** QCMs (several correct answers, scored like the exam), true/false, flashcards, ordering, calculations and matching. Each question has a plain-language explanation after Check.
 - **Errata:** every factual error, inconsistency and wrong answer key found in the course documents. Each one is shown where it occurs and also collected on one page. The full list (course documents and reference books) is also in [ERRATA.md](ERRATA.md); regenerate it with `python3 tools/errata_report.py` after a build.
