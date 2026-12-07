@@ -429,7 +429,24 @@ function fillSvg(w){
     const k = el.getAttribute('data-k'); if (k && b.labels?.[k]) el.textContent = T(b.labels[k]);
   }
   svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', T(b.title));
-  w.replaceChildren(document.importNode(svg, true));
+  const live = document.importNode(svg, true);
+  w.replaceChildren(live);
+  fitSvg(live);
+}
+// Grow the viewBox so long (translated) labels are never clipped at the drawing's edge.
+function fitSvg(svg){
+  try {
+    const vb = svg.viewBox.baseVal; if (!vb || !vb.width) return;
+    const b = svg.getBBox(); if (!b.width) return;
+    const pad = 6, x1 = Math.min(vb.x, b.x - pad), y1 = Math.min(vb.y, b.y - pad),
+          x2 = Math.max(vb.x + vb.width, b.x + b.width + pad), y2 = Math.max(vb.y + vb.height, b.y + b.height + pad);
+    if (x1 < vb.x || y1 < vb.y || x2 > vb.x + vb.width || y2 > vb.y + vb.height){
+      svg.setAttribute('viewBox', `${x1} ${y1} ${x2 - x1} ${y2 - y1}`);
+      const wa = svg.getAttribute('width'), ha = svg.getAttribute('height');
+      if (wa && !/%/.test(wa)) svg.removeAttribute('width');
+      if (ha && !/%/.test(ha)) svg.removeAttribute('height');
+    }
+  } catch (e) {}
 }
 function drawCycleRing(c){
   const n = +c.dataset.n;
