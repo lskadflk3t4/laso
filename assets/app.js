@@ -709,18 +709,21 @@ try { navigator.storage?.persist?.(); } catch (e) {}
 
 /* ---------- home: neural-network map of the whole content ---------- */
 const MU = {
-  fr:{title:"La carte de tes cours",hint:"Chaque neurone est un chapitre, relié à sa matière. Les synapses relient des chapitres de matières différentes qui enseignent les mêmes notions. Rempli = maîtrisé.",
-    find:"Allumer une notion (ex. : membrane, Kant, ATP)…",found:"chapitres allumés",none:"Aucun chapitre ne parle de ça.",open:"Ouvrir le chapitre",linked:"Relié à",shared:"notions communes",
+  fr:{title:"La carte de tes cours",hint:"Chaque neurone est un chapitre, relié à sa matière. Les synapses relient des chapitres de matières différentes qui enseignent les mêmes notions. Rempli = maîtrisé. Zoome (+/−, pincement ou Ctrl + molette) pour lire le nom de chaque chapitre.",
+    find:"Trouver une notion sur la carte (ex. : membrane, Kant, ATP)…",found:"chapitres allumés",none:"Aucun chapitre ne parle de ça.",open:"Ouvrir le chapitre",linked:"Relié à",shared:"notions communes",
     lobes:["Sciences fondamentales","Biologie du vivant","Corps humain","Médicament & société"],legNeuron:"chapitre",legHub:"matière",legSyn:"notions partagées",legFill:"rempli = maîtrisé",
-    book:"Livre",course:"Cours",tapAgain:"Touche encore pour ouvrir",map:"Carte neuronale du contenu",reset:"Tout afficher"},
-  en:{title:"The map of your courses",hint:"Each neuron is a chapter, wired to its subject. Synapses join chapters from different subjects that teach the same concepts. Filled = mastered.",
-    find:"Light up a concept (e.g. membrane, Kant, ATP)…",found:"chapters lit",none:"No chapter covers that.",open:"Open the chapter",linked:"Linked to",shared:"shared concepts",
+    book:"Livre",course:"Cours",tapAgain:"Touche encore pour ouvrir",map:"Carte neuronale du contenu",reset:"Tout afficher",
+    zin:"Zoomer",zout:"Dézoomer",zfit:"Voir toute la carte",wheel:"Ctrl + molette (ou pincement) pour zoomer",intro:"Introduction",more:"+ {n} autres chapitres allumés sur la carte"},
+  en:{title:"The map of your courses",hint:"Each neuron is a chapter, wired to its subject. Synapses join chapters from different subjects that teach the same concepts. Filled = mastered. Zoom in (+/−, pinch or Ctrl + wheel) to read every chapter's name.",
+    find:"Find a concept on the map (e.g. membrane, Kant, ATP)…",found:"chapters lit",none:"No chapter covers that.",open:"Open the chapter",linked:"Linked to",shared:"shared concepts",
     lobes:["Core sciences","Life sciences","Human body","Drugs & society"],legNeuron:"chapter",legHub:"subject",legSyn:"shared concepts",legFill:"filled = mastered",
-    book:"Book",course:"Course",tapAgain:"Tap again to open",map:"Neural map of the content",reset:"Show all"},
-  de:{title:"Die Karte deiner Kurse",hint:"Jedes Neuron ist ein Kapitel, verbunden mit seinem Fach. Synapsen verbinden Kapitel verschiedener Fächer, die dieselben Begriffe lehren. Gefüllt = beherrscht.",
-    find:"Einen Begriff aufleuchten lassen (z. B. Membran, Kant, ATP)…",found:"Kapitel leuchten",none:"Kein Kapitel behandelt das.",open:"Kapitel öffnen",linked:"Verbunden mit",shared:"gemeinsame Begriffe",
+    book:"Book",course:"Course",tapAgain:"Tap again to open",map:"Neural map of the content",reset:"Show all",
+    zin:"Zoom in",zout:"Zoom out",zfit:"Show the whole map",wheel:"Ctrl + wheel (or pinch) to zoom",intro:"Introduction",more:"+ {n} more chapters lit on the map"},
+  de:{title:"Die Karte deiner Kurse",hint:"Jedes Neuron ist ein Kapitel, verbunden mit seinem Fach. Synapsen verbinden Kapitel verschiedener Fächer, die dieselben Begriffe lehren. Gefüllt = beherrscht. Zoome hinein (+/−, zwei Finger oder Strg + Mausrad), um jeden Kapitelnamen zu lesen.",
+    find:"Einen Begriff auf der Karte finden (z. B. Membran, Kant, ATP)…",found:"Kapitel leuchten",none:"Kein Kapitel behandelt das.",open:"Kapitel öffnen",linked:"Verbunden mit",shared:"gemeinsame Begriffe",
     lobes:["Grundlagenwissenschaften","Biowissenschaften","Menschlicher Körper","Arzneimittel & Gesellschaft"],legNeuron:"Kapitel",legHub:"Fach",legSyn:"gemeinsame Begriffe",legFill:"gefüllt = beherrscht",
-    book:"Buch",course:"Kurs",tapAgain:"Nochmal tippen zum Öffnen",map:"Neuronale Karte des Inhalts",reset:"Alles zeigen"}
+    book:"Buch",course:"Kurs",tapAgain:"Nochmal tippen zum Öffnen",map:"Neuronale Karte des Inhalts",reset:"Alles zeigen",
+    zin:"Vergrößern",zout:"Verkleinern",zfit:"Ganze Karte zeigen",wheel:"Strg + Mausrad (oder zwei Finger) zum Zoomen",intro:"Einleitung",more:"+ {n} weitere Kapitel leuchten auf der Karte"}
 };
 const mu = k => (MU[S.lang] || MU.fr)[k];
 const XU = {
@@ -736,15 +739,19 @@ const XU = {
 };
 const xu = k => (XU[S.lang] || XU.fr)[k];
 
-const NET = {data: null, q: '', sel: null};
+const NET = {data: null, q: '', sel: null, idx: null};
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function mapHTML(){
   const L = mu('lobes');
   return `<section class="nmap" aria-label="${esc(mu('map'))}">
     <div class="nmap-h"><div><h2>${esc(mu('title'))}</h2><p class="muted">${esc(mu('hint'))}</p></div>
-      <form class="nmap-find" id="nmf"><input type="search" id="nmq" value="${esc(NET.q)}" placeholder="${esc(mu('find'))}" aria-label="${esc(mu('find'))}"><span id="nmc" class="small muted" aria-live="polite"></span></form></div>
-    <div class="nmap-stage" id="nms"><canvas id="nmcv" role="img" aria-label="${esc(mu('map'))}"></canvas><div class="nmap-labels" id="nml"></div><div class="nmap-tip hide" id="nmt" role="status"></div></div>
+      <form class="nmap-find" id="nmf" role="search"><input type="search" id="nmq" value="${esc(NET.q)}" placeholder="${esc(mu('find'))}" aria-label="${esc(mu('find'))}" autocomplete="off"><span id="nmc" class="small muted" aria-live="polite"></span></form></div>
+    <div class="nmap-stage" id="nms"><canvas id="nmcv" role="img" aria-label="${esc(mu('map'))}"></canvas><div class="nmap-labels" id="nml"></div>
+      <div class="nmap-zoom" role="group" aria-label="zoom"><button type="button" data-z="in" aria-label="${esc(mu('zin'))}" title="${esc(mu('zin'))}">+</button><button type="button" data-z="out" aria-label="${esc(mu('zout'))}" title="${esc(mu('zout'))}">−</button><button type="button" data-z="fit" aria-label="${esc(mu('zfit'))}" title="${esc(mu('zfit'))}">⤢</button></div>
+      <div class="nmap-whint hide" id="nmh">${esc(mu('wheel'))}</div>
+      <div class="nmap-tip hide" id="nmt" role="status"></div></div>
+    <ol class="nmap-res" id="nmr" aria-live="polite"></ol>
     <div class="nmap-leg">${L.map((l, k) => `<span><i class="lb" style="--c:var(--lobe${k})"></i>${esc(l)}</span>`).join('')}
       <span class="sep"></span><span><i class="nd"></i>${esc(mu('legNeuron'))}</span><span><i class="nd full"></i>${esc(mu('legFill'))}</span><span><i class="nd bk"></i>${esc(mu('book'))}</span><span><i class="syn"></i>${esc(mu('legSyn'))}</span></div>
   </section>`;
@@ -754,19 +761,23 @@ async function mountMap(){
   const stage = $('#nms'); if (!stage) return;
   if (!NET.data){ try { NET.data = await getJSON('data/netmap.json'); } catch (e) { $('.nmap')?.remove(); return; } }
   if (!$('#nms')) return;  // navigated away while loading
-  const M = NET.data, docs = S.cat.docs, cv = $('#nmcv'), lab = $('#nml'), tip = $('#nmt');
+  const M = NET.data, docs = S.cat.docs, cv = $('#nmcv'), lab = $('#nml'), tip = $('#nmt'), res = $('#nmr'), wh0 = $('#nmh');
   const ctx = cv.getContext('2d');
-  // adjacency + search text
+  const font = getComputedStyle(document.body).fontFamily;
+  // adjacency + search text (titles, section titles, key points — every language)
   const adj = docs.map(() => []);
   M.links.forEach((l, k) => { adj[l[0]].push(k); adj[l[1]].push(k); });
-  const txt = docs.map(d => norm([...LS(d.title), d.file, ...(d.sections || []).flatMap(LS), ...(d.keypoints || []).flatMap(LS)].join(' ')));
-  let W = 0, Hh = 0, dpr = 1, portrait = false, pts = [], hubs = [], col = [], base = null, hover = -1, raf = 0, visible = true, lit = null;
+  const tN = docs.map(d => norm(LS(d.title).join(' '))), sN = docs.map(d => norm((d.sections || []).flatMap(LS).join(' '))),
+        kN = docs.map(d => norm([d.file, ...(d.keypoints || []).flatMap(LS)].join(' ')));
+  let W = 0, Hh = 0, dpr = 1, portrait = false, wp = [], wh = [], pts = [], hubs = [], hubRects = [], col = [], ink = [0, 0, 0],
+      base = null, hover = -1, raf = 0, visible = true, lit = null, hits = [], tipI = -1;
+  const V = {z: 1, x: 0, y: 0}, ZMAX = 10; let anim = 0;
   const lobeOf = n => M.subjects[M.nodes[n].s].lobe;
   const P = xy => portrait ? [xy[1], 1 - xy[0]] : xy;
   // resolve theme colours to rgb (custom properties may hold light-dark(), which canvas can't parse)
   const probe = document.createElement('i'); probe.style.display = 'none'; stage.append(probe);
   const rgb = v => { probe.style.color = ''; probe.style.color = v; const m = getComputedStyle(probe).color.match(/[\d.]+/g) || [0, 0, 0]; return m.slice(0, 3).map(Number); };
-  function readColors(){ col = [0, 1, 2, 3].map(k => rgb(`var(--lobe${k})`)); NET.bg = rgb('var(--card)'); }
+  function readColors(){ col = [0, 1, 2, 3].map(k => rgb(`var(--lobe${k})`)); NET.bg = rgb('var(--card)'); ink = rgb('var(--ink)'); }
   function layout(){
     const w = stage.clientWidth; portrait = w < 640;
     const asp = portrait ? 1 / M.aspect : M.aspect;
@@ -779,23 +790,78 @@ async function mountMap(){
     const map = xy => { const [x, y] = P(xy); return [ox + x * s * wu, oy + y * s * hu]; };
     const nmax = Math.max(...docs.map(d => d.n));
     const k = Math.max(.75, Math.min(1.25, W / 1000));
-    pts = M.nodes.map(n => { const [x, y] = map(n.xy); return {x, y, r: (3.2 + 4.3 * Math.sqrt(docs[n.i].n / nmax)) * k}; });
-    hubs = M.subjects.map(h => { const [x, y] = map(h.xy); return {x, y, r: 9 * k}; });
-    lab.innerHTML = M.subjects.map((h, k2) => `<button data-sub="${h.id}" style="left:${hubs[k2].x}px;top:${hubs[k2].y}px;--c:var(--lobe${h.lobe})">${esc(T(SUBN[h.id]))}</button>`).join('');
+    wp = M.nodes.map(n => { const [x, y] = map(n.xy); return {x, y, r: (3.2 + 4.3 * Math.sqrt(docs[n.i].n / nmax)) * k}; });
+    wh = M.subjects.map(h => { const [x, y] = map(h.xy); return {x, y, r: 9 * k}; });
+    lab.innerHTML = M.subjects.map(h => `<button data-sub="${h.id}" style="--c:var(--lobe${h.lobe})">${esc(T(SUBN[h.id]))}</button>`).join('');
+    V.z = 1; V.x = 0; V.y = 0;
+    view();
+    if (hits.length) fit(false);
+  }
+  // ---- view transform (zoom + pan) ----
+  function clampV(){
+    V.z = Math.max(1, Math.min(ZMAX, V.z));
+    if (V.z <= 1.0001){ V.z = 1; V.x = 0; V.y = 0; return; }
+    V.x = Math.min(0, Math.max(W - W * V.z, V.x)); V.y = Math.min(0, Math.max(Hh - Hh * V.z, V.y));
+  }
+  function project(){
+    const rs = Math.sqrt(V.z);
+    pts = wp.map(p => ({x: p.x * V.z + V.x, y: p.y * V.z + V.y, r: p.r * Math.min(rs, 2.2)}));
+    hubs = wh.map(h => ({x: h.x * V.z + V.x, y: h.y * V.z + V.y, r: h.r * Math.min(rs, 1.6)}));
+  }
+  function placeHubLabels(){
+    const bs = [...lab.children];
+    const rs = bs.map((el, k) => ({k, w: el.offsetWidth, h: el.offsetHeight, x: hubs[k].x, y: hubs[k].y - el.offsetHeight / 2 - (portrait ? 11 : 15) - (hubs[k].r - wh[k].r),
+      out: hubs[k].x < -30 || hubs[k].x > W + 30 || hubs[k].y < -30 || hubs[k].y > Hh + 30}));
+    const vis = rs.filter(r => !r.out);
     // nudge subject labels apart so none overlap (small screens)
-    const bs = [...lab.children], rs = bs.map((el, k) => ({k, w: el.offsetWidth, h: el.offsetHeight, x: hubs[k].x, y: hubs[k].y - el.offsetHeight / 2 - (portrait ? 11 : 15)}));
     for (let it = 0; it < 60; it++){ let moved = false;
-      for (const r1 of rs) for (const r2 of rs){ if (r1.k >= r2.k) continue;
+      for (const r1 of vis) for (const r2 of vis){ if (r1.k >= r2.k) continue;
         const ox2 = (r1.w + r2.w) / 2 + 4 - Math.abs(r1.x - r2.x), oy2 = (r1.h + r2.h) / 2 + 2 - Math.abs(r1.y - r2.y);
         if (ox2 > 0 && oy2 > 0){ const d = (oy2 / 2 + .5) * (r1.y <= r2.y ? 1 : -1); r1.y -= d; r2.y += d; moved = true; } }
-      for (const r of rs){ r.x = Math.max(r.w / 2 + 4, Math.min(W - r.w / 2 - 4, r.x)); r.y = Math.max(r.h / 2 + 2, Math.min(Hh - r.h / 2 - 2, r.y)); }
+      for (const r of vis){ r.x = Math.max(r.w / 2 + 4, Math.min(W - r.w / 2 - 4, r.x)); r.y = Math.max(r.h / 2 + 2, Math.min(Hh - r.h / 2 - 2, r.y)); }
       if (!moved) break; }
-    rs.forEach(r => { const el = bs[r.k]; el.style.left = r.x + 'px'; el.style.top = r.y + 'px'; });
-    drawBase();
+    rs.forEach(r => { const el = bs[r.k]; el.style.display = r.out ? 'none' : ''; el.style.left = r.x + 'px'; el.style.top = r.y + 'px'; });
+    hubRects = vis.map(r => ({x: r.x - r.w / 2, y: r.y - r.h / 2, w: r.w, h: r.h}));
+  }
+  function view(){
+    clampV(); project(); placeHubLabels(); drawBase();
+    cv.style.touchAction = V.z > 1 ? 'none' : 'pan-y';
+    stage.classList.toggle('zoomed', V.z > 1);
+    const zb = stage.querySelectorAll('.nmap-zoom button'); zb[0].disabled = V.z >= ZMAX - .01; zb[1].disabled = zb[2].disabled = V.z <= 1;
+    if (tipI >= 0) showTip(tipI);
+  }
+  function zoomAt(f, cx, cy){
+    const nz = Math.max(1, Math.min(ZMAX, V.z * f)); if (nz === V.z) return;
+    V.x = cx - (cx - V.x) * nz / V.z; V.y = cy - (cy - V.y) * nz / V.z; V.z = nz; view();
+  }
+  function animateTo(t){
+    cancelAnimationFrame(anim);
+    const z = Math.max(1, Math.min(ZMAX, t.z)), tg = {z, x: t.x, y: t.y};
+    // clamp the target the same way the view will be clamped
+    if (z <= 1){ tg.x = 0; tg.y = 0; } else { tg.x = Math.min(0, Math.max(W - W * z, tg.x)); tg.y = Math.min(0, Math.max(Hh - Hh * z, tg.y)); }
+    if (reduceMotion()){ Object.assign(V, tg); return view(); }
+    const s0 = {...V}, t0 = performance.now(), dur = 450;
+    const step = now => { const u2 = Math.min(1, (now - t0) / dur), e = u2 < .5 ? 2 * u2 * u2 : 1 - Math.pow(-2 * u2 + 2, 2) / 2;
+      // interpolate zoom geometrically so the motion feels even
+      V.z = s0.z * Math.pow(tg.z / s0.z, e); V.x = s0.x + (tg.x - s0.x) * e; V.y = s0.y + (tg.y - s0.y) * e; view();
+      if (u2 < 1 && cv.isConnected) anim = requestAnimationFrame(step); };
+    anim = requestAnimationFrame(step);
+  }
+  const centerOn = (i, z) => animateTo({z, x: W / 2 - wp[i].x * z, y: Hh / 2 - wp[i].y * z});
+  function fit(animated = true){
+    const set = hits.length ? hits : (lit ? [...lit] : []);
+    if (!set.length) return animated ? animateTo({z: 1, x: 0, y: 0}) : null;
+    if (set.length === 1) return centerOn(set[0], 4);
+    let x1 = 1e9, y1 = 1e9, x2 = -1e9, y2 = -1e9;
+    set.forEach(i => { x1 = Math.min(x1, wp[i].x); y1 = Math.min(y1, wp[i].y); x2 = Math.max(x2, wp[i].x); y2 = Math.max(y2, wp[i].y); });
+    const pad = 70, z = Math.max(1, Math.min(4.5, Math.min(W / (x2 - x1 + 2 * pad), Hh / (y2 - y1 + 2 * pad))));
+    const t = {z, x: W / 2 - (x1 + x2) / 2 * z, y: Hh / 2 - (y1 + y2) / 2 * z};
+    if (animated) animateTo(t); else { Object.assign(V, t); view(); }
   }
   // gentle curve: control point pushed sideways, side fixed per edge so the drawing is stable
   const bend = (a, b, f, sgn) => { const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, dx = b.x - a.x, dy = b.y - a.y; return [mx - dy * f * sgn, my + dx * f * sgn]; };
   const alpha = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${Math.max(0, Math.min(1, a)).toFixed(3)})`;
+  const short = (s, n) => s.length > n ? s.slice(0, n - 1).trimEnd() + '…' : s;
   function drawBase(){
     base = document.createElement('canvas'); base.width = cv.width; base.height = cv.height;
     const g = base.getContext('2d'); g.scale(dpr, dpr); g.lineCap = 'round';
@@ -832,7 +898,45 @@ async function mountMap(){
       g.strokeStyle = alpha(c, 1); g.lineWidth = i === hover ? 2.6 : 1.5; g.beginPath(); g.arc(p.x, p.y, p.r, 0, 7); g.stroke();
       if (isBook(d)){ g.fillStyle = alpha(c, 1); g.beginPath(); g.arc(p.x, p.y, Math.max(1.1, p.r * .22), 0, 7); g.fill(); }
       g.globalAlpha = 1; });
+    // search results: a target ring around every match
+    if (lit) lit.forEach(i => { const p = pts[i], c = col[lobeOf(i)];
+      g.strokeStyle = alpha(c, .9); g.lineWidth = 1.6; g.beginPath(); g.arc(p.x, p.y, p.r + 4, 0, 7); g.stroke(); });
+    neuronLabels(g, on, focus);
+    // numbered markers matching the result list
+    g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `800 10.5px ${font}`;
+    hits.forEach((i, k) => { const p = pts[i], c = col[lobeOf(i)], bx = p.x - p.r * .75 - 7, by = p.y - p.r * .75 - 7;
+      g.fillStyle = alpha(c, 1); g.beginPath(); g.arc(bx, by, 8, 0, 7); g.fill();
+      g.strokeStyle = alpha(NET.bg, 1); g.lineWidth = 1.5; g.stroke();
+      g.fillStyle = alpha(NET.bg, 1); g.fillText(String(k + 1), bx, by + .5); });
     paint(performance.now());
+  }
+  // chapter names next to the dots: when zoomed in, for search results and around the hovered chapter
+  function neuronLabels(g, on, focus){
+    const want = new Map();
+    const add = (i, pr) => { if (!want.has(i)) want.set(i, pr); };
+    if (hover >= 0){ add(hover, 0); if (focus && V.z >= 1.3) focus.forEach(i => add(i, 1)); }
+    hits.forEach(i => add(i, 2));
+    if (lit && lit.size <= 40) lit.forEach(i => add(i, 3));
+    if (V.z >= 1.6) pts.forEach((p, i) => { if (p.x > -20 && p.x < W + 20 && p.y > -20 && p.y < Hh + 20 && on(i)) add(i, 4); });
+    if (!want.size) return;
+    const order = [...want].sort((a, b) => a[1] - b[1] || pts[b[0]].r - pts[a[0]].r);
+    const fs = V.z >= 3 ? 12.5 : 11.5, maxc = V.z >= 4 ? 64 : V.z >= 2.4 ? 40 : 28, lh = fs + 5;
+    g.font = `600 ${fs}px ${font}`; g.textAlign = 'left'; g.textBaseline = 'middle'; g.lineJoin = 'round';
+    const placed = [...hubRects, {x: W - 58, y: Hh - 146, w: 58, h: 146}];
+    const free = r => r.x >= 2 && r.y >= 2 && r.x + r.w <= W - 2 && r.y + r.h <= Hh - 2 &&
+      !placed.some(q => r.x < q.x + q.w && q.x < r.x + r.w && r.y < q.y + q.h && q.y < r.y + r.h) &&
+      !pts.some((p, j) => on(j) && Math.abs(p.x - (r.x + r.w / 2)) < r.w / 2 + p.r - 1 && Math.abs(p.y - (r.y + r.h / 2)) < r.h / 2 + p.r - 1);
+    for (const [i, pr] of order){
+      const p = pts[i], s = short(T(docs[M.nodes[i].i].title), maxc), w = g.measureText(s).width + 6;
+      const cand = [{x: p.x + p.r + 5, y: p.y - lh / 2}, {x: p.x - p.r - 5 - w, y: p.y - lh / 2}, {x: p.x - w / 2, y: p.y - p.r - 4 - lh}, {x: p.x - w / 2, y: p.y + p.r + 4}]
+        .map(c => ({...c, w, h: lh}));
+      let r = cand.find(free);
+      if (!r){ if (pr > 0) continue; r = cand[0]; r.x = Math.max(2, Math.min(W - w - 2, r.x)); }
+      placed.push(r);
+      const strong = pr <= 3;
+      g.lineWidth = 3.5; g.strokeStyle = alpha(NET.bg, .95); g.strokeText(s, r.x + 3, r.y + lh / 2);
+      g.fillStyle = strong ? alpha(col[lobeOf(i)], 1) : alpha(ink, .82); g.fillText(s, r.x + 3, r.y + lh / 2);
+    }
   }
   // travelling signals along synapses
   const pulses = [];
@@ -869,12 +973,14 @@ async function mountMap(){
     raf = requestAnimationFrame(frame);
   }
   function start(){ if (!raf && !reduceMotion()) raf = requestAnimationFrame(frame); }
-  function stop(){ if (raf) cancelAnimationFrame(raf); raf = 0; ro.disconnect(); io.disconnect(); mo.disconnect(); }
+  function stop(){ if (raf) cancelAnimationFrame(raf); raf = 0; cancelAnimationFrame(anim); ro.disconnect(); io.disconnect(); mo.disconnect(); }
   // hit testing + tooltip
-  function hit(e){ const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = -1, bd = 1e9;
+  const at = e => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+  function hit(e){ const [x, y] = at(e); let best = -1, bd = 1e9;
     pts.forEach((p, i) => { const d = Math.hypot(p.x - x, p.y - y); if (d < p.r + (e.pointerType === 'touch' ? 12 : 6) && d < bd){ bd = d; best = i; } }); return best; }
   function showTip(i){
-    if (i < 0){ tip.classList.add('hide'); return; }
+    tipI = i;
+    if (i < 0 || pts[i].x < 0 || pts[i].x > W || pts[i].y < 0 || pts[i].y > Hh){ tip.classList.add('hide'); return; }
     const d = docs[M.nodes[i].i], p = pts[i], m = docMastery(d);
     const nb = adj[i].map(k => M.links[k]).sort((a, b) => b[2] - a[2]).slice(0, 3)
       .map(l => { const o = l[0] === i ? l[1] : l[0]; return `<li><span style="--c:var(--lobe${lobeOf(o)})"></span>${esc(T(docs[M.nodes[o].i].title))}${l[3]?.length ? ` <em>${esc(l[3].join(', '))}</em>` : ''}</li>`; }).join('');
@@ -887,28 +993,137 @@ async function mountMap(){
     let x = p.x + 14, y = p.y + 14; if (x + tw > W - 6) x = p.x - tw - 14; if (x < 6) x = 6; if (y + th > Hh - 6) y = Math.max(6, p.y - th - 14);
     tip.style.left = x + 'px'; tip.style.top = y + 'px';
   }
-  function setHover(i){ if (i === hover) return; hover = i; pulses.length = 0; drawBase(); cv.style.cursor = i >= 0 ? 'pointer' : 'default'; }
-  cv.addEventListener('pointermove', e => { if (e.pointerType === 'touch') return; const i = hit(e); setHover(i); showTip(i); });
-  cv.addEventListener('pointerleave', e => { if (e.pointerType === 'touch') return; setHover(-1); showTip(-1); });
-  cv.addEventListener('click', e => { const i = hit(e);
+  function setHover(i){ if (i === hover) return; hover = i; pulses.length = 0; drawBase(); cv.style.cursor = i >= 0 ? 'pointer' : (V.z > 1 ? 'grab' : 'default'); }
+  // pointer: hover, tap, drag to pan, pinch to zoom
+  const ptr = new Map(); let drag = null, pinch = null, moved = false;
+  cv.addEventListener('pointerdown', e => {
+    ptr.set(e.pointerId, {x: e.clientX, y: e.clientY}); moved = false;
+    if (ptr.size === 2){ const [a, b] = [...ptr.values()]; pinch = {d: Math.hypot(a.x - b.x, a.y - b.y) || 1, z: V.z}; drag = null; }
+    else if (ptr.size === 1) drag = {x: e.clientX, y: e.clientY, vx: V.x, vy: V.y};
+    try { cv.setPointerCapture(e.pointerId); } catch (er) {}
+  });
+  cv.addEventListener('pointermove', e => {
+    if (ptr.has(e.pointerId)) ptr.set(e.pointerId, {x: e.clientX, y: e.clientY});
+    if (pinch && ptr.size === 2){
+      const [a, b] = [...ptr.values()], r = cv.getBoundingClientRect(), d = Math.hypot(a.x - b.x, a.y - b.y);
+      zoomAt(pinch.z * d / pinch.d / V.z, (a.x + b.x) / 2 - r.left, (a.y + b.y) / 2 - r.top); moved = true; return;
+    }
+    if (drag && V.z > 1){
+      const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+      if (moved || Math.hypot(dx, dy) > 5){ moved = true; cancelAnimationFrame(anim); V.x = drag.vx + dx; V.y = drag.vy + dy; cv.style.cursor = 'grabbing'; view(); return; }
+    }
+    if (e.pointerType === 'touch' || drag) return;
+    const i = hit(e); setHover(i); showTip(i);
+  });
+  const up = e => { ptr.delete(e.pointerId); if (ptr.size < 2) pinch = null; if (!ptr.size){ drag = null; if (V.z > 1 && hover < 0) cv.style.cursor = 'grab'; } };
+  cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up);
+  cv.addEventListener('pointerleave', e => { if (e.pointerType === 'touch' || drag) return; setHover(-1); showTip(-1); });
+  cv.addEventListener('click', e => { if (moved){ moved = false; return; } const i = hit(e);
     if (e.pointerType === 'mouse' || e.pointerType === 'pen'){ if (i >= 0) go('d-' + docs[M.nodes[i].i].id); return; }
     if (i >= 0 && i === NET.sel) return go('d-' + docs[M.nodes[i].i].id);
     NET.sel = i; setHover(i); showTip(i); });
+  cv.addEventListener('dblclick', e => { if (hit(e) >= 0) return; const [x, y] = at(e); cancelAnimationFrame(anim); zoomAt(2, x, y); });
+  // wheel: Ctrl/⌘ + wheel (or a trackpad pinch) zooms; once zoomed in, the plain wheel zooms too
+  let hintT = 0;
+  cv.addEventListener('wheel', e => {
+    if (!(e.ctrlKey || e.metaKey || V.z > 1)){ wh0.classList.remove('hide'); clearTimeout(hintT); hintT = setTimeout(() => wh0.classList.add('hide'), 1300); return; }
+    e.preventDefault(); cancelAnimationFrame(anim);
+    const [x, y] = at(e), dz = e.deltaY * (e.deltaMode ? 33 : 1) * (e.ctrlKey ? .01 : .0022); zoomAt(Math.exp(-Math.max(-.35, Math.min(.35, dz))), x, y);
+  }, {passive: false});
+  stage.querySelector('.nmap-zoom').addEventListener('click', e => { const b = e.target.closest('[data-z]'); if (!b) return;
+    const z = b.dataset.z;
+    if (z === 'fit') return animateTo({z: 1, x: 0, y: 0});
+    const f = z === 'in' ? 1.8 : 1 / 1.8, nz = Math.max(1, Math.min(ZMAX, V.z * f));
+    animateTo({z: nz, x: W / 2 - (W / 2 - V.x) * nz / V.z, y: Hh / 2 - (Hh / 2 - V.y) * nz / V.z}); });
   tip.addEventListener('click', e => { const b = e.target.closest('[data-open]'); if (b) go('d-' + b.dataset.open); });
   lab.addEventListener('pointerover', e => { const b = e.target.closest('[data-sub]'); if (!b) return; const k = M.subjects.findIndex(h => h.id === b.dataset.sub); lit = new Set(M.nodes.map((n, i) => n.s === k ? i : -1).filter(i => i >= 0)); drawBase(); });
-  lab.addEventListener('pointerout', e => { if (!e.target.closest('[data-sub]')) return; lit = NET.q ? lit0() : null; drawBase(); });
-  // concept search lights matching neurons
-  const lit0 = () => { const ws = norm(NET.q.trim()).split(/\s+/).filter(w => w.length > 1); if (!ws.length) return null; return new Set(M.nodes.map((n, i) => ws.every(w => txt[n.i].includes(w)) ? i : -1).filter(i => i >= 0)); };
-  function applyFind(){ lit = lit0(); const c = $('#nmc'); if (c) c.textContent = lit ? (lit.size ? `${lit.size} ${mu('found')}` : mu('none')) : ''; pulses.length = 0; drawBase(); }
+  lab.addEventListener('pointerout', e => { if (!e.target.closest('[data-sub]')) return; lit = NET.q.trim() ? litQ : null; drawBase(); });
+  // ---- concept search: light the chapters, number them, zoom onto them, say where in each chapter ----
+  let litQ = null, findT = 0, token = 0;
+  const words = () => norm(NET.q.trim()).split(/[^\p{L}\p{N}]+/u).filter(w => w.length > 1);
+  async function loadIdx(){
+    if (NET.idx?.lang === S.lang || NET.idxLoading === S.lang) return;
+    NET.idxLoading = S.lang;
+    try { const a = await getJSON(`data/mapterms-${S.lang}.json`); NET.idx = {lang: S.lang, a: a.map(s => ' ' + s)}; } catch (e) {}
+    NET.idxLoading = null;
+    if (cv.isConnected && words().length) applyFind();
+  }
+  function search(ws){
+    const idx = NET.idx?.lang === S.lang ? NET.idx.a : null, out = [];
+    M.nodes.forEach((n, i) => { const di = n.i; let sc = 0;
+      for (const w of ws){
+        const s = tN[di].includes(w) ? 8 : sN[di].includes(w) ? 4 : kN[di].includes(w) ? 3 : idx && idx[di]?.includes(' ' + w) ? 1 : 0;
+        if (!s) return; sc += s; }
+      out.push([i, sc + docs[di].n / 1000]); });
+    return out.sort((a, b) => b[1] - a[1]).map(x => x[0]);
+  }
+  function applyFind(){
+    const ws = words(), c = $('#nmc'); clearTimeout(findT);
+    if (!ws.length){ litQ = lit = null; hits = []; NET.sel = null; res.innerHTML = ''; if (c) c.textContent = ''; pulses.length = 0; drawBase(); if (V.z > 1) animateTo({z: 1, x: 0, y: 0}); return; }
+    loadIdx();
+    const found = search(ws);
+    litQ = lit = new Set(found); hits = found.slice(0, 9);
+    if (c) c.textContent = found.length ? `${found.length} ${mu('found')}` : mu('none');
+    pulses.length = 0; showTip(-1); drawBase();
+    renderResults(ws, found);
+    findT = setTimeout(() => fit(true), 260);
+  }
+  function renderResults(ws, found){
+    const my = ++token;
+    res.innerHTML = hits.map((i, k) => { const d = docs[M.nodes[i].i];
+      return `<li style="--c:var(--lobe${lobeOf(i)})"><button type="button" class="nmr-f" data-f="${i}"><span class="n">${k + 1}</span><span class="t"><b>${esc(T(d.title))}</b><span class="s">${esc(T(SUBN[d.subject]))}</span><span class="w" data-w="${i}"></span></span></button><a class="nmr-o" href="#d-${d.id}" data-o="${i}" aria-label="${esc(mu('open'))}">→</a></li>`; }).join('')
+      + (found.length > hits.length ? `<li class="more">${esc(mu('more').replace('{n}', found.length - hits.length))}</li>` : '');
+    // where exactly: the section of each chapter that mentions the words, with a short excerpt
+    hits.forEach(async i => { const d = docs[M.nodes[i].i];
+      let L; try { L = await loadLesson(d); } catch (e) { return; }
+      if (my !== token || !L) return;
+      const where = locate(L, ws), el = res.querySelector(`[data-w="${i}"]`), a = res.querySelector(`[data-o="${i}"]`);
+      if (!where || !el) return;
+      el.innerHTML = `${where.j >= 0 ? `§ ${where.j + 1}. ${esc(T(L.sections[where.j].title))}` : esc(where.j === -2 ? u('summary') : mu('intro'))}${where.snip ? ` — <q>${where.snip}</q>` : ''}`;
+      if (a && where.j >= 0) a.href = `#d-${d.id}-read-${where.j}`;
+    });
+  }
+  const strs = (o, out = []) => { if (!o) return out;
+    if (Array.isArray(o)) o.forEach(v => strs(v, out));
+    else if (typeof o === 'object'){ if (typeof o.fr === 'string' && !Array.isArray(o)) out.push(T(o)); else for (const [k, v] of Object.entries(o)) if (k !== 'svg') strs(v, out); }
+    return out; };
+  function locate(L, ws){
+    const parts = [{j: -1, t: [T(L.title), T(L.intro)].join(' · ')}, ...L.sections.map((s, j) => ({j, t: strs(s).join(' · '), b: strs(s.blocks).join(' · ')})), {j: -2, t: strs(L.summary).join(' · ')}];
+    let best = null, bs = 0;
+    for (const p of parts){ const n = norm(p.t), hd = p.j >= 0 ? norm(T(L.sections[p.j].title)) : '';
+      // all words present first; then a section whose heading names them; then the one that mentions them most
+      const sc = ws.filter(w => n.includes(w)).length * 100 + ws.filter(w => hd.includes(w)).length * 20 + Math.min(15, ws.reduce((a, w) => a + n.split(w).length - 1, 0)) + (p.j >= 0 ? 1 : 0);
+      if (sc > bs){ bs = sc; best = {...p, n}; } }
+    if (!best || bs < 100) return null;
+    // excerpt around the first word found (norm keeps the string length for precomposed text)
+    // excerpt from the section body rather than its heading, when the body has the word
+    if (best.b){ const nb = norm(best.b); if (ws.some(w => nb.includes(w))){ best.t = best.b; best.n = nb; } }
+    const w0 = ws.find(w => best.n.includes(w)), at0 = best.n.indexOf(w0);
+    let a = Math.max(0, at0 - 55), b = Math.min(best.t.length, at0 + w0.length + 75);
+    const piece = best.t.lastIndexOf(' · ', at0);  // start at the beginning of the text piece when it is close
+    if (piece >= 0 && piece + 3 > a) a = piece + 3;
+    else if (a > 0){ const sp = best.t.indexOf(' ', a); if (sp > 0 && sp < at0) a = sp + 1; }
+    if (b < best.t.length){ const sp = best.t.lastIndexOf(' ', b); if (sp > at0 + w0.length) b = sp; }
+    const raw = best.t.slice(a, b), nr = norm(raw);
+    if (nr.length !== raw.length) return {j: best.j, snip: (a > 0 ? '…' : '') + esc(raw) + (b < best.t.length ? '…' : '')};
+    const marks = []; ws.forEach(w => { let k = nr.indexOf(w); while (k >= 0){ marks.push([k, k + w.length]); k = nr.indexOf(w, k + w.length); } });
+    marks.sort((x, y) => x[0] - y[0]);
+    let html = '', pos = 0; for (const [s, e] of marks){ if (s < pos) continue; html += esc(raw.slice(pos, s)) + '<mark>' + esc(raw.slice(s, e)) + '</mark>'; pos = e; }
+    html += esc(raw.slice(pos));
+    return {j: best.j, snip: (a > 0 && best.t.slice(a - 3, a) !== ' · ' ? '…' : '') + html + (b < best.t.length ? '…' : '')};
+  }
+  res.addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (!b) return; const i = +b.dataset.f;
+    NET.sel = i; hover = i; { const z = Math.max(V.z, 4); animateTo({z, x: W / 2 - wp[i].x * z, y: (W < 640 ? .2 : .5) * Hh - wp[i].y * z}); } setTimeout(() => { if (cv.isConnected){ drawBase(); showTip(i); } }, reduceMotion() ? 0 : 470);
+    stage.scrollIntoView({block: 'nearest', behavior: reduceMotion() ? 'auto' : 'smooth'}); });
   $('#nmq').addEventListener('input', e => { NET.q = e.target.value; applyFind(); });
-  $('#nmf').addEventListener('submit', e => { e.preventDefault(); if (lit && lit.size === 1) go('d-' + docs[M.nodes[[...lit][0]].i].id); });
+  $('#nmf').addEventListener('submit', e => { e.preventDefault(); if (hits.length === 1) go('d-' + docs[M.nodes[hits[0]].i].id); else if (hits.length) res.querySelector('[data-f]')?.click(); });
   // keep sharp on resize, follow theme changes, pause off-screen
   const ro = new ResizeObserver(() => { if (!cv.isConnected) return stop(); if (stage.clientWidth !== W) layout(); });
   const io = new IntersectionObserver(es => { visible = es[0].isIntersecting; });
   const mo = new MutationObserver(() => { if (!cv.isConnected) return stop(); readColors(); drawBase(); });
   ro.observe(stage); io.observe(stage); mo.observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (cv.isConnected){ readColors(); drawBase(); } });
-  readColors(); layout(); if (NET.q) applyFind(); start();
+  readColors(); layout(); if (NET.q.trim()) applyFind(); start();
 }
 
 /* ---------- boot + offline ---------- */

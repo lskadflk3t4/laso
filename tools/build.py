@@ -27,6 +27,25 @@ def natkey(s):
     return [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", s)]
 
 
+def _strings(o, lang, out):
+    if isinstance(o, dict):
+        if isinstance(o.get("fr"), str):
+            out.append(o.get(lang) or o["fr"]); return out
+        for k, v in o.items():
+            if k != "svg": _strings(v, lang, out)
+    elif isinstance(o, list):
+        for v in o: _strings(v, lang, out)
+    return out
+
+
+def map_terms(d, lang):
+    """Sorted distinct words (accents stripped, lower case, 3+ letters) of a chapter, for the map search."""
+    import unicodedata
+    txt = " ".join(_strings([d["title"], d.get("keypoints"), d.get("lesson"), d["items"]], lang, []))
+    txt = "".join(c for c in unicodedata.normalize("NFD", txt.lower()) if not ("\u0300" <= c <= "\u036f"))
+    return " ".join(sorted(w for w in set(re.findall(r"[^\W_]{3,}", txt)) if re.search(r"[^\W\d_]", w)))
+
+
 def main():
     docs = []
     problems = 0
@@ -98,12 +117,15 @@ def main():
     import netmap
     nm = netmap.build(cat, {d["id"]: d for d in docs})
     json.dump(nm, open(os.path.join(out, "netmap.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # map search index: every word of each chapter (lesson, key points, questions), one file per language
+    for lang in ("fr", "en", "de"):
+        json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
     files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/app.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
-    files += ["data/catalog.json", "data/errata.json", "data/netmap.json"]
+    files += ["data/catalog.json", "data/errata.json", "data/netmap.json"] + [f"data/mapterms-{l}.json" for l in ("fr", "en", "de")]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "items", "*.json")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "lessons", "*.json")))
     h = hashlib.sha256()
