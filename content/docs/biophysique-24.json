@@ -762,9 +762,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "⚠ Dans le corrigé de l’exercice sur un faisceau traversant muscle, vaisseau puis muscle, le livre prend R = 0,1 (transmission 0,9) à chaque paroi, alors que son propre tableau donne 0,1 % pour l’interface sang-muscle ; il fait aussi une erreur de produit (0,81 × 10^(−2,5) vaut 2,6 × 10⁻³, pas 3,9 × 10⁻³). Avec R = 0,001, les parois ne comptent presque pas et l’atténuation totale est d’environ 25 dB.",
-       "en": "⚠ In the worked answer to the exercise with a beam crossing muscle, vessel and muscle, the book takes R = 0.1 (transmission 0.9) at each wall, whereas its own table gives 0.1 % for the blood–muscle interface; it also makes a multiplication slip (0.81 × 10^(−2.5) is 2.6 × 10⁻³, not 3.9 × 10⁻³). With R = 0.001 the walls hardly count and the total attenuation is about 25 dB.",
-       "de": "⚠ In der Lösung der Aufgabe mit einem Bündel durch Muskel, Gefäß und Muskel setzt das Buch R = 0,1 (Transmission 0,9) an jeder Wand an, obwohl seine eigene Tabelle 0,1 % für die Grenzfläche Blut–Muskel angibt; außerdem verrechnet es sich (0,81 × 10^(−2,5) ergibt 2,6 × 10⁻³, nicht 3,9 × 10⁻³). Mit R = 0,001 spielen die Wände kaum eine Rolle, die Gesamtabschwächung beträgt etwa 25 dB."
+       "fr": "⚠ Dans le corrigé de l’exercice sur un faisceau traversant muscle, vaisseau puis muscle, le livre prend R = 0,1 (transmission 0,9) à chaque paroi, alors que son propre tableau donne 0,1 % pour l’interface sang-muscle ; il fait aussi une erreur de produit (0,81 × 10^(−2,5) vaut 2,6 × 10⁻³, pas 3,9 × 10⁻³). Avec R = 0,001, les parois ne comptent presque pas et l’atténuation totale est d’environ 25 dB. Ce calcul garde l’hypothèse simplificatrice de l’exercice (le sang atténue comme le muscle, 1 dB·cm⁻¹·MHz⁻¹) ; le sang atténue en réalité bien moins (≈ 0,15–0,2 dB·cm⁻¹·MHz⁻¹), ce qui donnerait plutôt ≈ 21 dB.",
+       "en": "⚠ In the worked answer to the exercise with a beam crossing muscle, vessel and muscle, the book takes R = 0.1 (transmission 0.9) at each wall, whereas its own table gives 0.1 % for the blood–muscle interface; it also makes a multiplication slip (0.81 × 10^(−2.5) is 2.6 × 10⁻³, not 3.9 × 10⁻³). With R = 0.001 the walls hardly count and the total attenuation is about 25 dB. This calculation keeps the exercise’s simplifying assumption (blood attenuates like muscle, 1 dB·cm⁻¹·MHz⁻¹); real blood attenuates much less (≈ 0.15–0.2 dB·cm⁻¹·MHz⁻¹), which would rather give ≈ 21 dB.",
+       "de": "⚠ In der Lösung der Aufgabe mit einem Bündel durch Muskel, Gefäß und Muskel setzt das Buch R = 0,1 (Transmission 0,9) an jeder Wand an, obwohl seine eigene Tabelle 0,1 % für die Grenzfläche Blut–Muskel angibt; außerdem verrechnet es sich (0,81 × 10^(−2,5) ergibt 2,6 × 10⁻³, nicht 3,9 × 10⁻³). Mit R = 0,001 spielen die Wände kaum eine Rolle, die Gesamtabschwächung beträgt etwa 25 dB. Diese Rechnung behält die vereinfachende Annahme der Aufgabe bei (Blut dämpft wie Muskel, 1 dB·cm⁻¹·MHz⁻¹); tatsächlich dämpft Blut viel weniger (≈ 0,15–0,2 dB·cm⁻¹·MHz⁻¹), was eher ≈ 21 dB ergäbe."
       }
      }
     ]
@@ -2352,9 +2352,9 @@
      "de": "Die Lösung setzt R = 0,1 für die Grenzfläche Muskel–Blut (Transmission 0,9), schreibt dann 0,81 × 10^(−2,5) = 3,9 × 10⁻³ und erhält 24,1 dB."
     },
     "fix": {
-     "fr": "Le tableau du chapitre donne R = 0,1 %, soit 0,001 : transmission 0,999 par interface, I₂/I₁ ≈ 3,2 × 10⁻³, soit pratiquement 25 dB. (Même avec 0,81, le produit vaudrait 2,6 × 10⁻³ et non 3,9 × 10⁻³.)",
-     "en": "The chapter’s table gives R = 0.1 %, i.e. 0.001: transmission 0.999 per interface, I₂/I₁ ≈ 3.2 × 10⁻³, i.e. practically 25 dB. (Even with 0.81 the product would be 2.6 × 10⁻³, not 3.9 × 10⁻³.)",
-     "de": "Die Tabelle des Kapitels nennt R = 0,1 %, also 0,001: Transmission 0,999 je Grenzfläche, I₂/I₁ ≈ 3,2 × 10⁻³, also praktisch 25 dB. (Selbst mit 0,81 ergäbe das Produkt 2,6 × 10⁻³, nicht 3,9 × 10⁻³.)"
+     "fr": "Le tableau du chapitre donne R = 0,1 %, soit 0,001 : transmission 0,999 par interface, I₂/I₁ ≈ 3,2 × 10⁻³, soit pratiquement 25 dB. (Même avec 0,81, le produit vaudrait 2,6 × 10⁻³ et non 3,9 × 10⁻³.) Avec l’hypothèse de l’exercice (sang atténuant comme le muscle) ; le sang réel atténue moins (≈ 0,15–0,2 dB·cm⁻¹·MHz⁻¹).",
+     "en": "The chapter’s table gives R = 0.1 %, i.e. 0.001: transmission 0.999 per interface, I₂/I₁ ≈ 3.2 × 10⁻³, i.e. practically 25 dB. (Even with 0.81 the product would be 2.6 × 10⁻³, not 3.9 × 10⁻³.) With the exercise’s assumption (blood attenuating like muscle); real blood attenuates less (≈ 0.15–0.2 dB·cm⁻¹·MHz⁻¹).",
+     "de": "Die Tabelle des Kapitels nennt R = 0,1 %, also 0,001: Transmission 0,999 je Grenzfläche, I₂/I₁ ≈ 3,2 × 10⁻³, also praktisch 25 dB. (Selbst mit 0,81 ergäbe das Produkt 2,6 × 10⁻³, nicht 3,9 × 10⁻³.) Unter der Annahme der Aufgabe (Blut dämpft wie Muskel); echtes Blut dämpft weniger (≈ 0,15–0,2 dB·cm⁻¹·MHz⁻¹)."
     },
     "kind": "key"
    },

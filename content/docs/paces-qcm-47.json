@@ -366,6 +366,15 @@
      },
      {
       "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dépassé : le livre parle de 30 affections de longue durée. Depuis le décret du 24 juin 2011, qui a retiré l’hypertension artérielle sévère de la liste, celle-ci n’en compte plus que 29, même si l’on dit toujours « ALD 30 ».",
+       "en": "⚠ Outdated: the book speaks of 30 long-term conditions. Since the decree of 24 June 2011, which removed severe hypertension from the list, it contains only 29, although people still say ‘ALD 30’.",
+       "de": "⚠ Überholt: Das Buch spricht von 30 Langzeiterkrankungen. Seit dem Dekret vom 24. Juni 2011, das die schwere Hypertonie von der Liste strich, umfasst sie nur noch 29, auch wenn man weiterhin „ALD 30“ sagt."
+      }
+     },
+     {
+      "t": "callout",
       "kind": "exam",
       "text": {
        "fr": "Le classement des ALD peut s’inverser d’une année à l’autre pour la deuxième place (cancers ou diabète) : en cas de doute, suivez votre cours.",
@@ -1161,6 +1170,20 @@
      "de": "Es ist Aussage a; b (Techniker einstellen) ist keine Pflicht."
     },
     "kind": "inconsistency"
+   },
+   {
+    "where": "QCM 76 (corrigé)",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Il existe 30 affections de longue durée.",
+     "en": "There are 30 long-term conditions.",
+     "de": "Es gibt 30 Langzeiterkrankungen."
+    },
+    "fix": {
+     "fr": "Dépassé : 29 depuis le retrait de l’hypertension artérielle sévère (décret du 24 juin 2011) ; le nom « ALD 30 » est resté.",
+     "en": "Outdated: 29 since severe hypertension was removed (decree of 24 June 2011); the name ‘ALD 30’ has remained.",
+     "de": "Überholt: 29 seit Streichung der schweren Hypertonie (Dekret vom 24. Juni 2011); der Name „ALD 30“ ist geblieben."
+    }
    }
   ]
  },
@@ -1737,72 +1760,71 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Ces mécanismes responsabilisent l’assuré : non remboursables par les complémentaires, plafonnés, épargnant les mineurs.",
-    "en": "These mechanisms make insured persons accountable: not reimbursable by top-up insurers, capped, sparing minors.",
-    "de": "Diese Mechanismen sollen Versicherte in die Verantwortung nehmen: nicht durch Zusatzversicherungen erstattbar, gedeckelt, Minderjährige ausgenommen."
+    "fr": "Participations forfaitaires et franchises responsabilisent l’assuré : elles restent à sa charge, ne sont pas remboursables par les complémentaires, sont plafonnées chaque année et épargnent les mineurs.",
+    "en": "Flat-rate contributions and deductibles make the insured person responsible: they remain payable by them, cannot be reimbursed by top-up insurers, are capped each year and spare minors.",
+    "de": "Pauschalen und Selbstbehalte nehmen den Versicherten in die Verantwortung: Er trägt sie selbst, Zusatzversicherungen dürfen sie nicht erstatten, sie sind jährlich gedeckelt und Minderjährige sind ausgenommen."
    },
    "stem": {
-    "fr": "Concernant les participations forfaitaires et franchises (montants de l’époque du livre), quelles propositions sont exactes ?",
-    "en": "Regarding flat-rate contributions and deductibles (amounts at the time of the book), which statements are correct?",
-    "de": "Welche Aussagen zu Pauschalen und Selbstbehalten sind richtig (Beträge zur Zeit des Buches)?"
+    "fr": "Léa, 16 ans, et son père, 45 ans, consultent chacun leur médecin, puis le père achète deux boîtes de médicaments remboursables. Avec les règles et montants de l’époque du livre, quelles propositions sont exactes ?",
+    "en": "Léa, 16, and her father, 45, each see their doctor, then the father buys two packs of reimbursable medicines. With the rules and amounts at the time of the book, which statements are correct?",
+    "de": "Léa, 16, und ihr Vater, 45, gehen jeweils zu ihrem Arzt, dann kauft der Vater zwei Packungen erstattungsfähiger Arzneimittel. Welche Aussagen sind nach den Regeln und Beträgen zur Zeit des Buches richtig?"
    },
    "options": [
     {
-     "fr": "La participation forfaitaire reste à la charge de l’assuré.",
-     "en": "The flat-rate contribution is borne by the insured person.",
-     "de": "Die Pauschale trägt der Versicherte."
+     "fr": "Le père supporte une participation forfaitaire sur sa consultation.",
+     "en": "The father bears a flat-rate contribution on his consultation.",
+     "de": "Der Vater trägt eine Pauschale auf seine Konsultation."
     },
     {
-     "fr": "Une mutuelle peut rembourser la participation forfaitaire.",
-     "en": "A top-up insurer may reimburse the flat-rate contribution.",
-     "de": "Eine Zusatzversicherung darf die Pauschale erstatten."
+     "fr": "Léa supporte elle aussi une participation forfaitaire.",
+     "en": "Léa also bears a flat-rate contribution.",
+     "de": "Auch Léa trägt eine Pauschale."
     },
     {
-     "fr": "Les mineurs de moins de 18 ans en sont exonérés.",
-     "en": "Minors under 18 are exempt.",
-     "de": "Minderjährige unter 18 sind befreit."
+     "fr": "La mutuelle du père peut lui rembourser cette participation.",
+     "en": "The father’s top-up insurer can reimburse him this contribution.",
+     "de": "Die Zusatzversicherung des Vaters kann ihm diese Pauschale erstatten."
     },
     {
-     "fr": "La franchise sur les médicaments est de 0,50 € par boîte, plafonnée à 50 € par an.",
-     "en": "The drug deductible is €0.50 per pack, capped at €50 a year.",
-     "de": "Der Arzneimittel-Selbstbehalt beträgt 0,50 € pro Packung, gedeckelt auf 50 € pro Jahr."
+     "fr": "Pour ses deux boîtes, le père paie 1 € de franchise au total.",
+     "en": "For his two packs, the father pays €1 of deductible in total.",
+     "de": "Für seine zwei Packungen zahlt der Vater insgesamt 1 € Selbstbehalt."
     },
     {
-     "fr": "La CMU existe depuis la création de la Sécurité sociale.",
-     "en": "The CMU has existed since Social Security was created.",
-     "de": "Die CMU gibt es seit Gründung der Sécurité sociale."
+     "fr": "Ces sommes restent à sa charge sans aucune limite annuelle.",
+     "en": "These sums remain payable by him with no annual limit.",
+     "de": "Diese Beträge trägt er ohne jede Jahresobergrenze."
     }
    ],
    "correct": [
     0,
-    2,
     3
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : 1 € par consultation à l’époque du livre (2 € aujourd’hui).",
+     "en": "True: €1 per consultation at the time of the book (€2 today).",
+     "de": "Richtig: 1 € pro Konsultation zur Zeit des Buches (heute 2 €)."
     },
     {
-     "fr": "Faux : la loi l’interdit.",
-     "en": "False: the law forbids it.",
-     "de": "Falsch: Das Gesetz verbietet es."
+     "fr": "Faux : les mineurs de moins de 18 ans en sont exonérés.",
+     "en": "False: minors under 18 are exempt.",
+     "de": "Falsch: Minderjährige unter 18 Jahren sind befreit."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : les contrats responsables, qui sont la quasi-totalité des complémentaires, ne peuvent pas la rembourser.",
+     "en": "False: ‘responsible’ contracts, which make up almost all top-up insurance, may not reimburse it.",
+     "de": "Falsch: „Verantwortungsvolle“ Verträge, also fast alle Zusatzversicherungen, dürfen sie nicht erstatten."
     },
     {
-     "fr": "Vrai. Montant du livre ; 1 € par boîte depuis 2024, plafond de 70 € depuis octobre 2026.",
-     "en": "True. Book amount; €1 per pack since 2024, cap of €70 since October 2026.",
-     "de": "Richtig. Betrag des Buches; seit 2024 1 € pro Packung, Obergrenze 70 € seit Oktober 2026."
+     "fr": "Vrai : 0,50 € par boîte à l’époque du livre (1 € par boîte depuis 2024).",
+     "en": "True: €0.50 per pack at the time of the book (€1 per pack since 2024).",
+     "de": "Richtig: 0,50 € pro Packung zur Zeit des Buches (seit 2024 1 € pro Packung)."
     },
     {
-     "fr": "Faux : elle date de 2000.",
-     "en": "False: it dates from 2000.",
-     "de": "Falsch: Sie stammt aus dem Jahr 2000."
+     "fr": "Faux : chaque mécanisme est plafonné (50 € par an à l’époque du livre, 70 € depuis octobre 2026).",
+     "en": "False: each mechanism is capped (€50 a year at the time of the book, €70 since October 2026).",
+     "de": "Falsch: Jeder Mechanismus ist gedeckelt (50 € pro Jahr zur Zeit des Buches, seit Oktober 2026 70 €)."
     }
    ]
   },
@@ -2148,9 +2170,9 @@
    ],
    "why": [
     {
-     "fr": "Vrai : on parle des « ALD 30 ».",
-     "en": "True: they are known as the “ALD 30”.",
-     "de": "Richtig: Man spricht von den „ALD 30“."
+     "fr": "Vrai selon le livre (« ALD 30 ») ; depuis le retrait de l’HTA sévère en 2011, la liste en compte 29.",
+     "en": "True according to the book (‘ALD 30’); since severe hypertension was removed in 2011, the list has 29.",
+     "de": "Richtig laut Buch („ALD 30“); seit Streichung der schweren Hypertonie 2011 umfasst die Liste 29."
     },
     {
      "fr": "Faux : il suit de près les deux premiers, sans être en tête.",

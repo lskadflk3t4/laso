@@ -1,6 +1,6 @@
 # Errata — errors found in the source documents
 
-**1976 problems** in total: **642** in **82 of the 83 course documents** and **1334** in **172 of the 177 reference-book chapters**.
+**2032 problems** in total: **642** in **82 of the 83 course documents** and **1390** in **172 of the 177 reference-book chapters**.
 
 In the app, each erratum appears at the place it occurs in the chapter (⚠ box), on the document's *Errata* tab and on the global *Errata* page. Drill questions follow the correct version; where a question keeps the source's wording, its explanation says so. Wrong answer keys were corrected.
 
@@ -1162,7 +1162,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Capsule 6 A2 et QCM 5E – IC95 % | Imprecise | IC95 % = intervalle où il y a 95 % de chances de trouver la vraie valeur du RR (compté vrai). | En toute rigueur, la méthode produit des intervalles contenant la vraie valeur dans 95 % des répétitions. |
 | Capsule 6 B – exemple mort subite | Factual error | RR = 3,08 ; FE = 0,68 ; FA = 0,21 %. | 0,4 % / 0,1333 % = 3,00 ; FE ≈ 0,67 ; FA ≈ 0,20 % (l’OR = 3,01 est juste). |
 
-# Part 2 — Reference books (1334: 605 × imprecise, 336 × factual error, 265 × inconsistency, 128 × wrong answer key)
+# Part 2 — Reference books (1390: 653 × imprecise, 338 × factual error, 267 × inconsistency, 132 × wrong answer key)
 
 ## Biologie cellulaire UE2 (Favro & Nicolle)
 
@@ -1180,7 +1180,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 1, §4.1 Structure des virus et Fig. 4.1 | Inconsistency | Les virus mesureraient en général 10 à 100 nm, les plus grands restant plus petits que les petites bactéries. | La figure du VIH du livre indique elle-même 90–120 nm ; la plupart des virus font environ 20–300 nm et les virus géants (jusqu'à ≈ 1 µm) dépassent certaines petites bactéries. |
 
 ### La membrane plasmique
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 7 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1191,6 +1191,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 2, Corrigé QCM 13 | Factual error | La justification dit que l'osmose ne fait intervenir aucun canal. | L'eau traverse en grande partie par les aquaporines (canaux à eau). L'item reste faux car il parle de canaux ioniques, mais la justification est erronée. |
 | Partie 2, Corrigé QCM 13 | Imprecise | Le fonctionnement des canaux ioniques est présenté comme dépendant du potentiel de membrane. | Seuls les canaux voltage-dépendants le sont ; beaucoup sont activés par un ligand ou sont des canaux de fuite toujours ouverts. |
 | Partie 2, §11.2 a) Groupes sanguins | Imprecise | Groupe A = fucose + galactosamine, groupe B = fucose + galactose, sucres portés par des glycolipides. | Le fucose fait partie de l'antigène H commun (groupe O compris) ; le sucre spécifique est la N-acétylgalactosamine (A) ou le galactose (B), sur glycolipides et glycoprotéines. |
+| Partie 2, §13 c) Pinocytose (Fig. 13.3) | Imprecise | La pinocytose ingère des gouttelettes lipidiques, qui passent dans le cytosol par un fin canal. | La pinocytose est l'endocytose non sélective de liquide extracellulaire et de ses solutés, enfermés dans de petites vésicules qui rejoignent les endosomes ; le contenu ne passe pas librement dans le cytosol. |
 
 ### Le cytosquelette
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 11 errata*
@@ -1210,7 +1211,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 3, §24 Récapitulatif | Imprecise | La famille des gènes de FI compterait environ 50 membres. | Chez l'humain, on recense environ 70 gènes de FI (dont plus de 50 kératines) ; les 6 classes restent valables. |
 
 ### Le système endomembranaire
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 13 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 14 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1227,6 +1228,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 4, §34 a) Résumé COP I / clathrine | Imprecise | Dynamine et Hsp70 interviendraient aussi pour les vésicules COP I. | Elles sont propres à la clathrine ; COP I se détache sans dynamine et perd son manteau après hydrolyse du GTP d'ARF. |
 | Partie 4, Corrigé QCM 13 E | Inconsistency | Les vésicules devraient être déshabillées « avant de perdre leur revêtement ». | Sens voulu : elles perdent leur manteau avant d'être transportées sur les microtubules. |
 | Partie 4, §34 c) Exemple 1 (KDEL) | Imprecise | Les résidentes du RE iraient au Golgi pour y parfaire leur maturation. | Elles s'en échappent avec le flux vésiculaire ; le récepteur KDEL les récupère, sans rôle de maturation démontré. |
+| Partie 4, §34 d) SNARE et Rab | Imprecise | Les SNARE appartiennent à 20 groupes chez l'animal ; les Rab comptent plus de 30 membres. | Chiffres dépassés : le génome humain code environ 35 SNARE et 60 Rab (Bock et al., Nature 2001). |
 
 ### Mitochondries et péroxysomes
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
@@ -1244,7 +1246,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 5, QCM 11 | Inconsistency | Les propositions A et D sont identiques (« cytochrome c oxydase »), et le complexe III n'est pas proposé. | L'une des deux devait sans doute être la cytochrome c réductase (complexe III), qui pompe aussi des protons ; les sites de pompage sont I, III et IV. |
 
 ### Noyau interphasique
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1257,6 +1259,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Fiche 50 étape 1 (complexes d'importation) | Imprecise | Les complexes d'importation seraient formés d'importine et de Ran. | Le complexe d'import (importine + cargo NLS) se forme sans Ran ; Ran-GTP intervient dans le noyau pour le dissocier. Ran-GTP fait partie du complexe d'export. |
 | Fiche 49 (filaments cytosoliques du pore) | Imprecise | Les filaments de la face cytosolique du pore (et de la cage) seraient des microfilaments du cytosquelette. | Ce sont des fibrilles faites de nucléoporines, propres au complexe du pore, pas des filaments d'actine. |
 | Corrigé QCM 4, item A | Factual error | La justification affirme que l'acétylation des extrémités des histones nucléosomiques permet la condensation. | L'acétylation entraîne la décondensation (le cours le dit lui-même). La réponse « faux » reste juste, mais pour une autre raison : ce sont les histones nucléosomiques, et non les histones non nucléosomiques, dont l'acétylation décompacte la chromatine. |
+| Fiche 46 §2 (hétérochromatine) et QCM 3 E | Imprecise | 80 à 90 % de l'ADN nucléaire est sous forme d'hétérochromatine. | Chiffre très variable selon la cellule ; Cooper (The Cell) donne environ 10 % de chromatine interphasique très condensée. Le cours confond sans doute hétérochromatine et ADN non transcrit. |
 
 ### Jonctions cellulaires et molécules d'adhésion
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
@@ -1274,7 +1277,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Fiche 57 §1 (remarque sur les connexons) | Imprecise | Un connexon fait d'un seul ou de plusieurs types de connexines serait « homotypique » ou « hétérotypique ». | Nomenclature actuelle : connexon homomérique/hétéromérique ; homotypique/hétérotypique décrit un canal dont les deux connexons sont identiques/différents. |
 
 ### Matrice extracellulaire
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1287,6 +1290,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Corrigé QCM 2, item B | Inconsistency | La justification dit que laminine et fibronectine « ne sont pas volumineuses ». | Le cours lui-même qualifie la laminine de grande taille (~850 kDa). L'item est faux car ce ne sont pas des protéines fibreuses et elles sont plus petites que collagène/élastine. |
 | Fiche 69 §c étape 3 (glycosylation du collagène) | Imprecise | O-glycosylation du collagène dans l'appareil de Golgi. | La glycosylation des hydroxylysines du collagène a lieu dans le RE, avant la formation de la triple hélice. |
 | Corrigé QCM 10, item A | Imprecise | Os et cartilage seraient pauvres en fibres élastiques car ils ne changent ni de taille ni de forme. | Vrai pour l'os et le cartilage hyalin ; le cartilage élastique (pavillon de l'oreille, épiglotte) est riche en fibres élastiques. |
+| Fiche 70 §1b (fibronectine plasmatique) | Imprecise | La fibronectine plasmatique serait la seule isoforme à ne pas former de fibrilles. | Elle ne forme pas de fibrilles dans le sang, mais les cellules l'incorporent dans les fibrilles de la matrice tissulaire, dont elle constitue une fraction importante (Moretti et al., J Biol Chem 2007). |
 
 ### Communications cellulaires
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 8 errata*
@@ -1303,7 +1307,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Fiche 76 §2 (hormones thyroïdiennes) | Imprecise | T3 et T4 traverseraient la membrane par simple diffusion, comme les stéroïdes. | Leur entrée cellulaire dépend surtout de transporteurs (MCT8, MCT10, OATP1C1) ; leur récepteur reste bien nucléaire. |
 
 ### Cycle cellulaire et mitose
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 5 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1312,6 +1316,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Fiche 91 §2 (myosine de l'anneau) | Imprecise | La déphosphorylation de la myosine lui permettrait d'interagir avec l'actine. | La myosine II de l'anneau est activée par phosphorylation de sa chaîne légère régulatrice ; seule la levée de phosphorylations inhibitrices liées au MPF correspond à une déphosphorylation. |
 | Fiche 86 §5 (anneau contractile) | Imprecise | L'anneau contractile se mettrait en place en télophase (corrigé QCM 6D). | Son assemblage commence dès l'anaphase, sous le fuseau central ; il se contracte surtout en télophase–cytodiérèse. |
 | Fiche 83 §3 + corrigés QCM 2C/2D (molécules d'ADN) | Imprecise | Une cellule humaine aurait 46 molécules d'ADN en G1 et 92 en G2. | Vrai pour l'ADN nucléaire seulement ; s'y ajoutent de nombreuses copies d'ADN mitochondrial. |
+| Fiche 83 §2 (durée de la phase S) | Imprecise | La phase S d'une cellule humaine en culture durerait 10 à 12 h. | Pour une cellule humaine à cycle de 24 h, la valeur de référence est ≈ 8 h (Cooper & Hausman, The Cell) ; elle varie selon la lignée. |
 
 ### Méiose
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 3 errata*
@@ -1371,7 +1376,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Structure cyclique, aldoses (ribose) | Inconsistency | Le texte dit les formes pyranose du ribose trois fois plus abondantes que les furanoses. | Les pourcentages donnés par le livre (≈ 80 % pyranoses, ≈ 20 % furanoses) correspondent à un rapport de 4. |
-| § Structure cyclique, cétoses (fructose) | Inconsistency | Le texte indique environ un tiers de β-fructofuranose et deux tiers de β-fructopyranose. | La figure correspondante donne 20 % et 80 % ; les valeurs mesurées sont d’environ 25–30 % de β-furanose et 70 % de β-pyranose : texte et figure divergent. |
+| § Structure cyclique, cétoses (fructose) | Inconsistency | Le texte indique environ un tiers de β-fructofuranose et deux tiers de β-fructopyranose. | La figure correspondante donne 20 % et 80 % : texte et figure divergent. Mesures RMN (20 °C) : ≈ 68 % β-pyranose, ≈ 22 % β-furanose, ≈ 6 % α-furanose, ≈ 3 % α-pyranose (Barclay et al., Carbohydr Res 2012). |
 | § Protéoglycanes (syndécane) | Factual error | Le syndécane porterait trois chaînes de kératane sulfate et deux de chondroïtine sulfate. | Le syndécane porte surtout des chaînes d’héparane sulfate (avec parfois de la chondroïtine sulfate), pas de kératane sulfate. |
 | § Glycosaminoglycanes (pont de liaison) | Imprecise | Tous les GAG sauf l’hyaluronate posséderaient le pont Gal-Gal-Xyl de fixation à Ser/Thr. | Le kératane sulfate n’utilise pas ce pont : il est porté par des N-glycanes (Asn) ou des O-glycanes à GalNAc ; le livre mentionne lui-même sa liaison N. |
 | § Protéoglycanes (localisation du kératane sulfate) | Factual error | Le kératane sulfate se trouverait dans la corne, les griffes et les ongles. | Confusion avec la kératine : ces structures sont kératinisées ; le kératane sulfate est surtout dans la cornée, le cartilage et l’os. |
@@ -1477,7 +1482,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Réactions anaplérotiques (enzyme malique) | Imprecise | L’enzyme malique formerait l’oxaloacétate à partir du pyruvate. | Elle forme du malate (carboxylation réductrice, NADPH), ensuite oxydé en oxaloacétate par la malate déshydrogénase. |
 
 ### Phosphorylation oxydative
-*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1488,9 +1493,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Cycle Q | Imprecise | Le complexe III pomperait quatre protons depuis la matrice par paire d’électrons. | 4 H⁺ sont libérés côté P mais seuls 2 H⁺ sont pris dans la matrice (cf. l’équation du livre lui-même). |
 | ATP synthase (sous-unité a) | Factual error | L’arginine 210 de la sous-unité a serait protonée lors de la translocation. | L’arginine reste chargée et ne transporte pas de proton ; seul le carboxylate de la sous-unité c est alternativement protoné. |
 | Bilan (4 H⁺ par ATP) | Imprecise | Les 4 protons par ATP seraient tous dus au fonctionnement de l’ATP synthase (anneau c₁₂). | Chez les mammifères l’anneau compte 8 sous-unités c (≈ 2,7 H⁺/ATP) ; environ 1 H⁺ de plus sert au transport de l’ADP et du Pi. |
+| § ATP synthase (nomenclature et anneau c) | Imprecise | L’ATP synthase bovine aurait une tige centrale γε, un δ dans le stator et un anneau c₁₂ (4 H⁺ par ATP). | Ce sont les noms bactériens. Enzyme mitochondriale : tige centrale γδε, colonne externe OSCP + b + d + F6, anneau c₈ chez les mammifères, soit ≈ 2,7 H⁺ par ATP (Watt et al., PNAS 2010). |
 
 ### Photosynthèse et cycle de Calvin
-*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1501,6 +1507,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Couplage PS II–PS I (composition du cytochrome bf) | Imprecise | Le complexe bf aurait quatre sous-unités et deux hèmes dans le cytochrome b₅₆₃. | Huit sous-unités par monomère (4 grandes + 4 petites) et un hème supplémentaire cₙ près du site de réduction de la quinone. |
 | Couplage PS II–PS I (bilan cytochrome bf) | Factual error | La réaction du cytochrome bf et de la plastocyanine est notée comme alimentée par l’énergie lumineuse. | Cette réaction est exergonique et indépendante de la lumière ; seuls PS II et PS I utilisent des photons. |
 | Conversion du CO₂ (localisation de la rubisco) | Factual error | La rubisco serait localisée sur la face stromale des membranes thylacoïdes. | La rubisco est une enzyme soluble du stroma. |
+| § PS I des cyanobactéries (nombre de sous-unités) | Imprecise | Chaque monomère de PS I de Synechococcus elongatus compterait 11 sous-unités. | La structure à 2,5 Å compte 12 sous-unités (PsaX en plus) et 96 Chl a (Jordan et al., Nature 2001) ; le chiffre de 11 vient de la structure à 4 Å. |
 
 ### Intégration et régulation du métabolisme énergétique
 *Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
@@ -1580,7 +1587,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Terminaison | Imprecise | RF-3 serait sans fonction connue et les trois RF dissocieraient le ribosome. | RF-3 est une GTPase qui recycle RF-1/RF-2 ; la séparation des sous-unités est surtout due à RRF + EF-G. |
 
 ### Oxygène : transport et mise en réserve
-*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1591,6 +1598,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Drépanocytose, historique | Imprecise | La découverte de Pauling est située « dans les années 1950 ». | L’article de Pauling sur l’HbS (« maladie moléculaire ») date de 1949. |
 | Désoxyhémoglobine S, homozygotes | Imprecise | Espérance de vie des homozygotes SS d’une trentaine d’années au plus. | Dépassé : survie médiane ≈ 45–65 ans dans les pays à revenus élevés grâce au dépistage et aux traitements ; mortalité infantile encore forte sans accès aux soins. |
 | Pathologie des gènes de l’hémoglobine | Imprecise | Plus de 500 variants de structure de l’hémoglobine décrits. | Chiffre dépassé : bien plus de 1 000 variants connus aujourd’hui (HbVar : ≈ 1 800 variants et mutations thalassémiques). |
+| § Évolution des gènes de globine | Imprecise | La duplication la plus récente de la famille des globines serait celle qui a produit le gène δ. | La duplication β/δ précède la radiation des Mammifères placentaires (> 65 Ma) ; la duplication Gγ/Aγ, apparue chez l’ancêtre des Primates anthropoïdes (avant la séparation singes du Nouveau et de l’Ancien Monde), est plus récente. |
 
 ### Système immunitaire
 *Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
@@ -1608,7 +1616,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 ## Anatomie en QCM (Tutorat Toulouse)
 
 ### L’ostéologie (partie I)
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 10 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1622,6 +1630,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Crâne, QCM 9 (D) | Imprecise | La correction réduit le contenu de la fissure orbitaire supérieure à trois nerfs et une veine. | Elle livre passage aux nerfs III, IV, VI et aux trois branches de V1 (frontal, lacrymal, nasociliaire), ainsi qu’aux veines ophtalmiques. |
 | Thorax, QCM 9 (A) | Imprecise | Le corrigé fait participer la clavicule à la délimitation de l’ouverture supérieure du thorax. | L’ouverture supérieure est bordée par T1, les 1res côtes et leurs cartilages et le bord supérieur du manubrium ; la clavicule est en avant et au-dessus, hors de ce cadre. |
 | Rachis, QCM 6 (E) | Imprecise | La correction place les processus mamillaire et accessoire sur le processus transverse. | Seul le processus accessoire est sur le processus transverse (à sa racine, en arrière) ; le processus mamillaire est sur le bord dorsal du processus articulaire cranial. |
+| Os coxal, QCM 3 (E) | Imprecise | Le corrigé valide que le foramen obturé est limité par les branches crâniale et caudale du pubis. | Le foramen obturé est encadré par le pubis (corps et deux branches) et par l’ischium (corps et branche) : la branche caudale du pubis et la branche de l’ischium forment ensemble son bord inférieur (branche ischio-pubienne). L’énoncé est incomplet plutôt que faux. |
 
 ### Généralités en anatomie (partie I)
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 10 errata*
@@ -1647,7 +1656,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 36 (B, C) | Wrong answer key | Le corrigé (CD) compte vrai le raccourcissement pendant la contraction isométrique et faux la plus grande amplitude du muscle long. | La réponse cohérente avec le reste de la série (QCM 7, 17, 34) est BD : pas de raccourcissement en isométrique, et un muscle long se raccourcit davantage. |
 
 ### Le système cardiovasculaire (partie I)
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 8 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1659,6 +1668,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Système cave, QCM 3 (D) | Imprecise | La veine cave caudale traverse le diaphragme en regard de T9. | La plupart des références situent l’orifice de la veine cave en T8 (œsophage T10, aorte T12) ; T9 est une approximation propre à ce cours. |
 | Système aortique, QCM 10 (E) / QCM 8 (C) | Inconsistency | Le corrigé tient pour vrai que toutes les collatérales dorsales sont paires, alors qu’il dit l’artère du renflement lombaire, dorsale, impaire. | La règle « dorsales paires » vaut pour les intercostales et les lombales ; l’artère du renflement lombaire en est l’exception (une seule, le plus souvent à gauche). |
 | Système cave, QCM 1 (C) / QCM 10 (C) | Inconsistency | Le livre compte trois veines hépatiques à un endroit et deux veines hépatiques rejoignant la veine cave à un autre. | Il y a trois veines hépatiques principales (droite, intermédiaire, gauche) ; l’intermédiaire et la gauche se réunissent souvent en un tronc commun, d’où deux ou trois abouchements dans la veine cave. |
+| Cœur, QCM 6 (C) | Imprecise | Le corrigé valide que chaque cuspide a une face axiale et une face « septale ». | Les traités nomment les deux faces d’une cuspide atrio-ventriculaire face axiale (lisse, tournée vers le sang entrant) et face pariétale (tournée vers la paroi ventriculaire, où s’insèrent les cordages). « Septale » est le nom d’une cuspide de la valve tricuspide, pas d’une face. |
 
 ### Le système cardiovasculaire (partie II)
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 2 errata*
@@ -1721,7 +1731,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Vascularisation, QCM 4 B | Wrong answer key | L’« artère longue thoracique » n’existerait pas ; le dentelé ventral serait irrigué par la thoraco-dorsale (B comptée fausse). | C’est un ancien synonyme de l’artère thoracique latérale, qui irrigue le dentelé ventral avec la thoraco-dorsale ; B est défendable. |
 
 ### Le membre thoracique (II) : révision transversale
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 5 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1730,9 +1740,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 79 E | Imprecise | Le biceps brachial est compté parmi les fléchisseurs du poignet à insertion osseuse. | Le biceps ne fléchit pas le poignet ; seule son insertion osseuse (tubérosité radiale) est exacte. |
 | QCM 91 C et E | Wrong answer key | Grille A, B, C, D : chef long du biceps sur le coracoïde (vrai) et innervation musculo-cutanée (fausse). | Le chef long naît du tubercule supra-glénoïdien et le biceps est innervé par le musculo-cutané : réponse A, B, D, E. |
 | QCM 93 E | Inconsistency | L’extenseur ulnaire du carpe ne s’insérerait pas sur l’épicondyle latéral. | Il naît bien de l’épicondyle latéral, comme l’admettent les QCM 36 et 96 du même chapitre : E est vraie. |
+| QCM 96 B | Wrong answer key | Le corrigé compte faux que l’origine antébrachiale du court extenseur du pouce soit plus distale que celle du long extenseur. | Les références courantes font naître le long extenseur du tiers moyen de la face dorsale de l’ulna et le court extenseur du tiers distal de la face dorsale du radius (et de la membrane interosseuse) : l’origine du court extenseur est donc plus distale, et B devrait être compté juste. |
 
 ### Le rachis (I) : colonne, cou, thorax et diaphragme
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 11 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 12 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1747,6 +1758,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Cage thoracique, QCM 9 B | Wrong answer key | L’orifice de la veine cave caudale en T8 est compté faux (T9 retenu). | La plupart des références le placent en T8 (parfois T8–T9) ; la proposition ne devrait pas être comptée fausse. |
 | Myologie cranio-rachidienne, QCM 15 E (corrigé) | Imprecise | Les infra-hyoïdiens seraient innervés par des branches de C2–C3. | Incomplet : anse cervicale (C1–C3) ; le thyro-hyoïdien reçoit des fibres de C1 via le nerf hypoglosse. |
 | Cage thoracique, QCM 2 A (corrigé) | Inconsistency | La justification annonce une articulation en ventral et une en dorsal. | Trois types : un ventral (sterno-costal) et deux dorsaux (costo-vertébral, costo-transversaire), comme le dit la QCM 3 A. |
+| Articulations, QCM 2 A | Imprecise | Le corrigé valide que le cartilage recouvre la surface criblée et le bourrelet marginal. | Chez l’adulte, la plaque de cartilage hyalin couvre la zone criblée centrale ; le bourrelet marginal (anneau épiphysaire ossifié) est de l’os compact où s’ancrent les fibres de l’annulus. Le livre dit lui-même ailleurs « une partie du bourrelet ». |
 
 ### Le rachis (II) : vertèbres, thorax et révision
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 3 errata*
@@ -1948,7 +1960,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Troubles de la conduction (blocs de branche) | Imprecise | Un bloc d’une seule branche du His n’entraînerait généralement pas de retard de la contraction ventriculaire. | La conduction AV n’est pas retardée (PR normal), mais le ventricule du côté bloqué est activé tardivement par voie myocardique : qRs élargi (≥ 0,12 s si complet) et asynchronisme ventriculaire. |
 
 ### Accidents de l’électricité
-*Source: `Biophysique (4e éd.)` · 7 errata*
+*Source: `Biophysique (4e éd.)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1959,6 +1971,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Correction QCM 9-3e | Imprecise | Les accidents en courant continu seraient rares à cause de sa dangerosité intrinsèque. | La réponse (faux) est juste mais la justification est mal formulée : le continu est moins dangereux (seuils 3 à 4 fois plus hauts) et peu utilisé à haute tension. |
 | § Électroporation | Imprecise | Les pores se formeraient dans la « paroi » cellulaire. | Chez l’humain c’est la membrane plasmique qui est perforée ; les cellules animales n’ont pas de paroi. |
 | § Différents aspects cliniques | Imprecise | Les brûlures causeraient un « choc cardiogénique par hypovolémie ». | Un choc par perte de volume est un choc hypovolémique ; le choc cardiogénique désigne une défaillance de la pompe cardiaque. |
+| § Conduite à tenir (fibrillation ventriculaire) | Imprecise | Le choc électrique externe d’une FV serait administré par une équipe spécialisée (pompiers, SAMU). | Règle dépassée : depuis le décret n° 2007-705 du 4 mai 2007, toute personne, médecin ou non, peut utiliser un défibrillateur automatisé externe (DAE) ; le témoin ne doit pas attendre les secours pour défibriller. |
 
 ### Biophysique des fonctions sensorielles
 *Source: `Biophysique (4e éd.)` · 2 errata*
@@ -2085,7 +2098,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Corrigé de l’exercice 17-4 (échauffement d’une cible d’eau) | Wrong answer key | Débit porté à 3,1 Gy·h⁻¹ à 1 cm, puis 0,62 Gy en 2 h et ΔT ≈ 0,15 × 10⁻³ °C. | 3,1 Gy·h⁻¹ × 2 h = 6,2 Gy, d’où ΔT ≈ 6,2 × 10⁻³ / 4,18 ≈ 1,5 × 10⁻³ °C (erreur d’un facteur 10). La conclusion, un échauffement très difficile à mesurer, reste juste. |
 
 ### Effets biologiques des rayonnements ionisants
-*Source: `Biophysique (4e éd.)` · 9 errata*
+*Source: `Biophysique (4e éd.)` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2098,9 +2111,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Corrigé de l’exercice 18-1 | Wrong answer key | Pour 0,5 Gy, le corrigé donne S_A = 0,0821, S_B = 0,535, S = 0,309, et décrit la courbe du mélange comme ayant un épaulement initial. | Pour 0,5 Gy : e^(−0,25) = 0,779, e^(−0,0625) = 0,939, S = 0,859 (les valeurs imprimées sont celles de 5 Gy). Un mélange de deux exponentielles donne en semi-log une pente forte puis plus faible (courbe concave vers le haut), pas un épaulement. |
 | § Régulation du cycle cellulaire | Factual error | Les cyclines seraient activées par une kinase ; la p53 inhiberait les kinases qui activent les cyclines. | Les cyclines activent des kinases dépendantes des cyclines (CDK) ; la p53 induit p21, qui inhibe les complexes cycline-CDK de G1. |
 | § Quantification des effets stochastiques, faibles doses | Imprecise | Aucun excès de cancer décelé sous ≈ 100 mSv chez l’adulte ; la radiobiologie montrerait que l’extrapolation linéaire surestime le risque. | Position de l’auteur, non consensuelle et dépassée : INWORKS (2023, ≈ 310 000 travailleurs) trouve ≈ +52 % de mortalité par cancer solide par Gy, estimation plus forte encore sous 100 mGy ; la CIPR conserve la LNT. |
+| § Irradiation massive du corps entier (Tokaï-Mura) | Imprecise | Les trois opérateurs auraient reçu environ 9, 5 et 1 Gy ; les deux plus exposés seraient morts de brûlures cutanées étendues. | Estimations publiées : ≈ 16–20, 6–10 et 1–5 Gy(Eq), surtout neutroniques (AIEA ; World Nuclear Association). Les deux décès (83 jours et ≈ 7 mois) sont dus à une défaillance multiviscérale du syndrome d’irradiation aiguë. |
+| § Survivants d’Hiroshima et de Nagasaki (ERR) | Imprecise | ERR de décès par cancer solide ≈ 0,19 par Sv (IC 95 % : 0,03–0,37). | L’estimation de référence de la Life Span Study (rapport 14, 2012) est ERR ≈ 0,47/Gy (0,38–0,56), soit 0,42/Gy à 70 ans après exposition à 30 ans ; 0,19 ne vaut au mieux que pour une analyse restreinte. |
 
 ### Hygiène et protection dans l’emploi des rayonnements ionisants
-*Source: `Biophysique (4e éd.)` · 9 errata*
+*Source: `Biophysique (4e éd.)` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2113,6 +2128,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Corrigé de l’exercice 19-3 | Wrong answer key | Irradiation naturelle « 2 400 mSv/an » ; 50 mSv atteints en 21 ans. | Il s’agit de 2,4 mSv/an ; la limite de catégorie A du chapitre est 20 mSv/an (50 était l’ancienne limite), soit 20/2,4 ≈ 8,3 ans. |
 | § Principes de la radioprotection (cadre réglementaire) | Imprecise | Directives 96/29 et 97/43 transposées en droit français ; ASN (contrôle) et IRSN (expertise). | Dépassé : la directive 2013/59/Euratom a remplacé ces deux textes (transposée en France en 2018) ; l’ASN et l’IRSN ont fusionné le 1er janvier 2025 en ASNR (Autorité de sûreté nucléaire et de radioprotection). |
 | Encadré 1 (dépistage du cancer du sein) | Imprecise | Mammographie de dépistage annuelle conseillée dès 40 ans ; plus de 40 000 cas et 11 000 décès par an. | Le dépistage organisé français concerne les femmes de 50 à 74 ans sans risque particulier, avec une mammographie tous les deux ans ; chiffres actuels ≈ 61 000 nouveaux cas (2023) et ≈ 12 000 décès par an. |
+| § Accidents (Tokaï-Mura, 1999) | Imprecise | Doses estimées à 9, 5 et 1,2 Gy ; deux opérateurs décédés de leurs brûlures. | Estimations publiées : ≈ 16–20, 6–10 et 1–5 Gy(Eq), surtout neutroniques (AIEA ; World Nuclear Association) ; les deux décès sont dus à une défaillance multiviscérale du syndrome d’irradiation aiguë. |
 
 ### Images analogiques et numériques
 *Source: `Biophysique (4e éd.)` · 6 errata*
@@ -2174,7 +2190,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 |---|---|---|---|
 | § Résolution en profondeur | Inconsistency | La résolution en profondeur serait d’autant plus fine que le facteur de qualité est grand. | Δx = Q·λ₀ : elle est d’autant plus fine que Q est petit (amortissement rapide), ce que montre la figure du même paragraphe. |
 | § Gain en profondeur, éq. 24-17 | Factual error | Gain théorique G(t) = 10^(2αCt/10), soit 2αC dB·s⁻¹. | Un écho reçu au temps t vient de x = Ct/2 ; la perte aller-retour est 2αx = αCt dB. La pente correcte est αC dB·s⁻¹. |
-| Corrigé exercice 24-2 | Wrong answer key | Le corrigé prend R = 0,1 pour l’interface muscle-sang (transmission 0,9), puis écrit 0,81 × 10^(−2,5) = 3,9 × 10⁻³ et trouve 24,1 dB. | Le tableau du chapitre donne R = 0,1 %, soit 0,001 : transmission 0,999 par interface, I₂/I₁ ≈ 3,2 × 10⁻³, soit pratiquement 25 dB. (Même avec 0,81, le produit vaudrait 2,6 × 10⁻³ et non 3,9 × 10⁻³.) |
+| Corrigé exercice 24-2 | Wrong answer key | Le corrigé prend R = 0,1 pour l’interface muscle-sang (transmission 0,9), puis écrit 0,81 × 10^(−2,5) = 3,9 × 10⁻³ et trouve 24,1 dB. | Le tableau du chapitre donne R = 0,1 %, soit 0,001 : transmission 0,999 par interface, I₂/I₁ ≈ 3,2 × 10⁻³, soit pratiquement 25 dB. (Même avec 0,81, le produit vaudrait 2,6 × 10⁻³ et non 3,9 × 10⁻³.) Avec l’hypothèse de l’exercice (sang atténuant comme le muscle) ; le sang réel atténue moins (≈ 0,15–0,2 dB·cm⁻¹·MHz⁻¹). |
 | Corrigé exercice 24-5 | Wrong answer key | Le corrigé annonce R = 6,2 % et un rapport de brillances 10^0,2 = 1,58. | (0,2/3,2)² = 0,39 % (6,25 % est le rapport des amplitudes). Avec α = 5 dB·cm⁻¹ et un kyste de 2 cm, l’exposant 2αx/10 vaut 2 : le rapport est 100 (20 dB). |
 | § Risques | Imprecise | La cavitation serait la création de bulles d’air. | Ce sont des bulles de gaz dissous et de vapeur formées dans le liquide lors des phases de dépression. |
 | § Atténuation des ultrasons (réflexion spéculaire) | Imprecise | Une interface réfléchissante = une discontinuité de la célérité. | La réflexion naît d’un saut d’impédance Z = ρC ; la célérité seule règle la réfraction. |
@@ -2182,7 +2198,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Effet piézo-électrique | Factual error | Effet découvert en 1880 sur quartz, tourmaline et pechblende. | La pechblende n’est pas piézo-électrique ; les Curie ont utilisé quartz, tourmaline, topaze, sel de Seignette… |
 
 ### Imagerie scintigraphique
-*Source: `Biophysique (4e éd.)` · 6 errata*
+*Source: `Biophysique (4e éd.)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2192,6 +2208,8 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Émetteurs de positons et ¹⁸FDG | Imprecise | Le traceur est appelé « 18-fluoro-2-déoxyglucose », un 2-désoxyglucose dont un OH est remplacé par ¹⁸F. | « 18 » est le nombre de masse, pas une position. Nom correct : 2-[¹⁸F]fluoro-2-désoxy-D-glucose, glucose dont l’OH du carbone 2 est remplacé par ¹⁸F. |
 | § Émetteurs de positons et ¹⁸FDG (indications) | Imprecise | La TEP au ¹⁸FDG aurait une spécificité élevée pour le tissu tumoral. | Le FDG est aussi capté par l’inflammation et l’infection : faux positifs fréquents, spécificité nettement inférieure à la sensibilité. |
 | Tableau 25-V (²⁰¹Tl, myocarde) | Imprecise | 100 MBq de ²⁰¹Tl délivreraient environ 6 mSv au corps entier. | Les estimations actuelles sont d’environ 0,14 à 0,22 mSv/MBq, soit 14 à 22 mSv pour 100 MBq. |
+| Tableau 25-V (thyroïde, ¹²³I) | Inconsistency | Scintigraphie thyroïdienne à l’¹²³I (4 MBq) : 0,03 mSv au corps entier, 14 mGy à la thyroïde. | 14 mGy à la thyroïde × 0,04–0,05 ≈ 0,6 mSv de dose efficace (RCP : ≈ 0,15 mSv/MBq à 35 % de fixation) ; 0,03 mSv n’est pas une dose efficace mais au mieux une dose hors thyroïde. |
+| § La gammacaméra (Hal Anger) | Imprecise | La gammacaméra a été mise au point par Hal Anger en 1953. | Prototype à sténopé en 1952 ; caméra à réseau de photomultiplicateurs conçue en 1956–1957, publiée en 1958 (J Nucl Med ; Wikipédia « Hal Anger » : 1957). |
 
 ### Traitement des images numériques
 *Source: `Biophysique (4e éd.)` · 5 errata*
@@ -2257,7 +2275,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 66 (corrigé, proposition c) | Factual error | ½ (7,1 + 12,9) est donné égal à 10,5. | La demi-somme vaut 10,0 ; la solution de NaHS reste basique. |
 
 ### UE1 — Chimie organique
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2266,6 +2284,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 103 et 105 (corrigés) | Imprecise | La règle de Zaïtsev expliquerait que l'alcène E soit majoritaire devant Z. | Zaïtsev concerne la régiosélectivité (alcène le plus substitué) ; la préférence E/Z est une question de stabilité stérique. |
 | QCM 106 (corrigé) | Imprecise | Deux noms numérotés en sens opposés seraient acceptables pour le même chloroalcane. | À ensembles d'indices égaux, le premier préfixe cité (chloro) reçoit l'indice le plus petit : seul le nom en 2-chloro est correct. |
 | QCM 117 (corrigé) | Imprecise | En milieu acide, l'éthanol attaquerait le carbone le moins substitué de l'époxyde. | Cette orientation vaut en milieu basique ; en milieu acide, l'attaque se fait en général sur le carbone le plus substitué de l'époxyde protoné. |
+| QCM 103 d (corrigé) | Imprecise | Avec le tert-butylate de potassium, on obtiendrait uniquement l'alcène de Zaïtsev (composé 30). | Une base encombrée favorise l'élimination sans exclusivité et oriente souvent vers l'alcène le moins substitué (Hofmann) ; « uniquement » est trop fort. |
 
 ### Biochimie structurale et enzymologie : le cours derrière les QCM
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 35 errata*
@@ -2289,7 +2308,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 170 (item e) / QCM 181 (item e) | Inconsistency | Le γ-linolénique comme précurseur de l’arachidonique est jugé faux au QCM 170 et exact au QCM 181. | C’est exact : γ-linolénique → dihomo-γ-linolénique → arachidonique. |
 | QCM 172 (item e) | Imprecise | Les globosides ne seraient pas synthétisés à partir du glucocérébroside mais « à partir des céramides ». | Le glucosylcéramide (glucocérébroside) est précisément le premier intermédiaire, suivi du lactosylcéramide : l’item est défendable comme exact. |
 | QCM 182 (corrigé, item a) | Factual error | La phospholipase C donnerait acide phosphatidique + choline à partir de la lécithine. | La phospholipase C donne diacylglycérol + phosphocholine ; c’est la D qui donne l’acide phosphatidique, comme le dit le corrigé du QCM 185. |
-| QCM 184 (corrigé, items b et e) | Wrong answer key | L’ancrage ionique de la lipoprotéine lipase par des arginines et des lysines est déclaré faux ; son action « donnerait des chylomicrons et des VLDL ». | Ses domaines basiques se lient bien aux héparane-sulfates de l’endothélium : l’item b est défendable comme exact. Elle transforme chylomicrons et VLDL en remnants et en IDL. |
+| QCM 184 (corrigé, items b et e) | Wrong answer key | L’item b (fixation ionique aux parois vasculaires par des arginines et des lysines) est déclaré faux, au motif que l’enzyme se fixe sur l’endothélium des capillaires ; son action « donnerait des chylomicrons et des VLDL ». | L’endothélium tapisse la paroi des capillaires, et l’enzyme y est retenue par ses résidus basiques (lysines, arginines) sur les héparane-sulfates et GPIHBP1 : l’item b est exact. Elle transforme chylomicrons et VLDL en remnants et en IDL. |
 | QCM 188 (corrigé, items b et e) | Factual error | Une protéine globulaire aurait une structure figée ; une protéine hydrophobe tournerait ses résidus polaires vers les lipides. | La structure tertiaire est dynamique ; dans une membrane, ce sont les résidus apolaires qui sont au contact des lipides. |
 | QCM 195 (corrigé, items d et e) | Factual error | Aucune enzyme ne pourrait couper un pont disulfure in vivo ; l’hydrolyse totale des protéines couperait les ponts disulfure. | La thiorédoxine, la glutarédoxine et la protéine disulfure-isomérase réduisent ou réarrangent les ponts disulfure dans la cellule. L’hydrolyse ne coupe que les liaisons peptidiques et libère la cystine ; il faut une oxydation performique ou une réduction pour ouvrir le pont. |
 | QCM 201 (corrigé, items b et e) | Factual error | L’absence d’effet d’un réducteur prouverait qu’une protéine ne contient pas de cystéine ; le dalton serait exactement la masse d’un atome d’hydrogène. | Cela montre seulement l’absence de pont disulfure entre chaînes. Le dalton vaut 1/12 de la masse du ¹²C ; l’hydrogène pèse 1,008 Da, l’égalité n’est qu’approchée. |
@@ -2328,7 +2347,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 351–352 (corrigés) | Inconsistency | Cadre de lecture de 1 080 nucléotides, mais position 1166 placée dans la partie codante. | Comptée depuis l’AUG, la position 1166 dépasse le stop : elle est dans le 3’UTR. |
 
 ### UE1 — Concours blancs : la révision transversale derrière les trois épreuves
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 34 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 36 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2351,7 +2370,9 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Concours 2, QCM 95 (corrigé, affirmation 5) | Factual error | L’hydrolysat obtenu par HCl 6 N contiendrait de la glutamine. | La glutamine est désamidée en glutamate pendant l’hydrolyse acide (le tryptophane est détruit) : l’hydrolysat contient Glu, pas Gln. |
 | Concours 2, QCM 98 (corrigé) | Wrong answer key | La thréonine est rangée parmi les aromatiques et la séquence retenue est Y-Q-A-A-F. | Les aromatiques sont Phe, Tyr, Trp ; seule Y-A-A-F-Q donne Tyr et Gln libres plus un tripeptide Ala₂Phe. |
 | Concours 2, QCM 99 (corrigé, affirmation 1) | Imprecise | L’affinité de CO serait 25 000 fois celle de O₂. | Environ 200 à 250 fois pour l’hémoglobine ; 25 000 concerne l’hème isolé. |
+| Concours 2, QCM 99 (corrigé, affirmation 3) | Wrong answer key | Sans 2,3-BPG, l’hémoglobine perdrait sa coopérativité (affirmation jugée exacte, d’où la combinaison 2, 3). | L’hémoglobine dépouillée de BPG reste coopérative (n ≈ 2,5–3) et devient seulement plus affine ; l’affirmation est fausse et aucune combinaison proposée n’est entièrement exacte. |
 | Concours 2, QCM 100 (corrigé, item c) | Factual error | Le peptide L-W-K-P-E ne contiendrait aucun résidu basique ; l’histidine est citée parmi les sites de la trypsine. | Il contient une lysine, mais la liaison Lys–Pro résiste à la trypsine ; celle-ci ne coupe qu’après Lys et Arg. |
+| Concours 2, QCM 102 (corrigé, item c) | Wrong answer key | Les glycosaminoglycanes ne seraient pas solubles dans l’eau, puisqu’ils « retiennent l’eau ». | Polyanions très hydrophiles, ils se dissolvent dans l’eau (solutions visqueuses, gels) : l’item c est exact. |
 | Concours 2, QCM 105 et concours 3, QCM 180 (corrigés) | Inconsistency | Les proportions de séquences répétées diffèrent d’un corrigé à l’autre ; le nombre d’exons serait toujours proportionnel à la taille de la protéine. | Séquences codantes ≈ 1,5–2 %, séquences répétées ≈ 50 % ; la relation exons/taille n’est qu’une tendance. |
 | Concours 2, QCM 115 (corrigé) | Imprecise | Les récepteurs nucléaires seraient des récepteurs à localisation cytoplasmique. | Certains seulement ; d’autres (hormones thyroïdiennes, rétinoïdes) sont nucléaires même sans ligand. |
 | Concours 3, QCM 121 (corrigé, item c) | Imprecise | Le dioxygène n’aurait aucun électron célibataire. | Vrai sur le schéma de Lewis, mais O₂ fondamental est un biradical (deux électrons non appariés dans les orbitales π*). |
@@ -2504,12 +2525,13 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 122, proposition d (corrigé) | Factual error | La température équivalente est calculée à 6 × 10¹⁵ K. | Le calcul mélange électronvolts et joules. En unités cohérentes : environ 5 × 10⁻⁴ K avec E = kT (10⁻³ K avec E = ½kT). |
 
 ### UE3 — Biophysique cardiaque
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 2 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 3 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 125, corrigé a | Factual error | Le corrigé dit qu'en augmentant la précharge le VES monte alors que le travail baisse. | Une précharge plus grande élargit la boucle pression-volume : VES et travail augmentent ensemble (loi de Starling). Seule la baisse de postcharge augmente le VES en soulageant le cœur. |
 | QCM 130, corrigés c et d | Factual error | Le corrigé écrit que, dans l'ischémie, le volume télédiastolique diminue et le volume télésystolique diminue. | Une contractilité plus faible vide moins bien le ventricule : le VTS augmente (c'est pourquoi « diminution du VTS » est faux). À remplissage inchangé, le VTD ne baisse pas. |
+| QCM 128, corrigé e | Imprecise | Le corrigé juge fausse l’idée que la mesure auscultatoire sous-estime la pression systolique, au motif qu’elle sous-estimerait la diastolique. | Comparée à la mesure intra-artérielle, la mesure au brassard sous-estime en moyenne la systolique (d’environ 6 mmHg) et surestime la diastolique (d’environ 5 mmHg), selon une méta-analyse de 74 études ; l’écart varie selon les études. La justification du corrigé est donc inversée et la proposition e est défendable. |
 
 ### UE3 — Mécanique des fluides
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
@@ -2724,7 +2746,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 56 (concours n° 2) | Factual error | Le corrigé parle d'une « veine pancréatique » qui passerait en arrière du pancréas, en regard de l'artère splénique. | Le vaisseau qui accompagne l'artère splénique derrière le pancréas est la veine splénique ; elle reçoit de petites veines pancréatiques. |
 
 ### UE6 — Cadre juridique du médicament
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2733,6 +2755,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 25 et 39 | Inconsistency | Ces corrigés nomment encore l'AFSSAPS comme autorité nationale (AMM, produits sanguins), alors que d'autres corrigés du même chapitre citent l'ANSM. | L'AFSSAPS a été remplacée par l'ANSM en 2012 : il faut lire ANSM partout. |
 | QCM 48 (Structures de régulation) | Imprecise | Le corrigé confie la veille sanitaire à l'Institut de veille sanitaire (InVS). | Exact à la date du livre, mais dépassé : l'InVS a fusionné en 2016 avec d'autres organismes pour former Santé publique France. |
 | QCM 49 (ATU) | Imprecise | Le livre présente les ATU nominative et de cohorte comme le dispositif en vigueur. | Dispositif dépassé : depuis le 1er juillet 2021, les ATU sont remplacées par l'accès précoce (décision de la HAS après avis de l'ANSM) et l'accès compassionnel (ANSM). La logique reste la même : traiter, pas démontrer l'efficacité. |
+| QCM 51, corrigés c et d | Imprecise | Le CPP rendrait son avis en 35 jours (60 avec demande de compléments) et compterait 14 membres titulaires et 14 suppléants. | Dépassé : depuis la réforme de la loi Jardé (2016), le CPP a 45 jours après la recevabilité du dossier pour se prononcer, et le décret n° 2022-323 a élargi sa composition (36 membres, toujours en deux collèges). Le mandat de 3 ans renouvelable est inchangé. |
 
 ### UE6 — Cycle de vie du médicament
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 14 errata*
@@ -2755,7 +2778,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 112, corrigé e | Imprecise | l'indemnité serait plafonnée à 4 500 € sur 12 mois. | ce montant venait d'un arrêté de 2006 ; un arrêté publié en février 2023 l'a porté à 6 000 € sur douze mois consécutifs. Le principe (indemnité plafonnée, pas un salaire) est inchangé. |
 
 ### UE6 — Pharmacologie générale
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 17 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 18 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2776,6 +2799,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 221, corrigé e | Inconsistency | Le brevet protégerait un médicament pendant 10 ans. | Le brevet dure 20 ans à compter du dépôt (corrigés du QCM 224 et de la question 80 du même livre) ; 10 ans est seulement l'ordre de grandeur de la protection restante après l'AMM, prolongeable de 5 ans au plus par un CCP. |
 | QCM 215, proposition b et corrigé | Imprecise | La mention « NR » d'une prescription hors AMM est développée en « non renouvelable », et la proposition est jugée vraie. | « NR » signifie ici « non remboursable » : l'assurance maladie ne prend en charge que les indications de l'AMM, ce que l'explication du corrigé décrit. Le sigle n'a rien à voir avec le renouvellement. |
 | QCM 216, corrigé c | Wrong answer key | La prescription de stupéfiants ne pourrait pas concerner les sages-femmes, qui ne prescriraient que tramadol ou codéine. | La liste réglementaire des médicaments prescriptibles par les sages-femmes comporte un stupéfiant : le chlorhydrate de morphine en ampoules injectables de 10 mg, dans la limite de deux ampoules par patiente. La proposition « elle peut concerner les sages-femmes » est donc exacte. |
+| Concours blanc n° 3, question 82 (corrigé b) | Imprecise | Un traitement de substitution aux opiacés ne serait jamais sous forme injectable. | Dépassé : une buprénorphine injectable à libération prolongée (sous-cutanée, hebdomadaire ou mensuelle) est commercialisée en France depuis 2021, administrée par un professionnel de santé. Le principe reste juste : la libération lente évite l'effet « flash ». |
 
 ### UE7 — Histoire de la médecine et de la pharmacie
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 6 errata*
@@ -2790,7 +2814,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 4 et corrigé | Inconsistency | Création à la fin des années 1950 dans l’énoncé, fondation en 1960 dans le corrigé. | Association « Maternité heureuse » créée en 1956, renommée Mouvement français pour le Planning familial en 1960. |
 
 ### UE7 — Droit et éthique
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 4 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2798,23 +2822,25 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 16 (corrigé) | Wrong answer key | La prescription de sortie ne ferait pas partie du dossier patient hospitalier. | L’article R. 1112-2 du Code de la santé publique la cite parmi les pièces de fin de séjour. L’élément non obligatoire est le consentement écrit signé pour tout acte chirurgical : l’écrit n’est exigé que dans les cas prévus par un texte. |
 | QCM 17 (corrigé) | Imprecise | Trois « formes d’euthanasie » : passive (arrêt des soins), active, suicide assisté. | En droit français, limiter ou arrêter un traitement relève du refus de l’obstination déraisonnable (lois de 2005 et 2016) et non de l’euthanasie ; le suicide assisté est une notion distincte de l’euthanasie, car la personne accomplit elle-même le geste. |
 | QCM 17 (corrigé) | Factual error | Aux Pays-Bas, depuis 2002, seule l’aide au suicide ne serait plus poursuivie ; l’euthanasie active resterait un délit. | La loi néerlandaise de 2002 dépénalise sous conditions à la fois l’euthanasie active sur demande et l’aide au suicide, si le médecin respecte les critères de rigueur et déclare l’acte. |
+| QCM 22 (corrigé) | Imprecise | Les dons sont anonymes. | Règle générale seulement : le don d’organe de son vivant n’est pas anonyme, et depuis la loi du 2 août 2021 l’adulte conçu par don de gamètes peut accéder à l’identité du donneur. |
 
 ### UE7 — Facteurs de risque et société
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 8 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 30 (corrigé) | Imprecise | La transition épidémiologique décrirait l’évolution des maladies dans les pays en voie de développement. | Modèle général : les pays industrialisés l’ont connu les premiers (XIXe-XXe siècles), les pays en développement le traversent aujourd’hui. |
 | QCM 31 (corrigé) | Imprecise | Indice CAO de 4,20 puis 1,23 pour les enfants de moins de 12 ans. | Ces valeurs concernent les enfants de 12 ans (âge de référence des enquêtes), pas l’ensemble des moins de 12 ans. |
 | QCM 36-37 (corrigés) | Imprecise | Mortalité par cancer : poumon, prostate, côlon-rectum chez l’homme ; même ordre que l’incidence (sein, côlon-rectum, poumon) chez la femme. | Données périmées : aujourd’hui poumon > côlon-rectum > prostate chez l’homme, et sein > poumon > côlon-rectum chez la femme. |
-| QCM 39 (corrigé) | Imprecise | Vaccinations obligatoires en France : diphtérie, tétanos, poliomyélite, et fièvre jaune en Guyane. | Liste périmée : onze vaccinations obligatoires pour les enfants nés depuis le 1er janvier 2018 (DTP + coqueluche, Hib, hépatite B, pneumocoque, méningocoque C, rougeole, oreillons, rubéole). |
+| QCM 39 (corrigé) | Imprecise | Vaccinations obligatoires en France : diphtérie, tétanos, poliomyélite, et fièvre jaune en Guyane. | Liste périmée : onze vaccinations obligatoires pour les enfants nés depuis le 1er janvier 2018 (DTP + coqueluche, Hib, hépatite B, pneumocoque, méningocoque C, rougeole, oreillons, rubéole) ; depuis le 1er janvier 2025, méningocoques ACWY et B à la place du seul C. |
 | QCM 40 (corrigé) | Inconsistency | Huit indicateurs annoncés pour le réseau Sentinelles, mais sept seulement dans la liste. | Le septième indicateur infectieux, absent de la liste, est le zona. |
 | QCM 44 (corrigé) | Factual error | 50 décès pour 100 femmes tuberculeuses = « taux de mortalité spécifique » de 50 % chez les femmes. | 50 % est la létalité chez les femmes malades. Le taux de mortalité spécifique exige l’effectif de la population féminine, inconnu ici. |
 | QCM 43 (corrigé) | Factual error | Essai contrôlé : un groupe reçoit le traitement de référence, l’autre le placebo. | Un groupe reçoit le nouveau traitement ; le groupe témoin reçoit le traitement de référence ou un placebo. |
 | QCM 45 (corrigé) | Imprecise | La rougeole causerait environ 900 000 décès par an dans les pays en développement. | Chiffre de la fin des années 1990 ; les estimations récentes de l’OMS sont inférieures à 100 000 décès par an dans le monde (environ 95 000 en 2024). |
+| QCM 34 (corrigé) | Wrong answer key | L’incidence du suicide n’augmenterait pas avec l’âge, puisque le nombre de suicides culmine à 45-54 ans. | Le nombre culmine bien à 45-54 ans, mais l’incidence (taux pour 100 000) augmente avec l’âge et atteint son maximum chez les hommes très âgés (DREES). |
 
 ### UE7 — Organisation des systèmes de soins
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 7 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2825,9 +2851,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 85 et 90 (corrigés) | Imprecise | Participation forfaitaire 1 €, franchise 0,50 € par boîte, plafonds 50 €, consultation 23 €. | Dépassé : 2 € et 1 € par boîte depuis 2024, plafonds de 70 € chacun depuis octobre 2026, consultation du généraliste à 30 € depuis décembre 2024. |
 | QCM 84 (corrigé) | Imprecise | La CMU est le dispositif d’accès à l’assurance maladie pour les personnes non couvertes. | Dépassé : remplacée par la PUMa le 1er janvier 2016 ; la CMU-C est devenue la Complémentaire santé solidaire en 2019. |
 | QCM 95 (corrigé) | Inconsistency | La compétence technique des participants est rattachée à la proposition b. | C’est la proposition a ; b (recruter des techniciens) n’est pas une obligation. |
+| QCM 76 (corrigé) | Imprecise | Il existe 30 affections de longue durée. | Dépassé : 29 depuis le retrait de l’hypertension artérielle sévère (décret du 24 juin 2011) ; le nom « ALD 30 » est resté. |
 
 ### UE7 — Psychologie et concours blanc de synthèse
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2835,12 +2862,13 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Concours blanc QCM 1 (corrigé) | Factual error | La pollution atmosphérique favorise les maladies respiratoires, pas les maladies cardio-vasculaires. | Elle favorise les deux : les particules fines augmentent le risque d’infarctus et d’AVC. |
 | Concours blanc QCM 12-13 (corrigés) | Imprecise | Régime des indépendants, 4 branches, Pôle emploi ; ARS chargées d’un SROS et d’un schéma régional de prévention. | Dépassé : RSI supprimé en 2018, cinquième branche autonomie en 2020, France Travail en 2024 ; depuis 2016 un seul schéma régional de santé remplace SROS et schéma de prévention. |
 | Concours blanc QCM 27 (corrigé) | Imprecise | Tout fichier nominatif doit être déclaré à la CNIL. | Dépassé : depuis le RGPD (mai 2018), la déclaration est remplacée par un registre des traitements et, si besoin, une analyse d’impact. |
-| Concours blanc QCM 21 et 25 (corrigés) | Imprecise | Le cadre de la fin de vie est la loi Leonetti ; le suicide assisté n’a aucune base légale en France. | Dépassé : loi Claeys-Leonetti de 2016 (sédation profonde et continue, directives anticipées contraignantes) et loi sur l’aide à mourir publiée en août 2026 (application subordonnée à des décrets). |
+| Concours blanc QCM 21 et 25 (corrigés) | Imprecise | Le cadre de la fin de vie est la loi Leonetti ; le suicide assisté n’a aucune base légale en France. | Dépassé : loi Claeys-Leonetti de 2016 (sédation profonde et continue, directives anticipées contraignantes) et loi n° 2026-794 du 18 août 2026 relative au droit à l’aide à mourir (JO du 19 août 2026 ; décrets d’application attendus). |
+| QCM 98 (corrigé) | Imprecise | La projection se manifeste par le refus de la réalité (refus du diagnostic et de la gravité) et par l’agressivité. | Le refus de la réalité correspond au déni ; la projection attribue à autrui ses propres sentiments ou son angoisse (StatPearls, Defense Mechanisms). |
 
 ## Physiologie humaine et physiopathologie
 
 ### Qu'est-ce que la physiologie ?
-*Source: `Physiologie humaine et physiopathologie` · 4 errata*
+*Source: `Physiologie humaine et physiopathologie` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2848,6 +2876,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §1.3, tableau 1.1 (termes de direction) | Imprecise | Le tableau du livre nomme « médian » le terme qui signifie « vers la ligne médiane / côté interne d’une structure » (ex. « bord médian du rein »). | Ce terme est « médial » (bord médial du rein, face médiale du poumon) ; « médian » qualifie ce qui est situé dans le plan médian lui-même (plan médian, nerf médian). |
 | §1.3, cavités corporelles | Imprecise | Dans le texte du livre, la partie supérieure de la cavité ventrale (au-dessus de la cavité abdominopelvienne) est appelée « cage thoracique ». | Il s’agit de la cavité thoracique (comme sur la figure 1.3 du livre) ; la cage thoracique est la charpente osseuse (côtes, sternum, vertèbres thoraciques) qui l’entoure. |
 | §1.5, homéostasie (historique) | Imprecise | Le livre indique que Walter Cannon a inventé le mot « homéostasie » en 1932. | Cannon a introduit le mot dès 1926 et l’a développé dans un article de 1929 ; 1932 est l’année de son livre The Wisdom of the Body, qui a popularisé le concept. |
+| §1.2 (épaisseur des coupes histologiques) | Imprecise | Le tissu fixé est coupé au microtome en tranches de 10 à 20 μm. | En routine, les coupes en paraffine pour le microscope optique font plutôt 3 à 5 μm (rarement plus de 10 μm) ; 10–20 μm correspond davantage à des coupes à congélation épaisses. |
 
 ### Concepts clés en chimie
 *Source: `Physiologie humaine et physiopathologie` · 9 errata*
@@ -2881,12 +2910,14 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Encadré 3.2 (LDL) | Factual error | La LDL serait une protéine chargée d’éliminer du sang certains complexes de lipoprotéines. | Les LDL sont les lipoprotéines transportant le cholestérol ; c’est le récepteur des LDL qui les retire du sang, et ce sont ses mutations qui élèvent le cholestérol. |
 
 ### Les cellules et les tissus
-*Source: `Physiologie humaine et physiopathologie` · 11 errata*
+*Source: `Physiologie humaine et physiopathologie` · 13 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | §4.2, protéines membranaires (comparé au §4.5) | Inconsistency | Le §4.2 range parmi les protéines extrinsèques, donc extérieures à la bicouche, celles qui relient la cellule à la matrice extracellulaire ou aux cellules voisines. | Les protéines d'adhésion (intégrines, cadhérines) traversent la membrane : ce sont des protéines intrinsèques, et le livre les appelle lui-même « transmembranaires » au §4.5. Les protéines extrinsèques n'interviennent que comme relais du côté cytoplasmique (protéines d'ancrage vers le cytosquelette). |
 | §4.2, nucléole | Imprecise | Le livre décrit la pars granulosa du nucléole comme faite de ribosomes arrivés à maturité, libérés ensuite dans le cytoplasme. | La zone granulaire contient les deux sous-unités ribosomiques (petite, 40S, et grande, 60S) en fin de maturation. Elles sortent du noyau séparément par les pores nucléaires et ne s'associent en ribosome complet (80S) que dans le cytoplasme, sur un ARN messager. |
+| §4.2, mitochondries (diamètre) | Imprecise | Le livre donne aux mitochondries un diamètre d'environ 0,2 μm. | C'est en dessous des valeurs habituelles : une mitochondrie mesure le plus souvent 0,5 à 1 μm de large, pour une longueur de 1 à plusieurs μm. Retenez l'ordre de grandeur : à peu près la taille d'une bactérie. |
+| §4.2, lysosomes (maladie de Tay-Sachs) | Imprecise | Selon le livre, les enfants atteints de Tay-Sachs meurent habituellement avant l'âge de 3 ans. | Dans la forme infantile classique, les signes débutent vers 3–6 mois et le décès survient dans la petite enfance, le plus souvent vers 4–5 ans : « avant 3 ans » est trop précoce. |
 | §4.2, microtubules | Imprecise | Le livre parle des « longues cellules neuronales (appelées axones) » dont les microtubules seraient un élément majeur. | L'axone n'est pas une cellule : c'est le long prolongement d'un neurone. Les microtubules y sont abondants et servent de rails au transport (flux) axoplasmique. |
 | Encadré 4.1, dérivés de l'endoderme | Imprecise | L'encadré attribue à l'endoderme « le système endocrinien » et « le système auditif », sans nuance. | Seules certaines glandes endocrines viennent de l'endoderme (thyroïde, parathyroïdes, pancréas endocrine) ; l'hypophyse et la médullosurrénale sont d'origine ectodermique, la corticosurrénale et les gonades d'origine mésodermique. Pour l'oreille, l'endoderme ne fournit que l'épithélium de la trompe auditive et de la caisse du tympan ; l'oreille interne vient de l'ectoderme. |
 | Encadré 4.1, sang de cordon | Factual error | L'encadré affirme que le cordon ombilical contient des cellules souches embryonnaires. | Le sang de cordon contient surtout des cellules souches hématopoïétiques (et quelques cellules souches mésenchymateuses) : des cellules souches néonatales déjà engagées, multipotentes. Les cellules souches embryonnaires, pluripotentes, n'existent que dans la masse cellulaire interne de l'embryon précoce. |
@@ -2923,7 +2954,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §6.8 (résumé) | Inconsistency | Le résumé du §6.8 dit qu'une jonction communicante supprime l'espace extracellulaire entre les deux membranes. | Le texte et la figure 6.13 du même paragraphe décrivent un petit espace de 2 à 4 nm qui persiste entre les membranes – c'est lui qui donne son nom à la jonction « gap ». L'espace est fortement réduit, pas supprimé. |
 
 ### Les cellules nerveuses et leurs connexions
-*Source: `Physiologie humaine et physiopathologie` · 6 errata*
+*Source: `Physiologie humaine et physiopathologie` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2932,10 +2963,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §7.4, synapses électriques | Imprecise | Le livre dit qu'une synapse électrique transmet le courant produit par le potentiel d'action « de la cellule postsynaptique ». | Le courant naît du potentiel d'action de la cellule présynaptique et passe par les jonctions gap vers la cellule postsynaptique. |
 | §7.4, origine du PPSI | Factual error | Le livre écrit que le potentiel de repos (environ −70 mV) est « inférieur » au potentiel d'équilibre du potassium (environ −90 mV). | −70 mV est supérieur à −90 mV : le repos est moins négatif que EK (à cause de la faible perméabilité au Na⁺), et c'est justement pour cela qu'ouvrir des canaux Cl⁻ rend la membrane plus négative. |
 | §7.4, fin de l'action des monoamines | Imprecise | Le livre place la monoamine oxydase et la catéchol-O-méthyltransférase toutes deux dans les terminaisons nerveuses. | Seule la MAO (enzyme mitochondriale) est abondante dans les terminaisons ; la COMT se trouve surtout hors des neurones (cellules cibles, glie, foie, rein). |
+| §7.5, sensibilité de la plaque après dénervation | Imprecise | Après dénervation, la région de la plaque motrice deviendrait moins sensible à l'acétylcholine. | Non confirmé : la concentration des récepteurs nicotiniques jonctionnels reste à peu près stable après dénervation, seul leur renouvellement s'accélère (Levitt et Salpeter, Nature 1981). La transmission cesse parce que la terminaison nerveuse disparaît, pas parce que la plaque perd sa sensibilité. |
 | §7.5, hypersensibilité de dénervation | Imprecise | Le livre explique l'hypersensibilité de dénervation par des récepteurs qui diffusent loin de la plaque motrice. | Les récepteurs extrajonctionnels sont surtout nouvellement synthétisés : privée de son nerf, la fibre musculaire fabrique des récepteurs nicotiniques et les insère sur toute sa surface (Brockes et Hall, 1975). |
 
 ### Chapitre 8 — Les muscles
-*Source: `Physiologie humaine et physiopathologie` · 10 errata*
+*Source: `Physiologie humaine et physiopathologie` · 12 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2945,22 +2977,25 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Encadré 8.2 (canalopathies) | Imprecise | Dans la paralysie périodique hyperkaliémique, la mutation du canal sodique voltage-dépendant est située « dans la jonction neuromusculaire ». | Le canal muté est le canal Na⁺ voltage-dépendant du sarcolemme de la fibre musculaire squelettique (Nav1.4, gène SCN4A), présent sur toute la membrane de la fibre ; ce n’est pas une maladie de la jonction neuromusculaire. |
 | Encadré 8.2 (troubles métaboliques) | Imprecise | L’hyperthermie (hyperpyrexie) maligne est rangée avec la maladie de McArdle parmi les troubles dus à des déficits d’enzymes spécifiques. | Le récepteur à la ryanodine (RyR1) est un canal calcique du réticulum, pas une enzyme : l’hyperthermie maligne est une canalopathie (le livre décrit d’ailleurs lui-même ce défaut du récepteur). |
 | §8.5 (liste des potentiels d’action, nœud AV) | Factual error | Le potentiel d’action du nœud atrioventriculaire aurait un temps de montée rapide. | Comme celui du nœud SA, le potentiel d’action du nœud AV a une montée lente, portée par des canaux Ca²⁺ (réponse lente) ; c’est ce qui ralentit la conduction entre oreillettes et ventricules. |
+| Encadré 8.3, phase 2 (IK1) | Imprecise | Pendant le plateau (phase 2), des courants K⁺ sortants IKs, IKr et IK1 seraient activés. | IK1 (rectifiant entrant) ne conduit presque pas au plateau : le canal est bloqué par Mg²⁺ et les polyamines aux potentiels positifs. Il reprend en fin de phase 3 et stabilise le repos ; au plateau, ce sont IKs et IKr qui comptent (Jeevaratnam et al., J Cardiovasc Pharmacol Ther 2017). |
 | Liste des termes et concepts clés (muscle cardiaque) | Factual error | C’est la « descente » du potentiel d’action du nœud SA qui serait lente et due à une entrée de calcium. | C’est la montée (phase 0, dépolarisation) qui est lente et due à l’entrée de Ca²⁺, comme le dit le texte du §8.5 ; la descente (repolarisation) est due à la sortie de K⁺. |
 | §8.6 (muscle lisse unitaire, utérus) | Imprecise | Le myomètre est décrit comme la couche musculaire de la face interne de l’utérus. | La couche interne de l’utérus est l’endomètre (muqueuse) ; le myomètre est la couche musculaire moyenne, épaisse, entre l’endomètre et le périmètre (séreuse). |
+| §8.6 (potentiel d’action du muscle lisse, vessie et uretère) | Imprecise | Les potentiels d’action des muscles lisses de la vessie et de l’uretère dépendraient d’une entrée de Na⁺, comme dans le muscle squelettique. | Dans le détrusor comme dans l’uretère, la montée du potentiel d’action est due surtout à l’entrée de Ca²⁺ par les canaux de type L ; elle est abolie par la nifédipine, et aucun courant Na⁺ rapide n’a été trouvé dans l’uretère (Hashitani et al., Br J Pharmacol 2003 ; Sui et Kao, Am J Physiol 1997). |
 | §8.6 (relaxation du muscle lisse) | Factual error | À la relaxation, une phosphatase spécifique déphosphorylerait la kinase des chaînes légères de myosine. | Ce sont les chaînes légères de myosine qui sont déphosphorylées, par la phosphatase des chaînes légères de myosine ; la kinase, elle, s’inactive simplement quand le Ca²⁺ baisse et que le complexe Ca²⁺-calmoduline se dissocie. |
 | §8.6 (calcul de la vessie) | Imprecise | Avec un raccourcissement maximal de 30 %, la vessie ne réduirait son contenu que d’environ 70 % et garderait environ 120 mL sur 400 mL. | Avec la loi du cube que le livre vient d’énoncer : 0,7³ ≈ 0,34, soit une réduction d’environ 66 % et un résidu d’environ 137 mL. La conclusion (un muscle strié viderait mal la vessie) reste valable. |
 
 ### Chapitre 9 — Introduction au système nerveux
-*Source: `Physiologie humaine et physiopathologie` · 3 errata*
+*Source: `Physiologie humaine et physiopathologie` · 4 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Tableau 9.1 (nerfs IV et VI) | Imprecise | Le nerf IV est décrit comme innervant « le » muscle oblique de l’œil, le nerf VI les muscles extrinsèques de l’œil en général. | Le nerf IV innerve uniquement le muscle oblique supérieur (l’oblique inférieur relève du III) ; le nerf VI innerve uniquement le muscle droit latéral (abduction). |
 | Figure 9.12 (légende) vs §9.2 (nerfs rachidiens) | Inconsistency | La légende dit que seuls les quatre premiers nerfs cervicaux sortent au-dessus de leur vertèbre. | Comme l’indique le texte du livre : C1 à C7 sortent au-dessus de leur vertèbre, C8 sous C7, et tous les nerfs suivants sous leur vertèbre. |
 | §9.3 Astroglie et liste des concepts clés | Imprecise | Les pieds astrocytaires forment la barrière hémato-encéphalique. | La barrière repose surtout sur les jonctions serrées des cellules endothéliales des capillaires cérébraux ; les astrocytes y contribuent et en induisent les propriétés. |
+| §9.2 (innervation motrice segmentaire) | Imprecise | S4, S5 et le nerf coccygien forment les plexus pudendal et coccygien. | Le nerf pudendal naît de S2–S4 (plexus sacré) ; S4–S5 et le nerf coccygien forment le plexus coccygien. |
 
 ### Physiologie du système moteur
-*Source: `Physiologie humaine et physiopathologie` · 7 errata*
+*Source: `Physiologie humaine et physiopathologie` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2971,6 +3006,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §10.9 (trois régions motrices, point 3) | Imprecise | L’aire motrice supplémentaire (aires 6 et 8) est située en avant de la zone prémotrice. | C’est la partie médiale de l’aire 6, sur la face interne et le bord supérieur de l’hémisphère, au-dessus du cortex prémoteur ; l’aire 8 correspond surtout au champ oculomoteur frontal. |
 | Figure 10.21 (légende) | Inconsistency | La figure est présentée comme montrant des connexions afférentes, et dentelé et interposé projetteraient vers le cortex via le noyau ventrobasal du thalamus. | La figure montre des efférences cérébelleuses ; le relais thalamique vers le cortex moteur est le noyau ventrolatéral (VL), comme dans le texte du chapitre (§10.9) ; le ventrobasal est le relais somesthésique. |
 | §10.10 (contribution du cervelet aux mouvements volontaires) | Imprecise | Le tremblement intentionnel précéderait les mouvements intentionnels. | Le tremblement intentionnel survient pendant le mouvement vers une cible et augmente à son approche ; il est absent au repos. |
+| §10.11 (ganglions de la base, voie nigrostriatale) | Imprecise | La dopamine nigrostriatale a un effet surtout inhibiteur sur le striatum. | Elle excite la voie directe (D1) et inhibe la voie indirecte (D2) ; l’effet net facilite le mouvement. |
 
 ### Le système nerveux autonome
 *Source: `Physiologie humaine et physiopathologie` · 8 errata*
@@ -2997,7 +3033,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §12.2 (codage de l'intensité) | Inconsistency | Le livre dit que l'intensité ressentie est à peu près proportionnelle au logarithme du stimulus, puis que les données sur le goût suivent une loi de puissance, comme s'il s'agissait de la même chose. | Ce sont deux lois différentes : logarithmique (Fechner, S = k·log I) et puissance (Stevens, S = k·Iⁿ). Une loi de puissance ne comprime comme un logarithme que si n < 1, et l'exposant dépend de la modalité. Le point commun est que la relation stimulus–sensation n'est pas linéaire. |
 
 ### Le système somatosensoriel (somesthésie)
-*Source: `Physiologie humaine et physiopathologie` · 11 errata*
+*Source: `Physiologie humaine et physiopathologie` · 12 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3012,9 +3048,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §13.5 Douleur viscérale / tableau 13.2 (col utérin, prostate) | Inconsistency | Le texte dit que les afférences nociceptives du col utérin et de la prostate passent par les nerfs parasympathiques pelviens, mais le tableau range « utérus et col utérin » (T10–T11) et la prostate (T10–L1) sous le plexus hypogastrique. | Pour le col utérin, retenir le texte (nerfs pelviens, S2–S4) ; la voie hypogastrique T10–T11 vaut pour le corps de l'utérus. Pour la prostate, les deux voies sont décrites. |
 | §13.5 Paresthésie (nerf ulnaire) | Factual error | Le livre dit qu'un choc sur le nerf ulnaire fait fourmiller les troisième et quatrième doigts. | Le territoire cutané du nerf ulnaire est le bord ulnaire de la main : auriculaire (5e doigt) et moitié interne de l'annulaire (4e). Le majeur dépend du nerf médian. |
 | §13.5 Causalgie | Imprecise | Le livre présente la causalgie comme un autre nom du syndrome douloureux régional complexe (SDRC). | Le SDRC est plus large : la causalgie correspond au SDRC de type II, avec lésion nerveuse identifiable ; le type I (ancienne algodystrophie) survient sans lésion nerveuse. |
+| §13.5 (contrôle descendant de la douleur) | Imprecise | Le noyau raphé magnus est le plus grand des noyaux du raphé. | Le plus grand est le noyau dorsal du raphé (mésencéphale) ; le raphé magnus est le principal noyau du raphé bulbaire projetant vers la moelle. |
 
 ### L'œil et les voies optiques
-*Source: `Physiologie humaine et physiopathologie` · 9 errata*
+*Source: `Physiologie humaine et physiopathologie` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3027,6 +3064,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §14.4 (presbytie) | Factual error | Le livre écrit qu'avec l'âge le point de focalisation le plus proche « diminue » et présente la presbytie comme une hypermétropie liée à l'âge. | C'est l'amplitude d'accommodation qui diminue ; la distance du punctum proximum, elle, augmente (il s'éloigne). La presbytie n'est pas une hypermétropie : l'œil garde sa longueur et sa vision de loin, seul le cristallin durci ne s'arrondit plus assez. |
 | Encadré 14.3 | Imprecise | Le livre donne « vision en tunnel » comme synonyme de l'hémianopsie bitemporale. | L'hémianopsie bitemporale supprime les deux moitiés temporales du champ ; le haut et le bas du champ restant sont conservés. En clinique, « vision en tunnel » désigne un rétrécissement concentrique du champ (glaucome évolué, par exemple). |
 | Figure 14.16 (légende) | Factual error | La légende décrit l'isomérisation du 11-cis-rétinal en « 11-trans-rétinien ». | Le produit est le tout-trans-rétinal (toutes les doubles liaisons en trans), comme l'indiquent le texte et la figure elle-même. |
+| §14.10 Mouvements oculaires (strabisme) | Factual error | L'atteinte du nerf III est la cause la plus fréquente de strabisme paralytique ; celle du VI est moins fréquente. | Chez l'adulte, la paralysie du VI est la paralysie oculomotrice isolée la plus fréquente (EyeWiki AAO, séries épidémiologiques). |
 
 ### L’oreille et les voies auditives
 *Source: `Physiologie humaine et physiopathologie` · 7 errata*
@@ -3100,7 +3138,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §20.2 (taille des peptides) et tableau 20.1 | Factual error | Le livre appelle la TRH hypothalamique « hormone thyréotrope » (§20.2 et tableau 20.1). | « Hormone thyréotrope » (thyréostimuline) est le nom de la TSH de l’antéhypophyse ; la TRH est la thyrolibérine, tripeptide hypothalamique qui stimule la sécrétion de TSH. |
 
 ### L’hypophyse et l’hypothalamus
-*Source: `Physiologie humaine et physiopathologie` · 7 errata*
+*Source: `Physiologie humaine et physiopathologie` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3111,6 +3149,8 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Tableau 21.1 (hormones glycoprotéiques) | Imprecise | Sous-unité α de 89 acides aminés ; β de 115 pour la FSH et pour la LH. | Chez l’humain : α 92, β-FSH 111, β-LH 121, β-TSH 112 acides aminés. |
 | Figure 21.9 (légende) | Factual error | La légende cite la « β-lipoprotéine » parmi les produits de la POMC. | Il s’agit de la β-lipotropine (β-LPH, 91 acides aminés). |
 | §21.8 (ocytocine et vasopressine) | Imprecise | Demi-vie sanguine d’environ une minute pour les deux hormones. | Mesurée chez l’humain à quelques minutes (≈ 3–6 min). |
+| §21.5 / Tableau 21.1 (prolactine) | Imprecise | La prolactine est un peptide de 198 acides aminés. | La prolactine humaine mature compte 199 acides aminés (précurseur de 227 acides aminés, dont un peptide signal de 28). L'écart est minime : retenir « environ 200 acides aminés, proche de la GH ». |
+| §21.6 (ACTH et POMC) | Imprecise | La pré-pro-opiomélanocortine compte 265 acides aminés. | Chez l'humain, la pré-POMC compte 267 acides aminés (265 correspond à la molécule bovine) ; l'ACTH de 39 acides aminés et les autres fragments ne changent pas. |
 
 ### Les glandes thyroïde et parathyroïdes
 *Source: `Physiologie humaine et physiopathologie` · 11 errata*
@@ -3130,7 +3170,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §22.3 Actions de la calcitonine | Imprecise | Spray nasal de calcitonine utilisé contre les fractures vertébrales de l'ostéoporose post-ménopausique. | Indication abandonnée : l'EMA a recommandé en 2012 le retrait du spray nasal pour l'ostéoporose (bénéfice limité, risque de cancer). |
 
 ### Les glandes surrénales
-*Source: `Physiologie humaine et physiopathologie` · 7 errata*
+*Source: `Physiologie humaine et physiopathologie` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3141,9 +3181,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §23.3 Carence en hormones corticosurrénaliennes — causes | Imprecise | Les lésions hypophysaires citées parmi les causes de maladie d'Addison. | Addison = insuffisance surrénalienne primaire ; l'origine hypophysaire donne une insuffisance secondaire, avec aldostérone largement préservée et sans mélanodermie. |
 | §23.3 Carence en hormones corticosurrénaliennes — formule sanguine | Imprecise | Hausse fréquente du nombre de globules blancs. | Le total des leucocytes est normal ou bas ; ce sont les éosinophiles et (relativement) les lymphocytes qui augmentent. |
 | §23.3 Carence en hormones corticosurrénaliennes — fréquence | Imprecise | Fréquence de 10 à 40 cas par million. | Chiffre ancien : prévalence européenne récente ≈ 100–220 par million, incidence ≈ 4–6 par million et par an. |
+| §23.2 Corticosurrénale (proportions des zones) | Imprecise | Zone glomérulée ≈ 10 % du cortex, fasciculée ≈ 75 %, réticulée ≈ 15 %. | Les références d'histologie donnent plutôt l'inverse pour les zones externe et interne : glomérulée ≈ 15 %, fasciculée ≈ 65–80 %, réticulée ≈ 10 %. Point stable : la fasciculée est de loin la plus épaisse. |
 
 ### Le pancréas endocrine et la régulation de la glycémie
-*Source: `Physiologie humaine et physiopathologie` · 9 errata*
+*Source: `Physiologie humaine et physiopathologie` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3156,9 +3197,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §24.6 Prise en charge (sulfonylurées) | Factual error | Natéglinide donné comme exemple de sulfonylurée. | Le natéglinide est un glinide (méglitinide), sécrétagogue d'action brève, et non une sulfonylurée. |
 | §24.6 Prise en charge (biguanides, glitazones) | Imprecise | Metformine et glitazones augmenteraient la sensibilité des récepteurs à l'insuline. | Elles n'agissent pas sur le récepteur : la metformine diminue surtout la production hépatique de glucose (AMPK) ; les glitazones sont des agonistes de PPARγ qui améliorent la réponse des tissus à l'insuline. |
 | §24.6 Prise en charge (glitazones) | Imprecise | Rosiglitazone et pioglitazone présentées comme traitements courants. | Information dépassée : rosiglitazone retirée en Europe en 2010 (risque cardiovasculaire) ; pioglitazone suspendue en France en 2011. |
+| §24.6 Hypoglycémie (définition) | Imprecise | Hypoglycémie = glycémie < 2,5 mmol/l. | Seuils actuels chez le diabétique (ADA) : < 3,9 mmol/l (alerte, niveau 1) et < 3,0 mmol/l (cliniquement significatif, niveau 2). |
 
 ### Les propriétés du sang
-*Source: `Physiologie humaine et physiopathologie` · 15 errata*
+*Source: `Physiologie humaine et physiopathologie` · 18 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3171,15 +3213,18 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §25.4 et §25.7, anémie pernicieuse | Imprecise | Toute anémie macrocytaire par manque de B12 (même alimentaire) ou de folates est appelée anémie pernicieuse, et les grosses hématies circulantes sont nommées mégaloblastes. | Le terme général est anémie mégaloblastique ; « anémie pernicieuse » (maladie de Biermer) désigne seulement la carence en B12 par défaut de facteur intrinsèque. Les mégaloblastes sont les précurseurs anormaux de la moelle ; dans le sang, on parle de macrocytes. |
 | §25.3 et §25.4, séjour sanguin des monocytes | Inconsistency | Les monocytes gagneraient les tissus en 2 jours (§25.3), mais ne circuleraient qu'environ 8 heures (§25.4). | Les deux durées se contredisent ; les estimations actuelles sont d'environ 1 à 3 jours de circulation avant le passage dans les tissus. |
 | §25.6, résumé et liste des concepts clés (effet Bohr) | Imprecise | Les résumés appellent « effet Bohr » tout déplacement de la courbe vers la droite, y compris par le 2,3-DPG ou la température. | L'effet Bohr au sens strict est l'action du CO₂ et des H⁺ (pH) sur l'affinité de l'Hb, comme le définit le texte principal du livre. Température et 2,3-DPG déplacent aussi la courbe, mais ne font pas partie de l'effet Bohr. |
+| §25.7, drépanocytose (P50 de l'HbS) | Imprecise | Dans les hématies des drépanocytaires, la P50 serait ≥ 50 mmHg. | Le sens est juste (courbe déviée à droite, P50 augmentée), mais le chiffre est trop élevé pour du sang total en conditions standard : les valeurs publiées se situent plutôt vers 30–40 mmHg (contre ≈ 26–27 mmHg normalement). Des P50 de 50 mmHg ou plus ne se voient que dans certaines fractions d'hématies très denses ou à pH acide. |
 | §25.8, rétraction du caillot (définition du sérum) | Imprecise | Le sérum serait du plasma dépourvu des facteurs de coagulation. | Le sérum est du plasma sans fibrinogène et sans les facteurs consommés par la coagulation (surtout II, V, VIII, XIII) ; d'autres facteurs y persistent (VII, IX, X, XI, XII). |
 | §25.8, liste des anticoagulants endogènes (thrombomoduline) | Inconsistency | La protéine C activée inhiberait les facteurs Va et VIIa. | Ses cibles sont Va et VIIIa, comme l'indiquent le texte qui précède et la figure 25.20 du livre ; le VIIa lié au facteur tissulaire est freiné par le TFPI. |
+| §25.8, anticoagulants endogènes (héparine) | Imprecise | L'héparine serait un anticoagulant présent dans le plasma et à la surface des cellules endothéliales, qui la synthétiseraient. | La surface endothéliale porte en réalité de l'héparane sulfate, un protéoglycane apparenté qui fixe l'antithrombine et l'active. L'héparine proprement dite vient des granules des mastocytes (et des basophiles) et est quasi absente du plasma normal. |
+| §25.8, troubles vasculaires (scorbut) | Imprecise | Dans le scorbut, les vaisseaux seraient fragilisés par un manque d'adhérence entre les cellules endothéliales. | La vitamine C est le cofacteur des hydroxylases de la proline et de la lysine du collagène : sans elle, le collagène de la paroi et du tissu péricapillaire est défectueux, d'où des capillaires fragiles et des saignements (pétéchies, gencives). La « cohésion endothéliale » est une explication ancienne et incomplète. |
 | §25.8, maladie de von Willebrand | Imprecise | Le temps de saignement serait allongé dans les hémophilies A et B comme dans la maladie de von Willebrand. | Dans les hémophilies, l'hémostase primaire (plaquettes) est intacte : le temps de saignement est normal et c'est le temps de coagulation (TCA) qui s'allonge. Un temps de saignement allongé oriente vers la maladie de von Willebrand ou une anomalie plaquettaire. |
 | §25.9, réaction transfusionnelle | Imprecise | Après hémolyse, ce serait l'excès de bilirubine plasmatique qui altère la filtration glomérulaire et la diurèse. | L'atteinte rénale de l'hémolyse intravasculaire est attribuée surtout à l'hémoglobine libre (hémoglobinurie, toxicité tubulaire) et à l'hypotension, pas à la bilirubine. |
 | §25.9, anticorps du système ABO (texte) | Factual error | Les sujets du groupe O n'auraient ni antigène ni anticorps anti-A et anti-B. | Le groupe O n'a ni antigène A ni antigène B, mais son plasma contient les deux anticorps, anti-A et anti-B, comme le montre le tableau 25.5 du livre. |
 | Liste des concepts clés, groupes sanguins | Inconsistency | Un sang incompatible ferait s'agglutiner les globules rouges du receveur. | Ce sont avant tout les hématies transfusées (celles du donneur) qui sont agglutinées par les anticorps du receveur, comme l'explique le §25.9 ; les anticorps du donneur, dilués, comptent peu. |
 
 ### Défense contre l’infection : le système immunitaire
-*Source: `Physiologie humaine et physiopathologie` · 11 errata*
+*Source: `Physiologie humaine et physiopathologie` · 12 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3194,6 +3239,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §26.8 (VIH) | Factual error | Le VIH se fixe sur le récepteur des lymphocytes T (TCR) | Le VIH se fixe sur CD4 avec un corécepteur CCR5 ou CXCR4. |
 | §26.9 (seconde greffe) | Imprecise | Une seconde greffe du même donneur est rejetée immédiatement | Le rejet est accéléré (quelques jours), pas immédiat ; le rejet immédiat (hyperaigu) exige des anticorps préformés. |
 | §26.9 (survie après greffe) | Imprecise | Près de la moitié des greffés du foie vivants à 5 ans | Chiffre dépassé : environ 80 % de survie à 5 ans chez l’adulte (OPTN/SRTR, rapport 2022). |
+| §26.8 (tolérance du soi) | Imprecise | Tout lymphocyte T qui réagit avec le CMH du soi non modifié est détruit dans le thymus. | Une reconnaissance faible du CMH du soi chargé d'un peptide du soi est au contraire nécessaire à la survie du thymocyte (sélection positive) ; seuls ceux qui le reconnaissent fortement sont éliminés (sélection négative). |
 
 ### Introduction au système cardiovasculaire
 *Source: `Physiologie humaine et physiopathologie` · 3 errata*
@@ -3219,7 +3265,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §28.7, principes du traitement | Imprecise | Trois objectifs : repos, diurétiques, inotropes positifs (glycosides cardiaques, agonistes β1). | Présentation dépassée. Les médicaments qui améliorent la survie sont les IEC ou le sacubitril-valsartan, les bêtabloquants (pourtant inotropes négatifs), les antagonistes de l'aldostérone et les inhibiteurs de SGLT2 ; les inotropes positifs sont réservés à l'aigu ou à l'appoint. |
 
 ### L'électrocardiogramme
-*Source: `Physiologie humaine et physiopathologie` · 8 errata*
+*Source: `Physiologie humaine et physiopathologie` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3231,9 +3277,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §29.4, syndrome de Wolff-Parkinson-White | Imprecise | Le circuit passant par le faisceau de Kent entraînerait une tachycardie ventriculaire soutenue. | Cette boucle (descente par le nœud AV, remontée par le faisceau de Kent) est une tachycardie par réentrée atrioventriculaire, classée parmi les tachycardies supraventriculaires, habituellement à QRS fins ; ce n'est pas une tachycardie ventriculaire. |
 | §29.4, hypokaliémie | Factual error | Le texte renvoie à la figure 28.16 pour comparer les tracés normokaliémique et hypokaliémique. | Les tracés en question sont ceux de la figure 29.16 ; la figure 28.16 traite de l'inotropisme. |
 | §29.5, classe IC | Imprecise | L'encaïnide est citée comme exemple d'anti-arythmique de classe IC en usage. | L'encaïnide a été retirée du marché en 1991 après l'essai CAST (surmortalité après infarctus). Le flécaïnide reste l'exemple courant de classe IC. |
+| Encadré 29.1 Hypertrophie ventriculaire gauche | Imprecise | HVG si au moins une onde R > 2,7 mV en V4–V6 et une onde S > 3 mV dans les précordiales droites. | Critères usuels : Sokolow-Lyon (S V1 + R V5/V6 ≥ 3,5 mV ou R aVL ≥ 1,1 mV) ou Cornell (R aVL + S V3 > 2,8 mV ♂, > 2,0 mV ♀) (MSD Manual). |
 
 ### Chapitre 30 — La circulation
-*Source: `Physiologie humaine et physiopathologie` · 12 errata*
+*Source: `Physiologie humaine et physiopathologie` · 13 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3247,6 +3294,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Tableau 30.2, classification américaine | Imprecise | Classification américaine : préhypertension 120–139 ou 80–90 ; stade 1 140–159 ou 90–99 ; stade 2 au-delà de 160 ou 100. | Classification périmée (JNC 7). Depuis 2017 (ACC/AHA) : élevée 120–129 et < 80 ; stade 1 130–139 ou 80–89 ; stade 2 ≥ 140 ou ≥ 90. |
 | §30.5, « Hypertension primaire » et « Hypertension secondaire » | Imprecise | Environ 80 % des hypertendus ont une hypertension primaire et 20 % une hypertension secondaire. | Les chiffres habituellement admis sont 90–95 % d'hypertension essentielle et 5–10 % d'hypertension secondaire. |
 | §30.5, « Causes vasculaires de l'hypertension » | Imprecise | La coarctation est un rétrécissement de l'aorte au sortir du cœur. | La coarctation siège typiquement à l'isthme aortique, en aval de l'artère subclavière gauche, d'où une hypertension du haut du corps seulement. |
+| §30.5, traitement de l'hypertension | Imprecise | Si l'IEC est mal toléré, on donnerait un β-bloquant (ex. propranolol). | Selon les recommandations actuelles (NICE NG136), un IEC mal toléré est remplacé par un ARA II ; les β-bloquants ne sont plus de première intention dans l'HTA non compliquée. |
 | §30.6, résumé « Circulation cutanée » et liste des concepts clés | Inconsistency | Au froid, les anastomoses AV se contractent pour faire passer le sang directement vers les veinules ; pour perdre de la chaleur, elles se ferment. | Une anastomose contractée ne laisse plus passer le sang. Comme le dit le texte principal : froid → sympathique ↑ → anastomoses fermées, chaleur conservée ; chaud → sympathique ↓ → anastomoses ouvertes, perte de chaleur. |
 | §30.6, « Conséquences d'une pression intracrânienne élevée » | Inconsistency | Pression dans les sinus cérébraux : environ –2 kPa ou –30 mmHg. | Les deux valeurs sont incompatibles : –2 kPa = –15 mmHg et –30 mmHg = –4 kPa. Seul le caractère sous-atmosphérique est sûr. |
 
@@ -3255,7 +3303,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| §31.3 (surface d'échange du poumon) | Factual error | Surface d'échange pulmonaire d'environ 3 à 4 m² par gramme. | Facteur 10 de trop : ≈ 3 500 cm²/g, soit ≈ 0,35 m²/g. Avec 3–4 m²/g, 400 g de poumon offriraient plus de 1 000 m², alors que la surface capillaire pulmonaire totale est de l'ordre de 100 m². |
+| §31.3 (surface d'échange du poumon) | Factual error | Surface d'échange pulmonaire d'environ 3 à 4 m² par gramme. | Au moins dix fois trop : la surface d'échange pulmonaire totale n'est que de 50 à 100 m² pour quelques centaines de grammes de tissu, soit de l'ordre de 0,1 à 0,35 m²/g (quelques milliers de cm²/g). Avec 3–4 m²/g, 400 g de poumon offriraient plus de 1 000 m². |
 | §31.3 (capillaires du cerveau) | Imprecise | Le glucose serait transporté activement à travers l'endothélium cérébral. | Le glucose franchit la barrière hémato-encéphalique par diffusion facilitée (GLUT1), un transport passif par transporteur ; beaucoup d'acides aminés neutres aussi (LAT1). Parler de transporteurs spécifiques est plus exact. |
 | §31.4 (effet de la gravité) | Factual error | Pression capillaire des orteils ≈ 13 kPa « au repos ». | La valeur de 13 kPa est celle de la station debout (colonne de sang entre le cœur et le pied) ; couché, on est aussi au repos et la pression n'est que ≈ 4 kPa. Erreur de traduction probable. |
 | Encadré 31.3 (Pc = 0) | Inconsistency | Si Pc tombe à zéro, Pf ≈ −1,5 kPa. | Avec les valeurs de l'encadré, Pf = (0 − (−0,2)) − (3,5 − 2) = −1,3 kPa. Le chiffre du livre oublie la pression interstitielle négative. |
@@ -3265,7 +3313,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §31.5 (ganglions lymphatiques, médullaire) | Factual error | La médullaire contiendrait des macrophages sécrétant des anticorps. | Ce sont les plasmocytes qui sécrètent les anticorps ; la médullaire contient lymphocytes B, plasmocytes et macrophages. |
 
 ### Introduction au système respiratoire
-*Source: `Physiologie humaine et physiopathologie` · 10 errata*
+*Source: `Physiologie humaine et physiopathologie` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3273,6 +3321,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §32.2 — écoulement des gaz | Factual error | Gaz et liquides seraient « tous deux des liquides ». | Un gaz n'est pas un liquide : gaz et liquides sont tous deux des fluides (erreur de traduction probable de « fluids »). |
 | §32.2 — nombre d'Avogadro | Imprecise | Le nombre d'Avogadro vaudrait 6,0232 × 10²³. | C'est une valeur ancienne : la constante d'Avogadro est fixée depuis 2019 à 6,02214076 × 10²³ mol⁻¹ (à retenir : 6,02 × 10²³). |
 | §32.2, encadré 32.2 et tableau 32.1 — pression de vapeur d'eau à 37 °C | Inconsistency | La pression de vapeur saturante à 37 °C est donnée à 6,2 kPa dans le texte, 6 kPa dans l'encadré de conversion et 6,3 kPa dans le tableau des gaz. | 47 mmHg = 6,27 kPa, donc ≈ 6,3 kPa ; 6,2 est une troncature et 6 un arrondi grossier. Les trois désignent la même grandeur. |
+| Encadré 32.2 — exemple de conversion STPD | Inconsistency | 1 L d'O₂ humidifié, « aux mêmes température et pression ambiantes que l'exemple précédent », occuperait 1 × 273/298 × (100 − 2)/101 = 0,89 L en STPD. | L'exemple précédent est à 20 °C, soit 293 K, et non 298 K (25 °C). Avec 293 K : 1 × 273/293 × 98/101 ≈ 0,90 L. Le résultat 0,89 L n'est cohérent qu'avec 298 K, ce n'est donc pas une simple erreur de lecture. |
 | §32.3 — pharynx et larynx | Imprecise | L'ouverture entre le pharynx et le larynx, protégée par l'épiglotte, serait la glotte. | L'épiglotte protège l'orifice supérieur du larynx (aditus laryngé). La glotte est plus bas, dans le larynx : c'est l'étage des cordes vocales et la fente qui les sépare. |
 | §32.3 (texte) vs tableau 32.2 — bronchioles | Inconsistency | Le texte appelle bronchioles les générations 12 à 19 (dont la 16ᵉ, terminale) ; le tableau donne bronchioles 12–15, terminales 16, respiratoires 17–19. | Les deux se concilient si « bronchioles » au sens large inclut les terminales et les respiratoires. Découpage à retenir : 12–15 bronchioles, 16 terminales, 17–19 respiratoires. |
 | §32.3 (texte) vs tableau 32.2 — muscle lisse des canaux alvéolaires | Inconsistency | Le texte dit que le muscle lisse existe jusque dans les canaux alvéolaires ; le tableau indique « 0 » pour ces canaux. | Les canaux alvéolaires gardent un peu de muscle lisse (anneaux autour des orifices alvéolaires) ; seules les parois des alvéoles en sont dépourvues. |
@@ -3334,7 +3383,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | §37.2 (intro) vs liste des termes clés | Inconsistency | Hypoxie aiguë : quelques minutes ou heures dans le texte, mais quelques heures à quelques jours dans les termes clés ; hypoxie chronique : résidents et sujets acclimatés dans le texte, quelques jours à quelques semaines dans les termes clés. | Les deux définitions ne se recouvrent pas. L'idée à retenir : aiguë = exposition brève, avant l'acclimatation ; chronique = séjour prolongé (sujets acclimatés, habitants d'altitude). |
-| Tableau 37.1, col nord de l'Everest | Inconsistency | Pression barométrique à 6 400 m : 45 kPa (355 mmHg). | Les deux unités ne concordent pas : 355 mmHg ≈ 47,3 kPa, et 45 kPa ≈ 338 mmHg. Les autres lignes du tableau sont cohérentes. |
+| Tableau 37.1, col nord de l'Everest | Inconsistency | Pression barométrique à 6 400 m : 45 kPa (355 mmHg). | Les deux unités ne concordent pas (355 mmHg ≈ 47,3 kPa ; 45 kPa ≈ 338 mmHg). C'est la valeur en mmHg qui est fautive : avec PB = 45 kPa et la PACO₂ du tableau (2,5 kPa), l'équation des gaz alvéolaires redonne exactement la PAO₂ du tableau (≈ 5,1 kPa), alors que 47,3 kPa donnerait ≈ 5,6 kPa. Lire ≈ 338 mmHg. |
 | §37.2, acclimatation (2,3-DPG) | Imprecise | Le déplacement vers la droite de la courbe dû au 2,3-DPG est appelé « effet Bohr ». | L'effet Bohr est l'influence du CO₂ et du pH sur l'affinité de l'hémoglobine pour l'O₂. Le 2,3-DPG déplace aussi la courbe vers la droite, mais c'est un mécanisme distinct. |
 | §37.3, syndrome nerveux des hautes pressions | Imprecise | La « fraction » d'oxygène inspirée est maintenue autour de 50 kPa (0,5 atm). | 50 kPa est une pression partielle : c'est la PO₂ inspirée qui est maintenue vers 50 kPa. La fraction d'O₂ est un nombre sans unité, qui diminue avec la profondeur. |
 | §37.3, syndrome nerveux des hautes pressions | Inconsistency | Une pression de 1 200 kPa correspondrait à une profondeur d'environ 130 m. | Avec la règle du chapitre (+1 atm tous les 10 m), 130 m = 14 atm ≈ 1 420 kPa ; 1 200 kPa ≈ 11,8 atm, soit ≈ 110 m. |
@@ -3350,13 +3399,14 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §38.5, contrôle de la ventilation | Imprecise | La décharge fluctuant avec la respiration est attribuée au sinus carotidien. | Il s'agit des chémorécepteurs du corpuscule carotidien (fibres du nerf du sinus carotidien) ; le sinus carotidien lui-même porte les barorécepteurs. |
 
 ### Le système rénal
-*Source: `Physiologie humaine et physiopathologie` · 11 errata*
+*Source: `Physiologie humaine et physiopathologie` · 12 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | §39.1 et tableau 39.1 | Imprecise | Le pH plasmatique normal est donné entre 7,35 et 7,4. | L'intervalle de référence habituel du pH artériel est 7,35–7,45 (valeur moyenne 7,40) ; 7,4 est le milieu de l'intervalle, pas sa borne haute. |
 | Liste des termes clés (circulation rénale) et légende de la fig. 39.6 | Inconsistency | L'artère rénale se diviserait en artères « interlobulaires », qui donneraient ensuite les artères arquées. | Le texte du §39.2 dit, à juste titre, artères interlobaires. L'ordre est : interlobaires → arquées → radiales corticales (= interlobulaires) → artérioles afférentes. |
 | Fig. 39.9 (légende) | Factual error | La légende conclut que la réabsorption de liquide se fait tout au long des capillaires glomérulaires. | Les capillaires glomérulaires filtrent (pression ≈ 60 mmHg). Ce sont les capillaires péritubulaires, où la pression (≈ 15 mmHg) est inférieure à la pression oncotique, qui réabsorbent sur toute leur longueur. |
+| §39.4 (microponction de Wearn et Richards) | Imprecise | Wearn et Richards auraient apporté la preuve par microponction en 1921. | Leur travail fondateur (Am J Physiol 1924 ; 71 : 209–227) date de 1924 ; c'est la date habituellement citée. |
 | §39.4 (filtre glomérulaire) | Imprecise | L'albumine est présentée comme la plus petite des protéines plasmatiques. | L'albumine est la plus abondante et l'une des plus petites des grandes protéines plasmatiques, mais plusieurs sont plus petites (β₂-microglobuline ≈ 12 kDa, protéine de liaison du rétinol ≈ 21 kDa, transthyrétine ≈ 55 kDa). |
 | §39.4 et tableau 39.2 | Inconsistency | La perméabilité pour l'albumine vaudrait environ un dixième de celle pour l'hémoglobine ; plus loin, l'hémoglobine passerait 5 fois plus facilement. | Les deux phrases se contredisent. Le tableau 39.2 du livre donne 0,03 pour l'hémoglobine et ≈ 0,005 pour l'albumine, soit un rapport d'environ 6 : retenir « 5 à 6 fois ». |
 | Fig. 39.18 (légende) | Imprecise | L'échangeur d'anions apical qui fait entrer le chlorure dans la cellule proximale est appelé AE1. | AE1 est l'échangeur Cl⁻/HCO₃⁻ basolatéral des cellules intercalaires de type A (comme le dit la fig. 39.25 du même chapitre) et celui des globules rouges. L'échangeur Cl⁻/anion apical du tubule proximal est une autre protéine, de la famille SLC26 (SLC26A6). |
@@ -3394,7 +3444,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §41.7 et termes clés (trou anionique) | Factual error | Le trou anionique augmenterait par perte de cations forts (Na⁺) et diminuerait dans l'alcalose métabolique (base ingérée, perte de Cl⁻). | Avec trou = Na⁺ − (Cl⁻ + HCO₃⁻), perdre du Na⁺ abaisse le trou ; lors de vomissements, HCO₃⁻ remplace Cl⁻ et le trou ne diminue pas. Le trou augmente seulement quand des anions non dosés s'accumulent ; il reste normal dans l'acidose par perte de bicarbonate. |
 
 ### Chapitre 42 — La peau et la thermorégulation
-*Source: `Physiologie humaine et physiopathologie` · 7 errata*
+*Source: `Physiologie humaine et physiopathologie` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3405,6 +3455,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §42.5 Rôle de la circulation cutanée vs §42.7 Vasoconstriction cutanée | Inconsistency | Débit cutané de repos en neutralité : ≈ 100 ml·min⁻¹·kg⁻¹ « soit 250 ml·min⁻¹ » dans un paragraphe, 0,15 l·min⁻¹·kg⁻¹ dans l’autre. | Valeurs discordantes, rapportées à la masse de peau (pas au poids corporel) ; 250 ml·min⁻¹ ne colle pas avec une peau de ≈ 15 % du poids. Retenir ≈ 0,1–0,15 l·min⁻¹ par kg de peau au repos. |
 | §42.5 (pourquoi réguler) vs §42.9 Hyperthermie | Inconsistency | 43 °C est donné comme limite absolue de la vie humaine, mais une montée aiguë à 43 °C serait tolérée sans dommage permanent. | Contradiction (le livre place aussi les lésions neuronales au-delà de 42 °C) : au-delà de ≈ 41–42 °C le risque cérébral est réel ; survivre sans séquelles près de 43 °C est exceptionnel (épisode bref, refroidissement rapide). |
 | §42.11 Fièvre (fer et zinc) | Imprecise | Perfuser de la « transferrine sérique » augmenterait nettement la virulence de certaines bactéries. | C’est l’apport de fer (fer, transferrine saturée en fer) qui augmente la virulence ; l’apotransferrine séquestre le fer et freine la croissance bactérienne. |
+| §42.5 Sudation (liquide précurseur) | Imprecise | La sécrétion du liquide précurseur est inhibée par l’ouabaïne et l’amiloride. | Seule l’ouabaïne bloque nettement la sécrétion ; l’amiloride bloque la réabsorption de Na⁺ dans le canal (Quinton, Pflügers Arch 1981 ; Sato & Sato, J Physiol 1987). |
 
 ### Chapitre 43 — Introduction au système digestif
 *Source: `Physiologie humaine et physiopathologie` · 6 errata*
@@ -3457,7 +3508,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §45.9 Traitement de l'insuffisance hépatique | Imprecise | L'apport en protéines peut être limité pour freiner la production d'ammoniac. | Pratique dépassée : les recommandations EASL (2018) déconseillent la restriction protéique, y compris en cas d'encéphalopathie, et visent 1,2 à 1,5 g de protéines/kg/j pour éviter la fonte musculaire. |
 
 ### Nutrition et contrôle de la prise alimentaire
-*Source: `Physiologie humaine et physiopathologie` · 10 errata*
+*Source: `Physiologie humaine et physiopathologie` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3471,12 +3522,14 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §46.3 Obésité (chiffres OMS) | Imprecise | Plus d'un milliard de personnes en surpoids, plus de 300 millions d'obèses. | Chiffres dépassés : OMS 2024, environ 2,6 milliards d'adultes en surpoids dont environ 940 millions avec obésité. |
 | §46.3 Obésité (tour de taille) | Imprecise | Risque accru au-delà de 100 cm (homme) et 95 cm (femme). | Seuils usuels : 94/80 cm (risque accru) et 102/88 cm (risque nettement accru), homme/femme ; le seuil féminin du livre est trop haut. |
 | §46.3 Anorexie mentale (apport énergétique) | Factual error | Apport de 2,5 à 3,37 MJ/j donné comme équivalent de 600 à 900 kcal/j. | 900 kcal = 3,77 MJ (1 kcal = 4,184 kJ) : la borne haute est 3,77 MJ, non 3,37 MJ (coquille). |
+| §46.4 Plis cutanés | Factual error | Environ un tiers de la graisse corporelle est sous-cutanée. | La graisse sous-cutanée représente la grande majorité de la graisse corporelle (≈ 80 %), la graisse viscérale le reste. |
 
 ### Bilan énergétique et contrôle du métabolisme
-*Source: `Physiologie humaine et physiopathologie` · 8 errata*
+*Source: `Physiologie humaine et physiopathologie` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
+| §47.3 (conditions du métabolisme de base) | Imprecise | Le MB se mesurerait au repos complet, généralement assis, à la neutralité thermique (environ 20 °C). | Le MB se mesure classiquement couché, éveillé, à jeun depuis ≈ 12 h ; la position assise donne une valeur un peu plus élevée. ≈ 20 °C correspond à un sujet habillé ; peu vêtu, la neutralité thermique se situe vers 25–30 °C. |
 | Tableau 47.1 (§47.4) | Factual error | La figue sèche est donnée à 65 kcal (272 kJ) pour 100 g. | C'est la valeur d'une figue fraîche ; la figue sèche apporte environ 250 kcal (≈ 1 050 kJ) pour 100 g, comme la datte sèche du même tableau (274 kcal). |
 | Tableau 47.1 (§47.4) | Inconsistency | Carottes : 40 kcal mais 137 kJ ; orge : 347 kcal mais 1 148 kJ. | Les deux colonnes ne concordent pas (× 4,187) : 40 kcal = 167 kJ et 347 kcal = 1 453 kJ. Les valeurs en kcal sont les valeurs usuelles ; ce sont les kJ qui sont faux. |
 | §47.5 (surface corporelle) | Imprecise | On rapporte le métabolisme à la surface corporelle parce que la chaleur produite serait proportionnelle à la surface. | C'est la PERTE de chaleur qui dépend de la surface ; la production se fait dans la masse des tissus actifs. Le MB n'est qu'approximativement proportionnel à la surface (relation empirique), et le livre dit lui-même qu'il n'y a pas de relation simple avec la taille. |
@@ -3487,10 +3540,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Ch. 48, liste des termes clés (formation des spermatozoïdes) | Factual error | FSH et LH y sont appelées gonadotrophines « hypothalamiques ». | FSH et LH sont sécrétées par l'hypophyse antérieure (le reste du chapitre dit bien « hypophysaires ») ; l'hormone hypothalamique est la GnRH, qui commande leur libération. |
 
 ### Fécondation, grossesse et allaitement
-*Source: `Physiologie humaine et physiopathologie` · 16 errata*
+*Source: `Physiologie humaine et physiopathologie` · 18 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
+| Encadré 49.1 (efficacité des méthodes) | Imprecise | Efficacité : DIU ≈ 98,5 %, diaphragme avec spermicide ≈ 98 %, préservatif ≈ 96 %. | En utilisation courante (CDC), échecs à un an ≈ 13 % (préservatif masculin) et ≈ 17 % (diaphragme), < 1 % pour les DIU : le diaphragme n'est pas plus efficace que le préservatif. |
 | Encadré 49.1 (contraception postcoïtale) | Imprecise | La pilule du lendemain empêcherait la fécondation et/ou l'implantation. | Les pilules d'urgence au lévonorgestrel agissent surtout, peut-être uniquement, en retardant ou bloquant l'ovulation ; elles n'empêchent pas l'implantation d'un œuf fécondé (déclaration FIGO/ICEC). |
 | §49.3 et liste des termes clés (hCG) | Imprecise | L'hCG serait sécrétée par le zygote. | Le zygote est l'œuf à une cellule ; l'hCG est produite par le trophoblaste du blastocyste (surtout le syncytiotrophoblaste), comme le livre le dit lui-même au §49.6. |
 | §49.4 (implantation) | Inconsistency | Cytotrophoblaste et syncytiotrophoblaste sont tous deux qualifiés de couche « interne ». | Le cytotrophoblaste est la couche interne, cellulaire ; le syncytiotrophoblaste est la couche externe, multinucléée et invasive, comme le livre le décrit plus loin (syncytium aux marges extérieures des villosités). |
@@ -3502,6 +3556,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Encadré 49.3 (artères spiralées) | Imprecise | Après l'invasion trophoblastique, les artères spiralées deviendraient des vaisseaux « à faible volume » et à faible résistance. | Elles deviennent au contraire des vaisseaux larges, à grand débit et à faible résistance (basse pression), ce qui maximise la perfusion placentaire. |
 | §49.8 (hypophyse maternelle) vs §49.6 | Inconsistency | L'hPL est dite « extrêmement somatotrope » pour expliquer la baisse de la GH, alors que le §49.6 dit qu'elle ne stimule que faiblement la croissance. | L'activité somatotrope de l'hPL est faible. La baisse de la GH hypophysaire est aujourd'hui surtout attribuée à l'hormone de croissance placentaire (GH-V), qui la remplace dans le sang maternel en seconde moitié de grossesse. |
 | §49.8 et résumé (diabète gestationnel) | Imprecise | Le diabète gestationnel toucherait 1 à 3 % des grossesses. | Chiffre dépassé : avec les critères de dépistage actuels, Santé publique France rapporte environ 8 % des grossesses en 2012 et 10,8 % en 2016. |
+| §49.9 (acide folique et tube neural) | Imprecise | La fermeture du tube neural se ferait normalement entre les semaines 3 et 6 de la gestation. | Le tube neural se ferme entre ≈ 21 et 28 jours après la fécondation (semaines 3–4 ; ≈ 5–6 semaines d'aménorrhée) ; « semaine 6 » ne vaut qu'en semaines d'aménorrhée. |
 | §49.9 (vitamine A) | Imprecise | Un apport normal en vitamine A réduirait la transmission du VIH de la mère au fœtus. | Les essais contrôlés ne le confirment pas : la revue Cochrane de 2017 conclut que la vitamine A ne change probablement rien ou presque à ce risque ; la prévention repose sur les antirétroviraux. |
 | Résumé du §49.11 et liste des termes clés (lait mature) | Inconsistency | Le lait mature serait riche en graisses, protéines et sucres. | D'après le texte et le tableau 49.3 du livre, les protéines diminuent du colostrum (≈ 23 g/l) au lait mature (≈ 11 g/l) : le lait mature est riche en graisses et en lactose, pas en protéines. |
 | §49.11 (protéines du lait) | Imprecise | La lactoglobuline serait l'une des trois principales protéines du lait maternel. | La β-lactoglobuline est la grande protéine du lactosérum du lait de vache ; le lait humain n'en contient pratiquement pas. Ses protéines du lactosérum sont surtout l'α-lactalbumine, la lactoferrine et les IgA sécrétoires. |
@@ -3524,7 +3579,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §50.5 (glandes surrénales) | Factual error | Adrénaline et noradrénaline seraient « également appelées épinéphrine et noradrénaline ». | Les synonymes sont épinéphrine (= adrénaline) et norépinéphrine (= noradrénaline). |
 
 ### La physiologie de l'os et le contrôle de la croissance
-*Source: `Physiologie humaine et physiopathologie` · 13 errata*
+*Source: `Physiologie humaine et physiopathologie` · 14 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -3541,3 +3596,4 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §51.5 (corticostéroïdes) | Imprecise | Un excès de corticostéroïdes (Cushing, corticothérapie) accélère la maturation du squelette, ce qui réduit le potentiel de croissance. | L'excès de glucocorticoïdes freine surtout la croissance staturale. Une corticothérapie prolongée RETARDE plutôt la maturation osseuse ; dans le Cushing endogène, l'âge osseux est le plus souvent normal, parfois avancé (androgènes surrénaliens, obésité). |
 | §51.8 (carcinogènes) | Imprecise | La saccharine est citée, avec les radiations et les goudrons du tabac, comme carcinogène bien connu. | Les tumeurs de vessie observées chez le rat ne s'appliquent pas à l'humain : le CIRC a classé la saccharine « inclassable » (groupe 3) en 1999 et le NTP américain l'a retirée de sa liste de cancérogènes en 2000. |
 | §51.8 (exemples d'oncogènes) | Imprecise | v-sis et v-erbB sont présentés comme les « formes mutées » des proto-oncogènes c-sis et c-erbB. | Le préfixe v- signifie viral : v-sis et v-erbB sont les copies portées par des rétrovirus (captées dans le génome cellulaire, souvent modifiées). Un proto-oncogène humain activé par mutation garde le préfixe c- (ou son nom de gène, p. ex. EGFR/ERBB2). |
+| §51.8 Cancer (épidémiologie) | Imprecise | Plus de 250 000 nouveaux cas par an au Royaume-Uni (≈ 400 000 en France) ; environ 20 % des habitants des pays riches meurent d'un cancer. | Chiffres dépassés : > 400 000 cas/an au Royaume-Uni (Cancer Research UK 2026), 433 136 cas en France en 2023 (Santé publique France/INCa) ; le cancer, première cause de décès en France, cause environ un quart des décès (25,5 % en 2022, DREES). |

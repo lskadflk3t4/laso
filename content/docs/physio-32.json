@@ -749,6 +749,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans l'exemple STPD de l'encadré, le livre annonce les mêmes conditions que l'exemple BTPS (20 °C, 100 kPa, PH₂O = 2 kPa) mais calcule avec 298 K (25 °C) et trouve 0,89 L. À 20 °C (293 K) : 1 × 273/293 × 98/101 ≈ 0,90 L.",
+       "en": "⚠ In the box's STPD example, the book announces the same conditions as the BTPS example (20 °C, 100 kPa, PH₂O = 2 kPa) but calculates with 298 K (25 °C) and finds 0.89 L. At 20 °C (293 K): 1 × 273/293 × 98/101 ≈ 0.90 L.",
+       "de": "⚠ Im STPD-Beispiel des Kastens kündigt das Buch dieselben Bedingungen wie im BTPS-Beispiel an (20 °C, 100 kPa, PH₂O = 2 kPa), rechnet aber mit 298 K (25 °C) und erhält 0,89 L. Bei 20 °C (293 K): 1 × 273/293 × 98/101 ≈ 0,90 L."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Exemple personnel : 1 L d'air à 25 °C, PB = 102 kPa, PH₂O = 3 kPa, devient en BTPS 1 × 310/298 × 99/95,8 ≈ 1,08 L. Le thorax doit donc s'ouvrir un peu plus que le volume mesuré à la bouche, car l'air se réchauffe et s'humidifie en entrant. En STPD, ce même litre vaudrait 1 × 273/298 × 99/101 ≈ 0,90 L.",
@@ -2549,6 +2558,20 @@
      "de": "47 mmHg = 6,27 kPa, also ≈ 6,3 kPa; 6,2 ist abgeschnitten, 6 grob gerundet. Alle drei meinen dieselbe Größe."
     },
     "kind": "inconsistency"
+   },
+   {
+    "where": "Encadré 32.2 — exemple de conversion STPD",
+    "kind": "inconsistency",
+    "claim": {
+     "fr": "1 L d'O₂ humidifié, « aux mêmes température et pression ambiantes que l'exemple précédent », occuperait 1 × 273/298 × (100 − 2)/101 = 0,89 L en STPD.",
+     "en": "1 L of humidified O₂, 'at the same ambient temperature and pressure as the previous example', would occupy 1 × 273/298 × (100 − 2)/101 = 0.89 L STPD.",
+     "de": "1 L befeuchteter O₂ „bei derselben Umgebungstemperatur und demselben Druck wie im vorigen Beispiel“ nähme in STPD 1 × 273/298 × (100 − 2)/101 = 0,89 L ein."
+    },
+    "fix": {
+     "fr": "L'exemple précédent est à 20 °C, soit 293 K, et non 298 K (25 °C). Avec 293 K : 1 × 273/293 × 98/101 ≈ 0,90 L. Le résultat 0,89 L n'est cohérent qu'avec 298 K, ce n'est donc pas une simple erreur de lecture.",
+     "en": "The previous example is at 20 °C, i.e. 293 K, not 298 K (25 °C). With 293 K: 1 × 273/293 × 98/101 ≈ 0.90 L. The 0.89 L result only fits 298 K, so it is not a mere reading error.",
+     "de": "Das vorige Beispiel liegt bei 20 °C, also 293 K, nicht 298 K (25 °C). Mit 293 K: 1 × 273/293 × 98/101 ≈ 0,90 L. Das Ergebnis 0,89 L passt nur zu 298 K, es ist also kein bloßer Lesefehler."
+    }
    },
    {
     "where": "§32.3 — pharynx et larynx",

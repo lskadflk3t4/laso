@@ -1760,14 +1760,14 @@
       },
       "steps": [
        {
-        "fr": "Pelote : sécrétion active d’un liquide précurseur proche du plasma (pas un ultrafiltrat : bloquée par ouabaïne et amiloride)",
-        "en": "Coil: active secretion of a plasma-like precursor fluid (not an ultrafiltrate: blocked by ouabain and amiloride)",
-        "de": "Knäuel: aktive Sekretion einer plasmaähnlichen Primärflüssigkeit (kein Ultrafiltrat: durch Ouabain und Amilorid hemmbar)"
+        "fr": "Pelote : sécrétion active d’un liquide précurseur proche du plasma (pas un ultrafiltrat : bloquée par l’ouabaïne)",
+        "en": "Coil: active secretion of a plasma-like precursor fluid (not an ultrafiltrate: blocked by ouabain)",
+        "de": "Knäuel: aktive Sekretion einer plasmaähnlichen Primärflüssigkeit (kein Ultrafiltrat: durch Ouabain hemmbar)"
        },
        {
-        "fr": "Canal : réabsorption de Na⁺ et Cl⁻",
-        "en": "Duct: Na⁺ and Cl⁻ reabsorbed",
-        "de": "Ausführungsgang: Rückresorption von Na⁺ und Cl⁻"
+        "fr": "Canal : réabsorption de Na⁺ (canaux ENaC, bloqués par l’amiloride) et de Cl⁻",
+        "en": "Duct: Na⁺ (ENaC channels, blocked by amiloride) and Cl⁻ reabsorbed",
+        "de": "Ausführungsgang: Rückresorption von Na⁺ (ENaC-Kanäle, durch Amilorid blockiert) und Cl⁻"
        },
        {
         "fr": "Débit faible : beaucoup de temps → sueur très hypotonique",
@@ -1780,6 +1780,15 @@
         "de": "Hoher Fluss: wenig Zeit → mehr NaCl-Verlust"
        }
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre dit que la sécrétion du liquide précurseur est inhibée par l’ouabaïne et l’amiloride. L’ouabaïne (inhibiteur de la Na⁺/K⁺-ATPase) bloque bien la sécrétion de la pelote ; l’amiloride agit surtout sur le canal, où il bloque la réabsorption du Na⁺ (ENaC), et n’a que peu ou pas d’effet sur la sécrétion.",
+       "en": "⚠ The book says that secretion of the precursor fluid is inhibited by ouabain and amiloride. Ouabain (a Na⁺/K⁺-ATPase inhibitor) does block coil secretion; amiloride acts mainly on the duct, where it blocks Na⁺ reabsorption (ENaC), and has little or no effect on secretion.",
+       "de": "⚠ Das Buch sagt, die Sekretion der Primärflüssigkeit werde durch Ouabain und Amilorid gehemmt. Ouabain (Hemmstoff der Na⁺/K⁺-ATPase) blockiert tatsächlich die Sekretion im Knäuel; Amilorid wirkt vor allem im Ausführungsgang, wo es die Na⁺-Rückresorption (ENaC) blockiert, und hat auf die Sekretion wenig oder keinen Einfluss."
+      }
      },
      {
       "t": "p",
@@ -3139,6 +3148,20 @@
      "fr": "C’est l’apport de fer (fer, transferrine saturée en fer) qui augmente la virulence ; l’apotransferrine séquestre le fer et freine la croissance bactérienne.",
      "en": "It is supplying iron (iron, iron-saturated transferrin) that raises virulence; apotransferrin withholds iron and slows bacterial growth.",
      "de": "Die Eisenzufuhr (Eisen, eisengesättigtes Transferrin) steigert die Virulenz; Apotransferrin entzieht Eisen und bremst das Bakterienwachstum."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "§42.5 Sudation (liquide précurseur)",
+    "claim": {
+     "fr": "La sécrétion du liquide précurseur est inhibée par l’ouabaïne et l’amiloride.",
+     "en": "Secretion of the precursor fluid is inhibited by ouabain and amiloride.",
+     "de": "Die Sekretion der Primärflüssigkeit wird durch Ouabain und Amilorid gehemmt."
+    },
+    "fix": {
+     "fr": "Seule l’ouabaïne bloque nettement la sécrétion ; l’amiloride bloque la réabsorption de Na⁺ dans le canal (Quinton, Pflügers Arch 1981 ; Sato & Sato, J Physiol 1987).",
+     "en": "Only ouabain clearly blocks secretion; amiloride blocks Na⁺ reabsorption in the duct (Quinton, Pflügers Arch 1981; Sato & Sato, J Physiol 1987).",
+     "de": "Nur Ouabain hemmt die Sekretion deutlich; Amilorid blockiert die Na⁺-Rückresorption im Gang (Quinton, Pflügers Arch 1981; Sato & Sato, J Physiol 1987)."
     },
     "kind": "imprecise"
    }
@@ -4864,9 +4887,9 @@
      "de": "Richtig."
     },
     {
-     "fr": "Faux : sécrétion active, inhibée par ouabaïne et amiloride.",
-     "en": "False: active secretion, inhibited by ouabain and amiloride.",
-     "de": "Falsch: aktive Sekretion, durch Ouabain und Amilorid hemmbar."
+     "fr": "Faux : sécrétion active, bloquée par l’ouabaïne.",
+     "en": "False: active secretion, blocked by ouabain.",
+     "de": "Falsch: aktive Sekretion, durch Ouabain hemmbar."
     },
     {
      "fr": "Vrai.",

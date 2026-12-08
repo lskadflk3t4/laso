@@ -2028,72 +2028,72 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Re double quand le débit double ; il suffit de situer la valeur par rapport à 2000 et 10 000. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "Re doubles when flow doubles; just place the value relative to 2000 and 10 000. Answer derived from the course (no correction in the book).",
-    "de": "Re verdoppelt sich mit dem Fluss; man ordnet den Wert einfach relativ zu 2000 und 10 000 ein. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+    "fr": "Re = 4ρQ/(πdη) : à débit égal, Re varie comme 1/d et comme 1/η, alors que la vitesse varie comme 1/d². Il suffit ensuite de situer Re par rapport à 2000 et 10 000. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Re = 4ρQ/(πdη): at equal flow Re varies as 1/d and as 1/η, whereas velocity varies as 1/d². Then just place Re relative to 2000 and 10 000. Answer derived from the course (no correction in the book).",
+    "de": "Re = 4ρQ/(πdη): Bei gleichem Fluss ändert sich Re mit 1/d und mit 1/η, die Geschwindigkeit dagegen mit 1/d². Dann ordnet man Re relativ zu 2000 und 10 000 ein. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Dans une artère rigide, le débit en dessous duquel l'écoulement est toujours laminaire est de 2 L·min⁻¹. On peut dire que :",
-    "en": "In a rigid artery the flow below which the regime is always laminar is 2 L·min⁻¹. One can say that:",
-    "de": "In einer starren Arterie liegt der Fluss, unter dem die Strömung immer laminar ist, bei 2 L·min⁻¹. Man kann sagen:"
+    "fr": "Dans une artère rigide de diamètre d, l'écoulement du sang reste sûrement laminaire jusqu'à un débit de 2 L·min⁻¹ (Re = 2000). Un segment de cette artère est remplacé par un tube rigide de diamètre d/2. On peut dire que :",
+    "en": "In a rigid artery of diameter d, blood flow stays surely laminar up to 2 L·min⁻¹ (Re = 2000). A segment of this artery is replaced by a rigid tube of diameter d/2. One can say that:",
+    "de": "In einer starren Arterie mit Durchmesser d bleibt die Blutströmung bis 2 L·min⁻¹ sicher laminar (Re = 2000). Ein Abschnitt dieser Arterie wird durch ein starres Rohr mit Durchmesser d/2 ersetzt. Man kann sagen:"
    },
    "options": [
     {
-     "fr": "ce débit correspond à un nombre de Reynolds d'environ 2000",
-     "en": "this flow corresponds to a Reynolds number of about 2000",
-     "de": "dieser Fluss entspricht einer Reynolds-Zahl von etwa 2000"
+     "fr": "à 2 L·min⁻¹, le nombre de Reynolds dans le segment étroit vaut environ 4000",
+     "en": "at 2 L·min⁻¹ the Reynolds number in the narrow segment is about 4000",
+     "de": "bei 2 L·min⁻¹ beträgt die Reynolds-Zahl im engen Abschnitt etwa 4000"
     },
     {
-     "fr": "pour 6 L·min⁻¹, l'écoulement peut encore être laminaire",
-     "en": "at 6 L·min⁻¹ flow may still be laminar",
-     "de": "bei 6 L·min⁻¹ kann die Strömung noch laminar sein"
+     "fr": "à débit égal, la vitesse moyenne dans le segment étroit est seulement doublée",
+     "en": "at equal flow the mean velocity in the narrow segment is only doubled",
+     "de": "bei gleichem Fluss ist die mittlere Geschwindigkeit im engen Abschnitt nur verdoppelt"
     },
     {
-     "fr": "pour 6 L·min⁻¹, l'écoulement est obligatoirement turbulent",
-     "en": "at 6 L·min⁻¹ flow is necessarily turbulent",
-     "de": "bei 6 L·min⁻¹ ist die Strömung zwingend turbulent"
+     "fr": "à 2 L·min⁻¹, l'écoulement dans le segment étroit est forcément turbulent",
+     "en": "at 2 L·min⁻¹ the flow in the narrow segment is necessarily turbulent",
+     "de": "bei 2 L·min⁻¹ ist die Strömung im engen Abschnitt zwingend turbulent"
     },
     {
-     "fr": "pour 1 L·min⁻¹, le nombre de Reynolds vaut environ 1000",
-     "en": "at 1 L·min⁻¹ the Reynolds number is about 1000",
-     "de": "bei 1 L·min⁻¹ beträgt die Reynolds-Zahl etwa 1000"
+     "fr": "pour rester sûrement laminaire dans le segment étroit, le débit ne doit pas dépasser environ 1 L·min⁻¹",
+     "en": "to stay surely laminar in the narrow segment, flow must not exceed about 1 L·min⁻¹",
+     "de": "damit die Strömung im engen Abschnitt sicher laminar bleibt, darf der Fluss etwa 1 L·min⁻¹ nicht überschreiten"
     },
     {
-     "fr": "on ne peut rien conclure sans connaître la viscosité",
-     "en": "nothing can be concluded without knowing the viscosity",
-     "de": "ohne Kenntnis der Viskosität lässt sich nichts folgern"
+     "fr": "avec un liquide deux fois plus visqueux et de même masse volumique, le débit limite dans l'artère d'origine passerait à 4 L·min⁻¹",
+     "en": "with a liquid twice as viscous and of the same density, the limit flow in the original artery would become 4 L·min⁻¹",
+     "de": "mit einer doppelt so viskosen Flüssigkeit gleicher Dichte läge der Grenzfluss in der ursprünglichen Arterie bei 4 L·min⁻¹"
     }
    ],
    "correct": [
     0,
-    1,
-    3
+    3,
+    4
    ],
    "why": [
     {
-     "fr": "C'est la limite supérieure du régime sûrement laminaire.",
-     "en": "It is the upper limit of the surely laminar regime.",
-     "de": "Das ist die Obergrenze des sicher laminaren Bereichs."
+     "fr": "Re varie comme 1/d : diamètre divisé par 2, Re multiplié par 2.",
+     "en": "Re varies as 1/d: diameter halved, Re doubled.",
+     "de": "Re ändert sich mit 1/d: halber Durchmesser, doppelte Re."
     },
     {
-     "fr": "Re ≈ 6000 : zone instable, les deux régimes sont possibles.",
-     "en": "Re ≈ 6000: unstable zone, both regimes are possible.",
-     "de": "Re ≈ 6000: instabiler Bereich, beide Formen sind möglich."
+     "fr": "La section est divisée par 4, donc la vitesse est multipliée par 4.",
+     "en": "The cross-section is divided by 4, so velocity is multiplied by 4.",
+     "de": "Der Querschnitt wird geviertelt, die Geschwindigkeit also vervierfacht."
     },
     {
-     "fr": "La turbulence n'est certaine qu'au-delà d'environ 10 000.",
-     "en": "Turbulence is certain only beyond about 10 000.",
-     "de": "Turbulenz ist erst oberhalb von etwa 10 000 sicher."
+     "fr": "Re ≈ 4000 : zone instable, les deux régimes sont possibles ; la turbulence n'est certaine qu'au-delà d'environ 10 000.",
+     "en": "Re ≈ 4000: unstable zone, both regimes are possible; turbulence is certain only beyond about 10 000.",
+     "de": "Re ≈ 4000: instabiler Bereich, beide Formen sind möglich; Turbulenz ist erst oberhalb von etwa 10 000 sicher."
     },
     {
-     "fr": "Dans un tube donné, Re est proportionnel au débit.",
-     "en": "In a given tube Re is proportional to flow.",
-     "de": "In einem gegebenen Rohr ist Re proportional zum Fluss."
+     "fr": "Re = 2000 dans le segment étroit correspond à la moitié du débit, soit 1 L·min⁻¹.",
+     "en": "Re = 2000 in the narrow segment corresponds to half the flow, i.e. 1 L·min⁻¹.",
+     "de": "Re = 2000 im engen Abschnitt entspricht dem halben Fluss, also 1 L·min⁻¹."
     },
     {
-     "fr": "La proportionnalité entre Re et Q suffit.",
-     "en": "The proportionality between Re and Q is enough.",
-     "de": "Die Proportionalität zwischen Re und Q genügt."
+     "fr": "Re varie comme 1/η : il faut un débit double pour atteindre de nouveau 2000.",
+     "en": "Re varies as 1/η: twice the flow is needed to reach 2000 again.",
+     "de": "Re ändert sich mit 1/η: Es braucht den doppelten Fluss, um wieder 2000 zu erreichen."
     }
    ],
    "derived": true
