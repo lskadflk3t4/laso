@@ -454,6 +454,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le corrigé du QCM 1 écrit « 1 mm⁻³ = 10⁶ L » (et de même pour m⁻³ et cm⁻³). L'unité correcte est L⁻¹ : 1 mm⁻³ = 10⁶ L⁻¹, puisque 1 mm³ = 10⁻⁶ L. Les concentrations qu'il en tire restent justes.",
+       "en": "⚠ The correction to QCM 1 writes '1 mm⁻³ = 10⁶ L' (and likewise for m⁻³ and cm⁻³). The correct unit is L⁻¹: 1 mm⁻³ = 10⁶ L⁻¹, since 1 mm³ = 10⁻⁶ L. The concentrations it derives remain right.",
+       "de": "⚠ Die Lösung zu QCM 1 schreibt „1 mm⁻³ = 10⁶ L“ (ebenso für m⁻³ und cm⁻³). Richtig ist die Einheit L⁻¹: 1 mm⁻³ = 10⁶ L⁻¹, da 1 mm³ = 10⁻⁶ L. Die daraus gewonnenen Konzentrationen bleiben richtig."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Exemple : 4 pmol·mm⁻³ = 4 × 10⁻¹² mol dans 10⁻⁶ L, soit 4 × 10⁻⁶ mol·L⁻¹. Quand l'unité de volume est au dénominateur, diviser par un petit volume fait monter la concentration. De même, 1 kg⁻¹·m³ = (10³ g)⁻¹ × 10⁶ cm³ = 10³ g⁻¹·cm³.",
@@ -1264,6 +1273,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le corrigé du QCM 18 déclare fausse la différentielle d(log a) = da / (a ln 10), alors que son propre calcul (log a = ln a / ln 10) aboutit exactement à cette expression. Elle est juste.",
+       "en": "⚠ The correction to QCM 18 marks the differential d(log a) = da / (a ln 10) as false, whereas its own calculation (log a = ln a / ln 10) leads to exactly this expression. It is correct.",
+       "de": "⚠ Die Lösung zu QCM 18 erklärt das Differenzial d(log a) = da / (a ln 10) für falsch, obwohl ihre eigene Rechnung (log a = ln a / ln 10) genau diesen Ausdruck liefert. Es ist richtig."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Exemple : le volume d'un cylindre V = π r² h. On obtient dV/V = 2 dr/r + dh/h : une hausse de 1 % du rayon et de 3 % de la hauteur augmente V d'environ 5 %. Autre lecture utile : pour C = k h / b², ΔC ≈ (k / b²) Δh − (2k h / b³) Δb. À b fixé, ΔC/C ≈ Δh/h, qui devient très petit quand h est très grand ; et si h = 0, une variation de b seule ne change pas C au premier ordre.",
@@ -1354,6 +1372,34 @@
      "de": "Der richtige Exponent ist −(a + K)t, da die rechte Seite e^(−Kt) enthält; das danach angegebene Endergebnis M/(a + K) × e^(−Kt) passt zu a + K."
     },
     "kind": "imprecise"
+   },
+   {
+    "where": "QCM 1 (corrigé)",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Le corrigé écrit des égalités du type 1 mm⁻³ = 10⁶ L, 1 m⁻³ = 10⁻³ L et 1 cm⁻³ = 10³ L.",
+     "en": "The correction writes equalities such as 1 mm⁻³ = 10⁶ L, 1 m⁻³ = 10⁻³ L and 1 cm⁻³ = 10³ L.",
+     "de": "Die Lösung schreibt Gleichungen wie 1 mm⁻³ = 10⁶ L, 1 m⁻³ = 10⁻³ L und 1 cm⁻³ = 10³ L."
+    },
+    "fix": {
+     "fr": "Un volume à la puissance −1 donne des L⁻¹ : 1 mm³ = 10⁻⁶ L, donc 1 mm⁻³ = 10⁶ L⁻¹ (de même 1 m⁻³ = 10⁻³ L⁻¹, 1 cm⁻³ = 10³ L⁻¹). Les valeurs en mol·L⁻¹ obtenues ensuite sont justes.",
+     "en": "An inverse volume gives L⁻¹: 1 mm³ = 10⁻⁶ L, so 1 mm⁻³ = 10⁶ L⁻¹ (likewise 1 m⁻³ = 10⁻³ L⁻¹, 1 cm⁻³ = 10³ L⁻¹). The mol·L⁻¹ values obtained afterwards are right.",
+     "de": "Ein inverses Volumen ergibt L⁻¹: 1 mm³ = 10⁻⁶ L, also 1 mm⁻³ = 10⁶ L⁻¹ (ebenso 1 m⁻³ = 10⁻³ L⁻¹, 1 cm⁻³ = 10³ L⁻¹). Die anschließend erhaltenen Werte in mol·L⁻¹ stimmen."
+    }
+   },
+   {
+    "where": "QCM 18 e (corrigé)",
+    "kind": "inconsistency",
+    "claim": {
+     "fr": "Le corrigé déclare fausse la proposition d(log a) = da / (a ln 10), puis établit lui-même cette expression.",
+     "en": "The correction marks d(log a) = da / (a ln 10) as false, then derives that very expression.",
+     "de": "Die Lösung erklärt d(log a) = da / (a ln 10) für falsch und leitet dann genau diesen Ausdruck her."
+    },
+    "fix": {
+     "fr": "Comme log a = ln a / ln 10, d(log a) = (1/ln 10) × da/a = da / (a ln 10) : la proposition est exacte.",
+     "en": "Since log a = ln a / ln 10, d(log a) = (1/ln 10) × da/a = da / (a ln 10): the statement is correct.",
+     "de": "Da log a = ln a / ln 10, gilt d(log a) = (1/ln 10) × da/a = da / (a ln 10): Die Aussage ist richtig."
+    }
    }
   ]
  },
@@ -1369,9 +1415,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On ramène tout en mol·L⁻¹ : 1 mm³ = 10⁻⁶ L, 1 cm³ = 10⁻³ L, 1 m³ = 10³ L.",
-    "en": "Bring everything to mol·L⁻¹: 1 mm³ = 10⁻⁶ L, 1 cm³ = 10⁻³ L, 1 m³ = 10³ L.",
-    "de": "Alles auf mol·L⁻¹ bringen: 1 mm³ = 10⁻⁶ L, 1 cm³ = 10⁻³ L, 1 m³ = 10³ L."
+    "fr": "On ramène tout en mol·L⁻¹ : 1 mm³ = 10⁻⁶ L, 1 cm³ = 10⁻³ L, 1 m³ = 10³ L. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Bring everything to mol·L⁻¹: 1 mm³ = 10⁻⁶ L, 1 cm³ = 10⁻³ L, 1 m³ = 10³ L. Answer derived from the course (no worked answer in the book).",
+    "de": "Alles auf mol·L⁻¹ bringen: 1 mm³ = 10⁻⁶ L, 1 cm³ = 10⁻³ L, 1 m³ = 10³ L. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Laquelle de ces concentrations est la plus grande ?",
@@ -1424,7 +1470,8 @@
      "en": "10⁻³ / 10³ = 10⁻⁶ mol·L⁻¹.",
      "de": "10⁻³ / 10³ = 10⁻⁶ mol·L⁻¹."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0002",
@@ -1437,73 +1484,75 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Sept unités de base : m, kg, s, A, K, mol, cd.",
-    "en": "Seven base units: m, kg, s, A, K, mol, cd.",
-    "de": "Sieben Basiseinheiten: m, kg, s, A, K, mol, cd."
+    "fr": "Sept unités de base : m, kg, s, A, K, mol, cd ; toutes les autres sont dérivées. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Seven base units: m, kg, s, A, K, mol, cd; all others are derived. Answer derived from the course (no worked answer in the book).",
+    "de": "Sieben Basiseinheiten: m, kg, s, A, K, mol, cd; alle anderen sind abgeleitet. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Quelles affirmations sur le système international sont exactes ?",
-    "en": "Which statements about the International System are correct?",
-    "de": "Welche Aussagen zum Internationalen Einheitensystem sind richtig?"
+    "fr": "Un compte rendu de laboratoire utilise les unités suivantes. Lesquelles sont des unités de base du Système international ?",
+    "en": "A lab report uses the following units. Which are base units of the International System?",
+    "de": "Ein Laborbericht verwendet folgende Einheiten. Welche sind Basiseinheiten des Internationalen Einheitensystems?"
    },
    "options": [
     {
-     "fr": "Le kelvin est une unité de base",
-     "en": "The kelvin is a base unit",
-     "de": "Das Kelvin ist eine Basiseinheit"
+     "fr": "La candela",
+     "en": "The candela",
+     "de": "Die Candela"
     },
     {
-     "fr": "Le newton est une unité de base",
-     "en": "The newton is a base unit",
-     "de": "Das Newton ist eine Basiseinheit"
+     "fr": "Le litre",
+     "en": "The litre",
+     "de": "Der Liter"
     },
     {
-     "fr": "1 femtomètre = 10⁻¹⁵ m",
-     "en": "1 femtometre = 10⁻¹⁵ m",
-     "de": "1 Femtometer = 10⁻¹⁵ m"
+     "fr": "La mole",
+     "en": "The mole",
+     "de": "Das Mol"
     },
     {
-     "fr": "Une incertitude relative s'exprime dans l'unité de la grandeur",
-     "en": "A relative uncertainty is expressed in the unit of the quantity",
-     "de": "Eine relative Unsicherheit hat die Einheit der Größe"
+     "fr": "Le joule",
+     "en": "The joule",
+     "de": "Das Joule"
     },
     {
-     "fr": "L'unité de base de masse est le gramme",
-     "en": "The base unit of mass is the gram",
-     "de": "Die Basiseinheit der Masse ist das Gramm"
+     "fr": "L'ampère",
+     "en": "The ampere",
+     "de": "Das Ampere"
     }
    ],
    "correct": [
     0,
-    2
+    2,
+    4
    ],
    "why": [
     {
-     "fr": "Unité de température.",
-     "en": "Unit of temperature.",
-     "de": "Einheit der Temperatur."
+     "fr": "Unité de l'intensité lumineuse.",
+     "en": "Unit of luminous intensity.",
+     "de": "Einheit der Lichtstärke."
     },
     {
-     "fr": "Unité dérivée : kg·m·s⁻².",
-     "en": "Derived unit: kg·m·s⁻².",
-     "de": "Abgeleitete Einheit: kg·m·s⁻²."
+     "fr": "Unité usuelle de volume, dérivée du mètre (1 L = 10⁻³ m³).",
+     "en": "A common volume unit derived from the metre (1 L = 10⁻³ m³).",
+     "de": "Gebräuchliche, vom Meter abgeleitete Volumeneinheit (1 L = 10⁻³ m³)."
     },
     {
-     "fr": "femto = 10⁻¹⁵ ; pico = 10⁻¹².",
-     "en": "femto = 10⁻¹⁵; pico = 10⁻¹².",
-     "de": "Femto = 10⁻¹⁵; Piko = 10⁻¹²."
+     "fr": "Unité de quantité de matière.",
+     "en": "Unit of amount of substance.",
+     "de": "Einheit der Stoffmenge."
     },
     {
-     "fr": "C'est un rapport sans unité.",
-     "en": "It is a unitless ratio.",
-     "de": "Sie ist ein einheitenloses Verhältnis."
+     "fr": "Unité dérivée : kg·m²·s⁻².",
+     "en": "Derived unit: kg·m²·s⁻².",
+     "de": "Abgeleitete Einheit: kg·m²·s⁻²."
     },
     {
-     "fr": "C'est le kilogramme.",
-     "en": "It is the kilogram.",
-     "de": "Es ist das Kilogramm."
+     "fr": "Unité d'intensité du courant électrique.",
+     "en": "Unit of electric current.",
+     "de": "Einheit der elektrischen Stromstärke."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0003",
@@ -1516,9 +1565,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On isole k = F / x puis on divise la dimension de la force par L.",
-    "en": "Isolate k = F / x, then divide the dimension of force by L.",
-    "de": "Man isoliert k = F / x und teilt die Dimension der Kraft durch L."
+    "fr": "On isole k = F / x puis on divise la dimension de la force par L. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Isolate k = F / x, then divide the dimension of force by L. Answer derived from the course (no worked answer in the book).",
+    "de": "Man isoliert k = F / x und teilt die Dimension der Kraft durch L. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "La raideur k d'un ressort est définie par F = k x (F force, x allongement). Quelle est sa dimension ?",
@@ -1571,7 +1620,8 @@
      "en": "That is a pressure (force / area).",
      "de": "Das ist ein Druck (Kraft / Fläche)."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0004",
@@ -1584,9 +1634,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Tout part de la force : masse × accélération.",
-    "en": "Everything starts from force: mass × acceleration.",
-    "de": "Alles geht von der Kraft aus: Masse × Beschleunigung."
+    "fr": "Tout part de la force : masse × accélération. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Everything starts from force: mass × acceleration. Answer derived from the course (no worked answer in the book).",
+    "de": "Alles geht von der Kraft aus: Masse × Beschleunigung. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Associez chaque grandeur à son équation aux dimensions.",
@@ -1654,7 +1704,8 @@
       "de": "M⁻¹·L³·T⁻²"
      }
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0005",
@@ -1667,63 +1718,73 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "ln transforme produits en sommes, quotients en différences, puissances en facteurs.",
-    "en": "ln turns products into sums, quotients into differences, powers into factors.",
-    "de": "ln verwandelt Produkte in Summen, Quotienten in Differenzen, Potenzen in Faktoren."
+    "fr": "Regrouper avec n ln a = ln(aⁿ) et ln a − ln b = ln(a/b), puis prendre l'exponentielle. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Combine with n ln a = ln(aⁿ) and ln a − ln b = ln(a/b), then take the exponential. Answer derived from the course (no worked answer in the book).",
+    "de": "Mit n ln a = ln(aⁿ) und ln a − ln b = ln(a/b) zusammenfassen, dann die Exponentialfunktion anwenden. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Pour a et b strictement positifs, ln(a³ / b) est égal à :",
-    "en": "For strictly positive a and b, ln(a³ / b) equals:",
-    "de": "Für streng positive a und b ist ln(a³ / b) gleich:"
+    "fr": "Si ln y = 2 ln x − ln 3 (x > 0), alors y vaut :",
+    "en": "If ln y = 2 ln x − ln 3 (x > 0), then y equals:",
+    "de": "Wenn ln y = 2 ln x − ln 3 (x > 0), dann ist y gleich:"
    },
    "options": [
     {
-     "fr": "3 ln a − ln b",
-     "en": "3 ln a − ln b",
-     "de": "3 ln a − ln b"
+     "fr": "x² / 3",
+     "en": "x² / 3",
+     "de": "x² / 3"
     },
     {
-     "fr": "ln(a³) − ln b",
-     "en": "ln(a³) − ln b",
-     "de": "ln(a³) − ln b"
+     "fr": "2x / 3",
+     "en": "2x / 3",
+     "de": "2x / 3"
     },
     {
-     "fr": "3 (ln a − ln b)",
-     "en": "3 (ln a − ln b)",
-     "de": "3 (ln a − ln b)"
+     "fr": "x² − 3",
+     "en": "x² − 3",
+     "de": "x² − 3"
     },
     {
-     "fr": "3 ln a / ln b",
-     "en": "3 ln a / ln b",
-     "de": "3 ln a / ln b"
+     "fr": "(x / 3)²",
+     "en": "(x / 3)²",
+     "de": "(x / 3)²"
+    },
+    {
+     "fr": "e^(2x) / 3",
+     "en": "e^(2x) / 3",
+     "de": "e^(2x) / 3"
     }
    ],
    "correct": [
-    0,
-    1
+    0
    ],
    "why": [
     {
-     "fr": "Puissance puis quotient.",
-     "en": "Power, then quotient.",
-     "de": "Potenz, dann Quotient."
+     "fr": "2 ln x = ln(x²) et une différence de logarithmes est le logarithme d'un quotient.",
+     "en": "2 ln x = ln(x²), and a difference of logarithms is the logarithm of a quotient.",
+     "de": "2 ln x = ln(x²), und eine Differenz von Logarithmen ist der Logarithmus eines Quotienten."
     },
     {
-     "fr": "Même expression avant de sortir l'exposant.",
-     "en": "Same expression before bringing out the exponent.",
-     "de": "Derselbe Ausdruck vor dem Herausziehen des Exponenten."
+     "fr": "Le facteur 2 devient un exposant, pas un multiplicateur de x.",
+     "en": "The factor 2 becomes an exponent, not a multiplier of x.",
+     "de": "Der Faktor 2 wird zum Exponenten, nicht zum Multiplikator von x."
     },
     {
-     "fr": "L'exposant 3 ne porte que sur a.",
-     "en": "The exponent 3 applies only to a.",
-     "de": "Der Exponent 3 gilt nur für a."
+     "fr": "ln ne transforme pas une différence en différence.",
+     "en": "ln does not turn a difference into a difference.",
+     "de": "ln macht aus einer Differenz keine Differenz."
     },
     {
-     "fr": "Le logarithme d'un quotient est une différence.",
-     "en": "The logarithm of a quotient is a difference.",
-     "de": "Der Logarithmus eines Quotienten ist eine Differenz."
+     "fr": "Cela donnerait 2 ln x − 2 ln 3.",
+     "en": "That would give 2 ln x − 2 ln 3.",
+     "de": "Das ergäbe 2 ln x − 2 ln 3."
+    },
+    {
+     "fr": "ln(e^(2x)) = 2x, pas 2 ln x.",
+     "en": "ln(e^(2x)) = 2x, not 2 ln x.",
+     "de": "ln(e^(2x)) = 2x, nicht 2 ln x."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0006",
@@ -1736,9 +1797,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On annule la dérivée, puis on calcule la fonction au point trouvé.",
-    "en": "Set the derivative to zero, then evaluate the function at that point.",
-    "de": "Ableitung null setzen, dann die Funktion an dieser Stelle berechnen."
+    "fr": "On annule la dérivée, puis on calcule la fonction au point trouvé. Valeurs originales : réponse calculée ici (pas de corrigé dans le livre).",
+    "en": "Set the derivative to zero, then evaluate the function at that point. Original values: answer computed here (no worked answer in the book).",
+    "de": "Ableitung null setzen, dann die Funktion an dieser Stelle berechnen. Eigene Zahlenwerte: Antwort hier berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Soit f(r) = r²(6 − r) pour r ≥ 0. Quelle est la valeur maximale de f ?",
@@ -1752,7 +1813,8 @@
     "fr": "f′(r) = 12r − 3r² = 3r(4 − r), nulle en r = 4 avec passage de + à −. f(4) = 16 × 2 = 32.",
     "en": "f′(r) = 12r − 3r² = 3r(4 − r), zero at r = 4 with a change from + to −. f(4) = 16 × 2 = 32.",
     "de": "f′(r) = 12r − 3r² = 3r(4 − r), null bei r = 4 mit Wechsel von + zu −. f(4) = 16 × 2 = 32."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0007",
@@ -1765,9 +1827,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Multiplier l'épaisseur par k élève le facteur de transmission à la puissance k.",
-    "en": "Multiplying the thickness by k raises the transmission factor to the power k.",
-    "de": "Multipliziert man die Dicke mit k, wird der Transmissionsfaktor mit k potenziert."
+    "fr": "Multiplier l'épaisseur par k élève le facteur de transmission à la puissance k. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Multiplying the thickness by k raises the transmission factor to the power k. Answer derived from the course (no worked answer in the book).",
+    "de": "Multipliziert man die Dicke mit k, wird der Transmissionsfaktor mit k potenziert. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Un écran d'épaisseur L transmet 20 % d'un faisceau de rayons X (loi exponentielle). Quelle épaisseur ne transmet plus que 0,8 % ?",
@@ -1820,7 +1882,8 @@
      "en": "You need k such that 0.2ᵏ = 0.008, i.e. k = 3.",
      "de": "Gesucht ist k mit 0,2ᵏ = 0,008, also k = 3."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0008",
@@ -1855,9 +1918,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Les facteurs annuels se multiplient ; on ne les additionne pas.",
-    "en": "Yearly factors multiply; they are not added.",
-    "de": "Die Jahresfaktoren werden multipliziert, nicht addiert."
+    "fr": "Les facteurs annuels se multiplient ; on ne les additionne pas. Valeurs originales : réponse calculée ici (pas de corrigé dans le livre).",
+    "en": "Yearly factors multiply; they are not added. Original values: answer computed here (no worked answer in the book).",
+    "de": "Die Jahresfaktoren werden multipliziert, nicht addiert. Eigene Zahlenwerte: Antwort hier berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une fonction de survie est multipliée par 0,8 chaque année. Quelle est la probabilité de décéder dans les deux ans qui suivent le diagnostic ?",
@@ -1871,7 +1934,8 @@
     "fr": "S(2) = 0,8 × 0,8 = 0,64 ; probabilité de décès = 1 − 0,64 = 0,36.",
     "en": "S(2) = 0.8 × 0.8 = 0.64; probability of death = 1 − 0.64 = 0.36.",
     "de": "S(2) = 0,8 × 0,8 = 0,64; Sterbewahrscheinlichkeit = 1 − 0,64 = 0,36."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0010",
@@ -1884,9 +1948,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Ne pas oublier de diviser l'intégrale par la longueur de l'intervalle.",
-    "en": "Do not forget to divide the integral by the length of the interval.",
-    "de": "Nicht vergessen, das Integral durch die Intervalllänge zu teilen."
+    "fr": "Ne pas oublier de diviser l'intégrale par la longueur de l'intervalle. Valeurs originales : réponse calculée ici (pas de corrigé dans le livre).",
+    "en": "Do not forget to divide the integral by the length of the interval. Original values: answer computed here (no worked answer in the book).",
+    "de": "Nicht vergessen, das Integral durch die Intervalllänge zu teilen. Eigene Zahlenwerte: Antwort hier berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Calculez la valeur moyenne de f(x) = 3x² + 2 sur l'intervalle [0 ; 2].",
@@ -1900,7 +1964,8 @@
     "fr": "∫₀² (3x² + 2) dx = [x³ + 2x]₀² = 12 ; moyenne = 12 / (2 − 0) = 6.",
     "en": "∫₀² (3x² + 2) dx = [x³ + 2x]₀² = 12; mean = 12 / (2 − 0) = 6.",
     "de": "∫₀² (3x² + 2) dx = [x³ + 2x]₀² = 12; Mittelwert = 12 / (2 − 0) = 6."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0011",
@@ -1913,9 +1978,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Intégration par parties avec u = x et v′ = e^(3x) ; on peut toujours vérifier en dérivant.",
-    "en": "Integration by parts with u = x and v′ = e^(3x); you can always check by differentiating.",
-    "de": "Partielle Integration mit u = x und v′ = e^(3x); man kann stets durch Ableiten prüfen."
+    "fr": "Intégration par parties avec u = x et v′ = e^(3x) ; on peut toujours vérifier en dérivant. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Integration by parts with u = x and v′ = e^(3x); you can always check by differentiating. Answer derived from the course (no worked answer in the book).",
+    "de": "Partielle Integration mit u = x und v′ = e^(3x); man kann stets durch Ableiten prüfen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Une primitive de x e^(3x) est :",
@@ -1968,7 +2033,8 @@
      "en": "Its derivative contains a term in x² e^(3x).",
      "de": "Ihre Ableitung enthält einen Term mit x² e^(3x)."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0012",
@@ -2024,63 +2090,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Toujours réécrire sous la forme y′ = a y pour lire le signe de l'exposant.",
-    "en": "Always rewrite as y′ = a y to read the sign of the exponent.",
-    "de": "Immer in die Form y′ = a y bringen, um das Vorzeichen des Exponenten abzulesen."
+    "fr": "Solution homogène C e^(−kt) + solution particulière constante r/k, puis C(0) = 0 fixe la constante. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Homogeneous solution C e^(−kt) + constant particular solution r/k, then C(0) = 0 sets the constant. Answer derived from the course (no worked answer in the book).",
+    "de": "Homogene Lösung C e^(−kt) + konstante Partikulärlösung r/k, dann legt C(0) = 0 die Konstante fest. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Quelles associations équation / solution sont correctes (k > 0) ?",
-    "en": "Which equation / solution pairs are correct (k > 0)?",
-    "de": "Welche Paare Gleichung / Lösung sind richtig (k > 0)?"
+    "fr": "Un médicament est perfusé à débit constant r et éliminé selon une constante k : dC/dt = r − kC, avec C(0) = 0.",
+    "en": "A drug is infused at a constant rate r and eliminated with a constant k: dC/dt = r − kC, with C(0) = 0.",
+    "de": "Ein Arzneimittel wird mit konstanter Rate r infundiert und mit der Konstante k eliminiert: dC/dt = r − kC, mit C(0) = 0."
    },
    "options": [
     {
-     "fr": "y′ + k y = 0, y(0) = 5 : y = 5 e^(−kt)",
-     "en": "y′ + k y = 0, y(0) = 5: y = 5 e^(−kt)",
-     "de": "y′ + k y = 0, y(0) = 5: y = 5 e^(−kt)"
+     "fr": "C(t) tend vers r/k quand t devient grand.",
+     "en": "C(t) tends to r/k as t becomes large.",
+     "de": "C(t) strebt für große t gegen r/k."
     },
     {
-     "fr": "y′ − k y = 0, y(0) = 5 : y = 5 e^(−kt)",
-     "en": "y′ − k y = 0, y(0) = 5: y = 5 e^(−kt)",
-     "de": "y′ − k y = 0, y(0) = 5: y = 5 e^(−kt)"
+     "fr": "La moitié du plateau est atteinte au temps ln 2 / k.",
+     "en": "Half the plateau is reached at time ln 2 / k.",
+     "de": "Die Hälfte des Plateaus wird zur Zeit ln 2 / k erreicht."
     },
     {
-     "fr": "y′ = r − k y, y(0) = 0 : y = (r/k)(1 − e^(−kt))",
-     "en": "y′ = r − k y, y(0) = 0: y = (r/k)(1 − e^(−kt))",
-     "de": "y′ = r − k y, y(0) = 0: y = (r/k)(1 − e^(−kt))"
+     "fr": "La solution est C(t) = (r/k) e^(−kt).",
+     "en": "The solution is C(t) = (r/k) e^(−kt).",
+     "de": "Die Lösung ist C(t) = (r/k) e^(−kt)."
     },
     {
-     "fr": "y′ = k y, y(0) = 1 : y = e^(−kt)",
-     "en": "y′ = k y, y(0) = 1: y = e^(−kt)",
-     "de": "y′ = k y, y(0) = 1: y = e^(−kt)"
+     "fr": "Doubler r double le plateau sans changer le temps pour l'atteindre.",
+     "en": "Doubling r doubles the plateau without changing the time to reach it.",
+     "de": "Eine Verdopplung von r verdoppelt das Plateau, ohne die Zeit bis dahin zu ändern."
+    },
+    {
+     "fr": "Si l'on arrête la perfusion (r = 0), C décroît comme C₀ e^(kt).",
+     "en": "If the infusion is stopped (r = 0), C falls as C₀ e^(kt).",
+     "de": "Wird die Infusion beendet (r = 0), fällt C wie C₀ e^(kt)."
     }
    ],
    "correct": [
     0,
-    2
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "y′ = −k y : décroissance.",
-     "en": "y′ = −k y: decay.",
-     "de": "y′ = −k y: Abfall."
+     "fr": "C(t) = (r/k)(1 − e^(−kt)) → r/k.",
+     "en": "C(t) = (r/k)(1 − e^(−kt)) → r/k.",
+     "de": "C(t) = (r/k)(1 − e^(−kt)) → r/k."
     },
     {
-     "fr": "y′ = +k y : la solution est 5 e^(kt).",
-     "en": "y′ = +k y: the solution is 5 e^(kt).",
-     "de": "y′ = +k y: Die Lösung ist 5 e^(kt)."
+     "fr": "1 − e^(−kt) = ½ donne t = ln 2 / k.",
+     "en": "1 − e^(−kt) = ½ gives t = ln 2 / k.",
+     "de": "1 − e^(−kt) = ½ ergibt t = ln 2 / k."
     },
     {
-     "fr": "Particulière r/k plus homogène −(r/k) e^(−kt).",
-     "en": "Particular r/k plus homogeneous −(r/k) e^(−kt).",
-     "de": "Spezielle Lösung r/k plus homogene −(r/k) e^(−kt)."
+     "fr": "Elle vaudrait r/k à t = 0, contraire à C(0) = 0.",
+     "en": "It would be r/k at t = 0, contradicting C(0) = 0.",
+     "de": "Sie wäre bei t = 0 gleich r/k, im Widerspruch zu C(0) = 0."
     },
     {
-     "fr": "La solution est e^(kt).",
-     "en": "The solution is e^(kt).",
-     "de": "Die Lösung ist e^(kt)."
+     "fr": "r n'intervient que dans le facteur r/k ; la cinétique dépend de k seul.",
+     "en": "r appears only in the factor r/k; the kinetics depend on k alone.",
+     "de": "r steckt nur im Faktor r/k; die Kinetik hängt allein von k ab."
+    },
+    {
+     "fr": "dC/dt = −kC donne C₀ e^(−kt) : une décroissance.",
+     "en": "dC/dt = −kC gives C₀ e^(−kt): a decay.",
+     "de": "dC/dt = −kC ergibt C₀ e^(−kt): ein Abfall."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0014",
@@ -2093,9 +2171,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Solution générale = particulière + homogène ; la condition initiale fixe la constante.",
-    "en": "General solution = particular + homogeneous; the initial condition fixes the constant.",
-    "de": "Allgemeine Lösung = spezielle + homogene; die Anfangsbedingung legt die Konstante fest."
+    "fr": "Solution générale = particulière + homogène ; la condition initiale fixe la constante. Valeurs originales : réponse calculée ici (pas de corrigé dans le livre).",
+    "en": "General solution = particular + homogeneous; the initial condition fixes the constant. Original values: answer computed here (no worked answer in the book).",
+    "de": "Allgemeine Lösung = spezielle + homogene; die Anfangsbedingung legt die Konstante fest. Eigene Zahlenwerte: Antwort hier berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "On résout y′ + 2y = 6 eᵗ avec y(0) = 0. La solution s'écrit A eᵗ + C e^(−2t). Que vaut C ?",
@@ -2109,7 +2187,8 @@
     "fr": "Solution particulière A eᵗ : A + 2A = 6, donc A = 2. Condition initiale : 2 + C = 0, donc C = −2.",
     "en": "Particular solution A eᵗ: A + 2A = 6, so A = 2. Initial condition: 2 + C = 0, so C = −2.",
     "de": "Spezielle Lösung A eᵗ: A + 2A = 6, also A = 2. Anfangsbedingung: 2 + C = 0, also C = −2."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0015",
@@ -2122,9 +2201,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Équation caractéristique r² − 5r + 6 = 0, racines 2 et 3 ; solution particulière constante : 6y = 12.",
-    "en": "Characteristic equation r² − 5r + 6 = 0, roots 2 and 3; constant particular solution: 6y = 12.",
-    "de": "Charakteristische Gleichung r² − 5r + 6 = 0, Wurzeln 2 und 3; konstante spezielle Lösung: 6y = 12."
+    "fr": "Équation caractéristique r² − 5r + 6 = 0, racines 2 et 3 ; solution particulière constante : 6y = 12. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Characteristic equation r² − 5r + 6 = 0, roots 2 and 3; constant particular solution: 6y = 12. Answer derived from the course (no worked answer in the book).",
+    "de": "Charakteristische Gleichung r² − 5r + 6 = 0, Wurzeln 2 und 3; konstante spezielle Lösung: 6y = 12. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "front": {
     "fr": "Quelle est la solution générale de y″ − 5y′ + 6y = 12 ?",
@@ -2135,7 +2214,8 @@
     "fr": "y = C₁ e^(2x) + C₂ e^(3x) + 2.",
     "en": "y = C₁ e^(2x) + C₂ e^(3x) + 2.",
     "de": "y = C₁ e^(2x) + C₂ e^(3x) + 2."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0016",
@@ -2148,9 +2228,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Les variations relatives s'additionnent, pondérées par les exposants.",
-    "en": "Relative changes add up, weighted by the exponents.",
-    "de": "Relative Änderungen addieren sich, gewichtet mit den Exponenten."
+    "fr": "Les variations relatives s'additionnent, pondérées par les exposants. Valeurs originales : réponse calculée ici (pas de corrigé dans le livre).",
+    "en": "Relative changes add up, weighted by the exponents. Original values: answer computed here (no worked answer in the book).",
+    "de": "Relative Änderungen addieren sich, gewichtet mit den Exponenten. Eigene Zahlenwerte: Antwort hier berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Le volume d'un cylindre est V = π r² h. Le rayon augmente de 1 % et la hauteur diminue de 4 %. De quel pourcentage V varie-t-il approximativement ?",
@@ -2164,7 +2244,8 @@
     "fr": "dV/V = 2 dr/r + dh/h = 2 × 1 % − 4 % = −2 %.",
     "en": "dV/V = 2 dr/r + dh/h = 2 × 1 % − 4 % = −2 %.",
     "de": "dV/V = 2 dr/r + dh/h = 2 × 1 % − 4 % = −2 %."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-22-0017",
@@ -2177,63 +2258,421 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Bien distinguer variation absolue df et variation relative df / f.",
-    "en": "Keep absolute change df and relative change df / f apart.",
-    "de": "Absolute Änderung df und relative Änderung df / f auseinanderhalten."
+    "fr": "df = (∂f/∂x) dx + (∂f/∂y) dy ; pour un produit de puissances, passer par ln f. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "df = (∂f/∂x) dx + (∂f/∂y) dy; for a product of powers, go through ln f. Answer derived from the course (no worked answer in the book).",
+    "de": "df = (∂f/∂x) dx + (∂f/∂y) dy; bei einem Potenzprodukt über ln f gehen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Quelles différentielles sont correctes ?",
-    "en": "Which differentials are correct?",
-    "de": "Welche Differentiale sind richtig?"
+    "fr": "Quelles différentielles sont exactes (x, y > 0) ?",
+    "en": "Which differentials are correct (x, y > 0)?",
+    "de": "Welche Differenziale sind richtig (x, y > 0)?"
    },
    "options": [
     {
-     "fr": "d(ln a) = da / a",
-     "en": "d(ln a) = da / a",
-     "de": "d(ln a) = da / a"
+     "fr": "d(√x) = dx / (2√x)",
+     "en": "d(√x) = dx / (2√x)",
+     "de": "d(√x) = dx / (2√x)"
     },
     {
-     "fr": "d(log a) = da / (a ln 10)",
-     "en": "d(log a) = da / (a ln 10)",
-     "de": "d(log a) = da / (a ln 10)"
+     "fr": "Pour f = x² / y³ : df / f = 2 dx/x − 3 dy/y",
+     "en": "For f = x² / y³: df / f = 2 dx/x − 3 dy/y",
+     "de": "Für f = x² / y³: df / f = 2 dx/x − 3 dy/y"
     },
     {
-     "fr": "Si f = a xʳ, alors df / f = (r − 1) dx / x",
-     "en": "If f = a xʳ, then df / f = (r − 1) dx / x",
-     "de": "Ist f = a xʳ, dann df / f = (r − 1) dx / x"
+     "fr": "d(log x) = dx / x",
+     "en": "d(log x) = dx / x",
+     "de": "d(log x) = dx / x"
     },
     {
-     "fr": "Si f dépend de a et b, df / f = (∂f/∂a) da + (∂f/∂b) db",
-     "en": "If f depends on a and b, df / f = (∂f/∂a) da + (∂f/∂b) db",
-     "de": "Hängt f von a und b ab, so df / f = (∂f/∂a) da + (∂f/∂b) db"
+     "fr": "d(e^(xy)) = e^(xy) (dx + dy)",
+     "en": "d(e^(xy)) = e^(xy) (dx + dy)",
+     "de": "d(e^(xy)) = e^(xy) (dx + dy)"
+    },
+    {
+     "fr": "Pour f = ln(xy) : df = dx/x + dy/y",
+     "en": "For f = ln(xy): df = dx/x + dy/y",
+     "de": "Für f = ln(xy): df = dx/x + dy/y"
     }
    ],
    "correct": [
     0,
-    1
+    1,
+    4
    ],
    "why": [
     {
-     "fr": "Dérivée de ln.",
-     "en": "Derivative of ln.",
-     "de": "Ableitung von ln."
+     "fr": "√x = x^(1/2), dérivée ½ x^(−1/2).",
+     "en": "√x = x^(1/2), derivative ½ x^(−1/2).",
+     "de": "√x = x^(1/2), Ableitung ½ x^(−1/2)."
     },
     {
-     "fr": "log a = ln a / ln 10.",
-     "en": "log a = ln a / ln 10.",
-     "de": "log a = ln a / ln 10."
+     "fr": "ln f = 2 ln x − 3 ln y, puis on différencie.",
+     "en": "ln f = 2 ln x − 3 ln y, then differentiate.",
+     "de": "ln f = 2 ln x − 3 ln y, dann differenzieren."
     },
     {
-     "fr": "Le facteur est r.",
-     "en": "The factor is r.",
-     "de": "Der Faktor ist r."
+     "fr": "Il manque le facteur 1/ln 10 (logarithme décimal).",
+     "en": "The factor 1/ln 10 is missing (decimal logarithm).",
+     "de": "Es fehlt der Faktor 1/ln 10 (dekadischer Logarithmus)."
     },
     {
-     "fr": "Cette somme vaut df, pas df / f.",
-     "en": "This sum equals df, not df / f.",
-     "de": "Diese Summe ist df, nicht df / f."
+     "fr": "∂/∂x donne y e^(xy) et ∂/∂y donne x e^(xy) : df = e^(xy)(y dx + x dy).",
+     "en": "∂/∂x gives y e^(xy) and ∂/∂y gives x e^(xy): df = e^(xy)(y dx + x dy).",
+     "de": "∂/∂x ergibt y e^(xy), ∂/∂y ergibt x e^(xy): df = e^(xy)(y dx + x dy)."
+    },
+    {
+     "fr": "ln(xy) = ln x + ln y.",
+     "en": "ln(xy) = ln x + ln y.",
+     "de": "ln(xy) = ln x + ln y."
     }
-   ]
+   ],
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-22-0018",
+   "chapter": {
+    "fr": "Logarithme, exponentielle, dérivées",
+    "en": "Logarithm, exponential, derivatives",
+    "de": "Logarithmus, Exponentialfunktion, Ableitungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "(uv)′ = u′v + uv′ ; l'exponentielle reste en facteur, ce qui permet d'éliminer vite les fausses propositions. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "(uv)′ = u′v + uv′; the exponential stays as a factor, which quickly rules out wrong options. Answer derived from the course (no worked answer in the book).",
+    "de": "(uv)′ = u′v + uv′; die Exponentialfunktion bleibt als Faktor, was falsche Antworten schnell ausschließt. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "stem": {
+    "fr": "Quelle est la dérivée de f(x) = (x² + 1) e^(−2x) ?",
+    "en": "What is the derivative of f(x) = (x² + 1) e^(−2x)?",
+    "de": "Wie lautet die Ableitung von f(x) = (x² + 1) e^(−2x)?"
+   },
+   "options": [
+    {
+     "fr": "e^(−2x) (−2x² + 2x − 2)",
+     "en": "e^(−2x) (−2x² + 2x − 2)",
+     "de": "e^(−2x) (−2x² + 2x − 2)"
+    },
+    {
+     "fr": "2x e^(−2x)",
+     "en": "2x e^(−2x)",
+     "de": "2x e^(−2x)"
+    },
+    {
+     "fr": "−2 (x² + 1) e^(−2x)",
+     "en": "−2 (x² + 1) e^(−2x)",
+     "de": "−2 (x² + 1) e^(−2x)"
+    },
+    {
+     "fr": "−2 e^(−2x) (x² − x + 1)",
+     "en": "−2 e^(−2x) (x² − x + 1)",
+     "de": "−2 e^(−2x) (x² − x + 1)"
+    },
+    {
+     "fr": "−4x e^(−2x)",
+     "en": "−4x e^(−2x)",
+     "de": "−4x e^(−2x)"
+    }
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "why": [
+    {
+     "fr": "2x e^(−2x) − 2(x² + 1) e^(−2x), exponentielle en facteur.",
+     "en": "2x e^(−2x) − 2(x² + 1) e^(−2x), with the exponential factored out.",
+     "de": "2x e^(−2x) − 2(x² + 1) e^(−2x), Exponentialfunktion ausgeklammert."
+    },
+    {
+     "fr": "Seul le polynôme a été dérivé.",
+     "en": "Only the polynomial was differentiated.",
+     "de": "Nur das Polynom wurde abgeleitet."
+    },
+    {
+     "fr": "Seule l'exponentielle a été dérivée.",
+     "en": "Only the exponential was differentiated.",
+     "de": "Nur die Exponentialfunktion wurde abgeleitet."
+    },
+    {
+     "fr": "Même expression que la première, factorisée par −2.",
+     "en": "Same expression as the first, factored by −2.",
+     "de": "Derselbe Ausdruck wie der erste, mit −2 ausgeklammert."
+    },
+    {
+     "fr": "Produit des deux dérivées : ce n'est pas la règle.",
+     "en": "Product of the two derivatives: that is not the rule.",
+     "de": "Produkt der beiden Ableitungen: Das ist nicht die Regel."
+    }
+   ],
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-22-0019",
+   "chapter": {
+    "fr": "Équations différentielles linéaires",
+    "en": "Linear differential equations",
+    "de": "Lineare Differentialgleichungen"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Tester d'abord y(0) sur chaque proposition, puis y′(0) sur celles qui restent ; ici C₁ + C₂ = −2 et C₁ + 2C₂ = 1 donnent C₂ = 3, C₁ = −5. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "First test y(0) on each option, then y′(0) on those that remain; here C₁ + C₂ = −2 and C₁ + 2C₂ = 1 give C₂ = 3, C₁ = −5. Answer derived from the course (no worked answer in the book).",
+    "de": "Zuerst y(0) an jeder Antwort prüfen, dann y′(0) an den übrigen; hier ergeben C₁ + C₂ = −2 und C₁ + 2C₂ = 1 C₂ = 3, C₁ = −5. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "stem": {
+    "fr": "La solution générale de y″ − 3y′ + 2y = 4 est C₁ eˣ + C₂ e^(2x) + 2. Laquelle vérifie y(0) = 0 et y′(0) = 1 ?",
+    "en": "The general solution of y″ − 3y′ + 2y = 4 is C₁ eˣ + C₂ e^(2x) + 2. Which one satisfies y(0) = 0 and y′(0) = 1?",
+    "de": "Die allgemeine Lösung von y″ − 3y′ + 2y = 4 ist C₁ eˣ + C₂ e^(2x) + 2. Welche erfüllt y(0) = 0 und y′(0) = 1?"
+   },
+   "options": [
+    {
+     "fr": "−5 eˣ + 3 e^(2x) + 2",
+     "en": "−5 eˣ + 3 e^(2x) + 2",
+     "de": "−5 eˣ + 3 e^(2x) + 2"
+    },
+    {
+     "fr": "5 eˣ − 3 e^(2x) + 2",
+     "en": "5 eˣ − 3 e^(2x) + 2",
+     "de": "5 eˣ − 3 e^(2x) + 2"
+    },
+    {
+     "fr": "−3 eˣ + e^(2x) + 2",
+     "en": "−3 eˣ + e^(2x) + 2",
+     "de": "−3 eˣ + e^(2x) + 2"
+    },
+    {
+     "fr": "−eˣ − e^(2x) + 2",
+     "en": "−eˣ − e^(2x) + 2",
+     "de": "−eˣ − e^(2x) + 2"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "y(0) = −5 + 3 + 2 = 0 ; y′(0) = −5 + 6 = 1.",
+     "en": "y(0) = −5 + 3 + 2 = 0; y′(0) = −5 + 6 = 1.",
+     "de": "y(0) = −5 + 3 + 2 = 0; y′(0) = −5 + 6 = 1."
+    },
+    {
+     "fr": "y(0) = 5 − 3 + 2 = 4.",
+     "en": "y(0) = 5 − 3 + 2 = 4.",
+     "de": "y(0) = 5 − 3 + 2 = 4."
+    },
+    {
+     "fr": "y(0) = 0 mais y′(0) = −3 + 2 = −1.",
+     "en": "y(0) = 0 but y′(0) = −3 + 2 = −1.",
+     "de": "y(0) = 0, aber y′(0) = −3 + 2 = −1."
+    },
+    {
+     "fr": "y(0) = 0 mais y′(0) = −1 − 2 = −3.",
+     "en": "y(0) = 0 but y′(0) = −1 − 2 = −3.",
+     "de": "y(0) = 0, aber y′(0) = −1 − 2 = −3."
+    }
+   ],
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-22-0020",
+   "chapter": {
+    "fr": "Fonctions de plusieurs variables",
+    "en": "Functions of several variables",
+    "de": "Funktionen mehrerer Variablen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le signe de chaque dérivée partielle dit dans quel sens chaque variable agit ; quand elles s'opposent, une hausse conjointe n'a pas d'effet prévisible sans calcul. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The sign of each partial derivative tells which way each variable acts; when they oppose, a joint increase has no predictable effect without calculation. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Vorzeichen jeder partiellen Ableitung zeigt die Wirkungsrichtung der Variablen; wirken sie gegensätzlich, ist eine gemeinsame Zunahme ohne Rechnung nicht vorhersagbar. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "stem": {
+    "fr": "La résistance d'un vaisseau s'écrit R(L, r) = 8ηL / (π r⁴), η constant. Quelles propositions sont exactes ?",
+    "en": "The resistance of a vessel is R(L, r) = 8ηL / (π r⁴), η constant. Which statements are correct?",
+    "de": "Der Widerstand eines Gefäßes ist R(L, r) = 8ηL / (π r⁴), η konstant. Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "∂R/∂L est positive.",
+     "en": "∂R/∂L is positive.",
+     "de": "∂R/∂L ist positiv."
+    },
+    {
+     "fr": "∂R/∂r est négative.",
+     "en": "∂R/∂r is negative.",
+     "de": "∂R/∂r ist negativ."
+    },
+    {
+     "fr": "Une petite augmentation simultanée de L et de r augmente toujours R.",
+     "en": "A small simultaneous increase in L and r always increases R.",
+     "de": "Eine kleine gleichzeitige Zunahme von L und r erhöht R immer."
+    },
+    {
+     "fr": "dR / R = dL / L − 4 dr / r",
+     "en": "dR / R = dL / L − 4 dr / r",
+     "de": "dR / R = dL / L − 4 dr / r"
+    },
+    {
+     "fr": "À L fixée, une hausse de 1 % du rayon fait baisser R d'environ 4 %.",
+     "en": "With L fixed, a 1 % rise in radius lowers R by about 4 %.",
+     "de": "Bei festem L senkt eine Radiuszunahme um 1 % R um etwa 4 %."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "R est proportionnelle à L.",
+     "en": "R is proportional to L.",
+     "de": "R ist proportional zu L."
+    },
+    {
+     "fr": "R varie comme r⁻⁴.",
+     "en": "R varies as r⁻⁴.",
+     "de": "R ändert sich wie r⁻⁴."
+    },
+    {
+     "fr": "Les deux effets sont de signes opposés : le résultat dépend de leur taille.",
+     "en": "The two effects have opposite signs: the result depends on their size.",
+     "de": "Die beiden Effekte haben entgegengesetzte Vorzeichen: Das Ergebnis hängt von ihrer Größe ab."
+    },
+    {
+     "fr": "ln R = cte + ln L − 4 ln r.",
+     "en": "ln R = const + ln L − 4 ln r.",
+     "de": "ln R = konst + ln L − 4 ln r."
+    },
+    {
+     "fr": "dR/R = −4 × 1 %.",
+     "en": "dR/R = −4 × 1 %.",
+     "de": "dR/R = −4 × 1 %."
+    }
+   ],
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-22-0021",
+   "chapter": {
+    "fr": "Logarithme, exponentielle, dérivées",
+    "en": "Logarithm, exponential, derivatives",
+    "de": "Logarithmus, Exponentialfunktion, Ableitungen"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Une pente infinie correspond à une tangente verticale (angle π/2 avec l'axe des abscisses) ; une tangente horizontale correspond à une dérivée nulle.",
+    "en": "An infinite slope means a vertical tangent (angle π/2 with the x-axis); a horizontal tangent means a zero derivative.",
+    "de": "Eine unendliche Steigung bedeutet eine senkrechte Tangente (Winkel π/2 zur x-Achse); eine waagerechte Tangente bedeutet Ableitung null."
+   },
+   "statement": {
+    "fr": "Si la dérivée de f tend vers l'infini en x₀, la tangente à la courbe en ce point est horizontale.",
+    "en": "If the derivative of f tends to infinity at x₀, the tangent to the curve at that point is horizontal.",
+    "de": "Strebt die Ableitung von f in x₀ gegen unendlich, ist die Tangente an die Kurve dort waagerecht."
+   },
+   "answer": false
+  },
+  {
+   "id": "paces-qcm-22-0022",
+   "chapter": {
+    "fr": "Équations aux dimensions",
+    "en": "Dimensional equations",
+    "de": "Dimensionsgleichungen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Décomposer chaque unité dérivée à partir de sa définition (force, énergie, puissance) et convertir préfixes et volumes séparément. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Break each derived unit down from its definition (force, energy, power) and convert prefixes and volumes separately. Answer derived from the course (no worked answer in the book).",
+    "de": "Jede abgeleitete Einheit aus ihrer Definition (Kraft, Energie, Leistung) zerlegen und Vorsätze und Volumina getrennt umrechnen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "stem": {
+    "fr": "Quelles conversions en unités SI de base sont exactes ?",
+    "en": "Which conversions into SI base units are correct?",
+    "de": "Welche Umrechnungen in SI-Basiseinheiten sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "1 W = 1 kg·m²·s⁻³",
+     "en": "1 W = 1 kg·m²·s⁻³",
+     "de": "1 W = 1 kg·m²·s⁻³"
+    },
+    {
+     "fr": "1 keV ≈ 1,6 × 10⁻¹⁶ J",
+     "en": "1 keV ≈ 1.6 × 10⁻¹⁶ J",
+     "de": "1 keV ≈ 1,6 × 10⁻¹⁶ J"
+    },
+    {
+     "fr": "1 N = 1 kg·m·s⁻¹",
+     "en": "1 N = 1 kg·m·s⁻¹",
+     "de": "1 N = 1 kg·m·s⁻¹"
+    },
+    {
+     "fr": "1 g·cm⁻³ = 10³ kg·m⁻³",
+     "en": "1 g·cm⁻³ = 10³ kg·m⁻³",
+     "de": "1 g·cm⁻³ = 10³ kg·m⁻³"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Énergie / temps : kg·m²·s⁻² / s.",
+     "en": "Energy / time: kg·m²·s⁻² / s.",
+     "de": "Energie / Zeit: kg·m²·s⁻² / s."
+    },
+    {
+     "fr": "10³ × 1,6 × 10⁻¹⁹ J.",
+     "en": "10³ × 1.6 × 10⁻¹⁹ J.",
+     "de": "10³ × 1,6 × 10⁻¹⁹ J."
+    },
+    {
+     "fr": "Une force est une masse × une accélération : kg·m·s⁻².",
+     "en": "A force is mass × acceleration: kg·m·s⁻².",
+     "de": "Kraft = Masse × Beschleunigung: kg·m·s⁻²."
+    },
+    {
+     "fr": "10⁻³ kg / 10⁻⁶ m³ = 10³ kg·m⁻³.",
+     "en": "10⁻³ kg / 10⁻⁶ m³ = 10³ kg·m⁻³.",
+     "de": "10⁻³ kg / 10⁻⁶ m³ = 10³ kg·m⁻³."
+    }
+   ],
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-22-0023",
+   "chapter": {
+    "fr": "Primitives et intégrales",
+    "en": "Antiderivatives and integrals",
+    "de": "Stammfunktionen und Integrale"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Inverser les bornes change le signe de l'intégrale, et 1/(a − b) change aussi de signe : les deux changements se compensent.",
+    "en": "Swapping the bounds changes the sign of the integral, and 1/(a − b) also changes sign: the two changes cancel.",
+    "de": "Das Vertauschen der Grenzen ändert das Vorzeichen des Integrals, und 1/(a − b) ändert ebenfalls das Vorzeichen: Beides hebt sich auf."
+   },
+   "statement": {
+    "fr": "La valeur moyenne de f sur [a ; b] peut aussi s'écrire 1/(a − b) × ∫ de b à a de f(x) dx.",
+    "en": "The mean value of f on [a; b] can also be written 1/(a − b) × ∫ from b to a of f(x) dx.",
+    "de": "Der Mittelwert von f auf [a; b] lässt sich auch als 1/(a − b) × ∫ von b bis a f(x) dx schreiben."
+   },
+   "answer": true
   }
  ]
 }

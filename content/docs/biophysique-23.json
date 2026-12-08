@@ -81,9 +81,9 @@
    "de": "Fortgeschrittene Anwendungen: Fluss (Time-of-Flight, Phasenkontrast), funktionelle MRT (BOLD), ³¹P-Spektrometrie."
   },
   {
-   "fr": "Contre-indications : pacemaker, métal ferromagnétique ; limites : durée, claustrophobie, coût.",
-   "en": "Contraindications: pacemaker, ferromagnetic metal; limits: duration, claustrophobia, cost.",
-   "de": "Kontraindikationen: Schrittmacher, ferromagnetisches Metall; Grenzen: Dauer, Klaustrophobie, Kosten."
+   "fr": "Contre-indications : pacemaker non compatible IRM, métal ferromagnétique ; limites : durée, claustrophobie, coût.",
+   "en": "Contraindications: non-MR-conditional pacemaker, ferromagnetic metal; limits: duration, claustrophobia, cost.",
+   "de": "Kontraindikationen: nicht MRT-tauglicher Schrittmacher, ferromagnetisches Metall; Grenzen: Dauer, Klaustrophobie, Kosten."
   }
  ],
  "lesson": {
@@ -669,9 +669,9 @@
          "de": "Hängt ab von"
         },
         {
-         "fr": "environnement moléculaire et mobilité : T2 est long si les molécules sont mobiles (eau liquide ≈ 250 ms), court dans les milieux très structurés (≤ 100 ms), très court dans un solide",
-         "en": "molecular environment and mobility: T2 is long if molecules are mobile (liquid water ≈ 250 ms), short in highly structured media (≤ 100 ms), very short in a solid",
-         "de": "molekularer Umgebung und Beweglichkeit: T2 ist lang bei beweglichen Molekülen (flüssiges Wasser ≈ 250 ms), kurz in stark strukturierten Medien (≤ 100 ms), sehr kurz im Festkörper"
+         "fr": "environnement moléculaire et mobilité : T2 est long si les molécules sont mobiles (eau pure ou liquide céphalorachidien : de l’ordre de la seconde), court dans les milieux très structurés (≤ 100 ms), très court dans un solide",
+         "en": "molecular environment and mobility: T2 is long if molecules are mobile (pure water or cerebrospinal fluid: of the order of a second), short in highly structured media (≤ 100 ms), very short in a solid",
+         "de": "molekularer Umgebung und Beweglichkeit: T2 ist lang bei beweglichen Molekülen (reines Wasser oder Liquor: Größenordnung einer Sekunde), kurz in stark strukturierten Medien (≤ 100 ms), sehr kurz im Festkörper"
         },
         {
          "fr": "propriétés physico-chimiques du milieu, notamment sa viscosité ; augmente avec B₀",
@@ -697,6 +697,15 @@
         }
        ]
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre donne pour l’eau liquide un T2 de l’ordre de 250 ms. C’est bien trop court : l’eau pure a un T2 (et un T1) de l’ordre de 2 à 3 s, et le liquide céphalorachidien de l’ordre de 1 à 2 s. Des valeurs de quelques centaines de ms correspondent à l’eau des tissus, freinée par les macromolécules.",
+       "en": "⚠ The book gives liquid water a T2 of about 250 ms. That is far too short: pure water has a T2 (and T1) of about 2–3 s, and cerebrospinal fluid about 1–2 s. Values of a few hundred ms correspond to tissue water slowed down by macromolecules.",
+       "de": "⚠ Das Buch gibt für flüssiges Wasser ein T2 von etwa 250 ms an. Das ist viel zu kurz: Reines Wasser hat ein T2 (und T1) von etwa 2–3 s, Liquor etwa 1–2 s. Werte von einigen hundert ms entsprechen Gewebewasser, das durch Makromoleküle gebremst wird."
+      }
      },
      {
       "t": "formula",
@@ -951,6 +960,15 @@
        "fr": "M_L s’annule pour τ = T1·ln 2 ≈ 0,69·T1.",
        "en": "M_L is zero for τ = T1·ln 2 ≈ 0.69·T1.",
        "de": "M_L ist null für τ = T1·ln 2 ≈ 0,69·T1."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans le corrigé de l’exercice d’inversion-récupération, la valeur intermédiaire de M_L est imprimée 0,123·M₀. Le calcul 1 − 2·e^(−0,5) donne −0,213 : l’aimantation est encore négative, de module 0,213·M₀, et c’est bien cette valeur que la suite du corrigé utilise (résultat final 0,129, juste).",
+       "en": "⚠ In the worked answer to the inversion-recovery exercise, the intermediate value of M_L is printed as 0.123·M₀. The calculation 1 − 2·e^(−0.5) gives −0.213: the magnetisation is still negative, with modulus 0.213·M₀, and that is indeed the value the rest of the answer uses (final result 0.129, correct).",
+       "de": "⚠ In der Lösung der Inversion-Recovery-Aufgabe ist der Zwischenwert von M_L als 0,123·M₀ gedruckt. Die Rechnung 1 − 2·e^(−0,5) ergibt −0,213: Die Magnetisierung ist noch negativ, mit Betrag 0,213·M₀, und genau diesen Wert verwendet die Lösung danach (Endergebnis 0,129, richtig)."
       }
      },
      {
@@ -1856,6 +1874,15 @@
       ]
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre situe les champs des appareils entre 0,5 et 4 T. C’était vrai à l’époque ; aujourd’hui les machines cliniques courantes sont à 1,5 et 3 T, et des appareils à 7 T sont autorisés pour l’usage clinique depuis 2017.",
+       "en": "⚠ The book places device fields between 0.5 and 4 T. That was true at the time; today routine clinical scanners run at 1.5 and 3 T, and 7 T scanners have been cleared for clinical use since 2017.",
+       "de": "⚠ Das Buch gibt Gerätefelder zwischen 0,5 und 4 T an. Das galt damals; heute arbeiten klinische Routinegeräte mit 1,5 und 3 T, und 7-T-Geräte sind seit 2017 für den klinischen Einsatz zugelassen."
+      }
+     },
+     {
       "t": "p",
       "text": {
        "fr": "Résolution spatiale : images de 256 × 256 à 1 024 × 1 024, coupes de quelques millimètres. Le champ exploré dépend de l’antenne : toute une section du corps, ou une petite zone vue très finement (256 × 256 sur 8 cm × 8 cm donne 0,3 mm par pixel). La résolution en intensité s’améliore avec B₀ et avec le nombre de séquences additionnées (1 à 4). La capacité à séparer deux tissus tient à leurs T1 et T2, à la séquence et au moment de la mesure.",
@@ -2031,9 +2058,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Spectrométrie : un mélange d’eau et de lipide donne un signal où se superposent deux fréquences très proches, celle des hydrogènes de l’eau et celle des hydrogènes du lipide ; la transformée de Fourier les sépare en deux pics. Comme les décalages sont minuscules, il faut un champ très homogène et un excellent rapport signal sur bruit, donc au moins 1,5 T. Application principale : le phosphore 31 dans le muscle, où l’on distingue et quantifie phosphate inorganique, phosphocréatine et ATP. Pendant l’effort, les pics d’ATP baissent et celui du phosphate inorganique monte.",
-       "en": "Spectrometry: a mixture of water and lipid gives a signal in which two very close frequencies are superimposed, that of the water hydrogens and that of the lipid hydrogens; the Fourier transform separates them into two peaks. Since the shifts are minute, a very homogeneous field and an excellent signal-to-noise ratio are needed, hence at least 1.5 T. Main application: phosphorus-31 in muscle, where inorganic phosphate, phosphocreatine and ATP are distinguished and quantified. During exercise the ATP peaks fall and the inorganic phosphate peak rises.",
-       "de": "Spektrometrie: Ein Gemisch aus Wasser und Lipid liefert ein Signal, in dem sich zwei sehr nahe Frequenzen überlagern, die der Wasser- und die der Lipidwasserstoffe; die Fourier-Transformation trennt sie in zwei Peaks. Da die Verschiebungen winzig sind, braucht man ein sehr homogenes Feld und ein ausgezeichnetes Signal-Rausch-Verhältnis, also mindestens 1,5 T. Hauptanwendung: Phosphor-31 im Muskel, wo anorganisches Phosphat, Phosphokreatin und ATP unterschieden und quantifiziert werden. Bei Belastung sinken die ATP-Peaks, und der Peak des anorganischen Phosphats steigt."
+       "fr": "Spectrométrie : un mélange d’eau et de lipide donne un signal où se superposent deux fréquences très proches, celle des hydrogènes de l’eau et celle des hydrogènes du lipide ; la transformée de Fourier les sépare en deux pics. Comme les décalages sont minuscules, il faut un champ très homogène et un excellent rapport signal sur bruit, donc au moins 1,5 T. Application principale : le phosphore 31 dans le muscle, où l’on distingue et quantifie phosphate inorganique, phosphocréatine et ATP. Pendant l’effort, c’est le pic de la phosphocréatine qui baisse et celui du phosphate inorganique qui monte ; l’ATP, reconstitué en permanence à partir de la phosphocréatine, reste presque constant.",
+       "en": "Spectrometry: a mixture of water and lipid gives a signal in which two very close frequencies are superimposed, that of the water hydrogens and that of the lipid hydrogens; the Fourier transform separates them into two peaks. Since the shifts are minute, a very homogeneous field and an excellent signal-to-noise ratio are needed, hence at least 1.5 T. Main application: phosphorus-31 in muscle, where inorganic phosphate, phosphocreatine and ATP are distinguished and quantified. During exercise it is the phosphocreatine peak that falls and the inorganic phosphate peak that rises; ATP, constantly regenerated from phosphocreatine, stays almost constant.",
+       "de": "Spektrometrie: Ein Gemisch aus Wasser und Lipid liefert ein Signal, in dem sich zwei sehr nahe Frequenzen überlagern, die der Wasser- und die der Lipidwasserstoffe; die Fourier-Transformation trennt sie in zwei Peaks. Da die Verschiebungen winzig sind, braucht man ein sehr homogenes Feld und ein ausgezeichnetes Signal-Rausch-Verhältnis, also mindestens 1,5 T. Hauptanwendung: Phosphor-31 im Muskel, wo anorganisches Phosphat, Phosphokreatin und ATP unterschieden und quantifiziert werden. Bei Belastung sinkt der Phosphokreatin-Peak, und der Peak des anorganischen Phosphats steigt; ATP, das ständig aus Phosphokreatin nachgebildet wird, bleibt nahezu konstant."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit qu’un effort musculaire fait baisser les pics de l’ATP. En spectrométrie du ³¹P, c’est la phosphocréatine qui chute (elle sert de réserve pour refaire l’ATP) pendant que le phosphate inorganique monte ; les pics de l’ATP restent quasi stables, sauf effort extrême.",
+       "en": "⚠ The book writes that muscular exercise lowers the ATP peaks. In ³¹P spectrometry it is phosphocreatine that falls (it is the reserve used to remake ATP) while inorganic phosphate rises; the ATP peaks stay almost stable, except in extreme exertion.",
+       "de": "⚠ Das Buch schreibt, Muskelarbeit lasse die ATP-Peaks sinken. In der ³¹P-Spektrometrie fällt das Phosphokreatin (die Reserve zur ATP-Neubildung), während anorganisches Phosphat steigt; die ATP-Peaks bleiben außer bei extremer Belastung nahezu stabil."
       }
      }
     ]
@@ -2128,9 +2164,9 @@
          "de": "Drehmomente und Erwärmung der Metallteile; Schrittmacher durch Feld, Gradienten und Radiofrequenzen gestört"
         },
         {
-         "fr": "contre-indication formelle",
-         "en": "absolute contraindication",
-         "de": "absolute Kontraindikation"
+         "fr": "contre-indication pour un pacemaker classique ; certains modèles récents sont compatibles IRM sous conditions",
+         "en": "contraindication for a conventional pacemaker; some recent models are MR-conditional",
+         "de": "Kontraindikation bei herkömmlichem Schrittmacher; manche neuere Modelle sind bedingt MRT-tauglich"
         }
        ],
        [
@@ -2168,6 +2204,15 @@
         }
        ]
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre présente tout pacemaker comme une contre-indication formelle. C’est dépassé : depuis 2011 existent des stimulateurs dits « compatibles IRM sous conditions » qui permettent l’examen avec un protocole précis (programmation, champ et puissance limités). Un pacemaker ancien ou de modèle inconnu reste une contre-indication.",
+       "en": "⚠ The book presents any pacemaker as an absolute contraindication. This is outdated: since 2011 there have been so-called MR-conditional pacemakers that allow the scan under a strict protocol (device programming, limited field and power). An old or unidentified pacemaker remains a contraindication.",
+       "de": "⚠ Das Buch stellt jeden Schrittmacher als absolute Kontraindikation dar. Das ist überholt: Seit 2011 gibt es sogenannte bedingt MRT-taugliche Schrittmacher, die die Untersuchung unter einem strengen Protokoll erlauben (Programmierung, begrenztes Feld und Leistung). Ein alter oder unbekannter Schrittmacher bleibt eine Kontraindikation."
+      }
      },
      {
       "t": "table",
@@ -2227,9 +2272,9 @@
          "de": "nahezu völlige Unschädlichkeit: bei zwingender Indikation auch in der Schwangerschaft möglich"
         },
         {
-         "fr": "exclus : porteurs de pacemaker ou de prothèse ferromagnétique",
-         "en": "excluded: carriers of a pacemaker or ferromagnetic prosthesis",
-         "de": "ausgeschlossen: Träger von Schrittmachern oder ferromagnetischen Prothesen"
+         "fr": "exclus : porteurs de pacemaker non compatible IRM ou de prothèse ferromagnétique",
+         "en": "excluded: carriers of a non-MR-conditional pacemaker or a ferromagnetic prosthesis",
+         "de": "ausgeschlossen: Träger nicht MRT-tauglicher Schrittmacher oder ferromagnetischer Prothesen"
         }
        ],
        [
@@ -2316,9 +2361,9 @@
     "de": "Fortgeschrittene Anwendungen: Fluss (Time-of-Flight, Phasenkontrast), funktionelle MRT (BOLD), ³¹P-Spektrometrie."
    },
    {
-    "fr": "Contre-indications : pacemaker, métal ferromagnétique ; limites : durée, claustrophobie, coût.",
-    "en": "Contraindications: pacemaker, ferromagnetic metal; limits: duration, claustrophobia, cost.",
-    "de": "Kontraindikationen: Schrittmacher, ferromagnetisches Metall; Grenzen: Dauer, Klaustrophobie, Kosten."
+    "fr": "Contre-indications : pacemaker non compatible IRM, métal ferromagnétique ; limites : durée, claustrophobie, coût.",
+    "en": "Contraindications: non-MR-conditional pacemaker, ferromagnetic metal; limits: duration, claustrophobia, cost.",
+    "de": "Kontraindikationen: nicht MRT-tauglicher Schrittmacher, ferromagnetisches Metall; Grenzen: Dauer, Klaustrophobie, Kosten."
    }
   ],
   "errata": [
@@ -2414,11 +2459,67 @@
      "de": "Zwischenwert von M_L als 0,123·M₀ geschrieben."
     },
     "fix": {
-     "fr": "1 − 2·e^(−0,5) = −0,213 : module 0,213·M₀ (valeur que la suite du corrigé utilise) ; le résultat final 0,129 est juste.",
-     "en": "1 − 2·e^(−0.5) = −0.213: modulus 0.213·M₀ (the value used in the rest of the answer); the final result 0.129 is right.",
-     "de": "1 − 2·e^(−0,5) = −0,213: Betrag 0,213·M₀ (der im Weiteren verwendete Wert); das Endergebnis 0,129 stimmt."
+     "fr": "1 − 2·e^(−0,5) = −0,213 : module 0,213·M₀ (valeur que la suite du corrigé utilise) ; simple faute de frappe, le résultat final 0,129 est juste.",
+     "en": "1 − 2·e^(−0.5) = −0.213: modulus 0.213·M₀ (the value used in the rest of the answer); a plain typo, the final result 0.129 is right.",
+     "de": "1 − 2·e^(−0,5) = −0,213: Betrag 0,213·M₀ (der im Weiteren verwendete Wert); reiner Tippfehler, das Endergebnis 0,129 stimmt."
     },
-    "kind": "key"
+    "kind": "inconsistency"
+   },
+   {
+    "where": "§ Relaxation transversale",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "T2 de l’eau liquide ≈ 250 ms.",
+     "en": "T2 of liquid water ≈ 250 ms.",
+     "de": "T2 von flüssigem Wasser ≈ 250 ms."
+    },
+    "fix": {
+     "fr": "L’eau pure a un T2 de l’ordre de 2–3 s (LCR ≈ 1–2 s) ; quelques centaines de ms valent pour l’eau tissulaire.",
+     "en": "Pure water has a T2 of about 2–3 s (CSF ≈ 1–2 s); a few hundred ms applies to tissue water.",
+     "de": "Reines Wasser hat ein T2 von etwa 2–3 s (Liquor ≈ 1–2 s); einige hundert ms gelten für Gewebewasser."
+    }
+   },
+   {
+    "where": "§ Spectrométrie RMN in vivo",
+    "kind": "error",
+    "claim": {
+     "fr": "À l’effort, les pics de l’ATP baissent et celui du Pi monte.",
+     "en": "During exercise the ATP peaks fall and the Pi peak rises.",
+     "de": "Bei Belastung sinken die ATP-Peaks, der Pi-Peak steigt."
+    },
+    "fix": {
+     "fr": "C’est la phosphocréatine qui baisse (tampon de l’ATP) ; le Pi monte et l’ATP reste presque constant.",
+     "en": "It is phosphocreatine that falls (ATP buffer); Pi rises and ATP stays almost constant.",
+     "de": "Es sinkt das Phosphokreatin (ATP-Puffer); Pi steigt, ATP bleibt nahezu konstant."
+    }
+   },
+   {
+    "where": "§ Risques de l’IRM / Conclusion",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Pacemaker = contre-indication formelle à l’IRM.",
+     "en": "Pacemaker = absolute contraindication to MRI.",
+     "de": "Schrittmacher = absolute MRT-Kontraindikation."
+    },
+    "fix": {
+     "fr": "Dépassé : des pacemakers compatibles IRM sous conditions existent depuis 2011 ; seuls les modèles non compatibles sont contre-indiqués.",
+     "en": "Outdated: MR-conditional pacemakers exist since 2011; only non-conditional devices are contraindicated.",
+     "de": "Überholt: Bedingt MRT-taugliche Schrittmacher gibt es seit 2011; kontraindiziert sind nur nicht taugliche Geräte."
+    }
+   },
+   {
+    "where": "§ Réalisation du champ magnétique principal",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Champs des appareils : 0,5 à 4 T, surtout 1 et 1,5 T.",
+     "en": "Device fields: 0.5 to 4 T, mostly 1 and 1.5 T.",
+     "de": "Gerätefelder: 0,5 bis 4 T, meist 1 und 1,5 T."
+    },
+    "fix": {
+     "fr": "Dépassé : 1,5 et 3 T en routine, 7 T autorisé en clinique depuis 2017.",
+     "en": "Outdated: 1.5 and 3 T in routine use, 7 T cleared clinically since 2017.",
+     "de": "Überholt: 1,5 und 3 T in der Routine, 7 T seit 2017 klinisch zugelassen."
+    }
    }
   ]
  },
@@ -2514,9 +2615,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Soit environ 30 000 fois le champ terrestre.",
-    "en": "That is about 30,000 times the Earth’s field.",
-    "de": "Das ist etwa das 30 000-Fache des Erdfeldes."
+    "fr": "Soit environ 30 000 fois le champ terrestre. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "That is about 30,000 times the Earth’s field. Answer derived from the course (no worked answer in the book).",
+    "de": "Das ist etwa das 30 000-Fache des Erdfeldes. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un aimant d’IRM produit un champ de 1,5 T. Combien cela fait-il de gauss ?",
@@ -2530,7 +2631,8 @@
     "fr": "1 G = 10⁻⁴ T, donc 1,5 T = 15 000 G.",
     "en": "1 G = 10⁻⁴ T, so 1.5 T = 15,000 G.",
     "de": "1 G = 10⁻⁴ T, also 1,5 T = 15 000 G."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0003",
@@ -2565,9 +2667,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "La fréquence de précession est proportionnelle au champ.",
-    "en": "The precession frequency is proportional to the field.",
-    "de": "Die Präzessionsfrequenz ist proportional zum Feld."
+    "fr": "La fréquence de précession est proportionnelle au champ. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The precession frequency is proportional to the field. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Präzessionsfrequenz ist proportional zum Feld. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Quelle est la fréquence de Larmor du proton dans un champ de 1,5 T ? (γ/2π = 42,6 MHz·T⁻¹)",
@@ -2581,7 +2683,8 @@
     "fr": "ν₀ = 42,6 × 1,5 = 63,9 MHz.",
     "en": "ν₀ = 42.6 × 1.5 = 63.9 MHz.",
     "de": "ν₀ = 42,6 × 1,5 = 63,9 MHz."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0005",
@@ -2594,9 +2697,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "C’est aussi l’écart d’énergie entre les états parallèle et antiparallèle : très loin des 13,6 eV nécessaires pour ioniser.",
-    "en": "This is also the energy gap between the parallel and antiparallel states: very far from the 13.6 eV needed to ionise.",
-    "de": "Das ist auch der Energieabstand zwischen parallelem und antiparallelem Zustand: weit entfernt von den 13,6 eV zum Ionisieren."
+    "fr": "C’est aussi l’écart d’énergie entre les états parallèle et antiparallèle : très loin des 13,6 eV nécessaires pour ioniser. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "This is also the energy gap between the parallel and antiparallel states: very far from the 13.6 eV needed to ionise. Answer derived from the course (no worked answer in the book).",
+    "de": "Das ist auch der Energieabstand zwischen parallelem und antiparallelem Zustand: weit entfernt von den 13,6 eV zum Ionisieren. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Calculer, en nanoélectronvolts, l’énergie d’un photon à la fréquence de Larmor du proton dans 1,5 T. (h = 6,62 × 10⁻³⁴ J·s ; 1 eV = 1,6 × 10⁻¹⁹ J)",
@@ -2610,7 +2713,8 @@
     "fr": "E = hν = 6,62 × 10⁻³⁴ × 63,9 × 10⁶ = 4,23 × 10⁻²⁶ J = 2,64 × 10⁻⁷ eV = 264 neV.",
     "en": "E = hν = 6.62 × 10⁻³⁴ × 63.9 × 10⁶ = 4.23 × 10⁻²⁶ J = 2.64 × 10⁻⁷ eV = 264 neV.",
     "de": "E = hν = 6,62 × 10⁻³⁴ × 63,9 × 10⁶ = 4,23 × 10⁻²⁶ J = 2,64 × 10⁻⁷ eV = 264 neV."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0006",
@@ -2703,16 +2807,16 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Quand T augmente, Δe/kT diminue : les deux populations se rapprochent, M₀ baisse, donc le signal aussi.",
-    "en": "As T rises, Δe/kT falls: the two populations draw closer, M₀ decreases and so does the signal.",
-    "de": "Steigt T, sinkt Δe/kT: Die beiden Besetzungen nähern sich an, M₀ sinkt und damit das Signal."
+    "fr": "M₀ est proportionnelle à ρ·B₀/T : elle double quand B₀ double, et augmente quand la température absolue baisse (populations plus inégales).",
+    "en": "M₀ is proportional to ρ·B₀/T: it doubles when B₀ doubles and increases when the absolute temperature falls (more unequal populations).",
+    "de": "M₀ ist proportional zu ρ·B₀/T: Sie verdoppelt sich mit B₀ und steigt, wenn die absolute Temperatur sinkt (ungleichere Besetzungen)."
    },
    "statement": {
-    "fr": "Une augmentation de la température de l’échantillon augmente l’intensité du signal RMN.",
-    "en": "An increase in sample temperature increases the intensity of the NMR signal.",
-    "de": "Eine Temperaturerhöhung der Probe erhöht die Intensität des NMR-Signals."
+    "fr": "À température égale, un aimant de 3 T donne une aimantation d’équilibre M₀ environ deux fois plus grande qu’un aimant de 1,5 T ; à champ égal, refroidir l’échantillon augmente M₀.",
+    "en": "At equal temperature, a 3 T magnet gives an equilibrium magnetisation M₀ about twice that of a 1.5 T magnet; at equal field, cooling the sample increases M₀.",
+    "de": "Bei gleicher Temperatur liefert ein 3-T-Magnet eine etwa doppelt so große Gleichgewichtsmagnetisierung M₀ wie ein 1,5-T-Magnet; bei gleichem Feld erhöht Abkühlen der Probe M₀."
    },
-   "answer": false
+   "answer": true
   },
   {
    "id": "biophysique-23-0008",
@@ -2864,9 +2968,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Décroissance exponentielle de constante T2.",
-    "en": "Exponential decay with time constant T2.",
-    "de": "Exponentieller Abfall mit der Zeitkonstante T2."
+    "fr": "Décroissance exponentielle de constante T2. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Exponential decay with time constant T2. Answer derived from the course (no worked answer in the book).",
+    "de": "Exponentieller Abfall mit der Zeitkonstante T2. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Après une impulsion 90°, quelle fraction de l’aimantation transversale subsiste au bout de 40 ms dans un tissu de T2 = 80 ms ?",
@@ -2880,7 +2984,8 @@
     "fr": "e^(−40/80) = e^(−0,5) ≈ 0,61.",
     "en": "e^(−40/80) = e^(−0.5) ≈ 0.61.",
     "de": "e^(−40/80) = e^(−0,5) ≈ 0,61."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0011",
@@ -2893,9 +2998,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Repousse exponentielle de constante T1.",
-    "en": "Exponential regrowth with time constant T1.",
-    "de": "Exponentielles Wiederanwachsen mit der Zeitkonstante T1."
+    "fr": "Repousse exponentielle de constante T1. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Exponential regrowth with time constant T1. Answer derived from the course (no worked answer in the book).",
+    "de": "Exponentielles Wiederanwachsen mit der Zeitkonstante T1. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Après une impulsion 90°, quelle fraction de M₀ l’aimantation longitudinale a-t-elle retrouvée au bout de 300 ms si T1 = 600 ms ?",
@@ -2909,7 +3014,8 @@
     "fr": "1 − e^(−300/600) = 1 − 0,607 ≈ 0,39.",
     "en": "1 − e^(−300/600) = 1 − 0.607 ≈ 0.39.",
     "de": "1 − e^(−300/600) = 1 − 0,607 ≈ 0,39."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0012",
@@ -3215,9 +3321,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "En lisant à cet instant, ce tissu ne donne aucun signal : c’est le principe de la suppression du signal de la graisse.",
-    "en": "Reading at that moment, this tissue gives no signal: this is the principle of fat-signal suppression.",
-    "de": "Liest man zu diesem Zeitpunkt aus, liefert dieses Gewebe kein Signal: das Prinzip der Fettsignalunterdrückung."
+    "fr": "En lisant à cet instant, ce tissu ne donne aucun signal : c’est le principe de la suppression du signal de la graisse (séquence STIR, hors du livre). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Reading at that moment, this tissue gives no signal: this is the principle of fat-signal suppression (STIR sequence, not in the book). Answer derived from the course (no worked answer in the book).",
+    "de": "Liest man zu diesem Zeitpunkt aus, liefert dieses Gewebe kein Signal: das Prinzip der Fettsignalunterdrückung (STIR-Sequenz, nicht im Buch). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "En inversion-récupération, au bout de quel délai après l’impulsion 180° l’aimantation longitudinale d’un tissu de T1 = 250 ms s’annule-t-elle ?",
@@ -3231,7 +3337,8 @@
     "fr": "1 − 2e^(−τ/T1) = 0 ⇒ τ = T1·ln 2 = 250 × 0,693 ≈ 173 ms.",
     "en": "1 − 2e^(−τ/T1) = 0 ⇒ τ = T1·ln 2 = 250 × 0.693 ≈ 173 ms.",
     "de": "1 − 2e^(−τ/T1) = 0 ⇒ τ = T1·ln 2 = 250 × 0,693 ≈ 173 ms."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0018",
@@ -3244,23 +3351,24 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Deux étapes : remontée longitudinale en T1, puis décroissance du signal en T2* (pas d’écho ici).",
-    "en": "Two steps: longitudinal recovery with T1, then signal decay with T2* (no echo here).",
-    "de": "Zwei Schritte: longitudinale Erholung mit T1, dann Signalabfall mit T2* (hier kein Echo)."
+    "fr": "Deux étapes : remontée longitudinale en T1 (ici l’aimantation est encore négative, on prend son module), puis décroissance du signal en T2* (pas d’écho ici). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Two steps: longitudinal recovery with T1 (here the magnetisation is still negative, so take its modulus), then signal decay with T2* (no echo here). Answer derived from the course (no worked answer in the book).",
+    "de": "Zwei Schritte: longitudinale Erholung mit T1 (hier ist die Magnetisierung noch negativ, man nimmt den Betrag), dann Signalabfall mit T2* (hier kein Echo). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Séquence : impulsion 180°, attente de 300 ms, impulsion 90°, puis mesure 15 ms plus tard. Tissu : T1 = 600 ms, T2* = 30 ms. Que vaut le rapport |I|/I₀ ?",
-    "en": "Sequence: 180° pulse, 300 ms wait, 90° pulse, then measurement 15 ms later. Tissue: T1 = 600 ms, T2* = 30 ms. What is the ratio |I|/I₀?",
-    "de": "Sequenz: 180°-Puls, 300 ms Wartezeit, 90°-Puls, Messung 15 ms später. Gewebe: T1 = 600 ms, T2* = 30 ms. Wie groß ist das Verhältnis |I|/I₀?"
+    "fr": "Séquence : impulsion 180°, attente de 200 ms, impulsion 90°, puis mesure 10 ms plus tard. Tissu : T1 = 800 ms, T2* = 25 ms. Que vaut le rapport |I|/I₀ ?",
+    "en": "Sequence: 180° pulse, 200 ms wait, 90° pulse, then measurement 10 ms later. Tissue: T1 = 800 ms, T2* = 25 ms. What is the ratio |I|/I₀?",
+    "de": "Sequenz: 180°-Puls, 200 ms Wartezeit, 90°-Puls, Messung 10 ms später. Gewebe: T1 = 800 ms, T2* = 25 ms. Wie groß ist das Verhältnis |I|/I₀?"
    },
-   "answer": 0.129,
+   "answer": 0.374,
    "unit": "",
-   "tol": 0.04,
+   "tol": 0.03,
    "steps": {
-    "fr": "M_L = M₀(1 − 2e^(−0,5)) = −0,213 M₀ ; basculée, elle décroît en e^(−15/30) = 0,607 : 0,213 × 0,607 ≈ 0,129.",
-    "en": "M_L = M₀(1 − 2e^(−0.5)) = −0.213 M₀; once tipped it decays as e^(−15/30) = 0.607: 0.213 × 0.607 ≈ 0.129.",
-    "de": "M_L = M₀(1 − 2e^(−0,5)) = −0,213 M₀; gekippt fällt sie mit e^(−15/30) = 0,607 ab: 0,213 × 0,607 ≈ 0,129."
-   }
+    "fr": "M_L = M₀(1 − 2e^(−200/800)) = M₀(1 − 2 × 0,779) = −0,558 M₀ ; basculée, elle décroît en e^(−10/25) = 0,670 : 0,558 × 0,670 ≈ 0,374.",
+    "en": "M_L = M₀(1 − 2e^(−200/800)) = M₀(1 − 2 × 0.779) = −0.558 M₀; once tipped it decays as e^(−10/25) = 0.670: 0.558 × 0.670 ≈ 0.374.",
+    "de": "M_L = M₀(1 − 2e^(−200/800)) = M₀(1 − 2 × 0,779) = −0,558 M₀; gekippt fällt sie mit e^(−10/25) = 0,670 ab: 0,558 × 0,670 ≈ 0,374."
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0019",
@@ -3273,9 +3381,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "On annule la dérivée de la différence des deux courbes de remontée.",
-    "en": "The derivative of the difference between the two recovery curves is set to zero.",
-    "de": "Man setzt die Ableitung der Differenz der beiden Erholungskurven null."
+    "fr": "On annule la dérivée de la différence des deux courbes de remontée. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The derivative of the difference between the two recovery curves is set to zero. Answer derived from the course (no worked answer in the book).",
+    "de": "Man setzt die Ableitung der Differenz der beiden Erholungskurven null. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Deux tissus de même densité de protons ont des T1 de 300 et 450 ms. En inversion-récupération, quel délai entre les deux impulsions donne la plus grande différence de signal ?",
@@ -3289,7 +3397,8 @@
     "fr": "t = ln(450/300)/(1/300 − 1/450) = 0,4055/0,001111 ≈ 365 ms.",
     "en": "t = ln(450/300)/(1/300 − 1/450) = 0.4055/0.001111 ≈ 365 ms.",
     "de": "t = ln(450/300)/(1/300 − 1/450) = 0,4055/0,001111 ≈ 365 ms."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0020",
@@ -3302,9 +3411,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Même raisonnement qu’en T1, appliqué aux deux exponentielles décroissantes.",
-    "en": "Same reasoning as for T1, applied to the two decaying exponentials.",
-    "de": "Dieselbe Überlegung wie bei T1, angewandt auf die beiden abfallenden Exponentialfunktionen."
+    "fr": "Même raisonnement qu’en T1, appliqué aux deux exponentielles décroissantes. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Same reasoning as for T1, applied to the two decaying exponentials. Answer derived from the course (no worked answer in the book).",
+    "de": "Dieselbe Überlegung wie bei T1, angewandt auf die beiden abfallenden Exponentialfunktionen. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Deux tissus de même densité de protons ont des T2 de 40 et 80 ms. En écho de spin (TR long), quel temps d’écho maximise leur différence de signal ?",
@@ -3318,7 +3427,8 @@
     "fr": "TE = ln(80/40)/(1/40 − 1/80) = 0,693/0,0125 ≈ 55,5 ms.",
     "en": "TE = ln(80/40)/(1/40 − 1/80) = 0.693/0.0125 ≈ 55.5 ms.",
     "de": "TE = ln(80/40)/(1/40 − 1/80) = 0,693/0,0125 ≈ 55,5 ms."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0021",
@@ -3496,9 +3606,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Un gradient plus fort ou une bande plus étroite donne une coupe plus fine.",
-    "en": "A stronger gradient or a narrower band gives a thinner slice.",
-    "de": "Ein stärkerer Gradient oder ein schmaleres Band ergibt eine dünnere Schicht."
+    "fr": "Un gradient plus fort ou une bande plus étroite donne une coupe plus fine. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "A stronger gradient or a narrower band gives a thinner slice. Answer derived from the course (no worked answer in the book).",
+    "de": "Ein stärkerer Gradient oder ein schmaleres Band ergibt eine dünnere Schicht. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une impulsion d’excitation a une bande de fréquences large de 1,0 kHz ; le gradient de sélection vaut 10 mT/m. Quelle est l’épaisseur de la coupe de protons excitée ? (γ/2π = 42,6 MHz·T⁻¹)",
@@ -3512,7 +3622,8 @@
     "fr": "Δz = Δν / ((γ/2π)·k) = 1 000 / (42,6 × 10⁶ × 0,010) = 2,35 × 10⁻³ m.",
     "en": "Δz = Δν / ((γ/2π)·k) = 1,000 / (42.6 × 10⁶ × 0.010) = 2.35 × 10⁻³ m.",
     "de": "Δz = Δν / ((γ/2π)·k) = 1 000 / (42,6 × 10⁶ × 0,010) = 2,35 × 10⁻³ m."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0025",
@@ -3525,9 +3636,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La transformée de Fourier attribue chaque fréquence à une position.",
-    "en": "The Fourier transform assigns each frequency to a position.",
-    "de": "Die Fourier-Transformation ordnet jede Frequenz einem Ort zu."
+    "fr": "La transformée de Fourier attribue chaque fréquence à une position. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The Fourier transform assigns each frequency to a position. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Fourier-Transformation ordnet jede Frequenz einem Ort zu. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Sous un gradient de lecture de 10 mT/m, quelle différence de fréquence sépare les protons de deux points distants de 10 cm le long de ce gradient ? (γ/2π = 42,6 MHz·T⁻¹)",
@@ -3541,7 +3652,8 @@
     "fr": "ΔB = 0,010 × 0,10 = 10⁻³ T ; Δν = 42,6 × 10⁶ × 10⁻³ = 42,6 kHz.",
     "en": "ΔB = 0.010 × 0.10 = 10⁻³ T; Δν = 42.6 × 10⁶ × 10⁻³ = 42.6 kHz.",
     "de": "ΔB = 0,010 × 0,10 = 10⁻³ T; Δν = 42,6 × 10⁶ × 10⁻³ = 42,6 kHz."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0026",
@@ -3554,9 +3666,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Il faut une répétition par ligne de l’image, à cause du codage de phase.",
-    "en": "One repetition per image row is needed, because of phase encoding.",
-    "de": "Wegen der Phasenkodierung braucht man eine Wiederholung pro Bildzeile."
+    "fr": "Il faut une répétition par ligne de l’image, à cause du codage de phase. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "One repetition per image row is needed, because of phase encoding. Answer derived from the course (no worked answer in the book).",
+    "de": "Wegen der Phasenkodierung braucht man eine Wiederholung pro Bildzeile. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Quelle est la durée d’acquisition d’une coupe 256 × 256 en séquence classique avec TR = 600 ms et 2 accumulations ? Répondre en secondes.",
@@ -3570,7 +3682,8 @@
     "fr": "D = TR × N × L = 0,6 × 2 × 256 ≈ 307 s, soit environ 5 minutes.",
     "en": "D = TR × N × L = 0.6 × 2 × 256 ≈ 307 s, i.e. about 5 minutes.",
     "de": "D = TR × N × L = 0,6 × 2 × 256 ≈ 307 s, also etwa 5 Minuten."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0027",
@@ -3745,9 +3858,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Un champ réduit vu par une antenne de surface donne des pixels encore plus petits.",
-    "en": "A reduced field seen by a surface antenna gives even smaller pixels.",
-    "de": "Ein kleineres Feld mit Oberflächenantenne ergibt noch kleinere Pixel."
+    "fr": "Un champ réduit vu par une antenne de surface donne des pixels encore plus petits. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "A reduced field seen by a surface antenna gives even smaller pixels. Answer derived from the course (no worked answer in the book).",
+    "de": "Ein kleineres Feld mit Oberflächenantenne ergibt noch kleinere Pixel. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une image 512 × 512 couvre un champ de 24 cm de côté. Quelle est la taille d’un pixel, en mm ?",
@@ -3761,7 +3874,8 @@
     "fr": "240 mm / 512 ≈ 0,47 mm.",
     "en": "240 mm / 512 ≈ 0.47 mm.",
     "de": "240 mm / 512 ≈ 0,47 mm."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-23-0030",
@@ -3925,16 +4039,17 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "L’hydrolyse de l’ATP libère du phosphate inorganique ; la spectrométrie suit ainsi le métabolisme énergétique.",
-    "en": "ATP hydrolysis releases inorganic phosphate; spectrometry thus follows energy metabolism.",
-    "de": "Die ATP-Hydrolyse setzt anorganisches Phosphat frei; die Spektrometrie verfolgt so den Energiestoffwechsel."
+    "fr": "La phosphocréatine reconstitue l’ATP au fur et à mesure qu’il est hydrolysé : c’est elle qui s’épuise, et le phosphate inorganique s’accumule. Le livre parle à tort d’une baisse de l’ATP (voir erratum). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Phosphocreatine regenerates ATP as fast as it is hydrolysed: it is phosphocreatine that is used up, and inorganic phosphate accumulates. The book wrongly speaks of a fall in ATP (see erratum). Answer derived from the course (no worked answer in the book).",
+    "de": "Phosphokreatin bildet ATP so schnell nach, wie es hydrolysiert wird: Es verbraucht sich das Phosphokreatin, und anorganisches Phosphat sammelt sich an. Das Buch spricht fälschlich von einem ATP-Abfall (siehe Erratum). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "statement": {
-    "fr": "En spectrométrie du phosphore, un effort musculaire fait monter le pic du phosphate inorganique et baisser ceux de l’ATP.",
-    "en": "In phosphorus spectrometry, muscular exercise raises the inorganic phosphate peak and lowers the ATP peaks.",
-    "de": "In der Phosphorspektrometrie lässt Muskelarbeit den Peak des anorganischen Phosphats steigen und die ATP-Peaks sinken."
+    "fr": "En spectrométrie du phosphore, pendant un effort musculaire modéré, le pic de la phosphocréatine baisse et celui du phosphate inorganique monte, tandis que les pics de l’ATP restent à peu près stables.",
+    "en": "In phosphorus spectrometry, during moderate muscular exercise, the phosphocreatine peak falls and the inorganic phosphate peak rises, while the ATP peaks stay roughly stable.",
+    "de": "In der Phosphorspektrometrie sinkt bei mäßiger Muskelarbeit der Phosphokreatin-Peak und der Peak des anorganischen Phosphats steigt, während die ATP-Peaks etwa stabil bleiben."
    },
-   "answer": true
+   "answer": true,
+   "derived": true
   },
   {
    "id": "biophysique-23-0033",
@@ -3947,9 +4062,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Pas d’ionisation, mais un aimant puissant, des gradients et des radiofréquences.",
-    "en": "No ionisation, but a powerful magnet, gradients and radiofrequencies.",
-    "de": "Keine Ionisation, aber ein starker Magnet, Gradienten und Radiofrequenzen."
+    "fr": "Pas d’ionisation, mais un aimant puissant, des gradients et des radiofréquences. La compatibilité IRM de certains pacemakers récents est postérieure au livre.",
+    "en": "No ionisation, but a powerful magnet, gradients and radiofrequencies. The MR-conditional status of some recent pacemakers post-dates the book.",
+    "de": "Keine Ionisation, aber ein starker Magnet, Gradienten und Radiofrequenzen. Die bedingte MRT-Tauglichkeit mancher neuerer Schrittmacher ist jünger als das Buch."
    },
    "stem": {
     "fr": "Risques et contre-indications de l’IRM :",
@@ -3958,9 +4073,9 @@
    },
    "options": [
     {
-     "fr": "Le pacemaker est une contre-indication formelle.",
-     "en": "A pacemaker is an absolute contraindication.",
-     "de": "Ein Schrittmacher ist eine absolute Kontraindikation."
+     "fr": "Un pacemaker classique (non compatible IRM) contre-indique l’examen.",
+     "en": "A conventional (non-MR-conditional) pacemaker contraindicates the scan.",
+     "de": "Ein herkömmlicher (nicht MRT-tauglicher) Schrittmacher kontraindiziert die Untersuchung."
     },
     {
      "fr": "La radiofréquence échauffe les tissus.",
@@ -3991,9 +4106,9 @@
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : champ, gradients et radiofréquences peuvent le dérégler ; seuls les modèles certifiés compatibles sous conditions font exception.",
+     "en": "True: field, gradients and radiofrequencies can disturb it; only certified MR-conditional models are an exception.",
+     "de": "Richtig: Feld, Gradienten und Radiofrequenzen können ihn stören; nur zertifizierte bedingt MRT-taugliche Modelle sind eine Ausnahme."
     },
     {
      "fr": "Vrai : dépôt de chaleur, sans danger aux puissances actuelles.",
@@ -4038,10 +4153,70 @@
     "de": "Nenne drei Vorteile und drei Nachteile der MRT."
    },
    "back": {
-    "fr": "Avantages : excellent contraste des tissus mous ; coupes dans tous les plans ; pas de rayonnement ionisant ; os non gênant. Inconvénients : acquisitions longues et artefacts de mouvement ; contre-indications (pacemaker, métal ferromagnétique) ; claustrophobie ; coût élevé.",
-    "en": "Advantages: excellent soft-tissue contrast; slices in all planes; no ionising radiation; bone does not interfere. Drawbacks: long acquisitions and motion artefacts; contraindications (pacemaker, ferromagnetic metal); claustrophobia; high cost.",
-    "de": "Vorteile: ausgezeichneter Weichteilkontrast; Schichten in allen Ebenen; keine ionisierende Strahlung; Knochen stört nicht. Nachteile: lange Aufnahmen und Bewegungsartefakte; Kontraindikationen (Schrittmacher, ferromagnetisches Metall); Klaustrophobie; hohe Kosten."
+    "fr": "Avantages : excellent contraste des tissus mous ; coupes dans tous les plans ; pas de rayonnement ionisant ; os non gênant. Inconvénients : acquisitions longues et artefacts de mouvement ; contre-indications (pacemaker non compatible IRM, métal ferromagnétique) ; claustrophobie ; coût élevé.",
+    "en": "Advantages: excellent soft-tissue contrast; slices in all planes; no ionising radiation; bone does not interfere. Drawbacks: long acquisitions and motion artefacts; contraindications (non-MR-conditional pacemaker, ferromagnetic metal); claustrophobia; high cost.",
+    "de": "Vorteile: ausgezeichneter Weichteilkontrast; Schichten in allen Ebenen; keine ionisierende Strahlung; Knochen stört nicht. Nachteile: lange Aufnahmen und Bewegungsartefakte; Kontraindikationen (nicht MRT-tauglicher Schrittmacher, ferromagnetisches Metall); Klaustrophobie; hohe Kosten."
    }
+  },
+  {
+   "id": "biophysique-23-0035",
+   "chapter": {
+    "fr": "D’où vient le contraste en IRM",
+    "en": "Where contrast comes from in MRI",
+    "de": "Woher der Kontrast in der MRT kommt"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Plus d’un million d’oscillations pendant que l’enveloppe décroît à peine : c’est pourquoi les figures dilatent artificiellement les oscillations. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Over a million oscillations while the envelope barely decays: this is why figures artificially stretch the oscillations. Answer derived from the course (no worked answer in the book).",
+    "de": "Über eine Million Schwingungen, während die Hüllkurve kaum abfällt: Deshalb dehnen Abbildungen die Schwingungen künstlich. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "prompt": {
+    "fr": "Un écho de spin est lu 20 ms après l’impulsion 90°, dans un champ de 1,5 T. Combien de tours de précession les protons ont-ils effectués entre-temps ? Répondre en millions de tours. (γ/2π = 42,6 MHz·T⁻¹)",
+    "en": "A spin echo is read 20 ms after the 90° pulse, in a 1.5 T field. How many precession turns have the protons made in the meantime? Answer in millions of turns. (γ/2π = 42.6 MHz·T⁻¹)",
+    "de": "Ein Spin-Echo wird 20 ms nach dem 90°-Puls in einem Feld von 1,5 T ausgelesen. Wie viele Präzessionsumläufe haben die Protonen inzwischen ausgeführt? Antwort in Millionen Umläufen. (γ/2π = 42,6 MHz·T⁻¹)"
+   },
+   "answer": 1.278,
+   "unit": "×10⁶",
+   "tol": 0.02,
+   "steps": {
+    "fr": "ν₀ = 42,6 × 1,5 = 63,9 MHz ; n = 63,9 × 10⁶ × 0,020 ≈ 1,28 × 10⁶ tours.",
+    "en": "ν₀ = 42.6 × 1.5 = 63.9 MHz; n = 63.9 × 10⁶ × 0.020 ≈ 1.28 × 10⁶ turns.",
+    "de": "ν₀ = 42,6 × 1,5 = 63,9 MHz; n = 63,9 × 10⁶ × 0,020 ≈ 1,28 × 10⁶ Umläufe."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-23-0036",
+   "chapter": {
+    "fr": "Dans le champ B₀ : précession, deux niveaux d’énergie, aimantation",
+    "en": "In the field B₀: precession, two energy levels, magnetisation",
+    "de": "Im Feld B₀: Präzession, zwei Energieniveaus, Magnetisierung"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Un excès infime, mais proportionnel à B₀ : c’est pourquoi un champ plus fort donne plus de signal. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "A tiny excess, but proportional to B₀: this is why a stronger field gives more signal. Answer derived from the course (no worked answer in the book).",
+    "de": "Ein winziger Überschuss, aber proportional zu B₀: Deshalb liefert ein stärkeres Feld mehr Signal. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "prompt": {
+    "fr": "À 3 T et 37 °C (310 K), de combien le rapport N(⇑)/N(⇓) dépasse-t-il 1 ? Donner l’excès relatif en parties par million (ppm). (γ/2π = 42,6 MHz·T⁻¹ ; h = 6,62 × 10⁻³⁴ J·s ; k = 1,38 × 10⁻²³ J·K⁻¹)",
+    "en": "At 3 T and 37 °C (310 K), by how much does the ratio N(⇑)/N(⇓) exceed 1? Give the relative excess in parts per million (ppm). (γ/2π = 42.6 MHz·T⁻¹; h = 6.62 × 10⁻³⁴ J·s; k = 1.38 × 10⁻²³ J·K⁻¹)",
+    "de": "Um wie viel übersteigt bei 3 T und 37 °C (310 K) das Verhältnis N(⇑)/N(⇓) den Wert 1? Gib den relativen Überschuss in ppm an. (γ/2π = 42,6 MHz·T⁻¹; h = 6,62 × 10⁻³⁴ J·s; k = 1,38 × 10⁻²³ J·K⁻¹)"
+   },
+   "answer": 19.8,
+   "unit": "ppm",
+   "tol": 0.03,
+   "steps": {
+    "fr": "Δe = h·ν₀ = 6,62 × 10⁻³⁴ × 127,8 × 10⁶ = 8,46 × 10⁻²⁶ J ; kT = 1,38 × 10⁻²³ × 310 = 4,28 × 10⁻²¹ J ; e^(Δe/kT) − 1 ≈ Δe/kT ≈ 1,98 × 10⁻⁵, soit ≈ 19,8 ppm.",
+    "en": "Δe = h·ν₀ = 6.62 × 10⁻³⁴ × 127.8 × 10⁶ = 8.46 × 10⁻²⁶ J; kT = 1.38 × 10⁻²³ × 310 = 4.28 × 10⁻²¹ J; e^(Δe/kT) − 1 ≈ Δe/kT ≈ 1.98 × 10⁻⁵, i.e. ≈ 19.8 ppm.",
+    "de": "Δe = h·ν₀ = 6,62 × 10⁻³⁴ × 127,8 × 10⁶ = 8,46 × 10⁻²⁶ J; kT = 1,38 × 10⁻²³ × 310 = 4,28 × 10⁻²¹ J; e^(Δe/kT) − 1 ≈ Δe/kT ≈ 1,98 × 10⁻⁵, also ≈ 19,8 ppm."
+   },
+   "derived": true
   }
  ]
 }

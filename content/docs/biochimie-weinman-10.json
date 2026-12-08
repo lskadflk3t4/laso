@@ -410,8 +410,24 @@
      },
      {
       "t": "formula",
-      "expr": "Aspartate + α-cétoglutarate ⇌ oxaloacétate + glutamate (ASAT/GOT)    Alanine + α-cétoglutarate ⇌ pyruvate + glutamate (ALAT/GPT)",
+      "expr": "Asp + α-KG ⇌ OAA + Glu (ASAT/GOT)    Ala + α-KG ⇌ Pyr + Glu (ALAT/GPT)",
       "where": [
+       {
+        "sym": "α-KG",
+        "text": {
+         "fr": "α-cétoglutarate (accepteur de l’amine)",
+         "en": "α-ketoglutarate (amine acceptor)",
+         "de": "α-Ketoglutarat (Aminakzeptor)"
+        }
+       },
+       {
+        "sym": "OAA, Pyr",
+        "text": {
+         "fr": "oxaloacétate, pyruvate (α-cétoacides formés)",
+         "en": "oxaloacetate, pyruvate (α-keto acids formed)",
+         "de": "Oxalacetat, Pyruvat (gebildete α-Ketosäuren)"
+        }
+       },
        {
         "sym": "ASAT",
         "text": {
@@ -808,8 +824,24 @@
      },
      {
       "t": "formula",
-      "expr": "CO₂ + NH₄⁺ + 3 ATP + aspartate + 2 H₂O → urée + 2 ADP + 2 Pi + AMP + PPi + fumarate",
+      "expr": "CO₂ + NH₄⁺ + 3 ATP + Asp + 2 H₂O → CO(NH₂)₂ + 2 ADP + 2 Pi + AMP + PPi + Fum",
       "where": [
+       {
+        "sym": "Asp",
+        "text": {
+         "fr": "aspartate (donneur du second azote)",
+         "en": "aspartate (donor of the second nitrogen)",
+         "de": "Aspartat (Donor des zweiten Stickstoffs)"
+        }
+       },
+       {
+        "sym": "CO(NH₂)₂",
+        "text": {
+         "fr": "urée",
+         "en": "urea",
+         "de": "Harnstoff"
+        }
+       },
        {
         "sym": "3 ATP",
         "text": {
@@ -819,11 +851,11 @@
         }
        },
        {
-        "sym": "fumarate",
+        "sym": "Fum",
         "text": {
-         "fr": "relie le cycle de l’urée au cycle de l’acide citrique",
-         "en": "links the urea cycle to the citric acid cycle",
-         "de": "verbindet Harnstoff- und Citratzyklus"
+         "fr": "fumarate : relie le cycle de l’urée au cycle de l’acide citrique",
+         "en": "fumarate: links the urea cycle to the citric acid cycle",
+         "de": "Fumarat: verbindet Harnstoff- und Citratzyklus"
         }
        }
       ]
@@ -966,9 +998,9 @@
          "de": "Alanin, Serin, Cystein, Glycin, (Tryptophan)"
         },
         {
-         "fr": "Ala : transamination ; Ser : sérine déshydratase ; Cys : plusieurs voies (S → H₂S, SCN⁻ ou SO₃²⁻) ; Gly → sérine (+ hydroxyméthyle) ou clivage en CO₂ + NH₄⁺ + C1 ; Trp : carbones retrouvés dans l’alanine",
-         "en": "Ala: transamination; Ser: serine dehydratase; Cys: several routes (S → H₂S, SCN⁻ or SO₃²⁻); Gly → serine (+ hydroxymethyl) or cleavage to CO₂ + NH₄⁺ + C1; Trp: carbons found in alanine",
-         "de": "Ala: Transaminierung; Ser: Serin-Dehydratase; Cys: mehrere Wege (S → H₂S, SCN⁻ oder SO₃²⁻); Gly → Serin (+ Hydroxymethyl) oder Spaltung zu CO₂ + NH₄⁺ + C1; Trp: Kohlenstoffe im Alanin"
+         "fr": "Ala : transamination ; Ser : sérine déshydratase ; Cys : plusieurs voies (S → H₂S, SCN⁻ ou SO₃²⁻) ; Gly → sérine (+ hydroxyméthyle) ou clivage en CO₂ + NH₄⁺ + C1 ; Trp : trois de ses carbones (Cα, Cβ, COOH) sortent sous forme d’alanine",
+         "en": "Ala: transamination; Ser: serine dehydratase; Cys: several routes (S → H₂S, SCN⁻ or SO₃²⁻); Gly → serine (+ hydroxymethyl) or cleavage to CO₂ + NH₄⁺ + C1; Trp: three of its carbons (Cα, Cβ, COOH) leave as alanine",
+         "de": "Ala: Transaminierung; Ser: Serin-Dehydratase; Cys: mehrere Wege (S → H₂S, SCN⁻ oder SO₃²⁻); Gly → Serin (+ Hydroxymethyl) oder Spaltung zu CO₂ + NH₄⁺ + C1; Trp: drei seiner Kohlenstoffe (Cα, Cβ, COOH) treten als Alanin aus"
         }
        ],
        [
@@ -1057,6 +1089,24 @@
         }
        ]
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit que deux carbones du tryptophane se retrouvent dans l’alanine. En réalité, c’est trois : l’alanine libérée par la cynuréninase est faite du Cα, du Cβ et du carboxyle du tryptophane.",
+       "en": "⚠ The book says two tryptophan carbons end up in alanine. Actually it is three: the alanine released by kynureninase consists of tryptophan’s Cα, Cβ and carboxyl carbon.",
+       "de": "⚠ Das Buch schreibt, zwei Tryptophan-Kohlenstoffe landeten im Alanin. Tatsächlich sind es drei: das von der Kynureninase freigesetzte Alanin besteht aus Cα, Cβ und Carboxyl-C des Tryptophans."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre qualifie proline, arginine et histidine d’acides aminés « à cinq carbones » et nomme l’intermédiaire de l’histidine « 4-imidazole 5-propionate ». Seule la proline a 5 C : arginine et histidine en ont 6 mais fournissent un squelette à 5 C, le glutamate. L’intermédiaire s’appelle 4-imidazolone-5-propionate.",
+       "en": "⚠ The book calls proline, arginine and histidine ‘five-carbon’ amino acids and names the histidine intermediate ‘4-imidazole-5-propionate’. Only proline has 5 C: arginine and histidine have 6 but supply a 5-C skeleton, glutamate. The intermediate is 4-imidazolone-5-propionate.",
+       "de": "⚠ Das Buch nennt Prolin, Arginin und Histidin „C5-Aminosäuren“ und das Histidin-Intermediat „4-Imidazol-5-propionat“. Nur Prolin hat 5 C: Arginin und Histidin haben 6, liefern aber ein C5-Gerüst, Glutamat. Das Intermediat heißt 4-Imidazolon-5-propionat."
+      }
      },
      {
       "t": "callout",
@@ -1388,6 +1438,15 @@
        "en": "⚠ The book gives phenylketonuria a frequency of ‘1 in 20 newborns’. This is greatly exaggerated: it affects about 1 newborn in 10,000 to 20,000 in Europe (≈ 1/16,000 in France), which still makes it the most frequent of these diseases.",
        "de": "⚠ Das Buch nennt für die Phenylketonurie eine Häufigkeit von „1 von 20 Neugeborenen“. Das ist stark übertrieben: sie betrifft in Europa etwa 1 von 10 000 bis 20 000 Neugeborenen (≈ 1/16 000 in Frankreich) und ist damit dennoch die häufigste dieser Krankheiten."
       }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre situe le dépistage de la phénylcétonurie dans le sang du cordon. En pratique, on prélève une goutte de sang au talon vers le 3ᵉ jour de vie (test de Guthrie) : à la naissance, la phénylalanine n’a pas encore eu le temps de s’accumuler, car le placenta l’éliminait.",
+       "en": "⚠ The book places phenylketonuria screening on cord blood. In practice a drop of heel-prick blood is taken around day 3 of life (Guthrie test): at birth phenylalanine has not yet had time to build up, because the placenta was clearing it.",
+       "de": "⚠ Das Buch verlegt das Phenylketonurie-Screening ins Nabelschnurblut. Tatsächlich wird um den 3. Lebenstag ein Tropfen Fersenblut entnommen (Guthrie-Test): bei Geburt hat sich Phenylalanin noch nicht angesammelt, weil die Plazenta es abbaute."
+      }
      }
     ]
    }
@@ -1466,6 +1525,48 @@
      "fr": "Environ 1/10 000 à 1/20 000 naissances en Europe (≈ 1/16 000 en France) ; elle reste la plus fréquente de ces maladies.",
      "en": "About 1/10,000 to 1/20,000 births in Europe (≈ 1/16,000 in France); it remains the most frequent of these diseases.",
      "de": "Etwa 1/10 000 bis 1/20 000 Geburten in Europa (≈ 1/16 000 in Frankreich); sie bleibt die häufigste dieser Krankheiten."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "Le pyruvate comme point d’entrée (tryptophane)",
+    "claim": {
+     "fr": "Deux atomes de carbone du tryptophane se retrouveraient dans l’alanine.",
+     "en": "Two carbon atoms of tryptophan are said to end up in alanine.",
+     "de": "Zwei Kohlenstoffatome des Tryptophans sollen im Alanin landen."
+    },
+    "fix": {
+     "fr": "C’est trois : la cynuréninase libère une alanine entière formée du Cα, du Cβ et du carboxyle du tryptophane.",
+     "en": "It is three: kynureninase releases a whole alanine made of tryptophan’s Cα, Cβ and carboxyl carbon.",
+     "de": "Es sind drei: die Kynureninase setzt ein ganzes Alanin frei, gebildet aus Cα, Cβ und Carboxyl-C des Tryptophans."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "L’oxaloacétate et l’α-cétoglutarate comme point d’entrée (Pro, Arg, His)",
+    "claim": {
+     "fr": "Proline, arginine et histidine présentées comme des acides aminés « à cinq carbones » ; l’intermédiaire de l’histidine nommé 4-imidazole 5-propionate.",
+     "en": "Proline, arginine and histidine presented as ‘five-carbon’ amino acids; the histidine intermediate named 4-imidazole-5-propionate.",
+     "de": "Prolin, Arginin und Histidin als „C5-Aminosäuren“ dargestellt; das Histidin-Intermediat als 4-Imidazol-5-propionat bezeichnet."
+    },
+    "fix": {
+     "fr": "Seule la proline a 5 C ; arginine et histidine en ont 6 mais livrent un squelette à 5 C (le glutamate). L’intermédiaire est le 4-imidazolone-5-propionate.",
+     "en": "Only proline has 5 C; arginine and histidine have 6 but deliver a 5-C skeleton (glutamate). The intermediate is 4-imidazolone-5-propionate.",
+     "de": "Nur Prolin hat 5 C; Arginin und Histidin haben 6, liefern aber ein C5-Gerüst (Glutamat). Das Intermediat ist 4-Imidazolon-5-propionat."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Erreurs innées (dépistage de la phénylcétonurie)",
+    "claim": {
+     "fr": "Le dépistage de la phénylcétonurie se ferait sur le sang du cordon.",
+     "en": "Phenylketonuria screening is said to be done on cord blood.",
+     "de": "Das Phenylketonurie-Screening erfolge im Nabelschnurblut."
+    },
+    "fix": {
+     "fr": "Il se fait sur une goutte de sang prélevée au talon vers le 3ᵉ jour (test de Guthrie) : à la naissance, la phénylalanine n’est pas encore élevée, le placenta l’ayant éliminée.",
+     "en": "It uses a drop of heel-prick blood taken around day 3 (Guthrie test): at birth phenylalanine is not yet raised, since the placenta cleared it.",
+     "de": "Es erfolgt an einem Tropfen Fersenblut um den 3. Lebenstag (Guthrie-Test): bei Geburt ist Phenylalanin noch nicht erhöht, da die Plazenta es abgebaut hat."
     },
     "kind": "error"
    }
@@ -1735,10 +1836,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Deux demi-réactions séparées par la forme pyridoxamine : la signature Ping-Pong.",
-    "en": "Two half-reactions separated by the pyridoxamine form: the ping-pong signature.",
-    "de": "Zwei Halbreaktionen, getrennt durch die Pyridoxaminform: das Ping-Pong-Merkmal."
-   }
+    "fr": "Deux demi-réactions séparées par la forme pyridoxamine : la signature Ping-Pong. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Two half-reactions separated by the pyridoxamine form: the ping-pong signature. Answer derived from the course (no answer key in the book).",
+    "de": "Zwei Halbreaktionen, getrennt durch die Pyridoxaminform: das Ping-Pong-Merkmal. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -2009,7 +2111,7 @@
    "back": {
     "fr": "Ils en dérivent par évolution : l’ornithine transcarbamylase est homologue de l’ATCase (pyrimidines) ; argininosuccinate synthétase et argininosuccinase sont homologues des enzymes de la synthèse des purines qui utilisent l’aspartate comme donneur d’azote et libèrent du fumarate.",
     "en": "They evolved from them: ornithine transcarbamoylase is homologous to ATCase (pyrimidines); argininosuccinate synthetase and argininosuccinase are homologous to purine-synthesis enzymes that use aspartate as N donor and release fumarate.",
-    "de": "Sie sind evolutiv daraus hervorgegangen: Ornithin-Transcarbamoylase ist homolog zur ATCase (Pyrimidine); Argininosuccinat-Synthetase und -Succinase sind homolog zu Enzymen der Purinsynthese, die Aspartat als N-Donor nutzen und Fumarat freisetzen."
+    "de": "Sie sind evolutiv daraus hervorgegangen: Ornithin-Transcarbamoylase ist homolog zur ATCase (Pyrimidine); Argininosuccinat-Synthetase und Argininosuccinase sind homolog zu Enzymen der Purinsynthese, die Aspartat als N-Donor nutzen und Fumarat freisetzen."
    },
    "id": "biochimie-weinman-10-0010",
    "chapter": {
@@ -2164,14 +2266,14 @@
     },
     {
      "left": {
-      "fr": "Histidine",
-      "en": "Histidine",
-      "de": "Histidin"
+      "fr": "Phénylalanine",
+      "en": "Phenylalanine",
+      "de": "Phenylalanin"
      },
      "right": {
-      "fr": "α-cétoglutarate (via glutamate)",
-      "en": "α-ketoglutarate (via glutamate)",
-      "de": "α-Ketoglutarat (über Glutamat)"
+      "fr": "fumarate + acétoacétate",
+      "en": "fumarate + acetoacetate",
+      "de": "Fumarat + Acetoacetat"
      }
     },
     {
@@ -2196,9 +2298,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La longueur de la chaîne carbonée guide souvent le point d’entrée : C3 → pyruvate, C4 → oxaloacétate, C5 → α-cétoglutarate.",
-    "en": "Carbon chain length often guides the entry point: C3 → pyruvate, C4 → oxaloacetate, C5 → α-ketoglutarate.",
-    "de": "Die Kettenlänge bestimmt oft den Eintrittspunkt: C3 → Pyruvat, C4 → Oxalacetat, C5 → α-Ketoglutarat."
+    "fr": "La longueur de la chaîne carbonée guide souvent le point d’entrée : C3 → pyruvate, C4 → oxaloacétate, C5 → α-cétoglutarate ; les aromatiques et les ramifiés sont coupés en plusieurs morceaux.",
+    "en": "Carbon chain length often guides the entry point: C3 → pyruvate, C4 → oxaloacetate, C5 → α-ketoglutarate; aromatic and branched-chain amino acids are split into several pieces.",
+    "de": "Die Kettenlänge bestimmt oft den Eintrittspunkt: C3 → Pyruvat, C4 → Oxalacetat, C5 → α-Ketoglutarat; aromatische und verzweigtkettige Aminosäuren werden in mehrere Stücke zerlegt."
    }
   },
   {
@@ -2234,10 +2336,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Voie commune de Met, Thr, Val, Ile (et des acides gras impairs) ; un déficit en B12 donne une acidose méthylmalonique.",
-    "en": "Common route of Met, Thr, Val, Ile (and odd-chain fatty acids); B12 deficiency causes methylmalonic acidosis.",
-    "de": "Gemeinsamer Weg von Met, Thr, Val, Ile (und ungeradzahligen Fettsäuren); B12-Mangel verursacht Methylmalonazidose."
-   }
+    "fr": "Voie commune de Met, Thr, Val, Ile (et des acides gras impairs) ; un déficit en B12 donne une acidose méthylmalonique. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Common route of Met, Thr, Val, Ile (and odd-chain fatty acids); B12 deficiency causes methylmalonic acidosis. Answer derived from the course (no answer key in the book).",
+    "de": "Gemeinsamer Weg von Met, Thr, Val, Ile (und ungeradzahligen Fettsäuren); B12-Mangel verursacht Methylmalonazidose. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -2395,10 +2498,11 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Elle touche environ 1 naissance sur 10 000 à 20 000 en Europe ; elle reste la plus fréquente de ces maladies et est dépistée à la naissance.",
-    "en": "It affects about 1 birth in 10,000 to 20,000 in Europe; it remains the most frequent of these diseases and is screened at birth.",
-    "de": "Sie betrifft in Europa etwa 1 von 10 000 bis 20 000 Geburten; sie bleibt die häufigste dieser Krankheiten und wird bei Geburt gescreent."
-   }
+    "fr": "Elle touche environ 1 naissance sur 10 000 à 20 000 en Europe ; elle reste la plus fréquente de ces maladies et est dépistée à la naissance. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "It affects about 1 birth in 10,000 to 20,000 in Europe; it remains the most frequent of these diseases and is screened at birth. Answer derived from the course (no answer key in the book).",
+    "de": "Sie betrifft in Europa etwa 1 von 10 000 bis 20 000 Geburten; sie bleibt die häufigste dieser Krankheiten und wird bei Geburt gescreent. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "tf",
@@ -2490,6 +2594,319 @@
     "fr": "Structure-type d’une enzyme à PLP : lysine d’ancrage, arginine qui place le carboxylate du substrat.",
     "en": "Typical PLP-enzyme structure: anchoring lysine, arginine positioning the substrate carboxylate.",
     "de": "Typische PLP-Enzymstruktur: verankerndes Lysin, Arginin, das das Substratcarboxylat positioniert."
+   }
+  },
+  {
+   "id": "biochimie-weinman-10-0019",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Squelettes carbonés",
+    "en": "Carbon skeletons",
+    "de": "Kohlenstoffgerüste"
+   },
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Une patiente reçoit un régime riche en méthionine marquée sur ses carbones. Concernant le devenir de ces carbones :",
+    "en": "A patient receives methionine labelled on its carbons. Regarding the fate of these carbons:",
+    "de": "Eine Patientin erhält an den Kohlenstoffen markiertes Methionin. Zum Verbleib dieser Kohlenstoffe:"
+   },
+   "options": [
+    {
+     "fr": "Le carbone du méthyle peut être transféré sur un accepteur via la S-adénosylméthionine.",
+     "en": "The methyl carbon can be transferred to an acceptor via S-adenosylmethionine.",
+     "de": "Der Methylkohlenstoff kann über S-Adenosylmethionin auf einen Akzeptor übertragen werden."
+    },
+    {
+     "fr": "Les quatre carbones restants se retrouvent tous dans le propionyl-CoA.",
+     "en": "All four remaining carbons end up in propionyl-CoA.",
+     "de": "Alle vier verbleibenden Kohlenstoffe landen im Propionyl-CoA."
+    },
+    {
+     "fr": "Une partie du marquage peut apparaître dans le succinyl-CoA.",
+     "en": "Some of the label can appear in succinyl-CoA.",
+     "de": "Ein Teil der Markierung kann im Succinyl-CoA erscheinen."
+    },
+    {
+     "fr": "La méthionine est classée parmi les acides aminés purement cétogènes.",
+     "en": "Methionine is classed among the purely ketogenic amino acids.",
+     "de": "Methionin gehört zu den rein ketogenen Aminosäuren."
+    },
+    {
+     "fr": "La thréonine rejoint la même voie après sa conversion en α-cétobutyrate.",
+     "en": "Threonine joins the same route after its conversion to α-ketobutyrate.",
+     "de": "Threonin mündet nach Umwandlung in α-Ketobutyrat in denselben Weg."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : la SAM est le donneur de méthyle.",
+     "en": "True: SAM is the methyl donor.",
+     "de": "Richtig: SAM ist der Methyldonor."
+    },
+    {
+     "fr": "Faux : trois des quatre seulement ; le quatrième part en CO₂.",
+     "en": "False: only three of the four; the fourth leaves as CO₂.",
+     "de": "Falsch: nur drei der vier; der vierte geht als CO₂ verloren."
+    },
+    {
+     "fr": "Vrai : propionyl-CoA → méthylmalonyl-CoA → succinyl-CoA.",
+     "en": "True: propionyl-CoA → methylmalonyl-CoA → succinyl-CoA.",
+     "de": "Richtig: Propionyl-CoA → Methylmalonyl-CoA → Succinyl-CoA."
+    },
+    {
+     "fr": "Faux : seules la leucine et la lysine le sont ; la méthionine est glucogène.",
+     "en": "False: only leucine and lysine are; methionine is glucogenic.",
+     "de": "Falsch: nur Leucin und Lysin sind es; Methionin ist glucogen."
+    },
+    {
+     "fr": "Vrai : thréonine déshydratase, puis propionyl-CoA.",
+     "en": "True: threonine dehydratase, then propionyl-CoA.",
+     "de": "Richtig: Threonin-Dehydratase, dann Propionyl-CoA."
+    }
+   ],
+   "explain": {
+    "fr": "Méthionine, thréonine, valine et isoleucine convergent vers le succinyl-CoA par le propionyl-CoA ; elles sont donc glucogènes.",
+    "en": "Methionine, threonine, valine and isoleucine converge on succinyl-CoA via propionyl-CoA, so they are glucogenic.",
+    "de": "Methionin, Threonin, Valin und Isoleucin münden über Propionyl-CoA in Succinyl-CoA und sind daher glucogen."
+   }
+  },
+  {
+   "id": "biochimie-weinman-10-0020",
+   "type": "tf",
+   "chapter": {
+    "fr": "Squelettes carbonés",
+    "en": "Carbon skeletons",
+    "de": "Kohlenstoffgerüste"
+   },
+   "level": 2,
+   "source": "gen",
+   "statement": {
+    "fr": "Pour des cellules tumorales en culture, la chaîne carbonée de la glutamine peut être une source d’énergie majeure.",
+    "en": "For tumour cells in culture, the carbon chain of glutamine can be a major energy source.",
+    "de": "Für Tumorzellen in Kultur kann das Kohlenstoffgerüst des Glutamins eine wichtige Energiequelle sein."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Les cellules qui se divisent vite (embryonnaires, en culture, cancéreuses) brûlent beaucoup de glutamine : glutaminase → glutamate → α-cétoglutarate → cycle de Krebs.",
+    "en": "Rapidly dividing cells (embryonic, cultured, cancer) burn much glutamine: glutaminase → glutamate → α-ketoglutarate → Krebs cycle.",
+    "de": "Sich schnell teilende Zellen (embryonal, in Kultur, Krebszellen) verbrennen viel Glutamin: Glutaminase → Glutamat → α-Ketoglutarat → Citratzyklus."
+   }
+  },
+  {
+   "id": "biochimie-weinman-10-0021",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Squelettes carbonés",
+    "en": "Carbon skeletons",
+    "de": "Kohlenstoffgerüste"
+   },
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Acides aminés qui rejoignent le métabolisme central au niveau du pyruvate :",
+    "en": "Amino acids that join central metabolism at pyruvate:",
+    "de": "Aminosäuren, die beim Pyruvat in den zentralen Stoffwechsel eintreten:"
+   },
+   "options": [
+    {
+     "fr": "La sérine y arrive par une désamination directe, sans transaminase.",
+     "en": "Serine gets there by direct deamination, without a transaminase.",
+     "de": "Serin gelangt durch direkte Desaminierung dorthin, ohne Transaminase."
+    },
+    {
+     "fr": "Le soufre de la cystéine peut finir en sulfite, thiocyanate ou H₂S.",
+     "en": "Cysteine sulfur can end up as sulfite, thiocyanate or H₂S.",
+     "de": "Der Schwefel des Cysteins kann als Sulfit, Thiocyanat oder H₂S enden."
+    },
+    {
+     "fr": "La glycine peut rejoindre la sérine en recevant un groupe hydroxyméthyle.",
+     "en": "Glycine can join serine by receiving a hydroxymethyl group.",
+     "de": "Glycin kann durch Aufnahme einer Hydroxymethylgruppe zu Serin werden."
+    },
+    {
+     "fr": "Le pyruvate ainsi formé ne peut donner que du glucose.",
+     "en": "The pyruvate so formed can only give glucose.",
+     "de": "Das so gebildete Pyruvat kann nur Glucose liefern."
+    },
+    {
+     "fr": "Une partie du tryptophane est libérée sous forme d’alanine.",
+     "en": "Part of tryptophan is released as alanine.",
+     "de": "Ein Teil des Tryptophans wird als Alanin freigesetzt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : sérine déshydratase → pyruvate + NH₄⁺.",
+     "en": "True: serine dehydratase → pyruvate + NH₄⁺.",
+     "de": "Richtig: Serin-Dehydratase → Pyruvat + NH₄⁺."
+    },
+    {
+     "fr": "Vrai : plusieurs voies, plusieurs formes du soufre.",
+     "en": "True: several routes, several sulfur forms.",
+     "de": "Richtig: mehrere Wege, mehrere Schwefelformen."
+    },
+    {
+     "fr": "Vrai : sérine hydroxyméthyltransférase, avec le tétrahydrofolate.",
+     "en": "True: serine hydroxymethyltransferase, with tetrahydrofolate.",
+     "de": "Richtig: Serin-Hydroxymethyltransferase, mit Tetrahydrofolat."
+    },
+    {
+     "fr": "Faux : il peut aussi donner de l’acétyl-CoA (voie cétogène).",
+     "en": "False: it can also give acetyl-CoA (ketogenic route).",
+     "de": "Falsch: es kann auch Acetyl-CoA liefern (ketogener Weg)."
+    },
+    {
+     "fr": "Vrai : trois de ses carbones sortent en alanine, transaminée en pyruvate.",
+     "en": "True: three of its carbons leave as alanine, transaminated to pyruvate.",
+     "de": "Richtig: drei seiner Kohlenstoffe treten als Alanin aus, das zu Pyruvat transaminiert wird."
+    }
+   ],
+   "explain": {
+    "fr": "Le pyruvate est la porte des petits acides aminés (Ala, Ser, Cys, Gly) et d’une partie du tryptophane ; selon qu’il devient oxaloacétate ou acétyl-CoA, il sert au glucose ou aux corps cétoniques.",
+    "en": "Pyruvate is the gateway for small amino acids (Ala, Ser, Cys, Gly) and part of tryptophan; depending on whether it becomes oxaloacetate or acetyl-CoA, it serves glucose or ketone bodies.",
+    "de": "Pyruvat ist das Tor für kleine Aminosäuren (Ala, Ser, Cys, Gly) und einen Teil des Tryptophans; je nachdem, ob es zu Oxalacetat oder Acetyl-CoA wird, dient es der Glucose oder den Ketonkörpern."
+   }
+  },
+  {
+   "id": "biochimie-weinman-10-0022",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Erreurs innées",
+    "en": "Inborn errors",
+    "de": "Angeborene Störungen"
+   },
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Un nouveau-né est dépisté positif pour la phénylcétonurie. Quelles propositions sont exactes ?",
+    "en": "A newborn screens positive for phenylketonuria. Which statements are correct?",
+    "de": "Ein Neugeborenes ist im Screening positiv für Phenylketonurie. Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Le prélèvement a été fait au talon quelques jours après la naissance.",
+     "en": "The sample was taken by heel prick a few days after birth.",
+     "de": "Die Probe wurde einige Tage nach der Geburt aus der Ferse entnommen."
+    },
+    {
+     "fr": "L’enzyme en cause transforme normalement la phénylalanine en tyrosine.",
+     "en": "The enzyme involved normally converts phenylalanine to tyrosine.",
+     "de": "Das betroffene Enzym wandelt normalerweise Phenylalanin in Tyrosin um."
+    },
+    {
+     "fr": "Le traitement repose sur une alimentation pauvre en phénylalanine.",
+     "en": "Treatment relies on a low-phenylalanine diet.",
+     "de": "Die Behandlung beruht auf einer phenylalaninarmen Ernährung."
+    },
+    {
+     "fr": "L’urine de l’enfant noircit à l’air par accumulation d’homogentisate.",
+     "en": "The child’s urine darkens in air because of homogentisate build-up.",
+     "de": "Der Urin des Kindes dunkelt an der Luft durch Homogentisat-Anhäufung nach."
+    },
+    {
+     "fr": "La tyrosine devient pour lui un acide aminé à apporter par l’alimentation.",
+     "en": "Tyrosine becomes for him an amino acid that must come from the diet.",
+     "de": "Tyrosin wird für ihn zu einer Aminosäure, die mit der Nahrung zugeführt werden muss."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : test de Guthrie vers le 3ᵉ jour (pas sur le sang du cordon, contrairement au livre).",
+     "en": "True: Guthrie test around day 3 (not on cord blood, contrary to the book).",
+     "de": "Richtig: Guthrie-Test um den 3. Tag (nicht im Nabelschnurblut, entgegen dem Buch)."
+    },
+    {
+     "fr": "Vrai : phénylalanine hydroxylase.",
+     "en": "True: phenylalanine hydroxylase.",
+     "de": "Richtig: Phenylalaninhydroxylase."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : c’est l’alcaptonurie (déficit en homogentisate oxydase).",
+     "en": "False: that is alkaptonuria (homogentisate oxidase deficiency).",
+     "de": "Falsch: das ist die Alkaptonurie (Homogentisatoxidase-Mangel)."
+    },
+    {
+     "fr": "Vrai : il ne peut plus la fabriquer à partir de la phénylalanine.",
+     "en": "True: he can no longer make it from phenylalanine.",
+     "de": "Richtig: er kann es nicht mehr aus Phenylalanin bilden."
+    }
+   ],
+   "explain": {
+    "fr": "Le bloc de la phénylalanine hydroxylase fait monter la phénylalanine et prive de tyrosine endogène ; dépistage précoce et régime évitent le retard mental. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Blocking phenylalanine hydroxylase raises phenylalanine and removes endogenous tyrosine; early screening and diet prevent intellectual disability. Answer derived from the course (no answer key in the book).",
+    "de": "Der Block der Phenylalaninhydroxylase erhöht Phenylalanin und entzieht endogenes Tyrosin; frühes Screening und Diät verhindern die geistige Behinderung. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biochimie-weinman-10-0023",
+   "type": "tf",
+   "chapter": {
+    "fr": "Azote et digestion",
+    "en": "Nitrogen and digestion",
+    "de": "Stickstoff und Verdauung"
+   },
+   "level": 1,
+   "source": "gen",
+   "statement": {
+    "fr": "Chez l’homme bien nourri, l’oxydation des acides aminés fournit plus de la moitié de l’énergie de l’organisme.",
+    "en": "In a well-fed human, amino acid oxidation supplies more than half of the body’s energy.",
+    "de": "Beim gut ernährten Menschen liefert die Oxidation der Aminosäuren mehr als die Hälfte der Körperenergie."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "Environ 10 à 15 % seulement, bien moins que glucides et lipides ; la part augmente au jeûne et dans le diabète. Un carnivore après un repas peut, lui, atteindre 90 %.",
+    "en": "Only about 10–15 %, far less than carbohydrates and fats; the share rises in fasting and diabetes. A carnivore after a meal, by contrast, can reach 90 %.",
+    "de": "Nur etwa 10–15 %, weit weniger als Kohlenhydrate und Fette; der Anteil steigt bei Fasten und Diabetes. Ein Fleischfresser kann nach einer Mahlzeit dagegen 90 % erreichen."
+   }
+  },
+  {
+   "id": "biochimie-weinman-10-0024",
+   "type": "card",
+   "chapter": {
+    "fr": "Squelettes carbonés",
+    "en": "Carbon skeletons",
+    "de": "Kohlenstoffgerüste"
+   },
+   "level": 2,
+   "source": "gen",
+   "front": {
+    "fr": "Par quel intermédiaire la proline, l’arginine et l’histidine rejoignent-elles le cycle de Krebs ?",
+    "en": "Through which intermediate do proline, arginine and histidine join the Krebs cycle?",
+    "de": "Über welches Intermediat gelangen Prolin, Arginin und Histidin in den Citratzyklus?"
+   },
+   "back": {
+    "fr": "Toutes trois donnent du glutamate, puis de l’α-cétoglutarate. Proline et arginine passent par le glutamate γ-semialdéhyde ; l’histidine par le 4-imidazolone-5-propionate (l’arginine et l’histidine, à 6 C, perdent un carbone en route).",
+    "en": "All three give glutamate, then α-ketoglutarate. Proline and arginine go through glutamate γ-semialdehyde; histidine through 4-imidazolone-5-propionate (arginine and histidine, with 6 C, lose one carbon on the way).",
+    "de": "Alle drei liefern Glutamat, dann α-Ketoglutarat. Prolin und Arginin laufen über Glutamat-γ-semialdehyd, Histidin über 4-Imidazolon-5-propionat (Arginin und Histidin mit 6 C verlieren unterwegs einen Kohlenstoff)."
+   },
+   "explain": {
+    "fr": "Ce sont donc des acides aminés glucogènes de la « famille du glutamate ».",
+    "en": "They are therefore glucogenic amino acids of the ‘glutamate family’.",
+    "de": "Sie sind daher glucogene Aminosäuren der „Glutamatfamilie“."
    }
   }
  ]

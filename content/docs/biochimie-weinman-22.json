@@ -977,9 +977,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "⚠ Le livre décrit CD3 comme un complexe de « cinq chaînes ». Les trois dimères γε, δε et ζζ comptent en réalité six chaînes (de quatre types : γ, δ, ε deux fois, ζ deux fois).",
-       "en": "⚠ The book describes CD3 as a complex of ‘five chains’. The three dimers γε, δε and ζζ actually comprise six chains (of four types: γ, δ, ε twice, ζ twice).",
-       "de": "⚠ Das Buch beschreibt CD3 als Komplex aus „fünf Ketten“. Die drei Dimere γε, δε und ζζ umfassen tatsächlich sechs Ketten (vier Typen: γ, δ, zweimal ε, zweimal ζ)."
+       "fr": "⚠ Le livre décrit CD3 comme un complexe de « cinq chaînes » formant trois dimères. Les dimères γε, δε et ζζ comptent en réalité six chaînes polypeptidiques, de quatre types (γ, δ, ε deux fois, ζ deux fois) ; le chiffre cinq correspond aux types de chaînes décrits autrefois (γ, δ, ε, ζ et η, variante de ζ).",
+       "en": "⚠ The book describes CD3 as a complex of ‘five chains’ forming three dimers. The γε, δε and ζζ dimers actually comprise six polypeptide chains of four types (γ, δ, ε twice, ζ twice); the number five matches the chain types described in the past (γ, δ, ε, ζ and η, a ζ variant).",
+       "de": "⚠ Das Buch beschreibt CD3 als Komplex aus „fünf Ketten“, die drei Dimere bilden. Die Dimere γε, δε und ζζ umfassen tatsächlich sechs Polypeptidketten aus vier Typen (γ, δ, zweimal ε, zweimal ζ); die Zahl fünf entspricht den früher beschriebenen Kettentypen (γ, δ, ε, ζ und η, einer ζ-Variante)."
       }
      }
     ]
@@ -1531,9 +1531,9 @@
          "de": "Monomer, ≈ 150 kDa"
         },
         {
-         "fr": "la plus abondante du sérum ; réponse secondaire ; IgG1–3 fixent C1q ; opsonines ; passent le placenta",
-         "en": "most abundant in serum; secondary response; IgG1–3 bind C1q; opsonins; cross the placenta",
-         "de": "häufigste im Serum; Sekundärantwort; IgG1–3 binden C1q; Opsonine; plazentagängig"
+         "fr": "la plus abondante du sérum ; réponse secondaire ; IgG1–3 fixent C1q ; opsonines (surtout IgG1, IgG3) ; passent le placenta",
+         "en": "most abundant in serum; secondary response; IgG1–3 bind C1q; opsonins (mainly IgG1, IgG3); cross the placenta",
+         "de": "häufigste im Serum; Sekundärantwort; IgG1–3 binden C1q; Opsonine (vor allem IgG1, IgG3); plazentagängig"
         }
        ],
        [
@@ -1676,11 +1676,20 @@
          "en": "IgE",
          "de": "IgE"
         },
-        "value": 0.0003,
+        "value": 0.0001,
         "unit": "g/L"
        }
       ],
       "log": true
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre dit que toutes les IgG fixent les complexes immuns aux récepteurs Fc des phagocytes et sont donc des opsonines, mais il parle ailleurs d’isotypes d’IgG non opsonisants (réponse TH2). En réalité, l’opsonisation est surtout assurée par IgG1 et IgG3, qui lient fortement les récepteurs Fcγ ; IgG2 et IgG4 les lient faiblement.",
+       "en": "⚠ The book says that all IgG bind immune complexes to phagocyte Fc receptors and are therefore opsonins, yet elsewhere it mentions non-opsonising IgG isotypes (TH2 response). In fact opsonisation is mainly carried out by IgG1 and IgG3, which bind Fcγ receptors strongly; IgG2 and IgG4 bind them weakly.",
+       "de": "⚠ Das Buch sagt, alle IgG binden Immunkomplexe an Fc-Rezeptoren von Phagozyten und seien daher Opsonine, spricht aber an anderer Stelle von nicht opsonierenden IgG-Isotypen (TH2-Antwort). Tatsächlich opsonieren vor allem IgG1 und IgG3, die Fcγ-Rezeptoren stark binden; IgG2 und IgG4 binden sie nur schwach."
+      }
      },
      {
       "t": "p",
@@ -2066,9 +2075,9 @@
      "de": "CD3 bestehe aus fünf Ketten, die drei Dimere bilden."
     },
     "fix": {
-     "fr": "Les dimères γε, δε, ζζ comptent six chaînes (quatre types).",
-     "en": "The γε, δε, ζζ dimers comprise six chains (four types).",
-     "de": "Die Dimere γε, δε, ζζ umfassen sechs Ketten (vier Typen)."
+     "fr": "Les dimères γε, δε, ζζ comptent six chaînes de quatre types ; « cinq » ne vaut que pour les types de chaînes décrits autrefois (γ, δ, ε, ζ, η).",
+     "en": "The γε, δε, ζζ dimers comprise six chains of four types; ‘five’ only fits the chain types described in the past (γ, δ, ε, ζ, η).",
+     "de": "Die Dimere γε, δε, ζζ umfassen sechs Ketten aus vier Typen; „fünf“ passt nur zu den früher beschriebenen Kettentypen (γ, δ, ε, ζ, η)."
     },
     "kind": "imprecise"
    },
@@ -2099,6 +2108,20 @@
      "de": "Gesichert ist nur der endosymbiotische Ursprung von Mitochondrien und Chloroplasten."
     },
     "kind": "imprecise"
+   },
+   {
+    "where": "Classes des immunoglobulines (IgG) / Lymphocytes T et B",
+    "kind": "inconsistency",
+    "claim": {
+     "fr": "Toutes les IgG seraient des opsonines, alors que le livre attribue aussi aux TH2 des isotypes d’IgG non opsonisants.",
+     "en": "All IgG are said to act as opsonins, although the book also attributes non-opsonising IgG isotypes to TH2.",
+     "de": "Alle IgG seien Opsonine, obwohl das Buch TH2 auch nicht opsonierende IgG-Isotypen zuschreibt."
+    },
+    "fix": {
+     "fr": "L’opsonisation est surtout le fait d’IgG1 et IgG3, qui lient fortement les récepteurs Fcγ ; IgG2 et IgG4 les lient faiblement.",
+     "en": "Opsonisation is mainly due to IgG1 and IgG3, which bind Fcγ receptors strongly; IgG2 and IgG4 bind them weakly.",
+     "de": "Opsonierung erfolgt vor allem durch IgG1 und IgG3, die Fcγ-Rezeptoren stark binden; IgG2 und IgG4 binden sie nur schwach."
+    }
    }
   ]
  },
@@ -2234,9 +2257,9 @@
      "de": "Unreif nehmen sie auf; reif präsentieren sie."
     },
     {
-     "fr": "DC2 : IL-6, IL-10 → TH2.",
-     "en": "DC2: IL-6, IL-10 → TH2.",
-     "de": "DC2: IL-6, IL-10 → TH2."
+     "fr": "Vrai : IL-12 et TNF-α des DC1 → TH1 (les DC2, par IL-6 et IL-10, orientent vers TH2).",
+     "en": "True: IL-12 and TNF-α from DC1 → TH1 (DC2, via IL-6 and IL-10, steer towards TH2).",
+     "de": "Richtig: IL-12 und TNF-α der DC1 → TH1 (DC2 lenken über IL-6 und IL-10 zu TH2)."
     }
    ],
    "id": "biochimie-weinman-22-0002",
@@ -2304,21 +2327,45 @@
   {
    "type": "match",
    "prompt": {
-    "fr": "Associe chaque élément au type de réponse.",
-    "en": "Match each item with the type of response.",
-    "de": "Ordne jedes Element dem Antworttyp zu."
+    "fr": "Associe chaque groupe de cytokines à la cellule qui le sécrète.",
+    "en": "Match each set of cytokines with the cell that secretes it.",
+    "de": "Ordne jede Zytokingruppe der Zelle zu, die sie sezerniert."
    },
    "pairs": [
     {
      "left": {
-      "fr": "IFN-γ, IL-2",
-      "en": "IFN-γ, IL-2",
-      "de": "IFN-γ, IL-2"
+      "fr": "IL-12 et TNF-α",
+      "en": "IL-12 and TNF-α",
+      "de": "IL-12 und TNF-α"
      },
      "right": {
-      "fr": "réponse TH1",
-      "en": "TH1 response",
-      "de": "TH1-Antwort"
+      "fr": "cellule dendritique DC1 (myéloïde)",
+      "en": "DC1 dendritic cell (myeloid)",
+      "de": "dendritische Zelle DC1 (myeloisch)"
+     }
+    },
+    {
+     "left": {
+      "fr": "IL-6 et IL-10 (orientant vers TH2)",
+      "en": "IL-6 and IL-10 (steering towards TH2)",
+      "de": "IL-6 und IL-10 (lenken zu TH2)"
+     },
+     "right": {
+      "fr": "cellule dendritique DC2 (plasmacytoïde)",
+      "en": "DC2 dendritic cell (plasmacytoid)",
+      "de": "dendritische Zelle DC2 (plasmazytoid)"
+     }
+    },
+    {
+     "left": {
+      "fr": "IL-2, IFN-γ, TNF-β",
+      "en": "IL-2, IFN-γ, TNF-β",
+      "de": "IL-2, IFN-γ, TNF-β"
+     },
+     "right": {
+      "fr": "lymphocyte TH1",
+      "en": "TH1 lymphocyte",
+      "de": "TH1-Lymphozyt"
      }
     },
     {
@@ -2328,33 +2375,9 @@
       "de": "IL-4, IL-5, IL-13"
      },
      "right": {
-      "fr": "réponse TH2",
-      "en": "TH2 response",
-      "de": "TH2-Antwort"
-     }
-    },
-    {
-     "left": {
-      "fr": "Hypersensibilité retardée",
-      "en": "Delayed hypersensitivity",
-      "de": "Verzögerte Überempfindlichkeit"
-     },
-     "right": {
-      "fr": "immunité cellulaire (TH1)",
-      "en": "cell-mediated immunity (TH1)",
-      "de": "zelluläre Immunität (TH1)"
-     }
-    },
-    {
-     "left": {
-      "fr": "Production d’IgE",
-      "en": "IgE production",
-      "de": "IgE-Produktion"
-     },
-     "right": {
-      "fr": "immunité humorale (TH2)",
-      "en": "humoral immunity (TH2)",
-      "de": "humorale Immunität (TH2)"
+      "fr": "lymphocyte TH2",
+      "en": "TH2 lymphocyte",
+      "de": "TH2-Lymphozyt"
      }
     }
    ],
@@ -2367,9 +2390,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "TH1 = cellulaire (TC, hypersensibilité retardée, IgG opsonisantes) ; TH2 = humorale (B, IgM, IgE).",
-    "en": "TH1 = cellular (TC, delayed hypersensitivity, opsonising IgG); TH2 = humoral (B cells, IgM, IgE).",
-    "de": "TH1 = zellulär (TC, verzögerte Überempfindlichkeit, opsonierende IgG); TH2 = humoral (B-Zellen, IgM, IgE)."
+    "fr": "Les DC1 (IL-12, TNF-α) induisent des TH1, qui produisent IL-2, IFN-γ, TNF-β (immunité cellulaire) ; les DC2 (IL-6, IL-10) induisent des TH2, qui produisent IL-4, IL-5, IL-13 (immunité humorale).",
+    "en": "DC1 cells (IL-12, TNF-α) induce TH1 cells, which make IL-2, IFN-γ, TNF-β (cellular immunity); DC2 cells (IL-6, IL-10) induce TH2 cells, which make IL-4, IL-5, IL-13 (humoral immunity).",
+    "de": "DC1 (IL-12, TNF-α) induzieren TH1-Zellen, die IL-2, IFN-γ, TNF-β bilden (zelluläre Immunität); DC2 (IL-6, IL-10) induzieren TH2-Zellen, die IL-4, IL-5, IL-13 bilden (humorale Immunität)."
    }
   },
   {
@@ -2605,10 +2628,11 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Les deux chaînes sont associées de façon non covalente ; leurs masses s’additionnent.",
-    "en": "The two chains are non-covalently associated; their masses add up.",
-    "de": "Die beiden Ketten sind nicht kovalent verbunden; ihre Massen addieren sich."
-   }
+    "fr": "Les deux chaînes sont associées de façon non covalente ; leurs masses s’additionnent. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The two chains are non-covalently associated; their masses add up. Answer derived from the course (no correction in the book).",
+    "de": "Die beiden Ketten sind nicht kovalent verbunden; ihre Massen addieren sich. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -3086,10 +3110,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Chaîne γ : VH, CH1, CH2, CH3 ; chaîne L : VL, CL.",
-    "en": "γ chain: VH, CH1, CH2, CH3; L chain: VL, CL.",
-    "de": "γ-Kette: VH, CH1, CH2, CH3; L-Kette: VL, CL."
-   }
+    "fr": "Chaîne γ : VH, CH1, CH2, CH3 ; chaîne L : VL, CL. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "γ chain: VH, CH1, CH2, CH3; L chain: VL, CL. Answer derived from the course (no correction in the book).",
+    "de": "γ-Kette: VH, CH1, CH2, CH3; L-Kette: VL, CL. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -3384,10 +3409,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Cette valence élevée explique la très bonne agglutination et l’activation efficace du complément par l’IgM.",
-    "en": "This high valency explains IgM’s strong agglutination and efficient complement activation.",
-    "de": "Diese hohe Valenz erklärt die starke Agglutination und effiziente Komplementaktivierung durch IgM."
-   }
+    "fr": "Cette valence élevée explique la très bonne agglutination et l’activation efficace du complément par l’IgM. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "This high valency explains IgM’s strong agglutination and efficient complement activation. Answer derived from the course (no correction in the book).",
+    "de": "Diese hohe Valenz erklärt die starke Agglutination und effiziente Komplementaktivierung durch IgM. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "tf",
@@ -3486,10 +3512,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Diversité = combinaison de segments V(D)J réarrangés + appariement H/L.",
-    "en": "Diversity = combination of rearranged V(D)J segments + H/L pairing.",
-    "de": "Vielfalt = Kombination umgelagerter V(D)J-Segmente + H/L-Paarung."
-   }
+    "fr": "Diversité = combinaison de segments V(D)J réarrangés + appariement H/L. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Diversity = combination of rearranged V(D)J segments + H/L pairing. Answer derived from the course (no correction in the book).",
+    "de": "Vielfalt = Kombination umgelagerter V(D)J-Segmente + H/L-Paarung. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "calc",
@@ -3515,10 +3542,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La diversité combinatoire se multiplie : chaînes lourdes (V × D × J) × chaînes légères (V × J).",
-    "en": "Combinatorial diversity multiplies: heavy chains (V × D × J) × light chains (V × J).",
-    "de": "Die kombinatorische Vielfalt multipliziert sich: schwere Ketten (V × D × J) × leichte Ketten (V × J)."
-   }
+    "fr": "La diversité combinatoire se multiplie : chaînes lourdes (V × D × J) × chaînes légères (V × J). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Combinatorial diversity multiplies: heavy chains (V × D × J) × light chains (V × J). Answer derived from the course (no correction in the book).",
+    "de": "Die kombinatorische Vielfalt multipliziert sich: schwere Ketten (V × D × J) × leichte Ketten (V × J). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -3643,10 +3671,11 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Les immunoglobulines migrent surtout dans la zone γ, la plus lente.",
-    "en": "Immunoglobulins migrate mostly in the γ zone, the slowest.",
-    "de": "Immunglobuline wandern überwiegend in der γ-Zone, der langsamsten."
-   }
+    "fr": "Les immunoglobulines migrent surtout dans la zone γ, la plus lente. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Immunoglobulins migrate mostly in the γ zone, the slowest. Answer derived from the course (no correction in the book).",
+    "de": "Immunglobuline wandern überwiegend in der γ-Zone, der langsamsten. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "tf",
@@ -3810,6 +3839,318 @@
     "fr": "Trois niveaux de décision s’enchaînent.",
     "en": "Three decision levels follow one another.",
     "de": "Drei Entscheidungsebenen folgen aufeinander."
+   }
+  },
+  {
+   "id": "biochimie-weinman-22-0033",
+   "source": "gen",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Récepteur des cellules T et complexe TCR-CD3",
+    "en": "T-cell receptor and the TCR-CD3 complex",
+    "de": "T-Zell-Rezeptor und TCR-CD3-Komplex"
+   },
+   "level": 2,
+   "stem": {
+    "fr": "Un lymphocyte T est activé par un peptide présenté par le CMH. Quels énoncés sur son complexe récepteur sont exacts ?",
+    "en": "A T cell is activated by an MHC-presented peptide. Which statements about its receptor complex are correct?",
+    "de": "Eine T-Zelle wird durch ein MHC-präsentiertes Peptid aktiviert. Welche Aussagen zu ihrem Rezeptorkomplex sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Les chaînes de CD3 sont invariantes d’un lymphocyte à l’autre.",
+     "en": "The CD3 chains are the same from one T cell to another.",
+     "de": "Die CD3-Ketten sind von T-Zelle zu T-Zelle gleich."
+    },
+    {
+     "fr": "C’est l’hétérodimère TCR qui fixe la spécificité pour l’antigène.",
+     "en": "The TCR heterodimer sets the antigen specificity.",
+     "de": "Das TCR-Heterodimer bestimmt die Antigenspezifität."
+    },
+    {
+     "fr": "Le dimère ζζ appartient au CD3 et participe à la transduction du signal.",
+     "en": "The ζζ dimer belongs to CD3 and takes part in signal transduction.",
+     "de": "Das ζζ-Dimer gehört zu CD3 und wirkt an der Signalübertragung mit."
+    },
+    {
+     "fr": "Une petite fraction des lymphocytes T utilise des chaînes γ et δ à la place de α et β.",
+     "en": "A small fraction of T cells use γ and δ chains instead of α and β.",
+     "de": "Ein kleiner Teil der T-Zellen nutzt γ- und δ-Ketten statt α und β."
+    },
+    {
+     "fr": "Les gènes de la chaîne α du TCR sont assemblés à partir de segments V, D et J.",
+     "en": "TCR α-chain genes are assembled from V, D and J segments.",
+     "de": "Die Gene der TCR-α-Kette werden aus V-, D- und J-Segmenten zusammengesetzt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : CD3 est formé de chaînes invariantes.",
+     "en": "True: CD3 is made of invariant chains.",
+     "de": "Richtig: CD3 besteht aus invarianten Ketten."
+    },
+    {
+     "fr": "Vrai : CD3 transmet, le TCR reconnaît.",
+     "en": "True: CD3 signals, the TCR recognises.",
+     "de": "Richtig: CD3 leitet weiter, der TCR erkennt."
+    },
+    {
+     "fr": "Vrai : CD3 = γε, δε et ζζ.",
+     "en": "True: CD3 = γε, δε and ζζ.",
+     "de": "Richtig: CD3 = γε, δε und ζζ."
+    },
+    {
+     "fr": "Vrai : TCR γδ, minoritaire.",
+     "en": "True: γδ TCR, a minority.",
+     "de": "Richtig: γδ-TCR, eine Minderheit."
+    },
+    {
+     "fr": "Faux : α (comme γ) n’utilise que V et J ; D sert pour β et δ.",
+     "en": "False: α (like γ) uses only V and J; D is used for β and δ.",
+     "de": "Falsch: α (wie γ) nutzt nur V und J; D dient für β und δ."
+    }
+   ],
+   "explain": {
+    "fr": "Le complexe récepteur T compte quatre dimères : le TCR (αβ ou γδ) pour la reconnaissance, et γε, δε, ζζ (CD3) pour le signal.",
+    "en": "The T-cell receptor complex has four dimers: the TCR (αβ or γδ) for recognition, and γε, δε, ζζ (CD3) for signalling.",
+    "de": "Der T-Zell-Rezeptorkomplex hat vier Dimere: den TCR (αβ oder γδ) zur Erkennung und γε, δε, ζζ (CD3) zur Signalgebung."
+   }
+  },
+  {
+   "id": "biochimie-weinman-22-0034",
+   "source": "gen",
+   "type": "tf",
+   "chapter": {
+    "fr": "Repliement immunoglobulinique et site de liaison de l’antigène",
+    "en": "Immunoglobulin fold and antigen-binding site",
+    "de": "Immunglobulinfaltung und Antigenbindungsstelle"
+   },
+   "level": 1,
+   "statement": {
+    "fr": "Un sérum de lapin immunisé contre une protéine contient des anticorps dirigés contre plusieurs épitopes différents de cette protéine : c’est un mélange polyclonal.",
+    "en": "Serum from a rabbit immunised against a protein contains antibodies against several different epitopes of that protein: it is a polyclonal mixture.",
+    "de": "Das Serum eines gegen ein Protein immunisierten Kaninchens enthält Antikörper gegen mehrere verschiedene Epitope dieses Proteins: Es ist ein polyklonales Gemisch."
+   },
+   "answer": true,
+   "derived": true,
+   "explain": {
+    "fr": "Une protéine porte de nombreux épitopes ; un mélange d’anticorps reconnaissant chacun un épitope différent est polyclonal, alors qu’un anticorps monoclonal n’en vise qu’un. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "A protein carries many epitopes; a mixture of antibodies each recognising a different epitope is polyclonal, whereas a monoclonal antibody targets only one. Answer derived from the course (no correction in the book).",
+    "de": "Ein Protein trägt viele Epitope; ein Gemisch von Antikörpern, die jeweils ein anderes Epitop erkennen, ist polyklonal, ein monoklonaler Antikörper zielt nur auf eines. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "biochimie-weinman-22-0035",
+   "source": "gen",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Les classes d’immunoglobulines",
+    "en": "Immunoglobulin classes",
+    "de": "Immunglobulinklassen"
+   },
+   "level": 3,
+   "stem": {
+    "fr": "Sous-classes d’IgG humaines : quels énoncés sont exacts ?",
+    "en": "Human IgG subclasses: which statements are correct?",
+    "de": "Humane IgG-Subklassen: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "IgG1, IgG2 et IgG3 peuvent lier C1q et activer la voie classique du complément.",
+     "en": "IgG1, IgG2 and IgG3 can bind C1q and activate the classical complement pathway.",
+     "de": "IgG1, IgG2 und IgG3 können C1q binden und den klassischen Komplementweg aktivieren."
+    },
+    {
+     "fr": "IgG4 est la sous-classe la plus efficace pour activer le complément.",
+     "en": "IgG4 is the most effective subclass at activating complement.",
+     "de": "IgG4 ist die wirksamste Subklasse bei der Komplementaktivierung."
+    },
+    {
+     "fr": "IgG1 est la sous-classe la plus concentrée dans le sérum.",
+     "en": "IgG1 is the subclass with the highest serum concentration.",
+     "de": "IgG1 ist die Subklasse mit der höchsten Serumkonzentration."
+    },
+    {
+     "fr": "Le passage transplacentaire dépend du fragment Fc.",
+     "en": "Transfer across the placenta depends on the Fc fragment.",
+     "de": "Der Übertritt durch die Plazenta hängt vom Fc-Fragment ab."
+    },
+    {
+     "fr": "Les sous-classes diffèrent par leur chaîne légère.",
+     "en": "The subclasses differ in their light chain.",
+     "de": "Die Subklassen unterscheiden sich in ihrer leichten Kette."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : lien à C1q pour IgG1–3.",
+     "en": "True: C1q binding for IgG1–3.",
+     "de": "Richtig: C1q-Bindung bei IgG1–3."
+    },
+    {
+     "fr": "Faux : IgG4 n’est pas citée parmi celles qui lient C1q.",
+     "en": "False: IgG4 is not among those that bind C1q.",
+     "de": "Falsch: IgG4 gehört nicht zu den C1q-bindenden."
+    },
+    {
+     "fr": "Vrai : environ 8 g/L sur ≈ 11 g/L d’IgG chez le jeune adulte.",
+     "en": "True: about 8 g/L out of ≈ 11 g/L of IgG in a young adult.",
+     "de": "Richtig: etwa 8 g/L von ≈ 11 g/L IgG beim jungen Erwachsenen."
+    },
+    {
+     "fr": "Vrai : le Fc porte les fonctions effectrices, dont le passage placentaire.",
+     "en": "True: Fc carries the effector functions, including placental transfer.",
+     "de": "Richtig: Fc trägt die Effektorfunktionen, darunter die Plazentapassage."
+    },
+    {
+     "fr": "Faux : sous-classes = variantes de la chaîne lourde γ (γ1 à γ4).",
+     "en": "False: subclasses = variants of the γ heavy chain (γ1 to γ4).",
+     "de": "Falsch: Subklassen = Varianten der schweren γ-Kette (γ1 bis γ4)."
+    }
+   ],
+   "explain": {
+    "fr": "Les sous-classes d’IgG se distinguent par leur chaîne lourde (γ1–γ4) et donc par leurs fonctions effectrices portées par le Fc.",
+    "en": "IgG subclasses differ by their heavy chain (γ1–γ4) and hence by the effector functions carried by Fc.",
+    "de": "IgG-Subklassen unterscheiden sich durch ihre schwere Kette (γ1–γ4) und damit durch die vom Fc getragenen Effektorfunktionen."
+   }
+  },
+  {
+   "id": "biochimie-weinman-22-0036",
+   "source": "gen",
+   "type": "card",
+   "chapter": {
+    "fr": "Exploration des immunoglobulines et immunoglobulinopathies",
+    "en": "Immunoglobulin testing and immunoglobulinopathies",
+    "de": "Immunglobulindiagnostik und Immunglobulinopathien"
+   },
+   "level": 2,
+   "front": {
+    "fr": "Un pic étroit apparaît en zone γ à l’électrophorèse d’un patient. Quel examen permet d’en préciser la nature, et sur quel principe ?",
+    "en": "A narrow spike appears in the γ zone of a patient’s electrophoresis. Which test identifies it, and on what principle?",
+    "de": "In der Elektrophorese eines Patienten erscheint ein schmaler Gipfel in der γ-Zone. Welche Untersuchung klärt ihn auf, und nach welchem Prinzip?"
+   },
+   "back": {
+    "fr": "L’immunoélectrophorèse : après migration en gel d’agarose, chaque antisérum spécifique (anti-γ, α, μ, δ, ε, anti-κ, anti-λ) précipite seulement la protéine qu’il reconnaît ; un arc anormal avec un seul type de chaîne lourde et un seul type de chaîne légère signe une immunoglobuline monoclonale.",
+    "en": "Immunoelectrophoresis: after migration in agarose gel, each specific antiserum (anti-γ, α, μ, δ, ε, anti-κ, anti-λ) precipitates only the protein it recognises; an abnormal arc with one heavy-chain type and one light-chain type indicates a monoclonal immunoglobulin.",
+    "de": "Die Immunelektrophorese: Nach der Wanderung im Agarosegel fällt jedes spezifische Antiserum (anti-γ, α, μ, δ, ε, anti-κ, anti-λ) nur das erkannte Protein aus; ein abnormer Bogen mit einem einzigen Typ schwerer und einem einzigen Typ leichter Kette zeigt ein monoklonales Immunglobulin an."
+   },
+   "explain": {
+    "fr": "Un clone unique produit une seule chaîne lourde et une seule chaîne légère (par exemple IgG λ dans un myélome).",
+    "en": "A single clone makes one heavy chain and one light chain (for example IgG λ in a myeloma).",
+    "de": "Ein einziger Klon bildet eine schwere und eine leichte Kette (z. B. IgG λ bei einem Myelom)."
+   }
+  },
+  {
+   "id": "biochimie-weinman-22-0037",
+   "source": "gen",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Marqueurs CD et corécepteurs CD4 / CD8",
+    "en": "CD markers and the CD4 / CD8 co-receptors",
+    "de": "CD-Marker und die Korezeptoren CD4 / CD8"
+   },
+   "level": 1,
+   "stem": {
+    "fr": "Marqueurs de surface CD des leucocytes : quels énoncés sont exacts ?",
+    "en": "CD surface markers of leukocytes: which statements are correct?",
+    "de": "CD-Oberflächenmarker der Leukozyten: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Le sigle CD vient de « cluster of differentiation ».",
+     "en": "The abbreviation CD stands for ‘cluster of differentiation’.",
+     "de": "Die Abkürzung CD steht für „cluster of differentiation“."
+    },
+    {
+     "fr": "Certains CD n’apparaissent qu’au cours de l’activation ou de la prolifération cellulaire.",
+     "en": "Some CDs appear only during cell activation or proliferation.",
+     "de": "Manche CD treten nur während der Aktivierung oder Proliferation auf."
+    },
+    {
+     "fr": "Tous les CD sont des enzymes sécrétées.",
+     "en": "All CDs are secreted enzymes.",
+     "de": "Alle CD sind sezernierte Enzyme."
+    },
+    {
+     "fr": "Chaque population de lymphocytes possède un profil propre de marqueurs.",
+     "en": "Each lymphocyte population has its own marker profile.",
+     "de": "Jede Lymphozytenpopulation hat ein eigenes Markerprofil."
+    },
+    {
+     "fr": "On en connaît moins d’une vingtaine.",
+     "en": "Fewer than twenty are known.",
+     "de": "Es sind weniger als zwanzig bekannt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : nomenclature internationale.",
+     "en": "True: international nomenclature.",
+     "de": "Richtig: internationale Nomenklatur."
+    },
+    {
+     "fr": "Vrai : marqueurs de différenciation, prolifération ou activation.",
+     "en": "True: markers of differentiation, proliferation or activation.",
+     "de": "Richtig: Marker von Differenzierung, Proliferation oder Aktivierung."
+    },
+    {
+     "fr": "Faux : ce sont des protéines membranaires intégrales.",
+     "en": "False: they are integral membrane proteins.",
+     "de": "Falsch: Es sind integrale Membranproteine."
+    },
+    {
+     "fr": "Vrai : c’est ce qui permet d’identifier les populations (CD4⁺, CD8⁺…).",
+     "en": "True: this is how populations are identified (CD4⁺, CD8⁺…).",
+     "de": "Richtig: So werden Populationen erkannt (CD4⁺, CD8⁺ …)."
+    },
+    {
+     "fr": "Faux : plus de 200 selon le livre.",
+     "en": "False: more than 200 according to the book.",
+     "de": "Falsch: laut Buch über 200."
+    }
+   ],
+   "explain": {
+    "fr": "Les CD sont des protéines intégrales de surface ; leur combinaison définit le profil de chaque population de lymphocytes.",
+    "en": "CDs are integral surface proteins; their combination defines the profile of each lymphocyte population.",
+    "de": "CD sind integrale Oberflächenproteine; ihre Kombination definiert das Profil jeder Lymphozytenpopulation."
+   }
+  },
+  {
+   "id": "biochimie-weinman-22-0038",
+   "source": "gen",
+   "type": "tf",
+   "chapter": {
+    "fr": "Défense de l’organisme : immunité innée et adaptative",
+    "en": "Body defence: innate and adaptive immunity",
+    "de": "Körperabwehr: angeborene und adaptive Immunität"
+   },
+   "level": 1,
+   "statement": {
+    "fr": "Chez les Insectes, la défense repose sur des hémocytes phagocytaires et des protéines antimicrobiennes, sans lymphocytes.",
+    "en": "In insects, defence relies on phagocytic haemocytes and antimicrobial proteins, without lymphocytes.",
+    "de": "Bei Insekten beruht die Abwehr auf phagozytierenden Hämozyten und antimikrobiellen Proteinen, ohne Lymphozyten."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Les Invertébrés n’ont qu’une immunité innée ; l’immunité adaptative apparaît chez les Vertébrés avec les lymphocytes.",
+    "en": "Invertebrates have only innate immunity; adaptive immunity appears in vertebrates with lymphocytes.",
+    "de": "Wirbellose haben nur angeborene Immunität; adaptive Immunität entsteht bei Wirbeltieren mit den Lymphozyten."
    }
   }
  ]

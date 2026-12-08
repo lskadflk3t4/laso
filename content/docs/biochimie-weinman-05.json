@@ -478,7 +478,7 @@
        "en": "The Michaelis–Menten curve",
        "de": "Die Michaelis-Menten-Kurve"
       },
-      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"580\" y2=\"250\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"20\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"3\" points=\"60,250 65,232 70,217 75,204 80,193 85,183 90,175 95,168 100,161 105,155 110,150 115,145 120,141 125,137 130,133 135,130 140,127 145,124 150,121 155,119 160,117 165,115 170,112 175,111 180,109 185,107 190,106 195,104 200,103 205,101 210,100 215,99 220,98 225,97 230,95 235,94 240,93 245,93 250,92 255,91 260,90 265,89 270,88 275,88 280,87 285,86 290,86 295,85 300,84 305,84 310,83 315,83 320,82 325,82 330,81 335,81 340,80 345,80 350,79 355,79 360,79 365,78 370,78 375,77 380,77 385,77 390,76 395,76 400,76 405,75 410,75 415,75 420,74 425,74 430,74 435,74 440,73 445,73 450,73 455,72 460,72 465,72 470,72 475,72 480,71 485,71 490,71 495,71 500,70 505,70 510,70 515,70 520,70 525,69 530,69 535,69 540,69 545,69 550,69 555,68 560,68\"/><line class=\"s\" x1=\"60\" y1=\"50\" x2=\"580\" y2=\"50\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"60\" y1=\"150\" x2=\"110\" y2=\"150\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"110\" y1=\"150\" x2=\"110\" y2=\"250\" stroke-dasharray=\"4 4\"/><text class=\"t\" x=\"15\" y=\"55\" font-size=\"13\">Vmax</text><text class=\"t\" x=\"5\" y=\"155\" font-size=\"13\">Vmax/2</text><text class=\"t\" x=\"100\" y=\"268\" font-size=\"13\">KM</text><text class=\"tm\" x=\"400\" y=\"272\" font-size=\"12\" data-k=\"k1\"></text><text class=\"tm\" x=\"70\" y=\"35\" font-size=\"12\" data-k=\"k2\"></text><text class=\"tm\" x=\"130\" y=\"215\" font-size=\"12\" data-k=\"k3\"></text><text class=\"tm\" x=\"380\" y=\"80\" font-size=\"12\" data-k=\"k4\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"580\" y2=\"250\"/><line class=\"s\" x1=\"60\" y1=\"250\" x2=\"60\" y2=\"20\"/><polyline class=\"s\" fill=\"none\" stroke-width=\"3\" points=\"60,250 65,232 70,217 75,204 80,193 85,183 90,175 95,168 100,161 105,155 110,150 115,145 120,141 125,137 130,133 135,130 140,127 145,124 150,121 155,119 160,117 165,115 170,112 175,111 180,109 185,107 190,106 195,104 200,103 205,101 210,100 215,99 220,98 225,97 230,95 235,94 240,93 245,93 250,92 255,91 260,90 265,89 270,88 275,88 280,87 285,86 290,86 295,85 300,84 305,84 310,83 315,83 320,82 325,82 330,81 335,81 340,80 345,80 350,79 355,79 360,79 365,78 370,78 375,77 380,77 385,77 390,76 395,76 400,76 405,75 410,75 415,75 420,74 425,74 430,74 435,74 440,73 445,73 450,73 455,72 460,72 465,72 470,72 475,72 480,71 485,71 490,71 495,71 500,70 505,70 510,70 515,70 520,70 525,69 530,69 535,69 540,69 545,69 550,69 555,68 560,68\"/><line class=\"s\" x1=\"60\" y1=\"50\" x2=\"580\" y2=\"50\" stroke-dasharray=\"6 4\"/><line class=\"s\" x1=\"60\" y1=\"150\" x2=\"110\" y2=\"150\" stroke-dasharray=\"4 4\"/><line class=\"s\" x1=\"110\" y1=\"150\" x2=\"110\" y2=\"250\" stroke-dasharray=\"4 4\"/><text class=\"t\" x=\"15\" y=\"55\" font-size=\"13\">Vmax</text><text class=\"t\" x=\"5\" y=\"155\" font-size=\"13\">Vmax/2</text><text class=\"t\" x=\"100\" y=\"268\" font-size=\"13\">KM</text><text class=\"tm\" x=\"400\" y=\"272\" font-size=\"12\" data-k=\"k1\"></text><text class=\"tm\" x=\"70\" y=\"35\" font-size=\"12\" data-k=\"k2\"></text><text class=\"tm\" x=\"130\" y=\"215\" font-size=\"12\" data-k=\"k3\"></text><text class=\"tm\" x=\"330\" y=\"110\" font-size=\"12\" data-k=\"k4\"></text></svg>",
       "labels": {
        "k1": {
         "fr": "[S]",
@@ -533,27 +533,27 @@
       "expr": "1/V₀ = (KM/Vmax)·(1/[S]) + 1/Vmax",
       "where": [
        {
-        "sym": "pente",
+        "sym": "KM/Vmax",
         "text": {
-         "fr": "KM/Vmax",
-         "en": "KM/Vmax",
-         "de": "KM/Vmax"
+         "fr": "pente de la droite",
+         "en": "slope of the line",
+         "de": "Steigung der Geraden"
         }
        },
        {
-        "sym": "ordonnée à l’origine",
+        "sym": "1/Vmax",
         "text": {
-         "fr": "1/Vmax",
-         "en": "1/Vmax",
-         "de": "1/Vmax"
+         "fr": "ordonnée à l’origine (1/[S] = 0)",
+         "en": "y-intercept (1/[S] = 0)",
+         "de": "y-Achsenabschnitt (1/[S] = 0)"
         }
        },
        {
-        "sym": "abscisse à l’origine",
+        "sym": "−1/KM",
         "text": {
-         "fr": "−1/KM",
-         "en": "−1/KM",
-         "de": "−1/KM"
+         "fr": "abscisse à l’origine (1/V₀ = 0)",
+         "en": "x-intercept (1/V₀ = 0)",
+         "de": "x-Achsenabschnitt (1/V₀ = 0)"
         }
        }
       ],
@@ -570,7 +570,7 @@
        "en": "Lineweaver–Burk line",
        "de": "Lineweaver-Burk-Gerade"
       },
-      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"20\" y1=\"220\" x2=\"580\" y2=\"220\"/><line class=\"s\" x1=\"200\" y1=\"240\" x2=\"200\" y2=\"20\"/><line class=\"s\" x1=\"110\" y1=\"220\" x2=\"560\" y2=\"40\" stroke-width=\"3\"/><circle class=\"f3\" cx=\"110\" cy=\"220\" r=\"6\"/><circle class=\"f3\" cx=\"200\" cy=\"184\" r=\"6\"/><text class=\"t\" x=\"70\" y=\"245\" font-size=\"13\">−1/KM</text><text class=\"t\" x=\"210\" y=\"190\" font-size=\"13\">1/Vmax</text><text class=\"t\" x=\"420\" y=\"90\" font-size=\"13\" data-k=\"k1\"></text><text class=\"tm\" x=\"500\" y=\"240\" font-size=\"12\">1/[S]</text><text class=\"tm\" x=\"210\" y=\"30\" font-size=\"12\">1/V₀</text><text class=\"tm\" x=\"250\" y=\"140\" font-size=\"12\" data-k=\"k2\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"20\" y1=\"220\" x2=\"580\" y2=\"220\"/><line class=\"s\" x1=\"200\" y1=\"240\" x2=\"200\" y2=\"20\"/><line class=\"s\" x1=\"110\" y1=\"220\" x2=\"560\" y2=\"40\" stroke-width=\"3\"/><circle class=\"f3\" cx=\"110\" cy=\"220\" r=\"6\"/><circle class=\"f3\" cx=\"200\" cy=\"184\" r=\"6\"/><text class=\"t\" x=\"70\" y=\"245\" font-size=\"13\">−1/KM</text><text class=\"t\" x=\"210\" y=\"190\" font-size=\"13\">1/Vmax</text><text class=\"t\" x=\"430\" y=\"128\" font-size=\"13\" data-k=\"k1\"></text><text class=\"tm\" x=\"500\" y=\"240\" font-size=\"12\">1/[S]</text><text class=\"tm\" x=\"210\" y=\"30\" font-size=\"12\">1/V₀</text><text class=\"tm\" x=\"230\" y=\"252\" font-size=\"12\" data-k=\"k2\"></text></svg>",
       "labels": {
        "k1": {
         "fr": "pente = KM/Vmax",
@@ -589,27 +589,27 @@
       "expr": "V₀ = Vmax − KM·(V₀/[S])",
       "where": [
        {
-        "sym": "pente",
+        "sym": "−KM",
         "text": {
-         "fr": "−KM",
-         "en": "−KM",
-         "de": "−KM"
+         "fr": "pente de la droite",
+         "en": "slope of the line",
+         "de": "Steigung der Geraden"
         }
        },
        {
-        "sym": "ordonnée à l’origine",
+        "sym": "Vmax",
         "text": {
-         "fr": "Vmax",
-         "en": "Vmax",
-         "de": "Vmax"
+         "fr": "ordonnée à l’origine (V₀/[S] = 0)",
+         "en": "y-intercept (V₀/[S] = 0)",
+         "de": "y-Achsenabschnitt (V₀/[S] = 0)"
         }
        },
        {
-        "sym": "abscisse à l’origine",
+        "sym": "Vmax/KM",
         "text": {
-         "fr": "Vmax/KM",
-         "en": "Vmax/KM",
-         "de": "Vmax/KM"
+         "fr": "abscisse à l’origine (V₀ = 0)",
+         "en": "x-intercept (V₀ = 0)",
+         "de": "x-Achsenabschnitt (V₀ = 0)"
         }
        }
       ],
@@ -692,12 +692,21 @@
          "de": "Wechselzahl: pro Enzymmolekül und Sekunde bei Sättigung umgesetzte Substratmoleküle; 1/kcat = Dauer eines Katalysezyklus"
         },
         {
-         "fr": "souvent 10² à 10⁴ s⁻¹",
-         "en": "often 10² to 10⁴ s⁻¹",
-         "de": "oft 10² bis 10⁴ s⁻¹"
+         "fr": "très variable (≈ 1 à > 10⁶ s⁻¹) ; médiane ≈ 10 s⁻¹ (le livre : 10² à 10⁴ s⁻¹)",
+         "en": "very variable (≈ 1 to > 10⁶ s⁻¹); median ≈ 10 s⁻¹ (the book: 10² to 10⁴ s⁻¹)",
+         "de": "sehr variabel (≈ 1 bis > 10⁶ s⁻¹); Median ≈ 10 s⁻¹ (laut Buch: 10² bis 10⁴ s⁻¹)"
         }
        ]
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours affirme que le kcat de la plupart des enzymes se situe entre 10² et 10⁴ s⁻¹. Une analyse de quelque 2 000 enzymes (Bar-Even et al., 2011) donne une médiane d’environ 10 s⁻¹ (et ≈ 10⁵ M⁻¹·s⁻¹ pour kcat/KM) : la majorité des enzymes sont plus lentes que ne le dit le livre.",
+       "en": "⚠ The course states that the kcat of most enzymes lies between 10² and 10⁴ s⁻¹. A survey of some 2,000 enzymes (Bar-Even et al., 2011) gives a median of about 10 s⁻¹ (and ≈ 10⁵ M⁻¹·s⁻¹ for kcat/KM): most enzymes are slower than the book says.",
+       "de": "⚠ Der Kurs gibt an, dass kcat der meisten Enzyme zwischen 10² und 10⁴ s⁻¹ liegt. Eine Auswertung von rund 2000 Enzymen (Bar-Even et al., 2011) ergibt einen Median von etwa 10 s⁻¹ (und ≈ 10⁵ M⁻¹·s⁻¹ für kcat/KM): Die meisten Enzyme sind langsamer, als das Buch sagt."
+      }
      },
      {
       "t": "formula",
@@ -741,7 +750,7 @@
      },
      {
       "t": "formula",
-      "expr": "V_A / V_B = (kcat/KM)_A / (kcat/KM)_B   (à [A] = [B])",
+      "expr": "V_A / V_B = (kcat/KM)_A / (kcat/KM)_B   ([A] = [B])",
       "where": [
        {
         "sym": "kcat/KM",
@@ -821,6 +830,15 @@
        }
       ],
       "log": true
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans le tableau du livre, la triose phosphate isomérase a kcat = 4,3 × 10³ s⁻¹ et KM = 4,7 × 10⁻⁴ M, ce qui donne kcat/KM ≈ 9 × 10⁶ M⁻¹·s⁻¹, et non les 2,4 × 10⁸ affichés. La valeur 2,4 × 10⁸ est juste si l’on prend le KM ≈ 1,8 × 10⁻⁵ M de la forme aldéhyde (non hydratée), seule utilisée par l’enzyme. De même, le texte place l’anhydrase carbonique entre 10⁸ et 10⁹ alors que le tableau indique 8,3 × 10⁷ (proche, mais en dessous).",
+       "en": "⚠ In the book’s table, triose phosphate isomerase has kcat = 4.3 × 10³ s⁻¹ and KM = 4.7 × 10⁻⁴ M, which gives kcat/KM ≈ 9 × 10⁶ M⁻¹·s⁻¹, not the 2.4 × 10⁸ shown. The value 2.4 × 10⁸ is right if one uses the KM ≈ 1.8 × 10⁻⁵ M of the (unhydrated) aldehyde form, the only one the enzyme uses. Likewise, the text puts carbonic anhydrase between 10⁸ and 10⁹ although the table gives 8.3 × 10⁷ (close, but below).",
+       "de": "⚠ In der Tabelle des Buchs hat die Triosephosphat-Isomerase kcat = 4,3 × 10³ s⁻¹ und KM = 4,7 × 10⁻⁴ M, was kcat/KM ≈ 9 × 10⁶ M⁻¹·s⁻¹ ergibt, nicht die angegebenen 2,4 × 10⁸. Der Wert 2,4 × 10⁸ stimmt mit dem KM ≈ 1,8 × 10⁻⁵ M der (nicht hydratisierten) Aldehydform, die das Enzym allein umsetzt. Ebenso stellt der Text die Carboanhydrase zwischen 10⁸ und 10⁹, obwohl die Tabelle 8,3 × 10⁷ angibt (nahe, aber darunter)."
+      }
      },
      {
       "t": "callout",
@@ -1127,7 +1145,7 @@
        "en": "Energy profile with and without enzyme",
        "de": "Energieprofil mit und ohne Enzym"
       },
-      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"40\" y1=\"260\" x2=\"580\" y2=\"260\"/><line class=\"s\" x1=\"40\" y1=\"260\" x2=\"40\" y2=\"20\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M60 180 L 120 180 C 200 180, 230 40, 300 40 C 370 40, 400 220, 480 220 L 560 220\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" stroke-dasharray=\"8 5\" d=\"M60 180 L 110 180 C 140 180, 150 200, 175 205 C 210 210, 225 130, 255 130 C 290 130, 300 175, 330 175 C 360 175, 370 120, 395 120 C 425 120, 440 220, 480 220\"/><text class=\"t\" x=\"285\" y=\"30\" font-size=\"13\">S‡</text><text class=\"t\" x=\"240\" y=\"122\" font-size=\"13\">ES‡</text><text class=\"t\" x=\"65\" y=\"170\" font-size=\"13\">E + S</text><text class=\"t\" x=\"500\" y=\"212\" font-size=\"13\">E + P</text><text class=\"tm\" x=\"160\" y=\"222\" font-size=\"12\">ES</text><text class=\"tm\" x=\"320\" y=\"192\" font-size=\"12\">EP</text><text class=\"t\" x=\"330\" y=\"60\" font-size=\"13\" data-k=\"k1\"></text><text class=\"t\" x=\"410\" y=\"140\" font-size=\"13\" data-k=\"k2\"></text><text class=\"tm\" x=\"5\" y=\"15\" font-size=\"12\">G</text><text class=\"tm\" x=\"420\" y=\"276\" font-size=\"12\" data-k=\"k3\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 280\" xmlns=\"http://www.w3.org/2000/svg\"><line class=\"s\" x1=\"40\" y1=\"260\" x2=\"580\" y2=\"260\"/><line class=\"s\" x1=\"40\" y1=\"260\" x2=\"40\" y2=\"20\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" d=\"M60 180 L 120 180 C 200 180, 230 40, 300 40 C 370 40, 400 220, 480 220 L 560 220\"/><path class=\"s\" fill=\"none\" stroke-width=\"3\" stroke-dasharray=\"8 5\" d=\"M60 180 L 110 180 C 140 180, 150 200, 175 205 C 210 210, 225 130, 255 130 C 290 130, 300 175, 330 175 C 360 175, 370 120, 395 120 C 425 120, 440 220, 480 220\"/><text class=\"t\" x=\"285\" y=\"30\" font-size=\"13\">S‡</text><text class=\"t\" x=\"240\" y=\"122\" font-size=\"13\">ES‡</text><text class=\"t\" x=\"65\" y=\"170\" font-size=\"13\">E + S</text><text class=\"t\" x=\"500\" y=\"212\" font-size=\"13\">E + P</text><text class=\"tm\" x=\"160\" y=\"222\" font-size=\"12\">ES</text><text class=\"tm\" x=\"320\" y=\"192\" font-size=\"12\">EP</text><text class=\"t\" x=\"320\" y=\"25\" font-size=\"13\" data-k=\"k1\"></text><text class=\"t\" x=\"60\" y=\"245\" font-size=\"12\" data-k=\"k2\"></text><text class=\"tm\" x=\"5\" y=\"15\" font-size=\"12\">G</text><text class=\"tm\" x=\"420\" y=\"276\" font-size=\"12\" data-k=\"k3\"></text></svg>",
       "labels": {
        "k1": {
         "fr": "sans enzyme : une seule haute barrière",
@@ -1251,6 +1269,34 @@
      "de": "Die Population des Übergangszustands hängt von ΔG‡ ab; mit ΔG‡ = ΔH‡ − TΔS‡ erhält man k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT), der Entropieterm hat also positives Vorzeichen."
     },
     "kind": "error"
+   },
+   {
+    "where": "§ Signification physique de kcat",
+    "claim": {
+     "fr": "Le kcat de la plupart des enzymes se situe entre 10² et 10⁴ s⁻¹.",
+     "en": "The kcat of most enzymes lies between 10² and 10⁴ s⁻¹.",
+     "de": "kcat der meisten Enzyme liegt zwischen 10² und 10⁴ s⁻¹."
+    },
+    "fix": {
+     "fr": "Les données compilées depuis (Bar-Even et al., Biochemistry 2011) donnent un kcat médian d’environ 10 s⁻¹ ; les valeurs de 10² à 10⁴ s⁻¹ sont au-dessus de la moyenne.",
+     "en": "Data compiled since then (Bar-Even et al., Biochemistry 2011) give a median kcat of about 10 s⁻¹; values of 10² to 10⁴ s⁻¹ are above average.",
+     "de": "Seither zusammengetragene Daten (Bar-Even et al., Biochemistry 2011) ergeben einen kcat-Median von etwa 10 s⁻¹; Werte von 10² bis 10⁴ s⁻¹ liegen über dem Durchschnitt."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "Tableau 5.1 / § critère kcat/KM",
+    "claim": {
+     "fr": "Triose phosphate isomérase : kcat 4,3 × 10³ s⁻¹, KM 4,7 × 10⁻⁴ M, kcat/KM 2,4 × 10⁸ ; anhydrase carbonique citée entre 10⁸ et 10⁹ M⁻¹·s⁻¹.",
+     "en": "Triose phosphate isomerase: kcat 4.3 × 10³ s⁻¹, KM 4.7 × 10⁻⁴ M, kcat/KM 2.4 × 10⁸; carbonic anhydrase cited between 10⁸ and 10⁹ M⁻¹·s⁻¹.",
+     "de": "Triosephosphat-Isomerase: kcat 4,3 × 10³ s⁻¹, KM 4,7 × 10⁻⁴ M, kcat/KM 2,4 × 10⁸; Carboanhydrase zwischen 10⁸ und 10⁹ M⁻¹·s⁻¹ genannt."
+    },
+    "fix": {
+     "fr": "4,3 × 10³ / 4,7 × 10⁻⁴ ≈ 9 × 10⁶ ; 2,4 × 10⁸ correspond au KM ≈ 1,8 × 10⁻⁵ M de la forme aldéhyde. Le tableau donne 8,3 × 10⁷ pour l’anhydrase carbonique, juste sous 10⁸.",
+     "en": "4.3 × 10³ / 4.7 × 10⁻⁴ ≈ 9 × 10⁶; 2.4 × 10⁸ corresponds to the KM ≈ 1.8 × 10⁻⁵ M of the aldehyde form. The table gives 8.3 × 10⁷ for carbonic anhydrase, just below 10⁸.",
+     "de": "4,3 × 10³ / 4,7 × 10⁻⁴ ≈ 9 × 10⁶; 2,4 × 10⁸ entspricht dem KM ≈ 1,8 × 10⁻⁵ M der Aldehydform. Die Tabelle gibt für die Carboanhydrase 8,3 × 10⁷ an, knapp unter 10⁸."
+    },
+    "kind": "inconsistency"
    }
   ]
  },
@@ -1331,12 +1377,13 @@
     }
    ],
    "explain": {
-    "fr": "Kinase = transférase ; carboxylase ATP-dépendante = ligase.",
-    "en": "Kinase = transferase; ATP-dependent carboxylase = ligase.",
-    "de": "Kinase = Transferase; ATP-abhängige Carboxylase = Ligase."
+    "fr": "Kinase = transférase ; carboxylase ATP-dépendante = ligase. Réponse tirée des connaissances générales (le livre ne le précise pas).",
+    "en": "Kinase = transferase; ATP-dependent carboxylase = ligase. Answer based on general knowledge (the book does not state it).",
+    "de": "Kinase = Transferase; ATP-abhängige Carboxylase = Ligase. Antwort aus allgemeinem Wissen (im Buch nicht angegeben)."
    },
    "id": "biochimie-weinman-05-0001",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -1423,12 +1470,13 @@
     }
    ],
    "explain": {
-    "fr": "V₀ : phase linéaire, sans réaction inverse, [S] connue.",
-    "en": "V₀: linear phase, no reverse reaction, known [S].",
-    "de": "V₀: lineare Phase, ohne Rückreaktion, bekanntes [S]."
+    "fr": "V₀ : phase linéaire, sans réaction inverse, [S] connue. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "V₀: linear phase, no reverse reaction, known [S]. Answer derived from the course (no answer key in the book).",
+    "de": "V₀: lineare Phase, ohne Rückreaktion, bekanntes [S]. Antwort aus dem Kurs abgeleitet (kein Lösungsschlüssel im Buch)."
    },
    "id": "biochimie-weinman-05-0003",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -1951,11 +1999,11 @@
     "de": "Reaktionen mit mehreren Substraten"
    },
    "type": "match",
-   "level": 2,
+   "level": 3,
    "prompt": {
-    "fr": "Associez chaque réaction à son mécanisme.",
-    "en": "Match each reaction with its mechanism.",
-    "de": "Ordnen Sie jeder Reaktion ihren Mechanismus zu."
+    "fr": "Associez chaque enzyme à la particularité de son mécanisme à deux substrats.",
+    "en": "Match each enzyme with the distinctive feature of its two-substrate mechanism.",
+    "de": "Ordnen Sie jedem Enzym das Merkmal seines Zwei-Substrat-Mechanismus zu."
    },
    "pairs": [
     {
@@ -1965,9 +2013,9 @@
       "de": "Lactatdehydrogenase (NADH dann Pyruvat)"
      },
      "right": {
-      "fr": "séquentiel ordonné",
-      "en": "ordered sequential",
-      "de": "geordnet sequenziell"
+      "fr": "séquentiel ordonné : le coenzyme se fixe obligatoirement en premier",
+      "en": "ordered sequential: the coenzyme must bind first",
+      "de": "geordnet sequenziell: das Coenzym bindet zwingend zuerst"
      }
     },
     {
@@ -1977,9 +2025,9 @@
       "de": "Kreatinkinase"
      },
      "right": {
-      "fr": "séquentiel aléatoire",
-      "en": "random sequential",
-      "de": "zufällig sequenziell"
+      "fr": "séquentiel aléatoire : l’un ou l’autre substrat peut se fixer d’abord",
+      "en": "random sequential: either substrate may bind first",
+      "de": "zufällig sequenziell: jedes der beiden Substrate kann zuerst binden"
      }
     },
     {
@@ -1989,9 +2037,9 @@
       "de": "Aspartat-Aminotransferase"
      },
      "right": {
-      "fr": "ping-pong",
-      "en": "ping-pong",
-      "de": "Ping-Pong"
+      "fr": "ping-pong via une enzyme portant un groupe amine (E–NH₃⁺)",
+      "en": "ping-pong via an enzyme carrying an amino group (E–NH₃⁺)",
+      "de": "Ping-Pong über ein Enzym mit Aminogruppe (E–NH₃⁺)"
      }
     },
     {
@@ -2001,19 +2049,20 @@
       "de": "Serinprotease (kovalente Katalyse)"
      },
      "right": {
-      "fr": "ping-pong",
-      "en": "ping-pong",
-      "de": "Ping-Pong"
+      "fr": "ping-pong via un intermédiaire acyl-enzyme (liaison covalente)",
+      "en": "ping-pong via a covalent acyl-enzyme intermediate",
+      "de": "Ping-Pong über ein kovalentes Acyl-Enzym-Intermediat"
      }
     }
    ],
    "explain": {
-    "fr": "Ping-pong : enzyme modifiée intermédiaire, pas de complexe ternaire.",
-    "en": "Ping-pong: modified enzyme intermediate, no ternary complex.",
-    "de": "Ping-Pong: modifiziertes Enzym als Zwischenstufe, kein ternärer Komplex."
+    "fr": "Ping-pong : enzyme modifiée intermédiaire, pas de complexe ternaire. Réponse tirée des connaissances générales (le livre ne le précise pas).",
+    "en": "Ping-pong: modified enzyme intermediate, no ternary complex. Answer based on general knowledge (the book does not state it).",
+    "de": "Ping-Pong: modifiziertes Enzym als Zwischenstufe, kein ternärer Komplex. Antwort aus allgemeinem Wissen (im Buch nicht angegeben)."
    },
    "id": "biochimie-weinman-05-0014",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -2151,12 +2200,13 @@
    },
    "answer": true,
    "explain": {
-    "fr": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT) : ΔS‡ > 0 donne un facteur > 1 (le livre écrit le signe à l’envers).",
-    "en": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): ΔS‡ > 0 gives a factor > 1 (the book writes the sign the wrong way).",
-    "de": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): ΔS‡ > 0 ergibt einen Faktor > 1 (das Buch hat das Vorzeichen falsch)."
+    "fr": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT) : ΔS‡ > 0 donne un facteur > 1 (le livre écrit le signe à l’envers). Réponse fondée sur la forme correcte de l’équation (voir erratum), pas sur le livre.",
+    "en": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): ΔS‡ > 0 gives a factor > 1 (the book writes the sign the wrong way). Answer based on the correct form of the equation (see erratum), not on the book.",
+    "de": "k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT): ΔS‡ > 0 ergibt einen Faktor > 1 (das Buch hat das Vorzeichen falsch). Antwort beruht auf der korrekten Form der Gleichung (siehe Erratum), nicht auf dem Buch."
    },
    "id": "biochimie-weinman-05-0018",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -2175,17 +2225,17 @@
     {
      "fr": "Elle abaisse l’énergie d’activation en offrant une autre voie réactionnelle.",
      "en": "It lowers the activation energy by offering another reaction path.",
-     "de": "Sie senkt die Aktivierungsenergie, indem sie einen anderen Reaktionsweg bietet."
+     "de": "Es senkt die Aktivierungsenergie, indem es einen anderen Reaktionsweg bietet."
     },
     {
      "fr": "Elle déplace l’équilibre vers les produits.",
      "en": "It shifts the equilibrium toward products.",
-     "de": "Sie verschiebt das Gleichgewicht zu den Produkten."
+     "de": "Es verschiebt das Gleichgewicht zu den Produkten."
     },
     {
      "fr": "Elle est complémentaire de l’état de transition plutôt que du substrat.",
      "en": "It is complementary to the transition state rather than to the substrate.",
-     "de": "Sie ist eher zum Übergangszustand als zum Substrat komplementär."
+     "de": "Es ist eher zum Übergangszustand als zum Substrat komplementär."
     },
     {
      "fr": "L’énergie nécessaire vient de l’hydrolyse d’ATP par l’enzyme.",
@@ -2236,6 +2286,145 @@
     "de": "Katalyse = Senkung von ΔG‡ durch Bindungsenergie, Gleichgewicht unverändert."
    },
    "id": "biochimie-weinman-05-0019",
+   "source": "gen"
+  },
+  {
+   "id": "biochimie-weinman-05-0020",
+   "chapter": {
+    "fr": "Classes d’enzymes et intérêt de leur étude",
+    "en": "Enzyme classes and why they matter",
+    "de": "Enzymklassen und Bedeutung ihrer Untersuchung"
+   },
+   "type": "qcm",
+   "level": 1,
+   "stem": {
+    "fr": "À propos du déroulement d’une réaction enzymatique et de l’intérêt des enzymes :",
+    "en": "About how an enzymatic reaction proceeds and why enzymes matter:",
+    "de": "Zum Ablauf einer Enzymreaktion und zur Bedeutung der Enzyme:"
+   },
+   "options": [
+    {
+     "fr": "La première étape est la formation d’un complexe stéréospécifique enzyme-substrat.",
+     "en": "The first step is the formation of a stereospecific enzyme–substrate complex.",
+     "de": "Der erste Schritt ist die Bildung eines stereospezifischen Enzym-Substrat-Komplexes."
+    },
+    {
+     "fr": "Le complexe ES sert à choisir le substrat et à l’orienter précisément.",
+     "en": "The ES complex serves to select the substrate and orient it precisely.",
+     "de": "Der ES-Komplex dient dazu, das Substrat auszuwählen und genau auszurichten."
+    },
+    {
+     "fr": "La transformation chimique a lieu avant la fixation du substrat.",
+     "en": "The chemical conversion takes place before substrate binding.",
+     "de": "Die chemische Umwandlung erfolgt vor der Substratbindung."
+    },
+    {
+     "fr": "Le dosage de certaines enzymes plasmatiques aide au diagnostic et au pronostic.",
+     "en": "Assaying some plasma enzymes helps diagnosis and prognosis.",
+     "de": "Die Bestimmung bestimmter Plasmaenzyme hilft bei Diagnose und Prognose."
+    },
+    {
+     "fr": "Les mécanismes enzymatiques ont d’abord été établis par la cristallographie, la cinétique n’étant venue qu’ensuite.",
+     "en": "Enzyme mechanisms were first established by crystallography, with kinetics coming only later.",
+     "de": "Enzymmechanismen wurden zuerst durch Kristallographie aufgeklärt, die Kinetik kam erst danach."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Étape 1 : complexe ES.",
+     "en": "Step 1: ES complex.",
+     "de": "Schritt 1: ES-Komplex."
+    },
+    {
+     "fr": "Sélection stérique et orientation.",
+     "en": "Steric selection and orientation.",
+     "de": "Sterische Auswahl und Ausrichtung."
+    },
+    {
+     "fr": "L’activation catalytique se fait au sein du complexe, donc après la fixation.",
+     "en": "Catalytic activation occurs within the complex, hence after binding.",
+     "de": "Die katalytische Aktivierung erfolgt im Komplex, also nach der Bindung."
+    },
+    {
+     "fr": "Activités enzymatiques tissulaires ou plasmatiques en pathologie.",
+     "en": "Tissue or plasma enzyme activities in disease.",
+     "de": "Gewebe- oder Plasmaenzymaktivitäten bei Erkrankungen."
+    },
+    {
+     "fr": "C’est l’inverse : la cinétique d’abord, puis l’approche structurale.",
+     "en": "It is the reverse: kinetics first, then the structural approach.",
+     "de": "Umgekehrt: zuerst Kinetik, dann der strukturelle Ansatz."
+    }
+   ],
+   "explain": {
+    "fr": "Réaction enzymatique : fixation stéréospécifique (choix + orientation) puis activation catalytique dans le complexe.",
+    "en": "Enzymatic reaction: stereospecific binding (selection + orientation) then catalytic activation within the complex.",
+    "de": "Enzymreaktion: stereospezifische Bindung (Auswahl + Ausrichtung), dann katalytische Aktivierung im Komplex."
+   },
+   "source": "gen"
+  },
+  {
+   "id": "biochimie-weinman-05-0021",
+   "chapter": {
+    "fr": "V₀ en fonction de [S] et de [E] ; le complexe ES",
+    "en": "V₀ as a function of [S] and [E]; the ES complex",
+    "de": "V₀ in Abhängigkeit von [S] und [E]; der ES-Komplex"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Un sérum contient 45 U d’une enzyme (1 U = 1 µmol de substrat transformé par minute). Exprimez cette activité en nanokatals (1 kat = 1 mol/s).",
+    "en": "A serum contains 45 U of an enzyme (1 U = 1 µmol of substrate converted per minute). Express this activity in nanokatals (1 kat = 1 mol/s).",
+    "de": "Ein Serum enthält 45 U eines Enzyms (1 U = 1 µmol umgesetztes Substrat pro Minute). Geben Sie diese Aktivität in Nanokatal an (1 kat = 1 mol/s)."
+   },
+   "answer": 750,
+   "unit": "nkat",
+   "tol": 0.01,
+   "steps": {
+    "fr": "45 µmol/min = 45 × 10⁻⁶ mol / 60 s = 7,5 × 10⁻⁷ mol/s = 750 nkat.",
+    "en": "45 µmol/min = 45 × 10⁻⁶ mol / 60 s = 7.5 × 10⁻⁷ mol/s = 750 nkat.",
+    "de": "45 µmol/min = 45 × 10⁻⁶ mol / 60 s = 7,5 × 10⁻⁷ mol/s = 750 nkat."
+   },
+   "explain": {
+    "fr": "1 U ≈ 16,7 nkat. Le livre définit l’unité de façon plus vague (voir erratum). Réponse tirée des connaissances générales (le livre ne le précise pas).",
+    "en": "1 U ≈ 16.7 nkat. The book defines the unit more loosely (see erratum). Answer based on general knowledge (the book does not state it).",
+    "de": "1 U ≈ 16,7 nkat. Das Buch definiert die Einheit ungenauer (siehe Erratum). Antwort aus allgemeinem Wissen (im Buch nicht angegeben)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "biochimie-weinman-05-0022",
+   "chapter": {
+    "fr": "kcat/KM : spécificité, efficacité et perfection cinétique",
+    "en": "kcat/KM: specificity, efficiency and kinetic perfection",
+    "de": "kcat/KM: Spezifität, Effizienz und kinetische Perfektion"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Une enzyme a kcat = 3,0 × 10³ s⁻¹ et KM = 2,0 × 10⁻⁵ M. Calculez kcat/KM (M⁻¹·s⁻¹).",
+    "en": "An enzyme has kcat = 3.0 × 10³ s⁻¹ and KM = 2.0 × 10⁻⁵ M. Calculate kcat/KM (M⁻¹·s⁻¹).",
+    "de": "Ein Enzym hat kcat = 3,0 × 10³ s⁻¹ und KM = 2,0 × 10⁻⁵ M. Berechnen Sie kcat/KM (M⁻¹·s⁻¹)."
+   },
+   "answer": 150000000.0,
+   "unit": "M⁻¹·s⁻¹",
+   "tol": 0.02,
+   "steps": {
+    "fr": "kcat/KM = 3,0 × 10³ / 2,0 × 10⁻⁵ = 1,5 × 10⁸ M⁻¹·s⁻¹.",
+    "en": "kcat/KM = 3.0 × 10³ / 2.0 × 10⁻⁵ = 1.5 × 10⁸ M⁻¹·s⁻¹.",
+    "de": "kcat/KM = 3,0 × 10³ / 2,0 × 10⁻⁵ = 1,5 × 10⁸ M⁻¹·s⁻¹."
+   },
+   "explain": {
+    "fr": "Valeur dans la zone 10⁸–10⁹ M⁻¹·s⁻¹ : l’enzyme est limitée par la diffusion, proche de la perfection cinétique.",
+    "en": "A value in the 10⁸–10⁹ M⁻¹·s⁻¹ range: the enzyme is diffusion-limited, close to kinetic perfection.",
+    "de": "Ein Wert im Bereich 10⁸–10⁹ M⁻¹·s⁻¹: Das Enzym ist diffusionslimitiert, nahe der kinetischen Perfektion."
+   },
    "source": "gen"
   }
  ]

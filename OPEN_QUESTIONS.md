@@ -455,3 +455,658 @@ None.
 - §16.6 caloric test — book mentions only warm water; clinically warm and cold irrigations are compared (ice water for brain-death testing). Not wrong as stated, so no erratum; could be added as a tip if wanted.
 - §16.5 — book mentions only the lateral vestibulospinal tract (the medial tract also exists). Omission, not an error; left as is.
 - none (physio-16-0017 recomputed in Python: 90 − 30 = 60°, agrees)
+
+
+# Earlier book chapters (extension audit)
+
+## anatomie-qcm-01 — L’ostéologie (partie I)
+
+- Rachis Q1 D (lamina orientation): the key accepts "lames orientées en bas et en dehors", which the lesson repeats. Many references describe the laminae as running backwards and medially and sloping down ("en bas et en arrière"). The term depends on the course's convention. Options: (a) leave; (b) add an "imprecise" erratum. Recommendation: (a), since it rests only on the key and French course conventions vary.
+- Os coxal Q3 E: the key accepts the obturator foramen as bounded by "the cranial and caudal pubic rami" alone. It is actually framed by the pubis and the ischium (ischiopubic ramus). The lesson and new item 0036 state the full version. Options: leave, or add an "imprecise" erratum. Recommendation: add the erratum only if the coordinator wants stricter coverage. The statement is incomplete rather than false.
+- Crâne Q9 E (foramen lacerum "posterior to" the foramen spinosum, key true): the two lie at roughly the same coronal level (lacerum medial). Not used in the lesson or items. Recommendation: leave.
+
+## anatomie-qcm-02 — Généralités en anatomie (partie I)
+
+- Spine QCM 6 D / 9 C — the book keys the laminae as "orientées en bas et en dehors" (and "en bas et en dedans" false). Anatomically the laminae run backwards and medially from the pedicles to meet at the spinous process, so "en dehors" may refer to the direction the lamina's surface faces rather than its course. Options: (a) keep the course wording (current lesson S12.1); (b) add an erratum. Recommendation: keep (a), no erratum, since the book's intended meaning cannot be settled from the text; could add "selon le cours" if a reviewer prefers.
+- Joints QCM 8 E erratum (double ellipsoid = 1 degree of freedom) is kept as "imprecise" because the lesson's example is the knee; if the course meant another bicondylar joint, the wording could be softened further.
+none (low-confidence blind guess that matched the key: anatomie-qcm-02-0025, Sucquet canals vs Masson glomus)
+
+## anatomie-qcm-03 — Généralités en anatomie (partie II)
+
+- QCM 15 C keys "les muscles biceps sont des muscles digastriques… en parallèle" true, while QCM 3 A defines a digastric as two bellies in series. This is consistent if "digastrique" just means "two-bellied". Options: (a) leave as is (current; lesson separates digastric-in-series from biceps-in-parallel); (b) add an inconsistency erratum. Recommendation: (a).
+- Cross-unit note: this unit's key (QCM 3 C false, 17 D true) supports the erratum added in anatomie-qcm-02 (Muscles QCM 5 C: tendon receptors do not report muscle stretch).
+
+## anatomie-qcm-04 — Le système cardiovasculaire (partie I)
+
+- Heart QCM 12 B: the key says the right coronary does not "give two branches" (only the left divides). Classical French descriptions have the RCA end by dividing into posterior interventricular and retroventricular branches. Options: (a) leave (course simplification; lesson only says the RCA ends in the posterior IV sulcus); (b) add an imprecise erratum. Recommendation: (a).
+- Heart QCM 6 C: the key accepts cusp faces "axiale et septale"; classical wording is axial and parietal (ventricular) faces ("septal" is the name of a tricuspid cusp). Lesson only mentions the axial face. Options: leave / add imprecise erratum. Recommendation: leave (uncertain terminology).
+- Cave QCM 5: the correction lists "E : T9" though QCM 5 has only four propositions (A–D) — orphan line, probably a misplaced fragment. No teaching impact; not recorded as erratum. Recommendation: leave.
+
+## anatomie-qcm-05 — Le système cardiovasculaire (partie II)
+
+- QCM 6 D / 14 B: the key accepts "trois valves" (pulmonary) and "deux valves" (mitral), while part I insists that cusps (cuspides) and valvules are different words. Loose wording, not a factual error. Options: leave / add imprecise erratum. Recommendation: leave.
+- QCM 17 (E) erratum: L4–L5 disc is within normal variation (16 % in one cadaveric series), so `imprecise` is borderline. Options: keep (current) / remove. Recommendation: keep — "around L4" is the usual landmark. Note: anatomie-qcm-04 states the bifurcation "vers L4–L5" without an erratum (the part I source says L4–L5, not "disc"); left as is.
+
+## anatomie-qcm-06 — Le système nerveux (partie I)
+
+- Cervelet Q3 D / Q5 D — the book says the foramen magnum transmits the spinal cord, not the brainstem. Gray's-type texts say the medulla oblongata passes through it, because the medulla–cord junction lies at that level. Options: (a) add an erratum (kind imprecise); (b) leave it as a matter of convention. Recommendation: (b). The lesson now states where the junction lies and what the book says; no item tests the point.
+- Cervelet Q1 B correction ("horizontal sulcus responsible for tone") and voies Q10 correction ("B: si", which goes with C): these look like justifications attached to the wrong letter in the conversion. Not recorded as errata. Recommendation: ignore.
+
+## anatomie-qcm-07 — Le système nerveux (partie II)
+
+- QCM 55 E — the key says the globus pallidus is NOT of telencephalic origin (diencephalic, in classical French teaching; the lesson tree says "selon ce cours"). Current developmental biology mostly places the pallidum in the subpallial telencephalon (medial ganglionic eminence), and some versions of anatomical terminology list it under the diencephalon. Options: (a) erratum, kind imprecise/outdated; (b) keep it as the course's convention. Recommendation: (b), with the "selon ce cours" wording kept. Not checked online.
+- QCM 40 A / 46 A vs QCM 52 A — the foramen magnum is given as the brainstem–cord junction (consistent with part I). No action needed; noted only for consistency with the open question in anatomie-qcm-06.
+
+## anatomie-qcm-08 — Le membre thoracique (I) : de l’épaule à la main
+
+- Ceinture Q10C — the key counts "the coracoid gives insertion to 2 ligaments and pectoralis minor" false, and its justification is just the word "Coracoïde" — Options: (a) false because the list is incomplete (short head of biceps, coracobrachialis, coracohumeral and coraco-acromial ligaments); (b) a garbled justification for a different proposition. Recommendation: treat as (a). The lesson now says "notamment"; no erratum added.
+- Arthrologie Q6A — the key counts "MCPs are not the only joints whose collateral ligaments attach off the axis" true. Q5B ("pas pour les MP") and Q7C (IP collaterals on the axis) suggest only the MCPs are off-axis. Options: it refers to joints outside the hand, or it is a key error. Recommendation: leave it (the lesson teaches MCP off-axis / IP on-axis); a tutor should check.
+- Coude Q13C (brachioradialis as a shunt muscle) — the existing erratum is kept as "key", but it is debatable rather than a clear error. It could be downgraded to "imprecise".
+
+## anatomie-qcm-09 — Le membre thoracique (II) : révision transversale
+
+- QCM 59 ("nerfs provenant des faisceaux médial et latéral", key ACD) — the ulnar nerve comes only from the medial cord and the musculocutaneous only from the lateral cord. Options: read the stem as "from the medial or the lateral cord" (key OK) or as "from both" (only A true). Recommendation: no erratum; the wording is ambiguous. The lesson states each nerve's cord explicitly.
+- QCM 49 A (the glenoid "faces forward and upward", counted true) — this leaves out the main lateral orientation, like the glenoid erratum in anatomie-qcm-08. Recommendation: no erratum (incomplete rather than wrong); the lesson gives lateral + up + forward.
+- QCM 96 B (EPB origin not more distal than EPL, counted false) — classical descriptions place both in the middle third of the forearm. Recommendation: keep the lesson's "selon le corrigé" wording; a tutor should check.
+
+## anatomie-qcm-10 — Le rachis (I) : colonne, cou, thorax et diaphragme
+
+- Joints QCM 2 A (keyed true), lesson §Disc: “cartilage covers the cribriform area AND the marginal ring”. Most descriptions say the hyaline end-plate covers only the central cribriform area, while the marginal ring (ring apophysis) is bare bone that anchors the annulus. Options: add an imprecise erratum / leave. Recommendation: add an erratum if a second reviewer agrees. I left it, because French course wording varies.
+- Neck-muscle QCM 6 E (splenius on the spinous processes C4–T4): classically, splenius arises from the lower nuchal ligament and C7–T3/T6. This is borderline, so I recorded no erratum.
+- IVC opening T8 vs T9 (existing key erratum): French texts often give T9 or T8–T9. Keep it as is, or downgrade the kind to imprecise. Recommendation: keep.
+- Facts used are standard anatomy from memory. No time-sensitive values were involved, so I did no web check.
+
+## anatomie-qcm-11 — Le rachis (II) : vertèbres, thorax et révision
+
+- Unit title: the job lists unit 11 with an empty title, and the source’s first heading is blank. The real title is “Le rachis Partie II”. The output title fields were not changed, because this is a coordinator/metadata matter. Recommendation: the coordinator sets the unit title.
+- QCM 50 D (keyed true): “the fused 7th–10th cartilages bound the infrasternal angle”. The 7th cartilage reaches the sternum and is not fused, so the statement is slightly imprecise. Recommendation: leave it; the lesson already says “8–10 fused, together with the 7th”.
+- QCM 11 E and 32 E are both keyed true: the thoracic inferior facets face “down and inward” in one and “forward and inward” in the other. These are compatible descriptions, so no erratum.
+- IVC opening: the lesson table gives T8–T9, and this unit gives no level (unit 10’s course says T9). Recommendation: keep.
+- Facts are standard anatomy from memory. No time-sensitive values, so I did no web check.
+- anatomie-qcm-11-0007 — slightly ambiguous (C2 spine is palpable before C7), but "très saillante" points to C7 (vertebra prominens); blind answer matched the key, left unchanged.
+
+## anatomie-qcm-12 — Le membre pelvien (partie I)
+
+- Vascularisation QCM 6 B: "the tibial artery forms an anastomosis giving 4 interosseous arteries" is keyed true. It does not match standard anatomy, and the book gives no text explaining it. Options: add an erratum / leave out. Recommendation: leave out (the meaning is unclear and the lesson and items do not use it).
+- Knee QCM 11 E and QCM 14 E: the correction notes ("épicondyle médial", "extension") cannot be understood, but the keys agree with anatomy. Recommendation: no erratum.
+- Innervation QCM 9 C: the nerf musculo-cutané interne is keyed as supplying the middle of the front of the leg, which is doubtful. It is not used in the lesson or items. Recommendation: leave.
+
+## anatomie-qcm-13 — Le membre pelvien (partie II) : ostéologie et synthèse
+
+- QCM 79 B: "deltoid stretched between the medial malleolus and the navicular" is keyed false. The existing erratum calls it a key error, but the statement may be counted false only because it is incomplete (it leaves out the talus and calcaneus). Options: keep kind key / change to imprecise. Recommendation: change to imprecise if the coordinator prefers caution. I left it as key.
+- QCM 78 E: "the ACL is an interosseous ligament" is keyed false; some French texts do call the cruciates interosseous ligaments. It is not used in the items. Recommendation: no erratum.
+
+## anatomie-qcm-14 — Le crâne et la face
+
+- Face, correction of QCM 2 C: the reason given for why "the frontal squama is horizontal" is false is "Processus maxillaire", which does not fit that proposition (the squama is vertical). The key (false) is right. Options: (a) leave it; (b) add an inconsistency erratum. Recommendation: (a). The answer is unaffected and the lesson already teaches that the squama is vertical.
+- Facts used from memory, not checked online: fontanelle closure ages (≈ 2 months and ≈ 18 months, already in the lesson); TA processes of the zygomatic bone; drainage of the sphenoidal sinus.
+
+## anatomie-qcm-15 — Les questions à enchaînement : révision globale
+
+- Q1 facet orientation (apex down): I kept the erratum, based on standard descriptions (Rouvière/Gray). Not checked online. If the coordinator prefers, it can be downgraded, because the key letter (B) is still the only possible match by elimination.
+- Q77 (key AB): a strict reading would accept only B (superficial fibular). Recommendation: keep it as an "imprecise" erratum, not "key", because the book's grouping of the fibular nerves as everting and laterally rotating is a common teaching simplification.
+
+## biocell-favro-01 — Introduction à la cellule
+
+- Source conversion: the "five axioms" of cell theory are announced but only three appear in the converted text (first two missing). The lesson's five-point list uses the standard axioms; recommend a coordinator check of the original page if possible.
+- Influenza "8 RNA fragments" holds for influenza A/B only (C/D have 7) — left without erratum as the course clearly means the common flu viruses; recommendation: leave.
+
+## biocell-favro-02 — La membrane plasmique
+
+- §13 c) Pinocytose: the book's example (lipid droplets) and Fig. 13.3 (droplet "passing into the cytosol" through a thin channel) do not match the usual definition (fluid-phase uptake into vesicles). The lesson keeps the book's example. Options: (a) leave as is; (b) add an "imprecise" erratum. Recommendation: (b), if the coordinator can confirm the figure from the original page (the figure text is OCR).
+- Corrigé QCM 8 says fluidity is "proportional" to unsaturation and "inversely proportional" to the number of carbons. The trend is right, but "proportional" is too strong. Left without an erratum (minor). Recommendation: leave.
+
+## biocell-favro-03 — Le cytosquelette
+
+- Corrigé QCM 13 B marks "un doublet central" for the axoneme's central pair as true. Strictly speaking, the central pair is two separate complete MTs, not a doublet. Option: add an "imprecise" erratum. Recommendation: leave it, because "doublet central" is common loose usage in French courses, and the lesson already teaches "2 MT centraux complets".
+- The book gives actin as ~20 % of protein in muscle cells. Some textbooks say ~10 %. I kept the book's figure because I could not settle it from the source.
+
+## biocell-favro-04 — Le système endomembranaire
+
+- QCM 13 A (keyed true): clathrin "impliquée dans … l'exocytose". This holds only for regulated secretory granules forming at the TGN. Options: leave it, or add an imprecise erratum. Recommendation: leave it. It is consistent with the book's note and not wrong.
+- SNARE "20 groupes" and Rab "plus de 30 membres": both are low next to current counts (~35 mammalian SNAREs, ~60 Rabs). "Plus de 30" is literally true. Recommendation: leave them unless the coordinator wants outdated-count errata. Not verified online.
+
+## biocell-favro-05 — Mitochondries et péroxysomes
+
+- §41 2.d "catabolisme des purines (xanthine-oxydase)" listed as a peroxisomal function — in humans xanthine oxidoreductase is mainly cytosolic (peroxisomal localisation reported in rat liver). Options: leave as is / add an "imprecise" erratum. Recommendation: leave (evidence mixed, from memory, not verified online).
+- §40.3 cardiolipin said to be made by converting imported PC/PS — actually made from imported phosphatidic acid via PG. Options: leave / add erratum. Recommendation: leave (the book's wording is vague rather than wrong).
+
+## biocell-favro-06 — Noyau interphasique
+
+- Corrigé QCM 12A / §51.1: "150 à 200 copies du gène 45S par génome diploïde". Textbooks (Alberts, from memory) give about 200 copies per haploid genome. Wikipedia's rDNA page (checked online) gives about 560 copies in total, without saying whether that is per haploid or diploid genome. Copy number also varies a lot between people. Options: add an "imprecise" erratum (per haploid, ~400 per diploid cell) / leave as is. Recommendation: leave it, because the variation is large and the sources don't settle it. The lesson keeps the book's figure "150 à 200 copies".
+- §46.2: "80 à 90 % de l'ADN nucléaire est sous forme d'hétérochromatine" (and QCM 3E keyed true). Some references describe heterochromatin as a much smaller fraction in a typical cell. Options: erratum / leave. Recommendation: leave (lesson already says "le cours indique…"). Not verified online.
+- §44: nucleus absent "only" in red cells (platelets and cornified keratinocytes also lack one). This is a minor simplification. Recommendation: leave.
+
+## biocell-favro-07 — Jonctions cellulaires et molécules d'adhésion
+
+- Fiche 63 §3 "fixation forte des lymphocytes" in a passage otherwise about leucocytes — slip or deliberate? Lymphocytes are leucocytes, so not false — recommendation: no erratum (lesson says leucocytes).
+- Tableau 59 lists "Vinculine" twice and omits filamine for focal contacts — probably conversion/layout noise — recommendation: no erratum (lesson follows the text: taline, vinculine, α-actinine, filamine).
+- Corrigé QCM 5C treats focal contacts as "maculas", which the course text never states — recommendation: leave (lesson table already says macula; plausible).
+
+## biocell-favro-08 — Matrice extracellulaire
+
+- Fiche 70 §2 laminin chains "5 α, 3 β, 3 γ" (kept, lesson says "le cours cite") — current sources list 5 α, 4 β (β4 poorly characterised) and 3 γ — recommendation: leave, no erratum.
+- Fiche 70 §1b plasma fibronectin "the only isoform that does not form fibrils" — plasma fibronectin can be built into tissue matrix fibrils — recommendation: leave (course simplification), or add an "imprecise" erratum if the coordinator wants it.
+- Fiche 67 §3 osteoblasts/chondroblasts described as fibroblasts "called" osteoblasts/chondroblasts in bone/cartilage — they are distinct cell types; the lesson already says "leurs équivalents" — recommendation: no erratum.
+- Fiche 68 §2a aggrecan: "two link proteins per aggrecan" (lesson says "stabilised by link proteins") — recommendation: leave.
+
+## biocell-favro-09 — Communications cellulaires
+
+- Fiche 76 §3: gases said to act "without any receptor" (soluble guanylate cyclase is in effect the NO receptor). Options: leave / add an "imprecise" erratum. Recommendation: leave (standard teaching simplification, consistent with the book's own key 5A).
+- Fiche 76 §4: antihistamines said to "cure" allergic symptoms (they relieve symptoms, they do not cure). Options: leave / erratum. Recommendation: leave; the lesson already says "against allergic symptoms".
+
+## biocell-favro-10 — Cycle cellulaire et mitose
+
+- Fiche 83 §1: mitosis is said to have 6 phases including cytokinesis, but the book's own remark says karyokinesis (= mitosis proper) precedes cytokinesis. Strictly, M phase = mitosis + cytokinesis. Options: leave / add an "imprecise" erratum. Recommendation: leave (common French teaching convention, and the exams use it).
+- Fiche 87 §1c: condensin said to be cytoplasmic in interphase. That is true of condensin I only; condensin II is nuclear. Options: leave / erratum. Recommendation: leave (the book does not distinguish the two condensins at this level).
+- Fiche 83 §2: S phase 10–12 h in a cultured human cell (textbooks often give ~8 h). Options: leave / erratum. Recommendation: leave (cell-line dependent, not checked online).
+
+## biocell-favro-11 — Méiose
+
+- none
+
+## biocell-favro-12 — Régulation du cycle cellulaire
+
+- QCM 12 key (only cyclin A–Cdk2 active in S) — cyclin E–Cdk2 is still active at the G1/S transition/early S. Options: add an "imprecise" erratum, or leave as the course's simplified table. Recommendation: leave (key consistent with the course table; no item depends on it now that 0006 was rewritten).
+
+## biocell-favro-13 — Apoptose
+
+- none
+
+## biochimie-weinman-01 — Chapitre 1 — Aminoacides, peptides et protéines
+
+- §Protéines transmembranaires (lesson S12, item 0028) — the book calls single-pass proteins "monotopiques" (e.g. receptors). In IUPAC/international usage, "monotopic" means attached to one leaflet without crossing, and single-pass = "bitopic"; the book's sense is, however, common in French courses. Options: (a) leave as is; (b) add a `tip` (not erratum) noting the international usage; (c) record an erratum. Recommendation: (b).
+- §Ponts disulfure ("absents dans les protéines intracellulaires") — lesson already says "pratiquement absents"; strictly, stable disulfides are rare in the cytosol but present in ER/lysosomal/extracellular-domain proteins. Recommendation: leave (no erratum) unless the coordinator wants an "imprecise" entry.
+
+## biochimie-weinman-02 — Chapitre 2 — Nucléotides et acides nucléiques
+
+- none
+
+## biochimie-weinman-03 — Chapitre 3 — Glucides et glycoconjugués
+
+- §2 glyceraldehyde specific rotation ±13.5° — reference values differ between sources (values around +8.7° up to ~+14° appear depending on conditions); a quick web search did not settle it. Options: leave as the book gives it / add an imprecision erratum. Recommendation: leave it (it is not a teaching point; only the sign matters).
+- Facts from memory, not verified online: measured fructose tautomer percentages (≈ 70 % β-pyranose, 20–30 % β-furanose); syndecan GAG composition; keratan sulfate tissue distribution; LPS/endotoxic shock vs TSS.
+
+## biochimie-weinman-04 — Chapitre 4 — Lipides et membranes cellulaires
+
+- none
+
+## biochimie-weinman-05 — Chapitre 5 — Cinétique enzymatique
+
+- §9 Eyring erratum — the book's formulas survive only as OCR picture text ("S‡ = S° e –ΔH/RT", "k = Qe –ΔS/R e –ΔH/RT"). Options: (a) keep as an "error" erratum (a minus sign added twice is unlikely to be OCR noise, and the ΔH-for-ΔG swap is repeated); (b) remove it as possible conversion noise. Recommendation: (a) keep, but if anyone has the printed p. 103 at hand, confirm the sign of the ΔS‡ term.
+
+## biochimie-weinman-06 — Stratégies moléculaires de la catalyse enzymatique
+
+- none
+
+## biochimie-weinman-07 — Mécanismes de régulation de l’activité enzymatique
+
+- none
+
+## biochimie-weinman-08 — Métabolisme du glucose : glycolyse, pentoses phosphate, glycogène, gluconéogenèse
+
+- §14 formula: the book puts "+ 2 H⁺" on the product side with 6 H₂O (Stryer-style convention; Lehninger writes 2 H⁺ on the substrate side with 4 H₂O). Proton/water counts depend on the ionisation convention, and the source line is picture-text OCR — left as is. Recommendation: keep.
+
+## biochimie-weinman-09 — Métabolisme des acides gras : β-oxydation et biosynthèse
+
+- none
+
+## biochimie-weinman-10 — Métabolisme des acides aminés : désamination oxydative et devenir des squelettes carbonés
+
+- §Uréogenèse, overall urea-cycle equation: the products line exists only as garbled picture text ("2 P +AMP + 2 PP + fumarate i i"); it might read "2 PPi" (would be wrong; correct is AMP + PPi, as the lesson shows). Options: (a) add an erratum, (b) ignore as OCR noise. Recommendation: (b) — not recorded, the lesson already gives the correct balance.
+- Figure 10.3B picture text labels the PLP lysine "Lys 268" while the text says Lys 258 (258 is correct for AAT). Figure OCR only → not recorded.
+
+## biochimie-weinman-11 — Cycle de l’acide citrique
+
+- §Cycle du glyoxylate, overall balance "2 acétyl CoA + NAD⁺ + 2 H₂O → succinate + 2 CoA + NADH + H⁺": with succinate as the dianion, strict charge/H balance needs 3 H⁺; with the book's (Stryer-style) convention it is as written. Options: (a) erratum, (b) leave. Recommendation: (b) — a proton-bookkeeping convention, not a teaching error; left unchanged.
+- Figure 11.3 picture text labels the citrate synthase residues "His 230 / His 274 / Asp 375" (literature: His274, His320, Asp375); figure OCR only, lesson gives no residue numbers → not recorded.
+- Glyoxylate-cycle paragraph cites "Figure 11.6" (should be 11.7) — figure reference only, not reproduced in the output → not recorded.
+
+## biochimie-weinman-12 — Phosphorylation oxydative
+
+- §Origine du NADH (source p. 242): the book says cytosolic NADH "de la glycolyse anaérobie" is shuttled into mitochondria — probably the pathway name ("anaerobic" = O₂-independent glycolysis), not a claim about anoxia. Options: (a) leave as is (lesson already says just "glycolyse"); (b) add an imprecise erratum. Recommendation: (a).
+- ATP synthase nomenclature: the book uses bacterial names (central stalk γε, δ in the peripheral stalk) while describing the bovine enzyme (mitochondrial central stalk γδε, OSCP in the peripheral stalk). Options: leave (standard textbook simplification) or add a tip callout. Recommendation: leave.
+
+## biochimie-weinman-13 — Photosynthèse et cycle de Calvin
+
+- §Bactéries pourpres (source p. 266): QA → QB transfer "en 17 à 25 ms". Measured QA⁻→QB times in purple-bacterial reaction centres are in the microsecond range (≈ 10–200 µs), so "ms" may be a unit error for µs. I could not confirm a value for R. viridis online. Options: (a) leave it out (current state: the lesson gives no QB time); (b) add an erratum "probably µs". Recommendation: (a) unless someone can check a primary source.
+- §PS I cyanobactéries: "11 sous-unités, 43 hélices α" match the older 4 Å structure; the 2.5 Å structure (2001) has 12 subunits (PsaX added). Options: leave or add an imprecise erratum. Recommendation: leave (minor detail, not examinable).
+- §Photorécepteurs: the book lists phéophytines among the accessory light-absorbing pigments, but pheophytin works mainly as an electron carrier in the reaction centre. Options: leave or add an imprecise erratum. Recommendation: leave for now; a coordinator could add a short tip.
+
+## biochimie-weinman-14 — Intégration et régulation du métabolisme énergétique
+
+- none
+
+## biochimie-weinman-15 — Biosynthèse des aminoacides
+
+- Cystathionine α-lyase erratum rests on figure text only; if the coordinator applies the physiology "no errata from picture text" rule to all books, remove it (entry + §4 callout). Recommendation: keep (Greek letters in this book's figure OCR are reliable elsewhere).
+
+## biochimie-weinman-16 — Biosynthèse des nucléotides
+
+- none
+
+## biochimie-weinman-17 — Biosynthèse des lipides membranaires et des stéroïdes
+
+- Statins: the book calls them structural analogues of mevalonate. Many texts say they mimic HMG-CoA, the substrate (competitive with HMG-CoA). Lehninger describes a resemblance to mevalonate, so I left it unchanged with no erratum. Options: leave it, or add a lesson note "competitive with HMG-CoA". Recommendation: leave it.
+- "Tous les leukotriènes sont des agents contracturants": LTB₄ is mainly chemotactic and only weakly contractile. I left the book's statement as it is. Recommendation: no erratum unless a reviewer wants one.
+
+## biochimie-weinman-18 — Réplication du DNA
+
+- none
+
+## biochimie-weinman-19 — Biosynthèse du RNA
+
+- none
+
+## biochimie-weinman-20 — Biosynthèse des protéines
+
+- (coordinator) 0008 tol 0 → 0.004: the app treats tol 0 as the 2 % default, so 0 would have widened the margin; 0.004 accepts 201.2–202.8 and rejects 200/204.
+- none. (Remark, not an open question: 20-0008 accepted 202 = 51×2 + 50×2 as the stored steps explain; the "4 bonds per residue" convention would give 204, outside tol 0.004, but the prompt's "au minimum … en négligeant l’initiation" makes 202 the intended answer.)
+
+## biochimie-weinman-21 — Oxygène : transport et mise en réserve
+
+- §Évolution des gènes de globine — the book says the δ duplication is the most recent globin duplication. The Gγ/Aγ duplication (anthropoid primates) is probably more recent, and β/δ looks pre-eutherian. Options: (a) leave as the book's statement (current); (b) add an "imprecise" erratum. Recommendation: (a) unless a reviewer confirms with a recent phylogeny; not verified online.
+- Hb chains "lack the last six residues of myoglobin" (book, §Hémoglobines): α has 141 and Mb 153 residues, so the gap is not simply the last six (there are internal gaps too). The lesson only says "slightly shorter". Recommendation: leave it.
+
+## biochimie-weinman-22 — Système immunitaire
+
+- §Immunoglobulinopathies (Waldenström) — book: monoclonal IgM "sometimes above 100 g/L". This looks implausibly high (total serum protein is ≈ 70 g/L; typical Waldenström spikes are tens of g/L) and may be a typo for 10 g/L. Not used in the lesson or items. Options: (a) leave; (b) add an "imprecise" erratum. Recommendation: (a) unless the coordinator can check the printed page (from memory, not web-verified).
+- §CMH classe I — book gives α chain "≈ 390 residues" and a groove "18 Å wide"; common textbook values are ≈ 340–365 residues and a groove ≈ 25 Å long × 10 Å wide. The lesson keeps 44 kDa and "≈ 18 Å (book)". Recommendation: leave (dimension conventions vary; not clearly wrong).
+- S0 timeline: `date` fields "Invertébrés"/"Vertébrés" are plain strings (not lang objects), so they show in French in en/de. Recommendation: leave, or the coordinator may replace them with neutral labels.
+
+## biophysique-01 — Compartiments liquidiens de l’organisme
+
+- The source unit file ends with the beginning of chapter 2 (hydrosodé balance, volémie efficace) and some chapter-2 QCM answers; the lesson keeps a short "Ouverture" section (§14) and 3 items (0058–0060) on it, overlapping with biophysique-02. Options: keep (current) / drop §14 and those items. Recommendation: keep — short, correct, useful bridge.
+- Exercise 1-1 correction says indirect potentiometry "devient la méthode la plus couramment utilisée"; the lesson follows this. True for most central laboratories; no change.
+
+## biophysique-02 — Équilibre hydrosodé
+
+- The source unit ends with the start of chapter 3 (acid–base: water dissociation, pH, Ka) that the lesson does not teach (belongs to biophysique-03). Recommendation: leave as is.
+- The book cites "(assertion 3)" where "assertion 5" is meant in the large-sodium-deficit remarks; lesson already uses assertion 5. Not logged as erratum (cross-reference slip). Recommendation: leave.
+
+## biophysique-03 — Équilibre acidobasique
+
+- §Origine des ions H⁺ — book's in vitro blood buffer formula 8.2 + 1.56 Hb (g/dL) could not be checked against an independent source (Van Slyke-type formulas in the literature use slightly different coefficients). Options: leave; add a tip. Recommendation: leave as the course's value.
+- none. (Remark: 03-0066 stored slope is negative (−21.1), matching my solve; a student who reports the buffer value β as a positive number would be marked wrong — the prompt asks for the slope, so left as is.)
+- 0066 (third pass, coordinator): prompt now asks for the signed value ("Donner la valeur avec son signe") so the stored negative slope −21.1 is unambiguous; answer unchanged.
+
+## biophysique-04 — Chapitre 4 — Déplacements moléculaires dans les solutions
+
+- §5 scale block (free diffusion coefficients at 37 °C: urea 1.6, glucose 0.9, inulin 0.2, albumin 0.08 × 10⁻⁹ m²/s) — not in the source (general knowledge; plausible orders of magnitude). Options: keep as is, or label it "ordre de grandeur, hors livre". Recommendation: keep; the title already says "ordre de grandeur".
+
+## biophysique-05 — Chapitre 5 — Diffusion et convection simultanées du solvant (l’eau) à travers une membrane
+
+- Source scope: `05-opening.md` and the first lines of `05.md` hold the END of chapter 4 (electrodiffusion, selective membranes, total current, QCM 4-1…4-5, exercises 4-1…4-3). Lines 704–747 of `05.md` hold the START of chapter 6 (Donnan). Neither is chapter 5 material, and I did not add them here. Recommendation: make sure biophysique-04 and biophysique-06 cover them.
+- Source minor slips I did not log as errata: the exercise 5-3 answer refers to "figure 4-9B/C" (it means 5-8B/C); the exercise 5-4 statement says "voir Chapitre 5" for protein charge (it means chapter 6, Donnan); the exercise 5-4 answer writes "π = 1 − ce/cs" for τ; the RBC table 5-I is garbled by the conversion. Options: add as "inconsistency" errata, or leave them out. Recommendation: leave them out (cross-references and symbols, no effect on meaning for the student).
+
+## biophysique-06 — Diffusion et migration électrique simultanées des ions : effet Donnan, potentiel de diffusion et électrodes
+
+- §12 and items 0058/0059 teach the opening of chapter 7 (resting potential, Boyle & Conway), which is cut into the end of `06.md`. Options: keep it here as an "ouverture", or move it to biophysique-07. Recommendation: keep it, and make sure biophysique-07 does not depend on it being absent.
+- Minor source slips I did not log: (6-4) is called the "relation de Nernst" (it is the single-salt liquid-junction or Planck form, and the lesson already notes the book's naming); cNa = cCl is justified by "flux conservatifs" (the real reason is electroneutrality in the membrane); "Henderson-Hasselbach" is misspelt. Recommendation: no errata (no effect on what the student must know).
+
+## biophysique-07 — Électrophysiologie cellulaire
+
+- §2 trap callout and item 0012: the book says that Na⁺ (the least mobile ion) is "principally responsible" for the resting potential. Standard physiology says the resting potential is mainly set by the high K⁺ permeability (VR close to EK). Options: (a) keep it as the course's statement (current), (b) add an "imprecise" erratum. Recommendation: (a). It is the book's deliberate framing, argued at length (it also rebuts "certain authors" in exercise 7-1), and it is not a factual error inside the book's diffusion-potential model. A one-line tip saying that other courses phrase it as "K⁺ permeability sets VR" could be added if the coordinator wants.
+- The 07 source file also holds the first pages of chapter 8 (cardiac anatomy and conduction). I left them out of 07; they are covered by biophysique-08.
+
+## biophysique-08 — Activité électrique du cœur
+
+- §14 (chapter 9 opening, which sits in the 08 source file): the book gives "≈ 130 deaths/year (mean 1968–1993)" in its introduction and "≈ 140/year" in its incidence section. Both are reported as stated. These are dated figures from different periods, so this may not be a real inconsistency. Options: (a) leave as is, (b) add an inconsistency erratum. Recommendation: (a). I did not check current figures online. Biophysique-09 should handle them if it covers this section too; the coordinator may also want to avoid duplicating this content between 08 and 09.
+- §13 LVH "shifts the axis towards −90°": left axis deviation in LVH is usually modest (marked deviation points more to left anterior hemiblock). This is the course's simplification and is kept without an erratum. Recommendation: leave.
+
+## biophysique-09 — Accidents de l’électricité
+
+- Table 9-II F = 1.5 for left hand–feet: could be a conversion (OCR "1,0" → "1,5") rather than a printing error — options: keep as `error` / downgrade to `inconsistency` / drop. Recommendation: keep (the text itself defines this path as the reference, so the printed value contradicts it either way).
+
+## biophysique-10 — Biophysique des fonctions sensorielles
+
+- Rod erratum (§ Sensibilité): the book's "les bâtonnets peuvent déclencher un potentiel d'action" can also be read as "trigger an AP further down the chain", which is true. Options: keep as `imprecise` / remove. Recommendation: keep as `imprecise` (it clarifies the point against the book's own statement that some transducer cells make no APs).
+
+## biophysique-11 — Biophysique de l’audition
+
+- §Rappel anatomique, auditory pathways — the book writes « certaines voies afférentes, transmettant des réflexes à point de départ auditif ». This probably means efferent or reflex pathways (stapedius reflex, olivocochlear system), but it could also mean afferent collaterals to reflex centres. Options: (1) erratum "afférentes → efférentes"; (2) neutral wording. Recommendation: (2), which is now applied, with no erratum.
+- Same section — the book says the cochlear-nerve neurons relay in the medial geniculate body, with a third, thalamocortical neuron. It skips the brainstem relays (cochlear nuclei, superior olive, inferior colliculus). Options: add an "imprecise" erratum, or leave it. The lesson already says « après des relais ». Recommendation: leave it, because the wording is too ambiguous (the book's "third neuron" implies a second one).
+
+## biophysique-12 — Biophysique de la vision
+
+- §Luminance — the book says the eye is "plus sensible au bleu qu'au rouge". In photopic vision this depends on which wavelengths are compared: V(450) ≈ 0.04 < V(650) ≈ 0.11, but V(470) ≈ 0.09 vs V(700) ≈ 0.004. In scotopic vision it is true. Options: (1) erratum; (2) attribute it to the book. Recommendation: (2), which is now applied, with no erratum.
+- §Voies optiques — the book says reflex pathways for accommodation, iris constriction and convergence start from the cortex and relay in the superior colliculi. That holds for the near response, but not for the pupillary light reflex (pretectal, no cortex). Recommendation: leave it, because the book's sentence concerns the near triad as a whole.
+- §Image lumineuse — "réflexion diffuse … prédominant pour les courtes longueurs d'onde" is dubious but cannot be settled from the source. Left as is in the lesson.
+
+## biophysique-13 — Rayonnements électromagnétiques
+
+- Note: the source file units/biophysique/13.md also contains the first pages of chapter 14 (nucleus, stability, kinetics) — handled in biophysique-14 (e.g. the "131 − 53 = 78 protons" typo).
+
+## biophysique-14 — Radioactivité
+
+- Note: units/biophysique/14.md also contains the first pages of chapter 15 (interactions, TEL/DLI, neutrons). Not audited here; for whoever does biophysique-15: the book writes the ejected electron's kinetic energy as (WL − ΔE), it should be ΔE − WL.
+
+## biophysique-15 — Interactions entre les rayonnements ionisants et la matière
+
+- Corrigé 15-2 — the "330" sits inside a garbled picture-text block; options: (a) keep the erratum (the number 330 is legible and incompatible with the book's own formula, which gives ≈ 2.9 × 10⁴), (b) remove it as possible OCR noise. Recommendation: keep (a); a coordinator with the printed page could confirm.
+
+## biophysique-16 — Détection des rayonnements ionisants
+
+- §7 NaI(Tl) "≈ 40 eV per scintillation photon" (book value; the lesson already says "valeur du livre"). The usual light yield is about 38 photons/keV, so roughly 25–30 eV per photon (from memory, not checked online). Options: (a) leave it as the book's value, (b) add an "imprecise" erratum. Recommendation: (a), because it is the right order of magnitude and the book's exercise depends on it.
+- Source note: OCR dropped the radical in "l'intervalle de confiance est divisé par n" (it should be √n; the book's own example of 4 counts for twice the precision confirms this). I treated it as conversion noise, not an erratum. The lesson already says √n.
+
+## biophysique-17 — Dosimétrie
+
+- Table 17-IV (¹³¹I, liver): 0.020 mGy/100 µCi at F = 5 % jumps to 0.35 at 15 % and 0.48 at 25 %, while ¹²³I liver values are flat; probably a typo (0.20?). Options: erratum (inconsistency) or nothing. Recommendation: nothing — the lesson does not quote the table's liver values and the source cannot settle the right figure.
+- "F(P) = E(P)·U" in the text and "U = 300 s" in the corrections: τ rendered as U, treated as conversion noise, no erratum.
+
+## biophysique-18 — Effets biologiques des rayonnements ionisants
+
+- § Instabilité génétique — the source says it follows α irradiation or high low-LET doses (> 2 Gy) and in the same paragraph that it is maximal at 150–500 mGy; possibly the maximum refers to α only. Options: erratum (inconsistency) or leave as is. Recommendation: leave (lesson reproduces both statements; the source cannot settle it).
+- § Survivants d’Hiroshima — ERR for solid-cancer death 0.19/Sv (95 % CI 0.03–0.37). From memory, the LSS reports ≈ 0.4–0.5 per Gy for solid cancer mortality (Ozasa 2012), so the book's value may come from a restricted dose range. Not verified online. Recommendation: verify before adding an erratum; items 0027/lesson use the book's value as "the course value".
+- § Tokai-Mura — doses "9, 5 and 1 Gy" and "both died of their burns": commonly cited figures are ≈ 16–20, 6–10 and 1–4.5 GyEq, and the most exposed worker died of multi-organ failure. From memory, not verified. Recommendation: leave unless verified (the book's values may be physical Gy).
+- § Régulation du cycle — "cyclins C, D, E" for G1→S (cyclin C is not a classic G1/S cyclin). Recommendation: leave (minor, not tested).
+
+## biophysique-19 — Hygiène et protection dans l’emploi des rayonnements ionisants
+
+- § Tokai-Mura — chapter 19 gives doses of 9, 5 and 1.2 Gy, while chapter 18 gives 9, 5 and 1 Gy. Published estimates (IAEA) are often quoted as ≈ 16–20, 6–10 and 1–4.5 GyEq, so the book's figures may be gamma-only or older estimates. The lesson keeps the book's values. Options: (a) leave; (b) add an "imprecise" erratum. Recommendation: (a) (from memory, not web-verified).
+- S2 mammography doses "≈ 15 mSv at the surface, 1 mSv at mid-thickness" are the book's loose figures (entrance doses are usually given in mGy). Kept as "according to the book". Recommendation: leave.
+- S1 timeline is ordered by severity, not by date (the title says so). The renderer may expect chronological order. Recommendation: leave, or convert it to a table if the coordinator prefers.
+
+## biophysique-20 — Images analogiques et numériques
+
+- Erratum "Corrigé 20-2" depends partly on equation text from `<!-- picture text -->` blocks. Options: (a) keep it, since the same missing factor appears in two separate lines; (b) drop it if the coordinator distrusts picture-block formulas. Recommendation: (a).
+- Other dated statements were left as "at the time of the book" without errata: the 8.5 GB optical disc, ADSL, and the Harvard image-database URL. They are not meaning-changing. Recommendation: leave.
+
+## biophysique-21 — Tomographie numérisée
+
+- none
+
+## biophysique-22 — Imagerie radiologique
+
+- Ex. 22-1 worked answer: the OCR shows the transmission law as "e–yE 3", which could be the book's e^(−yE³) (physically wrong) or a garbled e^(−y/E³). The erratum is based only on the plain-text sentence about which photons are attenuated, not on the formula. Recommendation: leave as is.
+
+## biophysique-23 — Imagerie par résonance magnétique
+
+- Table 23-I abundance column: the source has "100000" for ²³Na and "93000" for ³¹P (both are really 100 %). This is probably conversion noise, so I did not record an erratum. The lesson table does not give these abundances. Recommendation: leave as is.
+- BOLD: the book says deoxy-Hb "increases B₀ locally". The lesson says "perturbs the local field", which is more accurate, and I added no erratum because the statement is loose but not false (paramagnetic = positive susceptibility). Options: leave it / add an `imprecise` erratum. Recommendation: leave it.
+
+## biophysique-24 — Imagerie par ultrasons
+
+- Corrigé 24-2 also gives blood the soft-tissue attenuation (1 dB·cm⁻¹·MHz⁻¹), but real blood attenuates much less (≈ 0.2 dB·cm⁻¹·MHz⁻¹). Options: add an `imprecise` erratum / leave it as a deliberate simplification. Recommendation: leave it (the exercise is an idealised exercise).
+- The corrections section labels the answer to 24-4 as "Exercice 23-4". This is a label typo and I recorded no erratum. Recommendation: leave it.
+
+## biophysique-25 — Imagerie scintigraphique
+
+- § Gammacaméra, "inventée par Hal Anger (1953)" — Anger's camera with a photomultiplier array is usually dated 1957 (checked online: Wikipedia "Hal Anger"). His earlier pinhole camera with a scintillating screen and film dates from about 1952–53. Options: (1) add an "imprecise" erratum (1953 → 1957); (2) leave it as is. Recommendation: (1) only if the coordinator wants dates checked strictly. I left the lesson as it is.
+- Tableau 25-V (I-123 thyroid) — the book gives 0.03 mSv whole-body together with a 14 mGy thyroid dose. With a tissue weighting factor of 0.04–0.05, the thyroid alone would give ≈ 0.6–0.7 mSv effective dose. The column may mean whole-body absorbed dose, not effective dose. Options: erratum (inconsistency) or leave it. Recommendation: leave it, because the column's meaning is ambiguous.
+- § Détecteur, count rate with 20 % loss: the source text is garbled ("100 00000 s⁻¹"). The lesson leaves this value out. Recommendation: leave it out.
+- § Protection du personnel, "classé en catégorie A" — current French practice often classifies nuclear-medicine staff as category B, depending on the expected dose. This is from memory and was not checked. The lesson keeps the book's statement. Recommendation: leave it, or check against current French rules before changing it.
+
+## biophysique-26 — Traitement des images numériques
+
+- § Nature du bruit, digital radiology — the source line is garbled (« σ proportionnel à ν … le rapport signal/bruit varie comme 1 ν »). If σ ∝ ν, the SNR would be constant, so the intended statement is unclear (perhaps σ ∝ √ν). The lesson does not repeat this sentence. Options: add an erratum or leave it. Recommendation: leave it, because the OCR cannot settle it.
+- Lesson table §La convolution uses the standard kernels (−1 −1 −1 / −1 9 −1 / −1 −1 −1) and Sobel (−1 0 1 / −2 0 2 / −1 0 1), which also appear in the book's figures. They are universal textbook kernels, not the book's own creation. Recommendation: keep them.
+
+## biophysique-27 — Applications biologiques des radioéléments
+
+- none
+
+## biophysique-28 — Radiothérapie et curiethérapie
+
+- Table 28-II, period row — the converted table gives I-131 "8,61" d and Er-169 "0,54" d (true values 8.02 d and 9.4 d); the other rows of this table are visibly garbled by the conversion (e.g. "411,71", "11,11"), so these may be OCR artefacts rather than book errors. Options: (a) add errata for both values; (b) leave as is. Lesson currently teaches the correct values (8.0 d, 9.4 d) without an erratum. Recommendation: (b) unless someone checks the printed page.
+
+## paces-qcm-01 — UE1 — Chimie générale
+
+- Book QCM 63 b and 67 b corrections — the weak-base formula is printed "pH = 7 − ½ (pKa − pC)" while the numbers given (9.85, 11) follow 7 + ½ (pKa − pC). Could be a real sign typo or a conversion artefact of the formula layout — recommendation: no erratum (symbol may be displaced); lesson already teaches the correct formula.
+- Book QCM 49 d — the correction's own relation (K'₃ = K₃·10⁻⁷) seems to make the statement "K₃ = 10⁷ K'₃" true while the text says it is false, but the primes are lost in the conversion — recommendation: no erratum, not used in items.
+- Book QCM 64 / 70 — correction uses pKa₂ 10.4 and pH 7.4 (statement: 10.2, pH 7) and QCM 70 option c reads 10.9 while the correction keeps pH 10.8 (10.846 by Python) — minor, conclusions unchanged — recommendation: leave.
+- Book QCM 29 — 6·10⁻³ × e^(−1.65 × 0.25) = 3.97·10⁻³ mol·L⁻¹, printed 3.9·10⁻³ (truncation); the intended option is still the closest — recommendation: leave.
+
+## paces-qcm-02 — UE1 — Chimie organique
+
+- Book QCM 103 d — the correction states that with potassium tert-butoxide "only" compound 30 forms (the Zaitsev E alkene). With a bulky base, elimination dominates but the less substituted (Hofmann) alkene is often favoured; the structure of 30 is only in a figure lost in the conversion — recommendation: no erratum; lesson and 0020 now say "elimination strongly favoured" without claiming exclusivity.
+- Book QCM 99 correction writes "C ≡ O" for the amide carbonyl — likely a conversion artefact of "=" — recommendation: ignore.
+
+## paces-qcm-03 — Biochimie structurale et enzymologie : le cours derrière les QCM
+
+- QCM 153 (key c = 2, 3, 4 from tick marks only) — proposition 4 "isoleucine is needed to form haemoglobin" is doubtful: human HbA α and β chains contain no isoleucine. Options: erratum or leave. Recommendation: leave (tick-mark-based, rule forbids); lesson and items do not teach it.
+- QCM 154 (key a = 1, 4, 6 from tick marks) — proposition 6 "histamine is a carboxylated histidine" is false (decarboxylated; the book's own QCM 156 correction says so); d (1, 4, 5) would be right. Recommendation: leave (tick marks only); lesson teaches decarboxylation.
+- QCM 168 (key e from tick marks) — PGE3 derives from EPA (option a), not arachidonic acid. Recommendation: leave; lesson/keypoint teach EPA → series 3.
+- QCM 177 — oleic acid called "essentiel" is also false besides b, so two options are false in a single-answer question; French "essentiel" vs "indispensable" nuance may explain it. Recommendation: leave.
+- QCM 206 a — correction text garbled ("Le catalyseur apparaît dans les produits … Il n'est pas consommé"); cannot tell whether the book accepts "enzymes appear in the products". Recommendation: leave; item 0038 teaches that the enzyme is regenerated.
+- QCM 192 d (serum IgA as J-linked dimers) and 197 c (receptor dimerises on binding) are ticked true but are doubtful (serum IgA mostly monomeric; insulin receptor is a preformed α₂β₂). Tick marks only. Recommendation: leave; lesson states the correct facts.
+- QCM 184 b — I recorded it as an erratum (kind key) because LPL heparin-binding clusters are Lys/Arg; if the coordinator prefers a stricter reading of the book (vessel wall vs endothelium), downgrade to imprecise.
+- Unit string "UI" in calc 0042/0043 is shown in en/de too (en would be "IU"); the schema has a single unit string. Recommendation: accept.
+
+## paces-qcm-04 — Biologie moléculaire : du gène à la protéine, et les outils pour l’étudier
+
+- QCM 264/268/276 erratum (ε leading / δ lagging) — the division of labour is still debated (some data suggest δ can do both). Options: keep as imprecise, or soften to "modèle le plus admis". Recommendation: keep (the callout already says "modèle aujourd’hui admis").
+- QCM 302 — the correction rewrites the sequence as GTTACCACC but sums the H bonds of the stem's GTTACCAAC (22); a typo with no effect on the answer. Recommendation: no erratum.
+- QCM 253 — the table also gives Homo sapiens and Mus musculus 3.4 × 10⁹ bp, while QCM 247's correction says 2.9 × 10⁹ for the human haploid genome (≈ 3.1 Gb today). Minor; not added as an erratum. Recommendation: leave.
+- QCM 336 — the correction says the leucine zipper is the only motif dimerising through hydrophobic interactions; HLH dimerisation also uses a hydrophobic interface. Debatable at first-year level; recommendation: leave (item 0049 tests only the leucine zipper).
+- QCM 256 d (VNTR near telomeres, key says false) — minisatellites are in fact enriched in subtelomeric regions; tick-mark-based key, so no erratum. Recommendation: leave; no item tests it.
+- QCM 309 e — the book calls the spliceosome's ATP use "not important" and the item false; splicing actually consumes several ATP per intron (DExD/H helicases). Recommendation: leave (wording of the item is vague); no item tests it.
+- paces-qcm-04-0041 (minor, not changed): option « 3’-OH de l’extrémité CCA » is the standard textbook answer and agrees with the key; strictly, LeuRS is a class I synthetase that first esterifies the 2’-OH, and the aminoacyl group then migrates to the 3’-OH. Left as is.
+
+## paces-qcm-05 — UE1 — Concours blancs : la révision transversale derrière les trois épreuves
+
+- QCM 99 statement 3 (book: without 2,3-BPG haemoglobin loses cooperativity; the correction says "diminue la coopérativité") — stripped Hb stays clearly cooperative (Hill n ≈ 2.5–3). Options: add an "imprecise" erratum, or leave it. Recommendation: leave. No item or lesson text relies on it, and the answer options of the QCM only work if 3 is true.
+- QCM 155c ("l'anomérie est due à la mutarotation") — this is also false, but the "single false statement" key picks only d. The written correction does not discuss c, so I recorded no erratum. The lesson §10.1 already teaches the correct causality.
+- QCM 47 — the tick marks give d (2,3,5), but the written correction supports cyanide on Fe³⁺ (statement 4), which gives e (2,4,5). This rests on tick marks only, so no erratum. The lesson teaches CN⁻ on Fe³⁺ and CO on Fe²⁺.
+- QCM 72e — [I₂] = 0.0153 M lies in the stated range, so e is true, but the tick marks omit e. Tick marks only, so no erratum.
+- QCM 130 — the justifications for items c and d are swapped under the labels (the "2 unpaired electrons" text sits under d). Likely a conversion or label artefact. Not recorded.
+- QCM 102c — the book says GAGs are not water-soluble ("retiennent l'eau"). This is debatable (they are highly hydrophilic and form gels). Left as is; item 0067 teaches hydration.
+- QCM 147 — the correction's arithmetic line contains "2 × 200" for 2 × ΔfH(A) = 2 × 100, but the final +350 is right. A typo with no effect on the answer, so not recorded.
+- QCM 105b — the correction says exons are "> 5 %". The real figure is ≈ 1.5–3 %, but the symbol may be a conversion artefact, so it was left out.
+- I did not verify any fact online. The gene-number update (≈ 20 000) and the CO/O₂ ratio are from memory.
+
+## paces-qcm-06 — Biologie cellulaire : l’essentiel pour les QCM
+
+- Several rewritten items are scenario-based and rely on general knowledge beyond the book's statements: 0008 homeoviscous adaptation, 0009 annexin V, 0012 methyl-β-cyclodextrin and caveolae, 0022 bafilomycin, 0024 Zellweger, 0036 scurvy, 0039 RGD peptide, 0047 cholera toxin, 0049 Gi. These are standard first-year facts, and the lesson already teaches the underlying mechanisms. Options: keep them, or add a sentence to the lesson for each named agent. Recommendation: keep. The lesson's tables already name cholera toxin, pertussis toxin and wortmannin.
+- I did not verify any fact online (the bacteria/human cell ratio, the DRiP figure and the BrdU and CED-9 phenotypes are from memory).
+- None.
+
+## paces-qcm-07 — Histologie : méthodes et grands tissus
+
+- QCM 235c, cartilage matrix hydration vs loose connective tissue — book key marks "less hydrated" true; Phase 1 lesson said "more hydrated". Sources vary; removed the comparison from the lesson. Recommendation: leave out unless a course reference settles it.
+- QCM 208e, urothelium "fonction de glissement" — book key true, explained as cells sliding over one another. Lesson now gives that meaning; no erratum. Recommendation: keep.
+- QCM 214a (ghrelin "dans la lumière" marked true) and 278a (barrier "only in the encephalon" marked true) — only tick marks, no written statement; lesson follows established science (ghrelin to blood; barrier also in spinal cord). Recommendation: no erratum (tick marks unreliable).
+- QCM 242, mineral called "phosphate tricalcique" and micelle model — old French scheme; lesson names hydroxyapatite and matrix vesicles alongside the book's terms. Recommendation: no erratum.
+- 0038 option c ("en ne franchissant qu'une seule lame basale, celle de l'endothélium") was borderline on the blind solve (chondrocytes have no basal lamina, so it is literally true). The blind answer counted it true and matched the stored key, so no change was made.
+- 0040 recomputed in Python: 0.61 × 520 / 1.25 = 253.76 nm. Matches the stored key.
+
+## paces-qcm-08 — Embryologie : les quatre premières semaines
+
+- Correction filed under 336 (chordal plate): notochordal process "from day 19", definitive notochord "day 25" — later than usual (process ~day 16–17, notochord ~day 20–22). Lesson keeps them as "selon ce livre". Options: add an imprecise erratum or leave. Recommendation: add if a reference text is available; otherwise leave.
+- Correction filed under 338 (limb buds): upper limb bud "vers le 3ᵉ jour" — a digit is clearly missing (conversion); not recorded as an erratum. Lesson gives "quelques jours avant le membre inférieur".
+- QCM 316 — origin of extra-embryonic mesoderm (book: epiblast; other texts: hypoblast/yolk sac or trophoblast). Debated; lesson says "que ce livre fait dériver de l’épiblaste". Recommendation: keep.
+- QCM 314a / 333 — tick marks only (blastocyst "completely embedded" at start of week 2; enamel ticked instead of muscles for "not ectodermal"); no erratum per PACES rule; lesson follows established science.
+- German lesson text mixes "T8" and "Tag 8" for embryonic days; harmless, not changed.
+None.
+
+## paces-qcm-09 — UE2 — Reproduction, et concours blancs de l’UE2
+
+- Corrigé 111 (key d): the book says the centrosome duplicates between meiosis I and II. The lesson follows the book (§Méiose list), but the item that tested this (0006) was rewritten for originality. The biology is debated: centriole duplication during interkinesis vs in the spermatid. Options: keep / soften to "le centrosome se dédouble". Recommendation: keep (it is the book's explicit key).
+- Corrigé 359: Sertoli cells are put at 17 % of testicular volume and said to divide only in the first year of life. The lesson says only "ne se divise plus chez l’adulte". Recommendation: leave.
+- The tick marks of 381 b (implantation "day 6–7 of the ovarian cycle") look keyed as true. This rests on tick marks only, so no erratum.
+None.
+
+## paces-qcm-10 — UE2 — Concours blancs : la révision transversale de biologie cellulaire, histologie, embryologie et reproduction
+
+- Corrigé 154 says the zygotic genome is expressed "pendant toute la segmentation". In humans, major activation is at the 4–8-cell stage. Options: add an imprecise erratum / leave. Recommendation: leave, because the key itself (option e false) is right and the lesson does not repeat the claim.
+- Corrigé 157: during the first week "il devient didermique", while the key rejects "didermic at the start of implantation". Hypoblast timing (D7–D8) makes both readings defensible. Recommendation: leave.
+- Corrigé 151: cardiac myoblasts are "entourés d’une membrane de hyaluronan pour empêcher leur fusion". I could not verify this; the lesson does not use it. Recommendation: leave.
+- 0020 treats the fraction in M as proportional to the phase duration (5 %). For an exponentially growing population the exact value is slightly higher. The explanation already says "approximation simple". Recommendation: keep.
+None.
+
+## paces-qcm-11 — UE3 — Liquides, gaz et solutions
+
+- QCM 5 correction — the picture-text formula writes glucose as "C5H12O6" (glucose is C6H12O6); it appears only in a garbled picture-text block, so it may be OCR. Options: add an "error" erratum, or ignore. Recommendation: ignore (OCR-uncertain; does not change the result).
+- QCM 21 correction — justifies taking molality = molarity "because 1 L of water weighs 1 kg", although the solution density (1.033) is given; the density-exact molarity is 0.795 mol·L⁻¹, which is the book's chosen answer anyway. Recommendation: no erratum (answer right, justification only approximate).
+- QCM 29 — labelled albumin is physiologically a plasma marker, but the stem explicitly gives the concentration "per litre of blood", so the book's blood volume = 4 L is consistent with its own data. Recommendation: no erratum; item 0014 already teaches "check whether the concentration is in plasma or blood".
+
+## paces-qcm-12 — UE3 — Le domaine de l’optique
+
+- QCM 37 — correction says the statement "requires" a converging lens, but the stem as converted only says "lentille mince"; for a diverging lens the answer would differ. The word may have been lost in conversion. Options: "imprecise" erratum, or nothing. Recommendation: nothing (conversion doubt); lesson table already separates converging/diverging cases.
+- QCM 38 — correction text says "proposition d est exacte. C'est la définition de la vergence", but the definition of power is option e (d is "focal length = sum of proximities"). Likely a letter slip or conversion displacement. Recommendation: no erratum (letters/ticks unreliable in this conversion).
+- QCM 58 — picture-text correction gives PR = 1/(−1.27) ≈ −0.76 m; 1/1.27 = 0.79 (0.76 matches an excess of 1.31 δ from the exact 59.96 δ emmetropic power). Answer choice unaffected. Recommendation: no erratum (picture text, minor).
+- QCM 50 c — "pair production predominant above 10 MeV": true for heavy materials; in water/soft tissue Compton still dominates up to ~25–30 MeV. The correction text does not discuss c. Recommendation: no erratum; lesson already says "dominant at very high energies".
+- QCM 46 d — 13.6 eV as the ionising threshold is the hydrogen ionisation energy, a French-course convention (some texts use ~10–12 eV). Recommendation: keep as taught.
+
+## paces-qcm-13 — UE3 — Rayons X et gamma
+
+- QCM 83 d/e — the correction uses I = p²/Z (RMS pressure, p ≈ 1.28 kPa) and marks "≈ 1.8 kPa" false; with the peak-amplitude convention I = p²/(2Z), p ≈ 1.81 kPa and d would be true (the distractor 57 Pa = √(2·1·1643) also suggests the setter used the factor 2). Options: erratum (key) or no erratum. Recommendation: no erratum (both conventions exist); the lesson now names both.
+- QCM 79 correction — at 2 m it writes 9.175 × 10⁻⁵ mGy/h "= 0.032 µGy/h" (should be ≈ 0.092 µGy/h); the shielded-syringe lines are also garbled (activity 49.65 Bq written as MBq). Possibly conversion damage; no key affected. Recommendation: no erratum.
+
+## paces-qcm-14 — UE3 — Rayonnements particulaires
+
+- QCM 89 — the correction computes 0.563403 u × 931 = 524 MeV (correct) yet keeps option a (527.53 MeV) "because of rounding"; 527.53 does not follow from the data with any usual constant. Tick marks are unreliable, so no erratum. Options: erratum "imprecise" or leave. Recommendation: leave (items use own numbers).
+- QCM 90 — the new erratum assumes a typo in the question's α mass; if the coordinator prefers to record only errors in the correction text itself, drop it (recommendation: keep, since a student using the printed data cannot reach the key's value).
+
+## paces-qcm-15 — UE3 — Les très basses fréquences du spectre électromagnétique
+
+- Callout QCM 122 also mentions that the X-ray chapter's duplicate (QCM 68) uses 10⁸ Hz (it treats λ as 3 m). Verified in the raw book; it is an error of that other chapter. Options: keep the sentence, or move it to an erratum in the X-ray chapter's document. Recommendation: keep here and add an erratum to the X-ray unit's document when it is audited.
+
+## paces-qcm-16 — UE3 — Biophysique cardiaque
+
+- QCM 128 e (cuff vs direct measurement) — the book marks "the indirect method underestimates systolic pressure" false and justifies it by "it underestimates diastolic pressure". Studies usually report the auscultatory method reading systolic somewhat lower and diastolic (phase IV) higher than intra-arterial values, but the bias varies between studies and with Korotkoff phase IV vs V. Options: add an erratum (imprecise) or leave it. Recommendation: leave it (not clearly wrong; not taught in the lesson or tested by items). This is from memory, not checked online.
+- QCM 134, correction b — describes the long-term RV response to PAH as wall "dilatation" (pressure overload first causes hypertrophy; dilatation comes later, at decompensation). The lesson already says "hypertrophy then dilatation". Options: erratum (imprecise) or nothing. Recommendation: nothing; the wording is loose rather than wrong.
+
+## paces-qcm-17 — UE3 — Mécanique des fluides
+
+- Item 0013 (limit flow 2 L/min, then 6 and 1 L/min) follows the same scheme as book QCM 146 (limit flow, multiples of it) with different numbers and partly different propositions. Options: keep, or rewrite around velocity/diameter. Recommendation: keep.
+- QCM 163 (rheology): by the book's own definitions both liquids are shear-thickening (proposition b true), but the tick marks seem to give d only and the correction text is silent on b (its explanation of the stress comparison is labelled "a", a displaced letter). Per the PACES rule no erratum was recorded. Recommendation: leave.
+- QCM 154 correction writes ΔP = 1000 × 10 × 5 = 4500 Pa (should be × 0.45); likely conversion loss of "0,4". Not recorded as an erratum. Recommendation: leave.
+- No `outdated` kind exists; none needed here.
+
+## paces-qcm-18 — UE3 — Électrophysiologie
+
+- QCM 177: the written correction says "d is false" (absolute refractory period "does not include the prepotential") but its justification (lasts until the Na⁺ channels recover) fits proposition c (descending phase) — most likely a displaced letter. Per the PACES rule no erratum; lesson and items follow the science (prepotential excluded, descending phase included). Recommendation: leave.
+- QCM 173 d: the tick marks seem to accept "diffusible cations more concentrated in the interstitium", which contradicts Donnan; tick marks only, the correction text is silent → no erratum. Recommendation: leave.
+- Item 0015 (ECG) shares two propositions with book QCM 180 (P wave, ST segment) among five; left as is. Recommendation: keep.
+
+## paces-qcm-19 — UE3 — Régulation du milieu intérieur
+
+- QCM 181 corr. a — the book says the initial state is not an equilibrium "because the membrane is permeable to osmoles"; if "initial" means the two identical NaCl solutions before the protein is added, it IS an equilibrium. Options: (a) erratum, (b) leave (stem ambiguous about what "initial" means). Recommend (b); no item now tests it.
+- QCM 210 corr. c — book calls "intracellular volume can be determined with radioactive solutions" false (obtained by calculation), although the calculation uses two tracer measurements. Recommend leaving (wording-dependent); lesson says "no specific tracer, computed by difference".
+- none (minor: 0022 assumes all exchangeable Na not in the ECF is cellular, i.e. ignores bone Na; matched the stored key)
+
+## paces-qcm-20 — UE3 — Solutions
+
+- QCM 221 correction: writes water = 1000 − 50 − 6 = 944 g yet gives 0.398 osmol/kg (0.378/0.944 = 0.400; 0.398 matches 950 g of water). Same answer letter either way. Options: erratum (inconsistency) / leave. Recommend leave (no effect on the key).
+- QCM 215 and 216 corrections reuse a wrong option letter (second "d" for e; second "c" for d) — likely book typos, verdicts clear from context. Recommend leave.
+- Mock QCM 29/30/32/61 corrections are in garbled picture text (totals 0.23 osmol, M "340 g·L⁻¹", ε units, lactate M = 27) — could be errors but the statements are absent and the OCR is unreliable. Recommend leave.
+- Mock QCM 57: normal kalaemia given as 3.5–4.5 mmol/L (lesson follows); many references use 3.5–5.0. Recommend leave (accepted French teaching range).
+- none (minor: 0033 option d is true because reflection at muscle/bone depends on impedances, not frequency; 0041 needs solvent mass = 1000 − 31,5 g, both matched the stored key)
+
+## paces-qcm-21 — UE3 — Concours blancs
+
+- Duplicate errata with paces-qcm-20 — the UE3 mock-exam corrections physically sit in 20.md, and the paces-qcm-20 document also has two lesson sections about them. Its auditor (job pre10) may record the same errata. Options: (a) keep them only here, the mock-exam document; (b) keep them in both. Recommendation: (a). The coordinator should tell the paces-qcm-20 auditor, or prune duplicates after both audits.
+- QCM 7 — the text of the correction calls proposition 2 (Listing's reduced eye = converging lens) false, which would make the answer "1, 3" = "autre réponse". The tick mark is on a (1, 2, 3). Per the PACES rule (no errata from tick marks), no erratum was added. The lesson follows the text (reduced eye = single spherical refracting surface). Recommendation: leave as is.
+- QCM 77 — the correction says a stiffer, hypertrophied LV leaves end-diastolic pressure unchanged and lowers EDV. Many courses instead teach that lower compliance raises EDP for the same volume. Both readings depend on what is held constant. The lesson only says filling, EDV, stroke volume and work fall. Options: add a nuance note / leave. Recommendation: leave; this is a convention issue, not a clear error.
+- QCM 28 — the correction's reasoning ("during breath-hold the partial pressure stays at 1 atm") is physically doubtful, because alveolar gas is compressed at depth. The conclusion ("other answer") holds either way, so no erratum was added. Recommendation: leave.
+None.
+
+## paces-qcm-22 — UE4 — Outils mathématiques
+
+- QCM 20 b — the correction rejects "with b fixed, a small increase in h causes a small increase in C" because ΔC = 2πε₀Δh/b² is "not necessarily small". This is debatable: the change is first-order and positive. Options: erratum (imprecise) / leave. Recommendation: leave. It is a wording trap, not a clear factual error, and no item depends on it.
+- QCM 17 — the correction's constant appears as "K = −13/8"; the correct value, −4/13, matches the final expression it gives. This is most likely conversion garbling of a fraction. Per the PACES rule, no erratum was added.
+None.
+
+## paces-qcm-23 — UE4 — Statistique descriptive
+
+- QCM 21 correction — the text says hair colour is not ordinal "because there is [a] hierarchy between colours" (the "pas" of the negation is missing), so it literally contradicts itself. Options: add an `imprecise` erratum / leave. Recommendation: leave — the intended meaning is obvious and a dropped word may be a conversion artefact; lesson teaches nominal correctly.
+None.
+
+## paces-qcm-24 — UE4 — Probabilités
+
+- QCM 34 correction — says that if A ⊂ B then P(A ∩ B) = P(B); it should be P(A). The conclusion (contradiction with incompatibility) holds either way, and the conversion often displaces symbols (⊂ could have been reversed). Options: add an `imprecise` erratum / leave. Recommendation: leave (cannot rule out conversion).
+- QCM 47 correction — "1 − 0.87 = 0.353" for the probability of needing two doctors (should be 1 − 0.647). Result and final mean 1.35 are right; likely a print/conversion slip. Recommendation: leave.
+- QCM 43 correction — the second-draw probability (8/9 × 1/9) is also labelled "premier tirage", inside a garbled picture-text block. Recommendation: leave (conversion area; result 17/81 ≈ 0.21 correct).
+- QCM 41 — tick marks show only a and c, although the correction text computes Var(Y) = 1/4 (option e). Tick marks only → no erratum per rules; noted for the coordinator.
+None.
+
+## paces-qcm-25 — UE4 — Statistique inférentielle
+
+- QCM 103 key — the statement says X and Y are both random and asks to predict X from y = 182. The regression of X on Y gives 71.4 (= option a exactly, so the exam probably expected a); the book inverts the Y-on-X line and keys "autre réponse". Options: (1) keep the erratum as an arithmetic slip only (current); (2) change it to kind `key` saying the expected answer is a. Recommendation: (1) as done, with the 71.4 remark in the fix and callout — the book argues its choice of method explicitly, so calling its key wrong is a judgment call.
+- QCM 82 — the statement gives the test value 3.77, the correction computes −3.74 (recomputed −3.742). Conclusion identical (p < 0.01). Recommendation: no erratum (trivial inconsistency).
+- QCM 76 (corrigé) — Snedecor threshold given "≈ 3.6"; F₀.₉₇₅(12; 9) = 3.87 (F(9; 12) = 3.44). Conclusion (1.29 far below) unchanged. Recommendation: no erratum (imprecise table reading, not meaning-changing).
+- QCM 87 statement — lists "group A" twice (36 and 32); the first is evidently group O. Statement typo, not correction text. Recommendation: no erratum (PACES rule: errata from correction text only; the lesson no longer uses this example).
+- QCM 91 (corrigé) — conditions for the two-proportion z test checked with each p_i (all ≥ 5) while the same correction rejects the χ² because a theoretical count is 3.2; with the pooled π the z-test conditions would fail too (n₁π = 3.2). Courses differ on this. Recommendation: leave (lesson states conditions n p, n(1 − p) ≥ 5 and Fisher otherwise); no erratum.
+None.
+
+## paces-qcm-26 — UE4 — Applications aux sciences de la vie
+
+- QCM 115 — the tick mark is on e, but the written correction says Se = 100 % and NPV = 100 % (option b). Tick-mark noise; lesson and items follow the text. Recommendation: no erratum (tick marks only).
+- QCM 116e ("a test with Se 100 % and Sp 0 % is impossible") — tick appears on e; the text only says such a test "would be useless". The lesson says "possible but useless". Recommendation: keep as is, no erratum (tick marks only, figure missing).
+- QCM 129a — the book rejects "greater dispersion in group 2" by switching to the coefficient of variation (0.33 vs 0.32, nearly equal) although the SD is clearly larger (8 vs 5). Options: imprecise erratum / leave. Recommendation: leave (a defensible teaching choice); the lesson mentions both SD and CV neutrally.
+- QCM 142d (patient B, last seen alive before the cut-off date, next visit planned) keyed "perdu de vue" — consistent with the book's definition (last news before the date de point), though some courses would not call a still-followed patient lost. Recommendation: leave.
+None.
+
+## paces-qcm-27 — UE4 — Informatique médicale
+
+None.
+
+## paces-qcm-28 — UE4 — Concours blancs : la boîte à outils
+
+- QCM 40 (book) — the written correction computes OR ≈ 0.58 (correct: 36×63/(77×51) = 0.578) while the tick marks point to option a "0,56"; options: (1) erratum "key", (2) nothing. Recommendation: nothing — the written text is right and the mismatch rests only on tick marks (PACES rule); our items/lesson use correct values.
+None.
+
+## paces-qcm-29 — UE5 — Généralités d'anatomie
+
+- QCM 17 (fusiform muscles): tick marks suggest b + e (biceps brachii and triceps surae) as fusiform; correction text only says the false options are flat muscles. Triceps surae as "fusiform" is debatable and rests on tick marks. Lesson lists only the biceps brachii as fusiform; no item tests triceps surae. Recommendation: leave as is.
+None.
+
+## paces-qcm-30 — UE5 — Tête et cou
+
+- QCM 53b (zygomatic foramina on lateral view): tick marks imply b is false, but anatomically the zygomatico-orbital (inside the orbit) and zygomaticotemporal (temporal surface) foramina are not seen on a lateral view, so b looks true. Tick-only → no erratum allowed; lesson follows anatomy; no item tests it. Recommendation: leave.
+- QCM 73c (carotid bifurcation "never below" the thyroid cartilage): tick marks imply true; lesson says variations occur upwards and downwards (low bifurcations exist). Tick-only → no erratum. Recommendation: leave lesson as is.
+- QCM 85b (taste of anterior 2/3 "belongs to the lingual nerve"): tick implies true; lesson/items say taste is carried by the chorda tympani (VII bis) travelling with the lingual nerve. Both readings defensible; recommendation: leave.
+None.
+
+## paces-qcm-31 — UE5 — Rachis et cage thoracique
+
+- QCM 93b, "upper thoracic functional segment T1–T6" — only a tick mark (no written correction) and the segmentation varies between authors. Options: teach it as the book's convention, or leave it out. Recommendation: leave it out (not taught, no item).
+- QCM 95e, "the dens tip never rises above the upper border of the anterior arch of C1" — tick only; "never" is doubtful (the tip usually sits at or slightly above that border). Recommendation: no erratum (tick-based), not taught.
+- QCM 105 correction calls the muscle that stops 4–5 cm from the sternum "intercostal interne", while the option names it "intime (interne)"; French nomenclature for the three layers varies. Lesson keeps "intime" for that muscle. Recommendation: keep, no erratum.
+None.
+
+## paces-qcm-32 — UE5 — Neuroanatomie et peau
+
+- QCM 121b / correction (cardiac sympathetic nerves "from the cervical or cervicothoracic chains", so "from the thoracic chains" is keyed false). In fact thoracic cardiac branches leave the T1–T4/5 ganglia as well. Options: add an "imprecise/key" erratum, or leave it. Recommendation: leave it, because the wording "cervico-thoracic" partly covers it. The lesson now gives the accurate version.
+- QCM 158 correction: the inferior oblique arises near the nasolacrimal canal, "(sommet, ou apex, de l'orbite)". The parenthesis contradicts the sentence, perhaps a garbled "not at the apex". Recommendation: no erratum (could be conversion noise). The lesson states that the inferior oblique is the only extraocular muscle not arising from the apex.
+- QCM 140 correction typo "cortico-cérébellum = cerveau de la coordination" (cervelet meant). Obvious slip; recommendation: no erratum.
+- QCM 118 correction lists the encephalon as brainstem + diencephalon + hemispheres (omits the cerebellum). Recommendation: no erratum (an omission, not a false statement). The lesson includes the cerebellum.
+- QCM 147 treats XI as somitic motor. Its embryological classification is debated. Item 0027 avoids XI. Recommendation: keep as is.
+
+## paces-qcm-33 — UE5 — Système appendiculaire
+
+- QCM 212 correction, number of palmar interossei ("4 palmar and 4 dorsal") — many textbooks (e.g. English-language) count 3 palmar; the 4th (thumb) is inconstant. Options: erratum "imprecise" or leave. Recommendation: no erratum; the lesson now mentions both counts.
+- QCM 219 correction, musculocutaneous roots "C5 C6" — usually given as C5–C7. Recommendation: leave (main contribution is C5–C6; tree keeps C5-C6).
+- QCM 182 correction, "head of the ulna = fragment of a solid sphere" — the distal radio-ulnar joint is usually described as a trochoid (cylinder). Recommendation: leave, no erratum (wording too loose to call wrong); lesson says "small rounded head".
+- QCM 255 e (tick only) — summit of the lateral arch at the cuboid; some authors put it at the calcaneus. Lesson and item 0035 follow the book. Recommendation: leave.
+
+## paces-qcm-34 — UE5 — Appareil respiratoire
+
+- QCM 278 correction, "adrenaline is the neurotransmitter of bronchodilation" — loose (bronchodilation is mostly circulating adrenaline acting on β₂; the sympathetic neurotransmitter is noradrenaline). The lesson table already says "adrénaline / noradrénaline". Recommendation: no erratum.
+- QCM 280 correction, "recess larger in inspiration" — true of the depth of the recess, but the lung also fills it. The lesson keeps the book's radiological wording. Recommendation: leave as is; item 0007 now avoids the ambiguity.
+- QCM 276 correction, pleural recess "at the 9th rib on average" — matches the mid-axillary range (9th–10th) in the lesson table. Recommendation: leave.
+
+## paces-qcm-35 — UE5 — Appareil cardio-vasculaire
+
+- QCM 287 correction — says the internodal conduction pathways lie "in the walls of the left and right atria". Classical description puts the three internodal tracts in the right atrial wall / interatrial septum (only Bachmann's bundle reaches the left atrium, and it is interatrial, not SA→AV). Options: add an `imprecise` erratum + callout / leave. Recommendation: leave — the existence and course of discrete internodal tracts is itself debated, and the lesson's neutral "internodal pathways in the atrial walls" is not wrong.
+- QCM 281 a (heart projection T6–T8, 3rd–6th spaces) — no correction text; lesson says "about T5 to T8". Recommendation: leave (textbooks vary; nothing tested on it).
+
+## paces-qcm-36 — UE5 — Parois du tronc
+
+- QCM 297 correction — says rhomboid minor and major "arise from the first five thoracic vertebrae"; classical origin is C7–T1 (minor) and T2–T5 (major). Options: `imprecise` erratum + callout / leave. Recommendation: leave — sources vary (some give major T1–T4), and the point of the correction (L1 is absurd) is right; the lesson already gives C7–T1 / T2–T5.
+- QCM 298 e (serratus anterior on ribs 1–10, implied true since only b is false) vs QCM 299 correction ("first 9 ribs") — internal inconsistency rests on the single-false framing, not on correction text. Recommendation: leave; lesson says "9 (or 10)".
+- Levator ani: QCM 305 c (internal part "deeper", implied true) vs lesson "lying beneath the former" — whether "deeper" means more cranial or more caudal depends on the viewpoint (pelvic vs perineal). Recommendation: leave; no item tests this relation.
+
+## paces-qcm-37 — UE5 — Appareil digestif et endocrinien
+
+- QCM 307b (floor of the mouth "essentially the tongue") — tick marks suggest the book counts it true; no written correction. Lesson teaches the muscular (mylohyoid) floor with the tongue resting on it. Recommendation: keep, no erratum (tick marks only).
+- QCM 308 correction "nine quadrants" — strictly "nine regions" (quadrants = four). Recommendation: no erratum; lesson already says nine regions.
+
+## paces-qcm-38 — UE5 — Appareil uro-génital et sein
+
+- QCM 328 correction — calls the posterior wing "la fossette ovarienne ou mésovarium" and speaks of two folds; the ovarian fossa (pelvic wall) is not the mesovarium, and classical texts describe three wings (round ligament, tube, ovary). Wording is ambiguous ("ou" may just list neighbours). Recommendation: no erratum; lesson keeps three wings with mesovarium posterior.
+- QCM 329 anteversion — book key (tick pattern consistent with the text-verified QCMs 326/328/330/333) = body axis vs umbilico-coccygeal axis; English-language sources often define it as cervix vs vagina. Recommendation: keep the French definition (now flagged as such in lesson and card 0012).
+- QCM 88 correction (in unit 39) writes "urètre" where the proposition is about the ureter — belongs to paces-qcm-39's errata if anywhere; not added here.
+- Lubrication erratum (331): physiology from memory (Masters & Johnson transudation model), not verified online.

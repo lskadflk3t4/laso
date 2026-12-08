@@ -274,9 +274,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "⚠ QCM 64 : le corrigé juge vraie la proposition « les rayons X ne sont pas ionisants » au motif qu’ils ne le sont qu’indirectement. Indirectement ionisant veut dire ionisant : la proposition est fausse. De même, s’ils sont pénétrants, les rayons X sont bel et bien absorbés par la matière, c’est le principe de la radiographie.",
-       "en": "⚠ MCQ 64: the key deems true the statement “X-rays are not ionising” on the grounds that they are only indirectly so. Indirectly ionising means ionising: the statement is false. Likewise, although penetrating, X-rays are indeed absorbed by matter; that is the principle of radiography.",
-       "de": "⚠ Frage 64: Die Lösung hält die Aussage „Röntgenstrahlen sind nicht ionisierend“ für richtig, weil sie nur indirekt ionisieren. Indirekt ionisierend heißt ionisierend: Die Aussage ist falsch. Ebenso werden Röntgenstrahlen trotz ihrer Durchdringungsfähigkeit von Materie absorbiert; das ist das Prinzip der Röntgenaufnahme."
+       "fr": "⚠ QCM 64 : le corrigé juge vraie la proposition « les rayons X ne sont pas ionisants » au motif qu’ils ne le sont qu’indirectement. Indirectement ionisant veut dire ionisant : les rayons X font partie des rayonnements ionisants et la proposition est fausse.",
+       "en": "⚠ MCQ 64: the key deems true the statement “X-rays are not ionising” on the grounds that they are only indirectly so. Indirectly ionising means ionising: X-rays belong to ionising radiation and the statement is false.",
+       "de": "⚠ Frage 64: Die Lösung hält die Aussage „Röntgenstrahlen sind nicht ionisierend“ für richtig, weil sie nur indirekt ionisieren. Indirekt ionisierend heißt ionisierend: Röntgenstrahlen gehören zu den ionisierenden Strahlen, die Aussage ist falsch."
       }
      },
      {
@@ -812,9 +812,9 @@
        {
         "sym": "p",
         "text": {
-         "fr": "pression acoustique efficace en Pa ; I en W·m⁻²",
-         "en": "effective acoustic pressure in Pa; I in W·m⁻²",
-         "de": "effektiver Schalldruck in Pa; I in W·m⁻²"
+         "fr": "pression acoustique efficace en Pa ; I en W·m⁻². Si l’énoncé donne l’amplitude (valeur maximale) p_max, I = p_max² / (2Z) : vérifier la convention.",
+         "en": "effective (RMS) acoustic pressure in Pa; I in W·m⁻². If the problem gives the amplitude (peak value) p_max, I = p_max² / (2Z): check the convention.",
+         "de": "effektiver Schalldruck in Pa; I in W·m⁻². Ist die Amplitude (Spitzenwert) p_max gegeben, gilt I = p_max² / (2Z): Konvention prüfen."
         }
        },
        {
@@ -1013,16 +1013,16 @@
   ],
   "errata": [
    {
-    "where": "QCM 64, propositions b et d (corrigé)",
+    "where": "QCM 64, proposition d (corrigé)",
     "claim": {
      "fr": "Les rayons X ne seraient « pas ionisants » puisqu’ils ne le sont qu’indirectement.",
      "en": "X-rays are said to be “not ionising” since they are only indirectly so.",
      "de": "Röntgenstrahlen seien „nicht ionisierend“, da sie nur indirekt ionisieren."
     },
     "fix": {
-     "fr": "Ce sont des rayonnements ionisants (indirectement) et ils sont absorbés par la matière.",
-     "en": "They are ionising radiation (indirectly) and they are absorbed by matter.",
-     "de": "Sie sind (indirekt) ionisierende Strahlung und werden von Materie absorbiert."
+     "fr": "Ce sont des rayonnements ionisants, même si l’ionisation passe par les électrons qu’ils mettent en mouvement : la proposition est fausse.",
+     "en": "They are ionising radiation, even though ionisation goes through the electrons they set in motion: the statement is false.",
+     "de": "Sie sind ionisierende Strahlung, auch wenn die Ionisation über die von ihnen in Bewegung gesetzten Elektronen erfolgt: Die Aussage ist falsch."
     },
     "kind": "error"
    },
@@ -1124,22 +1124,22 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Convertir les MHz en Hz avant de diviser.",
-    "en": "Convert MHz to Hz before dividing.",
-    "de": "MHz vor dem Teilen in Hz umrechnen."
+    "fr": "Convertir les GHz en Hz avant de diviser, puis les mètres en centimètres.",
+    "en": "Convert GHz to Hz before dividing, then metres to centimetres.",
+    "de": "GHz vor dem Teilen in Hz umrechnen, dann Meter in Zentimeter."
    },
    "prompt": {
-    "fr": "Une station émet à 100 MHz. Quelle est la longueur d’onde dans le vide, en mètres ?",
-    "en": "A station broadcasts at 100 MHz. What is the wavelength in vacuum, in metres?",
-    "de": "Ein Sender strahlt auf 100 MHz. Wie groß ist die Wellenlänge im Vakuum in Metern?"
+    "fr": "Un four à micro-ondes fonctionne à 2,45 GHz. Quelle est la longueur d’onde de son rayonnement dans le vide, en centimètres ?",
+    "en": "A microwave oven works at 2.45 GHz. What is the wavelength of its radiation in vacuum, in centimetres?",
+    "de": "Ein Mikrowellenherd arbeitet mit 2,45 GHz. Wie groß ist die Wellenlänge seiner Strahlung im Vakuum in Zentimetern?"
    },
-   "answer": 3,
-   "unit": "m",
+   "answer": 12.2,
+   "unit": "cm",
    "tol": 0.02,
    "steps": {
-    "fr": "λ = c/ν = 3 × 10⁸ / 10⁸ = 3 m ; la période vaut 1/ν = 10⁻⁸ s.",
-    "en": "λ = c/ν = 3 × 10⁸ / 10⁸ = 3 m; the period is 1/ν = 10⁻⁸ s.",
-    "de": "λ = c/ν = 3 × 10⁸ / 10⁸ = 3 m; die Periode beträgt 1/ν = 10⁻⁸ s."
+    "fr": "λ = c/ν = 3 × 10⁸ / 2,45 × 10⁹ = 0,122 m ≈ 12,2 cm ; la période vaut 1/ν ≈ 4,1 × 10⁻¹⁰ s.",
+    "en": "λ = c/ν = 3 × 10⁸ / 2.45 × 10⁹ = 0.122 m ≈ 12.2 cm; the period is 1/ν ≈ 4.1 × 10⁻¹⁰ s.",
+    "de": "λ = c/ν = 3 × 10⁸ / 2,45 × 10⁹ = 0,122 m ≈ 12,2 cm; die Periode beträgt 1/ν ≈ 4,1 × 10⁻¹⁰ s."
    }
   },
   {
@@ -1182,40 +1182,40 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Photon = neutre, pénétrant, indirectement ionisant.",
-    "en": "Photon = neutral, penetrating, indirectly ionising.",
-    "de": "Photon = neutral, durchdringend, indirekt ionisierend."
+    "fr": "Photon = neutre, indirectement ionisant, atténuation exponentielle qui dépend du tissu traversé. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Photon = neutral, indirectly ionising, exponential attenuation that depends on the tissue crossed. Answer derived from the course (no worked correction in the book).",
+    "de": "Photon = neutral, indirekt ionisierend, exponentielle Schwächung abhängig vom durchstrahlten Gewebe. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Les rayons X :",
-    "en": "X-rays:",
-    "de": "Röntgenstrahlen:"
+    "fr": "Un faisceau de rayons X de diagnostic traverse le thorax d’un patient. Quelles affirmations sont exactes ?",
+    "en": "A diagnostic X-ray beam passes through a patient’s chest. Which statements are correct?",
+    "de": "Ein diagnostischer Röntgenstrahl durchquert den Thorax eines Patienten. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "sont des ondes électromagnétiques de courte longueur d’onde",
-     "en": "are electromagnetic waves of short wavelength",
-     "de": "sind elektromagnetische Wellen kurzer Wellenlänge"
+     "fr": "Une partie des photons ressort sans avoir subi la moindre interaction.",
+     "en": "Some photons come out without having undergone any interaction.",
+     "de": "Ein Teil der Photonen tritt ohne jede Wechselwirkung wieder aus."
     },
     {
-     "fr": "sont déviés par un champ magnétique",
-     "en": "are deflected by a magnetic field",
-     "de": "werden im Magnetfeld abgelenkt"
+     "fr": "Un aimant placé sur le trajet courberait le faisceau.",
+     "en": "A magnet placed in the path would bend the beam.",
+     "de": "Ein Magnet im Strahlengang würde den Strahl krümmen."
     },
     {
-     "fr": "sont indirectement ionisants",
-     "en": "are indirectly ionising",
-     "de": "sind indirekt ionisierend"
+     "fr": "Les ionisations dans les tissus sont surtout l’œuvre des électrons que les photons mettent en mouvement.",
+     "en": "Ionisations in the tissues are mainly the work of the electrons the photons set in motion.",
+     "de": "Die Ionisationen im Gewebe gehen vor allem auf die von den Photonen in Bewegung gesetzten Elektronen zurück."
     },
     {
-     "fr": "ne sont jamais absorbés par la matière",
-     "en": "are never absorbed by matter",
-     "de": "werden von Materie nie absorbiert"
+     "fr": "Avec une épaisseur suffisante de tissu, plus aucun photon ne passe.",
+     "en": "With enough tissue thickness, not a single photon gets through.",
+     "de": "Bei ausreichender Gewebedicke kommt kein einziges Photon mehr durch."
     },
     {
-     "fr": "sont davantage atténués par l’os que par les tissus mous",
-     "en": "are attenuated more by bone than by soft tissue",
-     "de": "werden von Knochen stärker geschwächt als von Weichgewebe"
+     "fr": "Les côtes ressortent sur l’image parce qu’elles atténuent le faisceau plus que les poumons.",
+     "en": "The ribs stand out on the image because they attenuate the beam more than the lungs.",
+     "de": "Die Rippen heben sich im Bild ab, weil sie den Strahl stärker schwächen als die Lunge."
     }
    ],
    "correct": [
@@ -1225,31 +1225,32 @@
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : l’interaction de chaque photon est aléatoire.",
+     "en": "True: each photon’s interaction is random.",
+     "de": "Richtig: die Wechselwirkung jedes Photons ist zufällig."
     },
     {
-     "fr": "Faux : pas de charge.",
-     "en": "False: no charge.",
-     "de": "Falsch: keine Ladung."
+     "fr": "Faux : les photons n’ont pas de charge.",
+     "en": "False: photons carry no charge.",
+     "de": "Falsch: Photonen tragen keine Ladung."
     },
     {
-     "fr": "Vrai : par les électrons qu’ils mettent en mouvement.",
-     "en": "True: through the electrons they set in motion.",
-     "de": "Richtig: über die Elektronen, die sie in Bewegung setzen."
+     "fr": "Vrai : les photons sont indirectement ionisants.",
+     "en": "True: photons are indirectly ionising.",
+     "de": "Richtig: Photonen sind indirekt ionisierend."
     },
     {
-     "fr": "Faux : c’est ce qui crée l’image radiologique.",
-     "en": "False: this is what creates the radiological image.",
-     "de": "Falsch: Genau das erzeugt das Röntgenbild."
+     "fr": "Faux : l’atténuation est exponentielle, le faisceau n’est jamais totalement arrêté.",
+     "en": "False: attenuation is exponential, the beam is never completely stopped.",
+     "de": "Falsch: die Schwächung ist exponentiell, der Strahl wird nie vollständig gestoppt."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : l’os, dense et riche en calcium, atténue davantage.",
+     "en": "True: bone, dense and rich in calcium, attenuates more.",
+     "de": "Richtig: dichter, kalziumreicher Knochen schwächt stärker."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-13-0004",
@@ -1267,17 +1268,17 @@
     "de": "Das Zählen in Halbwertsschichten erspart die Exponentialfunktion."
    },
    "prompt": {
-    "fr": "Un protège-seringue en plomb de 3 mm est utilisé pour des photons dont la CDA dans le plomb vaut 0,3 mm. Par quel facteur le faisceau est-il atténué ?",
-    "en": "A 3 mm lead syringe shield is used for photons whose half-value layer in lead is 0.3 mm. By what factor is the beam attenuated?",
-    "de": "Eine 3-mm-Bleiabschirmung für Spritzen wird für Photonen mit einer Halbwertsschicht in Blei von 0,3 mm verwendet. Um welchen Faktor wird der Strahl geschwächt?"
+    "fr": "Un écran de plomb de 2 mm protège un manipulateur de photons dont la CDA dans le plomb vaut 0,25 mm. Par quel facteur le débit de photons est-il divisé ?",
+    "en": "A 2 mm lead screen protects a technologist from photons whose half-value layer in lead is 0.25 mm. By what factor is the photon flux divided?",
+    "de": "Ein 2-mm-Bleischirm schützt eine MTRA vor Photonen mit einer Halbwertsschicht in Blei von 0,25 mm. Um welchen Faktor wird der Photonenfluss geteilt?"
    },
-   "answer": 1024,
+   "answer": 256,
    "unit": "",
-   "tol": 0.03,
+   "tol": 0.02,
    "steps": {
-    "fr": "3 mm = 10 CDA ; facteur = 2¹⁰ = 1024. Coefficient linéaire : µ = ln 2 / 0,03 cm ≈ 23 cm⁻¹.",
-    "en": "3 mm = 10 half-value layers; factor = 2¹⁰ = 1024. Linear coefficient: µ = ln 2 / 0.03 cm ≈ 23 cm⁻¹.",
-    "de": "3 mm = 10 Halbwertsschichten; Faktor = 2¹⁰ = 1024. Linearer Koeffizient: µ = ln 2 / 0,03 cm ≈ 23 cm⁻¹."
+    "fr": "2 mm = 8 CDA ; facteur = 2⁸ = 256. Coefficient linéaire : µ = ln 2 / 0,025 cm ≈ 27,7 cm⁻¹.",
+    "en": "2 mm = 8 half-value layers; factor = 2⁸ = 256. Linear coefficient: µ = ln 2 / 0.025 cm ≈ 27.7 cm⁻¹.",
+    "de": "2 mm = 8 Halbwertsschichten; Faktor = 2⁸ = 256. Linearer Koeffizient: µ = ln 2 / 0,025 cm ≈ 27,7 cm⁻¹."
    }
   },
   {
@@ -1296,17 +1297,17 @@
     "de": "Das Quadrat des Abstands im Nenner, nicht der Abstand."
    },
    "prompt": {
-    "fr": "Le débit de dose à 1 m d’une source ponctuelle est 0,8 µGy·h⁻¹. Que vaut-il à 4 m, en µGy·h⁻¹ ?",
-    "en": "The dose rate 1 m from a point source is 0.8 µGy·h⁻¹. What is it at 4 m, in µGy·h⁻¹?",
-    "de": "Die Dosisleistung in 1 m Abstand von einer Punktquelle beträgt 0,8 µGy·h⁻¹. Wie groß ist sie in 4 m, in µGy·h⁻¹?"
+    "fr": "À 50 cm d’un flacon radioactif assimilé à une source ponctuelle, le débit de dose vaut 0,9 µGy·h⁻¹. Que vaut-il à 1,5 m, en µGy·h⁻¹ ?",
+    "en": "At 50 cm from a radioactive vial treated as a point source, the dose rate is 0.9 µGy·h⁻¹. What is it at 1.5 m, in µGy·h⁻¹?",
+    "de": "In 50 cm Abstand von einem als Punktquelle betrachteten radioaktiven Fläschchen beträgt die Dosisleistung 0,9 µGy·h⁻¹. Wie groß ist sie in 1,5 m, in µGy·h⁻¹?"
    },
-   "answer": 0.05,
+   "answer": 0.1,
    "unit": "µGy/h",
    "tol": 0.02,
    "steps": {
-    "fr": "0,8 / 4² = 0,8 / 16 = 0,05 µGy·h⁻¹.",
-    "en": "0.8 / 4² = 0.8 / 16 = 0.05 µGy·h⁻¹.",
-    "de": "0,8 / 4² = 0,8 / 16 = 0,05 µGy·h⁻¹."
+    "fr": "La distance est multipliée par 3 : débit divisé par 3² = 9. 0,9 / 9 = 0,1 µGy·h⁻¹.",
+    "en": "The distance is multiplied by 3: dose rate divided by 3² = 9. 0.9 / 9 = 0.1 µGy·h⁻¹.",
+    "de": "Der Abstand wird verdreifacht: Dosisleistung durch 3² = 9 geteilt. 0,9 / 9 = 0,1 µGy·h⁻¹."
    }
   },
   {
@@ -1320,75 +1321,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Un proton devient neutron : Z − 1, A inchangé.",
-    "en": "A proton becomes a neutron: Z − 1, A unchanged.",
-    "de": "Ein Proton wird zum Neutron: Z − 1, A unverändert."
+    "fr": "Capture électronique : Z − 1, A conservé, neutrino, puis X ou Auger ; c’est la seule voie possible quand l’énergie disponible est trop faible pour β⁺. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Electron capture: Z − 1, A conserved, neutrino, then X or Auger; it is the only route when the available energy is too low for β⁺. Answer derived from the course (no worked correction in the book).",
+    "de": "Elektroneneinfang: Z − 1, A erhalten, Neutrino, dann Röntgen oder Auger; der einzige Weg, wenn die verfügbare Energie für β⁺ zu gering ist. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "À propos de la capture électronique :",
-    "en": "About electron capture:",
-    "de": "Zum Elektroneneinfang:"
+    "fr": "L’iode 125 (Z = 53), utilisé en curiethérapie, se transforme par capture électronique. Quelles affirmations sont exactes ?",
+    "en": "Iodine-125 (Z = 53), used in brachytherapy, transforms by electron capture. Which statements are correct?",
+    "de": "Iod-125 (Z = 53), in der Brachytherapie verwendet, wandelt sich durch Elektroneneinfang um. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "elle concurrence l’émission β⁺",
-     "en": "it competes with β⁺ emission",
-     "de": "er konkurriert mit der β⁺-Emission"
+     "fr": "Le noyau fils est le tellure 125 (Z = 52).",
+     "en": "The daughter nucleus is tellurium-125 (Z = 52).",
+     "de": "Der Tochterkern ist Tellur-125 (Z = 52)."
     },
     {
-     "fr": "un neutrino est émis",
-     "en": "a neutrino is emitted",
-     "de": "ein Neutrino wird emittiert"
+     "fr": "Le noyau fils est le xénon 125 (Z = 54).",
+     "en": "The daughter nucleus is xenon-125 (Z = 54).",
+     "de": "Der Tochterkern ist Xenon-125 (Z = 54)."
     },
     {
-     "fr": "l’électron capturé appartient à l’atome fils",
-     "en": "the captured electron belongs to the daughter atom",
-     "de": "das eingefangene Elektron gehört zum Tochteratom"
+     "fr": "La lacune créée dans la couche K est comblée, ce qui libère des photons X caractéristiques ou des électrons Auger.",
+     "en": "The vacancy created in the K shell is filled, releasing characteristic X photons or Auger electrons.",
+     "de": "Die in der K-Schale entstandene Lücke wird aufgefüllt, wobei charakteristische Röntgenphotonen oder Auger-Elektronen frei werden."
     },
     {
-     "fr": "le nombre de masse est conservé",
-     "en": "the mass number is conserved",
-     "de": "die Massenzahl bleibt erhalten"
+     "fr": "Hors photons, la seule particule qui quitte le noyau est un neutrino.",
+     "en": "Apart from photons, the only particle leaving the nucleus is a neutrino.",
+     "de": "Abgesehen von Photonen verlässt nur ein Neutrino den Kern."
     },
     {
-     "fr": "elle est suivie de photons X ou d’électrons Auger",
-     "en": "it is followed by X photons or Auger electrons",
-     "de": "ihm folgen Röntgenphotonen oder Auger-Elektronen"
+     "fr": "Ce noyau pourrait se transformer par β⁺ même si l’énergie disponible était inférieure à 1,022 MeV.",
+     "en": "This nucleus could transform by β⁺ even if the available energy were below 1.022 MeV.",
+     "de": "Dieser Kern könnte sich auch dann durch β⁺ umwandeln, wenn die verfügbare Energie unter 1,022 MeV läge."
     }
    ],
    "correct": [
     0,
-    1,
-    3,
-    4
+    2,
+    3
    ],
    "why": [
     {
-     "fr": "Vrai : mêmes noyaux, riches en protons.",
-     "en": "True: same proton-rich nuclei.",
-     "de": "Richtig: dieselben protonenreichen Kerne."
+     "fr": "Vrai : un proton devient neutron, Z − 1 et A inchangé.",
+     "en": "True: a proton becomes a neutron, Z − 1 and A unchanged.",
+     "de": "Richtig: ein Proton wird zum Neutron, Z − 1, A unverändert."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : Z augmenterait, comme en β⁻.",
+     "en": "False: Z would rise, as in β⁻.",
+     "de": "Falsch: Z würde steigen wie bei β⁻."
     },
     {
-     "fr": "Faux : au cortège du noyau père.",
-     "en": "False: to the parent’s electron cloud.",
-     "de": "Falsch: zur Hülle des Mutterkerns."
+     "fr": "Vrai : réarrangement du cortège électronique.",
+     "en": "True: rearrangement of the electron cloud.",
+     "de": "Richtig: Umordnung der Elektronenhülle."
     },
     {
-     "fr": "Vrai : transformation isobarique.",
-     "en": "True: isobaric transformation.",
-     "de": "Richtig: isobare Umwandlung."
+     "fr": "Vrai : p + e⁻ → n + neutrino.",
+     "en": "True: p + e⁻ → n + neutrino.",
+     "de": "Richtig: p + e⁻ → n + Neutrino."
     },
     {
-     "fr": "Vrai : comblement de la lacune.",
-     "en": "True: the vacancy is filled.",
-     "de": "Richtig: Auffüllen der Lücke."
+     "fr": "Faux : sous 1,022 MeV, seule la capture est possible.",
+     "en": "False: below 1.022 MeV only capture is possible.",
+     "de": "Falsch: unter 1,022 MeV ist nur der Einfang möglich."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-13-0007",
@@ -1401,74 +1402,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "2 × 511 keV = 1,022 MeV, l’énergie de masse de la paire.",
-    "en": "2 × 511 keV = 1.022 MeV, the rest-mass energy of the pair.",
-    "de": "2 × 511 keV = 1,022 MeV, die Ruheenergie des Paares."
+    "fr": "Le positon ralentit, rencontre un électron, et la paire disparaît en deux photons de 511 keV émis dos à dos : c’est ce que détecte la TEP. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The positron slows down, meets an electron, and the pair vanishes into two back-to-back 511 keV photons: this is what PET detects. Answer derived from the course (no worked correction in the book).",
+    "de": "Das Positron wird abgebremst, trifft ein Elektron, und das Paar verschwindet in zwei entgegengesetzt fliegende 511-keV-Photonen: Das misst die PET. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "L’annihilation d’un positon au repos avec un électron :",
-    "en": "The annihilation of a positron at rest with an electron:",
-    "de": "Die Annihilation eines ruhenden Positrons mit einem Elektron:"
+    "fr": "Un positon émis par du fluor 18 (Z = 9) ralentit dans le tissu puis s’annihile. Quelles affirmations sont exactes ?",
+    "en": "A positron emitted by fluorine-18 (Z = 9) slows down in tissue and then annihilates. Which statements are correct?",
+    "de": "Ein von Fluor-18 (Z = 9) emittiertes Positron wird im Gewebe abgebremst und annihiliert dann. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "produit deux photons de 511 keV",
-     "en": "produces two 511 keV photons",
-     "de": "erzeugt zwei Photonen von 511 keV"
+     "fr": "Le noyau fils du fluor 18 est l’oxygène 18.",
+     "en": "The daughter nucleus of fluorine-18 is oxygen-18.",
+     "de": "Der Tochterkern von Fluor-18 ist Sauerstoff-18."
     },
     {
-     "fr": "produit deux électrons émis à 90°",
-     "en": "produces two electrons emitted at 90°",
-     "de": "erzeugt zwei unter 90° emittierte Elektronen"
+     "fr": "Si la paire est au repos, l’énergie de masse convertie en photons vaut 1,022 MeV au total.",
+     "en": "If the pair is at rest, the mass energy converted into photons totals 1.022 MeV.",
+     "de": "Ruht das Paar, beträgt die in Photonen umgewandelte Ruheenergie insgesamt 1,022 MeV."
     },
     {
-     "fr": "émet les photons dans des directions opposées",
-     "en": "emits the photons in opposite directions",
-     "de": "sendet die Photonen in entgegengesetzte Richtungen"
+     "fr": "Les deux photons partent dans la même direction.",
+     "en": "The two photons leave in the same direction.",
+     "de": "Die beiden Photonen fliegen in dieselbe Richtung."
     },
     {
-     "fr": "se produit entre le positon et un noyau",
-     "en": "takes place between the positron and a nucleus",
-     "de": "findet zwischen Positron und einem Kern statt"
+     "fr": "Les photons de 511 keV sont des γ émis par le noyau d’oxygène 18.",
+     "en": "The 511 keV photons are γ rays emitted by the oxygen-18 nucleus.",
+     "de": "Die 511-keV-Photonen sind γ-Strahlen aus dem Sauerstoff-18-Kern."
     },
     {
-     "fr": "est à la base de la TEP",
-     "en": "underlies PET",
-     "de": "ist die Grundlage der PET"
+     "fr": "L’annihilation ne se produit pas exactement à l’endroit du noyau émetteur.",
+     "en": "Annihilation does not occur exactly at the site of the emitting nucleus.",
+     "de": "Die Annihilation findet nicht genau am Ort des emittierenden Kerns statt."
     }
    ],
    "correct": [
     0,
-    2,
+    1,
     4
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : β⁺ : Z − 1, A conservé.",
+     "en": "True: β⁺: Z − 1, A conserved.",
+     "de": "Richtig: β⁺: Z − 1, A erhalten."
     },
     {
-     "fr": "Faux : deux photons, à 180°.",
-     "en": "False: two photons, at 180°.",
-     "de": "Falsch: zwei Photonen unter 180°."
+     "fr": "Vrai : 2 × 511 keV.",
+     "en": "True: 2 × 511 keV.",
+     "de": "Richtig: 2 × 511 keV."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : ils partent à 180° l’un de l’autre.",
+     "en": "False: they leave at 180° from each other.",
+     "de": "Falsch: sie fliegen unter 180° auseinander."
     },
     {
-     "fr": "Faux : avec un électron.",
-     "en": "False: with an electron.",
-     "de": "Falsch: mit einem Elektron."
+     "fr": "Faux : ce sont des photons d’annihilation, pas des γ nucléaires.",
+     "en": "False: they are annihilation photons, not nuclear γ rays.",
+     "de": "Falsch: es sind Annihilationsphotonen, keine Kern-γ-Strahlen."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : le positon parcourt d’abord un court trajet en ralentissant.",
+     "en": "True: the positron first travels a short path while slowing down.",
+     "de": "Richtig: das Positron legt beim Abbremsen erst eine kurze Strecke zurück."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-13-0008",
@@ -1598,22 +1600,22 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La source de courte période s’épuise plus vite.",
-    "en": "The short-lived source runs down faster.",
-    "de": "Die kurzlebige Quelle erschöpft sich schneller."
+    "fr": "La source de courte période perd son avance : chaque période de B correspond à deux périodes de A.",
+    "en": "The short-lived source loses its lead: each half-life of B corresponds to two half-lives of A.",
+    "de": "Die kurzlebige Quelle verliert ihren Vorsprung: Jede Halbwertszeit von B entspricht zwei von A."
    },
    "prompt": {
-    "fr": "Deux sources A (période 3 jours) et B (période 6 jours) ont la même activité à t = 0. Que vaut le rapport A_A / A_B au 12ᵉ jour ?",
-    "en": "Two sources A (half-life 3 days) and B (half-life 6 days) have the same activity at t = 0. What is the ratio A_A / A_B on day 12?",
-    "de": "Zwei Quellen A (Halbwertszeit 3 Tage) und B (6 Tage) haben bei t = 0 dieselbe Aktivität. Wie groß ist das Verhältnis A_A / A_B am 12. Tag?"
+    "fr": "À t = 0, la source A (période 3 jours) est 4 fois plus active que la source B (période 6 jours). Au bout de combien de jours leurs activités sont-elles égales ?",
+    "en": "At t = 0, source A (half-life 3 days) is 4 times as active as source B (half-life 6 days). After how many days are their activities equal?",
+    "de": "Bei t = 0 ist Quelle A (Halbwertszeit 3 Tage) viermal so aktiv wie Quelle B (Halbwertszeit 6 Tage). Nach wie vielen Tagen sind ihre Aktivitäten gleich?"
    },
-   "answer": 0.25,
-   "unit": "",
+   "answer": 12,
+   "unit": "j",
    "tol": 0.02,
    "steps": {
-    "fr": "A : 4 périodes → 1/16. B : 2 périodes → 1/4. Rapport = (1/16)/(1/4) = 1/4.",
-    "en": "A: 4 half-lives → 1/16. B: 2 half-lives → 1/4. Ratio = (1/16)/(1/4) = 1/4.",
-    "de": "A: 4 Halbwertszeiten → 1/16. B: 2 Halbwertszeiten → 1/4. Verhältnis = (1/16)/(1/4) = 1/4."
+    "fr": "4 × 2^(−t/3) = 2^(−t/6) ⇒ 2² = 2^(t/3 − t/6) = 2^(t/6) ⇒ t/6 = 2 ⇒ t = 12 jours. Vérification : A a passé 4 périodes (4/16 = 1/4), B 2 périodes (1/4).",
+    "en": "4 × 2^(−t/3) = 2^(−t/6) ⇒ 2² = 2^(t/3 − t/6) = 2^(t/6) ⇒ t/6 = 2 ⇒ t = 12 days. Check: A has gone through 4 half-lives (4/16 = 1/4), B through 2 (1/4).",
+    "de": "4 × 2^(−t/3) = 2^(−t/6) ⇒ 2² = 2^(t/3 − t/6) = 2^(t/6) ⇒ t/6 = 2 ⇒ t = 12 Tage. Probe: A hat 4 Halbwertszeiten hinter sich (4/16 = 1/4), B 2 (1/4)."
    }
   },
   {
@@ -1627,74 +1629,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Lourde, chargée 2+, tout droit, très court, très dense.",
-    "en": "Heavy, charge 2+, straight, very short, very dense.",
-    "de": "Schwer, Ladung 2+, geradeaus, sehr kurz, sehr dicht."
+    "fr": "Lourde et doublement chargée, l’α va tout droit, ionise très densément et s’arrête vite ; l’électron, léger, zigzague et va plus loin. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Heavy and doubly charged, the α goes straight, ionises very densely and stops quickly; the light electron zigzags and goes further. Answer derived from the course (no worked correction in the book).",
+    "de": "Schwer und doppelt geladen fliegt das α-Teilchen geradeaus, ionisiert sehr dicht und stoppt schnell; das leichte Elektron läuft im Zickzack und weiter. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Les particules α :",
-    "en": "α particles:",
-    "de": "α-Teilchen:"
+    "fr": "On compare, dans l’eau, une particule α et un électron ayant la même énergie cinétique (quelques MeV). Quelles affirmations sont exactes ?",
+    "en": "In water, an α particle is compared with an electron of the same kinetic energy (a few MeV). Which statements are correct?",
+    "de": "In Wasser werden ein α-Teilchen und ein Elektron gleicher kinetischer Energie (einige MeV) verglichen. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "sont des particules chargées légères",
-     "en": "are light charged particles",
-     "de": "sind leichte geladene Teilchen"
+     "fr": "Le parcours de l’α est beaucoup plus court que celui de l’électron.",
+     "en": "The α range is much shorter than the electron’s.",
+     "de": "Die Reichweite des α-Teilchens ist viel kürzer als die des Elektrons."
     },
     {
-     "fr": "ont une trajectoire pratiquement rectiligne",
-     "en": "have a practically straight track",
-     "de": "haben eine praktisch geradlinige Bahn"
+     "fr": "La trajectoire de l’électron est sinueuse, celle de l’α quasi rectiligne.",
+     "en": "The electron’s track is tortuous, the α track almost straight.",
+     "de": "Die Bahn des Elektrons ist gewunden, die des α-Teilchens fast geradlinig."
     },
     {
-     "fr": "ont un transfert d’énergie linéique élevé",
-     "en": "have a high linear energy transfer",
-     "de": "haben einen hohen linearen Energietransfer"
+     "fr": "L’électron dépose plus d’énergie par micromètre que l’α.",
+     "en": "The electron deposits more energy per micrometre than the α.",
+     "de": "Das Elektron gibt pro Mikrometer mehr Energie ab als das α-Teilchen."
     },
     {
-     "fr": "ont un long parcours dans les tissus",
-     "en": "have a long range in tissue",
-     "de": "haben eine große Reichweite im Gewebe"
+     "fr": "L’α est environ 7300 fois plus lourde que l’électron.",
+     "en": "The α is about 7300 times heavier than the electron.",
+     "de": "Das α-Teilchen ist etwa 7300-mal schwerer als das Elektron."
     },
     {
-     "fr": "sont surtout dangereuses en contamination interne",
-     "en": "are mostly dangerous in internal contamination",
-     "de": "sind vor allem bei innerer Kontamination gefährlich"
+     "fr": "Seule l’α est directement ionisante.",
+     "en": "Only the α is directly ionising.",
+     "de": "Nur das α-Teilchen ist direkt ionisierend."
     }
    ],
    "correct": [
+    0,
     1,
-    2,
-    4
+    3
    ],
    "why": [
     {
-     "fr": "Faux : ce sont des particules lourdes.",
-     "en": "False: they are heavy particles.",
-     "de": "Falsch: Es sind schwere Teilchen."
+     "fr": "Vrai : quelques dizaines de micromètres contre quelques millimètres.",
+     "en": "True: a few tens of micrometres versus a few millimetres.",
+     "de": "Richtig: einige zehn Mikrometer gegenüber einigen Millimetern."
     },
     {
-     "fr": "Vrai : les électrons du milieu ne les dévient pas.",
-     "en": "True: electrons of the medium do not deflect them.",
-     "de": "Richtig: Die Elektronen des Mediums lenken sie nicht ab."
+     "fr": "Vrai : l’électron léger rebondit sur les électrons du milieu ; l’α lourde n’est pas déviée.",
+     "en": "True: the light electron bounces off the medium’s electrons; the heavy α is not deflected.",
+     "de": "Richtig: das leichte Elektron prallt an den Elektronen des Mediums ab; das schwere α-Teilchen wird nicht abgelenkt."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : c’est l’inverse : l’α a un TEL bien plus élevé.",
+     "en": "False: the reverse: the α has a far higher LET.",
+     "de": "Falsch: umgekehrt: Das α-Teilchen hat einen weit höheren LET."
     },
     {
-     "fr": "Faux : quelques dizaines de micromètres.",
-     "en": "False: a few tens of micrometres.",
-     "de": "Falsch: einige zehn Mikrometer."
+     "fr": "Vrai : quatre nucléons contre un électron.",
+     "en": "True: four nucleons against one electron.",
+     "de": "Richtig: vier Nukleonen gegenüber einem Elektron."
     },
     {
-     "fr": "Vrai : toute l’énergie est déposée au contact des cellules.",
-     "en": "True: all the energy is deposited in contact with cells.",
-     "de": "Richtig: Die gesamte Energie wird in Zellnähe abgegeben."
+     "fr": "Faux : toutes deux sont chargées, donc directement ionisantes.",
+     "en": "False: both are charged, hence directly ionising.",
+     "de": "Falsch: beide sind geladen, also direkt ionisierend."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-13-0013",
@@ -1707,16 +1710,16 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "A = N·ln 2 / T : l’activité est inversement proportionnelle à la période.",
-    "en": "A = N·ln 2 / T: activity is inversely proportional to the half-life.",
-    "de": "A = N·ln 2 / T: Die Aktivität ist umgekehrt proportional zur Halbwertszeit."
+    "fr": "A = N·ln 2 / T : à N égal, l’activité est inversement proportionnelle à la période (ici 32 fois plus forte).",
+    "en": "A = N·ln 2 / T: for equal N, activity is inversely proportional to the half-life (here 32 times higher).",
+    "de": "A = N·ln 2 / T: Bei gleichem N ist die Aktivität umgekehrt proportional zur Halbwertszeit (hier 32-mal höher)."
    },
    "statement": {
-    "fr": "À nombre de noyaux égal, plus la période d’un radioélément est longue, plus son activité est élevée.",
-    "en": "For the same number of nuclei, the longer a radioelement’s half-life, the higher its activity.",
-    "de": "Bei gleicher Kernzahl ist die Aktivität eines Radioelements umso höher, je länger seine Halbwertszeit ist."
+    "fr": "Deux échantillons contiennent le même nombre d’atomes radioactifs, l’un de période 6 heures, l’autre de période 8 jours : c’est l’échantillon de période 6 heures qui a l’activité la plus forte.",
+    "en": "Two samples contain the same number of radioactive atoms, one with a half-life of 6 hours, the other of 8 days: the 6-hour sample has the higher activity.",
+    "de": "Zwei Proben enthalten gleich viele radioaktive Atome, eine mit 6 Stunden Halbwertszeit, die andere mit 8 Tagen: Die 6-Stunden-Probe hat die höhere Aktivität."
    },
-   "answer": false
+   "answer": true
   },
   {
    "id": "paces-qcm-13-0014",
@@ -1758,63 +1761,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "1 kg·dm⁻³ = 1000 kg·m⁻³ : la conversion oubliée est le piège habituel.",
-    "en": "1 kg·dm⁻³ = 1000 kg·m⁻³: the forgotten conversion is the usual trap.",
-    "de": "1 kg·dm⁻³ = 1000 kg·m⁻³: Die vergessene Umrechnung ist die übliche Falle."
+    "fr": "Toujours passer en SI (Hz, kg·m⁻³) ; un très grand écart d’impédance donne une réflexion presque totale. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Always switch to SI (Hz, kg·m⁻³); a very large impedance mismatch gives almost total reflection. Answer derived from the course (no worked correction in the book).",
+    "de": "Immer in SI umrechnen (Hz, kg·m⁻³); ein sehr großer Impedanzunterschied ergibt fast vollständige Reflexion. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Des ultrasons de 2 MHz se propagent à 1500 m·s⁻¹ dans un tissu de masse volumique 1,0 kg·dm⁻³. Lesquelles de ces valeurs sont justes ?",
-    "en": "2 MHz ultrasound travels at 1500 m·s⁻¹ in a tissue of density 1.0 kg·dm⁻³. Which of these values are right?",
-    "de": "Ultraschall von 2 MHz breitet sich mit 1500 m·s⁻¹ in einem Gewebe der Dichte 1,0 kg·dm⁻³ aus. Welche Werte stimmen?"
+    "fr": "Une sonde de 4 MHz examine un tissu mou (célérité 1540 m·s⁻¹, masse volumique 1,06 kg·dm⁻³). Quelles affirmations sont exactes ?",
+    "en": "A 4 MHz probe examines a soft tissue (speed 1540 m·s⁻¹, density 1.06 kg·dm⁻³). Which statements are correct?",
+    "de": "Eine 4-MHz-Sonde untersucht ein Weichgewebe (Schallgeschwindigkeit 1540 m·s⁻¹, Dichte 1,06 kg·dm⁻³). Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "Longueur d’onde : 0,75 mm",
-     "en": "Wavelength: 0.75 mm",
-     "de": "Wellenlänge: 0,75 mm"
+     "fr": "La longueur d’onde vaut environ 0,385 mm.",
+     "en": "The wavelength is about 0.385 mm.",
+     "de": "Die Wellenlänge beträgt etwa 0,385 mm."
     },
     {
-     "fr": "Longueur d’onde : 7,5 mm",
-     "en": "Wavelength: 7.5 mm",
-     "de": "Wellenlänge: 7,5 mm"
+     "fr": "L’impédance acoustique vaut environ 1,63 × 10⁶ kg·m⁻²·s⁻¹.",
+     "en": "The acoustic impedance is about 1.63 × 10⁶ kg·m⁻²·s⁻¹.",
+     "de": "Die akustische Impedanz beträgt etwa 1,63 × 10⁶ kg·m⁻²·s⁻¹."
     },
     {
-     "fr": "Impédance : 1,5 × 10⁶ kg·m⁻²·s⁻¹",
-     "en": "Impedance: 1.5 × 10⁶ kg·m⁻²·s⁻¹",
-     "de": "Impedanz: 1,5 × 10⁶ kg·m⁻²·s⁻¹"
+     "fr": "Passer à une sonde de 8 MHz doublerait la longueur d’onde.",
+     "en": "Switching to an 8 MHz probe would double the wavelength.",
+     "de": "Ein Wechsel auf eine 8-MHz-Sonde würde die Wellenlänge verdoppeln."
     },
     {
-     "fr": "Impédance : 1500 kg·m⁻²·s⁻¹",
-     "en": "Impedance: 1500 kg·m⁻²·s⁻¹",
-     "de": "Impedanz: 1500 kg·m⁻²·s⁻¹"
+     "fr": "Une interface avec de l’air (Z ≈ 400 kg·m⁻²·s⁻¹) renverrait presque toute l’intensité.",
+     "en": "An interface with air (Z ≈ 400 kg·m⁻²·s⁻¹) would send back almost all the intensity.",
+     "de": "Eine Grenzfläche zu Luft (Z ≈ 400 kg·m⁻²·s⁻¹) würde fast die gesamte Intensität zurückwerfen."
+    },
+    {
+     "fr": "Pour obtenir Z en unités SI, on garde la masse volumique en kg·dm⁻³.",
+     "en": "To get Z in SI units, the density is kept in kg·dm⁻³.",
+     "de": "Für Z in SI-Einheiten bleibt die Dichte in kg·dm⁻³."
     }
    ],
    "correct": [
     0,
-    2
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "Vrai : 1500 / 2 × 10⁶ = 7,5 × 10⁻⁴ m.",
-     "en": "True: 1500 / 2 × 10⁶ = 7.5 × 10⁻⁴ m.",
-     "de": "Richtig: 1500 / 2 × 10⁶ = 7,5 × 10⁻⁴ m."
+     "fr": "Vrai : 1540 / 4 × 10⁶ = 3,85 × 10⁻⁴ m.",
+     "en": "True: 1540 / 4 × 10⁶ = 3.85 × 10⁻⁴ m.",
+     "de": "Richtig: 1540 / 4 × 10⁶ = 3,85 × 10⁻⁴ m."
     },
     {
-     "fr": "Faux : erreur d’un facteur 10.",
-     "en": "False: off by a factor of 10.",
-     "de": "Falsch: um den Faktor 10 daneben."
+     "fr": "Vrai : 1060 × 1540 ≈ 1,63 × 10⁶.",
+     "en": "True: 1060 × 1540 ≈ 1.63 × 10⁶.",
+     "de": "Richtig: 1060 × 1540 ≈ 1,63 × 10⁶."
     },
     {
-     "fr": "Vrai : 1000 kg·m⁻³ × 1500.",
-     "en": "True: 1000 kg·m⁻³ × 1500.",
-     "de": "Richtig: 1000 kg·m⁻³ × 1500."
+     "fr": "Faux : λ = c/f : doubler f divise λ par deux.",
+     "en": "False: λ = c/f: doubling f halves λ.",
+     "de": "Falsch: λ = c/f: Doppelte Frequenz halbiert λ."
     },
     {
-     "fr": "Faux : masse volumique laissée en kg·dm⁻³.",
-     "en": "False: density left in kg·dm⁻³.",
-     "de": "Falsch: Dichte in kg·dm⁻³ belassen."
+     "fr": "Vrai : R = [(Z₂ − Z₁)/(Z₂ + Z₁)]² ≈ 0,999 : d’où le gel de contact.",
+     "en": "True: R = [(Z₂ − Z₁)/(Z₂ + Z₁)]² ≈ 0.999: hence the coupling gel.",
+     "de": "Richtig: R = [(Z₂ − Z₁)/(Z₂ + Z₁)]² ≈ 0,999: daher das Kontaktgel."
+    },
+    {
+     "fr": "Faux : il faut 1060 kg·m⁻³.",
+     "en": "False: 1060 kg·m⁻³ is needed.",
+     "de": "Falsch: es braucht 1060 kg·m⁻³."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-13-0016",
@@ -1885,16 +1900,530 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Elle vaut (γ/2π)·B₀ : seule la constante γ est propre au noyau.",
-    "en": "It equals (γ/2π)·B₀: only the constant γ is specific to the nucleus.",
-    "de": "Sie beträgt (γ/2π)·B₀: Nur die Konstante γ ist kernspezifisch."
+    "fr": "La fréquence de Larmor vaut (γ/2π)·B₀ : elle passe de 63,9 à 127,8 MHz. Seule la constante γ est propre au noyau.",
+    "en": "The Larmor frequency equals (γ/2π)·B₀: it goes from 63.9 to 127.8 MHz. Only the constant γ is specific to the nucleus.",
+    "de": "Die Larmor-Frequenz beträgt (γ/2π)·B₀: Sie steigt von 63,9 auf 127,8 MHz. Nur die Konstante γ ist kernspezifisch."
    },
    "statement": {
-    "fr": "La fréquence de Larmor d’un noyau donné est la même quel que soit le champ magnétique statique.",
-    "en": "The Larmor frequency of a given nucleus is the same whatever the static magnetic field.",
-    "de": "Die Larmor-Frequenz eines Kerns ist unabhängig vom statischen Magnetfeld gleich."
+    "fr": "Si l’on remplace un aimant de 1,5 T par un aimant de 3 T, il faut doubler la fréquence de l’onde radiofréquence pour obtenir la résonance des protons.",
+    "en": "If a 1.5 T magnet is replaced by a 3 T magnet, the radiofrequency wave’s frequency must be doubled to obtain proton resonance.",
+    "de": "Ersetzt man einen 1,5-T-Magneten durch einen 3-T-Magneten, muss die Frequenz der Hochfrequenzwelle verdoppelt werden, um Protonenresonanz zu erhalten."
    },
-   "answer": false
+   "answer": true
+  },
+  {
+   "id": "paces-qcm-13-0019",
+   "chapter": {
+    "fr": "Photons X et γ : grandeurs et propriétés",
+    "en": "X and γ photons: quantities and properties",
+    "de": "Röntgen- und γ-Photonen: Größen und Eigenschaften"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Quelle est la température équivalente, en kelvins, d’un photon de longueur d’onde 1 mm ? (h = 6,63 × 10⁻³⁴ J·s ; c = 3 × 10⁸ m·s⁻¹ ; k = 1,38 × 10⁻²³ J·K⁻¹)",
+    "en": "What is the equivalent temperature, in kelvins, of a photon of wavelength 1 mm? (h = 6.63 × 10⁻³⁴ J·s; c = 3 × 10⁸ m·s⁻¹; k = 1.38 × 10⁻²³ J·K⁻¹)",
+    "de": "Wie groß ist die Äquivalenttemperatur in Kelvin eines Photons der Wellenlänge 1 mm? (h = 6,63 × 10⁻³⁴ J·s; c = 3 × 10⁸ m·s⁻¹; k = 1,38 × 10⁻²³ J·K⁻¹)"
+   },
+   "answer": 14.4,
+   "unit": "K",
+   "tol": 0.03,
+   "steps": {
+    "fr": "E = hc/λ = 6,63 × 10⁻³⁴ × 3 × 10⁸ / 10⁻³ = 1,99 × 10⁻²² J ; T = E/k = 1,99 × 10⁻²² / 1,38 × 10⁻²³ ≈ 14,4 K.",
+    "en": "E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ / 10⁻³ = 1.99 × 10⁻²² J; T = E/k = 1.99 × 10⁻²² / 1.38 × 10⁻²³ ≈ 14.4 K.",
+    "de": "E = hc/λ = 6,63 × 10⁻³⁴ × 3 × 10⁸ / 10⁻³ = 1,99 × 10⁻²² J; T = E/k = 1,99 × 10⁻²² / 1,38 × 10⁻²³ ≈ 14,4 K."
+   },
+   "explain": {
+    "fr": "La température équivalente est celle pour laquelle kT égale l’énergie du photon : λ en mètres, E en joules.",
+    "en": "The equivalent temperature is the one at which kT equals the photon energy: λ in metres, E in joules.",
+    "de": "Die Äquivalenttemperatur ist die, bei der kT der Photonenenergie entspricht: λ in Metern, E in Joule."
+   },
+   "source": "gen"
+  },
+  {
+   "id": "paces-qcm-13-0020",
+   "chapter": {
+    "fr": "Décroissance radioactive et période effective",
+    "en": "Radioactive decay and effective half-life",
+    "de": "Radioaktiver Zerfall und effektive Halbwertszeit"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Un radionucléide a une constante radioactive λ = 0,050 j⁻¹. Au bout de combien de jours son activité n’est-elle plus que 10 % de l’activité initiale ?",
+    "en": "A radionuclide has a decay constant λ = 0.050 d⁻¹. After how many days is its activity down to 10 % of the initial activity?",
+    "de": "Ein Radionuklid hat die Zerfallskonstante λ = 0,050 d⁻¹. Nach wie vielen Tagen beträgt seine Aktivität nur noch 10 % der Anfangsaktivität?"
+   },
+   "answer": 46.1,
+   "unit": "j",
+   "tol": 0.01,
+   "steps": {
+    "fr": "t = ln(A₀/A)/λ = ln 10 / 0,050 = 2,303 / 0,050 ≈ 46,1 jours (la période vaut ln 2/λ ≈ 13,9 j : un peu plus de 3 périodes).",
+    "en": "t = ln(A₀/A)/λ = ln 10 / 0.050 = 2.303 / 0.050 ≈ 46.1 days (the half-life is ln 2/λ ≈ 13.9 d: a little over 3 half-lives).",
+    "de": "t = ln(A₀/A)/λ = ln 10 / 0,050 = 2,303 / 0,050 ≈ 46,1 Tage (die Halbwertszeit ist ln 2/λ ≈ 13,9 d: gut 3 Halbwertszeiten)."
+   },
+   "explain": {
+    "fr": "On isole t dans A = A₀·e^(−λt) en prenant le logarithme ; garder λ et t dans la même unité de temps.",
+    "en": "Isolate t in A = A₀·e^(−λt) by taking the logarithm; keep λ and t in the same time unit.",
+    "de": "t aus A = A₀·e^(−λt) durch Logarithmieren isolieren; λ und t in derselben Zeiteinheit halten."
+   },
+   "source": "gen"
+  },
+  {
+   "id": "paces-qcm-13-0021",
+   "chapter": {
+    "fr": "Transformations radioactives, annihilation et réactions nucléaires",
+    "en": "Radioactive transformations, annihilation and nuclear reactions",
+    "de": "Radioaktive Umwandlungen, Annihilation und Kernreaktionen"
+   },
+   "type": "calc",
+   "level": 3,
+   "prompt": {
+    "fr": "Un positon et un électron, ayant chacun une énergie cinétique de 0,30 MeV, se heurtent de front et s’annihilent en deux photons d’égale énergie. Quelle est l’énergie de chaque photon, en MeV ?",
+    "en": "A positron and an electron, each with a kinetic energy of 0.30 MeV, collide head-on and annihilate into two photons of equal energy. What is the energy of each photon, in MeV?",
+    "de": "Ein Positron und ein Elektron mit je 0,30 MeV kinetischer Energie stoßen frontal zusammen und annihilieren in zwei Photonen gleicher Energie. Wie groß ist die Energie jedes Photons in MeV?"
+   },
+   "answer": 0.811,
+   "unit": "MeV",
+   "tol": 0.01,
+   "steps": {
+    "fr": "Énergie totale = 2 × (0,511 + 0,30) = 1,622 MeV, partagée entre deux photons : 0,811 MeV chacun.",
+    "en": "Total energy = 2 × (0.511 + 0.30) = 1.622 MeV, shared between two photons: 0.811 MeV each.",
+    "de": "Gesamtenergie = 2 × (0,511 + 0,30) = 1,622 MeV, auf zwei Photonen verteilt: je 0,811 MeV."
+   },
+   "explain": {
+    "fr": "Chaque photon emporte l’énergie totale d’une particule : énergie de masse (511 keV) plus énergie cinétique. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Each photon carries the total energy of one particle: rest-mass energy (511 keV) plus kinetic energy. Answer derived from the course (no worked correction in the book).",
+    "de": "Jedes Photon trägt die Gesamtenergie eines Teilchens: Ruheenergie (511 keV) plus kinetische Energie. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-13-0022",
+   "chapter": {
+    "fr": "Transformations radioactives, annihilation et réactions nucléaires",
+    "en": "Radioactive transformations, annihilation and nuclear reactions",
+    "de": "Radioaktive Umwandlungen, Annihilation und Kernreaktionen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "stem": {
+    "fr": "Quels radionucléides peuvent servir à marquer un traceur pour la TEP ?",
+    "en": "Which radionuclides can be used to label a PET tracer?",
+    "de": "Welche Radionuklide eignen sich zur Markierung eines PET-Tracers?"
+   },
+   "options": [
+    {
+     "fr": "Fluor 18",
+     "en": "Fluorine-18",
+     "de": "Fluor-18"
+    },
+    {
+     "fr": "Carbone 11",
+     "en": "Carbon-11",
+     "de": "Kohlenstoff-11"
+    },
+    {
+     "fr": "Iode 124",
+     "en": "Iodine-124",
+     "de": "Iod-124"
+    },
+    {
+     "fr": "Iode 131",
+     "en": "Iodine-131",
+     "de": "Iod-131"
+    },
+    {
+     "fr": "Technétium 99m",
+     "en": "Technetium-99m",
+     "de": "Technetium-99m"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : émetteur β⁺, le plus utilisé (FDG).",
+     "en": "True: β⁺ emitter, the most used (FDG).",
+     "de": "Richtig: β⁺-Strahler, am häufigsten verwendet (FDG)."
+    },
+    {
+     "fr": "Vrai : émetteur β⁺ de courte période.",
+     "en": "True: short-lived β⁺ emitter.",
+     "de": "Richtig: kurzlebiger β⁺-Strahler."
+    },
+    {
+     "fr": "Vrai : émetteur β⁺, utilisable malgré ce qu’affirme le livre.",
+     "en": "True: β⁺ emitter, usable despite what the book says.",
+     "de": "Richtig: β⁺-Strahler, trotz der Angabe im Buch verwendbar."
+    },
+    {
+     "fr": "Faux : émetteur β⁻ et γ, sans positon.",
+     "en": "False: β⁻ and γ emitter, no positron.",
+     "de": "Falsch: β⁻- und γ-Strahler, kein Positron."
+    },
+    {
+     "fr": "Faux : émetteur γ pur de 140 keV, pour la scintigraphie classique.",
+     "en": "False: pure 140 keV γ emitter, for conventional scintigraphy.",
+     "de": "Falsch: reiner 140-keV-γ-Strahler für die klassische Szintigraphie."
+    }
+   ],
+   "explain": {
+    "fr": "La TEP exige un émetteur de positons ; un émetteur γ ou β⁻ ne produit pas de paires de photons de 511 keV. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "PET requires a positron emitter; a γ or β⁻ emitter does not produce pairs of 511 keV photons. Answer derived from the course (no worked correction in the book).",
+    "de": "PET erfordert einen Positronenstrahler; ein γ- oder β⁻-Strahler erzeugt keine 511-keV-Photonenpaare. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-13-0023",
+   "chapter": {
+    "fr": "Transformations radioactives, annihilation et réactions nucléaires",
+    "en": "Radioactive transformations, annihilation and nuclear reactions",
+    "de": "Radioaktive Umwandlungen, Annihilation und Kernreaktionen"
+   },
+   "type": "match",
+   "level": 1,
+   "prompt": {
+    "fr": "Associez chaque transformation radioactive à son effet sur le noyau.",
+    "en": "Match each radioactive transformation with its effect on the nucleus.",
+    "de": "Ordnen Sie jeder radioaktiven Umwandlung ihre Wirkung auf den Kern zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "α",
+      "en": "α",
+      "de": "α"
+     },
+     "right": {
+      "fr": "Z diminue de 2 et A de 4",
+      "en": "Z falls by 2 and A by 4",
+      "de": "Z sinkt um 2, A um 4"
+     }
+    },
+    {
+     "left": {
+      "fr": "β⁻",
+      "en": "β⁻",
+      "de": "β⁻"
+     },
+     "right": {
+      "fr": "Z augmente de 1, A inchangé",
+      "en": "Z rises by 1, A unchanged",
+      "de": "Z steigt um 1, A unverändert"
+     }
+    },
+    {
+     "left": {
+      "fr": "β⁺",
+      "en": "β⁺",
+      "de": "β⁺"
+     },
+     "right": {
+      "fr": "Z diminue de 1 avec éjection d’un positon",
+      "en": "Z falls by 1 with ejection of a positron",
+      "de": "Z sinkt um 1 unter Ausstoß eines Positrons"
+     }
+    },
+    {
+     "left": {
+      "fr": "Transition γ",
+      "en": "γ transition",
+      "de": "γ-Übergang"
+     },
+     "right": {
+      "fr": "Z et A inchangés, le noyau perd son excitation",
+      "en": "Z and A unchanged, the nucleus loses its excitation",
+      "de": "Z und A unverändert, der Kern verliert seine Anregung"
+     }
+    }
+   ],
+   "explain": {
+    "fr": "Charge et nombre de masse se conservent : un noyau d’hélium emporte 2 charges et 4 nucléons ; en β, un nucléon change de nature ; en γ, seule l’énergie change. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Charge and mass number are conserved: a helium nucleus carries off 2 charges and 4 nucleons; in β a nucleon changes kind; in γ only the energy changes. Answer derived from the course (no worked correction in the book).",
+    "de": "Ladung und Massenzahl bleiben erhalten: Ein Heliumkern nimmt 2 Ladungen und 4 Nukleonen mit; bei β ändert ein Nukleon seine Art; bei γ ändert sich nur die Energie. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-13-0024",
+   "chapter": {
+    "fr": "Transformations radioactives, annihilation et réactions nucléaires",
+    "en": "Radioactive transformations, annihilation and nuclear reactions",
+    "de": "Radioaktive Umwandlungen, Annihilation und Kernreaktionen"
+   },
+   "type": "tf",
+   "level": 2,
+   "statement": {
+    "fr": "Un noyau riche en protons dont l’énergie de transformation disponible vaut 0,8 MeV peut se désintégrer par émission β⁺.",
+    "en": "A proton-rich nucleus with 0.8 MeV of available transformation energy can decay by β⁺ emission.",
+    "de": "Ein protonenreicher Kern mit 0,8 MeV verfügbarer Umwandlungsenergie kann durch β⁺-Emission zerfallen."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "β⁺ exige plus de 1,022 MeV (deux énergies de masse d’électron) ; sous ce seuil, seule la capture électronique reste possible. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "β⁺ requires more than 1.022 MeV (two electron rest-mass energies); below this threshold only electron capture remains possible. Answer derived from the course (no worked correction in the book).",
+    "de": "β⁺ erfordert mehr als 1,022 MeV (zweimal die Elektronenruheenergie); darunter bleibt nur der Elektroneneinfang. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-13-0025",
+   "chapter": {
+    "fr": "Atténuation et radioprotection",
+    "en": "Attenuation and radiation protection",
+    "de": "Schwächung und Strahlenschutz"
+   },
+   "type": "calc",
+   "level": 3,
+   "prompt": {
+    "fr": "Pour des photons donnés, la CDA du plomb vaut 0,40 mm. Sachant que ρ(Pb) = 11,3 g·cm⁻³, quel est le coefficient d’atténuation massique, en cm²·g⁻¹ ?",
+    "en": "For given photons, the half-value layer of lead is 0.40 mm. Given ρ(Pb) = 11.3 g·cm⁻³, what is the mass attenuation coefficient, in cm²·g⁻¹?",
+    "de": "Für bestimmte Photonen beträgt die Halbwertsschicht von Blei 0,40 mm. Mit ρ(Pb) = 11,3 g·cm⁻³: Wie groß ist der Massenschwächungskoeffizient in cm²·g⁻¹?"
+   },
+   "answer": 1.53,
+   "unit": "cm²/g",
+   "tol": 0.02,
+   "steps": {
+    "fr": "µ = ln 2 / CDA = 0,693 / 0,040 cm ≈ 17,3 cm⁻¹ ; µ/ρ = 17,3 / 11,3 ≈ 1,53 cm²·g⁻¹.",
+    "en": "µ = ln 2 / HVL = 0.693 / 0.040 cm ≈ 17.3 cm⁻¹; µ/ρ = 17.3 / 11.3 ≈ 1.53 cm²·g⁻¹.",
+    "de": "µ = ln 2 / HWS = 0,693 / 0,040 cm ≈ 17,3 cm⁻¹; µ/ρ = 17,3 / 11,3 ≈ 1,53 cm²·g⁻¹."
+   },
+   "explain": {
+    "fr": "Exprimer la CDA en cm pour obtenir µ en cm⁻¹, puis diviser par la masse volumique en g·cm⁻³.",
+    "en": "Express the HVL in cm to get µ in cm⁻¹, then divide by the density in g·cm⁻³.",
+    "de": "HWS in cm angeben, um µ in cm⁻¹ zu erhalten, dann durch die Dichte in g·cm⁻³ teilen."
+   },
+   "source": "gen"
+  },
+  {
+   "id": "paces-qcm-13-0026",
+   "chapter": {
+    "fr": "Ultrasons et échographie",
+    "en": "Ultrasound and echography",
+    "de": "Ultraschall und Sonographie"
+   },
+   "type": "calc",
+   "level": 3,
+   "prompt": {
+    "fr": "Une impulsion traverse 3 cm de tissu (Z₁ = 1,6 × 10⁶ kg·m⁻²·s⁻¹, coefficient d’atténuation en intensité 20 m⁻¹) puis atteint un os (Z₂ = 6,4 × 10⁶ kg·m⁻²·s⁻¹) en incidence normale. Quel pourcentage de l’intensité émise revient à la sonde ?",
+    "en": "A pulse crosses 3 cm of tissue (Z₁ = 1.6 × 10⁶ kg·m⁻²·s⁻¹, intensity attenuation coefficient 20 m⁻¹) and then reaches bone (Z₂ = 6.4 × 10⁶ kg·m⁻²·s⁻¹) at normal incidence. What percentage of the emitted intensity returns to the probe?",
+    "de": "Ein Impuls durchquert 3 cm Gewebe (Z₁ = 1,6 × 10⁶ kg·m⁻²·s⁻¹, Intensitäts-Schwächungskoeffizient 20 m⁻¹) und trifft dann senkrecht auf Knochen (Z₂ = 6,4 × 10⁶ kg·m⁻²·s⁻¹). Wie viel Prozent der gesendeten Intensität kehren zur Sonde zurück?"
+   },
+   "answer": 10.8,
+   "unit": "%",
+   "tol": 0.03,
+   "steps": {
+    "fr": "R = (4,8/8,0)² = 0,36 ; atténuation aller-retour : e^(−20 × 0,06) = e^(−1,2) ≈ 0,301 ; écho = 0,36 × 0,301 ≈ 0,108, soit ≈ 10,8 %.",
+    "en": "R = (4.8/8.0)² = 0.36; round-trip attenuation: e^(−20 × 0.06) = e^(−1.2) ≈ 0.301; echo = 0.36 × 0.301 ≈ 0.108, i.e. ≈ 10.8 %.",
+    "de": "R = (4,8/8,0)² = 0,36; Schwächung hin und zurück: e^(−20 × 0,06) = e^(−1,2) ≈ 0,301; Echo = 0,36 × 0,301 ≈ 0,108, also ≈ 10,8 %."
+   },
+   "explain": {
+    "fr": "Trois facteurs : atténuation à l’aller, réflexion à l’interface, atténuation au retour (distance totale = 2 × 3 cm). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Three factors: attenuation on the way out, reflection at the interface, attenuation on the way back (total distance = 2 × 3 cm). Answer derived from the course (no worked correction in the book).",
+    "de": "Drei Faktoren: Schwächung auf dem Hinweg, Reflexion an der Grenzfläche, Schwächung auf dem Rückweg (Gesamtstrecke = 2 × 3 cm). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-13-0027",
+   "chapter": {
+    "fr": "Ultrasons et échographie",
+    "en": "Ultrasound and echography",
+    "de": "Ultraschall und Sonographie"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Une onde ultrasonore d’intensité 2 W·m⁻² se propage dans un milieu d’impédance 1,5 × 10⁶ kg·m⁻²·s⁻¹. Quelle est sa pression acoustique efficace, en pascals ?",
+    "en": "An ultrasound wave of intensity 2 W·m⁻² travels in a medium of impedance 1.5 × 10⁶ kg·m⁻²·s⁻¹. What is its effective (RMS) acoustic pressure, in pascals?",
+    "de": "Eine Ultraschallwelle der Intensität 2 W·m⁻² breitet sich in einem Medium der Impedanz 1,5 × 10⁶ kg·m⁻²·s⁻¹ aus. Wie groß ist ihr effektiver Schalldruck in Pascal?"
+   },
+   "answer": 1732,
+   "unit": "Pa",
+   "tol": 0.02,
+   "steps": {
+    "fr": "I = p²/Z ⇒ p = √(I·Z) = √(2 × 1,5 × 10⁶) = √(3 × 10⁶) ≈ 1732 Pa ≈ 1,7 kPa.",
+    "en": "I = p²/Z ⇒ p = √(I·Z) = √(2 × 1.5 × 10⁶) = √(3 × 10⁶) ≈ 1732 Pa ≈ 1.7 kPa.",
+    "de": "I = p²/Z ⇒ p = √(I·Z) = √(2 × 1,5 × 10⁶) = √(3 × 10⁶) ≈ 1732 Pa ≈ 1,7 kPa."
+   },
+   "explain": {
+    "fr": "Avec la pression efficace, I = p²/Z ; si l’on demandait l’amplitude, il faudrait multiplier par √2 (≈ 2,45 kPa).",
+    "en": "With the RMS pressure, I = p²/Z; if the amplitude were asked for, multiply by √2 (≈ 2.45 kPa).",
+    "de": "Mit dem Effektivdruck gilt I = p²/Z; wäre die Amplitude gefragt, mit √2 multiplizieren (≈ 2,45 kPa)."
+   },
+   "source": "gen"
+  },
+  {
+   "id": "paces-qcm-13-0028",
+   "chapter": {
+    "fr": "Résonance magnétique nucléaire",
+    "en": "Nuclear magnetic resonance",
+    "de": "Kernspinresonanz"
+   },
+   "type": "qcm",
+   "level": 2,
+   "stem": {
+    "fr": "Au sujet de la RMN :",
+    "en": "About NMR:",
+    "de": "Zur Kernspinresonanz:"
+   },
+   "options": [
+    {
+     "fr": "Le carbone 12 (6 protons, 6 neutrons) donne un signal RMN.",
+     "en": "Carbon-12 (6 protons, 6 neutrons) gives an NMR signal.",
+     "de": "Kohlenstoff-12 (6 Protonen, 6 Neutronen) liefert ein NMR-Signal."
+    },
+    {
+     "fr": "Le phosphore 31 (15 protons, 16 neutrons) peut être étudié en RMN.",
+     "en": "Phosphorus-31 (15 protons, 16 neutrons) can be studied by NMR.",
+     "de": "Phosphor-31 (15 Protonen, 16 Neutronen) ist der NMR zugänglich."
+    },
+    {
+     "fr": "Dans B₀, chaque moment magnétique précesse autour du champ en gardant un angle constant avec lui.",
+     "en": "In B₀, each magnetic moment precesses about the field at a constant angle to it.",
+     "de": "In B₀ präzediert jedes magnetische Moment unter konstantem Winkel um das Feld."
+    },
+    {
+     "fr": "À l’équilibre, l’aimantation résultante M₀ est perpendiculaire à B₀.",
+     "en": "At equilibrium, the net magnetisation M₀ is perpendicular to B₀.",
+     "de": "Im Gleichgewicht steht die resultierende Magnetisierung M₀ senkrecht zu B₀."
+    },
+    {
+     "fr": "Après une impulsion π/2, l’aimantation se retrouve dans le plan perpendiculaire à B₀.",
+     "en": "After a π/2 pulse, the magnetisation lies in the plane perpendicular to B₀.",
+     "de": "Nach einem π/2-Puls liegt die Magnetisierung in der Ebene senkrecht zu B₀."
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : nombres pairs de protons et de neutrons : spin nul.",
+     "en": "False: even numbers of protons and neutrons: zero spin.",
+     "de": "Falsch: gerade Protonen- und Neutronenzahl: Spin null."
+    },
+    {
+     "fr": "Vrai : nombre impair de protons : spin non nul.",
+     "en": "True: odd number of protons: non-zero spin.",
+     "de": "Richtig: ungerade Protonenzahl: Spin ungleich null."
+    },
+    {
+     "fr": "Vrai : ils ne s’alignent pas exactement sur B₀.",
+     "en": "True: they do not line up exactly with B₀.",
+     "de": "Richtig: sie richten sich nicht exakt nach B₀ aus."
+    },
+    {
+     "fr": "Faux : M₀ est parallèle à B₀ (léger excès de spins parallèles).",
+     "en": "False: M₀ is parallel to B₀ (slight excess of parallel spins).",
+     "de": "Falsch: M₀ ist parallel zu B₀ (leichter Überschuss paralleler Spins)."
+    },
+    {
+     "fr": "Vrai : c’est l’aimantation transversale qui donne le signal.",
+     "en": "True: this transverse magnetisation gives the signal.",
+     "de": "Richtig: diese transversale Magnetisierung liefert das Signal."
+    }
+   ],
+   "explain": {
+    "fr": "Il faut un spin non nul (protons ou neutrons en nombre impair) ; au repos M₀ suit B₀, l’onde radiofréquence la bascule. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "A non-zero spin is needed (odd number of protons or neutrons); at rest M₀ follows B₀, the radiofrequency wave tips it over. Answer derived from the course (no worked correction in the book).",
+    "de": "Nötig ist ein Spin ungleich null (ungerade Protonen- oder Neutronenzahl); in Ruhe folgt M₀ dem Feld B₀, die Hochfrequenzwelle kippt sie. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-13-0029",
+   "chapter": {
+    "fr": "Atténuation et radioprotection",
+    "en": "Attenuation and radiation protection",
+    "de": "Schwächung und Strahlenschutz"
+   },
+   "type": "card",
+   "level": 2,
+   "front": {
+    "fr": "Pourquoi ne définit-on pas de « parcours » maximal pour un faisceau de photons, contrairement aux électrons ?",
+    "en": "Why is no maximum “range” defined for a photon beam, unlike electrons?",
+    "de": "Warum gibt es für einen Photonenstrahl, anders als für Elektronen, keine maximale „Reichweite“?"
+   },
+   "back": {
+    "fr": "Chaque photon interagit au hasard, en une seule fois ou pas du tout : le faisceau décroît de façon exponentielle et certains photons traversent sans aucune interaction. On parle donc de CDA, pas de parcours.",
+    "en": "Each photon interacts at random, in a single event or not at all: the beam falls off exponentially and some photons pass through without any interaction. One therefore speaks of HVL, not range.",
+    "de": "Jedes Photon wechselwirkt zufällig, auf einmal oder gar nicht: Der Strahl nimmt exponentiell ab, und manche Photonen kommen ohne Wechselwirkung durch. Man spricht daher von Halbwertsschicht, nicht von Reichweite."
+   },
+   "explain": {
+    "fr": "Les particules chargées perdent leur énergie peu à peu et s’arrêtent ; les photons non. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Charged particles lose their energy gradually and stop; photons do not. Answer derived from the course (no worked correction in the book).",
+    "de": "Geladene Teilchen verlieren ihre Energie allmählich und stoppen; Photonen nicht. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-13-0030",
+   "chapter": {
+    "fr": "Transformations radioactives, annihilation et réactions nucléaires",
+    "en": "Radioactive transformations, annihilation and nuclear reactions",
+    "de": "Radioaktive Umwandlungen, Annihilation und Kernreaktionen"
+   },
+   "type": "order",
+   "level": 2,
+   "prompt": {
+    "fr": "Remettez dans l’ordre les étapes qui mènent d’un traceur au fluor 18 à une image TEP.",
+    "en": "Put in order the steps leading from a fluorine-18 tracer to a PET image.",
+    "de": "Bringen Sie die Schritte vom Fluor-18-Tracer zum PET-Bild in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Un noyau de fluor 18 émet un positon.",
+     "en": "A fluorine-18 nucleus emits a positron.",
+     "de": "Ein Fluor-18-Kern emittiert ein Positron."
+    },
+    {
+     "fr": "Le positon perd son énergie cinétique sur un trajet de l’ordre du millimètre.",
+     "en": "The positron loses its kinetic energy over a path of about a millimetre.",
+     "de": "Das Positron verliert seine kinetische Energie auf einer Strecke von etwa einem Millimeter."
+    },
+    {
+     "fr": "Il s’annihile avec un électron du tissu.",
+     "en": "It annihilates with an electron of the tissue.",
+     "de": "Es annihiliert mit einem Elektron des Gewebes."
+    },
+    {
+     "fr": "Deux photons de 511 keV partent dos à dos.",
+     "en": "Two 511 keV photons leave back to back.",
+     "de": "Zwei 511-keV-Photonen fliegen entgegengesetzt auseinander."
+    },
+    {
+     "fr": "Deux détecteurs opposés les enregistrent en coïncidence.",
+     "en": "Two opposite detectors record them in coincidence.",
+     "de": "Zwei gegenüberliegende Detektoren registrieren sie in Koinzidenz."
+    },
+    {
+     "fr": "L’ordinateur reconstruit la répartition du traceur.",
+     "en": "The computer reconstructs the tracer distribution.",
+     "de": "Der Computer rekonstruiert die Tracerverteilung."
+    }
+   ],
+   "explain": {
+    "fr": "La TEP localise l’annihilation par la ligne qui joint les deux détecteurs touchés en même temps. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "PET locates the annihilation by the line joining the two detectors hit at the same time. Answer derived from the course (no worked correction in the book).",
+    "de": "Die PET lokalisiert die Annihilation über die Linie zwischen den beiden gleichzeitig getroffenen Detektoren. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
   }
  ]
 }

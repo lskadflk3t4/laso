@@ -707,6 +707,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans le corrigé de la question 4 C, le livre admet que seules les protéines ubiquitinylées sont dégradées par le protéasome. C’est la règle générale, mais quelques protéines (par exemple l’ornithine décarboxylase) y sont dégradées sans ubiquitine : « seules » est trop absolu.",
+       "en": "⚠ In the answer to question 4 C, the book accepts that only ubiquitinated proteins are degraded by the proteasome. This is the general rule, but a few proteins (e.g. ornithine decarboxylase) are degraded there without ubiquitin: “only” is too absolute.",
+       "de": "⚠ In der Lösung zu Frage 4 C lässt das Buch gelten, dass nur ubiquitinierte Proteine vom Proteasom abgebaut werden. Das ist die Regel, doch einige Proteine (z. B. Ornithin-Decarboxylase) werden dort ohne Ubiquitin abgebaut: „nur“ ist zu absolut."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "e) Contrôle transcriptionnel",
@@ -1306,6 +1315,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours (et le corrigé de la question 10 C) réserve l’inhibition de Cdc25 au contrôle de G2. En réalité, une lésion en G1 fait aussi dégrader rapidement Cdc25A, ce qui maintient Cdk2 inhibée avant même que la voie p53–p21 ne prenne le relais.",
+       "en": "⚠ The course (and the answer to question 10 C) restricts Cdc25 inhibition to the G2 checkpoint. In reality, damage in G1 also triggers rapid degradation of Cdc25A, keeping Cdk2 inhibited even before the p53–p21 pathway takes over.",
+       "de": "⚠ Der Kurs (und die Lösung zu Frage 10 C) beschränkt die Cdc25-Hemmung auf den G2-Kontrollpunkt. Tatsächlich führt eine Schädigung in G1 auch zum raschen Abbau von Cdc25A, wodurch Cdk2 gehemmt bleibt, noch bevor der p53–p21-Weg greift."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Fin de G2 : Cdc25",
@@ -1498,20 +1516,6 @@
     "kind": "inconsistency"
    },
    {
-    "where": "QCM 11 E (corrigé)",
-    "claim": {
-     "fr": "Le corrigé valide que p53 est mutée dans plus d’un cancer sur deux, alors que le cours parle de la moitié des cancers.",
-     "en": "The key accepts that p53 is mutated in more than one cancer in two, while the course says half of cancers.",
-     "de": "Der Lösungsschlüssel akzeptiert, dass p53 in mehr als jedem zweiten Krebs mutiert ist, der Kurs spricht aber von der Hälfte."
-    },
-    "fix": {
-     "fr": "La fréquence admise est d’environ 50 % ; « plus d’un sur deux » n’est pas ce que dit le cours, l’item est ambigu.",
-     "en": "The accepted frequency is about 50 %; “more than one in two” is not what the course says, so the item is ambiguous.",
-     "de": "Die anerkannte Häufigkeit liegt bei etwa 50 %; „mehr als jeder zweite“ entspricht nicht dem Kurs, die Aussage ist mehrdeutig."
-    },
-    "kind": "key"
-   },
-   {
     "where": "QCM 4 C (corrigé)",
     "claim": {
      "fr": "Le corrigé tient pour vrai que seules les protéines ubiquitinylées sont dégradées par le protéasome.",
@@ -1522,6 +1526,20 @@
      "fr": "C’est la règle générale, mais quelques protéines (ex. ornithine décarboxylase) sont dégradées sans ubiquitine ; « seules » est trop absolu.",
      "en": "This is the general rule, but some proteins (e.g. ornithine decarboxylase) are degraded without ubiquitin; “only” is too absolute.",
      "de": "Das ist die Regel, aber einige Proteine (z. B. Ornithin-Decarboxylase) werden ohne Ubiquitin abgebaut; „nur“ ist zu absolut."
+    },
+    "kind": "imprecise"
+   },
+   {
+    "where": "QCM 10 C (corrigé) / §105",
+    "claim": {
+     "fr": "Le corrigé tient pour faux qu’une lésion de l’ADN en G1 inhibe Cdc25 : l’inhibition de Cdc25 serait propre à G2.",
+     "en": "The key treats as false that DNA damage in G1 inhibits Cdc25: Cdc25 inhibition is presented as specific to G2.",
+     "de": "Der Lösungsschlüssel wertet als falsch, dass eine DNA-Schädigung in G1 Cdc25 hemmt: Die Cdc25-Hemmung wird als G2-spezifisch dargestellt."
+    },
+    "fix": {
+     "fr": "Dans le modèle simplifié du cours c’est exact, mais en G1 la lésion entraîne aussi la dégradation rapide de Cdc25A (voie des kinases Chk1/Chk2), ce qui laisse Cdk2 inhibée en attendant la voie p53 ; la proposition n’est donc pas fausse en biologie actuelle.",
+     "en": "Within the course’s simplified model this holds, but in G1 damage also causes rapid degradation of Cdc25A (Chk1/Chk2 kinase pathway), keeping Cdk2 inhibited while the p53 pathway builds up; so the statement is not false in current biology.",
+     "de": "Im vereinfachten Kursmodell stimmt das, doch in G1 führt die Schädigung auch zum raschen Abbau von Cdc25A (Chk1/Chk2-Kinaseweg), wodurch Cdk2 gehemmt bleibt, bis der p53-Weg greift; die Aussage ist nach heutigem Wissen also nicht falsch."
     },
     "kind": "imprecise"
    }
@@ -1758,9 +1776,9 @@
    "level": 1,
    "source": "gen",
    "prompt": {
-    "fr": "Associez chaque cycline à sa Cdk partenaire.",
-    "en": "Match each cyclin with its partner Cdk.",
-    "de": "Ordnen Sie jedem Cyclin seine Partner-Cdk zu."
+    "fr": "Associez chaque cycline au complexe qu’elle forme et à son rôle.",
+    "en": "Match each cyclin with the complex it forms and its role.",
+    "de": "Ordnen Sie jedem Cyclin den Komplex zu, den es bildet, und dessen Rolle."
    },
    "pairs": [
     {
@@ -1770,9 +1788,9 @@
       "de": "Cyclin D"
      },
      "right": {
-      "fr": "Cdk4 / Cdk6",
-      "en": "Cdk4 / Cdk6",
-      "de": "Cdk4 / Cdk6"
+      "fr": "Avec Cdk4 ou Cdk6 : franchissement du point R",
+      "en": "With Cdk4 or Cdk6: passing the restriction point",
+      "de": "Mit Cdk4 oder Cdk6: Überschreiten des Restriktionspunkts"
      }
     },
     {
@@ -1782,9 +1800,9 @@
       "de": "Cyclin E"
      },
      "right": {
-      "fr": "Cdk2 (G1/S)",
-      "en": "Cdk2 (G1/S)",
-      "de": "Cdk2 (G1/S)"
+      "fr": "Avec Cdk2 : engagement de la cellule vers la réplication",
+      "en": "With Cdk2: committing the cell to replication",
+      "de": "Mit Cdk2: Festlegung der Zelle auf die Replikation"
      }
     },
     {
@@ -1794,9 +1812,9 @@
       "de": "Cyclin A"
      },
      "right": {
-      "fr": "Cdk2 (S)",
-      "en": "Cdk2 (S)",
-      "de": "Cdk2 (S)"
+      "fr": "Avec Cdk2 : démarrage de la réplication aux origines",
+      "en": "With Cdk2: starting replication at the origins",
+      "de": "Mit Cdk2: Start der Replikation an den Ursprüngen"
      }
     },
     {
@@ -1806,9 +1824,9 @@
       "de": "Cyclin B"
      },
      "right": {
-      "fr": "Cdk1",
-      "en": "Cdk1",
-      "de": "Cdk1"
+      "fr": "Avec Cdk1 : conduite de la mitose (MPF)",
+      "en": "With Cdk1: driving mitosis (MPF)",
+      "de": "Mit Cdk1: Steuerung der Mitose (MPF)"
      }
     }
    ],
@@ -1872,61 +1890,62 @@
    "level": 2,
    "source": "gen",
    "stem": {
-    "fr": "Quel(s) complexe(s) est (sont) spécifiquement chargé(s) de lancer la réplication en phase S ?",
-    "en": "Which complex(es) is (are) specifically in charge of starting replication in S phase?",
-    "de": "Welche(r) Komplex(e) startet (starten) spezifisch die Replikation in der S-Phase?"
+    "fr": "Une cellule produit une Cdk2 mutante incapable de se lier à une cycline. Quel(s) complexe(s) du cours ne peut (peuvent) plus se former ?",
+    "en": "A cell makes a mutant Cdk2 that cannot bind any cyclin. Which complex(es) from the course can no longer form?",
+    "de": "Eine Zelle bildet eine mutierte Cdk2, die kein Cyclin binden kann. Welche(r) Komplex(e) aus dem Kurs kann (können) sich nicht mehr bilden?"
    },
    "options": [
     {
-     "fr": "Cycline A–Cdk2",
-     "en": "Cyclin A–Cdk2",
-     "de": "Cyclin A–Cdk2"
+     "fr": "G1-Cdk",
+     "en": "G1-Cdk",
+     "de": "G1-Cdk"
     },
     {
-     "fr": "Cycline D–Cdk6",
-     "en": "Cyclin D–Cdk6",
-     "de": "Cyclin D–Cdk6"
+     "fr": "G1/S-Cdk",
+     "en": "G1/S-Cdk",
+     "de": "G1/S-Cdk"
     },
     {
-     "fr": "Cycline B–Cdk1",
-     "en": "Cyclin B–Cdk1",
-     "de": "Cyclin B–Cdk1"
+     "fr": "S-Cdk",
+     "en": "S-Cdk",
+     "de": "S-Cdk"
     },
     {
-     "fr": "Cycline A–Cdk4",
-     "en": "Cyclin A–Cdk4",
-     "de": "Cyclin A–Cdk4"
+     "fr": "M-Cdk (MPF)",
+     "en": "M-Cdk (MPF)",
+     "de": "M-Cdk (MPF)"
     }
    ],
    "correct": [
-    0
+    1,
+    2
    ],
    "why": [
     {
-     "fr": "Vrai : c’est S-Cdk.",
-     "en": "True: this is S-Cdk.",
-     "de": "Richtig: Das ist S-Cdk."
+     "fr": "Faux : il associe la cycline D à Cdk4 ou Cdk6.",
+     "en": "False: it pairs cyclin D with Cdk4 or Cdk6.",
+     "de": "Falsch: Er verbindet Cyclin D mit Cdk4 oder Cdk6."
     },
     {
-     "fr": "Faux : G1-Cdk, point R.",
-     "en": "False: G1-Cdk, R point.",
-     "de": "Falsch: G1-Cdk, R-Punkt."
+     "fr": "Vrai : cycline E + Cdk2.",
+     "en": "True: cyclin E + Cdk2.",
+     "de": "Richtig: Cyclin E + Cdk2."
     },
     {
-     "fr": "Faux : MPF, mitose.",
-     "en": "False: MPF, mitosis.",
-     "de": "Falsch: MPF, Mitose."
+     "fr": "Vrai : cycline A + Cdk2.",
+     "en": "True: cyclin A + Cdk2.",
+     "de": "Richtig: Cyclin A + Cdk2."
     },
     {
-     "fr": "Faux : association qui n’existe pas dans ce tableau.",
-     "en": "False: a pairing that does not exist in this scheme.",
-     "de": "Falsch: Diese Paarung gibt es im Schema nicht."
+     "fr": "Faux : cycline B + Cdk1.",
+     "en": "False: cyclin B + Cdk1.",
+     "de": "Falsch: Cyclin B + Cdk1."
     }
    ],
    "explain": {
-    "fr": "S-Cdk = cycline A + Cdk2. Attention aux faux couples qui mélangent cycline et Cdk.",
-    "en": "S-Cdk = cyclin A + Cdk2. Watch out for fake pairs mixing cyclins and Cdks.",
-    "de": "S-Cdk = Cyclin A + Cdk2. Vorsicht bei falschen Paarungen von Cyclin und Cdk."
+    "fr": "Cdk2 est la sous-unité catalytique de deux complexes : G1/S-Cdk (cycline E) et S-Cdk (cycline A). Sans elle, ni l’engagement vers la réplication ni son démarrage ne sont assurés.",
+    "en": "Cdk2 is the catalytic subunit of two complexes: G1/S-Cdk (cyclin E) and S-Cdk (cyclin A). Without it, neither commitment to replication nor its start is ensured.",
+    "de": "Cdk2 ist die katalytische Untereinheit zweier Komplexe: G1/S-Cdk (Cyclin E) und S-Cdk (Cyclin A). Ohne sie sind weder die Festlegung auf die Replikation noch deren Start gewährleistet."
    }
   },
   {
@@ -1956,24 +1975,25 @@
      "de": "Cdc25 ist eine aktivierende Kinase"
     },
     {
-     "fr": "CAK phosphoryle la cycline B",
-     "en": "CAK phosphorylates cyclin B",
-     "de": "CAK phosphoryliert Cyclin B"
+     "fr": "Si CAK manque, le MPF débarrassé de ses phosphates inhibiteurs reste seulement partiellement actif",
+     "en": "Without CAK, the MPF stripped of its inhibitory phosphates stays only partially active",
+     "de": "Fehlt CAK, bleibt der von seinen hemmenden Phosphaten befreite MPF nur teilweise aktiv"
     },
     {
-     "fr": "Le MPF actif porte encore un phosphate",
-     "en": "Active MPF still carries a phosphate",
-     "de": "Aktiver MPF trägt noch ein Phosphat"
+     "fr": "Le MPF qui s’accumule en fin de G2 ne porte encore aucun phosphate",
+     "en": "The MPF that accumulates at the end of G2 carries no phosphate yet",
+     "de": "Der am Ende von G2 angehäufte MPF trägt noch kein Phosphat"
     },
     {
-     "fr": "Mdm2 ajoute les phosphates inhibiteurs de Cdk1",
-     "en": "Mdm2 adds the inhibitory phosphates of Cdk1",
-     "de": "Mdm2 setzt die hemmenden Phosphate an Cdk1"
+     "fr": "Une cellule privée de Cdc25 ne pourrait pas activer son MPF et resterait bloquée avant la mitose",
+     "en": "A cell lacking Cdc25 could not activate its MPF and would stay blocked before mitosis",
+     "de": "Eine Zelle ohne Cdc25 könnte ihren MPF nicht aktivieren und bliebe vor der Mitose blockiert"
     }
    ],
    "correct": [
     0,
-    3
+    2,
+    4
    ],
    "why": [
     {
@@ -1987,26 +2007,27 @@
      "de": "Falsch: Cdc25 ist eine Phosphatase."
     },
     {
-     "fr": "Faux : CAK, Wee1 et Cdc25 agissent sur la Cdk.",
-     "en": "False: CAK, Wee1 and Cdc25 act on the Cdk.",
-     "de": "Falsch: CAK, Wee1 und Cdc25 wirken auf die Cdk."
+     "fr": "Vrai : seul le phosphate activateur posé par CAK rend le complexe pleinement actif.",
+     "en": "True: only the activating phosphate added by CAK makes the complex fully active.",
+     "de": "Richtig: Erst das von CAK angefügte aktivierende Phosphat macht den Komplex voll aktiv."
     },
     {
-     "fr": "Vrai : le phosphate activateur posé par CAK.",
-     "en": "True: the activating phosphate added by CAK.",
-     "de": "Richtig: das aktivierende Phosphat von CAK."
+     "fr": "Faux : il porte déjà trois phosphates, un activateur (CAK) et deux inhibiteurs (Wee1).",
+     "en": "False: it already carries three phosphates, one activating (CAK) and two inhibitory (Wee1).",
+     "de": "Falsch: Er trägt bereits drei Phosphate, ein aktivierendes (CAK) und zwei hemmende (Wee1)."
     },
     {
-     "fr": "Faux : Mdm2 est une ubiquitine ligase de p53.",
-     "en": "False: Mdm2 is a ubiquitin ligase for p53.",
-     "de": "Falsch: Mdm2 ist eine Ubiquitin-Ligase für p53."
+     "fr": "Vrai : les deux phosphates inhibiteurs ne seraient jamais retirés.",
+     "en": "True: the two inhibitory phosphates would never be removed.",
+     "de": "Richtig: Die beiden hemmenden Phosphate würden nie entfernt."
     }
    ],
    "explain": {
-    "fr": "Kinases : CAK (activatrice) et Wee1 (inhibitrice) ; phosphatase : Cdc25. Toutes ciblent la Cdk.",
-    "en": "Kinases: CAK (activating) and Wee1 (inhibitory); phosphatase: Cdc25. All act on the Cdk.",
-    "de": "Kinasen: CAK (aktivierend) und Wee1 (hemmend); Phosphatase: Cdc25. Alle wirken auf die Cdk."
-   }
+    "fr": "Kinases : CAK (phosphate activateur) et Wee1 (deux phosphates inhibiteurs) ; phosphatase : Cdc25, qui retire les phosphates inhibiteurs. Le MPF actif garde le phosphate de CAK. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Kinases: CAK (activating phosphate) and Wee1 (two inhibitory phosphates); phosphatase: Cdc25, which removes the inhibitory phosphates. Active MPF keeps the CAK phosphate. Answer derived from the course (no key in the book).",
+    "de": "Kinasen: CAK (aktivierendes Phosphat) und Wee1 (zwei hemmende Phosphate); Phosphatase: Cdc25, die die hemmenden Phosphate entfernt. Aktiver MPF behält das CAK-Phosphat. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "id": "biocell-favro-12-0008",
@@ -2019,15 +2040,15 @@
    "level": 2,
    "source": "gen",
    "statement": {
-    "fr": "p16 inhibe à la fois les complexes G1-Cdk et G1/S-Cdk.",
-    "en": "p16 inhibits both G1-Cdk and G1/S-Cdk complexes.",
-    "de": "p16 hemmt sowohl G1-Cdk- als auch G1/S-Cdk-Komplexe."
+    "fr": "Parmi les CKI citées dans le cours, p16 est la seule dont l’action se limite au complexe G1-Cdk.",
+    "en": "Of the CKIs named in the course, p16 is the only one whose action is restricted to the G1-Cdk complex.",
+    "de": "Unter den im Kurs genannten CKI ist p16 der einzige, dessen Wirkung auf den G1-Cdk-Komplex beschränkt ist."
    },
-   "answer": false,
+   "answer": true,
    "explain": {
-    "fr": "D’après le cours, p16 n’inhibe que G1-Cdk ; ce sont p21 et p27 qui touchent aussi G1/S-Cdk.",
-    "en": "According to the course, p16 inhibits only G1-Cdk; p21 and p27 also affect G1/S-Cdk.",
-    "de": "Laut Kurs hemmt p16 nur G1-Cdk; p21 und p27 wirken auch auf G1/S-Cdk."
+    "fr": "D’après le cours, p16 n’inhibe que G1-Cdk, tandis que p21 et p27 touchent aussi G1/S-Cdk.",
+    "en": "According to the course, p16 inhibits only G1-Cdk, whereas p21 and p27 also act on G1/S-Cdk.",
+    "de": "Laut Kurs hemmt p16 nur G1-Cdk, während p21 und p27 auch G1/S-Cdk hemmen."
    }
   },
   {
@@ -2047,14 +2068,14 @@
    },
    "options": [
     {
-     "fr": "Le protéasome fonctionne à pH acide",
-     "en": "The proteasome works at acidic pH",
-     "de": "Das Proteasom arbeitet im sauren pH"
+     "fr": "Le protéasome reconnaît les protéines marquées par l’ubiquitine",
+     "en": "The proteasome recognises proteins tagged with ubiquitin",
+     "de": "Das Proteasom erkennt mit Ubiquitin markierte Proteine"
     },
     {
-     "fr": "La dégradation par le protéasome consomme de l’ATP",
-     "en": "Proteasomal degradation uses ATP",
-     "de": "Der proteasomale Abbau verbraucht ATP"
+     "fr": "L’ubiquitine est fixée sur les substrats par le protéasome lui-même",
+     "en": "Ubiquitin is attached to substrates by the proteasome itself",
+     "de": "Ubiquitin wird vom Proteasom selbst an die Substrate gehängt"
     },
     {
      "fr": "Le SCF ne reconnaît que des substrats phosphorylés",
@@ -2062,9 +2083,9 @@
      "de": "SCF erkennt nur phosphorylierte Substrate"
     },
     {
-     "fr": "L’APC est activé par la sous-unité Cdc25",
-     "en": "APC is activated by the Cdc25 subunit",
-     "de": "Der APC wird durch die Untereinheit Cdc25 aktiviert"
+     "fr": "Le SCF n’est actif que pendant la phase M",
+     "en": "SCF is active only during M phase",
+     "de": "Der SCF ist nur in der M-Phase aktiv"
     },
     {
      "fr": "L’APC agit en phase M sur les cyclines M et la sécurine",
@@ -2073,20 +2094,20 @@
     }
    ],
    "correct": [
-    1,
+    0,
     2,
     4
    ],
    "why": [
     {
-     "fr": "Faux : pH neutre (c’est le lysosome qui est acide).",
-     "en": "False: neutral pH (the lysosome is the acidic one).",
-     "de": "Falsch: neutraler pH (sauer ist das Lysosom)."
+     "fr": "Vrai : c’est le signal de dégradation.",
+     "en": "True: that is the degradation signal.",
+     "de": "Richtig: Das ist das Abbausignal."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : ce sont les ubiquitine ligases (SCF, APC) qui la fixent.",
+     "en": "False: ubiquitin ligases (SCF, APC) attach it.",
+     "de": "Falsch: Das erledigen Ubiquitin-Ligasen (SCF, APC)."
     },
     {
      "fr": "Vrai : son activité est constante, c’est le substrat qui doit être prêt.",
@@ -2094,9 +2115,9 @@
      "de": "Richtig: Seine Aktivität ist konstant, das Substrat muss vorbereitet sein."
     },
     {
-     "fr": "Faux : par Cdc20 ; Cdc25 est une phosphatase.",
-     "en": "False: by Cdc20; Cdc25 is a phosphatase.",
-     "de": "Falsch: durch Cdc20; Cdc25 ist eine Phosphatase."
+     "fr": "Faux : son activité est constante ; il agit sur ses cibles en G1 et S.",
+     "en": "False: its activity is constant; it acts on its targets in G1 and S.",
+     "de": "Falsch: Seine Aktivität ist konstant; er wirkt in G1 und S auf seine Ziele."
     },
     {
      "fr": "Vrai.",
@@ -2222,24 +2243,24 @@
    },
    "options": [
     {
-     "fr": "Ce sont des protéines sécrétées qui stimulent la division",
-     "en": "They are secreted proteins that stimulate division",
-     "de": "Es sind sezernierte Proteine, die die Teilung fördern"
+     "fr": "Une même molécule peut être à la fois mitogène et facteur de survie",
+     "en": "The same molecule can be both a mitogen and a survival factor",
+     "de": "Ein und dasselbe Molekül kann zugleich Mitogen und Überlebensfaktor sein"
     },
     {
-     "fr": "Ils se lient à des récepteurs cytosoliques",
-     "en": "They bind cytosolic receptors",
-     "de": "Sie binden an zytosolische Rezeptoren"
+     "fr": "Le PDGF et l’EGF en sont des exemples",
+     "en": "PDGF and EGF are examples",
+     "de": "PDGF und EGF sind Beispiele dafür"
     },
     {
-     "fr": "Ils agissent pendant la phase G1",
-     "en": "They act during G1 phase",
-     "de": "Sie wirken in der G1-Phase"
+     "fr": "Une cellule ayant franchi le point R s’arrête si on retire les mitogènes du milieu",
+     "en": "A cell past the restriction point stops if mitogens are removed from the medium",
+     "de": "Eine Zelle jenseits des Restriktionspunkts hält an, wenn man die Mitogene entfernt"
     },
     {
-     "fr": "Ils lèvent l’inhibition exercée par les CKI sur les complexes G1",
-     "en": "They lift the inhibition exerted by CKIs on G1 complexes",
-     "de": "Sie heben die Hemmung der G1-Komplexe durch CKIs auf"
+     "fr": "En leur absence, des CKI maintiennent le complexe G1-Cdk inhibé",
+     "en": "In their absence, CKIs keep the G1-Cdk complex inhibited",
+     "de": "In ihrer Abwesenheit halten CKI den G1-Cdk-Komplex gehemmt"
     },
     {
      "fr": "Les facteurs de survie sont une sous-classe de mitogènes qui stimulent la division",
@@ -2249,29 +2270,29 @@
    ],
    "correct": [
     0,
-    2,
+    1,
     3
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : certaines molécules appartiennent à deux ou trois classes.",
+     "en": "True: some molecules belong to two or three classes.",
+     "de": "Richtig: Manche Moleküle gehören zwei oder drei Klassen an."
     },
     {
-     "fr": "Faux : récepteurs-enzymes de la membrane plasmique.",
-     "en": "False: enzyme-linked receptors of the plasma membrane.",
-     "de": "Falsch: enzymgekoppelte Rezeptoren der Plasmamembran."
+     "fr": "Vrai : comme l’érythropoïétine.",
+     "en": "True: as is erythropoietin.",
+     "de": "Richtig: ebenso Erythropoetin."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : après le point R, la progression ne dépend plus des signaux extracellulaires.",
+     "en": "False: after the restriction point, progression no longer depends on extracellular signals.",
+     "de": "Falsch: Nach dem Restriktionspunkt hängt das Fortschreiten nicht mehr von extrazellulären Signalen ab."
     },
     {
-     "fr": "Vrai : ils retirent les freins.",
-     "en": "True: they release the brakes.",
-     "de": "Richtig: Sie lösen die Bremsen."
+     "fr": "Vrai : les mitogènes agissent en levant ce frein.",
+     "en": "True: mitogens act by lifting this brake.",
+     "de": "Richtig: Mitogene wirken, indem sie diese Bremse lösen."
     },
     {
      "fr": "Faux : les facteurs de survie répriment l’apoptose ; c’est une classe distincte.",
@@ -2280,9 +2301,9 @@
     }
    ],
    "explain": {
-    "fr": "Mitogènes : membrane → MAP-kinases → Myc, en G1, en levant les freins.",
-    "en": "Mitogens: membrane → MAP kinases → Myc, in G1, by releasing the brakes.",
-    "de": "Mitogene: Membran → MAP-Kinasen → Myc, in G1, durch Lösen der Bremsen."
+    "fr": "Mitogènes : protéines sécrétées par les cellules voisines, actives en G1 avant le point R ; ils lèvent les freins (CKI) via MAP-kinases et Myc. Les facteurs de survie forment une classe distincte (anti-apoptose).",
+    "en": "Mitogens: proteins secreted by neighbouring cells, acting in G1 before the restriction point; they lift the brakes (CKIs) via MAP kinases and Myc. Survival factors are a separate class (anti-apoptotic).",
+    "de": "Mitogene: von Nachbarzellen sezernierte Proteine, wirksam in G1 vor dem Restriktionspunkt; sie lösen die Bremsen (CKI) über MAP-Kinasen und Myc. Überlebensfaktoren bilden eine eigene Klasse (antiapoptotisch)."
    }
   },
   {
@@ -2381,57 +2402,59 @@
    },
    "options": [
     {
-     "fr": "En G1 précoce, Rb freine la progression du cycle",
-     "en": "In early G1, Rb brakes cycle progression",
-     "de": "Im frühen G1 bremst Rb den Zyklus"
+     "fr": "Une Rb impossible à phosphoryler bloquerait la cellule en G1",
+     "en": "An Rb that cannot be phosphorylated would block the cell in G1",
+     "de": "Ein nicht phosphorylierbares Rb würde die Zelle in G1 blockieren"
     },
     {
-     "fr": "La phosphorylation de Rb augmente son affinité pour E2F",
-     "en": "Phosphorylation of Rb increases its affinity for E2F",
-     "de": "Die Phosphorylierung von Rb erhöht seine Affinität zu E2F"
+     "fr": "G1-Cdk fait partie des complexes qui phosphorylent Rb",
+     "en": "G1-Cdk is one of the complexes that phosphorylate Rb",
+     "de": "G1-Cdk gehört zu den Komplexen, die Rb phosphorylieren"
     },
     {
-     "fr": "E2F stimule la transcription de son propre gène",
-     "en": "E2F stimulates transcription of its own gene",
-     "de": "E2F fördert die Transkription seines eigenen Gens"
+     "fr": "Une fois libre, E2F amplifie sa propre production",
+     "en": "Once free, E2F boosts its own production",
+     "de": "Einmal frei, verstärkt E2F seine eigene Bildung"
     },
     {
-     "fr": "E2F stimule la transcription du gène de la cycline B",
-     "en": "E2F stimulates transcription of the cyclin B gene",
-     "de": "E2F fördert die Transkription des Cyclin-B-Gens"
+     "fr": "Rb est un facteur de transcription qui active les gènes de la phase S",
+     "en": "Rb is a transcription factor that switches on S-phase genes",
+     "de": "Rb ist ein Transkriptionsfaktor, der die S-Phase-Gene aktiviert"
     }
    ],
    "correct": [
     0,
+    1,
     2
    ],
    "why": [
     {
-     "fr": "Vrai : elle séquestre E2F.",
-     "en": "True: it holds E2F.",
-     "de": "Richtig: Es hält E2F fest."
+     "fr": "Vrai : E2F resterait séquestré et les cyclines G1/S et S ne seraient pas transcrites.",
+     "en": "True: E2F would stay sequestered and the G1/S and S cyclins would not be transcribed.",
+     "de": "Richtig: E2F bliebe gebunden, und die G1/S- und S-Cycline würden nicht transkribiert."
     },
     {
-     "fr": "Faux : elle la diminue, ce qui libère E2F.",
-     "en": "False: it lowers it, freeing E2F.",
-     "de": "Falsch: Sie senkt sie und setzt E2F frei."
+     "fr": "Vrai : G1-Cdk, puis G1/S-Cdk, phosphorylent Rb.",
+     "en": "True: G1-Cdk, then G1/S-Cdk, phosphorylate Rb.",
+     "de": "Richtig: G1-Cdk und dann G1/S-Cdk phosphorylieren Rb."
     },
     {
-     "fr": "Vrai : boucle positive.",
-     "en": "True: positive loop.",
-     "de": "Richtig: positive Rückkopplung."
+     "fr": "Vrai : E2F fait transcrire son propre gène (boucle positive).",
+     "en": "True: E2F drives transcription of its own gene (positive loop).",
+     "de": "Richtig: E2F treibt die Transkription seines eigenen Gens an (positive Schleife)."
     },
     {
-     "fr": "Faux : il cible les cyclines G1/S et S.",
-     "en": "False: it targets G1/S and S cyclins.",
-     "de": "Falsch: Es zielt auf G1/S- und S-Cycline."
+     "fr": "Faux : Rb est un frein qui séquestre le facteur de transcription E2F.",
+     "en": "False: Rb is a brake that sequesters the transcription factor E2F.",
+     "de": "Falsch: Rb ist eine Bremse, die den Transkriptionsfaktor E2F festhält."
     }
    ],
    "explain": {
-    "fr": "Rb-P lâche E2F ; E2F amplifie sa propre production et prépare la phase S.",
-    "en": "Rb-P releases E2F; E2F boosts its own production and prepares S phase.",
-    "de": "Rb-P gibt E2F frei; E2F verstärkt seine eigene Bildung und bereitet die S-Phase vor."
-   }
+    "fr": "Rb non phosphorylée retient E2F ; sa phosphorylation par les Cdk de G1 libère E2F, qui fait transcrire son propre gène et ceux des cyclines G1/S et S. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Unphosphorylated Rb holds E2F; its phosphorylation by G1 Cdks releases E2F, which drives transcription of its own gene and of the G1/S and S cyclin genes. Answer derived from the course (no key in the book).",
+    "de": "Unphosphoryliertes Rb hält E2F fest; seine Phosphorylierung durch G1-Cdks setzt E2F frei, das sein eigenes Gen und die Gene der G1/S- und S-Cycline transkribieren lässt. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "id": "biocell-favro-12-0015",
@@ -2450,9 +2473,9 @@
    },
    "options": [
     {
-     "fr": "Tant que la réplication n’est pas finie, Cdk1 garde ses deux phosphates inhibiteurs",
-     "en": "As long as replication is unfinished, Cdk1 keeps its two inhibitory phosphates",
-     "de": "Solange die Replikation unvollständig ist, behält Cdk1 seine zwei hemmenden Phosphate"
+     "fr": "En fin de G2, le MPF s’accumule sous une forme inactive",
+     "en": "At the end of G2, MPF accumulates in an inactive form",
+     "de": "Am Ende von G2 reichert sich MPF in inaktiver Form an"
     },
     {
      "fr": "Le MPF phosphoryle les lamines, ce qui désorganise l’enveloppe nucléaire",
@@ -2460,9 +2483,9 @@
      "de": "MPF phosphoryliert Lamine und löst so die Kernhülle auf"
     },
     {
-     "fr": "Un seul kinétochore libre suffit à empêcher Cdc20 de se lier à l’APC",
-     "en": "A single unattached kinetochore is enough to stop Cdc20 binding APC",
-     "de": "Ein einziges freies Kinetochor genügt, um die Bindung von Cdc20 an den APC zu verhindern"
+     "fr": "Le point de contrôle de métaphase agit en empêchant l’activation de l’APC",
+     "en": "The metaphase checkpoint works by preventing APC activation",
+     "de": "Der Metaphase-Kontrollpunkt wirkt, indem er die Aktivierung des APC verhindert"
     },
     {
      "fr": "La séparase dégrade la sécurine",
@@ -2470,9 +2493,9 @@
      "de": "Separase baut Securin ab"
     },
     {
-     "fr": "La sortie de mitose nécessite la dégradation de Cdk1",
-     "en": "Exit from mitosis requires Cdk1 degradation",
-     "de": "Der Mitoseaustritt erfordert den Abbau von Cdk1"
+     "fr": "La sortie de mitose est due à la rephosphorylation du MPF par Wee1",
+     "en": "Mitotic exit is due to Wee1 rephosphorylating MPF",
+     "de": "Der Austritt aus der Mitose beruht auf der erneuten Phosphorylierung des MPF durch Wee1"
     }
    ],
    "correct": [
@@ -2482,9 +2505,9 @@
    ],
    "why": [
     {
-     "fr": "Vrai : Cdc25 est bloquée.",
-     "en": "True: Cdc25 is blocked.",
-     "de": "Richtig: Cdc25 ist blockiert."
+     "fr": "Vrai : il porte encore les deux phosphates inhibiteurs de Wee1.",
+     "en": "True: it still carries Wee1’s two inhibitory phosphates.",
+     "de": "Richtig: Er trägt noch die beiden hemmenden Phosphate von Wee1."
     },
     {
      "fr": "Vrai.",
@@ -2492,9 +2515,9 @@
      "de": "Richtig."
     },
     {
-     "fr": "Vrai : c’est le point de contrôle de métaphase.",
-     "en": "True: this is the metaphase checkpoint.",
-     "de": "Richtig: Das ist der Metaphase-Kontrollpunkt."
+     "fr": "Vrai : tant qu’un kinétochore n’est pas fixé, Cdc20 ne peut pas s’associer à l’APC.",
+     "en": "True: as long as a kinetochore is unattached, Cdc20 cannot bind the APC.",
+     "de": "Richtig: Solange ein Kinetochor nicht angeheftet ist, kann Cdc20 nicht an den APC binden."
     },
     {
      "fr": "Faux : la sécurine est détruite par le protéasome ; la séparase coupe les cohésines.",
@@ -2502,15 +2525,15 @@
      "de": "Falsch: Securin wird vom Proteasom abgebaut; Separase spaltet Kohesine."
     },
     {
-     "fr": "Faux : c’est la cycline B qui est détruite.",
-     "en": "False: cyclin B is destroyed.",
-     "de": "Falsch: Cyclin B wird abgebaut."
+     "fr": "Faux : l’APC fait détruire la cycline B, et des phosphatases retirent les phosphates mitotiques.",
+     "en": "False: APC gets cyclin B destroyed, and phosphatases remove the mitotic phosphates.",
+     "de": "Falsch: Der APC lässt Cyclin B abbauen, und Phosphatasen entfernen die mitotischen Phosphate."
     }
    ],
    "explain": {
-    "fr": "Cdc25 allume le MPF ; l’APC-Cdc20 détruit sécurine et cycline B ; la séparase coupe les cohésines.",
-    "en": "Cdc25 switches MPF on; APC-Cdc20 destroys securin and cyclin B; separase cuts cohesins.",
-    "de": "Cdc25 schaltet MPF ein; APC-Cdc20 baut Securin und Cyclin B ab; Separase spaltet Kohesine."
+    "fr": "Le MPF stocké en G2 est allumé par Cdc25 ; il phosphoryle notamment les lamines. L’APC-Cdc20, autorisé par le point de contrôle de métaphase, détruit sécurine et cycline B ; la séparase coupe les cohésines.",
+    "en": "MPF stored in G2 is switched on by Cdc25; it phosphorylates the lamins, among others. APC-Cdc20, allowed by the metaphase checkpoint, destroys securin and cyclin B; separase cuts cohesins.",
+    "de": "Der in G2 gespeicherte MPF wird durch Cdc25 eingeschaltet; er phosphoryliert u. a. die Lamine. APC-Cdc20, vom Metaphase-Kontrollpunkt freigegeben, zerstört Securin und Cyclin B; Separase spaltet die Kohesine."
    }
   },
   {
@@ -2583,24 +2606,24 @@
    },
    "options": [
     {
-     "fr": "C’est une CKI qui se fixe directement sur G1-Cdk",
-     "en": "It is a CKI that binds G1-Cdk directly",
-     "de": "Es ist ein CKI, der direkt an G1-Cdk bindet"
+     "fr": "p53 agit en faisant transcrire des gènes",
+     "en": "p53 acts by driving transcription of genes",
+     "de": "p53 wirkt, indem es Gene transkribieren lässt"
     },
     {
-     "fr": "Sa concentration est faible dans une cellule à l’ADN intact",
-     "en": "Its concentration is low in a cell with intact DNA",
-     "de": "Seine Konzentration ist in einer Zelle mit intakter DNA niedrig"
+     "fr": "Dans une cellule saine, p53 est stable et abondante",
+     "en": "In a healthy cell, p53 is stable and abundant",
+     "de": "In einer gesunden Zelle ist p53 stabil und reichlich vorhanden"
     },
     {
-     "fr": "Mdm2 reconnaît surtout la forme phosphorylée de p53",
-     "en": "Mdm2 mainly recognises the phosphorylated form of p53",
-     "de": "Mdm2 erkennt vor allem die phosphorylierte Form von p53"
+     "fr": "Après une lésion, des kinases activées phosphorylent p53",
+     "en": "After damage, activated kinases phosphorylate p53",
+     "de": "Nach einer Schädigung phosphorylieren aktivierte Kinasen p53"
     },
     {
-     "fr": "Elle bloque l’entrée en S via la CKI p21",
-     "en": "It blocks S-phase entry via the CKI p21",
-     "de": "Es blockiert den S-Phase-Eintritt über den CKI p21"
+     "fr": "La p21 produite inhibe directement p53",
+     "en": "The p21 produced directly inhibits p53",
+     "de": "Das gebildete p21 hemmt p53 direkt"
     },
     {
      "fr": "Mdm2 est une ubiquitine ligase",
@@ -2609,30 +2632,30 @@
     }
    ],
    "correct": [
-    1,
-    3,
+    0,
+    2,
     4
    ],
    "why": [
     {
-     "fr": "Faux : c’est un facteur de transcription.",
-     "en": "False: it is a transcription factor.",
-     "de": "Falsch: Es ist ein Transkriptionsfaktor."
+     "fr": "Vrai : c’est un facteur de transcription (gène cible clé : p21).",
+     "en": "True: it is a transcription factor (key target gene: p21).",
+     "de": "Richtig: Es ist ein Transkriptionsfaktor (wichtiges Zielgen: p21)."
     },
     {
-     "fr": "Vrai : Mdm2 la fait dégrader.",
-     "en": "True: Mdm2 has it degraded.",
-     "de": "Richtig: Mdm2 lässt es abbauen."
+     "fr": "Faux : Mdm2 la fait ubiquitinyler et détruire, sa concentration est faible.",
+     "en": "False: Mdm2 gets it ubiquitinated and destroyed, so its level is low.",
+     "de": "Falsch: Mdm2 lässt es ubiquitinieren und abbauen, die Konzentration ist niedrig."
     },
     {
-     "fr": "Faux : la phosphorylation réduit l’affinité pour Mdm2.",
-     "en": "False: phosphorylation reduces affinity for Mdm2.",
-     "de": "Falsch: Die Phosphorylierung senkt die Affinität zu Mdm2."
+     "fr": "Vrai : cette phosphorylation l’éloigne de Mdm2.",
+     "en": "True: this phosphorylation keeps it away from Mdm2.",
+     "de": "Richtig: Diese Phosphorylierung hält es von Mdm2 fern."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : p21 est une CKI, elle inhibe des complexes cycline-Cdk.",
+     "en": "False: p21 is a CKI; it inhibits cyclin-Cdk complexes.",
+     "de": "Falsch: p21 ist ein CKI; es hemmt Cyclin-Cdk-Komplexe."
     },
     {
      "fr": "Vrai.",
@@ -2679,15 +2702,166 @@
    "level": 3,
    "source": "gen",
    "statement": {
-    "fr": "D’après le cours, en G1, c’est p21 qui joue le rôle de facteur de transcription central de l’arrêt après lésion de l’ADN.",
-    "en": "According to the course, in G1, p21 is the central transcription factor of the arrest after DNA damage.",
-    "de": "Laut Kurs ist in G1 p21 der zentrale Transkriptionsfaktor des Arrests nach DNA-Schaden."
+    "fr": "Après une lésion de l’ADN en G1, la protéine qui s’accumule et active la transcription est aussi celle qui se fixe directement sur les complexes cycline-Cdk.",
+    "en": "After DNA damage in G1, the protein that accumulates and activates transcription is also the one that binds directly to cyclin-Cdk complexes.",
+    "de": "Nach einer DNA-Schädigung in G1 ist das Protein, das sich anreichert und die Transkription aktiviert, auch dasjenige, das direkt an Cyclin-Cdk-Komplexe bindet."
    },
    "answer": false,
    "explain": {
-    "fr": "Le facteur de transcription est p53 ; p21 est la CKI qu’il fait fabriquer.",
-    "en": "The transcription factor is p53; p21 is the CKI it causes to be made.",
-    "de": "Der Transkriptionsfaktor ist p53; p21 ist der CKI, dessen Bildung es veranlasst."
+    "fr": "Deux protéines distinctes : p53 s’accumule et fait transcrire p21 ; c’est p21, une CKI, qui se fixe sur les complexes cycline-Cdk.",
+    "en": "Two distinct proteins: p53 accumulates and drives p21 transcription; p21, a CKI, is the one that binds cyclin-Cdk complexes.",
+    "de": "Zwei verschiedene Proteine: p53 reichert sich an und lässt p21 transkribieren; p21, ein CKI, bindet an die Cyclin-Cdk-Komplexe."
+   }
+  },
+  {
+   "id": "biocell-favro-12-0020",
+   "chapter": {
+    "fr": "Progression dans le cycle",
+    "en": "Progression through the cycle",
+    "de": "Fortschreiten im Zyklus"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "prompt": {
+    "fr": "Associez chaque cible phosphorylée par le MPF en prophase à sa conséquence.",
+    "en": "Match each target phosphorylated by MPF in prophase with its consequence.",
+    "de": "Ordnen Sie jedem in der Prophase vom MPF phosphorylierten Ziel seine Folge zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Condensines et histone H1",
+      "en": "Condensins and histone H1",
+      "de": "Condensine und Histon H1"
+     },
+     "right": {
+      "fr": "Compaction des chromosomes",
+      "en": "Chromosome compaction",
+      "de": "Verdichtung der Chromosomen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Lamines",
+      "en": "Lamins",
+      "de": "Lamine"
+     },
+     "right": {
+      "fr": "Désassemblage de l’enveloppe nucléaire",
+      "en": "Breakdown of the nuclear envelope",
+      "de": "Abbau der Kernhülle"
+     }
+    },
+    {
+     "left": {
+      "fr": "Protéines associées aux microtubules",
+      "en": "Microtubule-associated proteins",
+      "de": "Mikrotubuli-assoziierte Proteine"
+     },
+     "right": {
+      "fr": "Construction du fuseau mitotique",
+      "en": "Building of the mitotic spindle",
+      "de": "Aufbau der Mitosespindel"
+     }
+    }
+   ],
+   "explain": {
+    "fr": "Le MPF actif déclenche l’entrée en mitose en phosphorylant des protéines de structure : chromatine, lamina et microtubules.",
+    "en": "Active MPF triggers entry into mitosis by phosphorylating structural proteins: chromatin, lamina and microtubules.",
+    "de": "Aktiver MPF löst den Eintritt in die Mitose aus, indem er Strukturproteine phosphoryliert: Chromatin, Lamina und Mikrotubuli."
+   }
+  },
+  {
+   "id": "biocell-favro-12-0021",
+   "chapter": {
+    "fr": "Contrôle extracellulaire : l’entrée dans le cycle",
+    "en": "Extracellular control: entry into the cycle",
+    "de": "Extrazelluläre Kontrolle: Eintritt in den Zyklus"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "stem": {
+    "fr": "Concernant les signaux extracellulaires qui règlent la taille et le nombre des cellules :",
+    "en": "About the extracellular signals that set cell size and cell number:",
+    "de": "Zu den extrazellulären Signalen, die Zellgröße und Zellzahl regeln:"
+   },
+   "options": [
+    {
+     "fr": "Les facteurs de croissance, au sens strict, augmentent la masse de la cellule",
+     "en": "Growth factors, in the strict sense, increase cell mass",
+     "de": "Wachstumsfaktoren im engeren Sinn erhöhen die Zellmasse"
+    },
+    {
+     "fr": "Les facteurs de survie s’opposent à l’apoptose",
+     "en": "Survival factors oppose apoptosis",
+     "de": "Überlebensfaktoren wirken der Apoptose entgegen"
+    },
+    {
+     "fr": "Ce sont le plus souvent des lipides liposolubles qui traversent la membrane",
+     "en": "They are mostly lipid-soluble molecules that cross the membrane",
+     "de": "Meist sind es fettlösliche Moleküle, die die Membran durchqueren"
+    },
+    {
+     "fr": "L’expression « facteur de croissance » est souvent employée, à tort, pour les trois classes",
+     "en": "The term “growth factor” is often used, loosely, for all three classes",
+     "de": "Der Begriff „Wachstumsfaktor“ wird oft fälschlich für alle drei Klassen verwendet"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c’est leur définition stricte.",
+     "en": "True: that is their strict definition.",
+     "de": "Richtig: Das ist ihre engere Definition."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : ce sont en général des protéines solubles sécrétées, captées par des récepteurs membranaires.",
+     "en": "False: they are usually secreted soluble proteins picked up by membrane receptors.",
+     "de": "Falsch: Meist sind es sezernierte lösliche Proteine, die an Membranrezeptoren binden."
+    },
+    {
+     "fr": "Vrai : c’est un abus de langage fréquent.",
+     "en": "True: it is a common misuse of the term.",
+     "de": "Richtig: Das ist ein häufiger ungenauer Sprachgebrauch."
+    }
+   ],
+   "explain": {
+    "fr": "Trois classes : mitogènes (division), facteurs de croissance (masse), facteurs de survie (anti-apoptose) ; une molécule peut cumuler plusieurs rôles.",
+    "en": "Three classes: mitogens (division), growth factors (mass), survival factors (anti-apoptosis); one molecule can combine several roles.",
+    "de": "Drei Klassen: Mitogene (Teilung), Wachstumsfaktoren (Masse), Überlebensfaktoren (Anti-Apoptose); ein Molekül kann mehrere Rollen vereinen."
+   }
+  },
+  {
+   "id": "biocell-favro-12-0022",
+   "chapter": {
+    "fr": "Arrêt du cycle en cas de lésion de l’ADN",
+    "en": "Cell-cycle arrest after DNA damage",
+    "de": "Zellzyklusarrest bei DNA-Schäden"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "statement": {
+    "fr": "Une perte de fonction de p53 rend le génome instable, et on en retrouve dans environ la moitié des cancers.",
+    "en": "Loss of p53 function makes the genome unstable, and it is found in about half of cancers.",
+    "de": "Ein Funktionsverlust von p53 macht das Genom instabil und findet sich in etwa der Hälfte der Krebserkrankungen."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Sans p53, les cellules lésées ne s’arrêtent plus en G1 et accumulent des mutations ; le cours indique ces mutations dans environ la moitié des cancers.",
+    "en": "Without p53, damaged cells no longer stop in G1 and pile up mutations; the course reports such mutations in about half of cancers.",
+    "de": "Ohne p53 halten geschädigte Zellen nicht mehr in G1 an und häufen Mutationen an; laut Kurs finden sich solche Mutationen in etwa der Hälfte der Krebserkrankungen."
    }
   }
  ]

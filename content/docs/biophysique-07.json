@@ -535,6 +535,11 @@
         "de": "Dieser Ausdruck zeigt, dass VR nicht linear in ln[K⁺]ext ist, sobald PNa ≠ 0: Der kleine Natriumterm wiegt umso schwerer, je niedriger [K⁺]ext ist."
        },
        {
+        "fr": "Autre lecture de la même formule : exp(F·VR/RT) = [K⁺]ext/[K⁺]int + (PNa/PK)·[Na⁺]ext/[K⁺]int varie linéairement avec [K⁺]ext. La pente donne 1/[K⁺]int et l’ordonnée à l’origine le rapport PNa/PK (avec une pompe électrogénique, PK est remplacé par r·PK) ; pour Boyle et Conway (PNa = 0), la droite passerait par l’origine.",
+        "en": "Another reading of the same formula: exp(F·VR/RT) = [K⁺]ext/[K⁺]int + (PNa/PK)·[Na⁺]ext/[K⁺]int varies linearly with [K⁺]ext. The slope gives 1/[K⁺]int and the intercept the ratio PNa/PK (with an electrogenic pump, PK is replaced by r·PK); for Boyle and Conway (PNa = 0), the line would pass through the origin.",
+        "de": "Andere Lesart derselben Formel: exp(F·VR/RT) = [K⁺]ext/[K⁺]int + (PNa/PK)·[Na⁺]ext/[K⁺]int hängt linear von [K⁺]ext ab. Die Steigung liefert 1/[K⁺]int, der Achsenabschnitt das Verhältnis PNa/PK (bei elektrogener Pumpe tritt r·PK an die Stelle von PK); nach Boyle und Conway (PNa = 0) ginge die Gerade durch den Ursprung."
+       },
+       {
         "fr": "Si bNa = 0, on retombe sur VR = EK : le modèle de Boyle et Conway est le cas limite d’une membrane fermée au sodium.",
         "en": "If bNa = 0, one gets back VR = EK: the Boyle–Conway model is the limiting case of a membrane closed to sodium.",
         "de": "Ist bNa = 0, erhält man wieder VR = EK: Das Boyle-Conway-Modell ist der Grenzfall einer für Natrium geschlossenen Membran."
@@ -797,6 +802,15 @@
        "fr": "Exemple chiffré (valeurs inventées) : [K⁺]int = 140, [K⁺]ext = 5, [Na⁺]int = 12, [Na⁺]ext = 145 mmol/L, PK/PNa = 40, RT/F = 26,7 mV. Sans effet de pompe (r = 1) : VR ≈ −74,5 mV. Avec r = 1,5 : VR ≈ −78,5 mV. La contribution électrogénique vaut donc ≈ −4 mV, alors que EK ≈ −89 mV.",
        "en": "Worked example (invented values): [K⁺]int = 140, [K⁺]ext = 5, [Na⁺]int = 12, [Na⁺]ext = 145 mmol/L, PK/PNa = 40, RT/F = 26.7 mV. Without pump effect (r = 1): VR ≈ −74.5 mV. With r = 1.5: VR ≈ −78.5 mV. The electrogenic contribution is thus ≈ −4 mV, while EK ≈ −89 mV.",
        "de": "Rechenbeispiel (erfundene Werte): [K⁺]int = 140, [K⁺]ext = 5, [Na⁺]int = 12, [Na⁺]ext = 145 mmol/L, PK/PNa = 40, RT/F = 26,7 mV. Ohne Pumpeneffekt (r = 1): VR ≈ −74,5 mV. Mit r = 1,5: VR ≈ −78,5 mV. Der elektrogene Beitrag beträgt also ≈ −4 mV, während EK ≈ −89 mV ist."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Exercice 7-4 du livre : RT/F n’y est pas donné. Le tableau des exp(F·Vm/RT) et le résultat PK/PNa = 60 supposent RT/F ≈ 26,7 mV (37 °C), mais la dernière question est calculée avec 26 (écrit « 26 mM »). Avec 26 mV partout on trouverait PK/PNa ≈ 90 : garder une seule valeur de RT/F d’un bout à l’autre (et l’unité est le mV).",
+       "en": "⚠ Book exercise 7-4: RT/F is not given. The table of exp(F·Vm/RT) and the result PK/PNa = 60 assume RT/F ≈ 26.7 mV (37 °C), but the last question is computed with 26 (written ‘26 mM’). With 26 mV throughout one would find PK/PNa ≈ 90: keep a single value of RT/F from start to finish (and the unit is mV).",
+       "de": "⚠ Übung 7-4 des Buches: RT/F wird nicht angegeben. Die Tabelle der exp(F·Vm/RT) und das Ergebnis PK/PNa = 60 setzen RT/F ≈ 26,7 mV (37 °C) voraus, die letzte Frage wird aber mit 26 gerechnet (geschrieben „26 mM“). Mit durchgehend 26 mV ergäbe sich PK/PNa ≈ 90: einen einzigen RT/F-Wert durchhalten (und die Einheit ist mV)."
       }
      },
      {
@@ -1155,7 +1169,7 @@
      {
       "t": "p",
       "text": {
-       "fr": "La réponse n’est pas un potentiel d’action : elle dure tant que dure le stimulus dans la zone stimulée (pas transitoire) et s’éteint en quelques millimètres dès qu’on s’en éloigne (pas propagée).",
+       "fr": "La réponse n’est pas un potentiel d’action : elle dure tant que dure le stimulus dans la zone stimulée (pas transitoire) et s’éteint rapidement dès qu’on s’en éloigne (pas propagée).",
        "en": "The response is not an action potential: it lasts as long as the stimulus in the stimulated zone (not transient) and dies out within a short distance away from it (not propagated).",
        "de": "Die Antwort ist kein Aktionspotential: Sie hält im gereizten Bereich so lange an wie der Reiz (nicht vorübergehend) und erlischt mit zunehmender Entfernung rasch (nicht fortgeleitet)."
       }
@@ -2822,9 +2836,9 @@
       "t": "table",
       "head": [
        {
-        "fr": "Tension imposée (repos −70 mV, seuil +15 mV, VNa ≈ +40 mV)",
-        "en": "Clamped voltage (rest −70 mV, threshold +15 mV, VNa ≈ +40 mV)",
-        "de": "Geklemmte Spannung (Ruhe −70 mV, Schwelle +15 mV, VNa ≈ +40 mV)"
+        "fr": "Tension imposée (exemple : repos −80 mV, seuil = dépolarisation de 20 mV, VNa ≈ +60 mV)",
+        "en": "Clamped voltage (example: rest −80 mV, threshold = 20 mV depolarisation, VNa ≈ +60 mV)",
+        "de": "Geklemmte Spannung (Beispiel: Ruhe −80 mV, Schwelle = 20 mV Depolarisation, VNa ≈ +60 mV)"
        },
        {
         "fr": "Courant observé",
@@ -2835,9 +2849,9 @@
       "rows": [
        [
         {
-         "fr": "−70 mV",
-         "en": "−70 mV",
-         "de": "−70 mV"
+         "fr": "−80 mV",
+         "en": "−80 mV",
+         "de": "−80 mV"
         },
         {
          "fr": "aucun (état de repos)",
@@ -2847,9 +2861,9 @@
        ],
        [
         {
-         "fr": "−85 mV (hyperpolarisation)",
-         "en": "−85 mV (hyperpolarisation)",
-         "de": "−85 mV (Hyperpolarisation)"
+         "fr": "−100 mV (hyperpolarisation)",
+         "en": "−100 mV (hyperpolarisation)",
+         "de": "−100 mV (Hyperpolarisation)"
         },
         {
          "fr": "entrant permanent (flux électriques)",
@@ -2859,9 +2873,9 @@
        ],
        [
         {
-         "fr": "−62 mV (sous le seuil)",
-         "en": "−62 mV (below threshold)",
-         "de": "−62 mV (unter der Schwelle)"
+         "fr": "−70 mV (sous le seuil)",
+         "en": "−70 mV (below threshold)",
+         "de": "−70 mV (unter der Schwelle)"
         },
         {
          "fr": "sortant permanent, sans activation",
@@ -2871,9 +2885,9 @@
        ],
        [
         {
-         "fr": "0 mV",
-         "en": "0 mV",
-         "de": "0 mV"
+         "fr": "−20 mV (au-dessus du seuil)",
+         "en": "−20 mV (above threshold)",
+         "de": "−20 mV (über der Schwelle)"
         },
         {
          "fr": "entrant transitoire (Na⁺), puis sortant retardé et durable (K⁺)",
@@ -2883,9 +2897,9 @@
        ],
        [
         {
-         "fr": "= VNa",
-         "en": "= VNa",
-         "de": "= VNa"
+         "fr": "+60 mV (= VNa)",
+         "en": "+60 mV (= VNa)",
+         "de": "+60 mV (= VNa)"
         },
         {
          "fr": "pas de courant sodique ; faible sortant initial (Cl⁻) puis gros sortant retardé (K⁺)",
@@ -3066,6 +3080,24 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Corrigé de l’exercice 7-2 : l’apport de NaCl y est écrit « 60 mmol/L » alors qu’il s’agit d’une quantité (60 mmol, qui fait passer la natrémie de 117 à 119 mmol/L) ; et après la charge potassique, il faut lire [Cl⁻]ext = 122 mmol/L, non [Cl⁻]int (le Cl⁻ intracellulaire vaut ≈ 5 mmol/L).",
+       "en": "⚠ Answer to exercise 7-2: the NaCl load is written ‘60 mmol/L’ whereas it is an amount (60 mmol, raising plasma sodium from 117 to 119 mmol/L); and after the potassium load one should read [Cl⁻]ext = 122 mmol/L, not [Cl⁻]int (intracellular Cl⁻ is ≈ 5 mmol/L).",
+       "de": "⚠ Lösung zu Übung 7-2: Die NaCl-Zufuhr wird als „60 mmol/L“ angegeben, ist aber eine Stoffmenge (60 mmol, die das Natrium von 117 auf 119 mmol/L anhebt); und nach der Kaliumbelastung muss es [Cl⁻]ext = 122 mmol/L heißen, nicht [Cl⁻]int (das intrazelluläre Cl⁻ beträgt ≈ 5 mmol/L)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le même corrigé chiffre à 40 % la hausse de la kaliémie après la charge en KCl. Or [K⁺]ext passe de 3 à 5 mmol/L, soit +2/3 ≈ 67 % (40 % correspond à 2/5, rapporté à la valeur finale). La conclusion tient : la variation relative est bien plus forte que pour Na⁺ (≈ 2 %).",
+       "en": "⚠ The same answer puts the rise in plasma potassium after the KCl load at 40 %. Yet [K⁺]ext goes from 3 to 5 mmol/L, i.e. +2/3 ≈ 67 % (40 % is 2/5, relative to the final value). The conclusion stands: the relative change is far larger than for Na⁺ (≈ 2 %).",
+       "de": "⚠ Dieselbe Lösung beziffert den Kaliumanstieg nach der KCl-Belastung mit 40 %. [K⁺]ext steigt jedoch von 3 auf 5 mmol/L, also um 2/3 ≈ 67 % (40 % entspricht 2/5, bezogen auf den Endwert). Der Schluss bleibt richtig: Die relative Änderung ist viel größer als bei Na⁺ (≈ 2 %)."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Effet Donnan plasmatique et ions concentrés activement",
@@ -3077,9 +3109,9 @@
       "t": "list",
       "items": [
        {
-        "fr": "Les protéines anioniques du plasma rendent le plasma légèrement négatif par rapport à l’interstitium : le Cl⁻ plasmatique est un peu moins concentré que l’interstitiel ; la chlorémie molaire est encore plus basse (une partie du volume plasmatique est occupée par les protéines).",
-        "en": "Anionic plasma proteins make plasma slightly negative relative to interstitial fluid: plasma Cl⁻ is a little less concentrated than interstitial Cl⁻; the molar plasma chloride is lower still (part of the plasma volume is taken up by proteins).",
-        "de": "Anionische Plasmaproteine machen das Plasma gegenüber dem Interstitium leicht negativ: Plasma-Cl⁻ ist etwas geringer konzentriert als interstitielles; die molare Chloridkonzentration ist noch niedriger (ein Teil des Plasmavolumens ist von Proteinen besetzt)."
+        "fr": "Les protéines anioniques du plasma rendent le plasma légèrement négatif par rapport à l’interstitium : le Cl⁻ plasmatique est un peu moins concentré que l’interstitiel, les cations diffusibles (Na⁺) un peu plus ; la chlorémie molaire est encore plus basse que la concentration molale (une partie du volume plasmatique est occupée par les protéines).",
+        "en": "Anionic plasma proteins make plasma slightly negative relative to the interstitium: plasma Cl⁻ is slightly less concentrated than interstitial Cl⁻, diffusible cations (Na⁺) slightly more; the molar plasma chloride is lower still than the molal concentration (part of the plasma volume is occupied by proteins).",
+        "de": "Die anionischen Plasmaproteine machen das Plasma gegenüber dem Interstitium leicht negativ: Plasma-Cl⁻ ist etwas geringer konzentriert als interstitielles, permeierende Kationen (Na⁺) etwas höher; das molare Plasmachlorid liegt noch unter der molalen Konzentration (ein Teil des Plasmavolumens wird von Proteinen eingenommen)."
        },
        {
         "fr": "Le Cl⁻ n’est pas pompé : comme l’intérieur cellulaire est négatif, il est moins concentré dans la cellule que dehors.",
@@ -3107,6 +3139,15 @@
        "fr": "La cellule tubulaire sépare la lumière (urine) de l’espace péritubulaire (capillaires). La pompe Na-K est sur la membrane basale. Côté apical, gradient chimique et électrique font entrer Na⁺ ; la pompe basale l’expulse : Na⁺ est réabsorbé, et l’eau suit par osmose. K⁺ est proche de l’équilibre côté apical et fuit un peu côté basal, fuite que la pompe compense. Cl⁻ entre légèrement côté apical et sort légèrement côté basal : réabsorption passive. Entre les cellules, des jonctions non étanches permettent une réabsorption passive importante de Na⁺ et Cl⁻ (et donc d’eau), car les mobilités y sont bien plus grandes que dans les membranes.",
        "en": "The tubular cell separates the lumen (urine) from the peritubular space (capillaries). The Na–K pump sits on the basal membrane. Apically, chemical and electrical gradients drive Na⁺ in; the basal pump expels it: Na⁺ is reabsorbed, and water follows by osmosis. K⁺ is near equilibrium apically and leaks a little basally, a leak the pump makes up for. Cl⁻ enters slightly apically and leaves slightly basally: passive reabsorption. Between cells, leaky junctions allow large passive reabsorption of Na⁺ and Cl⁻ (and thus water), as mobilities there are much greater than in membranes.",
        "de": "Die Tubuluszelle trennt das Lumen (Harn) vom peritubulären Raum (Kapillaren). Die Na-K-Pumpe sitzt in der basalen Membran. Apikal treiben chemischer und elektrischer Gradient Na⁺ hinein; die basale Pumpe befördert es hinaus: Na⁺ wird resorbiert, Wasser folgt osmotisch. K⁺ ist apikal nahe am Gleichgewicht und leckt basal etwas, was die Pumpe ausgleicht. Cl⁻ tritt apikal leicht ein und basal leicht aus: passive Resorption. Zwischen den Zellen erlauben undichte Verbindungen eine große passive Resorption von Na⁺ und Cl⁻ (und damit Wasser), da die Beweglichkeiten dort viel größer sind als in Membranen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Corrigé de l’exercice 7-3 : le calcul du potassium pour la membrane basale est intitulé « membrane apicale » (la valeur, 72 mV, est la même car lumière et espace péritubulaire ont la même [K⁺]) ; et la ddp entre lumière et espace péritubulaire y est donnée égale à 3,2 mV, alors que la figure (lumière +2 mV, péritubulaire 0 mV) donne 2 mV. La conclusion — réabsorption nette de Cl⁻ par la voie intercellulaire, ECl ≈ 3,6 mV — reste valable.",
+       "en": "⚠ Answer to exercise 7-3: the potassium calculation for the basal membrane is headed ‘apical membrane’ (the value, 72 mV, is the same because lumen and peritubular space have the same [K⁺]); and the voltage between lumen and peritubular space is given as 3.2 mV, whereas the figure (lumen +2 mV, peritubular 0 mV) gives 2 mV. The conclusion — net Cl⁻ reabsorption through the intercellular route, ECl ≈ 3.6 mV — still holds.",
+       "de": "⚠ Lösung zu Übung 7-3: Die Kaliumrechnung für die basale Membran ist mit „apikale Membran“ überschrieben (der Wert, 72 mV, ist gleich, da Lumen und Peritubulärraum dasselbe [K⁺] haben); und die Spannung zwischen Lumen und Peritubulärraum wird mit 3,2 mV angegeben, während die Abbildung (Lumen +2 mV, peritubulär 0 mV) 2 mV ergibt. Der Schluss — Netto-Cl⁻-Resorption über den interzellulären Weg, ECl ≈ 3,6 mV — bleibt gültig."
       }
      },
      {
@@ -3264,31 +3305,17 @@
     }
    },
    {
-    "where": "Exercice 7-3, corrigé 4b",
+    "where": "Exercice 7-3, corrigés 2b et 4b",
     "kind": "inconsistency",
     "claim": {
-     "fr": "La ddp entre lumière tubulaire et espace péritubulaire est donnée égale à 3,2 mV.",
-     "en": "The voltage between tubular lumen and peritubular space is given as 3.2 mV.",
-     "de": "Die Spannung zwischen Tubuluslumen und Peritubulärraum wird mit 3,2 mV angegeben."
+     "fr": "Le calcul du K⁺ pour la membrane basale est intitulé « membrane apicale » (2b) ; la ddp lumière–espace péritubulaire est donnée égale à 3,2 mV (4b).",
+     "en": "The K⁺ calculation for the basal membrane is headed ‘apical membrane’ (2b); the lumen–peritubular voltage is given as 3.2 mV (4b).",
+     "de": "Die K⁺-Rechnung für die basale Membran ist mit „apikale Membran“ überschrieben (2b); die Spannung Lumen–Peritubulärraum wird mit 3,2 mV angegeben (4b)."
     },
     "fix": {
-     "fr": "Les données de la figure (lumière +2 mV, péritubulaire 0 mV) donnent 2 mV ; la conclusion (réabsorption nette de Cl⁻, car ECl ≈ 3,6 mV) reste valable.",
-     "en": "The figure’s data (lumen +2 mV, peritubular 0 mV) give 2 mV; the conclusion (net Cl⁻ reabsorption, since ECl ≈ 3.6 mV) still holds.",
-     "de": "Die Abbildungsdaten (Lumen +2 mV, peritubulär 0 mV) ergeben 2 mV; der Schluss (Netto-Cl⁻-Resorption, da ECl ≈ 3,6 mV) bleibt gültig."
-    }
-   },
-   {
-    "where": "Exercice 7-3, corrigé 2b",
-    "kind": "inconsistency",
-    "claim": {
-     "fr": "Pour la membrane basale, le calcul est intitulé « potentiel d’équilibre du potassium à travers la membrane apicale ».",
-     "en": "For the basal membrane, the calculation is labelled ‘potassium equilibrium potential across the apical membrane’.",
-     "de": "Für die basale Membran ist die Rechnung mit „Kalium-Gleichgewichtspotential über die apikale Membran“ überschrieben."
-    },
-    "fix": {
-     "fr": "Il s’agit de la membrane basale ; la valeur (72 mV) est la même car lumière et espace péritubulaire ont la même [K⁺].",
-     "en": "It is the basal membrane; the value (72 mV) is the same because lumen and peritubular space have the same [K⁺].",
-     "de": "Gemeint ist die basale Membran; der Wert (72 mV) ist gleich, weil Lumen und Peritubulärraum dasselbe [K⁺] haben."
+     "fr": "2b concerne la membrane basale (même valeur, 72 mV, car même [K⁺] dans la lumière et l’espace péritubulaire) ; la figure (lumière +2 mV, péritubulaire 0 mV) donne 2 mV, et la conclusion (réabsorption nette de Cl⁻, ECl ≈ 3,6 mV) reste valable.",
+     "en": "2b is about the basal membrane (same value, 72 mV, since [K⁺] is the same in lumen and peritubular space); the figure (lumen +2 mV, peritubular 0 mV) gives 2 mV, and the conclusion (net Cl⁻ reabsorption, ECl ≈ 3.6 mV) still holds.",
+     "de": "2b betrifft die basale Membran (gleicher Wert, 72 mV, da [K⁺] in Lumen und Peritubulärraum gleich ist); die Abbildung (Lumen +2 mV, peritubulär 0 mV) ergibt 2 mV, und der Schluss (Netto-Cl⁻-Resorption, ECl ≈ 3,6 mV) bleibt gültig."
     }
    },
    {
@@ -3306,17 +3333,31 @@
     }
    },
    {
-    "where": "Exercice 7-2, corrigé 3a et 3e",
+    "where": "Exercice 7-2, corrigés 2c et 3a",
     "kind": "inconsistency",
     "claim": {
-     "fr": "Le corrigé écrit [Cl⁻]int = 122 mmol/L et numérote « e » la question sur la relation d’Edelman.",
-     "en": "The answer writes [Cl⁻]int = 122 mmol/L and numbers the Edelman question ‘e’.",
-     "de": "Die Lösung schreibt [Cl⁻]int = 122 mmol/L und nummeriert die Edelman-Frage mit „e“."
+     "fr": "L’apport de NaCl est écrit « 60 mmol/L » ; après la charge en KCl, le corrigé écrit [Cl⁻]int = 122 mmol/L.",
+     "en": "The NaCl load is written ‘60 mmol/L’; after the KCl load, the answer writes [Cl⁻]int = 122 mmol/L.",
+     "de": "Die NaCl-Zufuhr wird als „60 mmol/L“ geschrieben; nach der KCl-Belastung schreibt die Lösung [Cl⁻]int = 122 mmol/L."
     },
     "fix": {
-     "fr": "Il s’agit de [Cl⁻]ext = 122 mmol/L (le Cl⁻ intracellulaire vaut ≈ 5 mmol/L), et de la question 3d.",
-     "en": "It should be [Cl⁻]ext = 122 mmol/L (intracellular Cl⁻ is ≈ 5 mmol/L), and question 3d.",
-     "de": "Gemeint ist [Cl⁻]ext = 122 mmol/L (intrazelluläres Cl⁻ ≈ 5 mmol/L) und Frage 3d."
+     "fr": "L’apport est une quantité (60 mmol) ; c’est [Cl⁻]ext qui vaut 122 mmol/L (le Cl⁻ intracellulaire vaut ≈ 5 mmol/L).",
+     "en": "The load is an amount (60 mmol); it is [Cl⁻]ext that equals 122 mmol/L (intracellular Cl⁻ is ≈ 5 mmol/L).",
+     "de": "Die Zufuhr ist eine Stoffmenge (60 mmol); [Cl⁻]ext beträgt 122 mmol/L (intrazelluläres Cl⁻ ≈ 5 mmol/L)."
+    }
+   },
+   {
+    "where": "Exercice 7-2, corrigé 3c",
+    "kind": "error",
+    "claim": {
+     "fr": "La charge de KCl augmenterait la kaliémie de 40 %.",
+     "en": "The KCl load is said to raise plasma potassium by 40 %.",
+     "de": "Die KCl-Belastung soll das Kalium um 40 % erhöhen."
+    },
+    "fix": {
+     "fr": "[K⁺]ext passe de 3 à 5 mmol/L : +67 % (40 % = 2/5, rapporté à la valeur finale) ; la conclusion (hausse relative bien plus forte que pour Na⁺, ≈ 2 %) reste juste.",
+     "en": "[K⁺]ext rises from 3 to 5 mmol/L: +67 % (40 % = 2/5, relative to the final value); the conclusion (relative rise far larger than for Na⁺, ≈ 2 %) still holds.",
+     "de": "[K⁺]ext steigt von 3 auf 5 mmol/L: +67 % (40 % = 2/5, bezogen auf den Endwert); der Schluss (relativer Anstieg viel größer als bei Na⁺, ≈ 2 %) bleibt richtig."
     }
    }
   ]
@@ -3623,17 +3664,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Cellule modèle de Boyle et Conway : [K⁺]int = 120 mmol/L, [K⁺]ext = 4 mmol/L, RT/F = 26 mV. Calculez VR (en mV).",
-    "en": "Boyle–Conway model cell: [K⁺]int = 120 mmol/L, [K⁺]ext = 4 mmol/L, RT/F = 26 mV. Compute VR (in mV).",
-    "de": "Boyle-Conway-Modellzelle: [K⁺]int = 120 mmol/L, [K⁺]ext = 4 mmol/L, RT/F = 26 mV. Berechnen Sie VR (in mV)."
+    "fr": "Cellule modèle de Boyle et Conway : [K⁺]int = 140 mmol/L, [K⁺]ext = 5 mmol/L, RT/F = 26 mV. Calculez VR (en mV).",
+    "en": "Boyle–Conway model cell: [K⁺]int = 140 mmol/L, [K⁺]ext = 5 mmol/L, RT/F = 26 mV. Compute VR (in mV).",
+    "de": "Boyle-Conway-Modellzelle: [K⁺]int = 140 mmol/L, [K⁺]ext = 5 mmol/L, RT/F = 26 mV. Berechnen Sie VR (in mV)."
    },
-   "answer": -88.4,
+   "answer": -86.6,
    "unit": "mV",
    "tol": 0.02,
    "steps": {
-    "fr": "VR = EK = −26 · ln(120/4) = −26 · ln 30 = −26 × 3,40 ≈ −88,4 mV.",
-    "en": "VR = EK = −26 · ln(120/4) = −26 · ln 30 = −26 × 3.40 ≈ −88.4 mV.",
-    "de": "VR = EK = −26 · ln(120/4) = −26 · ln 30 = −26 × 3,40 ≈ −88,4 mV."
+    "fr": "VR = EK = −26 · ln(140/5) = −26 · ln 28 = −26 × 3,33 ≈ −86,6 mV.",
+    "en": "VR = EK = −26 · ln(140/5) = −26 · ln 28 = −26 × 3.33 ≈ −86.6 mV.",
+    "de": "VR = EK = −26 · ln(140/5) = −26 · ln 28 = −26 × 3,33 ≈ −86,6 mV."
    },
    "id": "biophysique-07-0006",
    "chapter": {
@@ -3644,25 +3685,26 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Dans ce modèle, le potentiel de repos est le potentiel de Nernst du potassium.",
-    "en": "In this model the resting potential is the Nernst potential of potassium.",
-    "de": "In diesem Modell ist das Ruhepotential das Nernst-Potential des Kaliums."
-   }
+    "fr": "Dans ce modèle, le potentiel de repos est le potentiel de Nernst du potassium. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "In this model the resting potential is the Nernst potential of potassium. Answer derived from the course (no worked answer in the book).",
+    "de": "In diesem Modell ist das Ruhepotential das Nernst-Potential des Kaliums. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Même cellule (VR = −88,4 mV, RT/F = 26 mV) avec [Cl⁻]ext = 124 mmol/L. Que vaut [Cl⁻]int (mmol/L) ?",
-    "en": "Same cell (VR = −88.4 mV, RT/F = 26 mV) with [Cl⁻]ext = 124 mmol/L. What is [Cl⁻]int (mmol/L)?",
-    "de": "Gleiche Zelle (VR = −88,4 mV, RT/F = 26 mV) mit [Cl⁻]ext = 124 mmol/L. Wie groß ist [Cl⁻]int (mmol/L)?"
+    "fr": "Même cellule (VR = −86,6 mV, RT/F = 26 mV) avec [Cl⁻]ext = 112 mmol/L. Que vaut [Cl⁻]int (mmol/L) ?",
+    "en": "Same cell (VR = −86.6 mV, RT/F = 26 mV) with [Cl⁻]ext = 112 mmol/L. What is [Cl⁻]int (mmol/L)?",
+    "de": "Gleiche Zelle (VR = −86,6 mV, RT/F = 26 mV) mit [Cl⁻]ext = 112 mmol/L. Wie groß ist [Cl⁻]int (mmol/L)?"
    },
-   "answer": 4.13,
+   "answer": 4.0,
    "unit": "mmol/L",
    "tol": 0.03,
    "steps": {
-    "fr": "Cl⁻ à l’équilibre : VR = (RT/F)·ln([Cl⁻]int/[Cl⁻]ext) → [Cl⁻]int = 124 · e^(−88,4/26) = 124/30 ≈ 4,1 mmol/L. Même rapport 30 que pour K⁺ (Donnan).",
-    "en": "Cl⁻ at equilibrium: VR = (RT/F)·ln([Cl⁻]int/[Cl⁻]ext) → [Cl⁻]int = 124 · e^(−88.4/26) = 124/30 ≈ 4.1 mmol/L. Same ratio 30 as for K⁺ (Donnan).",
-    "de": "Cl⁻ im Gleichgewicht: VR = (RT/F)·ln([Cl⁻]int/[Cl⁻]ext) → [Cl⁻]int = 124 · e^(−88,4/26) = 124/30 ≈ 4,1 mmol/L. Gleiches Verhältnis 30 wie bei K⁺ (Donnan)."
+    "fr": "Cl⁻ à l’équilibre : VR = (RT/F)·ln([Cl⁻]int/[Cl⁻]ext) → [Cl⁻]int = 112 · e^(−86,6/26) = 112/28 = 4,0 mmol/L. Même rapport 28 que pour K⁺ (Donnan).",
+    "en": "Cl⁻ at equilibrium: VR = (RT/F)·ln([Cl⁻]int/[Cl⁻]ext) → [Cl⁻]int = 112 · e^(−86.6/26) = 112/28 = 4.0 mmol/L. Same ratio 28 as for K⁺ (Donnan).",
+    "de": "Cl⁻ im Gleichgewicht: VR = (RT/F)·ln([Cl⁻]int/[Cl⁻]ext) → [Cl⁻]int = 112 · e^(−86,6/26) = 112/28 = 4,0 mmol/L. Gleiches Verhältnis 28 wie bei K⁺ (Donnan)."
    },
    "id": "biophysique-07-0007",
    "chapter": {
@@ -3673,10 +3715,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Pour l’anion, le rapport int/ext est l’inverse de celui du cation diffusible.",
-    "en": "For the anion, the int/ext ratio is the inverse of that of the diffusible cation.",
-    "de": "Beim Anion ist das Verhältnis innen/außen der Kehrwert dessen des permeierenden Kations."
-   }
+    "fr": "Pour l’anion, le rapport int/ext est l’inverse de celui du cation diffusible. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "For the anion, the int/ext ratio is the inverse of that of the diffusible cation. Answer derived from the course (no worked answer in the book).",
+    "de": "Beim Anion ist das Verhältnis innen/außen der Kehrwert dessen des permeierenden Kations. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -3782,10 +3825,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La petite perméabilité au sodium rend VR moins négatif que EK.",
-    "en": "The small sodium permeability makes VR less negative than EK.",
-    "de": "Die kleine Natriumpermeabilität macht VR weniger negativ als EK."
-   }
+    "fr": "La petite perméabilité au sodium rend VR moins négatif que EK. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The small sodium permeability makes VR less negative than EK. Answer derived from the course (no worked answer in the book).",
+    "de": "Die kleine Natriumpermeabilität macht VR weniger negativ als EK. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "card",
@@ -4137,10 +4181,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "L’ouabaïne supprime l’effet de couplage, ce qui donne PK/PNa seul.",
-    "en": "Ouabain removes the coupling effect, giving PK/PNa alone.",
-    "de": "Ouabain beseitigt den Kopplungseffekt, sodass PK/PNa allein bleibt."
-   }
+    "fr": "L’ouabaïne supprime l’effet de couplage, ce qui donne PK/PNa seul. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Ouabain removes the coupling effect, giving PK/PNa alone. Answer derived from the course (no worked answer in the book).",
+    "de": "Ouabain beseitigt den Kopplungseffekt, sodass PK/PNa allein bleibt. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "calc",
@@ -4166,10 +4211,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Un couplage r > 1 revient à multiplier PK par r : VR devient un peu plus négatif.",
-    "en": "A coupling r > 1 amounts to multiplying PK by r: VR becomes slightly more negative.",
-    "de": "Eine Kopplung r > 1 entspricht einer Multiplikation von PK mit r: VR wird etwas negativer."
-   }
+    "fr": "Un couplage r > 1 revient à multiplier PK par r : VR devient un peu plus négatif. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "A coupling r > 1 amounts to multiplying PK by r: VR becomes slightly more negative. Answer derived from the course (no worked answer in the book).",
+    "de": "Eine Kopplung r > 1 entspricht einer Multiplikation von PK mit r: VR wird etwas negativer. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "tf",
@@ -4842,10 +4888,11 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Deux potentiels d’action ne peuvent être plus rapprochés que la période réfractaire absolue.",
-    "en": "Two action potentials cannot be closer than the absolute refractory period.",
-    "de": "Zwei Aktionspotentiale können nicht dichter liegen als die absolute Refraktärzeit."
-   }
+    "fr": "Deux potentiels d’action ne peuvent être plus rapprochés que la période réfractaire absolue. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Two action potentials cannot be closer than the absolute refractory period. Answer derived from the course (no worked answer in the book).",
+    "de": "Zwei Aktionspotentiale können nicht dichter liegen als die absolute Refraktärzeit. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "tf",
@@ -5114,10 +5161,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Plus l’impulsion est brève, plus l’intensité nécessaire est grande ; à t = τ on retrouve 2I₀.",
-    "en": "The shorter the pulse, the higher the required intensity; at t = τ one gets 2I₀.",
-    "de": "Je kürzer der Impuls, desto größer die nötige Stärke; bei t = τ ergibt sich 2I₀."
-   }
+    "fr": "Plus l’impulsion est brève, plus l’intensité nécessaire est grande ; à t = τ on retrouve 2I₀. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The shorter the pulse, the higher the required intensity; at t = τ one gets 2I₀. Answer derived from the course (no worked answer in the book).",
+    "de": "Je kürzer der Impuls, desto größer die nötige Stärke; bei t = τ ergibt sich 2I₀. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -5277,10 +5325,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "C’est la valeur vers laquelle tend Vm au sommet de la pointe.",
-    "en": "This is the value Vm tends towards at the top of the spike.",
-    "de": "Diesem Wert nähert sich Vm im Gipfel der Spitze."
-   }
+    "fr": "C’est la valeur vers laquelle tend Vm au sommet de la pointe. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "This is the value Vm tends towards at the top of the spike. Answer derived from the course (no worked answer in the book).",
+    "de": "Diesem Wert nähert sich Vm im Gipfel der Spitze. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "calc",
@@ -5306,10 +5355,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "L’amplitude de la pointe varie linéairement avec le logarithme de [Na⁺]ext.",
-    "en": "Spike amplitude varies linearly with the logarithm of [Na⁺]ext.",
-    "de": "Die Spitzenamplitude ändert sich linear mit dem Logarithmus von [Na⁺]ext."
-   }
+    "fr": "L’amplitude de la pointe varie linéairement avec le logarithme de [Na⁺]ext. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Spike amplitude varies linearly with the logarithm of [Na⁺]ext. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Spitzenamplitude ändert sich linear mit dem Logarithmus von [Na⁺]ext. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -5394,55 +5444,67 @@
   {
    "type": "qcm",
    "stem": {
-    "fr": "Une cellule (repos −70 mV, seuil à +15 mV de dépolarisation) baigne dans de la tétrodotoxine, qui bloque les seuls canaux Na⁺. On impose Vm = −40 mV. Qu’enregistre-t-on ?",
-    "en": "A cell (rest −70 mV, threshold at +15 mV depolarisation) is bathed in tetrodotoxin, which blocks Na⁺ channels only. Vm is clamped at −40 mV. What is recorded?",
-    "de": "Eine Zelle (Ruhe −70 mV, Schwelle bei 15 mV Depolarisation) liegt in Tetrodotoxin, das nur Na⁺-Kanäle blockiert. Vm wird auf −40 mV geklemmt. Was wird registriert?"
+    "fr": "Une fibre (repos −75 mV, seuil = dépolarisation de 15 mV) est traitée par la tétrodotoxine, qui bloque les seuls canaux Na⁺. Sous tension imposée, on la porte d’abord à −90 mV, puis à −20 mV. Quelles propositions sont exactes ?",
+    "en": "A fibre (rest −75 mV, threshold = 15 mV depolarisation) is treated with tetrodotoxin, which blocks Na⁺ channels only. Under voltage clamp it is first taken to −90 mV, then to −20 mV. Which statements are correct?",
+    "de": "Eine Faser (Ruhe −75 mV, Schwelle = 15 mV Depolarisation) wird mit Tetrodotoxin behandelt, das nur Na⁺-Kanäle blockiert. Unter Spannungsklemme wird sie zuerst auf −90 mV, dann auf −20 mV gebracht. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "Un courant entrant transitoire",
-     "en": "A transient inward current",
-     "de": "Ein vorübergehender Einwärtsstrom"
+     "fr": "À −90 mV, les canaux K⁺ s’ouvrent et donnent un courant sortant",
+     "en": "At −90 mV, K⁺ channels open and give an outward current",
+     "de": "Bei −90 mV öffnen K⁺-Kanäle und liefern einen Auswärtsstrom"
     },
     {
-     "fr": "Un courant sortant durable",
-     "en": "A sustained outward current",
-     "de": "Ein anhaltender Auswärtsstrom"
+     "fr": "À −20 mV, aucun courant entrant transitoire n’apparaît",
+     "en": "At −20 mV, no transient inward current appears",
+     "de": "Bei −20 mV tritt kein vorübergehender Einwärtsstrom auf"
     },
     {
-     "fr": "Un courant entrant durable",
-     "en": "A sustained inward current",
-     "de": "Ein anhaltender Einwärtsstrom"
+     "fr": "À −20 mV, un courant sortant retardé et durable apparaît",
+     "en": "At −20 mV, a delayed, sustained outward current appears",
+     "de": "Bei −20 mV tritt ein verzögerter, anhaltender Auswärtsstrom auf"
     },
     {
-     "fr": "Aucun courant",
-     "en": "No current",
-     "de": "Kein Strom"
+     "fr": "Sans tétrodotoxine, le tracé à −20 mV commencerait par un courant entrant transitoire",
+     "en": "Without tetrodotoxin, the record at −20 mV would begin with a transient inward current",
+     "de": "Ohne Tetrodotoxin würde die Ableitung bei −20 mV mit einem vorübergehenden Einwärtsstrom beginnen"
+    },
+    {
+     "fr": "La tétrodotoxine supprime aussi le courant potassique retardé",
+     "en": "Tetrodotoxin also abolishes the delayed potassium current",
+     "de": "Tetrodotoxin unterdrückt auch den verzögerten Kaliumstrom"
     }
    ],
    "correct": [
-    1
+    1,
+    2,
+    3
    ],
    "why": [
     {
-     "fr": "Faux : il faudrait des canaux Na⁺ fonctionnels.",
-     "en": "False: functional Na⁺ channels would be needed.",
-     "de": "Falsch: Dafür bräuchte es funktionierende Na⁺-Kanäle."
+     "fr": "Faux : −90 mV est une hyperpolarisation, sans activation ; on observe un courant entrant permanent (loi d’Ohm).",
+     "en": "False: −90 mV is a hyperpolarisation, with no activation; a sustained inward (ohmic) current is seen.",
+     "de": "Falsch: −90 mV ist eine Hyperpolarisation ohne Aktivierung; man sieht einen anhaltenden (ohmschen) Einwärtsstrom."
     },
     {
-     "fr": "Vrai : canaux K⁺ ouverts avec retard + flux de Cl⁻.",
-     "en": "True: delayed open K⁺ channels + Cl⁻ flux.",
-     "de": "Richtig: verzögert geöffnete K⁺-Kanäle + Cl⁻-Fluss."
+     "fr": "Vrai : la dépolarisation de 55 mV est supraliminaire, mais les canaux Na⁺ sont bloqués.",
+     "en": "True: the 55 mV depolarisation is suprathreshold, but Na⁺ channels are blocked.",
+     "de": "Richtig: Die Depolarisation um 55 mV ist überschwellig, aber die Na⁺-Kanäle sind blockiert."
     },
     {
-     "fr": "Faux.",
-     "en": "False.",
-     "de": "Falsch."
+     "fr": "Vrai : ouverture lente et persistante des canaux K⁺ (plus le Cl⁻).",
+     "en": "True: slow, persistent opening of K⁺ channels (plus Cl⁻).",
+     "de": "Richtig: langsame, anhaltende Öffnung der K⁺-Kanäle (dazu Cl⁻)."
     },
     {
-     "fr": "Faux : la dépolarisation de 30 mV est supraliminaire.",
-     "en": "False: the 30 mV depolarisation is suprathreshold.",
-     "de": "Falsch: Die Depolarisation um 30 mV ist überschwellig."
+     "fr": "Vrai : c’est l’entrée de Na⁺ par les canaux rapides et transitoires.",
+     "en": "True: that is Na⁺ entry through the fast, transient channels.",
+     "de": "Richtig: Das ist der Na⁺-Einstrom durch die schnellen, vorübergehenden Kanäle."
+    },
+    {
+     "fr": "Faux : elle est spécifique des canaux Na⁺.",
+     "en": "False: it is specific to Na⁺ channels.",
+     "de": "Falsch: Es ist spezifisch für Na⁺-Kanäle."
     }
    ],
    "id": "biophysique-07-0040",
@@ -5454,10 +5516,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Sans canaux Na⁺, il reste la sortie de K⁺ (lente, durable) et l’entrée de Cl⁻ : courant sortant permanent.",
-    "en": "Without Na⁺ channels, K⁺ exit (slow, lasting) and Cl⁻ entry remain: a sustained outward current.",
-    "de": "Ohne Na⁺-Kanäle bleiben K⁺-Ausstrom (langsam, anhaltend) und Cl⁻-Einstrom: ein anhaltender Auswärtsstrom."
-   }
+    "fr": "La tétrodotoxine retire la composante sodique (entrante, transitoire) ; il reste, au-dessus du seuil, la composante potassique (sortante, retardée, durable). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Tetrodotoxin removes the sodium component (inward, transient); above threshold the potassium component (outward, delayed, sustained) remains. Answer derived from the course (no worked answer in the book).",
+    "de": "Tetrodotoxin entfernt die Natriumkomponente (einwärts, vorübergehend); oberhalb der Schwelle bleibt die Kaliumkomponente (auswärts, verzögert, anhaltend). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -5691,10 +5754,11 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Valeur typique d’une fibre myélinisée.",
-    "en": "Typical value for a myelinated fibre.",
-    "de": "Typischer Wert einer markhaltigen Faser."
-   }
+    "fr": "Valeur typique d’une fibre myélinisée. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Typical value for a myelinated fibre. Answer derived from the course (no worked answer in the book).",
+    "de": "Typischer Wert einer markhaltigen Faser. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "tf",
@@ -5801,57 +5865,69 @@
   {
    "type": "match",
    "prompt": {
-    "fr": "Associez chaque élément au potentiel post-synaptique concerné.",
-    "en": "Match each item with the postsynaptic potential concerned.",
-    "de": "Ordnen Sie jedes Element dem betreffenden postsynaptischen Potential zu."
+    "fr": "Associez chaque notion synaptique à sa description.",
+    "en": "Match each synaptic notion with its description.",
+    "de": "Ordnen Sie jedem synaptischen Begriff seine Beschreibung zu."
    },
    "pairs": [
     {
      "left": {
-      "fr": "Hausse de PNa et PK",
-      "en": "Rise in PNa and PK",
-      "de": "Anstieg von PNa und PK"
-     },
-     "right": {
       "fr": "PPSE",
       "en": "EPSP",
       "de": "EPSP"
+     },
+     "right": {
+      "fr": "dépolarisation locale par hausse de PNa et de PK",
+      "en": "local depolarisation through a rise in PNa and PK",
+      "de": "lokale Depolarisation durch Anstieg von PNa und PK"
      }
     },
     {
      "left": {
-      "fr": "Hausse de PK seule (selon le livre)",
-      "en": "Rise in PK alone (per the book)",
-      "de": "Anstieg nur von PK (laut Buch)"
+      "fr": "PPSI (selon le livre)",
+      "en": "IPSP (per the book)",
+      "de": "IPSP (laut Buch)"
      },
      "right": {
-      "fr": "PPSI",
-      "en": "IPSP",
-      "de": "IPSP"
+      "fr": "hyperpolarisation par hausse de PK",
+      "en": "hyperpolarisation through a rise in PK",
+      "de": "Hyperpolarisation durch Anstieg von PK"
      }
     },
     {
      "left": {
-      "fr": "Dépolarisation pouvant déclencher un potentiel d’action",
-      "en": "Depolarisation that can trigger an action potential",
-      "de": "Depolarisation, die ein Aktionspotential auslösen kann"
+      "fr": "Sommation temporelle",
+      "en": "Temporal summation",
+      "de": "Zeitliche Summation"
      },
      "right": {
-      "fr": "PPSE",
-      "en": "EPSP",
-      "de": "EPSP"
+      "fr": "des PPS rapprochés dans le temps sur une même synapse s’additionnent",
+      "en": "PSPs closely spaced in time at one synapse add up",
+      "de": "zeitlich dicht folgende PSP an einer Synapse addieren sich"
      }
     },
     {
      "left": {
-      "fr": "Hyperpolarisation rendant la cellule moins excitable",
-      "en": "Hyperpolarisation making the cell less excitable",
-      "de": "Hyperpolarisation, die die Zelle weniger erregbar macht"
+      "fr": "Sommation spatiale",
+      "en": "Spatial summation",
+      "de": "Räumliche Summation"
      },
      "right": {
-      "fr": "PPSI",
-      "en": "IPSP",
-      "de": "IPSP"
+      "fr": "des PPS nés en même temps à plusieurs synapses s’additionnent",
+      "en": "PSPs arising together at several synapses add up",
+      "de": "gleichzeitig an mehreren Synapsen entstehende PSP addieren sich"
+     }
+    },
+    {
+     "left": {
+      "fr": "Protéine-canal chimio-dépendante",
+      "en": "Chemically gated channel protein",
+      "de": "Ligandengesteuertes Kanalprotein"
+     },
+     "right": {
+      "fr": "s’ouvre par fixation du médiateur, non par le voltage",
+      "en": "opens when the transmitter binds, not with voltage",
+      "de": "öffnet durch Bindung des Überträgers, nicht durch Spannung"
      }
     }
    ],
@@ -5864,9 +5940,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Les deux sont des réponses locales, graduées et sommables (spatiale et temporelle).",
-    "en": "Both are local, graded and summable responses (spatial and temporal).",
-    "de": "Beide sind lokale, abgestufte und summierbare Antworten (räumlich und zeitlich)."
+    "fr": "Les PPS sont des réponses locales et graduées, donc sommables ; ils naissent de canaux ouverts par le médiateur.",
+    "en": "PSPs are local, graded responses, hence summable; they arise from channels opened by the transmitter.",
+    "de": "PSP sind lokale, abgestufte Antworten und daher summierbar; sie entstehen durch vom Überträger geöffnete Kanäle."
    }
   },
   {
@@ -5985,65 +6061,67 @@
   {
    "type": "qcm",
    "stem": {
-    "fr": "Au cours de la phase 0, Vm = +20 mV. [Cl⁻]ext = 110, [Cl⁻]int = 8 mmol/L. Le courant électrodiffusif de chlorure est :",
-    "en": "During phase 0, Vm = +20 mV. [Cl⁻]ext = 110, [Cl⁻]int = 8 mmol/L. The electrodiffusive chloride current is:",
-    "de": "Während Phase 0 ist Vm = +20 mV. [Cl⁻]ext = 110, [Cl⁻]int = 8 mmol/L. Der elektrodiffusive Chloridstrom ist:"
+    "fr": "Au sommet de la pointe, Vm = +20 mV ; [K⁺]int = 140 et [K⁺]ext = 4 mmol/L (RT/F = 26 mV, d’où EK ≈ −92 mV). Pour le potassium :",
+    "en": "At the peak of the spike, Vm = +20 mV; [K⁺]int = 140 and [K⁺]ext = 4 mmol/L (RT/F = 26 mV, hence EK ≈ −92 mV). For potassium:",
+    "de": "Auf dem Gipfel der Spitze ist Vm = +20 mV; [K⁺]int = 140 und [K⁺]ext = 4 mmol/L (RT/F = 26 mV, also EK ≈ −92 mV). Für Kalium gilt:"
    },
    "options": [
     {
-     "fr": "entrant conventionnel",
-     "en": "inward, conventional",
-     "de": "einwärts, konventionell"
+     "fr": "la diffusion est sortante",
+     "en": "diffusion is outward",
+     "de": "die Diffusion ist auswärts gerichtet"
     },
     {
-     "fr": "entrant paradoxal",
-     "en": "inward, paradoxical",
-     "de": "einwärts, paradox"
+     "fr": "la migration électrique est sortante",
+     "en": "electrical migration is outward",
+     "de": "die elektrische Wanderung ist auswärts gerichtet"
     },
     {
-     "fr": "nul",
-     "en": "zero",
-     "de": "null"
+     "fr": "le flux net est entrant, car l’intérieur est devenu positif",
+     "en": "the net flux is inward, because the inside has become positive",
+     "de": "der Nettofluss ist einwärts, weil das Innere positiv geworden ist"
     },
     {
-     "fr": "sortant conventionnel",
-     "en": "outward, conventional",
-     "de": "auswärts, konventionell"
+     "fr": "le courant potassique va du côté positif vers le côté négatif : il est conventionnel",
+     "en": "the potassium current flows from the positive to the negative side: it is conventional",
+     "de": "der Kaliumstrom fließt von der positiven zur negativen Seite: er ist konventionell"
     },
     {
-     "fr": "sortant paradoxal",
-     "en": "outward, paradoxical",
-     "de": "auswärts, paradox"
+     "fr": "le courant potassique est nul, car Vm est positif",
+     "en": "the potassium current is zero, because Vm is positive",
+     "de": "der Kaliumstrom ist null, weil Vm positiv ist"
     }
    ],
    "correct": [
+    0,
+    1,
     3
    ],
    "why": [
     {
-     "fr": "Faux : un flux entrant d’anions est un courant sortant.",
-     "en": "False: an inward anion flux is an outward current.",
-     "de": "Falsch: Ein Anionen-Einwärtsfluss ist ein Auswärtsstrom."
+     "fr": "Vrai : K⁺ est bien plus concentré dedans.",
+     "en": "True: K⁺ is far more concentrated inside.",
+     "de": "Richtig: K⁺ ist innen viel höher konzentriert."
     },
     {
-     "fr": "Faux.",
-     "en": "False.",
-     "de": "Falsch."
+     "fr": "Vrai : l’intérieur positif repousse le cation.",
+     "en": "True: the positive inside repels the cation.",
+     "de": "Richtig: Das positive Innere stößt das Kation ab."
     },
     {
-     "fr": "Faux : Vm est loin de ECl (≈ −68 mV).",
-     "en": "False: Vm is far from ECl (≈ −68 mV).",
-     "de": "Falsch: Vm ist weit von ECl (≈ −68 mV) entfernt."
+     "fr": "Faux : diffusion et migration sont toutes deux sortantes.",
+     "en": "False: diffusion and migration are both outward.",
+     "de": "Falsch: Diffusion und Wanderung sind beide auswärts."
     },
     {
-     "fr": "Vrai : Cl⁻ entre (diffusion et migration), courant sortant de l’intérieur positif vers l’extérieur négatif.",
-     "en": "True: Cl⁻ enters (diffusion and migration), outward current from the positive inside to the negative outside.",
-     "de": "Richtig: Cl⁻ tritt ein (Diffusion und Wanderung), Auswärtsstrom vom positiven Inneren zum negativen Äußeren."
+     "fr": "Vrai : sortie d’un cation de l’intérieur positif vers l’extérieur négatif.",
+     "en": "True: a cation leaves the positive inside for the negative outside.",
+     "de": "Richtig: Ein Kation verlässt das positive Innere zum negativen Äußeren."
     },
     {
-     "fr": "Faux : il va bien du + vers le −.",
-     "en": "False: it does go from + to −.",
-     "de": "Falsch: Er fließt von + nach −."
+     "fr": "Faux : il n’est nul que si Vm = EK.",
+     "en": "False: it is zero only if Vm = EK.",
+     "de": "Falsch: Er ist nur bei Vm = EK null."
     }
    ],
    "id": "biophysique-07-0052",
@@ -6055,63 +6133,76 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Intérieur positif : diffusion et migration de Cl⁻ sont entrantes ; pour un anion, le courant est opposé au flux.",
-    "en": "Inside positive: Cl⁻ diffusion and migration are both inward; for an anion, current is opposite to flux.",
-    "de": "Innen positiv: Diffusion und Wanderung von Cl⁻ sind einwärts; beim Anion ist der Strom dem Fluss entgegengesetzt."
-   }
+    "fr": "Quand Vm est positif, tout pousse K⁺ dehors : c’est ce courant sortant, renforcé par l’ouverture des canaux K⁺, qui repolarise la membrane. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "When Vm is positive, everything drives K⁺ out: this outward current, boosted by the opening of K⁺ channels, repolarises the membrane. Answer derived from the course (no worked answer in the book).",
+    "de": "Ist Vm positiv, treibt alles K⁺ hinaus: Dieser Auswärtsstrom, verstärkt durch das Öffnen der K⁺-Kanäle, repolarisiert die Membran. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
    "stem": {
-    "fr": "Même instant (Vm = +20 mV), VNa ≈ +55 mV. Le courant électrodiffusif de sodium est :",
-    "en": "Same instant (Vm = +20 mV), VNa ≈ +55 mV. The electrodiffusive sodium current is:",
-    "de": "Gleicher Zeitpunkt (Vm = +20 mV), VNa ≈ +55 mV. Der elektrodiffusive Natriumstrom ist:"
+    "fr": "VNa ≈ +55 mV. On compare le courant électrodiffusif de Na⁺ à deux instants : au sommet de la pointe (Vm = +20 mV) et pendant l’hyperpolarisation tardive (Vm = −85 mV).",
+    "en": "VNa ≈ +55 mV. The electrodiffusive Na⁺ current is compared at two instants: at the peak of the spike (Vm = +20 mV) and during the late hyperpolarisation (Vm = −85 mV).",
+    "de": "VNa ≈ +55 mV. Der elektrodiffusive Na⁺-Strom wird zu zwei Zeitpunkten verglichen: auf dem Gipfel der Spitze (Vm = +20 mV) und während der späten Hyperpolarisation (Vm = −85 mV)."
    },
    "options": [
     {
-     "fr": "entrant conventionnel",
-     "en": "inward, conventional",
-     "de": "einwärts, konventionell"
+     "fr": "Aux deux instants, le flux net de Na⁺ est entrant",
+     "en": "At both instants, the net Na⁺ flux is inward",
+     "de": "Zu beiden Zeitpunkten ist der Na⁺-Nettofluss einwärts"
     },
     {
-     "fr": "entrant paradoxal",
-     "en": "inward, paradoxical",
-     "de": "einwärts, paradox"
+     "fr": "À +20 mV, la migration électrique de Na⁺ est sortante",
+     "en": "At +20 mV, the electrical migration of Na⁺ is outward",
+     "de": "Bei +20 mV ist die elektrische Wanderung von Na⁺ auswärts"
     },
     {
-     "fr": "nul",
-     "en": "zero",
-     "de": "null"
+     "fr": "À +20 mV, le courant sodique va du côté négatif vers le côté positif : il est paradoxal",
+     "en": "At +20 mV, the sodium current flows from the negative to the positive side: it is paradoxical",
+     "de": "Bei +20 mV fließt der Natriumstrom von der negativen zur positiven Seite: er ist paradox"
     },
     {
-     "fr": "sortant conventionnel",
-     "en": "outward, conventional",
-     "de": "auswärts, konventionell"
+     "fr": "À −85 mV, le courant sodique est paradoxal",
+     "en": "At −85 mV, the sodium current is paradoxical",
+     "de": "Bei −85 mV ist der Natriumstrom paradox"
+    },
+    {
+     "fr": "À +20 mV, le courant sodique est nul",
+     "en": "At +20 mV, the sodium current is zero",
+     "de": "Bei +20 mV ist der Natriumstrom null"
     }
    ],
    "correct": [
-    1
+    0,
+    1,
+    2
    ],
    "why": [
     {
-     "fr": "Faux : il va du côté négatif (dehors) vers le côté positif (dedans).",
-     "en": "False: it flows from the negative side (outside) to the positive side (inside).",
-     "de": "Falsch: Er fließt von der negativen (außen) zur positiven Seite (innen)."
+     "fr": "Vrai : Vm reste inférieur à VNa dans les deux cas.",
+     "en": "True: Vm stays below VNa in both cases.",
+     "de": "Richtig: Vm bleibt in beiden Fällen unter VNa."
     },
     {
-     "fr": "Vrai : la diffusion (55 mV) l’emporte sur la migration sortante (20 mV).",
-     "en": "True: diffusion (55 mV) outweighs outward migration (20 mV).",
-     "de": "Richtig: Die Diffusion (55 mV) überwiegt die Auswärtswanderung (20 mV)."
+     "fr": "Vrai : l’intérieur positif repousse Na⁺, mais la diffusion (55 mV) l’emporte (20 mV).",
+     "en": "True: the positive inside repels Na⁺, but diffusion (55 mV) outweighs it (20 mV).",
+     "de": "Richtig: Das positive Innere stößt Na⁺ ab, aber die Diffusion (55 mV) überwiegt (20 mV)."
     },
     {
-     "fr": "Faux : Vm ≠ VNa.",
-     "en": "False: Vm ≠ VNa.",
-     "de": "Falsch: Vm ≠ VNa."
+     "fr": "Vrai : il entre vers un intérieur déjà positif.",
+     "en": "True: it flows into an already positive inside.",
+     "de": "Richtig: Er fließt in ein bereits positives Inneres."
     },
     {
-     "fr": "Faux : Vm < VNa, le flux net reste entrant.",
-     "en": "False: Vm < VNa, the net flux is still inward.",
-     "de": "Falsch: Vm < VNa, der Nettofluss bleibt einwärts."
+     "fr": "Faux : il va de l’extérieur positif vers l’intérieur négatif, comme dans une résistance : il est conventionnel.",
+     "en": "False: it flows from the positive outside to the negative inside, as in a resistor: it is conventional.",
+     "de": "Falsch: Er fließt vom positiven Äußeren zum negativen Inneren, wie in einem Widerstand: er ist konventionell."
+    },
+    {
+     "fr": "Faux : il ne serait nul que pour Vm = VNa.",
+     "en": "False: it would be zero only at Vm = VNa.",
+     "de": "Falsch: Er wäre nur bei Vm = VNa null."
     }
    ],
    "id": "biophysique-07-0053",
@@ -6123,17 +6214,18 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Tant que Vm < VNa, Na⁺ entre, même contre un intérieur déjà positif : courant entrant « à contre-Ohm ».",
-    "en": "As long as Vm < VNa, Na⁺ enters, even against an already positive inside: an inward ‘anti-Ohm’ current.",
-    "de": "Solange Vm < VNa, strömt Na⁺ ein, selbst gegen ein schon positives Inneres: ein Einwärtsstrom „gegen Ohm“."
-   }
+    "fr": "Le sens du flux net dépend de la position de Vm par rapport à VNa ; le caractère conventionnel ou paradoxal dépend du signe de Vm. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The direction of the net flux depends on where Vm lies relative to VNa; whether the current is conventional or paradoxical depends on the sign of Vm. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Richtung des Nettoflusses hängt von der Lage von Vm relativ zu VNa ab; ob der Strom konventionell oder paradox ist, hängt vom Vorzeichen von Vm ab. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
    "stem": {
-    "fr": "Sous tension imposée, une cellule (repos −70 mV, seuil +15 mV) est maintenue à −85 mV. Quel courant observe-t-on ?",
-    "en": "Under voltage clamp a cell (rest −70 mV, threshold +15 mV) is held at −85 mV. What current is observed?",
-    "de": "Unter Spannungsklemme wird eine Zelle (Ruhe −70 mV, Schwelle 15 mV) bei −85 mV gehalten. Welcher Strom wird beobachtet?"
+    "fr": "Sous tension imposée, une cellule (repos −80 mV, seuil = dépolarisation de 20 mV) est maintenue à −95 mV. Quel courant observe-t-on ?",
+    "en": "Under voltage clamp a cell (rest −80 mV, threshold = 20 mV depolarisation) is held at −95 mV. What current is observed?",
+    "de": "Unter Spannungsklemme wird eine Zelle (Ruhe −80 mV, Schwelle = 20 mV Depolarisation) bei −95 mV gehalten. Welcher Strom wird beobachtet?"
    },
    "options": [
     {
@@ -6191,64 +6283,77 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Hyperpolariser ne fait que renforcer les flux électriques entrants de cations et sortants de Cl⁻ : courant entrant ohmique durable.",
-    "en": "Hyperpolarising only strengthens the electrical inward cation and outward Cl⁻ fluxes: a lasting ohmic inward current.",
-    "de": "Hyperpolarisieren verstärkt nur die elektrischen Einwärtsflüsse der Kationen und Auswärtsflüsse von Cl⁻: anhaltender ohmscher Einwärtsstrom."
-   }
+    "fr": "Hyperpolariser ne fait que renforcer les flux électriques entrants de cations et sortants de Cl⁻ : courant entrant ohmique durable. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Hyperpolarising only strengthens the electrical inward cation and outward Cl⁻ fluxes: a lasting ohmic inward current. Answer derived from the course (no worked answer in the book).",
+    "de": "Hyperpolarisieren verstärkt nur die elektrischen Einwärtsflüsse der Kationen und Auswärtsflüsse von Cl⁻: anhaltender ohmscher Einwärtsstrom. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
    "stem": {
-    "fr": "Un anion X⁻ est 20 fois plus concentré dans une cellule que dans l’interstitium ; Vm = −60 mV ; la membrane est perméable à X⁻. Que peut-on affirmer ?",
-    "en": "An anion X⁻ is 20 times more concentrated in a cell than in the interstitium; Vm = −60 mV; the membrane is permeable to X⁻. What can be stated?",
-    "de": "Ein Anion X⁻ ist in einer Zelle 20-mal höher konzentriert als im Interstitium; Vm = −60 mV; die Membran ist für X⁻ durchlässig. Was gilt?"
+    "fr": "Un cation M⁺, auquel la membrane est perméable, est 10 fois plus concentré dans la cellule qu’à l’extérieur ; Vm = −90 mV ; RT/F = 26 mV. Que peut-on affirmer ?",
+    "en": "A cation M⁺, to which the membrane is permeable, is 10 times more concentrated in the cell than outside; Vm = −90 mV; RT/F = 26 mV. What can be stated?",
+    "de": "Ein Kation M⁺, für das die Membran durchlässig ist, ist in der Zelle 10-mal höher konzentriert als außen; Vm = −90 mV; RT/F = 26 mV. Was gilt?"
    },
    "options": [
     {
-     "fr": "Le flux passif de X⁻ est sortant",
-     "en": "The passive flux of X⁻ is outward",
-     "de": "Der passive Fluss von X⁻ ist auswärts"
+     "fr": "La diffusion de M⁺ est sortante",
+     "en": "M⁺ diffusion is outward",
+     "de": "Die Diffusion von M⁺ ist auswärts"
     },
     {
-     "fr": "Un transport actif entrant de X⁻ existe nécessairement",
-     "en": "An active inward transport of X⁻ must exist",
-     "de": "Ein aktiver Einwärtstransport von X⁻ muss existieren"
+     "fr": "La migration électrique de M⁺ est entrante",
+     "en": "M⁺ electrical migration is inward",
+     "de": "Die elektrische Wanderung von M⁺ ist einwärts"
     },
     {
-     "fr": "L’accumulation de X⁻ est une conséquence du potentiel de membrane",
-     "en": "X⁻ accumulation is a consequence of the membrane potential",
-     "de": "Die Anreicherung von X⁻ ist eine Folge des Membranpotentials"
+     "fr": "Le flux passif net de M⁺ est entrant",
+     "en": "The net passive flux of M⁺ is inward",
+     "de": "Der passive Nettofluss von M⁺ ist einwärts"
     },
     {
-     "fr": "Le flux passif de X⁻ est entrant",
-     "en": "The passive flux of X⁻ is inward",
-     "de": "Der passive Fluss von X⁻ ist einwärts"
+     "fr": "Un transport actif entrant de M⁺ est nécessaire à la stabilité des concentrations",
+     "en": "An active inward transport of M⁺ is needed for stable concentrations",
+     "de": "Für stabile Konzentrationen ist ein aktiver Einwärtstransport von M⁺ nötig"
+    },
+    {
+     "fr": "M⁺ serait à l’équilibre pour Vm ≈ −60 mV",
+     "en": "M⁺ would be at equilibrium at Vm ≈ −60 mV",
+     "de": "M⁺ wäre bei Vm ≈ −60 mV im Gleichgewicht"
     }
    ],
    "correct": [
     0,
-    1
+    1,
+    2,
+    4
    ],
    "why": [
     {
-     "fr": "Vrai : diffusion et migration (intérieur négatif) poussent toutes deux X⁻ dehors.",
-     "en": "True: diffusion and migration (negative inside) both push X⁻ out.",
-     "de": "Richtig: Diffusion und Wanderung (Innen negativ) treiben X⁻ beide hinaus."
+     "fr": "Vrai : il est plus concentré dedans.",
+     "en": "True: it is more concentrated inside.",
+     "de": "Richtig: Es ist innen höher konzentriert."
     },
     {
-     "fr": "Vrai : seul lui explique la stabilité.",
-     "en": "True: only it explains stability.",
-     "de": "Richtig: Nur er erklärt die Stabilität."
+     "fr": "Vrai : l’intérieur négatif attire le cation.",
+     "en": "True: the negative inside attracts the cation.",
+     "de": "Richtig: Das negative Innere zieht das Kation an."
     },
     {
-     "fr": "Faux : le potentiel la combat.",
-     "en": "False: the potential opposes it.",
-     "de": "Falsch: Das Potential wirkt ihr entgegen."
+     "fr": "Vrai : |Vm| = 90 mV dépasse |EM| ≈ 60 mV, la migration l’emporte.",
+     "en": "True: |Vm| = 90 mV exceeds |EM| ≈ 60 mV, so migration wins.",
+     "de": "Richtig: |Vm| = 90 mV übersteigt |EM| ≈ 60 mV, die Wanderung überwiegt."
     },
     {
-     "fr": "Faux.",
-     "en": "False.",
-     "de": "Falsch."
+     "fr": "Faux : il faut au contraire un transport actif sortant, opposé au flux passif entrant.",
+     "en": "False: on the contrary, an active outward transport, opposite to the passive inward flux, is needed.",
+     "de": "Falsch: Nötig ist im Gegenteil ein aktiver Auswärtstransport, entgegen dem passiven Einwärtsfluss."
+    },
+    {
+     "fr": "Vrai : EM = −26 · ln 10 ≈ −60 mV.",
+     "en": "True: EM = −26 · ln 10 ≈ −60 mV.",
+     "de": "Richtig: EM = −26 · ln 10 ≈ −60 mV."
     }
    ],
    "id": "biophysique-07-0055",
@@ -6260,10 +6365,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Un anion concentré du côté négatif ne peut s’y maintenir que par pompage (cas de l’iodure thyroïdien).",
-    "en": "An anion concentrated on the negative side can stay there only by pumping (as for thyroid iodide).",
-    "de": "Ein auf der negativen Seite angereichertes Anion kann dort nur durch Pumpen bleiben (wie Iodid in der Schilddrüse)."
-   }
+    "fr": "Comparer Vm au potentiel d’équilibre de l’ion donne le sens du flux passif ; un transport actif doit aller en sens inverse pour que les concentrations restent stables. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Comparing Vm with the ion’s equilibrium potential gives the direction of the passive flux; an active transport must run the opposite way for concentrations to stay stable. Answer derived from the course (no worked answer in the book).",
+    "de": "Der Vergleich von Vm mit dem Gleichgewichtspotential des Ions ergibt die Richtung des passiven Flusses; ein aktiver Transport muss entgegengesetzt laufen, damit die Konzentrationen stabil bleiben. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -6359,10 +6465,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le volume de distribution d’une charge est l’apport divisé par la variation de concentration.",
-    "en": "The distribution volume of a load is the amount added divided by the change in concentration.",
-    "de": "Das Verteilungsvolumen einer Belastung ist die Zufuhr geteilt durch die Konzentrationsänderung."
-   }
+    "fr": "Le volume de distribution d’une charge est l’apport divisé par la variation de concentration. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The distribution volume of a load is the amount added divided by the change in concentration. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Verteilungsvolumen einer Belastung ist die Zufuhr geteilt durch die Konzentrationsänderung. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "tf",
@@ -6469,56 +6576,67 @@
   {
    "type": "qcm",
    "stem": {
-    "fr": "Effet Donnan plasma/interstitium (protéines anioniques plasmatiques) :",
-    "en": "Plasma/interstitium Donnan effect (anionic plasma proteins):",
-    "de": "Donnan-Effekt Plasma/Interstitium (anionische Plasmaproteine):"
+    "fr": "Plasma (protéines anioniques non diffusibles) et liquide interstitiel en équilibre de Donnan à travers la paroi capillaire :",
+    "en": "Plasma (non-diffusible anionic proteins) and interstitial fluid in Donnan equilibrium across the capillary wall:",
+    "de": "Plasma (nicht permeierende anionische Proteine) und interstitielle Flüssigkeit im Donnan-Gleichgewicht über die Kapillarwand:"
    },
    "options": [
     {
-     "fr": "Le plasma est légèrement négatif par rapport à l’interstitium",
-     "en": "Plasma is slightly negative relative to the interstitium",
-     "de": "Plasma ist gegenüber dem Interstitium leicht negativ"
+     "fr": "Le Na⁺ (concentration molale) est un peu plus élevé dans l’eau plasmatique que dans l’interstitium",
+     "en": "Na⁺ (molal concentration) is slightly higher in plasma water than in the interstitium",
+     "de": "Na⁺ (molale Konzentration) ist im Plasmawasser etwas höher als im Interstitium"
     },
     {
-     "fr": "Le Cl⁻ est un peu moins concentré dans le plasma que dans l’interstitium",
-     "en": "Cl⁻ is slightly less concentrated in plasma than in the interstitium",
-     "de": "Cl⁻ ist im Plasma etwas geringer konzentriert als im Interstitium"
+     "fr": "Le Cl⁻ (concentration molale) est un peu plus bas dans l’eau plasmatique que dans l’interstitium",
+     "en": "Cl⁻ (molal concentration) is slightly lower in plasma water than in the interstitium",
+     "de": "Cl⁻ (molale Konzentration) ist im Plasmawasser etwas niedriger als im Interstitium"
     },
     {
-     "fr": "La chlorémie molaire est supérieure à la concentration molale",
-     "en": "Molar plasma chloride exceeds the molal concentration",
-     "de": "Das molare Plasmachlorid übersteigt die molale Konzentration"
+     "fr": "Les protéines rendent le plasma légèrement positif par rapport à l’interstitium",
+     "en": "Proteins make plasma slightly positive relative to the interstitium",
+     "de": "Die Proteine machen das Plasma gegenüber dem Interstitium leicht positiv"
     },
     {
-     "fr": "Le Cl⁻ intracellulaire est supérieur à l’interstitiel car il est pompé",
-     "en": "Intracellular Cl⁻ exceeds interstitial Cl⁻ because it is pumped",
-     "de": "Intrazelluläres Cl⁻ übersteigt das interstitielle, weil es gepumpt wird"
+     "fr": "Pour un ion plasmatique, la concentration molaire est plus basse que la concentration molale",
+     "en": "For a plasma ion, the molar concentration is lower than the molal concentration",
+     "de": "Für ein Plasmaion ist die molare Konzentration niedriger als die molale"
+    },
+    {
+     "fr": "Le rapport [Cl⁻]plasma/[Cl⁻]interstitium est supérieur à 1",
+     "en": "The ratio [Cl⁻]plasma/[Cl⁻]interstitium is greater than 1",
+     "de": "Das Verhältnis [Cl⁻]Plasma/[Cl⁻]Interstitium ist größer als 1"
     }
    ],
    "correct": [
     0,
-    1
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : le plasma négatif attire les cations diffusibles.",
+     "en": "True: the negative plasma attracts diffusible cations.",
+     "de": "Richtig: Das negative Plasma zieht permeierende Kationen an."
     },
     {
-     "fr": "Vrai : repoussé par le plasma négatif.",
-     "en": "True: repelled by the negative plasma.",
-     "de": "Richtig: vom negativen Plasma abgestoßen."
+     "fr": "Vrai : le plasma négatif repousse les anions diffusibles.",
+     "en": "True: the negative plasma repels diffusible anions.",
+     "de": "Richtig: Das negative Plasma stößt permeierende Anionen ab."
     },
     {
-     "fr": "Faux : les protéines occupent du volume, la molaire est plus basse.",
-     "en": "False: proteins take up volume, so the molar value is lower.",
-     "de": "Falsch: Proteine beanspruchen Volumen, der molare Wert ist niedriger."
+     "fr": "Faux : le côté des protéines anioniques est négatif.",
+     "en": "False: the side holding the anionic proteins is negative.",
+     "de": "Falsch: Die Seite mit den anionischen Proteinen ist negativ."
     },
     {
-     "fr": "Faux : pas de pompe, et l’intérieur négatif le repousse.",
-     "en": "False: no pump, and the negative inside repels it.",
-     "de": "Falsch: keine Pumpe, und das negative Innere stößt es ab."
+     "fr": "Vrai : les protéines occupent une partie du volume plasmatique.",
+     "en": "True: proteins occupy part of the plasma volume.",
+     "de": "Richtig: Proteine nehmen einen Teil des Plasmavolumens ein."
+    },
+    {
+     "fr": "Faux : il est inférieur à 1.",
+     "en": "False: it is less than 1.",
+     "de": "Falsch: Es ist kleiner als 1."
     }
    ],
    "id": "biophysique-07-0060",
@@ -6530,9 +6648,131 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le côté qui contient les protéines anioniques est négatif et appauvri en anions diffusibles.",
-    "en": "The side holding the anionic proteins is negative and depleted in diffusible anions.",
-    "de": "Die Seite mit den anionischen Proteinen ist negativ und an permeierenden Anionen verarmt."
+    "fr": "Le compartiment qui retient les protéines anioniques est négatif : il s’enrichit en cations diffusibles et s’appauvrit en anions diffusibles. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The compartment that retains the anionic proteins is negative: it gains diffusible cations and loses diffusible anions. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Kompartiment, das die anionischen Proteine zurückhält, ist negativ: Es reichert permeierende Kationen an und verarmt an permeierenden Anionen. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-07-0061",
+   "chapter": {
+    "fr": "Hodgkin et Huxley : l’origine du potentiel de repos",
+    "en": "Hodgkin and Huxley: where the resting potential comes from",
+    "de": "Hodgkin und Huxley: Ursprung des Ruhepotentials"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "prompt": {
+    "fr": "On trace exp(F·Vm/RT) en fonction de [K⁺]ext pour une fibre (Vm mesuré en présence de la pompe). On obtient une droite de pente 0,008 (mmol/L)⁻¹. Que vaut [K⁺]int (mmol/L) ?",
+    "en": "exp(F·Vm/RT) is plotted against [K⁺]ext for a fibre (Vm measured with the pump working). A straight line of slope 0.008 (mmol/L)⁻¹ is obtained. What is [K⁺]int (mmol/L)?",
+    "de": "Für eine Faser wird exp(F·Vm/RT) gegen [K⁺]ext aufgetragen (Vm bei arbeitender Pumpe gemessen). Man erhält eine Gerade mit der Steigung 0,008 (mmol/L)⁻¹. Wie groß ist [K⁺]int (mmol/L)?"
+   },
+   "answer": 125,
+   "unit": "mmol/L",
+   "tol": 0.02,
+   "steps": {
+    "fr": "exp(F·Vm/RT) = [K⁺]ext/[K⁺]int + (1/r)(PNa/PK)[Na⁺]ext/[K⁺]int : la pente vaut 1/[K⁺]int, donc [K⁺]int = 1/0,008 = 125 mmol/L.",
+    "en": "exp(F·Vm/RT) = [K⁺]ext/[K⁺]int + (1/r)(PNa/PK)[Na⁺]ext/[K⁺]int: the slope is 1/[K⁺]int, so [K⁺]int = 1/0.008 = 125 mmol/L.",
+    "de": "exp(F·Vm/RT) = [K⁺]ext/[K⁺]int + (1/r)(PNa/PK)[Na⁺]ext/[K⁺]int: Die Steigung ist 1/[K⁺]int, also [K⁺]int = 1/0,008 = 125 mmol/L."
+   },
+   "explain": {
+    "fr": "La pente ne dépend que de [K⁺]int ; l’ordonnée à l’origine renseigne sur PNa/(r·PK). Elle serait nulle si la membrane était fermée au Na⁺ (Boyle et Conway). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The slope depends only on [K⁺]int; the intercept gives information on PNa/(r·PK). It would be zero if the membrane were closed to Na⁺ (Boyle and Conway). Answer derived from the course (no worked answer in the book).",
+    "de": "Die Steigung hängt nur von [K⁺]int ab; der Achsenabschnitt gibt Auskunft über PNa/(r·PK). Er wäre null, wenn die Membran für Na⁺ geschlossen wäre (Boyle und Conway). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-07-0062",
+   "chapter": {
+    "fr": "Applications : Donnan, charges sodée et potassique, épithélium rénal",
+    "en": "Applications: Donnan, sodium and potassium loads, renal epithelium",
+    "de": "Anwendungen: Donnan, Natrium- und Kaliumbelastung, Nierenepithel"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "statement": {
+    "fr": "Dans le modèle de Boyle et Conway, diviser [K⁺]ext par deux rend le potentiel de repos plus négatif d’environ (RT/F)·ln 2, soit près de 18 mV.",
+    "en": "In the Boyle–Conway model, halving [K⁺]ext makes the resting potential more negative by about (RT/F)·ln 2, i.e. nearly 18 mV.",
+    "de": "Im Boyle-Conway-Modell macht eine Halbierung von [K⁺]ext das Ruhepotential um etwa (RT/F)·ln 2, also fast 18 mV, negativer."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "[K⁺]int ne change presque pas : VR = EK varie de −(RT/F)·ln 2 ≈ −18 mV, alors que l’osmolalité change de moins de 1 %.",
+    "en": "[K⁺]int hardly changes: VR = EK shifts by −(RT/F)·ln 2 ≈ −18 mV, while osmolality changes by less than 1 %.",
+    "de": "[K⁺]int ändert sich kaum: VR = EK verschiebt sich um −(RT/F)·ln 2 ≈ −18 mV, während sich die Osmolalität um weniger als 1 % ändert."
+   }
+  },
+  {
+   "id": "biophysique-07-0063",
+   "chapter": {
+    "fr": "Fibre musculaire striée et jonction neuromusculaire",
+    "en": "Striated muscle fibre and neuromuscular junction",
+    "de": "Quergestreifte Muskelfaser und neuromuskuläre Endplatte"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "stem": {
+    "fr": "Fibre musculaire striée squelettique (myocyte) :",
+    "en": "Skeletal striated muscle fibre (myocyte):",
+    "de": "Quergestreifte Skelettmuskelfaser (Myozyt):"
+   },
+   "options": [
+    {
+     "fr": "Son post-potentiel d’hyperpolarisation est plus ample et plus long que celui de l’axone",
+     "en": "Its hyperpolarising afterpotential is larger and longer than the axon’s",
+     "de": "Ihr hyperpolarisierendes Nachpotential ist größer und länger als das des Axons"
+    },
+    {
+     "fr": "Sa contraction dure moins longtemps que le potentiel d’action qui la déclenche",
+     "en": "Its contraction is shorter than the action potential that triggers it",
+     "de": "Ihre Kontraktion ist kürzer als das auslösende Aktionspotential"
+    },
+    {
+     "fr": "Elle peut atteindre plusieurs centimètres de long",
+     "en": "It can reach several centimetres in length",
+     "de": "Sie kann mehrere Zentimeter lang werden"
+    },
+    {
+     "fr": "Le sarcolemme a des propriétés électriques très différentes de celles du neurone",
+     "en": "The sarcolemma has electrical properties very different from the neuron’s",
+     "de": "Das Sarkolemm hat ganz andere elektrische Eigenschaften als das Neuron"
+    }
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : environ 20 mV et 30 ms.",
+     "en": "True: about 20 mV and 30 ms.",
+     "de": "Richtig: etwa 20 mV und 30 ms."
+    },
+    {
+     "fr": "Faux : la contraction (plusieurs dizaines de ms) dure toujours plus longtemps.",
+     "en": "False: contraction (several tens of ms) always lasts longer.",
+     "de": "Falsch: Die Kontraktion (mehrere zehn ms) dauert stets länger."
+    },
+    {
+     "fr": "Vrai : c’est une cellule très allongée.",
+     "en": "True: it is a very elongated cell.",
+     "de": "Richtig: Es ist eine sehr langgestreckte Zelle."
+    },
+    {
+     "fr": "Faux : potentiels de repos et d’action très semblables.",
+     "en": "False: resting and action potentials are very similar.",
+     "de": "Falsch: Ruhe- und Aktionspotential sind sehr ähnlich."
+    }
+   ],
+   "explain": {
+    "fr": "Le sarcolemme se comporte comme une membrane nerveuse, avec un post-potentiel plus marqué et une contraction plus longue que le potentiel d’action.",
+    "en": "The sarcolemma behaves like a nerve membrane, with a more marked afterpotential and a contraction longer than the action potential.",
+    "de": "Das Sarkolemm verhält sich wie eine Nervenmembran, mit ausgeprägterem Nachpotential und einer Kontraktion, die länger dauert als das Aktionspotential."
    }
   }
  ]

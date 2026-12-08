@@ -1134,9 +1134,9 @@
      "de": "Er umfasst 64 Codons, davon 3 Stoppcodons."
     },
     {
-     "fr": "Un même codon peut coder deux aminoacides différents selon la cellule.",
-     "en": "The same codon can code two different amino acids depending on the cell.",
-     "de": "Dasselbe Codon kann je nach Zelle zwei Aminosäuren kodieren."
+     "fr": "Dans le code standard, un même codon de sens peut désigner deux aminoacides différents.",
+     "en": "In the standard code, a single sense codon can specify two different amino acids.",
+     "de": "Im Standardcode kann ein einzelnes Sinncodon zwei verschiedene Aminosäuren bezeichnen."
     },
     {
      "fr": "Le tryptophane n’est codé que par UGG.",
@@ -1209,7 +1209,7 @@
    },
    "answer": 16,
    "unit": "",
-   "tol": 0,
+   "tol": 0.004,
    "steps": {
     "fr": "4² = 16 < 20 ; avec des triplets, 4³ = 64 ≥ 20 + signal stop.",
     "en": "4² = 16 < 20; with triplets, 4³ = 64 ≥ 20 + stop signal.",
@@ -1224,10 +1224,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Avec n bases par mot et 4 bases, il y a 4ⁿ mots : 16 pour n = 2, insuffisant ; 64 pour n = 3.",
-    "en": "With n bases per word and 4 bases there are 4ⁿ words: 16 for n = 2, not enough; 64 for n = 3.",
-    "de": "Bei n Basen pro Wort und 4 Basen gibt es 4ⁿ Wörter: 16 für n = 2, zu wenig; 64 für n = 3."
-   }
+    "fr": "Avec n bases par mot et 4 bases, il y a 4ⁿ mots : 16 pour n = 2, insuffisant ; 64 pour n = 3. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "With n bases per word and 4 bases there are 4ⁿ words: 16 for n = 2, not enough; 64 for n = 3. Answer derived from the course and general knowledge (no answer key in the book).",
+    "de": "Bei n Basen pro Wort und 4 Basen gibt es 4ⁿ Wörter: 16 für n = 2, zu wenig; 64 für n = 3. Antwort aus Kursinhalt und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "match",
@@ -1522,8 +1523,8 @@
     "de": "Wie viele energiereiche Bindungen braucht man mindestens für ein Peptid aus 51 Resten (Aktivierung + Elongation, ohne Initiation und Termination)?"
    },
    "answer": 202,
-   "unit": "liaisons",
-   "tol": 0.01,
+   "unit": "",
+   "tol": 0.004,
    "steps": {
     "fr": "51 × 2 (activation) + 50 × 2 (élongation, 50 liaisons peptidiques) = 102 + 100 = 202.",
     "en": "51 × 2 (activation) + 50 × 2 (elongation, 50 peptide bonds) = 102 + 100 = 202.",
@@ -1538,10 +1539,11 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Chaque aminoacide coûte 2 liaisons à l’activation ; chaque liaison peptidique coûte 2 GTP (EF-Tu, EF-G). Le premier résidu (initiateur) n’entre pas par EF-Tu.",
-    "en": "Each amino acid costs 2 bonds at activation; each peptide bond costs 2 GTP (EF-Tu, EF-G). The first (initiator) residue does not enter via EF-Tu.",
-    "de": "Jede Aminosäure kostet 2 Bindungen bei der Aktivierung; jede Peptidbindung 2 GTP (EF-Tu, EF-G). Der erste (Initiator-)Rest kommt nicht über EF-Tu."
-   }
+    "fr": "Chaque aminoacide coûte 2 liaisons à l’activation ; chaque liaison peptidique coûte 2 GTP (EF-Tu, EF-G). Le premier résidu (initiateur) n’entre pas par EF-Tu. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "Each amino acid costs 2 bonds at activation; each peptide bond costs 2 GTP (EF-Tu, EF-G). The first (initiator) residue does not enter via EF-Tu. Answer derived from the course and general knowledge (no answer key in the book).",
+    "de": "Jede Aminosäure kostet 2 Bindungen bei der Aktivierung; jede Peptidbindung 2 GTP (EF-Tu, EF-G). Der erste (Initiator-)Rest kommt nicht über EF-Tu. Antwort aus Kursinhalt und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "order",
@@ -1782,10 +1784,11 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le livre l’affirme, mais c’est faux : les ribosomes 80S ont aussi un site E par lequel sortent les tRNA déchargés.",
-    "en": "The book says so, but it is wrong: 80S ribosomes also have an E site through which uncharged tRNAs leave.",
-    "de": "Das Buch behauptet es, aber es ist falsch: Auch 80S-Ribosomen haben eine E-Stelle, über die entladene tRNAs austreten."
-   }
+    "fr": "Le livre l’affirme, mais c’est faux : les ribosomes 80S ont aussi un site E par lequel sortent les tRNA déchargés. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "The book says so, but it is wrong: 80S ribosomes also have an E site through which uncharged tRNAs leave. Answer derived from the course and general knowledge (no answer key in the book).",
+    "de": "Das Buch behauptet es, aber es ist falsch: Auch 80S-Ribosomen haben eine E-Stelle, über die entladene tRNAs austreten. Antwort aus Kursinhalt und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "qcm",
@@ -1943,10 +1946,11 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Piège : la coiffe et la polyadénylation concernent le mRNA, pas la protéine.",
-    "en": "Trap: capping and polyadenylation concern the mRNA, not the protein.",
-    "de": "Falle: Cap und Polyadenylierung betreffen die mRNA, nicht das Protein."
-   }
+    "fr": "Piège : la coiffe et la polyadénylation concernent le mRNA, pas la protéine. Réponse déduite du cours et des connaissances générales (pas de corrigé dans le livre).",
+    "en": "Trap: capping and polyadenylation concern the mRNA, not the protein. Answer derived from the course and general knowledge (no answer key in the book).",
+    "de": "Falle: Cap und Polyadenylierung betreffen die mRNA, nicht das Protein. Antwort aus Kursinhalt und Allgemeinwissen abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "type": "card",
@@ -1998,6 +2002,189 @@
     "fr": "La catalyse n’est pas réservée aux protéines.",
     "en": "Catalysis is not restricted to proteins.",
     "de": "Katalyse ist nicht auf Proteine beschränkt."
+   }
+  },
+  {
+   "id": "biochimie-weinman-20-0018",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Initiation",
+    "en": "Initiation",
+    "de": "Initiation"
+   },
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Quelles différences entre la traduction eucaryote (cytoplasmique) et bactérienne sont exactes ?",
+    "en": "Which differences between eukaryotic (cytoplasmic) and bacterial translation are correct?",
+    "de": "Welche Unterschiede zwischen eukaryotischer (zytoplasmatischer) und bakterieller Translation sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Le ribosome eucaryote sédimente à 80S, avec des sous-unités 40S et 60S.",
+     "en": "The eukaryotic ribosome sediments at 80S, with 40S and 60S subunits.",
+     "de": "Das eukaryotische Ribosom sedimentiert bei 80S, mit 40S- und 60S-Untereinheiten."
+    },
+    {
+     "fr": "Le mRNA eucaryote est positionné par une séquence de Shine-Dalgarno.",
+     "en": "The eukaryotic mRNA is positioned by a Shine-Dalgarno sequence.",
+     "de": "Die eukaryotische mRNA wird durch eine Shine-Dalgarno-Sequenz positioniert."
+    },
+    {
+     "fr": "L’initiation eucaryote mobilise de nombreuses protéines liées aux extrémités 5′ et 3′ du mRNA.",
+     "en": "Eukaryotic initiation involves many proteins bound to the 5′ and 3′ ends of the mRNA.",
+     "de": "Die eukaryotische Initiation erfordert viele Proteine, die an 5′- und 3′-Ende der mRNA binden."
+    },
+    {
+     "fr": "Chez les Eucaryotes, deux facteurs distincts se partagent la lecture des codons stop.",
+     "en": "In eukaryotes, two distinct factors share the reading of stop codons.",
+     "de": "Bei Eukaryoten teilen sich zwei verschiedene Faktoren das Lesen der Stoppcodons."
+    },
+    {
+     "fr": "La méthionine N-terminale retirée après traduction est formylée chez les bactéries, non formylée chez les Eucaryotes.",
+     "en": "The N-terminal methionine removed after translation is formylated in bacteria, non-formylated in eukaryotes.",
+     "de": "Das nach der Translation entfernte N-terminale Methionin ist bei Bakterien formyliert, bei Eukaryoten nicht."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "80S = 40S + 60S.",
+     "en": "80S = 40S + 60S.",
+     "de": "80S = 40S + 60S."
+    },
+    {
+     "fr": "Pas de Shine-Dalgarno chez les Eucaryotes.",
+     "en": "Eukaryotes have no Shine-Dalgarno.",
+     "de": "Eukaryoten haben keine Shine-Dalgarno-Sequenz."
+    },
+    {
+     "fr": "C’est ce qui rend leur initiation plus complexe.",
+     "en": "This is what makes their initiation more complex.",
+     "de": "Deshalb ist ihre Initiation komplexer."
+    },
+    {
+     "fr": "Un seul facteur, eRF-1, lit les trois codons stop.",
+     "en": "A single factor, eRF-1, reads all three stop codons.",
+     "de": "Ein einziger Faktor, eRF-1, liest alle drei Stoppcodons."
+    },
+    {
+     "fr": "fMet chez la bactérie, Met chez l’Eucaryote.",
+     "en": "fMet in bacteria, Met in eukaryotes.",
+     "de": "fMet bei Bakterien, Met bei Eukaryoten."
+    }
+   ],
+   "explain": {
+    "fr": "Elongation très semblable dans les deux cas ; ce qui change surtout : taille du ribosome, mécanisme d’initiation (pas de Shine-Dalgarno) et terminaison par un facteur unique.",
+    "en": "Elongation is very similar in both; what mainly differs: ribosome size, initiation mechanism (no Shine-Dalgarno) and termination by a single factor.",
+    "de": "Die Elongation ist sehr ähnlich; verschieden sind vor allem Ribosomengröße, Initiationsmechanismus (keine Shine-Dalgarno-Sequenz) und Termination durch einen einzigen Faktor."
+   }
+  },
+  {
+   "id": "biochimie-weinman-20-0019",
+   "type": "qcm",
+   "chapter": {
+    "fr": "Reploiement, modifications post-traductionnelles et régulation",
+    "en": "Folding, post-translational modifications and regulation",
+    "de": "Faltung, posttranslationale Modifikationen und Regulation"
+   },
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Une cellule veut diminuer la quantité d’une protéine donnée. Sur quels niveaux peut-elle agir ?",
+    "en": "A cell wants to lower the amount of a given protein. At which levels can it act?",
+    "de": "Eine Zelle will die Menge eines bestimmten Proteins senken. Auf welchen Ebenen kann sie ansetzen?"
+   },
+   "options": [
+    {
+     "fr": "Réduire la synthèse du transcrit primaire.",
+     "en": "Reduce synthesis of the primary transcript.",
+     "de": "Die Synthese des Primärtranskripts verringern."
+    },
+    {
+     "fr": "Accélérer la dégradation du mRNA.",
+     "en": "Speed up mRNA degradation.",
+     "de": "Den mRNA-Abbau beschleunigen."
+    },
+    {
+     "fr": "Freiner la traduction du mRNA.",
+     "en": "Slow down translation of the mRNA.",
+     "de": "Die Translation der mRNA bremsen."
+    },
+    {
+     "fr": "Accélérer la dégradation de la protéine.",
+     "en": "Speed up degradation of the protein.",
+     "de": "Den Abbau des Proteins beschleunigen."
+    },
+    {
+     "fr": "Modifier le code génétique de ce gène.",
+     "en": "Change the genetic code for this gene.",
+     "de": "Den genetischen Code für dieses Gen ändern."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Niveau transcriptionnel.",
+     "en": "Transcriptional level.",
+     "de": "Transkriptionelle Ebene."
+    },
+    {
+     "fr": "La durée de vie du mRNA règle la quantité de protéine produite.",
+     "en": "mRNA lifetime sets how much protein is made.",
+     "de": "Die Lebensdauer der mRNA bestimmt die gebildete Proteinmenge."
+    },
+    {
+     "fr": "Niveau traductionnel.",
+     "en": "Translational level.",
+     "de": "Translationale Ebene."
+    },
+    {
+     "fr": "La durée de vie de la protéine compte aussi.",
+     "en": "Protein lifetime also counts.",
+     "de": "Auch die Lebensdauer des Proteins zählt."
+    },
+    {
+     "fr": "Le code est quasi universel et n’est pas un levier de régulation.",
+     "en": "The code is nearly universal and is not a regulatory lever.",
+     "de": "Der Code ist nahezu universell und kein Regulationshebel."
+    }
+   ],
+   "explain": {
+    "fr": "Toutes les étapes de la vie d’une protéine (transcription, maturation et dégradation du mRNA, traduction, modifications, adressage, dégradation) servent de points de contrôle.",
+    "en": "Every stage of a protein’s life (transcription, mRNA processing and decay, translation, modifications, targeting, degradation) serves as a control point.",
+    "de": "Jede Lebensphase eines Proteins (Transkription, mRNA-Reifung und -Abbau, Translation, Modifikationen, Sortierung, Abbau) dient als Kontrollpunkt."
+   }
+  },
+  {
+   "id": "biochimie-weinman-20-0020",
+   "type": "tf",
+   "chapter": {
+    "fr": "Vue d’ensemble : la traduction",
+    "en": "Overview: translation",
+    "de": "Überblick: die Translation"
+   },
+   "level": 1,
+   "source": "gen",
+   "statement": {
+    "fr": "Le ribosome lit le mRNA de 3′ vers 5′, ce qui produit la chaîne de l’extrémité C-terminale vers l’extrémité N-terminale.",
+    "en": "The ribosome reads the mRNA 3′→5′, which produces the chain from the C-terminus towards the N-terminus.",
+    "de": "Das Ribosom liest die mRNA 3′→5′ und erzeugt so die Kette vom C-Terminus zum N-Terminus."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "Faux dans les deux parties : le mRNA est lu de 5′ vers 3′ (le ribosome avance vers l’extrémité 3′) et la chaîne croît de N vers C.",
+    "en": "Wrong on both counts: the mRNA is read 5′→3′ (the ribosome moves towards the 3′ end) and the chain grows N→C.",
+    "de": "In beiden Teilen falsch: Die mRNA wird 5′→3′ gelesen (das Ribosom wandert zum 3′-Ende), und die Kette wächst von N nach C."
    }
   }
  ]

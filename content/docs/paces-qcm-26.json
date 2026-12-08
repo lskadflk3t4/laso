@@ -225,6 +225,22 @@
          "en": "specificity: proportion of negative tests among the non-diseased",
          "de": "Spezifität: Anteil negativer Tests unter den Nichtkranken"
         }
+       },
+       {
+        "sym": "VP, FN",
+        "text": {
+         "fr": "vrais positifs, faux négatifs (malades)",
+         "en": "true positives (TP), false negatives (FN) among the diseased",
+         "de": "richtig Positive (RP), falsch Negative (FN) bei Kranken"
+        }
+       },
+       {
+        "sym": "VN, FP",
+        "text": {
+         "fr": "vrais négatifs, faux positifs (non-malades)",
+         "en": "true negatives (TN), false positives (FP) among the non-diseased",
+         "de": "richtig Negative (RN), falsch Positive (FP) bei Nichtkranken"
+        }
        }
       ],
       "note": {
@@ -257,6 +273,15 @@
         "de": "Ein sehr sensitiver Test übersieht wenige Kranke (wenige falsch Negative); über die Zahl der richtig Negativen sagt er nichts."
        }
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le corrigé du QCM 111 refuse de dire que la spécificité « se calcule dans la population des non-malades », parce qu'une population n'est pas accessible. Or Sp = P(T⁻ | non-malade) se calcule bien chez les seuls non-malades (sur un échantillon), comme le livre le fait lui-même au QCM 122 : la proposition est exacte.",
+       "en": "⚠ The answer to QCM 111 refuses to say that specificity 'is computed in the population of the non-diseased', because a population is not accessible. Yet Sp = P(T⁻ | non-diseased) is indeed computed among the non-diseased only (on a sample), as the book itself does in QCM 122: the statement is correct.",
+       "de": "⚠ Die Lösung zu QCM 111 lehnt die Aussage ab, die Spezifität werde «in der Population der Nichtkranken berechnet», weil eine Population nicht zugänglich sei. Sp = P(T⁻ | nicht krank) wird aber tatsächlich nur bei Nichtkranken berechnet (an einer Stichprobe), wie das Buch selbst in QCM 122 vorgeht: Die Aussage ist richtig."
+      }
      },
      {
       "t": "callout",
@@ -307,17 +332,17 @@
        {
         "sym": "VPP",
         "text": {
-         "fr": "P(M|T⁺)",
-         "en": "P(M|T⁺)",
-         "de": "P(M|T⁺)"
+         "fr": "valeur prédictive positive P(M|T⁺)",
+         "en": "positive predictive value (PPV) P(M|T⁺)",
+         "de": "positiver prädiktiver Wert (PPW) P(M|T⁺)"
         }
        },
        {
         "sym": "VPN",
         "text": {
-         "fr": "P(M̄|T⁻)",
-         "en": "P(M̄|T⁻)",
-         "de": "P(M̄|T⁻)"
+         "fr": "valeur prédictive négative P(M̄|T⁻)",
+         "en": "negative predictive value (NPV) P(M̄|T⁻)",
+         "de": "negativer prädiktiver Wert (NPW) P(M̄|T⁻)"
         }
        }
       ],
@@ -423,7 +448,7 @@
        "en": "Two ROC curves",
        "de": "Zwei ROC-Kurven"
       },
-      "svg": "<svg viewBox=\"0 0 600 330\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"30\" width=\"250\" height=\"250\" class=\"s\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"280\" x2=\"370\" y2=\"30\" class=\"s\" stroke-dasharray=\"5 5\"/><path d=\"M120,280 C125,110 190,45 370,30\" class=\"s\" fill=\"none\" stroke-width=\"3\"/><path d=\"M120,280 C160,170 250,90 370,30\" class=\"s\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"186\" r=\"6\" class=\"f3\"/><circle cx=\"270\" cy=\"105\" r=\"6\" class=\"f3\"/><text class=\"t\" x=\"172\" y=\"182\" font-size=\"14\">B</text><text class=\"t\" x=\"255\" y=\"100\" font-size=\"14\">C</text><text class=\"t\" x=\"150\" y=\"75\" font-size=\"14\">1</text><text class=\"t\" x=\"225\" y=\"165\" font-size=\"14\">2</text><text class=\"t\" x=\"245\" y=\"305\" text-anchor=\"middle\" font-size=\"13\">1 − Sp</text><text class=\"t\" x=\"95\" y=\"160\" text-anchor=\"middle\" font-size=\"13\">Se</text><text class=\"tm\" x=\"120\" y=\"296\" text-anchor=\"middle\" font-size=\"12\">0</text><text class=\"tm\" x=\"370\" y=\"296\" text-anchor=\"middle\" font-size=\"12\">1</text><text class=\"tm\" x=\"108\" y=\"35\" text-anchor=\"end\" font-size=\"12\">1</text><text class=\"t\" x=\"390\" y=\"60\" font-size=\"13\" data-k=\"a\"></text><text class=\"t\" x=\"390\" y=\"130\" font-size=\"13\" data-k=\"b\"></text><text class=\"t\" x=\"390\" y=\"200\" font-size=\"13\" data-k=\"c\"></text><text class=\"t\" x=\"390\" y=\"270\" font-size=\"13\" data-k=\"e\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 660 330\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"30\" width=\"250\" height=\"250\" class=\"s\" fill=\"none\" stroke-width=\"1.5\"/><line x1=\"120\" y1=\"280\" x2=\"370\" y2=\"30\" class=\"s\" stroke-dasharray=\"5 5\"/><path d=\"M120,280 C125,110 190,45 370,30\" class=\"s\" fill=\"none\" stroke-width=\"3\"/><path d=\"M120,280 C160,170 250,90 370,30\" class=\"s\" fill=\"none\" stroke-width=\"2\"/><circle cx=\"188\" cy=\"186\" r=\"6\" class=\"f3\"/><circle cx=\"270\" cy=\"105\" r=\"6\" class=\"f3\"/><text class=\"t\" x=\"172\" y=\"182\" font-size=\"14\">B</text><text class=\"t\" x=\"255\" y=\"100\" font-size=\"14\">C</text><text class=\"t\" x=\"150\" y=\"75\" font-size=\"14\">1</text><text class=\"t\" x=\"225\" y=\"165\" font-size=\"14\">2</text><text class=\"t\" x=\"245\" y=\"305\" text-anchor=\"middle\" font-size=\"13\">1 − Sp</text><text class=\"t\" x=\"95\" y=\"160\" text-anchor=\"middle\" font-size=\"13\">Se</text><text class=\"tm\" x=\"120\" y=\"296\" text-anchor=\"middle\" font-size=\"12\">0</text><text class=\"tm\" x=\"370\" y=\"296\" text-anchor=\"middle\" font-size=\"12\">1</text><text class=\"tm\" x=\"108\" y=\"35\" text-anchor=\"end\" font-size=\"12\">1</text><text class=\"t\" x=\"390\" y=\"60\" font-size=\"12\" data-k=\"a\"></text><text class=\"t\" x=\"390\" y=\"130\" font-size=\"12\" data-k=\"b\"></text><text class=\"t\" x=\"390\" y=\"200\" font-size=\"12\" data-k=\"c\"></text><text class=\"t\" x=\"390\" y=\"270\" font-size=\"12\" data-k=\"e\"></text></svg>",
       "labels": {
        "a": {
         "fr": "coin haut gauche : test idéal",
@@ -491,21 +516,53 @@
      },
      {
       "t": "formula",
-      "expr": "incidence cumulée = nouveaux cas / sujets à risque au départ      prévalence ≈ taux d'incidence × durée moyenne de la maladie",
+      "expr": "I_c = N_nouveaux / N₀      P ≈ I × D",
       "where": [
        {
-        "sym": "incidence cumulée",
+        "sym": "I_c",
         "text": {
-         "fr": "risque sur la période de suivi",
-         "en": "risk over the follow-up period",
-         "de": "Risiko über die Beobachtungszeit"
+         "fr": "incidence cumulée : risque sur la période de suivi",
+         "en": "cumulative incidence: risk over the follow-up period",
+         "de": "kumulative Inzidenz: Risiko über die Beobachtungszeit"
         }
        },
        {
-        "sym": "durée",
+        "sym": "N_nouveaux",
         "text": {
-         "fr": "temps moyen passé malade",
-         "en": "mean time spent diseased",
+         "fr": "nouveaux cas apparus pendant la période",
+         "en": "new cases arising during the period",
+         "de": "im Zeitraum aufgetretene Neuerkrankungen"
+        }
+       },
+       {
+        "sym": "N₀",
+        "text": {
+         "fr": "sujets à risque (indemnes) au départ",
+         "en": "subjects at risk (disease-free) at the start",
+         "de": "zu Beginn gefährdete (gesunde) Personen"
+        }
+       },
+       {
+        "sym": "P",
+        "text": {
+         "fr": "prévalence (à un instant)",
+         "en": "prevalence (at a point in time)",
+         "de": "Prävalenz (zu einem Zeitpunkt)"
+        }
+       },
+       {
+        "sym": "I",
+        "text": {
+         "fr": "taux d'incidence (nouveaux cas par personne et par unité de temps)",
+         "en": "incidence rate (new cases per person per unit of time)",
+         "de": "Inzidenzrate (Neuerkrankungen pro Person und Zeiteinheit)"
+        }
+       },
+       {
+        "sym": "D",
+        "text": {
+         "fr": "durée moyenne de la maladie",
+         "en": "mean duration of the disease",
          "de": "mittlere Krankheitsdauer"
         }
        }
@@ -528,9 +585,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "⚠ Le corrigé du QCM 120 affirme que l'incidence est toujours plus petite que la prévalence. Ce n'est vrai que pour les maladies durables : pour une affection aiguë et brève (une grippe d'une semaine), l'incidence annuelle dépasse largement la prévalence à un instant donné.",
-       "en": "⚠ The answer to QCM 120 states that incidence is always smaller than prevalence. That holds only for long-lasting diseases: for a short acute illness (a one-week flu), annual incidence far exceeds the prevalence at a given moment.",
-       "de": "⚠ Die Lösung zu QCM 120 behauptet, die Inzidenz sei immer kleiner als die Prävalenz. Das gilt nur für lang dauernde Krankheiten: Bei einer kurzen akuten Erkrankung (einer einwöchigen Grippe) übersteigt die Jahresinzidenz die Prävalenz zu einem Zeitpunkt bei Weitem."
+       "fr": "⚠ Le corrigé du QCM 120 affirme que l'incidence est toujours plus petite que la prévalence. C'est vrai seulement si l'on compte comme prévalents tous les cas présents au cours de la même période. Avec la prévalence à un instant donné, définition retenue par le livre, une affection aiguë et brève (une grippe d'une semaine) a une incidence annuelle qui dépasse largement sa prévalence.",
+       "en": "⚠ The answer to QCM 120 states that incidence is always smaller than prevalence. This is true only if all cases present during the same period are counted as prevalent. With point prevalence, the definition the book uses, a short acute illness (a one-week flu) has an annual incidence far above its prevalence.",
+       "de": "⚠ Die Lösung zu QCM 120 behauptet, die Inzidenz sei immer kleiner als die Prävalenz. Das stimmt nur, wenn alle im selben Zeitraum vorhandenen Fälle als prävalent gezählt werden. Mit der Punktprävalenz, der Definition des Buches, hat eine kurze akute Erkrankung (eine einwöchige Grippe) eine Jahresinzidenz, die ihre Prävalenz weit übersteigt."
       }
      },
      {
@@ -1247,6 +1304,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans la liste des données du corrigé du QCM 143, la puissance est écrite 1 − β = 0,05. Il faut lire 1 − β = 0,95 (β = 0,05) : c'est d'ailleurs la valeur que le corrigé emploie juste après.",
+       "en": "⚠ In the data listed by the answer to QCM 143, power is written 1 − β = 0.05. It should read 1 − β = 0.95 (β = 0.05): that is the value the answer uses right afterwards.",
+       "de": "⚠ In der Datenliste der Lösung zu QCM 143 steht die Power als 1 − β = 0,05. Richtig ist 1 − β = 0,95 (β = 0,05): Diesen Wert verwendet die Lösung gleich danach auch."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Nombre de sujets nécessaires",
@@ -1337,9 +1403,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "⚠ Le corrigé du QCM 144 (rechutes : 10 % contre 8 % espérés, α = 5 %, puissance 95 %, deux groupes égaux) annonce n = 2 675 par groupe et 5 350 patients au total. Ce nombre provient de la formule de comparaison d'une proportion à une valeur théorique. Avec la formule à deux groupes donnée plus haut (π = 0,09), on obtient environ 5 320 par groupe, soit près de 10 640 patients : le total se situe entre 10 000 et 100 000.",
-       "en": "⚠ The answer to QCM 144 (relapses: 10 % versus an expected 8 %, α = 5 %, power 95 %, two equal groups) gives n = 2,675 per group and 5,350 patients in total. That number comes from the formula for comparing one proportion with a theoretical value. With the two-group formula given above (π = 0.09) you get about 5,320 per group, i.e. close to 10,640 patients: the total lies between 10,000 and 100,000.",
-       "de": "⚠ Die Lösung zu QCM 144 (Rückfälle: 10 % gegenüber erhofften 8 %, α = 5 %, Power 95 %, zwei gleich große Gruppen) nennt n = 2 675 pro Gruppe und 5 350 Patienten insgesamt. Diese Zahl stammt aus der Formel für den Vergleich eines Anteils mit einem theoretischen Wert. Mit der obigen Zwei-Gruppen-Formel (π = 0,09) ergeben sich etwa 5 320 pro Gruppe, also knapp 10 640 Patienten: Die Gesamtzahl liegt zwischen 10 000 und 100 000."
+       "fr": "⚠ Le corrigé du QCM 144 (rechutes : 10 % contre 8 % espérés, α = 5 %, puissance 95 %, deux groupes égaux) annonce n = 2 675 par groupe et 5 350 patients au total. Ce nombre provient de la formule de comparaison d'une proportion à une valeur théorique. Avec la formule à deux groupes donnée plus haut (π = 0,09), on obtient environ 5 320 par groupe, soit près de 10 640 patients : le total se situe entre 10 000 et 100 000. La tranche à cocher serait donc « entre 10 000 et 100 000 », et non « entre 1 000 et 10 000 ».",
+       "en": "⚠ The answer to QCM 144 (relapses: 10 % versus an expected 8 %, α = 5 %, power 95 %, two equal groups) gives n = 2,675 per group and 5,350 patients in total. That number comes from the formula for comparing one proportion with a theoretical value. With the two-group formula given above (π = 0.09) you get about 5,320 per group, i.e. close to 10,640 patients: the total lies between 10,000 and 100,000. The bracket to tick would therefore be 'between 10,000 and 100,000', not 'between 1,000 and 10,000'.",
+       "de": "⚠ Die Lösung zu QCM 144 (Rückfälle: 10 % gegenüber erhofften 8 %, α = 5 %, Power 95 %, zwei gleich große Gruppen) nennt n = 2 675 pro Gruppe und 5 350 Patienten insgesamt. Diese Zahl stammt aus der Formel für den Vergleich eines Anteils mit einem theoretischen Wert. Mit der obigen Zwei-Gruppen-Formel (π = 0,09) ergeben sich etwa 5 320 pro Gruppe, also knapp 10 640 Patienten: Die Gesamtzahl liegt zwischen 10 000 und 100 000. Anzukreuzen wäre also «zwischen 10 000 und 100 000», nicht «zwischen 1 000 und 10 000»."
       }
      }
     ]
@@ -1438,9 +1504,9 @@
       "t": "callout",
       "kind": "trap",
       "text": {
-       "fr": "Dire que deux pourcentages observés sont différents (7 % et 8 %) est un simple constat, toujours vrai s'ils ne sont pas égaux. Dire que les risques diffèrent est une conclusion sur les populations, qui exige un test significatif.",
-       "en": "Saying that two observed percentages differ (7 % and 8 %) is a plain observation, always true if they are not equal. Saying that the risks differ is a conclusion about populations, which requires a significant test.",
-       "de": "Zu sagen, dass zwei beobachtete Prozentsätze verschieden sind (7 % und 8 %), ist eine bloße Feststellung, immer wahr, wenn sie nicht gleich sind. Zu sagen, dass die Risiken verschieden sind, ist ein Schluss auf Populationen, der einen signifikanten Test erfordert."
+       "fr": "Dire que deux pourcentages observés sont différents (18 % et 21 %) est un simple constat, toujours vrai s'ils ne sont pas égaux. Dire que les risques diffèrent est une conclusion sur les populations, qui exige un test significatif.",
+       "en": "Saying that two observed percentages differ (18 % and 21 %) is a plain observation, always true if they are not equal. Saying that the risks differ is a conclusion about populations, which requires a significant test.",
+       "de": "Zu sagen, dass zwei beobachtete Prozentsätze verschieden sind (18 % und 21 %), ist eine bloße Feststellung, immer wahr, wenn sie nicht gleich sind. Zu sagen, dass die Risiken verschieden sind, ist ein Schluss auf Populationen, der einen signifikanten Test erfordert."
       }
      },
      {
@@ -1478,7 +1544,7 @@
        "b": {
         "fr": "perdu de vue : dernières nouvelles avant la date de point",
         "en": "lost to follow-up: last news before the cut-off",
-        "de": "aus den Augen verloren: letzte Nachricht vor dem Stichtag"
+        "de": "Lost to follow-up: letzte Nachricht vor dem Stichtag"
        },
        "c": {
         "fr": "exclu vivant : encore en vie à la date de point",
@@ -1518,7 +1584,7 @@
        {
         "fr": "Perdu de vue : vivant aux dernières nouvelles, antérieures à la date de point, puis sans information. Exclu vivant : vivant à la date de point.",
         "en": "Lost to follow-up: alive at the last news, which predate the cut-off, then no information. Withdrawn alive: alive at the cut-off date.",
-        "de": "Aus den Augen verloren: bei der letzten Nachricht vor dem Stichtag lebend, danach keine Information. Lebend ausgeschieden: am Stichtag lebend."
+        "de": "Lost to follow-up: bei der letzten Nachricht vor dem Stichtag lebend, danach keine Information. Lebend ausgeschieden: am Stichtag lebend."
        }
       ]
      }
@@ -1589,10 +1655,24 @@
    {
     "fr": "Recul = origine → date de point ; perdu de vue ≠ exclu vivant.",
     "en": "Potential follow-up = origin → cut-off; lost to follow-up ≠ withdrawn alive.",
-    "de": "Mögliche Nachbeobachtung = Ausgang → Stichtag; aus den Augen verloren ≠ lebend ausgeschieden."
+    "de": "Mögliche Nachbeobachtung = Ausgang → Stichtag; Lost to follow-up ≠ lebend ausgeschieden."
    }
   ],
   "errata": [
+   {
+    "where": "QCM 111 (corrigé)",
+    "claim": {
+     "fr": "Le corrigé juge fausse l'idée que la spécificité se calcule chez les non-malades, au motif qu'une population n'est pas accessible.",
+     "en": "The answer rejects the idea that specificity is computed among the non-diseased, on the grounds that a population is not accessible.",
+     "de": "Die Lösung verwirft die Aussage, die Spezifität werde bei den Nichtkranken berechnet, weil eine Population nicht zugänglich sei."
+    },
+    "fix": {
+     "fr": "Par définition, Sp = P(T⁻ | non-malade) : elle se calcule (s'estime, sur échantillon) uniquement chez les non-malades, comme le livre le fait lui-même au QCM 122 (86/94). La proposition est exacte.",
+     "en": "By definition Sp = P(T⁻ | non-diseased): it is computed (estimated, on a sample) among the non-diseased only, as the book itself does in QCM 122 (86/94). The statement is correct.",
+     "de": "Per Definition ist Sp = P(T⁻ | nicht krank): Sie wird nur bei Nichtkranken berechnet (an einer Stichprobe geschätzt), wie das Buch selbst in QCM 122 (86/94) vorgeht. Die Aussage ist richtig."
+    },
+    "kind": "key"
+   },
    {
     "where": "QCM 120 (corrigé)",
     "claim": {
@@ -1601,9 +1681,9 @@
      "de": "Die Lösung schreibt, die Inzidenz sei immer niedriger als die Prävalenz."
     },
     "fix": {
-     "fr": "Faux en général : comme prévalence ≈ incidence × durée, une maladie brève (durée inférieure à l'unité de temps choisie) a une incidence supérieure à sa prévalence. On peut seulement dire que l'affirmation « l'incidence est plus grande que la prévalence » n'est pas une règle.",
-     "en": "False in general: since prevalence ≈ incidence × duration, a short disease (duration below the chosen time unit) has an incidence higher than its prevalence. One can only say that 'incidence is larger than prevalence' is not a rule.",
-     "de": "Im Allgemeinen falsch: Da Prävalenz ≈ Inzidenz × Dauer, hat eine kurze Krankheit (Dauer unter der gewählten Zeiteinheit) eine Inzidenz über ihrer Prävalenz. Man kann nur sagen, dass «die Inzidenz ist größer als die Prävalenz» keine Regel ist."
+     "fr": "Ce n'est vrai que si l'on compte comme « prévalence » tous les cas présents au cours de la même période. Avec la prévalence à un instant donné (la définition du livre), une maladie brève peut avoir une incidence annuelle bien supérieure à sa prévalence, puisque prévalence ≈ incidence × durée.",
+     "en": "This holds only if 'prevalence' counts all cases present during the same period. With point prevalence (the book's own definition), a short illness can have an annual incidence far above its prevalence, since prevalence ≈ incidence × duration.",
+     "de": "Das gilt nur, wenn als «Prävalenz» alle im selben Zeitraum vorhandenen Fälle gezählt werden. Mit der Punktprävalenz (der Definition des Buches) kann eine kurze Krankheit eine weit höhere Jahresinzidenz als Prävalenz haben, da Prävalenz ≈ Inzidenz × Dauer."
     },
     "kind": "imprecise"
    },
@@ -1619,7 +1699,21 @@
      "en": "The formula used is that of a single sample compared with a theoretical proportion. For two parallel groups (π₁ = 0.10; π₂ = 0.08; z_α = 1.96; z_2β = 1.645), n ≈ 5,320 per group and close to 10,640 in total, hence between 10,000 and 100,000; the trial finally run with 2 × 5,000 patients fits this order of magnitude.",
      "de": "Die verwendete Formel gilt für eine einzelne Stichprobe gegenüber einem theoretischen Anteil. Für zwei Parallelgruppen (π₁ = 0,10; π₂ = 0,08; z_α = 1,96; z_2β = 1,645) ist n ≈ 5 320 pro Gruppe und knapp 10 640 insgesamt, also zwischen 10 000 und 100 000; die schließlich mit 2 × 5 000 Patienten durchgeführte Studie passt zu dieser Größenordnung."
     },
-    "kind": "error"
+    "kind": "key"
+   },
+   {
+    "where": "QCM 143 (corrigé)",
+    "claim": {
+     "fr": "Dans les données du corrigé, la puissance est notée 1 − β = 0,05.",
+     "en": "In the data listed by the answer, power is written 1 − β = 0.05.",
+     "de": "In den Angaben der Lösung steht die Power als 1 − β = 0,05."
+    },
+    "fix": {
+     "fr": "La puissance choisie est 0,95 (β = 0,05), valeur que le corrigé utilise d'ailleurs deux lignes plus bas.",
+     "en": "The chosen power is 0.95 (β = 0.05), the value the answer itself uses two lines further on.",
+     "de": "Die gewählte Power ist 0,95 (β = 0,05), der Wert, den die Lösung zwei Zeilen später selbst verwendet."
+    },
+    "kind": "inconsistency"
    }
   ]
  },
@@ -1635,60 +1729,62 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Le second mot décrit le test, le premier dit s'il a raison.",
-    "en": "The second word describes the test, the first says whether it is right.",
-    "de": "Das zweite Wort beschreibt den Test, das erste sagt, ob er stimmt."
+    "fr": "Le second mot (positif / négatif) décrit le test, le premier (vrai / faux) dit s'il a raison.",
+    "en": "The second word (positive / negative) describes the test, the first (true / false) says whether it is right.",
+    "de": "Das zweite Wort (positiv / negativ) beschreibt den Test, das erste (richtig / falsch) sagt, ob er recht hat."
    },
    "stem": {
-    "fr": "Un sujet réellement malade obtient un test négatif. Il s'agit :",
-    "en": "A truly diseased subject gets a negative test. This is:",
-    "de": "Eine tatsächlich kranke Person erhält einen negativen Test. Das ist:"
+    "fr": "Lors d'un dépistage, quelles affirmations sont exactes ?",
+    "en": "In a screening programme, which statements are correct?",
+    "de": "Welche Aussagen zu einem Screening sind richtig?"
    },
    "options": [
     {
-     "fr": "d'un faux négatif",
-     "en": "a false negative",
-     "de": "ein falsch Negativer"
+     "fr": "Un malade dont le test est négatif est un faux négatif",
+     "en": "A diseased person with a negative test is a false negative",
+     "de": "Ein Kranker mit negativem Test ist ein falsch Negativer"
     },
     {
-     "fr": "d'un faux positif",
-     "en": "a false positive",
-     "de": "ein falsch Positiver"
+     "fr": "Une personne saine dont le test est positif est un vrai négatif",
+     "en": "A healthy person with a positive test is a true negative",
+     "de": "Eine gesunde Person mit positivem Test ist ein richtig Negativer"
     },
     {
-     "fr": "d'un vrai négatif",
-     "en": "a true negative",
-     "de": "ein richtig Negativer"
+     "fr": "Si la spécificité baisse, les faux positifs deviennent plus nombreux",
+     "en": "If specificity falls, false positives become more numerous",
+     "de": "Sinkt die Spezifität, gibt es mehr falsch Positive"
     },
     {
-     "fr": "d'un vrai positif",
-     "en": "a true positive",
-     "de": "ein richtig Positiver"
+     "fr": "Un test plus sensible laisse échapper moins de malades",
+     "en": "A more sensitive test misses fewer diseased people",
+     "de": "Ein sensitiverer Test übersieht weniger Kranke"
     }
    ],
    "correct": [
-    0
+    0,
+    2,
+    3
    ],
    "why": [
     {
-     "fr": "Résultat négatif, et il se trompe.",
-     "en": "Negative result, and it is wrong.",
-     "de": "Negatives Ergebnis, und es ist falsch."
+     "fr": "Négatif = résultat du test ; faux = il se trompe.",
+     "en": "Negative = test result; false = it is wrong.",
+     "de": "Negativ = Testergebnis; falsch = es irrt."
     },
     {
-     "fr": "Ce serait un sujet sain avec un test positif.",
-     "en": "That would be a healthy subject with a positive test.",
-     "de": "Das wäre eine gesunde Person mit positivem Test."
+     "fr": "Sain + test positif = faux positif.",
+     "en": "Healthy + positive test = false positive.",
+     "de": "Gesund + positiver Test = falsch positiv."
     },
     {
-     "fr": "Ce serait un sujet sain avec un test négatif.",
-     "en": "That would be a healthy subject with a negative test.",
-     "de": "Das wäre eine gesunde Person mit negativem Test."
+     "fr": "1 − Sp = proportion de faux positifs chez les sains.",
+     "en": "1 − Sp = proportion of false positives among the healthy.",
+     "de": "1 − Sp = Anteil falsch Positiver bei Gesunden."
     },
     {
-     "fr": "Ce serait un malade avec un test positif.",
-     "en": "That would be a diseased subject with a positive test.",
-     "de": "Das wäre eine kranke Person mit positivem Test."
+     "fr": "1 − Se = proportion de faux négatifs chez les malades.",
+     "en": "1 − Se = proportion of false negatives among the diseased.",
+     "de": "1 − Se = Anteil falsch Negativer bei Kranken."
     }
    ]
   },
@@ -1703,9 +1799,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "La sensibilité se calcule uniquement chez les malades.",
-    "en": "Sensitivity is computed only in the diseased.",
-    "de": "Die Sensitivität wird nur bei den Kranken berechnet."
+    "fr": "La sensibilité se calcule uniquement chez les malades. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Sensitivity is computed only in the diseased. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Sensitivität wird nur bei den Kranken berechnet. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Sur 120 malades, un test est positif 96 fois. Sur 180 non-malades, il est négatif 162 fois. Quelle est sa sensibilité ?",
@@ -1719,7 +1815,8 @@
     "fr": "Se = VP / malades = 96 / 120 = 0,80.",
     "en": "Se = TP / diseased = 96 / 120 = 0.80.",
     "de": "Se = RP / Kranke = 96 / 120 = 0,80."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0003",
@@ -1732,9 +1829,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Exactitude = proportion de résultats corrects, tous sujets confondus.",
-    "en": "Accuracy = proportion of correct results over all subjects.",
-    "de": "Treffsicherheit = Anteil korrekter Ergebnisse über alle Personen."
+    "fr": "Exactitude = proportion de résultats corrects, tous sujets confondus. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Accuracy = proportion of correct results over all subjects. Answer derived from the course (no worked answer in the book).",
+    "de": "Treffsicherheit = Anteil korrekter Ergebnisse über alle Personen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Avec les mêmes données (96 VP, 24 FN, 18 FP, 162 VN), quelle est l'exactitude du test ?",
@@ -1748,7 +1845,8 @@
     "fr": "(96 + 162) / 300 = 0,86.",
     "en": "(96 + 162) / 300 = 0.86.",
     "de": "(96 + 162) / 300 = 0,86."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0004",
@@ -1761,9 +1859,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Se et Sp sont des propriétés du test, lues en colonne.",
-    "en": "Se and Sp are properties of the test, read column-wise.",
-    "de": "Se und Sp sind Eigenschaften des Tests, spaltenweise gelesen."
+    "fr": "Se et Sp sont des propriétés du test, lues en colonne. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Se and Sp are properties of the test, read column-wise. Answer derived from the course (no worked answer in the book).",
+    "de": "Se und Sp sind Eigenschaften des Tests, spaltenweise gelesen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Un examen a une sensibilité de 88 % et une spécificité de 94 %. Quelles affirmations sont exactes ?",
@@ -1817,7 +1915,8 @@
      "en": "They do not depend on prevalence.",
      "de": "Sie hängen nicht von der Prävalenz ab."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0005",
@@ -1830,9 +1929,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Deux tests positifs sur trois sont ici des faux positifs.",
-    "en": "Two positive tests out of three are false positives here.",
-    "de": "Zwei von drei positiven Tests sind hier falsch positiv."
+    "fr": "Deux tests positifs sur trois sont ici des faux positifs. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Two positive tests out of three are false positives here. Answer derived from the course (no worked answer in the book).",
+    "de": "Zwei von drei positiven Tests sind hier falsch positiv. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un test a une sensibilité de 0,90 et une spécificité de 0,80. La prévalence est de 10 %. Calculez la valeur prédictive positive.",
@@ -1846,7 +1945,8 @@
     "fr": "VPP = 0,10 × 0,90 / (0,10 × 0,90 + 0,90 × 0,20) = 0,09 / 0,27 ≈ 0,33.",
     "en": "PPV = 0.10 × 0.90 / (0.10 × 0.90 + 0.90 × 0.20) = 0.09 / 0.27 ≈ 0.33.",
     "de": "PPW = 0,10 × 0,90 / (0,10 × 0,90 + 0,90 × 0,20) = 0,09 / 0,27 ≈ 0,33."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0006",
@@ -1859,9 +1959,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Avec une maladie peu fréquente, un test négatif rassure fortement.",
-    "en": "With an uncommon disease a negative test is strongly reassuring.",
-    "de": "Bei einer seltenen Krankheit beruhigt ein negativer Test sehr."
+    "fr": "Avec une maladie peu fréquente, un test négatif rassure fortement. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "With an uncommon disease a negative test is strongly reassuring. Answer derived from the course (no worked answer in the book).",
+    "de": "Bei einer seltenen Krankheit beruhigt ein negativer Test sehr. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Même test (Se 0,90 ; Sp 0,80), même prévalence de 10 %. Calculez la valeur prédictive négative.",
@@ -1875,7 +1975,8 @@
     "fr": "VPN = 0,90 × 0,80 / (0,90 × 0,80 + 0,10 × 0,10) = 0,72 / 0,73 ≈ 0,986.",
     "en": "NPV = 0.90 × 0.80 / (0.90 × 0.80 + 0.10 × 0.10) = 0.72 / 0.73 ≈ 0.986.",
     "de": "NPW = 0,90 × 0,80 / (0,90 × 0,80 + 0,10 × 0,10) = 0,72 / 0,73 ≈ 0,986."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0007",
@@ -1888,63 +1989,65 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Pas de faux négatif ⇒ Se et VPN à 100 %.",
-    "en": "No false negatives ⇒ Se and NPV at 100 %.",
-    "de": "Keine falsch Negativen ⇒ Se und NPW bei 100 %."
+    "fr": "Pas de faux positif ⇒ Sp et VPP à 100 % ; ce sont les faux négatifs qui font baisser Se et VPN. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "No false positive ⇒ Sp and PPV at 100 %; the false negatives lower Se and NPV. Answer derived from the course (no worked answer in the book).",
+    "de": "Keine falsch Positiven ⇒ Sp und PPW bei 100 %; die falsch Negativen senken Se und NPW. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Un questionnaire de dépistage est appliqué à 500 personnes dont 80 sont atteintes. Il repère les 80 atteintes, et signale à tort 30 personnes saines. Quelles valeurs sont égales à 100 % ?",
-    "en": "A screening questionnaire is applied to 500 people of whom 80 are affected. It picks up all 80, and wrongly flags 30 healthy people. Which values equal 100 %?",
-    "de": "Ein Screening-Fragebogen wird bei 500 Personen angewendet, von denen 80 betroffen sind. Er erkennt alle 80 und meldet fälschlich 30 Gesunde. Welche Werte betragen 100 %?"
+    "fr": "Sur 400 personnes dont 90 malades, un test ne signale aucune personne saine mais ne repère que 75 malades. Quelles affirmations sont exactes ?",
+    "en": "Among 400 people including 90 diseased, a test flags no healthy person but detects only 75 of the diseased. Which statements are correct?",
+    "de": "Unter 400 Personen, davon 90 Kranke, meldet ein Test keine gesunde Person, erkennt aber nur 75 Kranke. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "La sensibilité",
-     "en": "Sensitivity",
-     "de": "Die Sensitivität"
+     "fr": "La spécificité vaut 100 %",
+     "en": "Specificity is 100 %",
+     "de": "Die Spezifität beträgt 100 %"
     },
     {
-     "fr": "La spécificité",
-     "en": "Specificity",
-     "de": "Die Spezifität"
+     "fr": "La valeur prédictive positive vaut 100 %",
+     "en": "The positive predictive value is 100 %",
+     "de": "Der positive prädiktive Wert beträgt 100 %"
     },
     {
-     "fr": "La valeur prédictive positive",
-     "en": "The positive predictive value",
-     "de": "Der positive prädiktive Wert"
+     "fr": "La sensibilité vaut environ 83 %",
+     "en": "Sensitivity is about 83 %",
+     "de": "Die Sensitivität beträgt etwa 83 %"
     },
     {
-     "fr": "La valeur prédictive négative",
-     "en": "The negative predictive value",
-     "de": "Der negative prädiktive Wert"
+     "fr": "La valeur prédictive négative vaut 100 %",
+     "en": "The negative predictive value is 100 %",
+     "de": "Der negative prädiktive Wert beträgt 100 %"
     }
    ],
    "correct": [
     0,
-    3
+    1,
+    2
    ],
    "why": [
     {
-     "fr": "Aucun faux négatif.",
-     "en": "No false negatives.",
-     "de": "Keine falsch Negativen."
+     "fr": "Aucun faux positif : 310/310.",
+     "en": "No false positive: 310/310.",
+     "de": "Kein falsch Positiver: 310/310."
     },
     {
-     "fr": "390/420 ≈ 93 %.",
-     "en": "390/420 ≈ 93 %.",
-     "de": "390/420 ≈ 93 %."
+     "fr": "Tous les positifs sont malades : 75/75.",
+     "en": "All positives are diseased: 75/75.",
+     "de": "Alle Positiven sind krank: 75/75."
     },
     {
-     "fr": "80/110 ≈ 73 %.",
-     "en": "80/110 ≈ 73 %.",
-     "de": "80/110 ≈ 73 %."
+     "fr": "75/90 ≈ 0,83.",
+     "en": "75/90 ≈ 0.83.",
+     "de": "75/90 ≈ 0,83."
     },
     {
-     "fr": "Tous les sujets non signalés sont sains.",
-     "en": "All unflagged subjects are healthy.",
-     "de": "Alle nicht gemeldeten Personen sind gesund."
+     "fr": "15 malades parmi les 325 négatifs : 310/325 ≈ 95 %.",
+     "en": "15 diseased among the 325 negatives: 310/325 ≈ 95 %.",
+     "de": "15 Kranke unter den 325 Negativen: 310/325 ≈ 95 %."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0008",
@@ -1957,16 +2060,17 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Plus il y a de malades, plus la part de vrais positifs parmi les tests positifs est grande.",
-    "en": "The more diseased people there are, the larger the share of true positives among positive tests.",
-    "de": "Je mehr Kranke es gibt, desto größer ist der Anteil richtig Positiver unter den positiven Tests."
+    "fr": "C'est l'inverse : plus il y a de malades, plus il y a de faux négatifs parmi les tests négatifs, donc la VPN baisse (alors que la VPP monte). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "It is the opposite: the more diseased people there are, the more false negatives among the negative tests, so the NPV falls (while the PPV rises). Answer derived from the course (no worked answer in the book).",
+    "de": "Umgekehrt: Je mehr Kranke, desto mehr falsch Negative unter den negativen Tests, also sinkt der NPW (während der PPW steigt). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "statement": {
-    "fr": "Pour un test donné, la valeur prédictive positive augmente quand la prévalence de la maladie augmente.",
-    "en": "For a given test, the positive predictive value rises when the prevalence of the disease rises.",
-    "de": "Für einen gegebenen Test steigt der positive prädiktive Wert, wenn die Prävalenz der Krankheit steigt."
+    "fr": "À sensibilité et spécificité fixées, la valeur prédictive négative d'un test augmente quand la prévalence de la maladie augmente.",
+    "en": "For fixed sensitivity and specificity, the negative predictive value of a test increases when the prevalence of the disease increases.",
+    "de": "Bei festen Werten für Sensitivität und Spezifität steigt der negative prädiktive Wert eines Tests, wenn die Prävalenz der Krankheit steigt."
    },
-   "answer": true
+   "answer": false,
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0009",
@@ -1979,74 +2083,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "ROC = tous les compromis Se / Sp d'un test quantitatif.",
-    "en": "ROC = all the Se / Sp trade-offs of a quantitative test.",
-    "de": "ROC = alle Se/Sp-Kompromisse eines quantitativen Tests."
+    "fr": "Déplacer le seuil fait glisser le point le long d'une même courbe ROC : on échange de la spécificité contre de la sensibilité. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Moving the threshold slides the point along the same ROC curve: specificity is traded for sensitivity. Answer derived from the course (no worked answer in the book).",
+    "de": "Eine Verschiebung der Schwelle bewegt den Punkt entlang derselben ROC-Kurve: Spezifität wird gegen Sensitivität getauscht. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "À propos des courbes ROC :",
-    "en": "About ROC curves:",
-    "de": "Zu ROC-Kurven:"
+    "fr": "Un dosage est rendu binaire par un seuil de positivité. On abaisse ce seuil, de sorte que davantage de sujets deviennent positifs.",
+    "en": "An assay is made binary by a positivity threshold. The threshold is lowered, so that more subjects become positive.",
+    "de": "Ein Laborwert wird durch eine Positivitätsschwelle binär gemacht. Die Schwelle wird gesenkt, sodass mehr Personen positiv werden."
    },
    "options": [
     {
-     "fr": "Chaque point correspond à un seuil de positivité",
-     "en": "Each point corresponds to a positivity threshold",
-     "de": "Jeder Punkt entspricht einer Positivitätsschwelle"
+     "fr": "La sensibilité augmente",
+     "en": "Sensitivity increases",
+     "de": "Die Sensitivität steigt"
     },
     {
-     "fr": "L'abscisse est la spécificité",
-     "en": "The x-axis is specificity",
-     "de": "Die x-Achse ist die Spezifität"
+     "fr": "La spécificité diminue",
+     "en": "Specificity decreases",
+     "de": "Die Spezifität sinkt"
     },
     {
-     "fr": "Une aire sous la courbe plus grande indique un meilleur pouvoir discriminant",
-     "en": "A larger area under the curve indicates better discriminating power",
-     "de": "Eine größere Fläche unter der Kurve zeigt eine bessere Trennschärfe"
+     "fr": "Sur la courbe ROC, on se déplace vers la droite et vers le haut",
+     "en": "On the ROC curve, one moves to the right and upwards",
+     "de": "Auf der ROC-Kurve bewegt man sich nach rechts und nach oben"
     },
     {
-     "fr": "En se déplaçant vers la droite sur une courbe, la spécificité diminue",
-     "en": "Moving to the right along a curve, specificity falls",
-     "de": "Bewegt man sich auf einer Kurve nach rechts, sinkt die Spezifität"
+     "fr": "L'aire sous la courbe ROC augmente",
+     "en": "The area under the ROC curve increases",
+     "de": "Die Fläche unter der ROC-Kurve nimmt zu"
     },
     {
-     "fr": "On la trace pour un test dont le résultat est d'emblée binaire",
-     "en": "It is drawn for a test whose result is binary from the start",
-     "de": "Man zeichnet sie für einen Test, dessen Ergebnis von vornherein binär ist"
+     "fr": "Les faux négatifs deviennent plus nombreux",
+     "en": "False negatives become more numerous",
+     "de": "Es gibt mehr falsch Negative"
     }
    ],
    "correct": [
     0,
-    2,
-    3
+    1,
+    2
    ],
    "why": [
     {
-     "fr": "Un couple (1 − Sp ; Se) par seuil.",
-     "en": "One pair (1 − Sp; Se) per threshold.",
-     "de": "Ein Paar (1 − Sp; Se) pro Schwelle."
+     "fr": "Plus de malades dépassent le seuil.",
+     "en": "More diseased subjects exceed the threshold.",
+     "de": "Mehr Kranke überschreiten die Schwelle."
     },
     {
-     "fr": "C'est 1 − Sp.",
-     "en": "It is 1 − Sp.",
-     "de": "Es ist 1 − Sp."
+     "fr": "Plus de sains deviennent positifs.",
+     "en": "More healthy subjects become positive.",
+     "de": "Mehr Gesunde werden positiv."
     },
     {
-     "fr": "Aire 1 = test parfait ; 0,5 = hasard.",
-     "en": "Area 1 = perfect test; 0.5 = chance.",
-     "de": "Fläche 1 = perfekter Test; 0,5 = Zufall."
+     "fr": "1 − Sp (abscisse) et Se (ordonnée) augmentent.",
+     "en": "1 − Sp (x-axis) and Se (y-axis) increase.",
+     "de": "1 − Sp (Abszisse) und Se (Ordinate) steigen."
     },
     {
-     "fr": "1 − Sp augmente.",
-     "en": "1 − Sp increases.",
-     "de": "1 − Sp nimmt zu."
+     "fr": "L'aire caractérise le test entier, pas un seuil.",
+     "en": "The area characterises the whole test, not one threshold.",
+     "de": "Die Fläche kennzeichnet den ganzen Test, nicht eine Schwelle."
     },
     {
-     "fr": "Il faut une variable quantitative dont on fait varier le seuil.",
-     "en": "A quantitative variable whose threshold is varied is needed.",
-     "de": "Man braucht eine quantitative Variable, deren Schwelle variiert wird."
+     "fr": "Ils diminuent : moins de malades restent sous le seuil.",
+     "en": "They decrease: fewer diseased subjects stay below the threshold.",
+     "de": "Sie nehmen ab: Weniger Kranke bleiben unter der Schwelle."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0010",
@@ -2059,9 +2164,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Incidence = nouveaux cas rapportés aux sujets à risque et au temps.",
-    "en": "Incidence = new cases relative to subjects at risk and to time.",
-    "de": "Inzidenz = neue Fälle bezogen auf Risikopersonen und Zeit."
+    "fr": "Incidence = nouveaux cas rapportés aux sujets à risque et au temps. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Incidence = new cases relative to subjects at risk and to time. Answer derived from the course (no worked answer in the book).",
+    "de": "Inzidenz = neue Fälle bezogen auf Risikopersonen und Zeit. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "On suit pendant 10 ans 400 personnes indemnes ; 60 développent la maladie. Quelle est l'incidence annuelle moyenne (en %) ?",
@@ -2075,7 +2180,8 @@
     "fr": "Incidence cumulée = 60/400 = 15 % sur 10 ans, soit 1,5 % par an en moyenne.",
     "en": "Cumulative incidence = 60/400 = 15 % over 10 years, i.e. 1.5 % per year on average.",
     "de": "Kumulative Inzidenz = 60/400 = 15 % über 10 Jahre, also im Mittel 1,5 % pro Jahr."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0011",
@@ -2088,63 +2194,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Prévalence = stock ; incidence = flux entrant.",
-    "en": "Prevalence = stock; incidence = inflow.",
-    "de": "Prävalenz = Bestand; Inzidenz = Zufluss."
+    "fr": "Prévalence = stock de malades ; incidence = flux d'entrée ; la durée relie les deux. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Prevalence = stock of patients; incidence = inflow; duration links the two. Answer derived from the course (no worked answer in the book).",
+    "de": "Prävalenz = Bestand an Kranken; Inzidenz = Zufluss; die Dauer verbindet beide. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Quelles affirmations sur la prévalence et l'incidence sont exactes ?",
-    "en": "Which statements about prevalence and incidence are correct?",
-    "de": "Welche Aussagen zu Prävalenz und Inzidenz sind richtig?"
+    "fr": "Un nouveau traitement prolonge la survie des patients atteints d'une maladie chronique sans les guérir ; le nombre de nouveaux cas par an ne change pas. Quelles affirmations sont exactes ?",
+    "en": "A new treatment prolongs the survival of patients with a chronic disease without curing them; the number of new cases per year does not change. Which statements are correct?",
+    "de": "Eine neue Behandlung verlängert das Überleben von Patienten mit einer chronischen Krankheit, ohne sie zu heilen; die Zahl der Neuerkrankungen pro Jahr ändert sich nicht. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "La prévalence dépend de la durée d'évolution de la maladie",
-     "en": "Prevalence depends on how long the disease lasts",
-     "de": "Die Prävalenz hängt von der Krankheitsdauer ab"
+     "fr": "La prévalence va augmenter",
+     "en": "Prevalence will increase",
+     "de": "Die Prävalenz wird steigen"
     },
     {
-     "fr": "L'incidence dépend de la durée d'évolution de la maladie",
-     "en": "Incidence depends on how long the disease lasts",
-     "de": "Die Inzidenz hängt von der Krankheitsdauer ab"
+     "fr": "L'incidence va augmenter",
+     "en": "Incidence will increase",
+     "de": "Die Inzidenz wird steigen"
     },
     {
-     "fr": "La prévalence mesure la vitesse de propagation",
-     "en": "Prevalence measures the speed of spread",
-     "de": "Die Prävalenz misst die Ausbreitungsgeschwindigkeit"
+     "fr": "Une campagne qui réduit les nouveaux cas ferait d'abord baisser l'incidence",
+     "en": "A campaign that reduces new cases would first lower incidence",
+     "de": "Eine Kampagne, die Neuerkrankungen verringert, würde zuerst die Inzidenz senken"
     },
     {
-     "fr": "Un traitement qui prolonge la vie sans guérir fait monter la prévalence",
-     "en": "A treatment that prolongs life without curing raises prevalence",
-     "de": "Eine Behandlung, die das Leben verlängert, ohne zu heilen, erhöht die Prävalenz"
+     "fr": "La prévalence est l'indicateur de la vitesse d'apparition des nouveaux cas",
+     "en": "Prevalence is the indicator of how fast new cases appear",
+     "de": "Die Prävalenz ist der Indikator dafür, wie schnell neue Fälle auftreten"
+    },
+    {
+     "fr": "Pour une maladie aiguë très brève, l'incidence annuelle peut dépasser la prévalence à un instant donné",
+     "en": "For a very short acute illness, annual incidence can exceed point prevalence",
+     "de": "Bei einer sehr kurzen akuten Krankheit kann die Jahresinzidenz die Punktprävalenz übersteigen"
     }
    ],
    "correct": [
     0,
-    3
+    2,
+    4
    ],
    "why": [
     {
-     "fr": "Prévalence ≈ incidence × durée.",
-     "en": "Prevalence ≈ incidence × duration.",
-     "de": "Prävalenz ≈ Inzidenz × Dauer."
+     "fr": "Prévalence ≈ incidence × durée : la durée augmente.",
+     "en": "Prevalence ≈ incidence × duration: duration increases.",
+     "de": "Prävalenz ≈ Inzidenz × Dauer: Die Dauer steigt."
     },
     {
-     "fr": "Elle ne compte que les nouveaux cas.",
-     "en": "It only counts new cases.",
-     "de": "Sie zählt nur neue Fälle."
+     "fr": "Les nouveaux cas sont inchangés.",
+     "en": "New cases are unchanged.",
+     "de": "Die Neuerkrankungen bleiben gleich."
     },
     {
-     "fr": "C'est le rôle de l'incidence.",
-     "en": "That is the role of incidence.",
-     "de": "Das ist Aufgabe der Inzidenz."
+     "fr": "L'incidence compte les nouveaux cas.",
+     "en": "Incidence counts new cases.",
+     "de": "Die Inzidenz zählt die neuen Fälle."
     },
     {
-     "fr": "La durée de la maladie augmente.",
-     "en": "Disease duration increases.",
-     "de": "Die Krankheitsdauer nimmt zu."
+     "fr": "C'est le rôle de l'incidence ; la prévalence est un stock.",
+     "en": "That is incidence's role; prevalence is a stock.",
+     "de": "Das ist Aufgabe der Inzidenz; die Prävalenz ist ein Bestand."
+    },
+    {
+     "fr": "Durée courte : prévalence faible même si beaucoup de cas surviennent.",
+     "en": "Short duration: low prevalence even if many cases occur.",
+     "de": "Kurze Dauer: geringe Prävalenz, auch wenn viele Fälle auftreten."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0012",
@@ -2157,74 +2275,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Qui définit les groupes ? La maladie ⇒ cas-témoins.",
-    "en": "What defines the groups? Disease ⇒ case-control.",
-    "de": "Was definiert die Gruppen? Die Krankheit ⇒ Fall-Kontroll."
+    "fr": "Groupes définis par la maladie, exposition recherchée dans le passé : cas-témoins, rétrospective, analytique. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Groups defined by the disease, exposure sought in the past: case-control, retrospective, analytical. Answer derived from the course (no worked answer in the book).",
+    "de": "Gruppen nach Krankheit, Exposition in der Vergangenheit erfragt: Fall-Kontroll-Studie, retrospektiv, analytisch. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "On recrute 250 patients atteints d'un cancer du rein et 500 personnes indemnes, puis on les interroge sur leur exposition professionnelle passée à un solvant. Cette étude est :",
-    "en": "250 patients with kidney cancer and 500 disease-free people are recruited, then asked about their past occupational exposure to a solvent. This study is:",
-    "de": "Man rekrutiert 250 Patienten mit Nierenkrebs und 500 Gesunde und befragt sie zu ihrer früheren beruflichen Exposition gegenüber einem Lösungsmittel. Diese Studie ist:"
+    "fr": "On recrute 250 patients atteints d'un cancer du rein et 500 personnes indemnes, puis on les interroge sur leur exposition professionnelle passée à un solvant. Quelles affirmations sont exactes ?",
+    "en": "250 patients with kidney cancer and 500 disease-free people are recruited, then questioned about their past occupational exposure to a solvent. Which statements are correct?",
+    "de": "250 Patienten mit Nierenkrebs und 500 Gesunde werden rekrutiert und nach ihrer früheren beruflichen Exposition gegenüber einem Lösungsmittel befragt. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "une enquête cas-témoins",
-     "en": "a case-control study",
-     "de": "eine Fall-Kontroll-Studie"
+     "fr": "C'est une enquête cas-témoins",
+     "en": "It is a case-control study",
+     "de": "Es ist eine Fall-Kontroll-Studie"
     },
     {
-     "fr": "rétrospective",
-     "en": "retrospective",
-     "de": "retrospektiv"
+     "fr": "L'association se mesure par un odds ratio",
+     "en": "The association is measured by an odds ratio",
+     "de": "Der Zusammenhang wird durch eine Odds Ratio gemessen"
     },
     {
-     "fr": "analytique",
-     "en": "analytical",
-     "de": "analytisch"
+     "fr": "La proportion 250/750 estime la fréquence du cancer du rein dans la population",
+     "en": "The proportion 250/750 estimates the frequency of kidney cancer in the population",
+     "de": "Der Anteil 250/750 schätzt die Häufigkeit von Nierenkrebs in der Bevölkerung"
     },
     {
-     "fr": "une étude de cohorte",
-     "en": "a cohort study",
-     "de": "eine Kohortenstudie"
+     "fr": "Un biais de mémorisation est à craindre",
+     "en": "Recall bias is a concern",
+     "de": "Ein Erinnerungsbias ist zu befürchten"
     },
     {
-     "fr": "adaptée au calcul direct d'un risque relatif",
-     "en": "suited to the direct calculation of a relative risk",
-     "de": "geeignet zur direkten Berechnung eines relativen Risikos"
+     "fr": "C'est une enquête exposés-non exposés",
+     "en": "It is an exposed / unexposed study",
+     "de": "Es ist eine Studie Exponierte / Nichtexponierte"
     }
    ],
    "correct": [
     0,
     1,
-    2
+    3
    ],
    "why": [
     {
      "fr": "Groupes définis par la maladie.",
-     "en": "Groups defined by disease.",
-     "de": "Gruppen durch die Krankheit definiert."
+     "en": "Groups defined by the disease.",
+     "de": "Gruppen nach Krankheit gebildet."
     },
     {
-     "fr": "L'exposition est recherchée dans le passé.",
-     "en": "Exposure is sought in the past.",
-     "de": "Die Exposition wird in der Vergangenheit gesucht."
+     "fr": "Le risque n'est pas calculable ; on utilise l'odds ratio.",
+     "en": "Risk cannot be computed; the odds ratio is used.",
+     "de": "Das Risiko ist nicht berechenbar; man verwendet die Odds Ratio."
     },
     {
-     "fr": "Elle cherche un lien exposition-maladie.",
-     "en": "It looks for an exposure-disease link.",
-     "de": "Sie sucht einen Zusammenhang Exposition–Krankheit."
+     "fr": "Le nombre de cas et de témoins est fixé par l'enquêteur.",
+     "en": "The numbers of cases and controls are fixed by the investigator.",
+     "de": "Die Zahl der Fälle und Kontrollen legt der Untersucher fest."
     },
     {
-     "fr": "Une cohorte part de l'exposition et suit les sujets.",
-     "en": "A cohort starts from exposure and follows the subjects.",
-     "de": "Eine Kohorte geht von der Exposition aus und verfolgt die Personen."
+     "fr": "Les cas se souviennent souvent mieux de leurs expositions.",
+     "en": "Cases often remember their exposures better.",
+     "de": "Fälle erinnern sich oft besser an ihre Expositionen."
     },
     {
-     "fr": "Les effectifs de cas et de témoins sont choisis : aucune incidence n'est mesurable.",
-     "en": "The numbers of cases and controls are chosen: no incidence can be measured.",
-     "de": "Die Zahlen der Fälle und Kontrollen sind gewählt: Keine Inzidenz ist messbar."
+     "fr": "Une cohorte constituerait les groupes selon l'exposition.",
+     "en": "A cohort would form groups by exposure.",
+     "de": "Eine Kohorte würde die Gruppen nach Exposition bilden."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0013",
@@ -2330,9 +2449,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Rapport du risque des exposés au risque des non-exposés.",
-    "en": "Ratio of the risk in the exposed to the risk in the unexposed.",
-    "de": "Verhältnis des Risikos der Exponierten zu dem der Nichtexponierten."
+    "fr": "Rapport du risque des exposés au risque des non-exposés. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Ratio of the risk in the exposed to the risk in the unexposed. Answer derived from the course (no worked answer in the book).",
+    "de": "Verhältnis des Risikos der Exponierten zu dem der Nichtexponierten. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Sur 200 exposés, 30 tombent malades ; sur 400 non-exposés, 20 tombent malades. Calculez le risque relatif.",
@@ -2346,7 +2465,8 @@
     "fr": "R₁ = 30/200 = 0,15 ; R₀ = 20/400 = 0,05 ; RR = 0,15 / 0,05 = 3.",
     "en": "R₁ = 30/200 = 0.15; R₀ = 20/400 = 0.05; RR = 0.15 / 0.05 = 3.",
     "de": "R₁ = 30/200 = 0,15; R₀ = 20/400 = 0,05; RR = 0,15 / 0,05 = 3."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0016",
@@ -2359,9 +2479,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Sans l'exposition, tout le monde aurait le risque R₀ : 30 cas au lieu de 50.",
-    "en": "Without the exposure everyone would have risk R₀: 30 cases instead of 50.",
-    "de": "Ohne Exposition hätten alle das Risiko R₀: 30 Fälle statt 50."
+    "fr": "Sans l'exposition, tout le monde aurait le risque R₀ : 30 cas au lieu de 50. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Without the exposure everyone would have risk R₀: 30 cases instead of 50. Answer derived from the course (no worked answer in the book).",
+    "de": "Ohne Exposition hätten alle das Risiko R₀: 30 Fälle statt 50. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Même cohorte (30/200 exposés malades, 20/400 non-exposés malades). Quelle fraction des cas de l'ensemble de la cohorte est attribuable à l'exposition ?",
@@ -2375,7 +2495,8 @@
     "fr": "Risque global R = 50/600 ≈ 0,0833 ; (R − R₀)/R = (0,0833 − 0,05)/0,0833 = 0,40.",
     "en": "Overall risk R = 50/600 ≈ 0.0833; (R − R₀)/R = (0.0833 − 0.05)/0.0833 = 0.40.",
     "de": "Gesamtrisiko R = 50/600 ≈ 0,0833; (R − R₀)/R = (0,0833 − 0,05)/0,0833 = 0,40."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0017",
@@ -2388,52 +2509,51 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La valeur 1 (risques égaux) joue le rôle de l'hypothèse nulle.",
-    "en": "The value 1 (equal risks) plays the role of the null hypothesis.",
-    "de": "Der Wert 1 (gleiche Risiken) spielt die Rolle der Nullhypothese."
+    "fr": "La valeur 1 (risques égaux) joue le rôle de l'hypothèse nulle : on regarde si l'intervalle la contient. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The value 1 (equal risks) plays the role of the null hypothesis: check whether the interval contains it. Answer derived from the course (no worked answer in the book).",
+    "de": "Der Wert 1 (gleiche Risiken) spielt die Rolle der Nullhypothese: Man prüft, ob das Intervall ihn enthält. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Une cohorte fournit un risque relatif avec son intervalle de confiance à 95 %. Quelles interprétations sont correctes ?",
-    "en": "A cohort yields a relative risk with its 95 % confidence interval. Which interpretations are correct?",
-    "de": "Eine Kohorte liefert ein relatives Risiko mit 95-%-Konfidenzintervall. Welche Deutungen sind richtig?"
+    "fr": "Trois cohortes étudient le lien entre une consommation et une maladie : A : RR = 1,8 [1,1 – 2,9] ; B : RR = 1,8 [0,7 – 4,6] ; C : RR = 0,6 [0,4 – 0,9].",
+    "en": "Three cohorts study the link between a consumption and a disease: A: RR = 1.8 [1.1 – 2.9]; B: RR = 1.8 [0.7 – 4.6]; C: RR = 0.6 [0.4 – 0.9].",
+    "de": "Drei Kohorten untersuchen den Zusammenhang zwischen einem Konsum und einer Krankheit: A: RR = 1,8 [1,1 – 2,9]; B: RR = 1,8 [0,7 – 4,6]; C: RR = 0,6 [0,4 – 0,9]."
    },
    "options": [
     {
-     "fr": "RR = 2,4 [1,3 – 4,1] : association significative, risque accru chez les exposés",
-     "en": "RR = 2.4 [1.3 – 4.1]: significant association, increased risk in the exposed",
-     "de": "RR = 2,4 [1,3 – 4,1]: signifikante Assoziation, erhöhtes Risiko bei Exponierten"
+     "fr": "A et B ont la même estimation, mais seule A est significative",
+     "en": "A and B have the same estimate, but only A is significant",
+     "de": "A und B haben dieselbe Schätzung, aber nur A ist signifikant"
     },
     {
-     "fr": "RR = 0,7 [0,4 – 1,2] : l'exposition protège significativement",
-     "en": "RR = 0.7 [0.4 – 1.2]: the exposure is significantly protective",
-     "de": "RR = 0,7 [0,4 – 1,2]: die Exposition schützt signifikant"
+     "fr": "B montre que la consommation n'a aucun effet",
+     "en": "B shows that the consumption has no effect",
+     "de": "B zeigt, dass der Konsum keine Wirkung hat"
     },
     {
-     "fr": "RR = 0,5 [0,3 – 0,8] : facteur protecteur significatif",
-     "en": "RR = 0.5 [0.3 – 0.8]: significant protective factor",
-     "de": "RR = 0,5 [0,3 – 0,8]: signifikanter Schutzfaktor"
+     "fr": "Dans C, la consommation apparaît comme un facteur protecteur significatif",
+     "en": "In C, the consumption appears as a significant protective factor",
+     "de": "In C erscheint der Konsum als signifikanter Schutzfaktor"
     },
     {
-     "fr": "RR = 1,6 [0,9 – 2,8] : pas d'association significative",
-     "en": "RR = 1.6 [0.9 – 2.8]: no significant association",
-     "de": "RR = 1,6 [0,9 – 2,8]: keine signifikante Assoziation"
+     "fr": "A prouve que la consommation cause la maladie",
+     "en": "A proves that the consumption causes the disease",
+     "de": "A beweist, dass der Konsum die Krankheit verursacht"
     }
    ],
    "correct": [
     0,
-    2,
-    3
+    2
    ],
    "why": [
     {
-     "fr": "L'intervalle est au-dessus de 1.",
-     "en": "The interval is above 1.",
-     "de": "Das Intervall liegt über 1."
+     "fr": "1 est hors de l'intervalle de A, dans celui de B.",
+     "en": "1 lies outside A's interval, inside B's.",
+     "de": "1 liegt außerhalb des Intervalls von A, innerhalb dessen von B."
     },
     {
-     "fr": "L'intervalle contient 1.",
-     "en": "The interval contains 1.",
-     "de": "Das Intervall enthält 1."
+     "fr": "Non significatif ne veut pas dire absence d'effet ; l'intervalle est très large.",
+     "en": "Not significant does not mean no effect; the interval is very wide.",
+     "de": "Nicht signifikant heißt nicht kein Effekt; das Intervall ist sehr breit."
     },
     {
      "fr": "Intervalle entièrement sous 1.",
@@ -2441,11 +2561,12 @@
      "de": "Intervall ganz unter 1."
     },
     {
-     "fr": "1 est dans l'intervalle.",
-     "en": "1 is inside the interval.",
-     "de": "1 liegt im Intervall."
+     "fr": "Une association statistique n'établit pas la causalité.",
+     "en": "A statistical association does not establish causation.",
+     "de": "Ein statistischer Zusammenhang belegt keine Kausalität."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0018",
@@ -2458,62 +2579,65 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Identifier d'abord la nature des deux variables, puis les conditions.",
-    "en": "First identify the nature of both variables, then the conditions.",
-    "de": "Zuerst die Art beider Variablen bestimmen, dann die Bedingungen."
+    "fr": "On identifie la nature des deux variables, puis la taille de l'échantillon. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Identify the nature of the two variables, then the sample size. Answer derived from the course (no worked answer in the book).",
+    "de": "Zuerst die Art der beiden Variablen bestimmen, dann die Stichprobengröße. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "On veut savoir si la valeur d'un dosage sanguin (distribution inconnue, petit échantillon) diffère entre patients avec et sans complication. Quel test est adapté ?",
-    "en": "You want to know whether a blood assay value (unknown distribution, small sample) differs between patients with and without a complication. Which test is suitable?",
-    "de": "Man möchte wissen, ob sich ein Laborwert (unbekannte Verteilung, kleine Stichprobe) zwischen Patienten mit und ohne Komplikation unterscheidet. Welcher Test ist geeignet?"
+    "fr": "Chez 12 patients, on dispose d'un nouveau dosage (distribution inconnue), de l'âge et de la survenue ou non d'une complication. Quelles affirmations sont exactes ?",
+    "en": "In 12 patients, a new assay (unknown distribution), age and the occurrence or not of a complication are available. Which statements are correct?",
+    "de": "Bei 12 Patienten liegen ein neuer Laborwert (unbekannte Verteilung), das Alter und das Auftreten einer Komplikation vor. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "Mann-Whitney",
-     "en": "Mann-Whitney",
-     "de": "Mann-Whitney"
+     "fr": "Dosage selon la complication : test de Mann-Whitney",
+     "en": "Assay by complication: Mann-Whitney test",
+     "de": "Laborwert nach Komplikation: Mann-Whitney-Test"
     },
     {
-     "fr": "Corrélation de Spearman",
-     "en": "Spearman correlation",
-     "de": "Spearman-Korrelation"
+     "fr": "Dosage et âge : corrélation de Spearman",
+     "en": "Assay and age: Spearman correlation",
+     "de": "Laborwert und Alter: Spearman-Korrelation"
     },
     {
-     "fr": "χ² d'indépendance",
-     "en": "χ² test of independence",
-     "de": "χ²-Unabhängigkeitstest"
+     "fr": "Dosage selon la complication : corrélation de Spearman",
+     "en": "Assay by complication: Spearman correlation",
+     "de": "Laborwert nach Komplikation: Spearman-Korrelation"
     },
     {
-     "fr": "Corrélation de Pearson",
-     "en": "Pearson correlation",
-     "de": "Pearson-Korrelation"
+     "fr": "Avec 300 patients, on pourrait comparer les dosages moyens des deux groupes par l'écart réduit",
+     "en": "With 300 patients, the mean assay values of the two groups could be compared with the z test",
+     "de": "Bei 300 Patienten könnte man die mittleren Laborwerte beider Gruppen mit dem z-Test vergleichen"
     }
    ],
    "correct": [
-    0
+    0,
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "Variable binaire × variable quantitative, sans hypothèse de normalité.",
-     "en": "Binary variable × quantitative variable, with no normality assumption.",
-     "de": "Binäre Variable × quantitative Variable, ohne Normalitätsannahme."
+     "fr": "Binaire × quantitative, sans normalité : rangs de deux groupes indépendants.",
+     "en": "Binary × quantitative, no normality: ranks of two independent groups.",
+     "de": "Binär × quantitativ, ohne Normalität: Ränge zweier unabhängiger Gruppen."
     },
     {
-     "fr": "Elle relie deux variables quantitatives.",
-     "en": "It links two quantitative variables.",
-     "de": "Sie verknüpft zwei quantitative Variablen."
+     "fr": "Deux quantitatives, sans hypothèse de normalité.",
+     "en": "Two quantitative variables, no normality assumption.",
+     "de": "Zwei quantitative Variablen, ohne Normalitätsannahme."
     },
     {
-     "fr": "Il faudrait deux variables qualitatives.",
-     "en": "Two qualitative variables would be needed.",
-     "de": "Man bräuchte zwei qualitative Variablen."
+     "fr": "La complication est binaire : pas un test de corrélation.",
+     "en": "The complication is binary: not a correlation test.",
+     "de": "Die Komplikation ist binär: kein Korrelationstest."
     },
     {
-     "fr": "Deux variables quantitatives et des conditions de normalité.",
-     "en": "Two quantitative variables and normality conditions.",
-     "de": "Zwei quantitative Variablen und Normalitätsbedingungen."
+     "fr": "Grands échantillons : la distribution inconnue n'empêche plus l'écart réduit.",
+     "en": "Large samples: the unknown distribution no longer prevents the z test.",
+     "de": "Große Stichproben: Die unbekannte Verteilung verhindert den z-Test nicht mehr."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0019",
@@ -2526,56 +2650,52 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Puissance = 1 − β, calculée en supposant H₀ fausse.",
-    "en": "Power = 1 − β, computed assuming H₀ is false.",
-    "de": "Power = 1 − β, berechnet unter der Annahme, dass H₀ falsch ist."
+    "fr": "α et la puissance sont des probabilités de décision, conditionnelles à la réalité (pas d'effet / effet prévu). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "α and power are decision probabilities, conditional on reality (no effect / planned effect). Answer derived from the course (no worked answer in the book).",
+    "de": "α und Power sind Entscheidungswahrscheinlichkeiten, bedingt auf die Wirklichkeit (kein Effekt / geplanter Effekt). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "La puissance d'un essai est la probabilité :",
-    "en": "The power of a trial is the probability:",
-    "de": "Die Power einer Studie ist die Wahrscheinlichkeit:"
+    "fr": "Un essai est conçu avec α = 5 % et une puissance de 80 % pour détecter une baisse des complications de 8 % à 4 %.",
+    "en": "A trial is designed with α = 5 % and 80 % power to detect a fall in complications from 8 % to 4 %.",
+    "de": "Eine Studie wird mit α = 5 % und 80 % Power geplant, um einen Rückgang der Komplikationen von 8 % auf 4 % nachzuweisen."
    },
    "options": [
     {
-     "fr": "de conclure à un effet alors qu'il existe réellement",
-     "en": "of concluding that there is an effect when it really exists",
-     "de": "auf einen Effekt zu schließen, wenn er tatsächlich besteht"
+     "fr": "Si la mesure ramène vraiment le taux à 4 %, l'essai a 80 % de chances de conclure à un effet",
+     "en": "If the measure really brings the rate down to 4 %, the trial has an 80 % chance of concluding there is an effect",
+     "de": "Senkt die Maßnahme die Rate wirklich auf 4 %, hat die Studie 80 % Chance, einen Effekt nachzuweisen"
     },
     {
-     "fr": "de rejeter à juste titre l'hypothèse nulle",
-     "en": "of rightly rejecting the null hypothesis",
-     "de": "die Nullhypothese zu Recht zu verwerfen"
+     "fr": "Si la mesure n'a aucun effet, l'essai a 5 % de chances de conclure à tort à un effet",
+     "en": "If the measure has no effect, the trial has a 5 % chance of wrongly concluding there is one",
+     "de": "Hat die Maßnahme keine Wirkung, hat die Studie 5 % Chance, fälschlich einen Effekt zu finden"
     },
     {
-     "fr": "de conclure à un effet alors qu'il n'y en a pas",
-     "en": "of concluding that there is an effect when there is none",
-     "de": "auf einen Effekt zu schließen, obwohl keiner besteht"
+     "fr": "β vaut 0,80",
+     "en": "β equals 0.80",
+     "de": "β beträgt 0,80"
     },
     {
-     "fr": "de passer à côté d'un effet qui existe",
-     "en": "of missing an effect that exists",
-     "de": "einen bestehenden Effekt zu übersehen"
+     "fr": "Si l'effet réel est plus faible que prévu (8 % → 6 %), la puissance sera inférieure à 80 %",
+     "en": "If the true effect is smaller than planned (8 % → 6 %), power will be below 80 %",
+     "de": "Ist der wahre Effekt kleiner als geplant (8 % → 6 %), liegt die Power unter 80 %"
     },
     {
-     "fr": "de rejeter l'hypothèse nulle, quelle que soit la réalité",
-     "en": "of rejecting the null hypothesis whatever the reality",
-     "de": "die Nullhypothese zu verwerfen, unabhängig von der Wirklichkeit"
+     "fr": "Randomiser les patients augmente la puissance",
+     "en": "Randomising patients increases power",
+     "de": "Die Randomisierung erhöht die Power"
     }
    ],
    "correct": [
     0,
-    1
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "1 − β.",
-     "en": "1 − β.",
-     "de": "1 − β."
-    },
-    {
-     "fr": "Même idée, autrement dite.",
-     "en": "Same idea, put differently.",
-     "de": "Dieselbe Idee, anders gesagt."
+     "fr": "Puissance = 1 − β : rejeter H₀ quand l'effet prévu existe.",
+     "en": "Power = 1 − β: rejecting H₀ when the planned effect exists.",
+     "de": "Power = 1 − β: H₀ verwerfen, wenn der geplante Effekt besteht."
     },
     {
      "fr": "C'est le risque α.",
@@ -2583,16 +2703,22 @@
      "de": "Das ist das α-Risiko."
     },
     {
-     "fr": "C'est le risque β.",
-     "en": "That is the β risk.",
-     "de": "Das ist das β-Risiko."
+     "fr": "β = 1 − 0,80 = 0,20.",
+     "en": "β = 1 − 0.80 = 0.20.",
+     "de": "β = 1 − 0,80 = 0,20."
     },
     {
-     "fr": "La puissance est conditionnelle à l'existence de l'effet.",
-     "en": "Power is conditional on the effect existing.",
-     "de": "Die Power ist auf das Bestehen des Effekts bedingt."
+     "fr": "Un effet plus petit est plus difficile à détecter avec le même n.",
+     "en": "A smaller effect is harder to detect with the same n.",
+     "de": "Ein kleinerer Effekt ist mit demselben n schwerer nachzuweisen."
+    },
+    {
+     "fr": "Elle assure la comparabilité, pas la puissance.",
+     "en": "It ensures comparability, not power.",
+     "de": "Sie sichert die Vergleichbarkeit, nicht die Power."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0020",
@@ -2605,9 +2731,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "n = 2σ²(z_α + z_2β)²/δ², toujours arrondi au-dessus.",
-    "en": "n = 2σ²(z_α + z_2β)²/δ², always rounded up.",
-    "de": "n = 2σ²(z_α + z_2β)²/δ², stets aufgerundet."
+    "fr": "n = 2σ²(z_α + z_2β)²/δ², toujours arrondi au-dessus. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "n = 2σ²(z_α + z_2β)²/δ², always rounded up. Answer derived from the course (no worked answer in the book).",
+    "de": "n = 2σ²(z_α + z_2β)²/δ², stets aufgerundet. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Essai à deux groupes sur une mesure continue : σ = 30, différence attendue δ = 15, α = 5 % (z = 1,96), puissance 90 % (z_2β = 1,282). Combien de sujets par groupe (arrondir à l'entier supérieur) ?",
@@ -2621,7 +2747,8 @@
     "fr": "n = 2 × 30² × (1,96 + 1,282)² / 15² = 8 × 10,51 ≈ 84,1 → 85.",
     "en": "n = 2 × 30² × (1.96 + 1.282)² / 15² = 8 × 10.51 ≈ 84.1 → 85.",
     "de": "n = 2 × 30² × (1,96 + 1,282)² / 15² = 8 × 10,51 ≈ 84,1 → 85."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0021",
@@ -2634,9 +2761,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La formule donne l'effectif d'un groupe : ne pas oublier de doubler.",
-    "en": "The formula gives the size of one group: do not forget to double it.",
-    "de": "Die Formel liefert die Größe einer Gruppe: Verdoppeln nicht vergessen."
+    "fr": "La formule donne l'effectif d'un groupe : ne pas oublier de doubler. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The formula gives the size of one group: do not forget to double it. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Formel liefert die Größe einer Gruppe: Verdoppeln nicht vergessen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "On veut réduire un taux d'échec de 20 % à 10 % (α = 5 %, puissance 80 %, z_2β = 0,842, deux groupes égaux). Quel est le nombre total de patients à inclure ?",
@@ -2650,7 +2777,8 @@
     "fr": "π = 0,15 ; 1,96 × √(2 × 0,15 × 0,85) = 0,990 ; 0,842 × √(0,16 + 0,09) = 0,421 ; n = 1,411² / 0,1² ≈ 199 → 200 par groupe, 400 au total.",
     "en": "π = 0.15; 1.96 × √(2 × 0.15 × 0.85) = 0.990; 0.842 × √(0.16 + 0.09) = 0.421; n = 1.411² / 0.1² ≈ 199 → 200 per group, 400 in total.",
     "de": "π = 0,15; 1,96 × √(2 × 0,15 × 0,85) = 0,990; 0,842 × √(0,16 + 0,09) = 0,421; n = 1,411² / 0,1² ≈ 199 → 200 pro Gruppe, 400 insgesamt."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0022",
@@ -2663,73 +2791,76 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Phase III = preuve comparative d'efficacité chez les malades.",
-    "en": "Phase III = comparative proof of efficacy in patients.",
-    "de": "Phase III = vergleichender Wirksamkeitsnachweis an Kranken."
+    "fr": "Phase III : comparaison randomisée chez des malades, avec consentement ; le comparateur est le traitement de référence s'il existe. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Phase III: randomised comparison in patients, with consent; the comparator is the reference treatment if one exists. Answer derived from the course (no worked answer in the book).",
+    "de": "Phase III: randomisierter Vergleich an Kranken, mit Einwilligung; Vergleich mit der Standardbehandlung, falls es eine gibt. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Un essai de phase III :",
-    "en": "A phase III trial:",
-    "de": "Eine Phase-III-Studie:"
+    "fr": "Quelles affirmations sur les phases du développement d'un médicament sont exactes ?",
+    "en": "Which statements about the phases of drug development are correct?",
+    "de": "Welche Aussagen über die Phasen der Arzneimittelentwicklung sind richtig?"
    },
    "options": [
     {
-     "fr": "compare le nouveau médicament au traitement de référence ou à un placebo",
-     "en": "compares the new drug with the reference treatment or a placebo",
-     "de": "vergleicht das neue Arzneimittel mit der Referenzbehandlung oder einem Placebo"
+     "fr": "La phase I étudie surtout la tolérance, souvent chez des volontaires sains",
+     "en": "Phase I mainly studies tolerance, often in healthy volunteers",
+     "de": "Phase I untersucht vor allem die Verträglichkeit, oft an gesunden Freiwilligen"
     },
     {
-     "fr": "est mené chez des volontaires sains",
-     "en": "is run in healthy volunteers",
-     "de": "wird an gesunden Freiwilligen durchgeführt"
+     "fr": "La phase II cherche la dose et les premiers signes d'efficacité",
+     "en": "Phase II looks for the dose and the first signs of efficacy",
+     "de": "Phase II sucht die Dosis und erste Wirksamkeitshinweise"
     },
     {
-     "fr": "peut se passer du consentement des participants",
-     "en": "can do without the participants' consent",
-     "de": "kommt ohne Einwilligung der Teilnehmenden aus"
+     "fr": "La phase III, comparative, apporte la preuve d'efficacité face au traitement de référence ou à un placebo",
+     "en": "Phase III, comparative, provides proof of efficacy against the reference treatment or a placebo",
+     "de": "Die vergleichende Phase III erbringt den Wirksamkeitsnachweis gegenüber der Standardbehandlung oder einem Placebo"
     },
     {
-     "fr": "utilise obligatoirement un placebo",
-     "en": "must use a placebo",
-     "de": "muss ein Placebo verwenden"
+     "fr": "Le consentement des participants n'est exigé qu'en phase I",
+     "en": "Participants' consent is required only in phase I",
+     "de": "Die Einwilligung der Teilnehmenden ist nur in Phase I erforderlich"
     },
     {
-     "fr": "inclut en général un grand nombre de malades",
-     "en": "usually includes a large number of patients",
-     "de": "schließt meist eine große Zahl Kranker ein"
+     "fr": "La phase IV suit le médicament après sa mise sur le marché",
+     "en": "Phase IV follows the drug after marketing",
+     "de": "Phase IV begleitet das Arzneimittel nach der Zulassung"
     }
    ],
    "correct": [
     0,
+    1,
+    2,
     4
    ],
    "why": [
     {
-     "fr": "C'est sa définition.",
-     "en": "That is its definition.",
-     "de": "Das ist ihre Definition."
+     "fr": "Premières administrations à l'homme.",
+     "en": "First administrations to humans.",
+     "de": "Erste Anwendungen am Menschen."
     },
     {
-     "fr": "Cela concerne la phase I.",
-     "en": "That applies to phase I.",
-     "de": "Das betrifft Phase I."
+     "fr": "Petits effectifs de malades.",
+     "en": "Small numbers of patients.",
+     "de": "Kleine Patientenzahlen."
     },
     {
-     "fr": "Le consentement est toujours requis.",
-     "en": "Consent is always required.",
-     "de": "Die Einwilligung ist immer erforderlich."
+     "fr": "Grand essai randomisé chez des malades.",
+     "en": "Large randomised trial in patients.",
+     "de": "Große randomisierte Studie an Kranken."
     },
     {
-     "fr": "S'il existe un traitement de référence, c'est lui le comparateur.",
-     "en": "If a reference treatment exists, it is the comparator.",
-     "de": "Gibt es eine Referenzbehandlung, ist sie der Vergleich."
+     "fr": "Le consentement éclairé est requis à toutes les phases.",
+     "en": "Informed consent is required at every phase.",
+     "de": "Die informierte Einwilligung ist in allen Phasen nötig."
     },
     {
-     "fr": "Souvent plusieurs centaines à plusieurs milliers.",
-     "en": "Often several hundred to several thousand.",
-     "de": "Oft mehrere Hundert bis mehrere Tausend."
+     "fr": "Pharmacovigilance, effets rares.",
+     "en": "Pharmacovigilance, rare effects.",
+     "de": "Pharmakovigilanz, seltene Wirkungen."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0023",
@@ -2742,9 +2873,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "|z| dépasse 1,96 mais pas 2,576 : significatif à 5 %, pas à 1 %.",
-    "en": "|z| exceeds 1.96 but not 2.576: significant at 5 %, not at 1 %.",
-    "de": "|z| übersteigt 1,96, aber nicht 2,576: signifikant auf 5 %, nicht auf 1 %."
+    "fr": "|z| dépasse 1,96 mais pas 2,576 : significatif à 5 %, pas à 1 %. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "|z| exceeds 1.96 but not 2.576: significant at 5 %, not at 1 %. Answer derived from the course (no worked answer in the book).",
+    "de": "|z| übersteigt 1,96, aber nicht 2,576: signifikant auf 5 %, nicht auf 1 %. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Dans un essai, on observe 40 échecs sur 200 patients dans un groupe et 22 sur 200 dans l'autre. Calculez l'écart réduit z de la comparaison des deux proportions.",
@@ -2758,7 +2889,8 @@
     "fr": "p₁ = 0,20 ; p₂ = 0,11 ; π = 62/400 = 0,155 ; z = 0,09 / √(0,155 × 0,845 × 2/200) = 0,09 / 0,0362 ≈ 2,49.",
     "en": "p₁ = 0.20; p₂ = 0.11; π = 62/400 = 0.155; z = 0.09 / √(0.155 × 0.845 × 2/200) = 0.09 / 0.0362 ≈ 2.49.",
     "de": "p₁ = 0,20; p₂ = 0,11; π = 62/400 = 0,155; z = 0,09 / √(0,155 × 0,845 × 2/200) = 0,09 / 0,0362 ≈ 2,49."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0024",
@@ -2771,63 +2903,64 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Distinguer le constat (échantillon) de la conclusion (population).",
-    "en": "Distinguish the observation (sample) from the conclusion (population).",
-    "de": "Feststellung (Stichprobe) und Schluss (Population) unterscheiden."
+    "fr": "Distinguer le constat sur l'échantillon (18 % ≠ 21 %) de la conclusion sur les populations. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Distinguish the observation in the sample (18 % ≠ 21 %) from the conclusion about populations. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Feststellung in der Stichprobe (18 % ≠ 21 %) vom Schluss auf die Populationen unterscheiden. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Un essai randomisé observe 7 % de complications avec une nouvelle mesure et 8 % sans elle ; le test donne |z| = 0,4. Que peut-on dire ?",
-    "en": "A randomised trial observes 7 % complications with a new measure and 8 % without; the test gives |z| = 0.4. What can be said?",
-    "de": "Eine randomisierte Studie beobachtet 7 % Komplikationen mit einer neuen Maßnahme und 8 % ohne; der Test ergibt |z| = 0,4. Was lässt sich sagen?"
+    "fr": "Dans un essai, 18 % de récidives sous traitement A et 21 % sous traitement B (150 patients par bras) ; |z| ≈ 0,66. Quelles affirmations sont exactes ?",
+    "en": "In a trial, 18 % relapses on treatment A and 21 % on treatment B (150 patients per arm); |z| ≈ 0.66. Which statements are correct?",
+    "de": "In einer Studie 18 % Rückfälle unter Behandlung A und 21 % unter B (150 Patienten pro Arm); |z| ≈ 0,66. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "Les proportions observées sont différentes",
-     "en": "The observed proportions are different",
-     "de": "Die beobachteten Anteile sind verschieden"
+     "fr": "Le résultat est compatible avec l'absence de différence entre les risques",
+     "en": "The result is compatible with no difference between the risks",
+     "de": "Das Ergebnis ist mit fehlendem Unterschied der Risiken vereinbar"
     },
     {
-     "fr": "On ne peut pas conclure que les risques diffèrent",
-     "en": "It cannot be concluded that the risks differ",
-     "de": "Man kann nicht schließen, dass die Risiken verschieden sind"
+     "fr": "On a démontré que A et B sont équivalents",
+     "en": "A and B have been shown to be equivalent",
+     "de": "Es wurde gezeigt, dass A und B gleichwertig sind"
     },
     {
-     "fr": "La mesure est inefficace",
-     "en": "The measure is ineffective",
-     "de": "Die Maßnahme ist unwirksam"
+     "fr": "Un essai beaucoup plus grand pourrait rendre significative une différence de cette taille",
+     "en": "A much larger trial could make a difference of this size significant",
+     "de": "Eine viel größere Studie könnte einen Unterschied dieser Größe signifikant machen"
     },
     {
-     "fr": "La mesure prévient les complications",
-     "en": "The measure prevents complications",
-     "de": "Die Maßnahme verhindert Komplikationen"
+     "fr": "p < 0,05",
+     "en": "p < 0.05",
+     "de": "p < 0,05"
     }
    ],
    "correct": [
     0,
-    1
+    2
    ],
    "why": [
     {
-     "fr": "Simple constat sur l'échantillon.",
-     "en": "A plain observation on the sample.",
-     "de": "Bloße Feststellung an der Stichprobe."
+     "fr": "|z| < 1,96 : H₀ non rejetée.",
+     "en": "|z| < 1.96: H₀ not rejected.",
+     "de": "|z| < 1,96: H₀ nicht verworfen."
     },
     {
-     "fr": "|z| < 1,96 : H₀ n'est pas rejetée.",
-     "en": "|z| < 1.96: H₀ is not rejected.",
-     "de": "|z| < 1,96: H₀ wird nicht verworfen."
+     "fr": "Ne pas rejeter H₀ ne la démontre pas.",
+     "en": "Not rejecting H₀ does not prove it.",
+     "de": "H₀ nicht zu verwerfen beweist sie nicht."
     },
     {
-     "fr": "Ne pas rejeter H₀ ne la démontre pas ; la puissance était peut-être insuffisante.",
-     "en": "Not rejecting H₀ does not prove it; power may have been insufficient.",
-     "de": "H₀ nicht zu verwerfen beweist sie nicht; die Power war vielleicht zu gering."
+     "fr": "z croît comme √n à écart égal.",
+     "en": "For the same gap, z grows like √n.",
+     "de": "Bei gleichem Unterschied wächst z wie √n."
     },
     {
-     "fr": "Aucune différence significative n'est montrée.",
-     "en": "No significant difference is shown.",
-     "de": "Kein signifikanter Unterschied ist gezeigt."
+     "fr": "0,66 < 1,96.",
+     "en": "0.66 < 1.96.",
+     "de": "0,66 < 1,96."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0025",
@@ -2840,35 +2973,40 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Recul = suivi théorique ; participation = suivi réel.",
-    "en": "Potential follow-up = theoretical; participation = actual.",
-    "de": "Mögliche Nachbeobachtung = theoretisch; Teilnahme = tatsächlich."
+    "fr": "Recul = suivi possible jusqu'à la date de point ; participation = suivi réel ; perdu de vue = dernières nouvelles avant la date de point. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Potential follow-up = possible follow-up up to the cut-off date; participation = actual follow-up; lost to follow-up = last news before the cut-off date. Answer derived from the course (no worked answer in the book).",
+    "de": "Mögliche Nachbeobachtung = bis zum Stichtag; Teilnahmezeit = tatsächliche Beobachtung; Lost to follow-up = letzte Nachricht vor dem Stichtag. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Étude de survie : inclusion du patient le 1ᵉʳ mars 2020, date de point le 1ᵉʳ mars 2023. Le patient est vu vivant pour la dernière fois le 1ᵉʳ juin 2022, puis on n'a plus de nouvelles.",
-    "en": "Survival study: patient included on 1 March 2020, cut-off date 1 March 2023. The patient is last seen alive on 1 June 2022, then there is no further news.",
-    "de": "Überlebensstudie: Einschluss des Patienten am 1. März 2020, Stichtag 1. März 2023. Der Patient wird zuletzt am 1. Juni 2022 lebend gesehen, danach gibt es keine Nachricht mehr."
+    "fr": "Date de point : 1ᵉʳ janvier 2024. Le patient X, inclus le 1ᵉʳ janvier 2021, décède le 1ᵉʳ juillet 2022. Le patient Y, inclus le 1ᵉʳ janvier 2022, est vu vivant le 1ᵉʳ janvier 2024.",
+    "en": "Cut-off date: 1 January 2024. Patient X, included on 1 January 2021, dies on 1 July 2022. Patient Y, included on 1 January 2022, is seen alive on 1 January 2024.",
+    "de": "Stichtag: 1. Januar 2024. Patient X, eingeschlossen am 1. Januar 2021, stirbt am 1. Juli 2022. Patient Y, eingeschlossen am 1. Januar 2022, wird am 1. Januar 2024 lebend gesehen."
    },
    "options": [
     {
-     "fr": "Son recul est de 36 mois",
-     "en": "His potential follow-up is 36 months",
-     "de": "Seine mögliche Nachbeobachtung beträgt 36 Monate"
+     "fr": "Le recul de X est de 36 mois",
+     "en": "X's potential follow-up (recul) is 36 months",
+     "de": "Die mögliche Nachbeobachtung von X beträgt 36 Monate"
     },
     {
-     "fr": "Son temps de participation est de 27 mois",
-     "en": "His participation time is 27 months",
-     "de": "Seine Teilnahmezeit beträgt 27 Monate"
+     "fr": "Le temps de participation de X est de 18 mois",
+     "en": "X's participation time is 18 months",
+     "de": "Die Teilnahmezeit von X beträgt 18 Monate"
     },
     {
-     "fr": "C'est un perdu de vue",
-     "en": "He is lost to follow-up",
-     "de": "Er ist aus den Augen verloren"
+     "fr": "Y est un exclu vivant",
+     "en": "Y is withdrawn alive",
+     "de": "Y ist lebend ausgeschieden"
     },
     {
-     "fr": "C'est un exclu vivant",
-     "en": "He is withdrawn alive",
-     "de": "Er ist lebend ausgeschieden"
+     "fr": "Y est un perdu de vue",
+     "en": "Y is lost to follow-up",
+     "de": "Y ist Lost to follow-up"
+    },
+    {
+     "fr": "X est un perdu de vue",
+     "en": "X is lost to follow-up",
+     "de": "X ist Lost to follow-up"
     }
    ],
    "correct": [
@@ -2878,26 +3016,32 @@
    ],
    "why": [
     {
-     "fr": "De la date d'origine à la date de point.",
-     "en": "From the origin date to the cut-off.",
-     "de": "Vom Ausgangsdatum bis zum Stichtag."
+     "fr": "De l'origine à la date de point, même s'il est décédé avant.",
+     "en": "From origin to cut-off date, even if he died earlier.",
+     "de": "Vom Ausgangsdatum bis zum Stichtag, auch wenn er früher starb."
     },
     {
-     "fr": "De l'inclusion aux dernières nouvelles.",
-     "en": "From inclusion to the last news.",
-     "de": "Vom Einschluss bis zur letzten Nachricht."
+     "fr": "De l'inclusion au décès.",
+     "en": "From inclusion to death.",
+     "de": "Vom Einschluss bis zum Tod."
     },
     {
-     "fr": "Dernières nouvelles antérieures à la date de point.",
-     "en": "Last news predates the cut-off.",
-     "de": "Letzte Nachricht vor dem Stichtag."
+     "fr": "Vivant à la date de point.",
+     "en": "Alive at the cut-off date.",
+     "de": "Am Stichtag lebend."
     },
     {
-     "fr": "Il faudrait le savoir vivant à la date de point.",
-     "en": "He would have to be known alive at the cut-off.",
-     "de": "Er müsste am Stichtag als lebend bekannt sein."
+     "fr": "On a de ses nouvelles à la date de point.",
+     "en": "There is news of him at the cut-off date.",
+     "de": "Am Stichtag gibt es Nachricht von ihm."
+    },
+    {
+     "fr": "Son décès est connu : il n'est pas perdu de vue.",
+     "en": "His death is known: he is not lost to follow-up.",
+     "de": "Sein Tod ist bekannt: Er ist nicht verloren."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-26-0026",
@@ -2910,16 +3054,445 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "α et β sont des probabilités de décision sachant la réalité, non des probabilités de la réalité sachant la décision.",
-    "en": "α and β are probabilities of the decision given reality, not probabilities of reality given the decision.",
-    "de": "α und β sind Wahrscheinlichkeiten der Entscheidung bei gegebener Wirklichkeit, nicht der Wirklichkeit bei gegebener Entscheidung."
+    "fr": "α est une probabilité de décision sachant la réalité (H₀ vraie). Ce n'est pas la probabilité que le traitement soit inefficace une fois le résultat connu. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "α is a decision probability given reality (H₀ true). It is not the probability that the treatment is ineffective once the result is known. Answer derived from the course (no worked answer in the book).",
+    "de": "α ist eine Entscheidungswahrscheinlichkeit bei gegebener Wirklichkeit (H₀ wahr). Es ist nicht die Wahrscheinlichkeit, dass die Behandlung nach bekanntem Ergebnis unwirksam ist. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "statement": {
-    "fr": "Un essai est conçu avec α = 5 % et une puissance de 95 %. Si H₀ est rejetée, on peut affirmer qu'il y a 95 % de chances que le traitement soit réellement efficace.",
-    "en": "A trial is designed with α = 5 % and 95 % power. If H₀ is rejected, one may state that there is a 95 % chance that the treatment really works.",
-    "de": "Eine Studie ist mit α = 5 % und 95 % Power geplant. Wird H₀ verworfen, darf man behaupten, dass die Behandlung mit 95 % Wahrscheinlichkeit wirklich wirkt."
+    "fr": "Avec α = 5 %, si le traitement testé est en réalité sans effet, environ un essai sur vingt conclura à tort à une différence significative.",
+    "en": "With α = 5 %, if the tested treatment actually has no effect, about one trial in twenty will wrongly conclude there is a significant difference.",
+    "de": "Mit α = 5 % wird, wenn die geprüfte Behandlung in Wirklichkeit wirkungslos ist, etwa eine von zwanzig Studien fälschlich einen signifikanten Unterschied finden."
    },
-   "answer": false
+   "answer": true,
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-26-0027",
+   "chapter": {
+    "fr": "Évaluer un test diagnostique : sensibilité et spécificité",
+    "en": "Evaluating a diagnostic test: sensitivity and specificity",
+    "de": "Einen diagnostischen Test bewerten: Sensitivität und Spezifität"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "derived": true,
+   "statement": {
+    "fr": "Un test dont la probabilité d'être positif est la même chez les malades et chez les non-malades n'apporte aucune information diagnostique.",
+    "en": "A test whose probability of being positive is the same in diseased and non-diseased people brings no diagnostic information.",
+    "de": "Ein Test, der bei Kranken und Nichtkranken mit derselben Wahrscheinlichkeit positiv ist, liefert keine diagnostische Information."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Le résultat est alors indépendant de la maladie : P(M | T⁺) = P(M). Un test utile doit rendre P(M | T⁺) supérieure à la prévalence. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The result is then independent of the disease: P(M | T⁺) = P(M). A useful test must make P(M | T⁺) higher than the prevalence. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Ergebnis ist dann unabhängig von der Krankheit: P(M | T⁺) = P(M). Ein nützlicher Test muss P(M | T⁺) über die Prävalenz heben. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-26-0028",
+   "chapter": {
+    "fr": "Valeurs prédictives et prévalence",
+    "en": "Predictive values and prevalence",
+    "de": "Prädiktive Werte und Prävalenz"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "prompt": {
+    "fr": "Prévalence 5 %, Se = 0,80, Sp = 0,90. Sur 1 000 personnes testées, quelle proportion des tests positifs sont des faux positifs ?",
+    "en": "Prevalence 5 %, Se = 0.80, Sp = 0.90. Among 1,000 people tested, what proportion of the positive tests are false positives?",
+    "de": "Prävalenz 5 %, Se = 0,80, Sp = 0,90. Welcher Anteil der positiven Tests ist bei 1 000 Getesteten falsch positiv?"
+   },
+   "answer": 0.704,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "50 malades → 40 VP ; 950 sains → 95 FP. FP/(VP + FP) = 95/135 ≈ 0,70 (= 1 − VPP).",
+    "en": "50 diseased → 40 TP; 950 healthy → 95 FP. FP/(TP + FP) = 95/135 ≈ 0.70 (= 1 − PPV).",
+    "de": "50 Kranke → 40 RP; 950 Gesunde → 95 FP. FP/(RP + FP) = 95/135 ≈ 0,70 (= 1 − PPW)."
+   },
+   "explain": {
+    "fr": "Ne pas confondre avec la proportion de faux positifs chez les sains (1 − Sp = 0,10) ou dans toute la population (95/1 000). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Do not confuse with the proportion of false positives among the healthy (1 − Sp = 0.10) or in the whole population (95/1,000). Answer derived from the course (no worked answer in the book).",
+    "de": "Nicht verwechseln mit dem Anteil falsch Positiver bei Gesunden (1 − Sp = 0,10) oder in der ganzen Bevölkerung (95/1 000). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-26-0029",
+   "chapter": {
+    "fr": "Les enquêtes épidémiologiques",
+    "en": "Epidemiological studies",
+    "de": "Epidemiologische Studien"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "derived": true,
+   "stem": {
+    "fr": "On veut étudier l'effet d'une exposition professionnelle sur plusieurs maladies à l'aide d'une cohorte suivie pendant 15 ans.",
+    "en": "One wants to study the effect of an occupational exposure on several diseases with a cohort followed for 15 years.",
+    "de": "Man will die Wirkung einer beruflichen Exposition auf mehrere Krankheiten mit einer 15 Jahre lang verfolgten Kohorte untersuchen."
+   },
+   "options": [
+    {
+     "fr": "Une même cohorte permet d'étudier plusieurs maladies liées à l'exposition",
+     "en": "A single cohort allows several diseases linked to the exposure to be studied",
+     "de": "Eine einzige Kohorte erlaubt es, mehrere mit der Exposition verbundene Krankheiten zu untersuchen"
+    },
+    {
+     "fr": "L'étude sera rapide et peu coûteuse",
+     "en": "The study will be quick and cheap",
+     "de": "Die Studie wird schnell und günstig sein"
+    },
+    {
+     "fr": "Des sujets peuvent être perdus de vue ou changer d'habitudes pendant le suivi",
+     "en": "Subjects may be lost to follow-up or change habits during follow-up",
+     "de": "Personen können verloren gehen oder ihre Gewohnheiten während der Beobachtung ändern"
+    },
+    {
+     "fr": "Elle permet de calculer l'incidence de chaque maladie chez les exposés et les non-exposés",
+     "en": "It allows the incidence of each disease to be computed in exposed and unexposed subjects",
+     "de": "Sie erlaubt die Berechnung der Inzidenz jeder Krankheit bei Exponierten und Nichtexponierten"
+    },
+    {
+     "fr": "C'est le schéma le plus efficace pour une maladie rare à très long délai d'apparition",
+     "en": "It is the most efficient design for a rare disease with a very long latency",
+     "de": "Sie ist das effizienteste Design für eine seltene Krankheit mit sehr langer Latenz"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "On part de l'exposition, on observe toutes les maladies qui surviennent.",
+     "en": "Starting from the exposure, every disease that occurs is observed.",
+     "de": "Von der Exposition ausgehend beobachtet man alle auftretenden Krankheiten."
+    },
+    {
+     "fr": "Long suivi, coûts élevés.",
+     "en": "Long follow-up, high costs.",
+     "de": "Lange Beobachtung, hohe Kosten."
+    },
+    {
+     "fr": "Inconvénients classiques d'un suivi long.",
+     "en": "Classic drawbacks of long follow-up.",
+     "de": "Typische Nachteile langer Beobachtung."
+    },
+    {
+     "fr": "Les sujets sont suivis depuis un état indemne.",
+     "en": "Subjects are followed from a disease-free state.",
+     "de": "Die Personen werden ab einem gesunden Zustand verfolgt."
+    },
+    {
+     "fr": "On préfère alors une enquête cas-témoins.",
+     "en": "A case-control study is preferred then.",
+     "de": "Dann bevorzugt man eine Fall-Kontroll-Studie."
+    }
+   ],
+   "explain": {
+    "fr": "Cohorte : incidences et RR mesurables, plusieurs maladies étudiables ; mais longue, chère, avec des perdus de vue. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Cohort: incidences and RR measurable, several diseases studied; but long, costly, with losses to follow-up. Answer derived from the course (no worked answer in the book).",
+    "de": "Kohorte: Inzidenzen und RR messbar, mehrere Krankheiten untersuchbar; aber lang, teuer, mit Ausfällen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-26-0030",
+   "chapter": {
+    "fr": "Mesurer l'association : risque relatif et dérivés",
+    "en": "Measuring association: relative risk and related measures",
+    "de": "Assoziation messen: relatives Risiko und verwandte Maße"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "derived": true,
+   "stem": {
+    "fr": "Cohorte : 24 malades sur 200 exposés, 12 malades sur 300 non-exposés.",
+    "en": "Cohort: 24 cases among 200 exposed, 12 cases among 300 unexposed.",
+    "de": "Kohorte: 24 Erkrankte unter 200 Exponierten, 12 unter 300 Nichtexponierten."
+   },
+   "options": [
+    {
+     "fr": "Le risque relatif vaut 3",
+     "en": "The relative risk is 3",
+     "de": "Das relative Risiko beträgt 3"
+    },
+    {
+     "fr": "L'exposition augmente le risque de 3 points de pourcentage",
+     "en": "Exposure raises the risk by 3 percentage points",
+     "de": "Die Exposition erhöht das Risiko um 3 Prozentpunkte"
+    },
+    {
+     "fr": "La différence de risque est de 8 malades pour 100 exposés",
+     "en": "The risk difference is 8 cases per 100 exposed",
+     "de": "Die Risikodifferenz beträgt 8 Erkrankte pro 100 Exponierte"
+    },
+    {
+     "fr": "Le RR est calculable car les groupes ont été constitués selon l'exposition",
+     "en": "The RR can be computed because the groups were formed by exposure",
+     "de": "Das RR ist berechenbar, weil die Gruppen nach Exposition gebildet wurden"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "0,12 / 0,04 = 3.",
+     "en": "0.12 / 0.04 = 3.",
+     "de": "0,12 / 0,04 = 3."
+    },
+    {
+     "fr": "Le risque est multiplié par 3 ; l'écart absolu est 8 points.",
+     "en": "The risk is multiplied by 3; the absolute gap is 8 points.",
+     "de": "Das Risiko wird mit 3 multipliziert; der absolute Unterschied beträgt 8 Punkte."
+    },
+    {
+     "fr": "0,12 − 0,04 = 0,08.",
+     "en": "0.12 − 0.04 = 0.08.",
+     "de": "0,12 − 0,04 = 0,08."
+    },
+    {
+     "fr": "Cohorte : risques mesurables dans chaque groupe.",
+     "en": "Cohort: risks measurable in each group.",
+     "de": "Kohorte: Risiken in jeder Gruppe messbar."
+    }
+   ],
+   "explain": {
+    "fr": "RR = rapport des risques (multiplicatif) ; différence de risque = écart absolu. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "RR = ratio of risks (multiplicative); risk difference = absolute gap. Answer derived from the course (no worked answer in the book).",
+    "de": "RR = Quotient der Risiken (multiplikativ); Risikodifferenz = absoluter Unterschied. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-26-0031",
+   "chapter": {
+    "fr": "Mesurer l'association : risque relatif et dérivés",
+    "en": "Measuring association: relative risk and related measures",
+    "de": "Assoziation messen: relatives Risiko und verwandte Maße"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "prompt": {
+    "fr": "Âge d'apparition d'une complication (loi normale, variances supposées égales) : 30 ± 6 ans chez 25 patients d'un groupe, 36 ± 8 ans chez 9 patients d'un autre. Calculez |t| du test de Student.",
+    "en": "Age at onset of a complication (normal distribution, variances assumed equal): 30 ± 6 years in 25 patients of one group, 36 ± 8 years in 9 patients of another. Compute |t| of Student's test.",
+    "de": "Alter bei Auftreten einer Komplikation (Normalverteilung, gleiche Varianzen angenommen): 30 ± 6 Jahre bei 25 Patienten einer Gruppe, 36 ± 8 Jahre bei 9 Patienten einer anderen. Berechnen Sie |t| des Student-Tests."
+   },
+   "answer": 2.35,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Variance commune s² = (24 × 36 + 8 × 64)/32 = 43 ; t = 6 / √(43 × (1/25 + 1/9)) = 6/2,549 ≈ 2,35 avec 32 ddl (seuil 5 % : 2,04) : différence significative.",
+    "en": "Pooled variance s² = (24 × 36 + 8 × 64)/32 = 43; t = 6 / √(43 × (1/25 + 1/9)) = 6/2.549 ≈ 2.35 with 32 df (5 % threshold: 2.04): significant difference.",
+    "de": "Gemeinsame Varianz s² = (24 × 36 + 8 × 64)/32 = 43; t = 6 / √(43 × (1/25 + 1/9)) = 6/2,549 ≈ 2,35 mit 32 FG (Schwelle 5 %: 2,04): signifikanter Unterschied."
+   },
+   "explain": {
+    "fr": "Un groupe de moins de 30 sujets : pas d'écart réduit, mais Student avec variance commune et n₁ + n₂ − 2 ddl. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "One group under 30 subjects: no z test, but Student's test with pooled variance and n₁ + n₂ − 2 df. Answer derived from the course (no worked answer in the book).",
+    "de": "Eine Gruppe unter 30 Personen: kein z-Test, sondern Student-Test mit gemeinsamer Varianz und n₁ + n₂ − 2 FG. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-26-0032",
+   "chapter": {
+    "fr": "L'essai thérapeutique : principes et puissance",
+    "en": "The therapeutic trial: principles and power",
+    "de": "Die Therapiestudie: Prinzipien und Power"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "prompt": {
+    "fr": "Essai sur une mesure continue : σ = 20, différence attendue δ = 10, α = 5 % (z = 1,96), 50 patients par groupe. Quelle puissance obtient-on ? (P(Z < 0,54) = 0,705)",
+    "en": "Trial on a continuous measure: σ = 20, expected difference δ = 10, α = 5 % (z = 1.96), 50 patients per group. What power is obtained? (P(Z < 0.54) = 0.705)",
+    "de": "Studie mit stetiger Messgröße: σ = 20, erwarteter Unterschied δ = 10, α = 5 % (z = 1,96), 50 Patienten pro Gruppe. Welche Power ergibt sich? (P(Z < 0,54) = 0,705)"
+   },
+   "answer": 0.705,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "(z_α + z_2β)² = n δ² / (2σ²) = 50 × 100 / 800 = 6,25 ⇒ z_α + z_2β = 2,5 ⇒ z_2β = 0,54 ; β = P(Z > 0,54) ≈ 0,295 ; puissance ≈ 0,705.",
+    "en": "(z_α + z_2β)² = n δ² / (2σ²) = 50 × 100 / 800 = 6.25 ⇒ z_α + z_2β = 2.5 ⇒ z_2β = 0.54; β = P(Z > 0.54) ≈ 0.295; power ≈ 0.705.",
+    "de": "(z_α + z_2β)² = n δ² / (2σ²) = 50 × 100 / 800 = 6,25 ⇒ z_α + z_2β = 2,5 ⇒ z_2β = 0,54; β = P(Z > 0,54) ≈ 0,295; Power ≈ 0,705."
+   },
+   "explain": {
+    "fr": "La formule du nombre de sujets, lue à l'envers avec n imposé, donne la puissance réellement atteinte. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The sample-size formula, read backwards with n fixed, gives the power actually achieved. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Fallzahlformel, rückwärts gelesen mit festem n, liefert die tatsächlich erreichte Power. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-26-0033",
+   "chapter": {
+    "fr": "Analyser et conclure un essai",
+    "en": "Analysing and concluding a trial",
+    "de": "Eine Studie auswerten und Schlüsse ziehen"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "stem": {
+    "fr": "Essai à deux bras de 200 patients. Bras A : 160 sans complication, 25 complications mineures, 15 graves. Bras B : 150, 20 et 30. On calcule χ² ≈ 5,88.",
+    "en": "Two-arm trial with 200 patients per arm. Arm A: 160 without complication, 25 minor complications, 15 serious. Arm B: 150, 20 and 30. χ² ≈ 5.88 is computed.",
+    "de": "Zweiarmige Studie mit 200 Patienten pro Arm. Arm A: 160 ohne Komplikation, 25 leichte, 15 schwere Komplikationen. Arm B: 150, 20 und 30. Berechnet wird χ² ≈ 5,88."
+   },
+   "options": [
+    {
+     "fr": "C'est un test d'homogénéité (ou d'indépendance) du χ²",
+     "en": "It is a χ² test of homogeneity (or independence)",
+     "de": "Es ist ein χ²-Homogenitäts- (oder Unabhängigkeits-)Test"
+    },
+    {
+     "fr": "Le test a 2 degrés de liberté",
+     "en": "The test has 2 degrees of freedom",
+     "de": "Der Test hat 2 Freiheitsgrade"
+    },
+    {
+     "fr": "On rejette H₀ au risque 5 %",
+     "en": "H₀ is rejected at the 5 % risk",
+     "de": "H₀ wird auf dem 5-%-Niveau verworfen"
+    },
+    {
+     "fr": "C'est un test d'ajustement",
+     "en": "It is a goodness-of-fit test",
+     "de": "Es ist ein Anpassungstest"
+    },
+    {
+     "fr": "Tous les effectifs théoriques sont au moins égaux à 5",
+     "en": "All theoretical counts are at least 5",
+     "de": "Alle theoretischen Häufigkeiten sind mindestens 5"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Deux groupes comparés sur une variable à 3 modalités.",
+     "en": "Two groups compared on a 3-category variable.",
+     "de": "Zwei Gruppen werden bei einer Variablen mit 3 Ausprägungen verglichen."
+    },
+    {
+     "fr": "(2 − 1)(3 − 1) = 2.",
+     "en": "(2 − 1)(3 − 1) = 2.",
+     "de": "(2 − 1)(3 − 1) = 2."
+    },
+    {
+     "fr": "5,88 < 5,99 : non-rejet, de justesse.",
+     "en": "5.88 < 5.99: not rejected, narrowly.",
+     "de": "5,88 < 5,99: knapp nicht verworfen."
+    },
+    {
+     "fr": "Pas de répartition théorique fixée d'avance.",
+     "en": "No theoretical distribution fixed in advance.",
+     "de": "Keine vorab festgelegte theoretische Verteilung."
+    },
+    {
+     "fr": "Théoriques : 155 ; 22,5 ; 22,5 par bras.",
+     "en": "Theoretical: 155; 22.5; 22.5 per arm.",
+     "de": "Theoretisch: 155; 22,5; 22,5 pro Arm."
+    }
+   ],
+   "explain": {
+    "fr": "Comparer au bon seuil : 2 ddl ⇒ 5,99 à 5 % ; un χ² de 5,88 ne suffit pas. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Compare with the right threshold: 2 df ⇒ 5.99 at 5 %; a χ² of 5.88 is not enough. Answer derived from the course (no worked answer in the book).",
+    "de": "Mit der richtigen Schwelle vergleichen: 2 FG ⇒ 5,99 auf 5 %; ein χ² von 5,88 reicht nicht. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-26-0034",
+   "chapter": {
+    "fr": "Valeurs prédictives et prévalence",
+    "en": "Predictive values and prevalence",
+    "de": "Prädiktive Werte und Prävalenz"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "stem": {
+    "fr": "Un signe clinique est présent chez 45 des 60 malades et chez 12 des 90 non-malades d'une étude. On teste le lien entre le signe et la maladie.",
+    "en": "A clinical sign is present in 45 of 60 diseased and 12 of 90 non-diseased subjects in a study. The link between sign and disease is tested.",
+    "de": "Ein klinisches Zeichen liegt bei 45 von 60 Kranken und 12 von 90 Nichtkranken einer Studie vor. Der Zusammenhang zwischen Zeichen und Krankheit wird getestet."
+   },
+   "options": [
+    {
+     "fr": "H₀ : le signe est indépendant de la maladie",
+     "en": "H₀: the sign is independent of the disease",
+     "de": "H₀: Das Zeichen ist unabhängig von der Krankheit"
+    },
+    {
+     "fr": "La sensibilité du signe est 0,75",
+     "en": "The sensitivity of the sign is 0.75",
+     "de": "Die Sensitivität des Zeichens beträgt 0,75"
+    },
+    {
+     "fr": "L'écart réduit de la comparaison des deux proportions vaut environ 7,6",
+     "en": "The z statistic comparing the two proportions is about 7.6",
+     "de": "Der z-Wert des Vergleichs der beiden Anteile beträgt etwa 7,6"
+    },
+    {
+     "fr": "Pour conclure que le signe est plus fréquent chez les malades, on peut utiliser l'écart réduit en unilatéral",
+     "en": "To conclude that the sign is more frequent in the diseased, the one-sided z test can be used",
+     "de": "Um zu schließen, dass das Zeichen bei Kranken häufiger ist, kann man den einseitigen z-Test verwenden"
+    },
+    {
+     "fr": "H₀ : le signe est corrélé à la maladie",
+     "en": "H₀: the sign is correlated with the disease",
+     "de": "H₀: Das Zeichen korreliert mit der Krankheit"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "H₀ = absence de lien.",
+     "en": "H₀ = no link.",
+     "de": "H₀ = kein Zusammenhang."
+    },
+    {
+     "fr": "45/60.",
+     "en": "45/60.",
+     "de": "45/60."
+    },
+    {
+     "fr": "π = 57/150 = 0,38 ; z = (0,75 − 0,133)/√(0,38 × 0,62 × (1/60 + 1/90)) ≈ 7,6.",
+     "en": "π = 57/150 = 0.38; z = (0.75 − 0.133)/√(0.38 × 0.62 × (1/60 + 1/90)) ≈ 7.6.",
+     "de": "π = 57/150 = 0,38; z = (0,75 − 0,133)/√(0,38 × 0,62 × (1/60 + 1/90)) ≈ 7,6."
+    },
+    {
+     "fr": "Le χ² ne donne pas le sens ; l'écart réduit, si.",
+     "en": "The χ² does not give the direction; the z test does.",
+     "de": "χ² liefert keine Richtung; der z-Test schon."
+    },
+    {
+     "fr": "C'est l'hypothèse alternative.",
+     "en": "That is the alternative hypothesis.",
+     "de": "Das ist die Alternativhypothese."
+    }
+   ],
+   "explain": {
+    "fr": "Un même tableau sert à décrire le test (Se, Sp) et à tester sa liaison avec la maladie. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The same table serves to describe the test (Se, Sp) and to test its link with the disease. Answer derived from the course (no worked answer in the book).",
+    "de": "Dieselbe Tafel dient zur Beschreibung des Tests (Se, Sp) und zum Testen seines Zusammenhangs mit der Krankheit. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
   }
  ]
 }

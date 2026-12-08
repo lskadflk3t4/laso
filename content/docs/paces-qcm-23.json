@@ -779,75 +779,75 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Se demander d'abord : mots ou nombres ? Puis : ordre ou non, valeurs isolées ou intervalle.",
-    "en": "First ask: words or numbers? Then: ordered or not, isolated values or interval.",
-    "de": "Zuerst fragen: Wörter oder Zahlen? Dann: geordnet oder nicht, isolierte Werte oder Intervall."
+    "fr": "Le type de la variable décide du résumé : nominale → mode ; ordinale → mode, médiane ; quantitative → aussi moyenne, variance, box-plot. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The type of variable decides the summary: nominal → mode; ordinal → mode, median; quantitative → also mean, variance, box plot. Answer derived from the course (no worked answer in the book).",
+    "de": "Der Variablentyp bestimmt die Kennzahl: nominal → Modus; ordinal → Modus, Median; quantitativ → auch Mittelwert, Varianz, Boxplot. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Classez correctement ces variables.",
-    "en": "Classify these variables correctly.",
-    "de": "Ordnen Sie diese Variablen richtig ein."
+    "fr": "Quel résumé ou quel graphique convient à chaque variable ?",
+    "en": "Which summary or graph suits each variable?",
+    "de": "Welche Kennzahl oder Grafik passt zu welcher Variablen?"
    },
    "options": [
     {
-     "fr": "Le groupe sanguin ABO est une variable qualitative nominale",
-     "en": "ABO blood group is a nominal qualitative variable",
-     "de": "Die AB0-Blutgruppe ist eine nominale qualitative Variable"
+     "fr": "Groupe sanguin ABO : on peut en donner le mode",
+     "en": "ABO blood group: its mode can be given",
+     "de": "AB0-Blutgruppe: Man kann ihren Modus angeben"
     },
     {
-     "fr": "Le stade d'un cancer (I à IV) est une variable quantitative discrète",
-     "en": "Cancer stage (I to IV) is a discrete quantitative variable",
-     "de": "Das Krebsstadium (I bis IV) ist eine diskrete quantitative Variable"
+     "fr": "Stade d'un cancer (I à IV) : on peut en donner la médiane, puisque les stades se rangent",
+     "en": "Cancer stage (I to IV): its median can be given, since the stages can be ranked",
+     "de": "Krebsstadium (I bis IV): Man kann den Median angeben, da sich die Stadien ordnen lassen"
     },
     {
-     "fr": "La natrémie est une variable quantitative continue",
-     "en": "Serum sodium is a continuous quantitative variable",
-     "de": "Das Serumnatrium ist eine stetige quantitative Variable"
+     "fr": "Stade d'un cancer (I à IV) : sa moyenne a un sens, puisque les stades sont numérotés",
+     "en": "Cancer stage (I to IV): its mean is meaningful, since the stages are numbered",
+     "de": "Krebsstadium (I bis IV): Sein Mittelwert ist sinnvoll, da die Stadien nummeriert sind"
     },
     {
-     "fr": "Le nombre de grossesses est une variable quantitative discrète",
-     "en": "Number of pregnancies is a discrete quantitative variable",
-     "de": "Die Zahl der Schwangerschaften ist eine diskrete quantitative Variable"
+     "fr": "Natrémie : une boîte à moustaches convient",
+     "en": "Serum sodium: a box plot is suitable",
+     "de": "Serumnatrium: Ein Boxplot ist geeignet"
     },
     {
-     "fr": "Le statut fumeur / non-fumeur est une variable binaire",
-     "en": "Smoker / non-smoker status is a binary variable",
-     "de": "Der Status Raucher / Nichtraucher ist eine binäre Variable"
+     "fr": "Groupe sanguin ABO : une boîte à moustaches convient",
+     "en": "ABO blood group: a box plot is suitable",
+     "de": "AB0-Blutgruppe: Ein Boxplot ist geeignet"
     }
    ],
    "correct": [
     0,
-    2,
-    3,
-    4
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "Des modalités sans ordre.",
-     "en": "Categories with no order.",
-     "de": "Ausprägungen ohne Ordnung."
+     "fr": "Variable nominale : seule la modalité la plus fréquente a un sens.",
+     "en": "Nominal variable: only the most frequent category makes sense.",
+     "de": "Nominale Variable: Nur die häufigste Ausprägung ist sinnvoll."
     },
     {
-     "fr": "Ce sont des catégories ordonnées : variable qualitative ordinale.",
-     "en": "These are ordered categories: an ordinal qualitative variable.",
-     "de": "Es sind geordnete Kategorien: ordinale qualitative Variable."
+     "fr": "Variable qualitative ordinale : on peut ranger les sujets et trouver celui du milieu.",
+     "en": "Ordinal qualitative variable: subjects can be ranked and the middle one found.",
+     "de": "Ordinale qualitative Variable: Man kann die Personen ordnen und die mittlere finden."
     },
     {
-     "fr": "Toute valeur d'un intervalle est possible.",
-     "en": "Any value in an interval is possible.",
-     "de": "Jeder Wert eines Intervalls ist möglich."
+     "fr": "Les numéros ne sont que des étiquettes ordonnées : on ne les additionne pas.",
+     "en": "The numbers are only ordered labels: they are not added.",
+     "de": "Die Nummern sind nur geordnete Etiketten: Man addiert sie nicht."
     },
     {
-     "fr": "On compte : valeurs isolées.",
-     "en": "It is a count: isolated values.",
-     "de": "Man zählt: isolierte Werte."
+     "fr": "Variable quantitative continue : quartiles et médiane ont un sens.",
+     "en": "Continuous quantitative variable: quartiles and median make sense.",
+     "de": "Stetige quantitative Variable: Quartile und Median sind sinnvoll."
     },
     {
-     "fr": "Deux modalités seulement.",
-     "en": "Only two categories.",
-     "de": "Nur zwei Ausprägungen."
+     "fr": "Le box-plot est réservé aux variables quantitatives.",
+     "en": "The box plot is reserved for quantitative variables.",
+     "de": "Der Boxplot ist quantitativen Variablen vorbehalten."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0002",
@@ -860,16 +860,16 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On part d'une variable quantitative continue et on la ramène à des valeurs isolées ou à des classes.",
-    "en": "You start from a continuous quantitative variable and reduce it to isolated values or classes.",
-    "de": "Man geht von einer stetigen quantitativen Variablen aus und führt sie auf isolierte Werte oder Klassen zurück."
+    "fr": "C'est la définition de la discrétisation : une variable quantitative continue ne prend plus que des valeurs isolées (4,1 ; 4,2 ; …). Ce n'est pas un passage du qualitatif au quantitatif.",
+    "en": "That is what discretising means: a continuous quantitative variable now takes only isolated values (4.1, 4.2, …). It is not a move from qualitative to quantitative.",
+    "de": "Genau das ist Diskretisieren: Eine stetige quantitative Variable nimmt nur noch isolierte Werte an (4,1; 4,2; …). Es ist kein Übergang von qualitativ zu quantitativ."
    },
    "statement": {
-    "fr": "Discrétiser une variable revient à transformer une variable qualitative en variable quantitative.",
-    "en": "Discretising a variable amounts to turning a qualitative variable into a quantitative one.",
-    "de": "Eine Variable zu diskretisieren heißt, eine qualitative in eine quantitative Variable zu verwandeln."
+    "fr": "Arrondir toutes les kaliémies d'une étude au dixième de mmol/L transforme cette variable continue en variable discrète.",
+    "en": "Rounding every serum potassium value in a study to the nearest tenth of a mmol/L turns this continuous variable into a discrete one.",
+    "de": "Werden alle Serumkaliumwerte einer Studie auf ein Zehntel mmol/L gerundet, wird diese stetige Variable zu einer diskreten."
    },
-   "answer": false
+   "answer": true
   },
   {
    "id": "paces-qcm-23-0003",
@@ -882,16 +882,16 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Discrète signifie valeurs isolées ; elles peuvent être décimales (0,5 ; 1 ; 1,5).",
-    "en": "Discrete means isolated values; they can be decimal (0.5, 1, 1.5).",
-    "de": "Diskret heißt isolierte Werte; sie können dezimal sein (0,5; 1; 1,5)."
+    "fr": "Discret signifie valeurs isolées, pas forcément entières : ici les valeurs sont espacées de 0,5 sans intermédiaire possible.",
+    "en": "Discrete means isolated values, not necessarily whole numbers: here the values are 0.5 apart with nothing in between.",
+    "de": "Diskret heißt isolierte Werte, nicht unbedingt ganze Zahlen: Hier liegen die Werte 0,5 auseinander, ohne Zwischenwerte."
    },
    "statement": {
-    "fr": "Une variable quantitative discrète ne peut prendre que des valeurs entières.",
-    "en": "A discrete quantitative variable can only take whole-number values.",
-    "de": "Eine diskrete quantitative Variable kann nur ganzzahlige Werte annehmen."
+    "fr": "Une dose prescrite par demi-comprimés (0,5 ; 1 ; 1,5 ; 2 comprimés) est une variable quantitative discrète.",
+    "en": "A dose prescribed in half-tablets (0.5, 1, 1.5, 2 tablets) is a discrete quantitative variable.",
+    "de": "Eine in halben Tabletten verordnete Dosis (0,5; 1; 1,5; 2 Tabletten) ist eine diskrete quantitative Variable."
    },
-   "answer": false
+   "answer": true
   },
   {
    "id": "paces-qcm-23-0004",
@@ -904,35 +904,40 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Les trois sources coexistent toujours.",
-    "en": "The three sources always coexist.",
-    "de": "Die drei Quellen bestehen immer nebeneinander."
+    "fr": "Trois sources s'empilent : entre sujets, chez un même sujet, et erreur de mesure. Un plan bien choisi permet d'isoler chacune. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Three sources stack up: between subjects, within a subject, and measurement error. A well-chosen design isolates each one. Answer derived from the course (no worked answer in the book).",
+    "de": "Drei Quellen addieren sich: zwischen Personen, innerhalb einer Person und Messfehler. Ein gut gewählter Versuchsplan trennt sie. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "On dose la créatinine de 30 volontaires, 4 fois chacun. Qu'est-ce qui contribue à la dispersion des 120 résultats ?",
-    "en": "Creatinine is assayed in 30 volunteers, 4 times each. What contributes to the spread of the 120 results?",
-    "de": "Bei 30 Freiwilligen wird das Kreatinin je 4-mal bestimmt. Was trägt zur Streuung der 120 Ergebnisse bei?"
+    "fr": "Un laboratoire veut distinguer les sources de variabilité d'un dosage de ferritine. Quelles affirmations sont exactes ?",
+    "en": "A laboratory wants to separate the sources of variability of a ferritin assay. Which statements are correct?",
+    "de": "Ein Labor möchte die Variabilitätsquellen einer Ferritinbestimmung trennen. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "Les différences entre volontaires",
-     "en": "Differences between volunteers",
-     "de": "Unterschiede zwischen den Freiwilligen"
+     "fr": "Doser plusieurs fois le même tube permet d'apprécier la variabilité analytique",
+     "en": "Assaying the same tube several times shows the analytical variability",
+     "de": "Mehrfaches Messen desselben Röhrchens zeigt die analytische Variabilität"
     },
     {
-     "fr": "Les fluctuations chez un même volontaire",
-     "en": "Fluctuations within one volunteer",
-     "de": "Schwankungen bei ein und demselben Freiwilligen"
+     "fr": "Prélever un même sujet à plusieurs jours d'intervalle mêle variabilité intra-individuelle et variabilité analytique",
+     "en": "Sampling the same subject on several days mixes within-subject and analytical variability",
+     "de": "Wiederholte Blutentnahmen bei derselben Person an mehreren Tagen vermischen intraindividuelle und analytische Variabilität"
     },
     {
-     "fr": "L'imprécision de l'automate",
-     "en": "The imprecision of the analyser",
-     "de": "Die Ungenauigkeit des Analysegeräts"
+     "fr": "Comparer des sujets prélevés chacun une fois fait intervenir les trois sources de variabilité",
+     "en": "Comparing subjects sampled once each involves all three sources of variability",
+     "de": "Der Vergleich von Personen mit je einer Blutentnahme umfasst alle drei Variabilitätsquellen"
     },
     {
-     "fr": "Rien du côté de la mesure, puisqu'elle est répétée",
-     "en": "Nothing on the measurement side, since it is repeated",
-     "de": "Nichts seitens der Messung, da sie wiederholt wird"
+     "fr": "Répéter les dosages fait disparaître l'erreur de mesure",
+     "en": "Repeating the assays makes measurement error disappear",
+     "de": "Wiederholte Messungen lassen den Messfehler verschwinden"
+    },
+    {
+     "fr": "La variabilité inter-individuelle provient de l'appareil de mesure",
+     "en": "Between-subject variability comes from the measuring device",
+     "de": "Die interindividuelle Variabilität stammt vom Messgerät"
     }
    ],
    "correct": [
@@ -942,26 +947,32 @@
    ],
    "why": [
     {
-     "fr": "Variabilité inter-individuelle.",
-     "en": "Between-subject variability.",
-     "de": "Interindividuelle Variabilität."
+     "fr": "Même échantillon : seuls l'appareil et l'opérateur peuvent faire varier le résultat.",
+     "en": "Same sample: only the device and the operator can change the result.",
+     "de": "Dieselbe Probe: Nur Gerät und Untersucher können das Ergebnis verändern."
     },
     {
-     "fr": "Variabilité intra-individuelle.",
-     "en": "Within-subject variability.",
-     "de": "Intraindividuelle Variabilität."
+     "fr": "Le sujet varie d'un jour à l'autre et chaque dosage garde son erreur de mesure.",
+     "en": "The subject varies from day to day and each assay keeps its measurement error.",
+     "de": "Die Person schwankt von Tag zu Tag, und jede Messung behält ihren Messfehler."
     },
     {
-     "fr": "Variabilité analytique.",
-     "en": "Analytical variability.",
-     "de": "Analytische Variabilität."
+     "fr": "Chaque valeur dépend du sujet, du moment du prélèvement et de la mesure.",
+     "en": "Each value depends on the subject, the moment of sampling and the measurement.",
+     "de": "Jeder Wert hängt von der Person, dem Zeitpunkt der Entnahme und der Messung ab."
     },
     {
-     "fr": "Répéter n'annule pas l'erreur de mesure.",
-     "en": "Repeating does not cancel measurement error.",
-     "de": "Wiederholen hebt den Messfehler nicht auf."
+     "fr": "Répéter permet d'estimer l'erreur de mesure, pas de la supprimer.",
+     "en": "Repeating lets you estimate measurement error, not remove it.",
+     "de": "Wiederholen erlaubt, den Messfehler zu schätzen, nicht ihn zu beseitigen."
+    },
+    {
+     "fr": "Elle reflète les différences entre personnes ; l'appareil relève de la variabilité analytique.",
+     "en": "It reflects differences between people; the device belongs to analytical variability.",
+     "de": "Sie spiegelt Unterschiede zwischen Personen wider; das Gerät gehört zur analytischen Variabilität."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0005",
@@ -974,9 +985,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Avec 20 valeurs, la médiane est le milieu des 10ᵉ et 11ᵉ. Le mode, lui, vaut 7.",
-    "en": "With 20 values the median is the midpoint of the 10th and 11th. The mode, however, is 7.",
-    "de": "Bei 20 Werten ist der Median die Mitte des 10. und 11. Der Modus dagegen ist 7."
+    "fr": "Avec 20 valeurs, la médiane est le milieu des 10ᵉ et 11ᵉ. Le mode, lui, vaut 7. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "With 20 values the median is the midpoint of the 10th and 11th. The mode, however, is 7. Answer derived from the course (no worked answer in the book).",
+    "de": "Bei 20 Werten ist der Median die Mitte des 10. und 11. Der Modus dagegen ist 7. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Vingt cabinets déclarent leur nombre de salles : 2 (3 cabinets), 4 (5 cabinets), 5 (4 cabinets), 7 (6 cabinets), 9 (2 cabinets). Quelle est la médiane ?",
@@ -990,7 +1001,8 @@
     "fr": "Effectifs cumulés : 3, 8, 12, 18, 20. Les 10ᵉ et 11ᵉ valeurs tombent toutes deux dans le groupe « 5 ». Médiane = 5.",
     "en": "Cumulative counts: 3, 8, 12, 18, 20. The 10th and 11th values both fall in the '5' group. Median = 5.",
     "de": "Kumulierte Häufigkeiten: 3, 8, 12, 18, 20. Der 10. und 11. Wert liegen beide in der Gruppe «5». Median = 5."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0006",
@@ -1097,9 +1109,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "L'écart type est au numérateur, la moyenne au dénominateur.",
-    "en": "Standard deviation on top, mean underneath.",
-    "de": "Standardabweichung im Zähler, Mittelwert im Nenner."
+    "fr": "L'écart type est au numérateur, la moyenne au dénominateur. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Standard deviation on top, mean underneath. Answer derived from the course (no worked answer in the book).",
+    "de": "Standardabweichung im Zähler, Mittelwert im Nenner. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une série a pour moyenne 80 et pour écart type 12. Calculez son coefficient de variation (en %).",
@@ -1113,7 +1125,8 @@
     "fr": "CV = s / m = 12 / 80 = 0,15 = 15 %.",
     "en": "CV = s / m = 12 / 80 = 0.15 = 15 %.",
     "de": "CV = s / m = 12 / 80 = 0,15 = 15 %."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0009",
@@ -1126,16 +1139,17 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Trois quartiles, quatre groupes ; le deuxième quartile est la médiane.",
-    "en": "Three quartiles, four groups; the second quartile is the median.",
-    "de": "Drei Quartile, vier Gruppen; das zweite Quartil ist der Median."
+    "fr": "Q2 laisse 50 % des valeurs de chaque côté, exactement comme la médiane ; Q1 et Q3 bornent le quart inférieur et le quart supérieur. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Q2 leaves 50 % of the values on each side, exactly like the median; Q1 and Q3 bound the lower and upper quarters. Answer derived from the course (no worked answer in the book).",
+    "de": "Q2 lässt auf jeder Seite 50 % der Werte, genau wie der Median; Q1 und Q3 begrenzen das untere und das obere Viertel. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "statement": {
-    "fr": "Les quartiles partagent une série ordonnée en quatre groupes de même effectif.",
-    "en": "Quartiles divide an ordered series into four groups of equal size.",
-    "de": "Quartile teilen eine geordnete Reihe in vier gleich große Gruppen."
+    "fr": "Le deuxième quartile d'une série est égal à sa médiane.",
+    "en": "The second quartile of a series equals its median.",
+    "de": "Das zweite Quartil einer Reihe ist gleich ihrem Median."
    },
-   "answer": true
+   "answer": true,
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0010",
@@ -1148,40 +1162,40 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Cinq nombres : min, Q1, médiane, Q3, max.",
-    "en": "Five numbers: min, Q1, median, Q3, max.",
-    "de": "Fünf Zahlen: Min, Q1, Median, Q3, Max."
+    "fr": "Chaque repère du box-plot laisse un quart des observations entre lui et le suivant ; la moyenne, elle, ne se lit pas sur ce dessin. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Each mark of the box plot leaves a quarter of the observations between it and the next one; the mean cannot be read from the drawing. Answer derived from the course (no worked answer in the book).",
+    "de": "Zwischen zwei benachbarten Marken des Boxplots liegt jeweils ein Viertel der Beobachtungen; den Mittelwert kann man nicht ablesen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Une boîte à moustaches classique a pour repères 20, 35, 45, 60 et 75. Quelles lectures sont correctes ?",
-    "en": "A classic box plot has the marks 20, 35, 45, 60 and 75. Which readings are correct?",
-    "de": "Ein klassischer Boxplot hat die Marken 20, 35, 45, 60 und 75. Welche Ablesungen sind richtig?"
+    "fr": "Une boîte à moustaches classique a pour repères 20, 35, 45, 60 et 75 (minimum, Q1, médiane, Q3, maximum). Quelles affirmations sont exactes ?",
+    "en": "A classic box plot has the marks 20, 35, 45, 60 and 75 (minimum, Q1, median, Q3, maximum). Which statements are correct?",
+    "de": "Ein klassischer Boxplot hat die Marken 20, 35, 45, 60 und 75 (Minimum, Q1, Median, Q3, Maximum). Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "La médiane vaut 45",
-     "en": "The median is 45",
-     "de": "Der Median ist 45"
+     "fr": "Environ un quart des observations sont inférieures à 35",
+     "en": "About a quarter of the observations are below 35",
+     "de": "Etwa ein Viertel der Beobachtungen liegt unter 35"
     },
     {
-     "fr": "L'intervalle interquartile est [35 ; 60]",
-     "en": "The interquartile interval is [35; 60]",
-     "de": "Das Interquartilsintervall ist [35; 60]"
+     "fr": "L'écart interquartile vaut 25",
+     "en": "The interquartile range is 25",
+     "de": "Der Interquartilsabstand beträgt 25"
     },
     {
-     "fr": "La moyenne vaut 47,5",
-     "en": "The mean is 47.5",
-     "de": "Der Mittelwert ist 47,5"
+     "fr": "Environ trois quarts des observations dépassent 60",
+     "en": "About three quarters of the observations exceed 60",
+     "de": "Etwa drei Viertel der Beobachtungen liegen über 60"
     },
     {
-     "fr": "La moitié des observations est comprise entre 35 et 60",
-     "en": "Half of the observations lie between 35 and 60",
-     "de": "Die Hälfte der Beobachtungen liegt zwischen 35 und 60"
+     "fr": "L'écart médiane–Q3 plus grand que l'écart Q1–médiane indique une distribution étalée vers les grandes valeurs",
+     "en": "The median–Q3 gap being larger than the Q1–median gap points to a distribution stretched towards high values",
+     "de": "Dass der Abstand Median–Q3 größer ist als Q1–Median, spricht für eine zu hohen Werten hin gestreckte Verteilung"
     },
     {
-     "fr": "Ce graphique peut représenter une variable nominale",
-     "en": "This graph can display a nominal variable",
-     "de": "Diese Grafik kann eine nominale Variable darstellen"
+     "fr": "L'étendue vaut 75",
+     "en": "The range is 75",
+     "de": "Die Spannweite beträgt 75"
     }
    ],
    "correct": [
@@ -1191,31 +1205,32 @@
    ],
    "why": [
     {
-     "fr": "Trait intérieur de la boîte.",
-     "en": "Inner line of the box.",
-     "de": "Innerer Strich des Kastens."
+     "fr": "Q1 laisse 25 % des valeurs en dessous.",
+     "en": "Q1 leaves 25 % of the values below it.",
+     "de": "Unter Q1 liegen 25 % der Werte."
     },
     {
-     "fr": "De Q1 à Q3.",
-     "en": "From Q1 to Q3.",
-     "de": "Von Q1 bis Q3."
+     "fr": "Q3 − Q1 = 60 − 35 = 25.",
+     "en": "Q3 − Q1 = 60 − 35 = 25.",
+     "de": "Q3 − Q1 = 60 − 35 = 25."
     },
     {
-     "fr": "La moyenne n'est pas lisible sur ce graphique.",
-     "en": "The mean cannot be read from this graph.",
-     "de": "Der Mittelwert ist in dieser Grafik nicht ablesbar."
+     "fr": "Au-dessus de Q3, il n'y a qu'environ un quart des valeurs.",
+     "en": "Only about a quarter of the values lie above Q3.",
+     "de": "Über Q3 liegt nur etwa ein Viertel der Werte."
     },
     {
-     "fr": "La boîte contient les 50 % centraux.",
-     "en": "The box holds the central 50 %.",
-     "de": "Der Kasten enthält die mittleren 50 %."
+     "fr": "15 contre 10 : la moitié haute de la boîte est plus large.",
+     "en": "15 versus 10: the upper half of the box is wider.",
+     "de": "15 gegen 10: Die obere Hälfte des Kastens ist breiter."
     },
     {
-     "fr": "Il est réservé aux variables quantitatives.",
-     "en": "It is reserved for quantitative variables.",
-     "de": "Sie ist quantitativen Variablen vorbehalten."
+     "fr": "Étendue = maximum − minimum = 75 − 20 = 55.",
+     "en": "Range = maximum − minimum = 75 − 20 = 55.",
+     "de": "Spannweite = Maximum − Minimum = 75 − 20 = 55."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0011",
@@ -1228,9 +1243,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La pente prend le signe de r.",
-    "en": "The slope takes the sign of r.",
-    "de": "Die Steigung übernimmt das Vorzeichen von r."
+    "fr": "La pente prend le signe de r. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The slope takes the sign of r. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Steigung übernimmt das Vorzeichen von r. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "X a pour écart type 4, Y pour écart type 12, et le coefficient de corrélation vaut −0,5. Calculez la pente de la droite de régression de Y en X.",
@@ -1244,7 +1259,8 @@
     "fr": "a = r × s_Y / s_X = −0,5 × 12 / 4 = −1,5.",
     "en": "a = r × s_Y / s_X = −0.5 × 12 / 4 = −1.5.",
     "de": "a = r × s_Y / s_X = −0,5 × 12 / 4 = −1,5."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0012",
@@ -1257,62 +1273,75 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Deux contrôles suffisent : signe de la pente et passage par (20 ; 150).",
-    "en": "Two checks are enough: sign of the slope and passing through (20; 150).",
-    "de": "Zwei Prüfungen genügen: Vorzeichen der Steigung und Durchgang durch (20; 150)."
+    "fr": "On écrit y − 150 = −1,5 (x − 20) : la droite passe par le point moyen et sa pente donne le signe de r et de la covariance. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Write y − 150 = −1.5 (x − 20): the line goes through the mean point and its slope gives the sign of r and of the covariance. Answer derived from the course (no worked answer in the book).",
+    "de": "Man schreibt y − 150 = −1,5 (x − 20): Die Gerade geht durch den Schwerpunkt, und ihre Steigung gibt das Vorzeichen von r und der Kovarianz an. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Moyennes : X = 20, Y = 150 ; pente de la régression de Y en X : −1,5. Quelle équation convient ?",
-    "en": "Means: X = 20, Y = 150; slope of the regression of Y on X: −1.5. Which equation fits?",
-    "de": "Mittelwerte: X = 20, Y = 150; Steigung der Regression von Y auf X: −1,5. Welche Gleichung passt?"
+    "fr": "Moyennes : X = 20, Y = 150 ; la droite de régression de Y en X a une pente de −1,5. Quelles affirmations sont exactes ?",
+    "en": "Means: X = 20, Y = 150; the regression line of Y on X has a slope of −1.5. Which statements are correct?",
+    "de": "Mittelwerte: X = 20, Y = 150; die Regressionsgerade von Y auf X hat die Steigung −1,5. Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "y = −1,5x + 180",
-     "en": "y = −1.5x + 180",
-     "de": "y = −1,5x + 180"
+     "fr": "Pour x = 24, la droite prédit y = 144",
+     "en": "For x = 24, the line predicts y = 144",
+     "de": "Für x = 24 sagt die Gerade y = 144 voraus"
     },
     {
-     "fr": "y = −1,5x + 150",
-     "en": "y = −1.5x + 150",
-     "de": "y = −1,5x + 150"
+     "fr": "L'ordonnée à l'origine vaut 180",
+     "en": "The intercept is 180",
+     "de": "Der y-Achsenabschnitt beträgt 180"
     },
     {
-     "fr": "y = 1,5x + 120",
-     "en": "y = 1.5x + 120",
-     "de": "y = 1,5x + 120"
+     "fr": "Le coefficient de corrélation linéaire est négatif",
+     "en": "The linear correlation coefficient is negative",
+     "de": "Der lineare Korrelationskoeffizient ist negativ"
     },
     {
-     "fr": "y = −1,5x",
-     "en": "y = −1.5x",
-     "de": "y = −1,5x"
+     "fr": "Pour x = 20, la droite prédit y = 120",
+     "en": "For x = 20, the line predicts y = 120",
+     "de": "Für x = 20 sagt die Gerade y = 120 voraus"
+    },
+    {
+     "fr": "La covariance de X et Y est positive",
+     "en": "The covariance of X and Y is positive",
+     "de": "Die Kovarianz von X und Y ist positiv"
     }
    ],
    "correct": [
-    0
+    0,
+    1,
+    2
    ],
    "why": [
     {
-     "fr": "En x = 20 on trouve bien y = 150.",
-     "en": "At x = 20 you do get y = 150.",
-     "de": "Bei x = 20 ergibt sich y = 150."
+     "fr": "y = 150 − 1,5 × (24 − 20) = 150 − 6 = 144.",
+     "en": "y = 150 − 1.5 × (24 − 20) = 150 − 6 = 144.",
+     "de": "y = 150 − 1,5 × (24 − 20) = 150 − 6 = 144."
     },
     {
-     "fr": "Ne passe pas par le point moyen (donne 120 en x = 20).",
-     "en": "Does not go through the mean point (gives 120 at x = 20).",
-     "de": "Geht nicht durch den Schwerpunkt (ergibt 120 bei x = 20)."
+     "fr": "y = 150 − 1,5 (x − 20) = −1,5x + 180.",
+     "en": "y = 150 − 1.5 (x − 20) = −1.5x + 180.",
+     "de": "y = 150 − 1,5 (x − 20) = −1,5x + 180."
     },
     {
-     "fr": "Passe par le point moyen mais la pente a le mauvais signe.",
-     "en": "Goes through the mean point but the slope has the wrong sign.",
-     "de": "Geht durch den Schwerpunkt, aber die Steigung hat das falsche Vorzeichen."
+     "fr": "La pente a toujours le signe de r.",
+     "en": "The slope always has the sign of r.",
+     "de": "Die Steigung hat immer das Vorzeichen von r."
     },
     {
-     "fr": "Donne −30 en x = 20.",
-     "en": "Gives −30 at x = 20.",
-     "de": "Ergibt −30 bei x = 20."
+     "fr": "La droite passe par le point moyen : en x = 20 elle donne 150.",
+     "en": "The line goes through the mean point: at x = 20 it gives 150.",
+     "de": "Die Gerade geht durch den Schwerpunkt: Bei x = 20 ergibt sie 150."
+    },
+    {
+     "fr": "Covariance, r et pente ont le même signe : ici négatif.",
+     "en": "Covariance, r and slope share the same sign: negative here.",
+     "de": "Kovarianz, r und Steigung haben dasselbe Vorzeichen: hier negativ."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0013",
@@ -1325,9 +1354,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "r est la covariance divisée par le produit des écarts types.",
-    "en": "r is the covariance divided by the product of the standard deviations.",
-    "de": "r ist die Kovarianz geteilt durch das Produkt der Standardabweichungen."
+    "fr": "r est la covariance divisée par le produit des écarts types. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "r is the covariance divided by the product of the standard deviations. Answer derived from the course (no worked answer in the book).",
+    "de": "r ist die Kovarianz geteilt durch das Produkt der Standardabweichungen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Avec s_X = 4, s_Y = 12 et r = −0,5, que vaut la covariance de X et Y ?",
@@ -1341,7 +1370,8 @@
     "fr": "Cov = r × s_X × s_Y = −0,5 × 4 × 12 = −24.",
     "en": "Cov = r × s_X × s_Y = −0.5 × 4 × 12 = −24.",
     "de": "Cov = r × s_X × s_Y = −0,5 × 4 × 12 = −24."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-23-0014",
@@ -1354,9 +1384,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Position, dispersion, liaison : trois familles de résumés.",
-    "en": "Location, spread, association: three families of summaries.",
-    "de": "Lage, Streuung, Zusammenhang: drei Familien von Kennzahlen."
+    "fr": "Position, dispersion, liaison : trois familles de résumés. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Location, spread, association: three families of summaries. Answer derived from the course (no worked answer in the book).",
+    "de": "Lage, Streuung, Zusammenhang: drei Familien von Kennzahlen. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Associez chaque paramètre à sa définition.",
@@ -1424,7 +1454,111 @@
       "de": "Standardabweichung bezogen auf den Mittelwert"
      }
     }
-   ]
+   ],
+   "derived": true
+  },
+  {
+   "id": "paces-qcm-23-0015",
+   "chapter": {
+    "fr": "Deux variables : covariance, corrélation, régression",
+    "en": "Two variables: covariance, correlation, regression",
+    "de": "Zwei Variablen: Kovarianz, Korrelation, Regression"
+   },
+   "type": "tf",
+   "level": 3,
+   "source": "gen",
+   "statement": {
+    "fr": "Pour retrouver la covariance (calculée en divisant par n) à partir de r, on peut multiplier r par les écarts types estimés (calculés en divisant par n − 1).",
+    "en": "To get the covariance (computed by dividing by n) back from r, you may multiply r by the estimated standard deviations (computed by dividing by n − 1).",
+    "de": "Um die Kovarianz (mit Teiler n) aus r zurückzugewinnen, darf man r mit den geschätzten Standardabweichungen (mit Teiler n − 1) multiplizieren."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "Les diviseurs doivent concorder : covariance en n avec les écarts types en n, ou covariance corrigée en n − 1 avec les écarts types estimés. Mélanger les deux donne une covariance trop grande d'un facteur n / (n − 1).",
+    "en": "The divisors must match: covariance with n goes with standard deviations with n, corrected covariance with n − 1 goes with estimated standard deviations. Mixing them gives a covariance too large by a factor n / (n − 1).",
+    "de": "Die Teiler müssen übereinstimmen: Kovarianz mit n passt zu Standardabweichungen mit n, korrigierte Kovarianz mit n − 1 zu geschätzten Standardabweichungen. Mischt man sie, wird die Kovarianz um den Faktor n / (n − 1) zu groß."
+   }
+  },
+  {
+   "id": "paces-qcm-23-0016",
+   "chapter": {
+    "fr": "Résumer une série : position et dispersion",
+    "en": "Summarising a series: location and spread",
+    "de": "Eine Reihe zusammenfassen: Lage und Streuung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Nombre de consultations en un mois chez 25 patients : 1 (5 patients), 2 (8), 3 (3), 4 (8), 7 (1). Quelles affirmations sont exactes ?",
+    "en": "Number of visits in one month for 25 patients: 1 (5 patients), 2 (8), 3 (3), 4 (8), 7 (1). Which statements are correct?",
+    "de": "Zahl der Arztbesuche in einem Monat bei 25 Patienten: 1 (5 Patienten), 2 (8), 3 (3), 4 (8), 7 (1). Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "La distribution est bimodale (2 et 4)",
+     "en": "The distribution is bimodal (2 and 4)",
+     "de": "Die Verteilung ist bimodal (2 und 4)"
+    },
+    {
+     "fr": "L'étendue vaut 7",
+     "en": "The range is 7",
+     "de": "Die Spannweite beträgt 7"
+    },
+    {
+     "fr": "La médiane vaut 2",
+     "en": "The median is 2",
+     "de": "Der Median ist 2"
+    },
+    {
+     "fr": "On ne peut pas calculer de moyenne, car la variable est discrète",
+     "en": "No mean can be computed, because the variable is discrete",
+     "de": "Ein Mittelwert ist nicht berechenbar, weil die Variable diskret ist"
+    },
+    {
+     "fr": "La moyenne vaut 2,76",
+     "en": "The mean is 2.76",
+     "de": "Der Mittelwert beträgt 2,76"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Deux valeurs atteignent l'effectif maximal (8).",
+     "en": "Two values reach the highest count (8).",
+     "de": "Zwei Werte erreichen die höchste Häufigkeit (8)."
+    },
+    {
+     "fr": "Étendue = 7 − 1 = 6.",
+     "en": "Range = 7 − 1 = 6.",
+     "de": "Spannweite = 7 − 1 = 6."
+    },
+    {
+     "fr": "Effectifs cumulés 5, 13… : la 13ᵉ valeur (le milieu de 25) vaut 2.",
+     "en": "Cumulative counts 5, 13…: the 13th value (the middle of 25) is 2.",
+     "de": "Kumulierte Häufigkeiten 5, 13 …: Der 13. Wert (die Mitte von 25) ist 2."
+    },
+    {
+     "fr": "La moyenne se calcule pour toute variable quantitative, discrète ou continue.",
+     "en": "The mean can be computed for any quantitative variable, discrete or continuous.",
+     "de": "Der Mittelwert ist für jede quantitative Variable berechenbar, diskret oder stetig."
+    },
+    {
+     "fr": "(5 + 16 + 9 + 32 + 7) / 25 = 69 / 25 = 2,76.",
+     "en": "(5 + 16 + 9 + 32 + 7) / 25 = 69 / 25 = 2.76.",
+     "de": "(5 + 16 + 9 + 32 + 7) / 25 = 69 / 25 = 2,76."
+    }
+   ],
+   "explain": {
+    "fr": "Dans un tableau d'effectifs, on cumule les effectifs pour trouver la médiane, on repère l'effectif maximal pour le mode et on pondère chaque valeur par son effectif pour la moyenne. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "In a frequency table, accumulate the counts to find the median, spot the highest count for the mode, and weight each value by its count for the mean. Answer derived from the course (no worked answer in the book).",
+    "de": "In einer Häufigkeitstabelle kumuliert man die Häufigkeiten für den Median, sucht die höchste Häufigkeit für den Modus und gewichtet jeden Wert mit seiner Häufigkeit für den Mittelwert. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   }
  ]
 }

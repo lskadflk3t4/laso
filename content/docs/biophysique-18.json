@@ -56,9 +56,9 @@
    "de": "Deterministisch: Schwelle, Schwere ∝ Dosis, früh; stochastisch: Wahrscheinlichkeit ∝ Dosis, spät, Schwere unabhängig."
   },
   {
-   "fr": "Irradiation globale : DL50/30 j ≈ 3–4,5 ; SAR dès ≈ 0,7 ; formes médullaire (< 5), digestive (5–12), cérébrale (> 12).",
-   "en": "Whole-body: LD50/30 d ≈ 3–4.5; ARS from ≈ 0.7; marrow (< 5), gut (5–12), cerebral (> 12) forms.",
-   "de": "Ganzkörper: LD50/30 d ≈ 3–4,5; ASS ab ≈ 0,7; Knochenmark- (< 5), Darm- (5–12), Hirnform (> 12)."
+   "fr": "Irradiation globale (doses en Gy ; le livre écrit Sv) : DL50/30 j ≈ 3–4,5 ; SAR dès ≈ 0,7 ; formes médullaire (< 5), digestive (5–12), cérébrale (> 12).",
+   "en": "Whole-body (doses in Gy; the book writes Sv): LD50/30 d ≈ 3–4.5; ARS from ≈ 0.7; marrow (< 5), gut (5–12), cerebral (> 12) forms.",
+   "de": "Ganzkörper (Dosen in Gy; das Buch schreibt Sv): LD50/30 d ≈ 3–4,5; ASS ab ≈ 0,7; Knochenmark- (< 5), Darm- (5–12), Hirnform (> 12)."
   },
   {
    "fr": "Réponse tissulaire : cellules souches survivantes, durée de vie T_D des cellules différenciées, réparation tissulaire (moins efficace dans les tumeurs).",
@@ -470,9 +470,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "Le livre situe l’OER ≈ 1 pour des TEL ≥ 100 eV·µm⁻¹ : l’unité correcte est le keV·µm⁻¹ (cohérent avec le maximum d’EBR vers 100 keV·µm⁻¹). Il écrit aussi la combinaison de deux HO• en « radical H₂O₂• » : 2 HO• donnent H₂O₂, peroxyde d’hydrogène, qui n’est pas un radical.",
-       "en": "The book places OER ≈ 1 for LET ≥ 100 eV·µm⁻¹: the correct unit is keV·µm⁻¹ (consistent with the RBE maximum near 100 keV·µm⁻¹). It also writes the combination of two HO• as an “H₂O₂• radical”: 2 HO• give H₂O₂, hydrogen peroxide, which is not a radical.",
-       "de": "Das Buch setzt OER ≈ 1 bei LET ≥ 100 eV·µm⁻¹ an: Richtig ist keV·µm⁻¹ (passend zum RBW-Maximum um 100 keV·µm⁻¹). Außerdem schreibt es die Verbindung zweier HO• als „Radikal H₂O₂•“: 2 HO• ergeben H₂O₂, Wasserstoffperoxid, das kein Radikal ist."
+       "fr": "Le livre situe l’OER ≈ 1 pour des TEL ≥ 100 eV·µm⁻¹ : l’unité correcte est le keV·µm⁻¹ (cohérent avec le maximum d’EBR vers 100 keV·µm⁻¹).",
+       "en": "The book places OER ≈ 1 for LET ≥ 100 eV·µm⁻¹: the correct unit is keV·µm⁻¹ (consistent with the RBE maximum near 100 keV·µm⁻¹).",
+       "de": "Das Buch setzt OER ≈ 1 bei LET ≥ 100 eV·µm⁻¹ an: Richtig ist keV·µm⁻¹ (passend zum RBW-Maximum um 100 keV·µm⁻¹)."
       }
      }
     ]
@@ -1101,6 +1101,15 @@
        "fr": "Certaines lignées donnent des courbes plus complexes : cassure due à deux sous-populations de sensibilités différentes, ou courbure continue sans partie droite, décrite par le modèle linéaire-quadratique (plusieurs groupes de cibles à plusieurs coups). Qu’un modèle colle aux données n’est qu’une présomption : les « cibles » ne correspondent à aucune structure identifiée et l’ajustement ne donne pas forcément des n entiers. C’est un outil de quantification, pas une description de la réalité intime.",
        "en": "Some cell lines give more complex curves: a break due to two subpopulations of different sensitivity, or continuous bending without a straight part, described by the linear-quadratic model (several groups of multi-hit targets). That a model fits the data is only a presumption: the “targets” correspond to no identified structure and fitting does not necessarily give integer n. It is a quantification tool, not a description of the underlying reality.",
        "de": "Manche Zelllinien liefern komplexere Kurven: einen Knick durch zwei Subpopulationen unterschiedlicher Empfindlichkeit oder eine stetige Krümmung ohne geraden Teil, beschrieben durch das linear-quadratische Modell (mehrere Gruppen von Mehrtreffer-Targets). Dass ein Modell passt, ist nur eine Vermutung: Die „Targets“ entsprechen keiner bekannten Struktur, und die Anpassung liefert nicht unbedingt ganzzahlige n. Es ist ein Quantifizierungswerkzeug, keine Beschreibung der eigentlichen Realität."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Dans le corrigé d’un exercice sur un mélange de deux populations à survie exponentielle, la ligne « 0,5 Gy » du tableau porte en réalité les valeurs de 5 Gy (pour 0,5 Gy, la survie globale est d’environ 0,86, pas 0,31), et la courbe est décrite avec un « épaulement initial ». Un mélange de deux exponentielles ne donne pas d’épaulement : en semi-log, la pente est d’abord forte (les cellules sensibles meurent), puis plus faible (il reste les résistantes) — c’est la « cassure » décrite plus haut.",
+       "en": "In the worked answer of an exercise on a mixture of two populations with exponential survival, the table row “0.5 Gy” actually carries the 5 Gy values (at 0.5 Gy overall survival is about 0.86, not 0.31), and the curve is described as having an “initial shoulder”. A mixture of two exponentials gives no shoulder: on a semi-log plot the slope is steep at first (sensitive cells die), then shallower (resistant ones remain) — this is the “break” described above.",
+       "de": "In der Lösung einer Aufgabe zur Mischung zweier Populationen mit exponentiellem Überleben trägt die Tabellenzeile „0,5 Gy“ in Wirklichkeit die Werte für 5 Gy (bei 0,5 Gy beträgt das Gesamtüberleben etwa 0,86, nicht 0,31), und die Kurve wird mit einer „Anfangsschulter“ beschrieben. Eine Mischung zweier Exponentialkurven hat keine Schulter: Halblogarithmisch ist die Steigung zuerst steil (empfindliche Zellen sterben), dann flacher (die resistenten bleiben) — das ist der oben beschriebene „Knick“."
       }
      }
     ]
@@ -1993,9 +2002,18 @@
      {
       "t": "p",
       "text": {
-       "fr": "Le cycle est contrôlé par un système complexe qui assure l’homéostasie (mitoses quand il le faut, apoptose des cellules à remplacer) et empêche la multiplication de cellules anormales, rôle indispensable vu la fréquence des lésions de l’ADN. Trois niveaux : les récepteurs des facteurs de croissance (passage G0 → G1) ; les cyclines activées par des kinases, déclencheurs des transitions G1 → S (cyclines C, D, E, avec contrôle de l’ADN avant réplication) et G2 → M (cyclines A, B, contrôle des chromosomes avant mitose) ; les suppresseurs de tumeurs. La protéine p53 inhibe les kinases des cyclines de G1, bloque la cellule avant S le temps de réparer et, si la réparation échoue, déclenche l’apoptose ; elle limite aussi la croissance tissulaire.",
-       "en": "The cycle is controlled by a complex system that ensures homeostasis (mitoses when needed, apoptosis of cells to be replaced) and prevents abnormal cells from multiplying, an essential role given the frequency of DNA lesions. Three levels: growth-factor receptors (G0 → G1 transition); cyclins activated by kinases, triggering the G1 → S (cyclins C, D, E, with DNA check before replication) and G2 → M transitions (cyclins A, B, chromosome check before mitosis); tumour suppressors. The p53 protein inhibits the G1 cyclin kinases, holds the cell before S to allow repair and, if repair fails, triggers apoptosis; it also limits tissue growth.",
-       "de": "Der Zyklus wird von einem komplexen System kontrolliert, das die Homöostase sichert (Mitosen bei Bedarf, Apoptose zu ersetzender Zellen) und die Vermehrung abnormer Zellen verhindert — unverzichtbar angesichts häufiger DNA-Schäden. Drei Ebenen: Wachstumsfaktorrezeptoren (Übergang G0 → G1); durch Kinasen aktivierte Cycline, die die Übergänge G1 → S (Cycline C, D, E, DNA-Kontrolle vor der Replikation) und G2 → M (Cycline A, B, Chromosomenkontrolle vor der Mitose) auslösen; Tumorsuppressoren. Das Protein p53 hemmt die G1-Cyclin-Kinasen, hält die Zelle vor S zur Reparatur an und löst bei Misserfolg Apoptose aus; es begrenzt auch das Gewebewachstum."
+       "fr": "Le cycle est contrôlé par un système complexe qui assure l’homéostasie (mitoses quand il le faut, apoptose des cellules à remplacer) et empêche la multiplication de cellules anormales, rôle indispensable vu la fréquence des lésions de l’ADN. Trois niveaux : les récepteurs des facteurs de croissance (passage G0 → G1) ; les cyclines, qui s’associent à des kinases dépendantes des cyclines (CDK) et les activent, déclencheurs des transitions G1 → S (cyclines C, D, E, avec contrôle de l’ADN avant réplication) et G2 → M (cyclines A, B, contrôle des chromosomes avant mitose) ; les suppresseurs de tumeurs. La protéine p53 (via la protéine p21) inhibe les complexes cycline-CDK de G1, bloque la cellule avant S le temps de réparer et, si la réparation échoue, déclenche l’apoptose ; elle limite aussi la croissance tissulaire.",
+       "en": "The cycle is controlled by a complex system that ensures homeostasis (mitoses when needed, apoptosis of cells to be replaced) and prevents abnormal cells from multiplying, an essential role given the frequency of DNA lesions. Three levels: growth-factor receptors (G0 → G1 transition); cyclins, which bind and activate cyclin-dependent kinases (CDKs), triggering the G1 → S (cyclins C, D, E, with DNA check before replication) and G2 → M transitions (cyclins A, B, chromosome check before mitosis); tumour suppressors. The p53 protein (via the p21 protein) inhibits the G1 cyclin–CDK complexes, holds the cell before S to allow repair and, if repair fails, triggers apoptosis; it also limits tissue growth.",
+       "de": "Der Zyklus wird von einem komplexen System kontrolliert, das die Homöostase sichert (Mitosen bei Bedarf, Apoptose zu ersetzender Zellen) und die Vermehrung abnormer Zellen verhindert — unverzichtbar angesichts häufiger DNA-Schäden. Drei Ebenen: Wachstumsfaktorrezeptoren (Übergang G0 → G1); Cycline, die cyclinabhängige Kinasen (CDK) binden und aktivieren und die Übergänge G1 → S (Cycline C, D, E, DNA-Kontrolle vor der Replikation) und G2 → M (Cycline A, B, Chromosomenkontrolle vor der Mitose) auslösen; Tumorsuppressoren. Das Protein p53 hemmt (über das Protein p21) die G1-Cyclin-CDK-Komplexe, hält die Zelle vor S zur Reparatur an und löst bei Misserfolg Apoptose aus; es begrenzt auch das Gewebewachstum."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre écrit que les cyclines sont activées par une kinase et que la p53 inhibe « les kinases qui activent les cyclines ». C’est l’inverse : les cyclines se lient à des kinases dépendantes des cyclines (CDK) et les activent ; la p53, en induisant la protéine p21, inhibe ces complexes cycline-CDK, ce qui bloque le passage G1 → S.",
+       "en": "The book writes that cyclins are activated by a kinase and that p53 inhibits “the kinases that activate cyclins”. It is the other way round: cyclins bind and activate cyclin-dependent kinases (CDKs); p53, by inducing the p21 protein, inhibits these cyclin–CDK complexes, which blocks the G1 → S transition.",
+       "de": "Das Buch schreibt, Cycline würden durch eine Kinase aktiviert und p53 hemme „die Kinasen, die die Cycline aktivieren“. Es ist umgekehrt: Cycline binden und aktivieren cyclinabhängige Kinasen (CDK); p53 hemmt über die Induktion des Proteins p21 diese Cyclin-CDK-Komplexe und blockiert so den Übergang G1 → S."
       }
      },
      {
@@ -2502,6 +2520,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le livre affirme qu’aucune étude ne décèle d’effet sous environ 100 mSv chez l’adulte et que la radiobiologie montre que l’extrapolation linéaire surestime le risque des faibles doses. C’est la position de l’auteur, pas un consensus. Depuis, la cohorte INWORKS (2023, environ 310 000 travailleurs du nucléaire en France, au Royaume-Uni et aux États-Unis) a trouvé une mortalité par cancer solide accrue d’environ 52 % par Gy, avec une estimation par Gy environ deux fois plus forte quand on se limite aux doses cumulées de 0 à 100 mGy. La CIPR continue d’utiliser la relation linéaire sans seuil en radioprotection ; le risque réel des faibles doses reste débattu.",
+       "en": "The book states that no study detects an effect below about 100 mSv in adults and that radiobiology shows linear extrapolation overestimates low-dose risk. This is the author’s position, not a consensus. Since then, the INWORKS cohort (2023, about 310,000 nuclear workers in France, the UK and the USA) found solid-cancer mortality increased by about 52% per Gy, with a per-Gy estimate about twice as high when restricted to cumulative doses of 0–100 mGy. The ICRP still uses the linear no-threshold relation in radiation protection; the real risk of low doses remains debated.",
+       "de": "Das Buch behauptet, keine Studie finde eine Wirkung unter etwa 100 mSv bei Erwachsenen, und die Radiobiologie zeige, dass die lineare Extrapolation das Risiko kleiner Dosen überschätze. Das ist die Position des Autors, kein Konsens. Seitdem fand die INWORKS-Kohorte (2023, etwa 310 000 Beschäftigte der Nuklearindustrie in Frankreich, Großbritannien und den USA) eine um etwa 52 % pro Gy erhöhte Sterblichkeit an soliden Tumoren, mit etwa doppelt so hoher Schätzung pro Gy bei Beschränkung auf kumulative Dosen von 0–100 mGy. Die ICRP verwendet im Strahlenschutz weiterhin die lineare Beziehung ohne Schwelle; das tatsächliche Risiko kleiner Dosen bleibt umstritten."
+      }
+     },
+     {
       "t": "svg",
       "title": {
        "fr": "Modèles d’extrapolation du risque aux faibles doses",
@@ -2587,9 +2614,9 @@
     "de": "Deterministisch: Schwelle, Schwere ∝ Dosis, früh; stochastisch: Wahrscheinlichkeit ∝ Dosis, spät, Schwere unabhängig."
    },
    {
-    "fr": "Irradiation globale : DL50/30 j ≈ 3–4,5 ; SAR dès ≈ 0,7 ; formes médullaire (< 5), digestive (5–12), cérébrale (> 12).",
-    "en": "Whole-body: LD50/30 d ≈ 3–4.5; ARS from ≈ 0.7; marrow (< 5), gut (5–12), cerebral (> 12) forms.",
-    "de": "Ganzkörper: LD50/30 d ≈ 3–4,5; ASS ab ≈ 0,7; Knochenmark- (< 5), Darm- (5–12), Hirnform (> 12)."
+    "fr": "Irradiation globale (doses en Gy ; le livre écrit Sv) : DL50/30 j ≈ 3–4,5 ; SAR dès ≈ 0,7 ; formes médullaire (< 5), digestive (5–12), cérébrale (> 12).",
+    "en": "Whole-body (doses in Gy; the book writes Sv): LD50/30 d ≈ 3–4.5; ARS from ≈ 0.7; marrow (< 5), gut (5–12), cerebral (> 12) forms.",
+    "de": "Ganzkörper (Dosen in Gy; das Buch schreibt Sv): LD50/30 d ≈ 3–4,5; ASS ab ≈ 0,7; Knochenmark- (< 5), Darm- (5–12), Hirnform (> 12)."
    },
    {
     "fr": "Réponse tissulaire : cellules souches survivantes, durée de vie T_D des cellules différenciées, réparation tissulaire (moins efficace dans les tumeurs).",
@@ -2630,14 +2657,14 @@
    {
     "where": "§ Effet oxygène",
     "claim": {
-     "fr": "OER ≈ 1 pour des TEL ≥ 100 eV·µm⁻¹ ; deux HO• formeraient un « radical H₂O₂• ».",
-     "en": "OER ≈ 1 for LET ≥ 100 eV·µm⁻¹; two HO• are said to form an “H₂O₂• radical”.",
-     "de": "OER ≈ 1 bei LET ≥ 100 eV·µm⁻¹; zwei HO• bildeten ein „H₂O₂•-Radikal“."
+     "fr": "OER ≈ 1 pour des TEL ≥ 100 eV·µm⁻¹.",
+     "en": "OER ≈ 1 for LET ≥ 100 eV·µm⁻¹.",
+     "de": "OER ≈ 1 bei LET ≥ 100 eV·µm⁻¹."
     },
     "fix": {
-     "fr": "Il s’agit de 100 keV·µm⁻¹ ; 2 HO• → H₂O₂, molécule non radicalaire (le radical peroxyde est HO₂•).",
-     "en": "It is 100 keV·µm⁻¹; 2 HO• → H₂O₂, a non-radical molecule (the peroxyl radical is HO₂•).",
-     "de": "Richtig sind 100 keV·µm⁻¹; 2 HO• → H₂O₂, kein Radikal (das Peroxylradikal ist HO₂•)."
+     "fr": "Il s’agit de 100 keV·µm⁻¹ (mille fois plus), cohérent avec le maximum d’EBR vers 100 keV·µm⁻¹.",
+     "en": "It is 100 keV·µm⁻¹ (a thousand times more), consistent with the RBE maximum near 100 keV·µm⁻¹.",
+     "de": "Richtig sind 100 keV·µm⁻¹ (tausendmal mehr), passend zum RBW-Maximum um 100 keV·µm⁻¹."
     },
     "kind": "error"
    },
@@ -2705,11 +2732,39 @@
      "de": "Für 0,5 Gy gibt die Lösung S_A = 0,0821, S_B = 0,535, S = 0,309 an und beschreibt die Mischkurve mit einer Anfangsschulter."
     },
     "fix": {
-     "fr": "e^(−0,25) = 0,779, e^(−0,0625) = 0,939, S = 0,859. Un mélange de deux exponentielles donne en semi-log une pente forte puis plus faible (courbe concave vers le haut), pas un épaulement.",
-     "en": "e^(−0.25) = 0.779, e^(−0.0625) = 0.939, S = 0.859. A mixture of two exponentials gives on a semi-log plot a steep then shallower slope (concave upwards), not a shoulder.",
-     "de": "e^(−0,25) = 0,779, e^(−0,0625) = 0,939, S = 0,859. Eine Mischung zweier Exponentialkurven ergibt halblogarithmisch erst eine steile, dann flachere Steigung (nach oben konkav), keine Schulter."
+     "fr": "Pour 0,5 Gy : e^(−0,25) = 0,779, e^(−0,0625) = 0,939, S = 0,859 (les valeurs imprimées sont celles de 5 Gy). Un mélange de deux exponentielles donne en semi-log une pente forte puis plus faible (courbe concave vers le haut), pas un épaulement.",
+     "en": "For 0.5 Gy: e^(−0.25) = 0.779, e^(−0.0625) = 0.939, S = 0.859 (the printed values are those for 5 Gy). A mixture of two exponentials gives on a semi-log plot a steep then shallower slope (concave upwards), not a shoulder.",
+     "de": "Für 0,5 Gy: e^(−0,25) = 0,779, e^(−0,0625) = 0,939, S = 0,859 (die gedruckten Werte gehören zu 5 Gy). Eine Mischung zweier Exponentialkurven ergibt halblogarithmisch erst eine steile, dann flachere Steigung (nach oben konkav), keine Schulter."
     },
     "kind": "key"
+   },
+   {
+    "where": "§ Régulation du cycle cellulaire",
+    "claim": {
+     "fr": "Les cyclines seraient activées par une kinase ; la p53 inhiberait les kinases qui activent les cyclines.",
+     "en": "Cyclins are said to be activated by a kinase; p53 is said to inhibit the kinases that activate cyclins.",
+     "de": "Cycline würden durch eine Kinase aktiviert; p53 hemme die Kinasen, die die Cycline aktivieren."
+    },
+    "fix": {
+     "fr": "Les cyclines activent des kinases dépendantes des cyclines (CDK) ; la p53 induit p21, qui inhibe les complexes cycline-CDK de G1.",
+     "en": "Cyclins activate cyclin-dependent kinases (CDKs); p53 induces p21, which inhibits the G1 cyclin–CDK complexes.",
+     "de": "Cycline aktivieren cyclinabhängige Kinasen (CDK); p53 induziert p21, das die G1-Cyclin-CDK-Komplexe hemmt."
+    },
+    "kind": "error"
+   },
+   {
+    "where": "§ Quantification des effets stochastiques, faibles doses",
+    "claim": {
+     "fr": "Aucun excès de cancer décelé sous ≈ 100 mSv chez l’adulte ; la radiobiologie montrerait que l’extrapolation linéaire surestime le risque.",
+     "en": "No cancer excess detected below ≈ 100 mSv in adults; radiobiology is said to show that linear extrapolation overestimates risk.",
+     "de": "Kein Krebsüberschuss unter ≈ 100 mSv bei Erwachsenen nachweisbar; die Radiobiologie zeige, dass die lineare Extrapolation das Risiko überschätzt."
+    },
+    "fix": {
+     "fr": "Position de l’auteur, non consensuelle et dépassée : INWORKS (2023, ≈ 310 000 travailleurs) trouve ≈ +52 % de mortalité par cancer solide par Gy, estimation plus forte encore sous 100 mGy ; la CIPR conserve la LNT.",
+     "en": "Author’s position, not a consensus and outdated: INWORKS (2023, ≈ 310,000 workers) finds ≈ +52% solid-cancer mortality per Gy, an even higher estimate below 100 mGy; the ICRP keeps LNT.",
+     "de": "Position des Autors, kein Konsens und überholt: INWORKS (2023, ≈ 310 000 Beschäftigte) findet ≈ +52 % Sterblichkeit an soliden Tumoren pro Gy, unter 100 mGy noch höher geschätzt; die ICRP behält LNT bei."
+    },
+    "kind": "imprecise"
    }
   ]
  },
@@ -2725,9 +2780,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La dose équivalente pondère la dose absorbée par la nocivité du rayonnement.",
-    "en": "Equivalent dose weights absorbed dose by the radiation’s harmfulness.",
-    "de": "Die Äquivalentdosis gewichtet die Energiedosis nach der Schädlichkeit der Strahlung."
+    "fr": "La dose équivalente pondère la dose absorbée par la nocivité du rayonnement. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Equivalent dose weights absorbed dose by the radiation’s harmfulness. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Die Äquivalentdosis gewichtet die Energiedosis nach der Schädlichkeit der Strahlung. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un organe reçoit 3 mGy de particules α. Quelle est sa dose équivalente (mSv) avec W_R = 20 ?",
@@ -2741,7 +2796,8 @@
     "fr": "H = 3 × 20 = 60 mSv.",
     "en": "H = 3 × 20 = 60 mSv.",
     "de": "H = 3 × 20 = 60 mSv."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0002",
@@ -2754,9 +2810,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Chaque dose d’organe est pondérée par W_T puis on additionne.",
-    "en": "Each organ dose is weighted by W_T, then summed.",
-    "de": "Jede Organdosis wird mit W_T gewichtet und dann summiert."
+    "fr": "Chaque dose d’organe est pondérée par W_T puis on additionne. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Each organ dose is weighted by W_T, then summed. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Jede Organdosis wird mit W_T gewichtet und dann summiert. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Avec les W_T du livre, un patient reçoit 10 mGy (rayons X) aux poumons seulement (W_T = 0,12) et 20 mGy à la thyroïde seulement (W_T = 0,05). Quelle est sa dose efficace (mSv) ?",
@@ -2770,7 +2826,8 @@
     "fr": "E = 0,12 × 10 + 0,05 × 20 = 1,2 + 1,0 = 2,2 mSv (W_R = 1).",
     "en": "E = 0.12 × 10 + 0.05 × 20 = 1.2 + 1.0 = 2.2 mSv (W_R = 1).",
     "de": "E = 0,12 × 10 + 0,05 × 20 = 1,2 + 1,0 = 2,2 mSv (W_R = 1)."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0003",
@@ -3233,9 +3290,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Chaque tranche de D₀ divise la survie par e.",
-    "en": "Each D₀ increment divides survival by e.",
-    "de": "Jede Dosisstufe D₀ teilt das Überleben durch e."
+    "fr": "Chaque tranche de D₀ divise la survie par e. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Each D₀ increment divides survival by e. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Jede Dosisstufe D₀ teilt das Überleben durch e. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une population a une courbe de survie exponentielle avec D₀ = 3 Gy. Quelle fraction survit à 6 Gy (en %) ?",
@@ -3249,7 +3306,8 @@
     "fr": "S = e^(−6/3) = e^(−2) ≈ 0,135 = 13,5 %.",
     "en": "S = e^(−6/3) = e^(−2) ≈ 0.135 = 13.5%.",
     "de": "S = e^(−6/3) = e^(−2) ≈ 0,135 = 13,5 %."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0011",
@@ -3262,9 +3320,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "D₅₀ < D₀ car 50 % > 37 %.",
-    "en": "D₅₀ < D₀ because 50% > 37%.",
-    "de": "D₅₀ < D₀, da 50 % > 37 %."
+    "fr": "D₅₀ < D₀ car 50 % > 37 %. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "D₅₀ < D₀ because 50% > 37%. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "D₅₀ < D₀, da 50 % > 37 %. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Pour une courbe exponentielle de D₀ = 2 Gy, que vaut D₅₀ (Gy) ?",
@@ -3278,7 +3336,8 @@
     "fr": "D₅₀ = D₀·ln2 = 2 × 0,693 ≈ 1,39 Gy.",
     "en": "D₅₀ = D₀·ln2 = 2 × 0.693 ≈ 1.39 Gy.",
     "de": "D₅₀ = D₀·ln2 = 2 × 0,693 ≈ 1,39 Gy."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0012",
@@ -3291,9 +3350,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Au point D = 0 de la droite, S = n ; au point D = Dq, S = 1.",
-    "en": "At D = 0 on the line, S = n; at D = Dq, S = 1.",
-    "de": "Bei D = 0 auf der Geraden ist S = n; bei D = Dq ist S = 1."
+    "fr": "Au point D = 0 de la droite, S = n ; au point D = Dq, S = 1. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "At D = 0 on the line, S = n; at D = Dq, S = 1. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Bei D = 0 auf der Geraden ist S = n; bei D = Dq ist S = 1. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une courbe sigmoïde a un nombre d’extrapolation n = 5 et, dans sa partie droite, D₀ = 1,5 Gy. Que vaut la dose quasi-seuil Dq (Gy) ?",
@@ -3307,7 +3366,8 @@
     "fr": "ln n = Dq/D₀ → Dq = 1,5 × ln5 = 1,5 × 1,609 ≈ 2,41 Gy.",
     "en": "ln n = Dq/D₀ → Dq = 1.5 × ln5 = 1.5 × 1.609 ≈ 2.41 Gy.",
     "de": "ln n = Dq/D₀ → Dq = 1,5 × ln5 = 1,5 × 1,609 ≈ 2,41 Gy."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0013",
@@ -3320,23 +3380,24 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "On moyenne les survies des deux sous-populations ; en semi-log, la courbe a une pente forte puis plus faible (cassure), sans épaulement.",
-    "en": "Average the survivals of the two subpopulations; on a semi-log plot the curve is steep then shallower (a break), with no shoulder.",
-    "de": "Man mittelt die Überlebensraten beider Subpopulationen; halblogarithmisch ist die Kurve erst steil, dann flacher (Knick), ohne Schulter."
+    "fr": "On pondère la survie de chaque sous-population par sa proportion. À 3 Gy, presque toutes les cellules A sont mortes : les survivantes sont surtout des B. En semi-log, la courbe a une pente forte puis plus faible (cassure), sans épaulement. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Weight each subpopulation’s survival by its proportion. At 3 Gy almost all A cells are dead: survivors are mostly B cells. On a semi-log plot the curve is steep then shallower (a break), with no shoulder. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Man gewichtet das Überleben jeder Subpopulation mit ihrem Anteil. Bei 3 Gy sind fast alle A-Zellen tot: Die Überlebenden sind vor allem B-Zellen. Halblogarithmisch ist die Kurve erst steil, dann flacher (Knick), ohne Schulter. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une population contient en parts égales des cellules A (D₀ = 1 Gy) et B (D₀ = 4 Gy), toutes deux à survie exponentielle. Quelle fraction globale survit à 4 Gy (en %) ?",
-    "en": "A population contains equal parts of cells A (D₀ = 1 Gy) and B (D₀ = 4 Gy), both with exponential survival. What overall fraction survives 4 Gy (in %)?",
-    "de": "Eine Population besteht zu gleichen Teilen aus Zellen A (D₀ = 1 Gy) und B (D₀ = 4 Gy), beide mit exponentiellem Überleben. Welcher Gesamtanteil überlebt 4 Gy (in %)?"
+    "fr": "Une culture contient 30 % de cellules A (D₀ = 1 Gy) et 70 % de cellules B (D₀ = 5 Gy), toutes à survie exponentielle. Quelle fraction globale survit à 3 Gy (en %) ?",
+    "en": "A culture contains 30% of cells A (D₀ = 1 Gy) and 70% of cells B (D₀ = 5 Gy), all with exponential survival. What overall fraction survives 3 Gy (in %)?",
+    "de": "Eine Kultur enthält 30 % Zellen A (D₀ = 1 Gy) und 70 % Zellen B (D₀ = 5 Gy), alle mit exponentiellem Überleben. Welcher Gesamtanteil überlebt 3 Gy (in %)?"
    },
-   "answer": 19.3,
+   "answer": 39.9,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "S = ½(e^(−4) + e^(−1)) = ½(0,0183 + 0,368) ≈ 0,193 = 19,3 %.",
-    "en": "S = ½(e^(−4) + e^(−1)) = ½(0.0183 + 0.368) ≈ 0.193 = 19.3%.",
-    "de": "S = ½(e^(−4) + e^(−1)) = ½(0,0183 + 0,368) ≈ 0,193 = 19,3 %."
-   }
+    "fr": "S = 0,3·e^(−3/1) + 0,7·e^(−3/5) = 0,3 × 0,0498 + 0,7 × 0,549 ≈ 0,015 + 0,384 ≈ 0,399 = 39,9 %.",
+    "en": "S = 0.3·e^(−3/1) + 0.7·e^(−3/5) = 0.3 × 0.0498 + 0.7 × 0.549 ≈ 0.015 + 0.384 ≈ 0.399 = 39.9%.",
+    "de": "S = 0,3·e^(−3/1) + 0,7·e^(−3/5) = 0,3 × 0,0498 + 0,7 × 0,549 ≈ 0,015 + 0,384 ≈ 0,399 = 39,9 %."
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0014",
@@ -3531,9 +3592,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Plus la dose est forte, plus l’organe en cause est « rapide » et le délai court.",
-    "en": "The higher the dose, the “faster” the organ involved and the shorter the delay.",
-    "de": "Je höher die Dosis, desto „schneller“ das betroffene Organ und desto kürzer die Frist."
+    "fr": "Plus la dose est forte, plus l’organe en cause est « rapide » et le délai court. (Le livre exprime ces doses en Sv ; pour des effets déterministes, on parle en Gy.)",
+    "en": "The higher the dose, the “faster” the organ involved and the shorter the delay. (The book gives these doses in Sv; for deterministic effects, Gy is used.)",
+    "de": "Je höher die Dosis, desto „schneller“ das betroffene Organ und desto kürzer die Frist. (Das Buch gibt diese Dosen in Sv an; für deterministische Wirkungen verwendet man Gy.)"
    },
    "prompt": {
     "fr": "Associez chaque dose globale aiguë à la cause principale de décès.",
@@ -3543,9 +3604,9 @@
    "pairs": [
     {
      "left": {
-      "fr": "≈ 4 Sv",
-      "en": "≈ 4 Sv",
-      "de": "≈ 4 Sv"
+      "fr": "≈ 4 Gy",
+      "en": "≈ 4 Gy",
+      "de": "≈ 4 Gy"
      },
      "right": {
       "fr": "Aplasie médullaire (semaines)",
@@ -3555,9 +3616,9 @@
     },
     {
      "left": {
-      "fr": "≈ 8 Sv",
-      "en": "≈ 8 Sv",
-      "de": "≈ 8 Sv"
+      "fr": "≈ 8 Gy",
+      "en": "≈ 8 Gy",
+      "de": "≈ 8 Gy"
      },
      "right": {
       "fr": "Atteinte intestinale (≈ 1 semaine)",
@@ -3567,9 +3628,9 @@
     },
     {
      "left": {
-      "fr": "≈ 20 Sv",
-      "en": "≈ 20 Sv",
-      "de": "≈ 20 Sv"
+      "fr": "≈ 20 Gy",
+      "en": "≈ 20 Gy",
+      "de": "≈ 20 Gy"
      },
      "right": {
       "fr": "Œdème cérébral (heures)",
@@ -3621,9 +3682,9 @@
      "de": "Strahleninduzierte Erbschäden sind beim Menschen nachgewiesen."
     },
     {
-     "fr": "La DL50/30 j de l’homme non traité est de l’ordre de 3 à 4,5 Sv.",
-     "en": "The LD50/30 d of untreated humans is about 3 to 4.5 Sv.",
-     "de": "Die LD50/30 d unbehandelter Menschen liegt bei etwa 3 bis 4,5 Sv."
+     "fr": "La DL50/30 j de l’homme non traité est de l’ordre de 3 à 4,5 Gy au corps entier.",
+     "en": "The LD50/30 d of untreated humans is about 3 to 4.5 Gy to the whole body.",
+     "de": "Die LD50/30 d unbehandelter Menschen liegt bei etwa 3 bis 4,5 Gy Ganzkörperdosis."
     }
    ],
    "correct": [
@@ -3653,9 +3714,9 @@
      "de": "Nur beim Tier beobachtet."
     },
     {
-     "fr": "Valeur du cours.",
-     "en": "Course value.",
-     "de": "Wert aus dem Kurs."
+     "fr": "Valeur du cours (que le livre écrit en Sv).",
+     "en": "Course value (written in Sv in the book).",
+     "de": "Wert aus dem Kurs (im Buch in Sv angegeben)."
     }
    ]
   },
@@ -4116,9 +4177,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "L’ERR est un excès relatif : il multiplie le risque de base.",
-    "en": "ERR is a relative excess: it multiplies the baseline risk.",
-    "de": "Das ERR ist ein relativer Überschuss: Es multipliziert das Grundrisiko."
+    "fr": "L’ERR est un excès relatif : il multiplie le risque de base. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "ERR is a relative excess: it multiplies the baseline risk. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Das ERR ist ein relativer Überschuss: Es multipliziert das Grundrisiko. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Avec R(D) = R₀(1 + ERR·D) et ERR = 0,19 Sv⁻¹, par combien est multiplié le risque de décès par cancer solide après 0,5 Sv ?",
@@ -4132,7 +4193,8 @@
     "fr": "1 + 0,19 × 0,5 = 1,095, soit ≈ + 9,5 % du risque spontané.",
     "en": "1 + 0.19 × 0.5 = 1.095, i.e. ≈ +9.5% of the spontaneous risk.",
     "de": "1 + 0,19 × 0,5 = 1,095, also ≈ +9,5 % des Spontanrisikos."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0028",
@@ -4145,23 +4207,24 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La multiplication de très faibles doses par de grands effectifs (dose collective) n’a pas de validité scientifique pour prédire des cancers réels.",
-    "en": "Multiplying very low doses by large populations (collective dose) has no scientific validity for predicting real cancers.",
-    "de": "Die Multiplikation sehr kleiner Dosen mit großen Bevölkerungen (Kollektivdosis) ist zur Vorhersage realer Krebsfälle wissenschaftlich nicht haltbar."
+    "fr": "Multiplier de très faibles doses individuelles par un grand effectif (dose collective) donne un chiffre utile pour comparer des options de radioprotection, mais pas un nombre réel de cancers attendus : le risque des faibles doses est incertain. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Multiplying very low individual doses by a large population (collective dose) gives a figure useful for comparing radiation-protection options, but not a real number of expected cancers: the risk of low doses is uncertain. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Die Multiplikation sehr kleiner Einzeldosen mit einer großen Bevölkerung (Kollektivdosis) liefert eine Zahl zum Vergleich von Strahlenschutzoptionen, aber keine reale Zahl erwarteter Krebsfälle: Das Risiko kleiner Dosen ist unsicher. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Calcul « naïf » LNT : 500 000 personnes reçoivent chacune 4 mSv ; coefficient 2 × 10⁻⁵ cancer/mSv. Combien de cancers « supplémentaires » ce calcul prédit-il ?",
-    "en": "“Naive” LNT calculation: 500,000 people each receive 4 mSv; coefficient 2 × 10⁻⁵ cancer/mSv. How many “extra” cancers does this calculation predict?",
-    "de": "„Naive“ LNT-Rechnung: 500 000 Personen erhalten je 4 mSv; Koeffizient 2 × 10⁻⁵ Krebs/mSv. Wie viele „zusätzliche“ Krebsfälle sagt diese Rechnung voraus?"
+    "fr": "Une autorité sanitaire applique la relation linéaire sans seuil avec un coefficient de 5 × 10⁻⁵ cancer mortel par mSv à 500 000 personnes ayant reçu chacune 4 mSv. Combien de décès par cancer « supplémentaires » ce calcul affiche-t-il ?",
+    "en": "A health authority applies the linear no-threshold relation with a coefficient of 5 × 10⁻⁵ fatal cancer per mSv to 500,000 people who each received 4 mSv. How many “extra” cancer deaths does this calculation display?",
+    "de": "Eine Gesundheitsbehörde wendet die lineare Beziehung ohne Schwelle mit einem Koeffizienten von 5 × 10⁻⁵ tödlichen Krebsfällen pro mSv auf 500 000 Personen an, die je 4 mSv erhalten haben. Wie viele „zusätzliche“ Krebstodesfälle weist diese Rechnung aus?"
    },
-   "answer": 40,
+   "answer": 100,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "500 000 × 4 × 2 × 10⁻⁵ = 40. Selon le livre, ces cas sont « virtuels » : la LNT n’est pas valide à ces doses, le vrai nombre est inférieur, peut-être nul.",
-    "en": "500,000 × 4 × 2 × 10⁻⁵ = 40. According to the book, these cases are “virtual”: LNT is not valid at such doses; the real number is lower, perhaps zero.",
-    "de": "500 000 × 4 × 2 × 10⁻⁵ = 40. Laut Buch sind diese Fälle „virtuell“: LNT gilt bei solchen Dosen nicht; die wahre Zahl ist geringer, vielleicht null."
-   }
+    "fr": "Dose collective = 500 000 × 4 mSv = 2 × 10⁶ personnes·mSv ; × 5 × 10⁻⁵ = 100. Le livre souligne que ces cas sont théoriques : à de telles doses, la LNT n’est qu’une convention de radioprotection, pas une prédiction.",
+    "en": "Collective dose = 500,000 × 4 mSv = 2 × 10⁶ person·mSv; × 5 × 10⁻⁵ = 100. The book stresses that these cases are theoretical: at such doses LNT is only a radiation-protection convention, not a prediction.",
+    "de": "Kollektivdosis = 500 000 × 4 mSv = 2 × 10⁶ Personen·mSv; × 5 × 10⁻⁵ = 100. Das Buch betont, dass diese Fälle theoretisch sind: Bei solchen Dosen ist LNT nur eine Strahlenschutzkonvention, keine Vorhersage."
+   },
+   "derived": true
   },
   {
    "id": "biophysique-18-0029",
@@ -4217,9 +4280,9 @@
    ],
    "why": [
     {
-     "fr": "Absence d’effet ou manque de puissance.",
-     "en": "No effect or lack of power.",
-     "de": "Keine Wirkung oder fehlende Aussagekraft."
+     "fr": "Le cours conclut à une absence d’effet ou à un manque de puissance (des cohortes publiées après le livre rapportent toutefois un faible excès).",
+     "en": "The course concludes either no effect or lack of power (cohorts published after the book do, however, report a small excess).",
+     "de": "Der Kurs schließt auf fehlende Wirkung oder fehlende Aussagekraft (nach dem Buch veröffentlichte Kohorten berichten allerdings einen kleinen Überschuss)."
     },
     {
      "fr": "Elle est adoptée par prudence réglementaire, non démontrée.",
@@ -4242,6 +4305,169 @@
      "de": "Er betrifft in Ukraine, Belarus, Russland exponierte Kinder; kein Überschuss außerhalb der Ex-UdSSR."
     }
    ]
+  },
+  {
+   "id": "biophysique-18-0030",
+   "chapter": {
+    "fr": "Courbes de survie cellulaire",
+    "en": "Cell survival curves",
+    "de": "Zellüberlebenskurven"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "prompt": {
+    "fr": "Modèle mixte : une lignée a une cible létale d’emblée (D₀ = 5 Gy) et n = 3 cibles sublétales (D_n = 1,5 Gy). Quelle fraction survit à 3 Gy (en %) ?",
+    "en": "Mixed model: a cell line has one immediately lethal target (D₀ = 5 Gy) and n = 3 sublethal targets (D_n = 1.5 Gy). What fraction survives 3 Gy (in %)?",
+    "de": "Mischmodell: Eine Zelllinie hat ein sofort letales Target (D₀ = 5 Gy) und n = 3 subletale Targets (D_n = 1,5 Gy). Welcher Anteil überlebt 3 Gy (in %)?"
+   },
+   "answer": 19.4,
+   "unit": "%",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Voie létale : e^(−3/5) = 0,549. Voie sublétale : e^(−3/1,5) = e^(−2) = 0,135 ; 1 − (1 − 0,135)³ = 1 − 0,647 = 0,354. S = 0,549 × 0,354 ≈ 0,194 = 19,4 %.",
+    "en": "Lethal pathway: e^(−3/5) = 0.549. Sublethal pathway: e^(−3/1.5) = e^(−2) = 0.135; 1 − (1 − 0.135)³ = 1 − 0.647 = 0.354. S = 0.549 × 0.354 ≈ 0.194 = 19.4%.",
+    "de": "Letaler Weg: e^(−3/5) = 0,549. Subletaler Weg: e^(−3/1,5) = e^(−2) = 0,135; 1 − (1 − 0,135)³ = 1 − 0,647 = 0,354. S = 0,549 × 0,354 ≈ 0,194 = 19,4 %."
+   },
+   "explain": {
+    "fr": "Les deux voies de mort sont indépendantes : on multiplie la survie à la cible létale par la probabilité de ne pas avoir perdu les n cibles sublétales. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "The two death pathways are independent: multiply survival of the lethal target by the probability of not having lost all n sublethal targets. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Die beiden Todeswege sind unabhängig: Man multipliziert das Überleben des letalen Targets mit der Wahrscheinlichkeit, nicht alle n subletalen Targets verloren zu haben. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "biophysique-18-0031",
+   "chapter": {
+    "fr": "Courbes de survie cellulaire",
+    "en": "Cell survival curves",
+    "de": "Zellüberlebenskurven"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "derived": true,
+   "stem": {
+    "fr": "Dans le modèle mixte S = e^(−D/D₀)·[1 − (1 − e^(−D/D_n))ⁿ], quelles propositions sont exactes ?",
+    "en": "In the mixed model S = e^(−D/D₀)·[1 − (1 − e^(−D/D_n))ⁿ], which statements are correct?",
+    "de": "Im Mischmodell S = e^(−D/D₀)·[1 − (1 − e^(−D/D_n))ⁿ]: Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "En semi-log, la pente à l’origine (en valeur absolue) vaut 1/D₀.",
+     "en": "On a semi-log plot, the initial slope (absolute value) is 1/D₀.",
+     "de": "Halblogarithmisch beträgt die Anfangssteigung (Betrag) 1/D₀."
+    },
+    {
+     "fr": "Le nombre d’extrapolation s’interprète comme le nombre de cibles sublétales.",
+     "en": "The extrapolation number is interpreted as the number of sublethal targets.",
+     "de": "Die Extrapolationszahl wird als Zahl der subletalen Targets gedeutet."
+    },
+    {
+     "fr": "La pente de la partie rectiligne (en valeur absolue) vaut 1/D₀ + 1/D_n.",
+     "en": "The slope of the straight part (absolute value) is 1/D₀ + 1/D_n.",
+     "de": "Die Steigung des geraden Teils (Betrag) ist 1/D₀ + 1/D_n."
+    },
+    {
+     "fr": "La survie globale est la somme des survies des deux voies de mort.",
+     "en": "Overall survival is the sum of the survivals of the two death pathways.",
+     "de": "Das Gesamtüberleben ist die Summe der Überlebensraten beider Todeswege."
+    },
+    {
+     "fr": "À très faible débit de dose, l’épaulement devient plus marqué.",
+     "en": "At very low dose rate, the shoulder becomes more marked.",
+     "de": "Bei sehr niedriger Dosisleistung wird die Schulter ausgeprägter."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "À très faible dose, seule la cible létale d’emblée agit.",
+     "en": "At very low dose only the immediately lethal target acts.",
+     "de": "Bei sehr kleiner Dosis wirkt nur das sofort letale Target."
+    },
+    {
+     "fr": "C’est l’ordonnée à l’origine de la droite extrapolée (pas forcément entière en pratique).",
+     "en": "It is the intercept of the extrapolated line (not necessarily an integer in practice).",
+     "de": "Es ist der Achsenabschnitt der extrapolierten Geraden (in der Praxis nicht unbedingt ganzzahlig)."
+    },
+    {
+     "fr": "Aux fortes doses, S ≈ n·e^(−D/D₀)·e^(−D/D_n).",
+     "en": "At high doses, S ≈ n·e^(−D/D₀)·e^(−D/D_n).",
+     "de": "Bei hohen Dosen gilt S ≈ n·e^(−D/D₀)·e^(−D/D_n)."
+    },
+    {
+     "fr": "Les deux voies sont indépendantes : il faut survivre aux deux, donc on multiplie.",
+     "en": "The two pathways are independent: a cell must survive both, so the survivals multiply.",
+     "de": "Beide Wege sind unabhängig: Die Zelle muss beide überleben, also multipliziert man."
+    },
+    {
+     "fr": "Au contraire : la réparation suit l’apparition des lésions sublétales, l’épaulement disparaît et la courbe devient exponentielle (pente 1/D₀).",
+     "en": "On the contrary: repair keeps pace with sublethal lesions, the shoulder disappears and the curve becomes exponential (slope 1/D₀).",
+     "de": "Im Gegenteil: Die Reparatur hält mit den subletalen Schäden Schritt, die Schulter verschwindet, die Kurve wird exponentiell (Steigung 1/D₀)."
+    }
+   ],
+   "explain": {
+    "fr": "Le modèle mixte relie chaque paramètre à une partie de la courbe : 1/D₀ à l’origine, n à l’épaulement, 1/D₀ + 1/D_n à la partie droite. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The mixed model links each parameter to part of the curve: 1/D₀ at the origin, n to the shoulder, 1/D₀ + 1/D_n to the straight part. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Mischmodell ordnet jedem Parameter einen Kurvenabschnitt zu: 1/D₀ dem Ursprung, n der Schulter, 1/D₀ + 1/D_n dem geraden Teil. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "biophysique-18-0032",
+   "chapter": {
+    "fr": "Les différentes expressions de la dose",
+    "en": "The different ways of expressing dose",
+    "de": "Die verschiedenen Dosisgrößen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "derived": true,
+   "prompt": {
+    "fr": "Pour réduire la survie d’une lignée à 10 %, il faut 5 Gy du rayonnement de référence (X, 3 keV·µm⁻¹, 0,1 Gy·min⁻¹) et 1,25 Gy de neutrons. Quelle est l’EBR des neutrons pour cet effet ?",
+    "en": "To reduce a cell line’s survival to 10%, 5 Gy of the reference radiation (X-rays, 3 keV·µm⁻¹, 0.1 Gy·min⁻¹) and 1.25 Gy of neutrons are needed. What is the neutrons’ RBE for this effect?",
+    "de": "Um das Überleben einer Zelllinie auf 10 % zu senken, braucht man 5 Gy der Referenzstrahlung (Röntgen, 3 keV·µm⁻¹, 0,1 Gy·min⁻¹) und 1,25 Gy Neutronen. Wie groß ist die RBW der Neutronen für diese Wirkung?"
+   },
+   "answer": 4,
+   "unit": "",
+   "tol": 0.01,
+   "steps": {
+    "fr": "EBR = D_référence / D_neutrons = 5 / 1,25 = 4.",
+    "en": "RBE = D_reference / D_neutrons = 5 / 1.25 = 4.",
+    "de": "RBW = D_Referenz / D_Neutronen = 5 / 1,25 = 4."
+   },
+   "explain": {
+    "fr": "L’EBR compare des doses donnant le même effet ; elle vaut pour cet effet précis (ici 10 % de survie) et changerait pour un autre. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "RBE compares doses giving the same effect; it holds for this particular effect (here 10% survival) and would change for another. Original numerical example, result calculated (no worked answer in the book).",
+    "de": "Die RBW vergleicht Dosen gleicher Wirkung; sie gilt für genau diese Wirkung (hier 10 % Überleben) und wäre für eine andere verschieden. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "biophysique-18-0033",
+   "chapter": {
+    "fr": "Effets stochastiques : cancérogenèse et risques génétiques",
+    "en": "Stochastic effects: carcinogenesis and genetic risks",
+    "de": "Stochastische Wirkungen: Karzinogenese und genetische Risiken"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "statement": {
+    "fr": "Une contamination par l’iode radioactif au 1ᵉʳ mois de grossesse irradie surtout la thyroïde de l’embryon.",
+    "en": "Radioiodine contamination in the 1st month of pregnancy mainly irradiates the embryo’s thyroid.",
+    "de": "Eine Radioiod-Kontamination im 1. Schwangerschaftsmonat bestrahlt vor allem die Schilddrüse des Embryos."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "Faux : l’iode traverse le placenta, mais la thyroïde fœtale ne le concentre qu’à partir du 3ᵉ mois. Ensuite, l’irradiation thyroïdienne in utero augmente le risque de nodules et surtout de cancers papillaires dans l’enfance.",
+    "en": "False: iodine crosses the placenta, but the fetal thyroid only concentrates it from the 3rd month. After that, in utero thyroid irradiation raises the risk of nodules and above all of papillary cancers in childhood.",
+    "de": "Falsch: Iod passiert die Plazenta, aber die fetale Schilddrüse reichert es erst ab dem 3. Monat an. Danach erhöht die Schilddrüsenbestrahlung in utero das Risiko von Knoten und vor allem papillären Karzinomen im Kindesalter."
+   }
   }
  ]
 }

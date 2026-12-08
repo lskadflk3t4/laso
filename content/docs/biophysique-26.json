@@ -904,6 +904,15 @@
        "en": "⚠ Computation cost. The book’s solution counts N²·((2K + 1)² − 1) operations for a direct convolution (about 50 million for N = 1,024, K = 3) and deduces a gain of 1.8 for the separable version. But each pixel needs (2K + 1)² multiplications and (2K + 1)² − 1 additions, i.e. 2·(2K + 1)² − 1 = 97 operations: about 102 million in total. The separable version needs 2·(4K + 1) = 26 per pixel: the real gain is about 3.7.",
        "de": "⚠ Rechenaufwand. Die Lösung des Buches zählt N²·((2K + 1)² − 1) Operationen für eine direkte Faltung (etwa 50 Millionen für N = 1 024, K = 3) und leitet einen Gewinn von 1,8 für die separierbare Version ab. Pro Pixel sind aber (2K + 1)² Multiplikationen und (2K + 1)² − 1 Additionen nötig, also 2·(2K + 1)² − 1 = 97 Operationen: insgesamt etwa 102 Millionen. Die separierbare Version braucht 2·(4K + 1) = 26 pro Pixel: Der tatsächliche Gewinn beträgt etwa 3,7."
       }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Renvois erronés dans le livre : à propos des noyaux séparables, il renvoie à l’« exercice 25-5 », et le corrigé de cet exercice cite l’« exercice 25-2 » et la « définition (25-6) ». Il s’agit en fait des exercices 26-5 et 26-2 et de la définition (26-6) de ce chapitre-ci.",
+       "en": "⚠ Wrong cross-references in the book: about separable kernels it refers to 'exercise 25-5', and the solution of that exercise cites 'exercise 25-2' and 'definition (25-6)'. These are in fact exercises 26-5 and 26-2 and definition (26-6) of this chapter.",
+       "de": "⚠ Falsche Querverweise im Buch: Zu separierbaren Kernen verweist es auf „Aufgabe 25-5“, und die Lösung dieser Aufgabe zitiert „Aufgabe 25-2“ und „Definition (25-6)“. Gemeint sind die Aufgaben 26-5 und 26-2 und die Definition (26-6) dieses Kapitels."
+      }
      }
     ]
    },
@@ -2090,9 +2099,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Égaliser, c’est répartir les pixels à parts égales entre tous les niveaux de gris disponibles.",
-    "en": "Equalising means sharing the pixels equally among all available grey levels.",
-    "de": "Egalisieren heißt, die Pixel gleichmäßig auf alle verfügbaren Graustufen zu verteilen."
+    "fr": "Égaliser, c’est répartir les pixels à parts égales entre tous les niveaux de gris disponibles. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Equalising means sharing the pixels equally among all available grey levels. Original numerical example, computed result (no correction in the book).",
+    "de": "Egalisieren heißt, die Pixel gleichmäßig auf alle verfügbaren Graustufen zu verteilen. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une image de 512 × 512 pixels est affichée avec 256 niveaux de gris. Combien de pixels par niveau une égalisation idéale de l’histogramme donnerait-elle ?",
@@ -2106,7 +2115,8 @@
     "fr": "512 × 512 = 262 144 pixels ; 262 144 / 256 = 1 024 pixels par niveau.",
     "en": "512 × 512 = 262,144 pixels; 262,144 / 256 = 1,024 pixels per level.",
     "de": "512 × 512 = 262 144 Pixel; 262 144 / 256 = 1 024 Pixel pro Stufe."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0003",
@@ -2119,9 +2129,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Entre deux valeurs connues, l’interpolation linéaire avance en ligne droite : un quart du chemin, un quart de l’écart.",
-    "en": "Between two known values, linear interpolation moves along a straight line: a quarter of the way, a quarter of the difference.",
-    "de": "Zwischen zwei bekannten Werten verläuft die lineare Interpolation geradlinig: ein Viertel des Weges, ein Viertel der Differenz."
+    "fr": "Entre deux valeurs connues, l’interpolation linéaire avance en ligne droite : un quart du chemin, un quart de l’écart. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Between two known values, linear interpolation moves along a straight line: a quarter of the way, a quarter of the difference. Original numerical example, computed result (no correction in the book).",
+    "de": "Zwischen zwei bekannten Werten verläuft die lineare Interpolation geradlinig: ein Viertel des Weges, ein Viertel der Differenz. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Sur une ligne agrandie, deux centres de pavés voisins distants de 4 pixels ont pour valeurs a = 20 et b = 60. Par interpolation linéaire, quelle valeur reçoit le pixel situé à 1 pixel de a (donc à 3 pixels de b) ?",
@@ -2135,7 +2145,8 @@
     "fr": "x = (3 × 20 + 1 × 60) / 4 = 120 / 4 = 30 : le point le plus proche (a) reçoit le poids le plus fort.",
     "en": "x = (3 × 20 + 1 × 60) / 4 = 120 / 4 = 30: the nearer point (a) receives the larger weight.",
     "de": "x = (3 × 20 + 1 × 60) / 4 = 120 / 4 = 30: Der nähere Punkt (a) erhält das größere Gewicht."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0004",
@@ -2218,9 +2229,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Bruit de Poisson : l’écart type est la racine du nombre attendu, donc le bruit relatif diminue quand le comptage augmente.",
-    "en": "Poisson noise: the standard deviation is the square root of the expected number, so relative noise falls as counts rise.",
-    "de": "Poisson-Rauschen: Die Standardabweichung ist die Wurzel der erwarteten Zahl; das relative Rauschen sinkt also mit steigender Zählrate."
+    "fr": "Bruit de Poisson : l’écart type est la racine du nombre attendu, donc le bruit relatif diminue quand le comptage augmente. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Poisson noise: the standard deviation is the square root of the expected number, so relative noise falls as counts rise. Original numerical example, computed result (no correction in the book).",
+    "de": "Poisson-Rauschen: Die Standardabweichung ist die Wurzel der erwarteten Zahl; das relative Rauschen sinkt also mit steigender Zählrate. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "En scintigraphie, un pixel devrait recevoir en moyenne 10 000 photons. Quelle est la fluctuation relative attendue (écart type / moyenne), en % ?",
@@ -2234,7 +2245,8 @@
     "fr": "σ = √10 000 = 100 ; σ/ν = 100 / 10 000 = 1 %. Le rapport signal sur bruit vaut 100.",
     "en": "σ = √10,000 = 100; σ/ν = 100 / 10,000 = 1 %. The signal-to-noise ratio is 100.",
     "de": "σ = √10 000 = 100; σ/ν = 100 / 10 000 = 1 %. Das Signal-Rausch-Verhältnis beträgt 100."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0006",
@@ -2247,74 +2259,75 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Test rapide : une transformation linéaire envoie l’image nulle sur l’image nulle et respecte les sommes.",
-    "en": "Quick test: a linear transformation maps the zero image to the zero image and respects sums.",
-    "de": "Schnelltest: Eine lineare Transformation bildet das Nullbild auf das Nullbild ab und erhält Summen."
+    "fr": "Test : vérifier M(A + k·B) = M(A) + k·M(B). Sommes pondérées et déplacements de pixels passent le test ; carré, valeur absolue, minimum, maximum et ajout d’une constante fixe non nulle l’échouent. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Test: check M(A + k·B) = M(A) + k·M(B). Weighted sums and moving pixels pass the test; square, absolute value, minimum, maximum and adding a fixed non-zero constant fail it. Answer derived from the course (no worked answer in the book).",
+    "de": "Test: M(A + k·B) = M(A) + k·M(B) prüfen. Gewichtete Summen und Pixelverschiebungen bestehen den Test; Quadrat, Betrag, Minimum, Maximum und Addieren einer festen Konstante ungleich null nicht. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "stem": {
-    "fr": "Parmi les transformations suivantes d’une image I en une image J, lesquelles sont linéaires ?",
-    "en": "Which of the following transformations of an image I into an image J are linear?",
-    "de": "Welche der folgenden Transformationen eines Bildes I in ein Bild J sind linear?"
+    "fr": "Parmi les transformations suivantes d’une image I en une image J, lesquelles sont linéaires (on néglige les bords) ?",
+    "en": "Which of the following transformations of an image I into an image J are linear (edges neglected)?",
+    "de": "Welche der folgenden Transformationen eines Bildes I in ein Bild J sind linear (Ränder vernachlässigt)?"
    },
    "options": [
     {
-     "fr": "J(l, c) = somme des neuf pixels du voisinage 3 × 3 de (l, c).",
-     "en": "J(l, c) = sum of the nine pixels of the 3 × 3 neighbourhood of (l, c).",
-     "de": "J(l, c) = Summe der neun Pixel der 3 × 3-Nachbarschaft von (l, c)."
+     "fr": "J(l, c) = moyenne de I(l, c) et de son voisin de droite I(l, c + 1).",
+     "en": "J(l, c) = mean of I(l, c) and its right-hand neighbour I(l, c + 1).",
+     "de": "J(l, c) = Mittelwert von I(l, c) und seinem rechten Nachbarn I(l, c + 1)."
     },
     {
-     "fr": "J(l, c) = plus grande valeur du voisinage 3 × 3 de (l, c).",
-     "en": "J(l, c) = largest value in the 3 × 3 neighbourhood of (l, c).",
-     "de": "J(l, c) = größter Wert der 3 × 3-Nachbarschaft von (l, c)."
+     "fr": "J(l, c) = I(l, c)², pour accentuer les valeurs fortes.",
+     "en": "J(l, c) = I(l, c)², to emphasise high values.",
+     "de": "J(l, c) = I(l, c)², um hohe Werte hervorzuheben."
     },
     {
-     "fr": "J(l, c) = 3 × I(l, c).",
-     "en": "J(l, c) = 3 × I(l, c).",
-     "de": "J(l, c) = 3 × I(l, c)."
+     "fr": "J(l, c) = |I(l, c) − I(l, c + 1)|, valeur absolue d’une différence de voisins.",
+     "en": "J(l, c) = |I(l, c) − I(l, c + 1)|, absolute value of a difference between neighbours.",
+     "de": "J(l, c) = |I(l, c) − I(l, c + 1)|, Betrag einer Nachbardifferenz."
     },
     {
-     "fr": "J(l, c) = I(l, c) + 5.",
-     "en": "J(l, c) = I(l, c) + 5.",
-     "de": "J(l, c) = I(l, c) + 5."
+     "fr": "J(l, c) = I(L + 1 − l, c) : l’image retournée de haut en bas.",
+     "en": "J(l, c) = I(L + 1 − l, c): the image flipped upside down.",
+     "de": "J(l, c) = I(L + 1 − l, c): das von oben nach unten gespiegelte Bild."
     },
     {
-     "fr": "J(l, c) = somme de tous les pixels de la colonne c plus somme de tous ceux de la ligne l.",
-     "en": "J(l, c) = sum of all pixels of column c plus sum of all those of row l.",
-     "de": "J(l, c) = Summe aller Pixel der Spalte c plus Summe aller Pixel der Zeile l."
+     "fr": "J = I moins la valeur moyenne de tous les pixels de I.",
+     "en": "J = I minus the mean value of all the pixels of I.",
+     "de": "J = I minus dem Mittelwert aller Pixel von I."
     }
    ],
    "correct": [
     0,
-    2,
+    3,
     4
    ],
    "why": [
     {
-     "fr": "Une somme est linéaire.",
-     "en": "A sum is linear.",
-     "de": "Eine Summe ist linear."
+     "fr": "C’est une convolution par un petit noyau (½ ½) : linéaire.",
+     "en": "It is a convolution by a small kernel (½ ½): linear.",
+     "de": "Es ist eine Faltung mit einem kleinen Kern (½ ½): linear."
     },
     {
-     "fr": "Le maximum d’une somme n’est pas la somme des maximums (c’est une dilatation).",
-     "en": "The maximum of a sum is not the sum of the maxima (this is a dilation).",
-     "de": "Das Maximum einer Summe ist nicht die Summe der Maxima (das ist eine Dilatation)."
+     "fr": "(A + B)² ≠ A² + B² : non linéaire.",
+     "en": "(A + B)² ≠ A² + B²: not linear.",
+     "de": "(A + B)² ≠ A² + B²: nicht linear."
     },
     {
-     "fr": "Multiplication par une constante.",
-     "en": "Multiplication by a constant.",
-     "de": "Multiplikation mit einer Konstanten."
+     "fr": "La valeur absolue ne respecte pas les sommes : |1 − 2| + |2 − 1| = 2, alors que la somme des deux images, (3, 3), donne 0.",
+     "en": "The absolute value does not respect sums: |1 − 2| + |2 − 1| = 2, whereas the sum of the two images, (3, 3), gives 0.",
+     "de": "Der Betrag respektiert keine Summen: |1 − 2| + |2 − 1| = 2, während die Summe der beiden Bilder, (3, 3), 0 ergibt."
     },
     {
-     "fr": "Avec deux images nulles : la somme transformée donne 5, la somme des transformées 10.",
-     "en": "With two zero images: the transformed sum gives 5, the sum of the transforms 10.",
-     "de": "Bei zwei Nullbildern: Die transformierte Summe ergibt 5, die Summe der Transformierten 10."
+     "fr": "Simple déplacement des pixels : la somme de deux images retournées est l’image somme retournée.",
+     "en": "A mere rearrangement of pixels: the sum of two flipped images is the flipped sum image.",
+     "de": "Bloße Umordnung der Pixel: Die Summe zweier gespiegelter Bilder ist das gespiegelte Summenbild."
     },
     {
-     "fr": "Sommes de sommes : linéaire.",
-     "en": "Sums of sums: linear.",
-     "de": "Summen von Summen: linear."
+     "fr": "La moyenne d’une somme est la somme des moyennes : linéaire (contrairement à l’ajout d’une constante fixe).",
+     "en": "The mean of a sum is the sum of the means: linear (unlike adding a fixed constant).",
+     "de": "Der Mittelwert einer Summe ist die Summe der Mittelwerte: linear (anders als das Addieren einer festen Konstante)."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "biophysique-26-0007",
@@ -2386,9 +2399,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La valeur aberrante 90 n’est pas supprimée : elle est étalée, et tire la moyenne vers le haut (20 au lieu d’environ 11).",
-    "en": "The outlier 90 is not removed: it is spread out and pulls the mean upwards (20 instead of about 11).",
-    "de": "Der Ausreißer 90 wird nicht entfernt: Er wird verschmiert und zieht den Mittelwert nach oben (20 statt etwa 11)."
+    "fr": "La valeur aberrante 90 n’est pas supprimée : elle est étalée, et tire la moyenne vers le haut (20 au lieu d’environ 11). Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "The outlier 90 is not removed: it is spread out and pulls the mean upwards (20 instead of about 11). Original numerical example, computed result (no correction in the book).",
+    "de": "Der Ausreißer 90 wird nicht entfernt: Er wird verschmiert und zieht den Mittelwert nach oben (20 statt etwa 11). Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un voisinage 3 × 3 contient les valeurs (10 12 11 / 13 90 12 / 11 10 11). Quelle valeur le filtre moyenneur (neuf coefficients égaux à 1, divisés par 9) donne-t-il au pixel central ?",
@@ -2402,7 +2415,8 @@
     "fr": "Somme = 10 + 12 + 11 + 13 + 90 + 12 + 11 + 10 + 11 = 180 ; 180 / 9 = 20.",
     "en": "Sum = 10 + 12 + 11 + 13 + 90 + 12 + 11 + 10 + 11 = 180; 180 / 9 = 20.",
     "de": "Summe = 10 + 12 + 11 + 13 + 90 + 12 + 11 + 10 + 11 = 180; 180 / 9 = 20."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0009",
@@ -2415,9 +2429,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Réponse forte : il y a un bord vertical. Sur une plage uniforme, la réponse serait nulle.",
-    "en": "Strong response: there is a vertical edge. On a uniform area the response would be zero.",
-    "de": "Starke Antwort: Es liegt eine vertikale Kante vor. Auf einer homogenen Fläche wäre die Antwort null."
+    "fr": "Réponse forte : il y a un bord vertical. Sur une plage uniforme, la réponse serait nulle. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Strong response: there is a vertical edge. On a uniform area the response would be zero. Original numerical example, computed result (no correction in the book).",
+    "de": "Starke Antwort: Es liegt eine vertikale Kante vor. Auf einer homogenen Fläche wäre die Antwort null. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un voisinage 3 × 3 a pour colonnes, de gauche à droite, les valeurs 10, 10 et 50 (identiques sur les trois lignes). Quelle est la réponse du noyau de Sobel horizontal (−1 0 1 / −2 0 2 / −1 0 1) ?",
@@ -2431,7 +2445,8 @@
     "fr": "(−1 − 2 − 1) × 10 + 0 × 10 + (1 + 2 + 1) × 50 = −40 + 200 = 160. La somme des coefficients étant nulle, on ne divise pas.",
     "en": "(−1 − 2 − 1) × 10 + 0 × 10 + (1 + 2 + 1) × 50 = −40 + 200 = 160. Since the coefficients sum to zero, no division is made.",
     "de": "(−1 − 2 − 1) × 10 + 0 × 10 + (1 + 2 + 1) × 50 = −40 + 200 = 160. Da die Koeffizientensumme null ist, wird nicht geteilt."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0010",
@@ -2444,9 +2459,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Tous positifs : lissage. Centre positif entouré de négatifs : rehaussement. Centre nul, signes opposés de part et d’autre : dérivée.",
-    "en": "All positive: smoothing. Positive centre surrounded by negatives: sharpening. Zero centre, opposite signs on either side: derivative.",
-    "de": "Alle positiv: Glättung. Positives Zentrum, umgeben von negativen: Schärfung. Zentrum null, entgegengesetzte Vorzeichen beiderseits: Ableitung."
+    "fr": "Avec J(l, c) = Σ I(l + x, c + y)·G(x, y) : un seul coefficient non nul à droite du centre fait prendre à chaque pixel la valeur de son voisin de droite, donc le contenu glisse vers la gauche. Tous positifs : lissage. Centre fort entouré de négatifs : rehaussement. Signes opposés de part et d’autre d’une ligne de zéros : dérivée. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "With J(l, c) = Σ I(l + x, c + y)·G(x, y): a single non-zero coefficient to the right of the centre makes each pixel take the value of its right-hand neighbour, so the content slides to the left. All positive: smoothing. Strong centre surrounded by negatives: enhancement. Opposite signs on either side of a row of zeros: derivative. Answer derived from the course (no worked answer in the book).",
+    "de": "Mit J(l, c) = Σ I(l + x, c + y)·G(x, y): Ein einziger von null verschiedener Koeffizient rechts vom Zentrum lässt jedes Pixel den Wert seines rechten Nachbarn annehmen, der Inhalt rutscht also nach links. Alle positiv: Glättung. Starkes Zentrum, umgeben von negativen Werten: Anhebung. Entgegengesetzte Vorzeichen beiderseits einer Nullzeile: Ableitung. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
     "fr": "Associer chaque noyau 3 × 3 (écrit ligne par ligne) à son effet.",
@@ -2456,65 +2471,66 @@
    "pairs": [
     {
      "left": {
-      "fr": "(0 0 0 / 0 1 0 / 0 0 0)",
-      "en": "(0 0 0 / 0 1 0 / 0 0 0)",
-      "de": "(0 0 0 / 0 1 0 / 0 0 0)"
+      "fr": "(0 0 0 / 0 0 1 / 0 0 0)",
+      "en": "(0 0 0 / 0 0 1 / 0 0 0)",
+      "de": "(0 0 0 / 0 0 1 / 0 0 0)"
      },
      "right": {
-      "fr": "Aucun effet : chaque pixel est remplacé par lui-même",
-      "en": "No effect: each pixel is replaced by itself",
-      "de": "Keine Wirkung: Jedes Pixel wird durch sich selbst ersetzt"
+      "fr": "Décalage de toute l’image d’un pixel vers la gauche",
+      "en": "Shift of the whole image by one pixel to the left",
+      "de": "Verschiebung des ganzen Bildes um ein Pixel nach links"
      }
     },
     {
      "left": {
-      "fr": "(1 0 0 / 0 0 0 / 0 0 0)",
-      "en": "(1 0 0 / 0 0 0 / 0 0 0)",
-      "de": "(1 0 0 / 0 0 0 / 0 0 0)"
+      "fr": "(1 2 1 / 2 4 2 / 1 2 1) ÷ 16",
+      "en": "(1 2 1 / 2 4 2 / 1 2 1) ÷ 16",
+      "de": "(1 2 1 / 2 4 2 / 1 2 1) ÷ 16"
      },
      "right": {
-      "fr": "Décalage de l’image d’un pixel vers la droite et vers le bas",
-      "en": "Shift of the image by one pixel to the right and downwards",
-      "de": "Verschiebung des Bildes um ein Pixel nach rechts und unten"
+      "fr": "Lissage pondéré, proche d’un filtre gaussien",
+      "en": "Weighted smoothing, close to a Gaussian filter",
+      "de": "Gewichtete Glättung, nahe einem Gauß-Filter"
      }
     },
     {
      "left": {
-      "fr": "(1 1 1 / 1 4 1 / 1 1 1) ÷ 12",
-      "en": "(1 1 1 / 1 4 1 / 1 1 1) ÷ 12",
-      "de": "(1 1 1 / 1 4 1 / 1 1 1) ÷ 12"
+      "fr": "(0 −1 0 / −1 5 −1 / 0 −1 0)",
+      "en": "(0 −1 0 / −1 5 −1 / 0 −1 0)",
+      "de": "(0 −1 0 / −1 5 −1 / 0 −1 0)"
      },
      "right": {
-      "fr": "Lissage doux, qui privilégie le pixel central",
-      "en": "Gentle smoothing, favouring the central pixel",
-      "de": "Sanfte Glättung, die das zentrale Pixel bevorzugt"
+      "fr": "Rehaussement des contours (passe-haut), bruit amplifié",
+      "en": "Edge enhancement (high-pass), noise amplified",
+      "de": "Kantenanhebung (Hochpass), verstärktes Rauschen"
      }
     },
     {
      "left": {
-      "fr": "(−1 −1 −1 / −1 10 −1 / −1 −1 −1) ÷ 2",
-      "en": "(−1 −1 −1 / −1 10 −1 / −1 −1 −1) ÷ 2",
-      "de": "(−1 −1 −1 / −1 10 −1 / −1 −1 −1) ÷ 2"
+      "fr": "(−1 −2 −1 / 0 0 0 / 1 2 1)",
+      "en": "(−1 −2 −1 / 0 0 0 / 1 2 1)",
+      "de": "(−1 −2 −1 / 0 0 0 / 1 2 1)"
      },
      "right": {
-      "fr": "Passe-haut : rehaussement des contours",
-      "en": "High-pass: contour enhancement",
-      "de": "Hochpass: Konturverstärkung"
+      "fr": "Dérivée verticale : fait ressortir les contours horizontaux",
+      "en": "Vertical derivative: brings out horizontal edges",
+      "de": "Vertikale Ableitung: hebt horizontale Kanten hervor"
      }
     },
     {
      "left": {
-      "fr": "(2 1 0 / 1 0 −1 / 0 −1 −2)",
-      "en": "(2 1 0 / 1 0 −1 / 0 −1 −2)",
-      "de": "(2 1 0 / 1 0 −1 / 0 −1 −2)"
+      "fr": "(0 0 0 / 0 2 0 / 0 0 0)",
+      "en": "(0 0 0 / 0 2 0 / 0 0 0)",
+      "de": "(0 0 0 / 0 2 0 / 0 0 0)"
      },
      "right": {
-      "fr": "Dérivation le long d’une diagonale",
-      "en": "Derivative along a diagonal",
-      "de": "Ableitung entlang einer Diagonalen"
+      "fr": "Aucun effet, une fois divisé par la somme des coefficients",
+      "en": "No effect, once divided by the sum of the coefficients",
+      "de": "Keine Wirkung nach Division durch die Summe der Koeffizienten"
      }
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "biophysique-26-0011",
@@ -2527,9 +2543,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le coût d’un noyau carré croît comme le carré de son côté ; un noyau séparable ne coûte que deux passes à une dimension.",
-    "en": "The cost of a square kernel grows as the square of its side; a separable kernel costs only two one-dimensional passes.",
-    "de": "Der Aufwand eines quadratischen Kerns wächst mit dem Quadrat seiner Seitenlänge; ein separierbarer Kern kostet nur zwei eindimensionale Durchläufe."
+    "fr": "Le coût d’un noyau carré croît comme le carré de son côté ; un noyau séparable ne coûte que deux passes à une dimension. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "The cost of a square kernel grows as the square of its side; a separable kernel costs only two one-dimensional passes. Original numerical example, computed result (no correction in the book).",
+    "de": "Der Aufwand eines quadratischen Kerns wächst mit dem Quadrat seiner Seitenlänge; ein separierbarer Kern kostet nur zwei eindimensionale Durchläufe. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Combien d’opérations (multiplications + additions) faut-il par pixel pour une convolution directe par un noyau 5 × 5 (K = 2), sans compter la division finale ?",
@@ -2543,7 +2559,8 @@
     "fr": "25 multiplications + 24 additions = 49. En version séparable : 2 × (5 multiplications + 4 additions) = 18.",
     "en": "25 multiplications + 24 additions = 49. In separable form: 2 × (5 multiplications + 4 additions) = 18.",
     "de": "25 Multiplikationen + 24 Additionen = 49. In separierbarer Form: 2 × (5 Multiplikationen + 4 Additionen) = 18."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0012",
@@ -2578,9 +2595,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le 90 aberrant, relégué en fin de liste, disparaît ; la moyenne, elle, aurait donné 20.",
-    "en": "The outlier 90, relegated to the end of the list, disappears; the mean would have given 20.",
-    "de": "Der Ausreißer 90 landet am Listenende und verschwindet; der Mittelwert hätte 20 ergeben."
+    "fr": "Le 90 aberrant, relégué en fin de liste, disparaît ; la moyenne, elle, aurait donné 20. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "The outlier 90, relegated to the end of the list, disappears; the mean would have given 20. Original numerical example, computed result (no correction in the book).",
+    "de": "Der Ausreißer 90 landet am Listenende und verschwindet; der Mittelwert hätte 20 ergeben. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un voisinage 3 × 3 contient les valeurs 10, 12, 11, 13, 90, 12, 11, 10, 11 (90 au centre). Quelle valeur le filtre médian donne-t-il au pixel central ?",
@@ -2594,7 +2611,8 @@
     "fr": "Valeurs classées : 10, 10, 11, 11, 11, 12, 12, 13, 90. La cinquième est 11.",
     "en": "Sorted values: 10, 10, 11, 11, 11, 12, 12, 13, 90. The fifth is 11.",
     "de": "Sortierte Werte: 10, 10, 11, 11, 11, 12, 12, 13, 90. Der fünfte ist 11."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0014",
@@ -2607,9 +2625,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "La dilatation propage les valeurs fortes : un point brillant isolé devient un pavé 3 × 3.",
-    "en": "Dilation propagates high values: an isolated bright point becomes a 3 × 3 block.",
-    "de": "Die Dilatation breitet hohe Werte aus: Ein isolierter heller Punkt wird zu einem 3 × 3-Block."
+    "fr": "La dilatation propage les valeurs fortes : un point brillant isolé devient un pavé 3 × 3. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Dilation propagates high values: an isolated bright point becomes a 3 × 3 block. Original numerical example, computed result (no correction in the book).",
+    "de": "Die Dilatation breitet hohe Werte aus: Ein isolierter heller Punkt wird zu einem 3 × 3-Block. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Pour le même voisinage (10, 12, 11, 13, 90, 12, 11, 10, 11), quelle valeur une dilatation donne-t-elle au pixel central ?",
@@ -2623,7 +2641,8 @@
     "fr": "Dilatation = maximum de la fenêtre = 90 (une érosion donnerait le minimum, 10).",
     "en": "Dilation = maximum of the window = 90 (an erosion would give the minimum, 10).",
     "de": "Dilatation = Maximum des Fensters = 90 (eine Erosion ergäbe das Minimum, 10)."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0015",
@@ -3000,9 +3019,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "R code le moment du pic, M sa hauteur : deux résumés différents de la même série.",
-    "en": "R encodes the time of the peak, M its height: two different summaries of the same series.",
-    "de": "R kodiert den Zeitpunkt des Gipfels, M seine Höhe: zwei verschiedene Zusammenfassungen derselben Serie."
+    "fr": "R code le moment du pic, M sa hauteur : deux résumés différents de la même série. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "R encodes the time of the peak, M its height: two different summaries of the same series. Original numerical example, computed result (no correction in the book).",
+    "de": "R kodiert den Zeitpunkt des Gipfels, M seine Höhe: zwei verschiedene Zusammenfassungen derselben Serie. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Dans une série de 5 images, un pixel prend successivement les valeurs 40, 85, 120, 95, 60. Que vaut ce pixel dans l’image paramétrique R (rang du maximum) ?",
@@ -3016,7 +3035,8 @@
     "fr": "Le maximum (120) est atteint sur la 3ᵉ image : R = 3. Dans l’image M, ce pixel vaudrait 120.",
     "en": "The maximum (120) is reached on the 3rd image: R = 3. In image M this pixel would be 120.",
     "de": "Das Maximum (120) wird im 3. Bild erreicht: R = 3. Im Bild M hätte dieses Pixel den Wert 120."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0023",
@@ -3029,9 +3049,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "C’est la part du contenu télédiastolique expulsée pendant la systole.",
-    "en": "This is the share of the end-diastolic content expelled during systole.",
-    "de": "Das ist der Anteil des enddiastolischen Inhalts, der in der Systole ausgeworfen wird."
+    "fr": "C’est la part du contenu télédiastolique expulsée pendant la systole. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "This is the share of the end-diastolic content expelled during systole. Original numerical example, computed result (no correction in the book).",
+    "de": "Das ist der Anteil des enddiastolischen Inhalts, der in der Systole ausgeworfen wird. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Dans la RDI du ventricule gauche, on compte 9 000 coups en fin de diastole et 4 500 en fin de systole. Quelle est la fraction d’éjection non corrigée, en % ?",
@@ -3045,7 +3065,8 @@
     "fr": "FEVG = (9 000 − 4 500) / 9 000 = 0,50 = 50 %.",
     "en": "LVEF = (9,000 − 4,500) / 9,000 = 0.50 = 50 %.",
     "de": "LVEF = (9 000 − 4 500) / 9 000 = 0,50 = 50 %."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0024",
@@ -3058,9 +3079,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le bruit de fond gonfle surtout le dénominateur : en l’enlevant, la fraction d’éjection passe de 50 % à près de 72 %.",
-    "en": "Background mainly inflates the denominator: removing it takes the ejection fraction from 50 % to nearly 72 %.",
-    "de": "Der Untergrund bläht vor allem den Nenner auf: Zieht man ihn ab, steigt die Ejektionsfraktion von 50 % auf fast 72 %."
+    "fr": "Le bruit de fond gonfle surtout le dénominateur : en l’enlevant, la fraction d’éjection passe de 50 % à près de 72 %. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Background mainly inflates the denominator: removing it takes the ejection fraction from 50 % to nearly 72 %. Original numerical example, computed result (no correction in the book).",
+    "de": "Der Untergrund bläht vor allem den Nenner auf: Zieht man ihn ab, steigt die Ejektionsfraktion von 50 % auf fast 72 %. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Même patient : V_TD = 9 000 et V_TS = 4 500 dans une RDI ventriculaire de 100 pixels. Une RDI de bruit de fond de 50 pixels compte 1 500 coups en fin de diastole et 1 400 en fin de systole. Quelle est la fraction d’éjection corrigée, en % ?",
@@ -3074,7 +3095,8 @@
     "fr": "Rapport des aires : 100/50 = 2. W_TD = 9 000 − 1 500 × 2 = 6 000 ; W_TS = 4 500 − 1 400 × 2 = 1 700 ; FEVG = (6 000 − 1 700) / 6 000 ≈ 71,7 %.",
     "en": "Area ratio: 100/50 = 2. W_TD = 9,000 − 1,500 × 2 = 6,000; W_TS = 4,500 − 1,400 × 2 = 1,700; LVEF = (6,000 − 1,700) / 6,000 ≈ 71.7 %.",
     "de": "Flächenverhältnis: 100/50 = 2. W_TD = 9 000 − 1 500 × 2 = 6 000; W_TS = 4 500 − 1 400 × 2 = 1 700; LVEF = (6 000 − 1 700) / 6 000 ≈ 71,7 %."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0025",
@@ -3087,16 +3109,17 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Elle est sous-estimée : l’activité parasite s’ajoute à V_TD et à V_TS, ce qui laisse le numérateur presque inchangé mais grossit le dénominateur.",
-    "en": "It is underestimated: the spurious activity adds to both V_TD and V_TS, which leaves the numerator almost unchanged but enlarges the denominator.",
-    "de": "Sie wird unterschätzt: Die Störaktivität addiert sich zu V_TD und V_TS, was den Zähler fast unverändert lässt, den Nenner aber vergrößert."
+    "fr": "Elle est sous-estimée : l’activité parasite s’ajoute à V_TD et à V_TS, ce qui laisse le numérateur presque inchangé mais grossit le dénominateur. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "It is underestimated: the spurious activity adds to both V_TD and V_TS, which leaves the numerator almost unchanged but enlarges the denominator. Answer derived from the course (no worked answer in the book).",
+    "de": "Sie wird unterschätzt: Die Störaktivität addiert sich zu V_TD und V_TS, was den Zähler fast unverändert lässt, den Nenner aber vergrößert. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "statement": {
     "fr": "Ne pas corriger le bruit de fond conduit à surestimer la fraction d’éjection du ventricule gauche.",
     "en": "Failing to correct for background leads to overestimating the left ventricular ejection fraction.",
     "de": "Wird der Untergrund nicht korrigiert, wird die linksventrikuläre Ejektionsfraktion überschätzt."
    },
-   "answer": false
+   "answer": false,
+   "derived": true
   },
   {
    "id": "biophysique-26-0026",
@@ -3179,9 +3202,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Sans perte, on ne gagne qu’un facteur 2 à 3 ; un JPEG à 25:1 ramènerait la même image à environ 20 ko, mais avec perte d’information.",
-    "en": "Losslessly only a factor of 2 to 3 is gained; a JPEG at 25:1 would bring the same image down to about 20 kB, but with loss of information.",
-    "de": "Verlustfrei gewinnt man nur den Faktor 2 bis 3; ein JPEG mit 25:1 brächte dasselbe Bild auf etwa 20 kB, jedoch mit Informationsverlust."
+    "fr": "Sans perte, on ne gagne qu’un facteur 2 à 3 ; un JPEG à 25:1 ramènerait la même image à environ 20 ko, mais avec perte d’information. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Losslessly only a factor of 2 to 3 is gained; a JPEG at 25:1 would bring the same image down to about 20 kB, but with loss of information. Original numerical example, computed result (no correction in the book).",
+    "de": "Verlustfrei gewinnt man nur den Faktor 2 bis 3; ein JPEG mit 25:1 brächte dasselbe Bild auf etwa 20 kB, jedoch mit Informationsverlust. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une image de 512 × 512 pixels codés sur 2 octets est comprimée sans perte avec un taux de 2,5:1. Quelle est sa taille comprimée, en kilooctets (1 ko = 1 024 octets) ?",
@@ -3195,7 +3218,8 @@
     "fr": "Taille brute : 512 × 512 × 2 = 524 288 octets = 512 ko ; 512 / 2,5 = 204,8 ko.",
     "en": "Raw size: 512 × 512 × 2 = 524,288 bytes = 512 kB; 512 / 2.5 = 204.8 kB.",
     "de": "Rohgröße: 512 × 512 × 2 = 524 288 Byte = 512 kB; 512 / 2,5 = 204,8 kB."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-26-0028",
@@ -3313,6 +3337,140 @@
      }
     }
    ]
+  },
+  {
+   "id": "biophysique-26-0030",
+   "chapter": {
+    "fr": "La convolution",
+    "en": "Convolution",
+    "de": "Die Faltung"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "prompt": {
+    "fr": "Pour un noyau gaussien 9 × 9 (K = 4), combien de fois la convolution en deux passes séparées (ligne puis colonne) est-elle plus rapide que la convolution directe ? (Compter multiplications et additions, sans la division finale.)",
+    "en": "For a 9 × 9 Gaussian kernel (K = 4), how many times faster is the convolution in two separate passes (row then column) than the direct convolution? (Count multiplications and additions, without the final division.)",
+    "de": "Wie viel schneller ist bei einem 9 × 9-Gauß-Kern (K = 4) die Faltung in zwei getrennten Durchgängen (Zeile, dann Spalte) als die direkte Faltung? (Multiplikationen und Additionen zählen, ohne die abschließende Division.)"
+   },
+   "answer": 4.74,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Directe : 81 multiplications + 80 additions = 161 opérations par pixel. Séparée : 2 × (9 multiplications + 8 additions) = 34. Rapport : 161 / 34 ≈ 4,74.",
+    "en": "Direct: 81 multiplications + 80 additions = 161 operations per pixel. Separable: 2 × (9 multiplications + 8 additions) = 34. Ratio: 161 / 34 ≈ 4.74.",
+    "de": "Direkt: 81 Multiplikationen + 80 Additionen = 161 Operationen pro Pixel. Separiert: 2 × (9 Multiplikationen + 8 Additionen) = 34. Verhältnis: 161 / 34 ≈ 4,74."
+   },
+   "explain": {
+    "fr": "Le coût direct croît comme (2K + 1)², le coût séparé seulement comme 2K + 1 : plus le noyau est grand, plus la séparation fait gagner de temps. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "The direct cost grows as (2K + 1)², the separable cost only as 2K + 1: the larger the kernel, the more time separation saves. Original numerical example, computed result (no correction in the book).",
+    "de": "Der direkte Aufwand wächst mit (2K + 1)², der separierte nur mit 2K + 1: Je größer der Kern, desto mehr Zeit spart die Trennung. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-26-0031",
+   "chapter": {
+    "fr": "Filtre médian et filtrage morphologique",
+    "en": "Median filter and morphological filtering",
+    "de": "Medianfilter und morphologische Filterung"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Une image binaire (fond à 0) contient un carré plein de 5 × 5 pixels à 1 et, ailleurs, un pixel isolé à 1. On applique des opérations sur une fenêtre 3 × 3 (connexité 8). Quelles affirmations sont exactes ?",
+    "en": "A binary image (background 0) contains a filled 5 × 5 square of pixels at 1 and, elsewhere, an isolated pixel at 1. Operations are applied with a 3 × 3 window (8-connectivity). Which statements are correct?",
+    "de": "Ein Binärbild (Hintergrund 0) enthält ein gefülltes Quadrat aus 5 × 5 Pixeln mit dem Wert 1 und anderswo ein isoliertes Pixel mit 1. Es werden Operationen mit einem 3 × 3-Fenster (8er-Nachbarschaft) angewandt. Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Une érosion efface le pixel isolé et réduit le carré à 3 × 3.",
+     "en": "An erosion erases the isolated pixel and shrinks the square to 3 × 3.",
+     "de": "Eine Erosion löscht das isolierte Pixel und verkleinert das Quadrat auf 3 × 3."
+    },
+    {
+     "fr": "Une dilatation change le pixel isolé en un bloc 3 × 3 et agrandit le carré à 7 × 7.",
+     "en": "A dilation turns the isolated pixel into a 3 × 3 block and enlarges the square to 7 × 7.",
+     "de": "Eine Dilatation macht aus dem isolierten Pixel einen 3 × 3-Block und vergrößert das Quadrat auf 7 × 7."
+    },
+    {
+     "fr": "Un filtre médian efface le pixel isolé.",
+     "en": "A median filter erases the isolated pixel.",
+     "de": "Ein Medianfilter löscht das isolierte Pixel."
+    },
+    {
+     "fr": "Un filtre médian laisse le carré strictement intact, coins compris.",
+     "en": "A median filter leaves the square strictly intact, corners included.",
+     "de": "Ein Medianfilter lässt das Quadrat einschließlich der Ecken völlig unverändert."
+    },
+    {
+     "fr": "Une ouverture efface le pixel isolé et rend au carré sa taille de 5 × 5.",
+     "en": "An opening erases the isolated pixel and gives the square back its 5 × 5 size.",
+     "de": "Eine Öffnung löscht das isolierte Pixel und gibt dem Quadrat seine Größe von 5 × 5 zurück."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Minimum de la fenêtre : tout pixel qui touche le fond passe à 0.",
+     "en": "Window minimum: every pixel touching the background becomes 0.",
+     "de": "Fensterminimum: Jedes Pixel, das den Hintergrund berührt, wird 0."
+    },
+    {
+     "fr": "Maximum de la fenêtre : tout pixel qui touche un 1 passe à 1.",
+     "en": "Window maximum: every pixel touching a 1 becomes 1.",
+     "de": "Fenstermaximum: Jedes Pixel, das eine 1 berührt, wird 1."
+    },
+    {
+     "fr": "Sa fenêtre contient un seul 1 sur neuf valeurs : la médiane vaut 0.",
+     "en": "Its window contains a single 1 out of nine values: the median is 0.",
+     "de": "Sein Fenster enthält nur eine 1 unter neun Werten: Der Median ist 0."
+    },
+    {
+     "fr": "Un coin ne voit que 4 pixels à 1 sur 9 : la médiane vaut 0, les coins sont arrondis.",
+     "en": "A corner sees only 4 pixels at 1 out of 9: the median is 0, so the corners are rounded off.",
+     "de": "Eine Ecke sieht nur 4 Pixel mit 1 unter 9: Der Median ist 0, die Ecken werden abgerundet."
+    },
+    {
+     "fr": "L’érosion supprime le pixel et ramène le carré à 3 × 3 ; la dilatation le remet à 5 × 5 sans faire renaître le pixel.",
+     "en": "The erosion removes the pixel and brings the square to 3 × 3; the dilation restores it to 5 × 5 without bringing the pixel back.",
+     "de": "Die Erosion entfernt das Pixel und verkleinert das Quadrat auf 3 × 3; die Dilatation stellt es auf 5 × 5 wieder her, ohne das Pixel zurückzubringen."
+    }
+   ],
+   "explain": {
+    "fr": "Érosion et dilatation rongent ou épaississent d’un pixel sur tout le pourtour ; leur enchaînement (ouverture) nettoie les petits objets en conservant les gros. Le médian aussi supprime les points isolés, mais il émousse les angles. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Erosion and dilation eat away or thicken by one pixel all around; chained together (opening) they clean away small objects while keeping large ones. The median also removes isolated points, but it blunts corners. Answer derived from the course (no worked answer in the book).",
+    "de": "Erosion und Dilatation tragen ringsum ein Pixel ab bzw. auf; hintereinander (Öffnung) entfernen sie kleine Objekte und erhalten große. Auch der Median entfernt isolierte Punkte, stumpft aber Ecken ab. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-26-0032",
+   "chapter": {
+    "fr": "Séries temporelles : images paramétriques et analyse de Fourier",
+    "en": "Time series: parametric images and Fourier analysis",
+    "de": "Zeitserien: parametrische Bilder und Fourier-Analyse"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "statement": {
+    "fr": "En ajustant pixel par pixel une décroissance exponentielle a·exp(−λt) à une série scintigraphique, on obtient deux images paramétriques : l’une de la fixation initiale du traceur, l’autre de sa vitesse d’élimination.",
+    "en": "By fitting an exponential decrease a·exp(−λt) pixel by pixel to a scintigraphic series, one obtains two parametric images: one of the initial uptake of the tracer, the other of its rate of elimination.",
+    "de": "Passt man Pixel für Pixel einen exponentiellen Abfall a·exp(−λt) an eine szintigraphische Serie an, erhält man zwei Parameterbilder: eines der anfänglichen Traceraufnahme und eines seiner Eliminationsgeschwindigkeit."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "La carte de a traduit la fixation initiale, celle de λ la vitesse d’élimination. Même démarche que l’analyse de Fourier : un modèle choisi a priori, ajusté en chaque pixel, puis une image par paramètre.",
+    "en": "The map of a reflects the initial uptake, the map of λ the rate of elimination. Same approach as Fourier analysis: a model chosen a priori, fitted at each pixel, then one image per parameter.",
+    "de": "Die Karte von a gibt die anfängliche Aufnahme wieder, die von λ die Eliminationsgeschwindigkeit. Gleiches Vorgehen wie bei der Fourier-Analyse: ein a priori gewähltes Modell, in jedem Pixel angepasst, dann ein Bild pro Parameter."
+   }
   }
  ]
 }

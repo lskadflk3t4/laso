@@ -112,7 +112,7 @@
         }
        },
        {
-        "date": "Ensuite",
+        "date": "1917 → …",
         "text": {
          "fr": "Longtemps un résultat théorique, limité à des exemples d’école : les calculs sont trop lourds.",
          "en": "For a long time a theoretical result, limited to textbook examples: the computations are too heavy.",
@@ -120,11 +120,11 @@
         }
        },
        {
-        "date": "Ère des ordinateurs",
+        "date": "≈ 1970",
         "text": {
-         "fr": "La puissance de calcul rend la reconstruction utilisable en médecine.",
-         "en": "Computing power makes reconstruction usable in medicine.",
-         "de": "Rechenleistung macht die Rekonstruktion medizinisch nutzbar."
+         "fr": "La puissance de calcul des ordinateurs rend enfin la reconstruction utilisable en médecine (premiers scanners X au début des années 1970).",
+         "en": "Computer power finally makes reconstruction usable in medicine (first X-ray CT scanners in the early 1970s).",
+         "de": "Die Rechenleistung von Computern macht die Rekonstruktion endlich medizinisch nutzbar (erste Röntgen-CT-Geräte Anfang der 1970er-Jahre)."
         }
        }
       ]
@@ -139,7 +139,7 @@
      },
      {
       "t": "formula",
-      "expr": "ℛθ(ρ) = ∫ A(x,y) dl  (le long de W)",
+      "expr": "ℛθ(ρ) = ∫_W A(x,y) dl",
       "where": [
        {
         "sym": "ℛθ(ρ)",
@@ -156,6 +156,14 @@
          "en": "small length element on line W",
          "de": "kleines Längenelement auf der Geraden W"
         }
+       },
+       {
+        "sym": "W",
+        "text": {
+         "fr": "droite perpendiculaire à D_θ passant par R",
+         "en": "line perpendicular to D_θ through R",
+         "de": "Gerade senkrecht zu D_θ durch R"
+        }
        }
       ]
      },
@@ -166,7 +174,7 @@
        "en": "Geometry of a projection",
        "de": "Geometrie einer Projektion"
       },
-      "svg": "<svg viewBox=\"0 0 600 330\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"200\" y=\"60\" width=\"200\" height=\"200\"/><ellipse class=\"f2\" cx=\"320\" cy=\"150\" rx=\"45\" ry=\"30\"/><line class=\"s\" x1=\"140\" y1=\"160\" x2=\"470\" y2=\"160\"/><line class=\"s\" x1=\"300\" y1=\"290\" x2=\"300\" y2=\"30\"/><line class=\"s\" x1=\"130\" y1=\"258\" x2=\"500\" y2=\"45\" stroke-width=\"2\"/><line class=\"s\" x1=\"330\" y1=\"60\" x2=\"430\" y2=\"233\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle class=\"f3\" cx=\"378\" cy=\"115\" r=\"5\"/><text class=\"t\" x=\"385\" y=\"110\" font-size=\"14\">R</text><text class=\"t\" x=\"505\" y=\"45\" font-size=\"14\">D</text><text class=\"t\" x=\"435\" y=\"250\" font-size=\"14\">W</text><text class=\"t\" x=\"285\" y=\"178\" font-size=\"14\">O</text><text class=\"t\" x=\"475\" y=\"165\" font-size=\"14\">x</text><text class=\"t\" x=\"305\" y=\"30\" font-size=\"14\">y</text><text class=\"t\" x=\"335\" y=\"155\" font-size=\"13\">θ</text><text class=\"tm\" x=\"325\" y=\"128\" font-size=\"13\">ρ</text><text class=\"tm\" x=\"30\" y=\"300\" font-size=\"13\" data-k=\"a\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 330\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"fl\" x=\"200\" y=\"60\" width=\"200\" height=\"200\"/><ellipse class=\"f2\" cx=\"320\" cy=\"150\" rx=\"45\" ry=\"30\"/><line class=\"s\" x1=\"140\" y1=\"160\" x2=\"470\" y2=\"160\"/><line class=\"s\" x1=\"300\" y1=\"290\" x2=\"300\" y2=\"30\"/><line class=\"s\" x1=\"130\" y1=\"258\" x2=\"500\" y2=\"45\" stroke-width=\"2\"/><line class=\"s\" x1=\"330\" y1=\"32\" x2=\"440\" y2=\"222\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><circle class=\"f3\" cx=\"378\" cy=\"115\" r=\"5\"/><text class=\"t\" x=\"385\" y=\"110\" font-size=\"14\">R</text><text class=\"t\" x=\"505\" y=\"45\" font-size=\"14\">D</text><text class=\"t\" x=\"446\" y=\"238\" font-size=\"14\">W</text><text class=\"t\" x=\"285\" y=\"178\" font-size=\"14\">O</text><text class=\"t\" x=\"475\" y=\"165\" font-size=\"14\">x</text><text class=\"t\" x=\"305\" y=\"30\" font-size=\"14\">y</text><text class=\"t\" x=\"335\" y=\"155\" font-size=\"13\">θ</text><text class=\"tm\" x=\"325\" y=\"128\" font-size=\"13\">ρ</text><text class=\"tm\" x=\"30\" y=\"300\" font-size=\"13\" data-k=\"a\"></text></svg>",
       "labels": {
        "a": {
         "fr": "Projection en R = somme de l’image le long de W",
@@ -196,9 +204,18 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "⚠ L’énoncé de l’exercice sur le disque donne dans le livre la même valeur 1 à l’intérieur et à l’extérieur du cercle ; il faut lire 0 à l’extérieur (c’est d’ailleurs ce qu’utilise le corrigé). Par ailleurs, le corrigé sur l’image symétrique par rapport à l’axe OY affirme que seules les images invariantes par rotation donnent un sinogramme possédant une symétrie. C’est trop fort : une symétrie gauche-droite de l’image impose ℛθ(ρ) = ℛ(180°−θ)(−ρ), soit un centre de symétrie du sinogramme en (ρ = 0, θ = 90°). La réponse « pas forcément d’axe de symétrie » reste correcte.",
-       "en": "⚠ The statement of the disc exercise gives, in the book, the same value 1 inside and outside the circle; it should read 0 outside (which is what the worked answer uses). In addition, the worked answer on the image symmetric about the OY axis claims that only rotation-invariant images give a sinogram with any symmetry. That is too strong: left-right symmetry of the image imposes ℛθ(ρ) = ℛ(180°−θ)(−ρ), i.e. a centre of symmetry of the sinogram at (ρ = 0, θ = 90°). The answer ‘not necessarily an axis of symmetry’ remains correct.",
-       "de": "⚠ Die Aufgabenstellung zur Scheibe gibt im Buch innerhalb und außerhalb des Kreises denselben Wert 1 an; außerhalb muss 0 stehen (so rechnet auch die Lösung). Außerdem behauptet die Lösung zum bezüglich der OY-Achse symmetrischen Bild, nur rotationsinvariante Bilder ergäben ein Sinogramm mit Symmetrie. Das ist zu stark: Die Links-rechts-Symmetrie des Bildes erzwingt ℛθ(ρ) = ℛ(180°−θ)(−ρ), also ein Symmetriezentrum des Sinogramms bei (ρ = 0, θ = 90°). Die Antwort „nicht notwendig eine Symmetrieachse“ bleibt richtig."
+       "fr": "⚠ Dans le livre, l’énoncé de l’exercice sur le disque donne la même valeur 1 à l’intérieur et à l’extérieur du cercle ; il faut lire 0 à l’extérieur (c’est d’ailleurs ce qu’utilise le corrigé).",
+       "en": "⚠ In the book, the statement of the disc exercise gives the same value 1 inside and outside the circle; it should read 0 outside (which is what the worked answer uses).",
+       "de": "⚠ Im Buch gibt die Aufgabenstellung zur Scheibe innerhalb und außerhalb des Kreises denselben Wert 1 an; außerhalb muss 0 stehen (so rechnet auch die Lösung)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le corrigé de l’exercice sur une image symétrique par rapport à l’axe OY affirme que seules les images invariantes par rotation ont un sinogramme symétrique, et que ce sinogramme n’a donc pas forcément d’axe de symétrie. C’est faux : la symétrie gauche-droite envoie la droite de projection d’angle θ sur celle d’angle 180° − θ, à la même distance ρ, donc ℛ(180°−θ)(ρ) = ℛθ(ρ). Le sinogramme est toujours symétrique par rapport à la ligne horizontale θ = 90°.",
+       "en": "⚠ The worked answer to the exercise on an image symmetric about the OY axis states that only rotation-invariant images have a symmetric sinogram, so that this sinogram need not have an axis of symmetry. That is wrong: left-right symmetry maps the projection line of angle θ onto the one of angle 180° − θ at the same distance ρ, so ℛ(180°−θ)(ρ) = ℛθ(ρ). The sinogram is always symmetric about the horizontal line θ = 90°.",
+       "de": "⚠ Die Lösung der Aufgabe zu einem bezüglich der OY-Achse symmetrischen Bild behauptet, nur rotationsinvariante Bilder hätten ein symmetrisches Sinogramm, dieses Sinogramm habe also nicht unbedingt eine Symmetrieachse. Das ist falsch: Die Links-rechts-Spiegelung bildet die Projektionsgerade zum Winkel θ auf die zum Winkel 180° − θ im selben Abstand ρ ab, also ℛ(180°−θ)(ρ) = ℛθ(ρ). Das Sinogramm ist stets symmetrisch zur waagerechten Linie θ = 90°."
       }
      }
     ]
@@ -630,9 +647,9 @@
      {
       "t": "p",
       "text": {
-       "fr": "Le calcul emploie des algorithmes rapides de transformée de Fourier (FFT, fast Fourier transform), parfois des processeurs spécialisés. Ici encore, on peut filtrer avant de rétroprojeter, et l’on peut même se passer de Fourier en filtrant directement chaque projection par une convolution.",
-       "en": "The computation uses fast Fourier transform algorithms (FFT), sometimes dedicated processors. Here again one may filter before back-projecting, and one can even do without Fourier by filtering each projection directly with a convolution.",
-       "de": "Die Rechnung nutzt schnelle Fourier-Algorithmen (FFT), manchmal Spezialprozessoren. Auch hier kann man vor der Rückprojektion filtern und sogar ohne Fourier auskommen, indem man jede Projektion direkt durch eine Faltung filtert."
+       "fr": "Le calcul emploie des algorithmes rapides de transformée de Fourier (FFT, fast Fourier transform) — environ 60 fois plus rapides qu’un calcul direct pour une image 512 × 512 — parfois des processeurs spécialisés. Ici encore, on peut filtrer avant de rétroprojeter, et l’on peut même se passer de Fourier en filtrant directement chaque projection par une convolution.",
+       "en": "The computation uses fast Fourier transform algorithms (FFT) — about 60 times faster than a direct computation for a 512 × 512 image — sometimes dedicated processors. Here again one may filter before back-projecting, and one can even do without Fourier by filtering each projection directly with a convolution.",
+       "de": "Die Rechnung nutzt schnelle Fourier-Algorithmen (FFT) – bei einem 512 × 512-Bild etwa 60-mal schneller als eine direkte Berechnung –, manchmal Spezialprozessoren. Auch hier kann man vor der Rückprojektion filtern und sogar ohne Fourier auskommen, indem man jede Projektion direkt durch eine Faltung filtert."
       }
      },
      {
@@ -815,7 +832,7 @@
          "en": "N = 128",
          "de": "N = 128"
         },
-        "value": 201,
+        "value": 202,
         "unit": ""
        },
        {
@@ -824,7 +841,7 @@
          "en": "N = 256",
          "de": "N = 256"
         },
-        "value": 402,
+        "value": 403,
         "unit": ""
        },
        {
@@ -833,7 +850,7 @@
          "en": "N = 512",
          "de": "N = 512"
         },
-        "value": 804,
+        "value": 805,
         "unit": ""
        }
       ]
@@ -850,9 +867,9 @@
      {
       "t": "p",
       "text": {
-       "fr": "Autre point de vue : la formule de la projection discrète est une équation linéaire reliant une mesure F_θ(i) aux N² valeurs inconnues des pixels. Avec T directions de N valeurs, on dispose de T × N équations. En principe, le système a une solution exacte s’il y a au moins autant d’équations indépendantes que d’inconnues : T × N ≥ N², donc T ≥ N.",
-       "en": "Another viewpoint: the discrete projection formula is a linear equation linking a measurement F_θ(i) to the N² unknown pixel values. With T directions of N values, there are T × N equations. In principle the system has an exact solution if there are at least as many independent equations as unknowns: T × N ≥ N², hence T ≥ N.",
-       "de": "Andere Sichtweise: Die Formel der diskreten Projektion ist eine lineare Gleichung, die einen Messwert F_θ(i) mit den N² unbekannten Pixelwerten verknüpft. Mit T Richtungen zu je N Werten hat man T × N Gleichungen. Im Prinzip besitzt das System eine exakte Lösung, wenn es mindestens so viele unabhängige Gleichungen wie Unbekannte gibt: T × N ≥ N², also T ≥ N."
+       "fr": "Autre point de vue : la formule de la projection discrète est une équation linéaire reliant une mesure F_θ(i) aux N² valeurs inconnues des pixels. Avec T directions de N valeurs, on dispose de T × N équations. En principe, le système a une solution exacte s’il y a au moins autant d’équations indépendantes que d’inconnues : T × N ≥ N², donc T ≥ N. Ce simple décompte d’équations est un autre critère que les πN/2 projections données pour la rétroprojection filtrée.",
+       "en": "Another viewpoint: the discrete projection formula is a linear equation linking a measurement F_θ(i) to the N² unknown pixel values. With T directions of N values, there are T × N equations. In principle the system has an exact solution if there are at least as many independent equations as unknowns: T × N ≥ N², hence T ≥ N. This simple count of equations is a different criterion from the πN/2 projections given for filtered back-projection.",
+       "de": "Andere Sichtweise: Die Formel der diskreten Projektion ist eine lineare Gleichung, die einen Messwert F_θ(i) mit den N² unbekannten Pixelwerten verknüpft. Mit T Richtungen zu je N Werten hat man T × N Gleichungen. Im Prinzip besitzt das System eine exakte Lösung, wenn es mindestens so viele unabhängige Gleichungen wie Unbekannte gibt: T × N ≥ N², also T ≥ N. Diese einfache Gleichungszählung ist ein anderes Kriterium als die πN/2 Projektionen, die für die gefilterte Rückprojektion angegeben werden."
       }
      },
      {
@@ -1281,17 +1298,17 @@
    },
    {
     "where": "Corrigé 21-2",
+    "kind": "key",
     "claim": {
-     "fr": "Seules les images invariantes par rotation auraient un sinogramme présentant une symétrie.",
-     "en": "Only rotation-invariant images are said to have a sinogram showing a symmetry.",
-     "de": "Nur rotationsinvariante Bilder sollen ein Sinogramm mit Symmetrie haben."
+     "fr": "Seules les images invariantes par rotation auraient un sinogramme symétrique ; une image symétrique par rapport à OY n’aurait pas forcément de sinogramme à axe de symétrie.",
+     "en": "Only rotation-invariant images are said to have a symmetric sinogram; an image symmetric about OY would not necessarily have a sinogram with an axis of symmetry.",
+     "de": "Nur rotationsinvariante Bilder sollen ein symmetrisches Sinogramm haben; ein bezüglich OY symmetrisches Bild habe nicht unbedingt ein Sinogramm mit Symmetrieachse."
     },
     "fix": {
-     "fr": "Une image symétrique par rapport à OY vérifie ℛθ(ρ) = ℛ(180°−θ)(−ρ) : son sinogramme a un centre de symétrie, pas forcément un axe.",
-     "en": "An image symmetric about OY satisfies ℛθ(ρ) = ℛ(180°−θ)(−ρ): its sinogram has a centre of symmetry, not necessarily an axis.",
-     "de": "Ein bezüglich OY symmetrisches Bild erfüllt ℛθ(ρ) = ℛ(180°−θ)(−ρ): Sein Sinogramm hat ein Symmetriezentrum, nicht unbedingt eine Achse."
-    },
-    "kind": "imprecise"
+     "fr": "La symétrie par rapport à OY donne ℛ(180°−θ)(ρ) = ℛθ(ρ) : le sinogramme a toujours un axe de symétrie, la ligne horizontale θ = 90°.",
+     "en": "Symmetry about OY gives ℛ(180°−θ)(ρ) = ℛθ(ρ): the sinogram always has an axis of symmetry, the horizontal line θ = 90°.",
+     "de": "Die Symmetrie zu OY ergibt ℛ(180°−θ)(ρ) = ℛθ(ρ): Das Sinogramm hat stets eine Symmetrieachse, die waagerechte Linie θ = 90°."
+    }
    },
    {
     "where": "§ Rétroprojection filtrée discrète",
@@ -1304,20 +1321,6 @@
      "fr": "Le paragraphe traite le cas discret ; la comparaison vise le cas continu.",
      "en": "The paragraph deals with the discrete case; the comparison is with the continuous case.",
      "de": "Der Absatz behandelt den diskreten Fall; verglichen wird mit dem kontinuierlichen."
-    },
-    "kind": "inconsistency"
-   },
-   {
-    "where": "§ Qualité / § Approche algébrique",
-    "claim": {
-     "fr": "Nombre de projections nécessaire : au moins πN/2 à un endroit, T ≥ N à un autre.",
-     "en": "Number of projections needed: at least πN/2 in one place, T ≥ N in another.",
-     "de": "Nötige Projektionszahl: an einer Stelle mindestens πN/2, an anderer T ≥ N."
-    },
-    "fix": {
-     "fr": "Les deux critères viennent de raisonnements différents (échantillonnage angulaire pour l’un, décompte d’équations pour l’autre) ; le livre ne les relie pas. Retenir πN/2 pour la rétroprojection filtrée.",
-     "en": "The two criteria come from different arguments (angular sampling for one, counting equations for the other); the book does not relate them. Remember πN/2 for filtered back-projection.",
-     "de": "Die beiden Kriterien stammen aus unterschiedlichen Überlegungen (Winkelabtastung bzw. Gleichungszählung); das Buch verbindet sie nicht. Für die gefilterte Rückprojektion πN/2 merken."
     },
     "kind": "inconsistency"
    }
@@ -2022,9 +2025,9 @@
      "de": "sind nützlich, weil das lineare System für eine direkte Lösung zu groß ist."
     },
     {
-     "fr": "ont théoriquement une solution exacte dès que T ≥ N.",
-     "en": "theoretically have an exact solution as soon as T ≥ N.",
-     "de": "haben theoretisch eine exakte Lösung, sobald T ≥ N."
+     "fr": "s’appuient sur un système linéaire qui, en théorie, est soluble dès que T × N ≥ N² avec des équations indépendantes, soit T ≥ N.",
+     "en": "rely on a linear system that is solvable in theory once T × N ≥ N² with independent equations, i.e. T ≥ N.",
+     "de": "beruhen auf einem linearen System, das theoretisch lösbar ist, sobald T × N ≥ N² mit unabhängigen Gleichungen gilt, also T ≥ N."
     }
    ],
    "correct": [
@@ -2055,9 +2058,9 @@
      "de": "Richtig: N² Unbekannte."
     },
     {
-     "fr": "Vrai : T × N équations pour N² inconnues.",
-     "en": "True: T × N equations for N² unknowns.",
-     "de": "Richtig: T × N Gleichungen für N² Unbekannte."
+     "fr": "Vrai : T × N équations pour N² inconnues (critère théorique de l’approche algébrique).",
+     "en": "True: T × N equations for N² unknowns (theoretical criterion of the algebraic approach).",
+     "de": "Richtig: T × N Gleichungen für N² Unbekannte (theoretisches Kriterium des algebraischen Ansatzes)."
     }
    ]
   },
@@ -2188,6 +2191,382 @@
     "fr": "Nombre fini de projections (résolution bornée, ≈ 0,3 mm au scanner) ; erreurs d’arrondi et troncature du spectre (oscillations, moiré) ; artefacts dus aux discontinuités (métal) ; échantillonnage non uniforme (diffusion, atténuation) et mouvements du patient.",
     "en": "Finite number of projections (bounded resolution, ≈ 0.3 mm in CT); rounding errors and spectrum truncation (oscillations, moiré); artefacts due to discontinuities (metal); non-uniform sampling (scatter, attenuation) and patient motion.",
     "de": "Endliche Projektionszahl (begrenzte Auflösung, ≈ 0,3 mm im CT); Rundungsfehler und Spektrumsabschneidung (Schwingungen, Moiré); Artefakte durch Sprünge (Metall); ungleichmäßige Abtastung (Streuung, Schwächung) und Patientenbewegung."
+   }
+  },
+  {
+   "id": "biophysique-21-0020",
+   "source": "gen",
+   "type": "qcm",
+   "level": 1,
+   "chapter": {
+    "fr": "Projeter une image : la transformée de Radon",
+    "en": "Projecting an image: the Radon transform",
+    "de": "Ein Bild projizieren: die Radon-Transformation"
+   },
+   "stem": {
+    "fr": "À propos de l’imagerie en coupes :",
+    "en": "About cross-sectional imaging:",
+    "de": "Zur Schnittbildgebung:"
+   },
+   "options": [
+    {
+     "fr": "L’échographie fournit directement des images de coupe.",
+     "en": "Ultrasound directly provides slice images.",
+     "de": "Die Sonographie liefert direkt Schnittbilder."
+    },
+    {
+     "fr": "Le scanner X et la tomoscintigraphie diffèrent par la façon d’acquérir les projections, pas par le principe de reconstruction.",
+     "en": "X-ray CT and emission tomography differ in how projections are acquired, not in the reconstruction principle.",
+     "de": "Röntgen-CT und Emissionstomographie unterscheiden sich in der Aufnahme der Projektionen, nicht im Rekonstruktionsprinzip."
+    },
+    {
+     "fr": "Les premières coupes radiologiques étaient obtenues par reconstruction informatique.",
+     "en": "The first radiological slices were obtained by computer reconstruction.",
+     "de": "Die ersten radiologischen Schnitte wurden durch Computerrekonstruktion gewonnen."
+    },
+    {
+     "fr": "Une coupe sagittale sépare le corps en une partie droite et une partie gauche.",
+     "en": "A sagittal slice divides the body into a right and a left part.",
+     "de": "Ein Sagittalschnitt teilt den Körper in einen rechten und einen linken Teil."
+    },
+    {
+     "fr": "Une coupe frontale est parallèle au plan du visage.",
+     "en": "A frontal slice is parallel to the plane of the face.",
+     "de": "Ein Frontalschnitt verläuft parallel zur Gesichtsebene."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c’est une technique de coupe directe.",
+     "en": "True: it is a direct slicing technique.",
+     "de": "Richtig: Sie ist ein direktes Schnittverfahren."
+    },
+    {
+     "fr": "Vrai : le calcul de reconstruction est commun.",
+     "en": "True: the reconstruction computation is shared.",
+     "de": "Richtig: Die Rekonstruktionsrechnung ist gemeinsam."
+    },
+    {
+     "fr": "Faux : elles venaient d’artifices mécaniques sur des appareils classiques.",
+     "en": "False: they came from mechanical tricks on conventional equipment.",
+     "de": "Falsch: Sie beruhten auf mechanischen Kunstgriffen an konventionellen Geräten."
+    },
+    {
+     "fr": "Vrai : le plan sagittal est vertical, d’avant en arrière.",
+     "en": "True: the sagittal plane is vertical, running front to back.",
+     "de": "Richtig: Die Sagittalebene ist senkrecht und verläuft von vorn nach hinten."
+    },
+    {
+     "fr": "Vrai : le plan frontal (coronal) sépare l’avant de l’arrière.",
+     "en": "True: the frontal (coronal) plane separates front from back.",
+     "de": "Richtig: Die Frontal- (Koronar-)ebene trennt vorn und hinten."
+    }
+   ],
+   "explain": {
+    "fr": "Trois plans de coupe : transversal, frontal, sagittal. La reconstruction à partir de projections est le tronc commun du scanner et de la SPECT/TEP. Les définitions des plans sont des notions d’anatomie générale, non détaillées dans le chapitre.",
+    "en": "Three slice planes: transverse, frontal, sagittal. Reconstruction from projections is the common core of CT and SPECT/PET. The plane definitions are general anatomy, not detailed in the chapter.",
+    "de": "Drei Schnittebenen: transversal, frontal, sagittal. Die Rekonstruktion aus Projektionen ist der gemeinsame Kern von CT und SPECT/PET. Die Definitionen der Ebenen sind allgemeine Anatomie und werden im Kapitel nicht ausgeführt."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-21-0021",
+   "source": "gen",
+   "type": "qcm",
+   "level": 3,
+   "chapter": {
+    "fr": "Projeter une image : la transformée de Radon",
+    "en": "Projecting an image: the Radon transform",
+    "de": "Ein Bild projizieren: die Radon-Transformation"
+   },
+   "stem": {
+    "fr": "Une image analogique est symétrique gauche-droite (par rapport à l’axe OY) sans être invariante par rotation. Que peut-on dire de ses projections ℛθ(ρ) ?",
+    "en": "An analogue image is left-right symmetric (about the OY axis) without being rotation-invariant. What can be said about its projections ℛθ(ρ)?",
+    "de": "Ein analoges Bild ist links-rechts-symmetrisch (bezüglich der OY-Achse), ohne rotationsinvariant zu sein. Was gilt für seine Projektionen ℛθ(ρ)?"
+   },
+   "options": [
+    {
+     "fr": "Les projections d’angles θ et 180° − θ sont identiques.",
+     "en": "The projections at angles θ and 180° − θ are identical.",
+     "de": "Die Projektionen zu den Winkeln θ und 180° − θ sind identisch."
+    },
+    {
+     "fr": "Le sinogramme est symétrique par rapport à la ligne horizontale θ = 90°.",
+     "en": "The sinogram is symmetric about the horizontal line θ = 90°.",
+     "de": "Das Sinogramm ist symmetrisch zur waagerechten Linie θ = 90°."
+    },
+    {
+     "fr": "La projection ne dépend pas de θ.",
+     "en": "The projection does not depend on θ.",
+     "de": "Die Projektion hängt nicht von θ ab."
+    },
+    {
+     "fr": "Le sinogramme est formé de bandes verticales.",
+     "en": "The sinogram consists of vertical stripes.",
+     "de": "Das Sinogramm besteht aus senkrechten Streifen."
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "Vrai : le miroir envoie la droite d’angle θ sur celle d’angle 180° − θ, à la même distance ρ.",
+     "en": "True: the mirror maps the line of angle θ onto the one of angle 180° − θ, at the same distance ρ.",
+     "de": "Richtig: Die Spiegelung bildet die Gerade zum Winkel θ auf die zum Winkel 180° − θ im selben Abstand ρ ab."
+    },
+    {
+     "fr": "Vrai : c’est la traduction de l’égalité précédente sur le sinogramme (θ en ordonnée).",
+     "en": "True: this is the previous equality read on the sinogram (θ vertical).",
+     "de": "Richtig: Das ist die vorige Gleichheit, im Sinogramm gelesen (θ senkrecht)."
+    },
+    {
+     "fr": "Faux : c’est le cas seulement d’une image à symétrie de révolution.",
+     "en": "False: that holds only for a rotationally symmetric image.",
+     "de": "Falsch: Das gilt nur für ein rotationssymmetrisches Bild."
+    },
+    {
+     "fr": "Faux : même raison, réservé à la symétrie de révolution.",
+     "en": "False: same reason, only for rotational symmetry.",
+     "de": "Falsch: aus demselben Grund, nur bei Rotationssymmetrie."
+    }
+   ],
+   "explain": {
+    "fr": "Une symétrie de l’image se retrouve dans le sinogramme : ici un axe horizontal θ = 90°. Le corrigé du livre dit le contraire (voir l’erratum). Réponse déduite du cours (le corrigé du livre est erroné sur ce point).",
+    "en": "A symmetry of the image shows up in the sinogram: here a horizontal axis θ = 90°. The book’s worked answer says the opposite (see the erratum). Answer derived from the course (the book’s worked answer is wrong on this point).",
+    "de": "Eine Symmetrie des Bildes findet sich im Sinogramm wieder: hier eine waagerechte Achse θ = 90°. Die Lösung im Buch sagt das Gegenteil (siehe Erratum). Antwort aus dem Kurs abgeleitet (die Lösung im Buch ist hier fehlerhaft)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-21-0022",
+   "source": "gen",
+   "type": "qcm",
+   "level": 2,
+   "chapter": {
+    "fr": "Revenir à l’image : rétroprojection filtrée (cas continu)",
+    "en": "Back to the image: filtered back-projection (continuous case)",
+    "de": "Zurück zum Bild: gefilterte Rückprojektion (kontinuierlicher Fall)"
+   },
+   "stem": {
+    "fr": "Transformée de Fourier et reconstruction :",
+    "en": "Fourier transform and reconstruction:",
+    "de": "Fourier-Transformation und Rekonstruktion:"
+   },
+   "options": [
+    {
+     "fr": "Elle transforme une convolution en simple multiplication.",
+     "en": "It turns a convolution into a simple multiplication.",
+     "de": "Sie verwandelt eine Faltung in eine einfache Multiplikation."
+    },
+    {
+     "fr": "La transformée de 1/r est 1/d, d étant la distance à l’origine du plan de Fourier.",
+     "en": "The transform of 1/r is 1/d, d being the distance from the origin of the Fourier plane.",
+     "de": "Die Transformierte von 1/r ist 1/d, wobei d der Abstand zum Ursprung der Fourier-Ebene ist."
+    },
+    {
+     "fr": "Les valeurs proches de l’origine décrivent les zones uniformes de l’image.",
+     "en": "Values close to the origin describe the uniform areas of the image.",
+     "de": "Werte nahe dem Ursprung beschreiben die gleichmäßigen Bildbereiche."
+    },
+    {
+     "fr": "C’est une opération irréversible.",
+     "en": "It is an irreversible operation.",
+     "de": "Sie ist eine irreversible Operation."
+    },
+    {
+     "fr": "Le théorème du profil central justifie qu’on peut reconstruire l’image à partir de toutes ses projections.",
+     "en": "The central slice theorem justifies that the image can be rebuilt from all its projections.",
+     "de": "Das Zentralschnitt-Theorem begründet, dass sich das Bild aus allen seinen Projektionen rekonstruieren lässt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c’est la propriété qui rend la déconvolution simple.",
+     "en": "True: this property makes deconvolution simple.",
+     "de": "Richtig: Diese Eigenschaft macht die Entfaltung einfach."
+    },
+    {
+     "fr": "Vrai : d’où la multiplication par d pour corriger le flou.",
+     "en": "True: hence multiplying by d to correct the blur.",
+     "de": "Richtig: Daher multipliziert man mit d, um die Unschärfe zu korrigieren."
+    },
+    {
+     "fr": "Vrai : basses fréquences = variations lentes.",
+     "en": "True: low frequencies = slow variations.",
+     "de": "Richtig: niedrige Frequenzen = langsame Änderungen."
+    },
+    {
+     "fr": "Faux : elle est inversible (F⁻¹).",
+     "en": "False: it is invertible (F⁻¹).",
+     "de": "Falsch: Sie ist umkehrbar (F⁻¹)."
+    },
+    {
+     "fr": "Vrai : c’est la base de la démonstration.",
+     "en": "True: it underlies the proof.",
+     "de": "Richtig: Darauf beruht der Beweis."
+    }
+   ],
+   "explain": {
+    "fr": "Dans l’espace de Fourier, le flou en 1/r devient une division par d ; il suffit donc de multiplier par d puis de revenir dans l’espace image.",
+    "en": "In Fourier space the 1/r blur becomes a division by d, so one simply multiplies by d and returns to image space.",
+    "de": "Im Fourier-Raum wird die 1/r-Unschärfe zu einer Division durch d; man multipliziert also mit d und kehrt in den Bildraum zurück."
+   }
+  },
+  {
+   "id": "biophysique-21-0023",
+   "source": "gen",
+   "type": "tf",
+   "level": 2,
+   "chapter": {
+    "fr": "Le cas réel : image numérique et projections discrètes",
+    "en": "The real case: digital image and discrete projections",
+    "de": "Der reale Fall: digitales Bild und diskrete Projektionen"
+   },
+   "statement": {
+    "fr": "Quand on interpole la transformée de Radon entre les directions mesurées, l’estimation est d’autant plus précise qu’on s’éloigne de l’origine.",
+    "en": "When the Radon transform is interpolated between measured directions, the estimate gets more precise the farther one is from the origin.",
+    "de": "Interpoliert man die Radon-Transformation zwischen den gemessenen Richtungen, wird die Schätzung umso genauer, je weiter man vom Ursprung entfernt ist."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "C’est l’inverse : loin de l’origine, les directions mesurées sont plus espacées, et l’interpolation devient de moins en moins précise.",
+    "en": "The opposite: far from the origin the measured directions are farther apart, and interpolation becomes less and less precise.",
+    "de": "Umgekehrt: Weit vom Ursprung liegen die gemessenen Richtungen weiter auseinander, und die Interpolation wird immer ungenauer."
+   }
+  },
+  {
+   "id": "biophysique-21-0024",
+   "source": "gen",
+   "type": "tf",
+   "level": 1,
+   "chapter": {
+    "fr": "Le cas réel : image numérique et projections discrètes",
+    "en": "The real case: digital image and discrete projections",
+    "de": "Der reale Fall: digitales Bild und diskrete Projektionen"
+   },
+   "statement": {
+    "fr": "Pour une image numérique, la projection à 180° contient les mêmes valeurs que celle à 0°, mais rangées dans l’ordre inverse.",
+    "en": "For a digital image, the projection at 180° contains the same values as the one at 0°, but in reverse order.",
+    "de": "Bei einem digitalen Bild enthält die Projektion bei 180° dieselben Werte wie die bei 0°, aber in umgekehrter Reihenfolge."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Les deux directions sont opposées : les bandes sont les mêmes colonnes, parcourues dans l’autre sens. Une projection à 180° n’apporte donc aucune information nouvelle.",
+    "en": "The two directions are opposite: the strips are the same columns, read the other way. A projection at 180° therefore adds no new information.",
+    "de": "Die beiden Richtungen sind entgegengesetzt: Die Streifen sind dieselben Spalten, in umgekehrter Richtung gelesen. Eine Projektion bei 180° bringt also keine neue Information."
+   }
+  },
+  {
+   "id": "biophysique-21-0025",
+   "source": "gen",
+   "type": "calc",
+   "level": 2,
+   "chapter": {
+    "fr": "Approche algébrique et méthodes itératives",
+    "en": "Algebraic approach and iterative methods",
+    "de": "Algebraischer Ansatz und iterative Verfahren"
+   },
+   "prompt": {
+    "fr": "Une acquisition fournit 150 projections de 256 valeurs chacune, pour une image 256 × 256. Combien d’équations linéaires ces mesures donnent-elles ?",
+    "en": "An acquisition provides 150 projections of 256 values each, for a 256 × 256 image. How many linear equations do these measurements give?",
+    "de": "Eine Aufnahme liefert 150 Projektionen mit je 256 Werten für ein 256 × 256-Bild. Wie viele lineare Gleichungen ergeben diese Messungen?"
+   },
+   "answer": 38400,
+   "unit": "",
+   "tol": 0,
+   "steps": {
+    "fr": "T × N = 150 × 256 = 38 400 équations, pour N² = 65 536 inconnues : le critère T ≥ N n’est pas rempli (150 < 256), le système est sous-déterminé.",
+    "en": "T × N = 150 × 256 = 38,400 equations, for N² = 65,536 unknowns: the criterion T ≥ N is not met (150 < 256), the system is underdetermined.",
+    "de": "T × N = 150 × 256 = 38 400 Gleichungen für N² = 65 536 Unbekannte: Das Kriterium T ≥ N ist nicht erfüllt (150 < 256), das System ist unterbestimmt."
+   },
+   "explain": {
+    "fr": "Chaque valeur mesurée F_θ(i) fournit une équation ; il en faudrait au moins autant que de pixels.",
+    "en": "Each measured value F_θ(i) gives one equation; at least as many as there are pixels would be needed.",
+    "de": "Jeder Messwert F_θ(i) liefert eine Gleichung; man bräuchte mindestens so viele wie Pixel."
+   }
+  },
+  {
+   "id": "biophysique-21-0026",
+   "source": "gen",
+   "type": "qcm",
+   "level": 2,
+   "chapter": {
+    "fr": "Autres plans de coupe, applications et limites",
+    "en": "Other slice planes, applications and limits",
+    "de": "Andere Schnittebenen, Anwendungen und Grenzen"
+   },
+   "stem": {
+    "fr": "En tomoscintigraphie, la reconstruction est plus difficile qu’avec la transformée de Radon discrète simple parce que :",
+    "en": "In emission tomography, reconstruction is harder than with the simple discrete Radon transform because:",
+    "de": "In der Emissionstomographie ist die Rekonstruktion schwieriger als mit der einfachen diskreten Radon-Transformation, weil:"
+   },
+   "options": [
+    {
+     "fr": "le rendement de comptage d’une source diminue quand elle s’éloigne du détecteur.",
+     "en": "the counting efficiency of a source decreases as it moves away from the detector.",
+     "de": "die Zählausbeute einer Quelle mit zunehmendem Abstand vom Detektor abnimmt."
+    },
+    {
+     "fr": "le rayonnement γ émis est atténué par les tissus.",
+     "en": "the emitted γ radiation is attenuated by the tissues.",
+     "de": "die emittierte γ-Strahlung von den Geweben geschwächt wird."
+    },
+    {
+     "fr": "les sources radioactives sont toujours ponctuelles.",
+     "en": "radioactive sources are always point-like.",
+     "de": "radioaktive Quellen immer punktförmig sind."
+    },
+    {
+     "fr": "certains collimateurs donnent des projections en éventail ou coniques.",
+     "en": "some collimators give fan-beam or cone-beam projections.",
+     "de": "manche Kollimatoren Fächer- oder Kegelstrahlprojektionen liefern."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : la distance à la source modifie le signal mesuré.",
+     "en": "True: the distance to the source changes the measured signal.",
+     "de": "Richtig: Der Abstand zur Quelle verändert das Messsignal."
+    },
+    {
+     "fr": "Vrai : l’atténuation fausse les projections.",
+     "en": "True: attenuation distorts the projections.",
+     "de": "Richtig: Die Schwächung verfälscht die Projektionen."
+    },
+    {
+     "fr": "Faux : on cherche justement une répartition étendue dans l’organisme.",
+     "en": "False: what is sought is precisely an extended distribution in the body.",
+     "de": "Falsch: Gesucht ist gerade eine ausgedehnte Verteilung im Körper."
+    },
+    {
+     "fr": "Vrai : on retrouve alors le même problème qu’avec les scanners actuels.",
+     "en": "True: this gives the same problem as with current CT scanners.",
+     "de": "Richtig: Dann entsteht dasselbe Problem wie bei heutigen CT-Geräten."
+    }
+   ],
+   "explain": {
+    "fr": "Ces particularités se modélisent plus facilement dans la simulation des méthodes algébriques/itératives que dans la rétroprojection filtrée.",
+    "en": "These features are modelled more easily in the simulation step of algebraic/iterative methods than in filtered back-projection.",
+    "de": "Diese Besonderheiten lassen sich im Simulationsschritt algebraischer/iterativer Verfahren leichter modellieren als in der gefilterten Rückprojektion."
    }
   }
  ]

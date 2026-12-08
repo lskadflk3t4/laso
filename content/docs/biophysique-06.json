@@ -1270,9 +1270,9 @@
       "t": "callout",
       "kind": "exam",
       "text": {
-       "fr": "Si, dans ce même montage, les volumes pouvaient varier librement, l’eau irait de B vers A jusqu’à égaliser les osmolalités : plus de différence de pression, mais le potentiel de Donnan resterait du même ordre. Méthode : écrire l’égalité des osmolalités finales (osmoles totales / volume total), en déduire la concentration d’un ion, puis combiner avec l’égalité de Donnan pour trouver x et ΔV.",
-       "en": "If, in the same set-up, volumes could change freely, water would move from B to A until osmolalities were equal: no more pressure difference, but the Donnan potential would remain of the same order. Method: write equality of final osmolalities (total osmoles / total volume), deduce the concentration of one ion, then combine with the Donnan equality to find x and ΔV.",
-       "de": "Könnten sich in derselben Anordnung die Volumina frei ändern, flösse Wasser von B nach A, bis die Osmolalitäten gleich sind: kein Druckunterschied mehr, aber das Donnan-Potential bliebe in derselben Größenordnung. Methode: Gleichheit der Endosmolalitäten ansetzen (gesamte Osmole / Gesamtvolumen), daraus die Konzentration eines Ions ableiten und mit der Donnan-Gleichung kombinieren, um x und ΔV zu finden."
+       "fr": "Attention : dans ce montage-là, des volumes libres ne mènent à aucun équilibre. B ne contient que des ions diffusibles ; à l’équilibre de Donnan, [K⁺]A·[Cl⁻]A = [K⁺]B·[Cl⁻]B alors que [K⁺]A > [Cl⁻]A (il faut neutraliser A²⁻), donc [K⁺]A + [Cl⁻]A + [A²⁻] reste toujours supérieur à l’osmolalité de B : l’eau passerait de B vers A sans fin. Il faut un soluté non diffusible des deux côtés (par exemple Na⁺ dans B, comme dans l’exercice 6-2 du livre) pour que l’égalité des osmolalités soit possible. Méthode dans ce cas : osmolalité finale = osmoles totales / volume total, d’où la concentration d’un ion, puis égalité de Donnan pour trouver x et ΔV.",
+       "en": "Caution: in this particular set-up, free volumes lead to no equilibrium. B contains only diffusible ions; at Donnan equilibrium [K⁺]A·[Cl⁻]A = [K⁺]B·[Cl⁻]B while [K⁺]A > [Cl⁻]A (A²⁻ must be neutralised), so [K⁺]A + [Cl⁻]A + [A²⁻] always stays above the osmolality of B: water would flow from B to A without end. A non-diffusible solute is needed on both sides (e.g. Na⁺ in B, as in the book’s exercise 6-2) for equal osmolalities to be possible. Method in that case: final osmolality = total osmoles / total volume, giving the concentration of one ion, then the Donnan equality to find x and ΔV.",
+       "de": "Achtung: In genau dieser Anordnung führen freie Volumina zu keinem Gleichgewicht. B enthält nur diffusible Ionen; im Donnan-Gleichgewicht gilt [K⁺]A·[Cl⁻]A = [K⁺]B·[Cl⁻]B, aber [K⁺]A > [Cl⁻]A (A²⁻ muss neutralisiert werden), daher bleibt [K⁺]A + [Cl⁻]A + [A²⁻] stets über der Osmolalität von B: Wasser flösse endlos von B nach A. Erst ein nicht diffusibler gelöster Stoff auf beiden Seiten (z. B. Na⁺ in B, wie in Übung 6-2 des Buches) macht gleiche Osmolalitäten möglich. Methode in diesem Fall: Endosmolalität = gesamte Osmole / Gesamtvolumen, daraus die Konzentration eines Ions, dann die Donnan-Gleichung für x und ΔV."
       }
      }
     ]
@@ -1624,9 +1624,18 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "Dans le corrigé de l’exercice sur le plasma, le manuel affiche une différence de potentiel d’environ +1,3 mV, puis indique que la pression capillaire doit dépasser l’interstitielle de « 5 cmHg ». Avec r ≈ 0,946 non arrondi, on trouve plutôt ≈ +1,45 mV ; et une pression oncotique d’environ 50 cmH₂O vaut ≈ 37 mmHg, soit ≈ 3,7 cmHg et non 5 cmHg (confusion d’unité probable avec 50 cmH₂O). Le même corrigé écrit aussi une fois 151 au lieu de 153 pour le sodium plasmatique molal.",
-       "en": "In the worked solution of the plasma exercise, the textbook gives a potential difference of about +1.3 mV, then states that capillary pressure must exceed interstitial pressure by ‘5 cmHg’. With the unrounded r ≈ 0.946 one gets ≈ +1.45 mV; and an oncotic pressure of about 50 cmH₂O equals ≈ 37 mmHg, i.e. ≈ 3.7 cmHg, not 5 cmHg (likely a unit mix-up with 50 cmH₂O). The same solution also once writes 151 instead of 153 for molal plasma sodium.",
-       "de": "In der Lösung der Plasma-Aufgabe gibt das Lehrbuch eine Potentialdifferenz von etwa +1,3 mV an und schreibt dann, der Kapillardruck müsse den interstitiellen um „5 cmHg“ übersteigen. Mit dem ungerundeten r ≈ 0,946 erhält man eher ≈ +1,45 mV; und ein onkotischer Druck von etwa 50 cmH₂O entspricht ≈ 37 mmHg, also ≈ 3,7 cmHg und nicht 5 cmHg (wahrscheinlich Einheitenverwechslung mit 50 cmH₂O). Dieselbe Lösung schreibt zudem einmal 151 statt 153 für das molale Plasmanatrium."
+       "fr": "Dans le corrigé de l’exercice sur le plasma, une égalité de Donnan utilise 151 mmol/L pour le sodium plasmatique molal alors que le reste du calcul prend 153 ; le potentiel est annoncé ≈ +1,3 mV. Avec 153 et r ≈ 0,946 non arrondi, on trouve VI − VP ≈ +1,45 mV (le signe et l’ordre de grandeur restent justes).",
+       "en": "In the worked solution of the plasma exercise, one Donnan equality uses 151 mmol/L for molal plasma sodium while the rest of the calculation uses 153; the potential is given as ≈ +1.3 mV. With 153 and the unrounded r ≈ 0.946, VI − VP ≈ +1.45 mV (sign and order of magnitude remain correct).",
+       "de": "In der Lösung der Plasma-Aufgabe verwendet eine Donnan-Gleichung 151 mmol/L für das molale Plasmanatrium, der übrige Rechengang 153; das Potential wird mit ≈ +1,3 mV angegeben. Mit 153 und dem ungerundeten r ≈ 0,946 ergibt sich VI − VP ≈ +1,45 mV (Vorzeichen und Größenordnung bleiben richtig)."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Le même corrigé conclut que la pression capillaire moyenne doit dépasser la pression interstitielle de « 5 cmHg ». Or la pression oncotique calculée, ≈ 50 cmH₂O, vaut ≈ 37 mmHg, soit ≈ 3,7 cmHg : le « 5 » vient de 50 cmH₂O, pas de cmHg.",
+       "en": "The same solution concludes that mean capillary pressure must exceed interstitial pressure by ‘5 cmHg’. But the computed oncotic pressure, ≈ 50 cmH₂O, equals ≈ 37 mmHg, i.e. ≈ 3.7 cmHg: the ‘5’ comes from 50 cmH₂O, not from cmHg.",
+       "de": "Dieselbe Lösung folgert, der mittlere Kapillardruck müsse den interstitiellen um „5 cmHg“ übersteigen. Der berechnete onkotische Druck, ≈ 50 cmH₂O, entspricht aber ≈ 37 mmHg, also ≈ 3,7 cmHg: Die „5“ stammt von 50 cmH₂O, nicht von cmHg."
       }
      }
     ]
@@ -1963,9 +1972,18 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "Dans l’exercice sur le potentiel de diffusion, l’énoncé affirme c2 > c1 alors que l’application numérique prend c2/c1 = 0,1 (donc c2 < c1) ; le corrigé suit la valeur 0,1. Avec RT/F = 26 mV, la formule (6-4) donne ≈ −57,5 mV et non −59 mV. Dans la partie « cellulaire », le rapport est noté PNa/PCl alors qu’il s’agit de PNa/PK.",
-       "en": "In the diffusion-potential exercise, the statement says c2 > c1 whereas the numerical part uses c2/c1 = 0.1 (so c2 < c1); the solution follows the 0.1 value. With RT/F = 26 mV, formula (6-4) gives ≈ −57.5 mV, not −59 mV. In the ‘cellular’ part the ratio is written PNa/PCl although PNa/PK is meant.",
-       "de": "In der Aufgabe zum Diffusionspotential heißt es c2 > c1, die Zahlenanwendung verwendet aber c2/c1 = 0,1 (also c2 < c1); die Lösung folgt dem Wert 0,1. Mit RT/F = 26 mV liefert Formel (6-4) ≈ −57,5 mV, nicht −59 mV. Im „zellulären“ Teil steht das Verhältnis als PNa/PCl, gemeint ist PNa/PK."
+       "fr": "Dans l’exercice sur le potentiel de diffusion (partie NaCl), l’énoncé affirme c2 > c1 alors que l’application numérique prend c2/c1 = 0,1 (donc c2 < c1) ; le corrigé suit la valeur 0,1. Avec RT/F = 26 mV, la formule (6-4) donne ≈ −57,5 mV et non −59 mV.",
+       "en": "In the diffusion-potential exercise (NaCl part), the statement says c2 > c1 whereas the numerical part uses c2/c1 = 0.1 (so c2 < c1); the solution follows the 0.1 value. With RT/F = 26 mV, formula (6-4) gives ≈ −57.5 mV, not −59 mV.",
+       "de": "In der Aufgabe zum Diffusionspotential (NaCl-Teil) heißt es c2 > c1, die Zahlenanwendung verwendet aber c2/c1 = 0,1 (also c2 < c1); die Lösung folgt dem Wert 0,1. Mit RT/F = 26 mV liefert Formel (6-4) ≈ −57,5 mV, nicht −59 mV."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Dans la partie « cellulaire » du même exercice, le rapport de perméabilités est noté PNa/PCl et le corrigé écrit PCl = RTbCl/L, alors qu’il s’agit de PNa/PK et de PK = RTbK/L (seuls Na⁺ et K⁺ sont hors équilibre).",
+       "en": "In the ‘cellular’ part of the same exercise, the permeability ratio is written PNa/PCl and the solution writes PCl = RTbCl/L, whereas PNa/PK and PK = RTbK/L are meant (only Na⁺ and K⁺ are out of equilibrium).",
+       "de": "Im „zellulären“ Teil derselben Aufgabe steht das Permeabilitätsverhältnis als PNa/PCl und die Lösung schreibt PCl = RTbCl/L, gemeint sind PNa/PK und PK = RTbK/L (nur Na⁺ und K⁺ sind nicht im Gleichgewicht)."
       }
      }
     ]
@@ -2185,7 +2203,7 @@
      },
      {
       "t": "formula",
-      "expr": "Vel = VM − VS = −(RT/zF)·ln(c0/c) = E(M/Mᶻ⁺) + (RT/zF)·ln c,   avec E(M/Mᶻ⁺) = −(RT/zF)·ln c0",
+      "expr": "Vel = VM − VS = −(RT/zF)·ln(c0/c) = E(M/Mᶻ⁺) + (RT/zF)·ln c   ;   E(M/Mᶻ⁺) = −(RT/zF)·ln c0",
       "where": [
        {
         "sym": "z",
@@ -2421,7 +2439,7 @@
      },
      {
       "t": "formula",
-      "expr": "Vel = E(Ag/Ag⁺) + (RT/F)·ln[Ag⁺] = E(Ag/AgCl) − (RT/F)·ln[Cl⁻],   avec E(Ag/AgCl) = E(Ag/Ag⁺) + (RT/F)·ln S",
+      "expr": "Vel = E(Ag/Ag⁺) + (RT/F)·ln[Ag⁺] = E(Ag/AgCl) − (RT/F)·ln[Cl⁻]   ;   E(Ag/AgCl) = E(Ag/Ag⁺) + (RT/F)·ln S",
       "where": [
        {
         "sym": "E(Ag/AgCl)",
@@ -2706,7 +2724,7 @@
      },
      {
       "t": "formula",
-      "expr": "Ves − Vref = Ees0 − E0 + (RT/zF)·ln c,   avec Ees0 = E(Ag/AgCl) − (RT/F)·ln(z·c0) − (RT/zF)·ln c0",
+      "expr": "Ves − Vref = Ees0 − E0 + (RT/zF)·ln c   ;   Ees0 = E(Ag/AgCl) − (RT/F)·ln(z·c0) − (RT/zF)·ln c0",
       "where": [
        {
         "sym": "Ees0",
@@ -3598,12 +3616,13 @@
     "de": "Ohne diffusibles Ion tritt nichts über: Δcosm = (z* + 1)c0 = 20 × 0,5 = 10 mOsm/kg."
    },
    "explain": {
-    "fr": "Chaque molécule donne 1 polyanion + 19 contre-ions, soit 20 particules osmotiquement actives.",
-    "en": "Each molecule yields 1 polyanion + 19 counter-ions, i.e. 20 osmotically active particles.",
-    "de": "Jedes Molekül liefert 1 Polyanion + 19 Gegenionen, also 20 osmotisch wirksame Teilchen."
+    "fr": "Chaque molécule donne 1 polyanion + 19 contre-ions, soit 20 particules osmotiquement actives. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Each molecule yields 1 polyanion + 19 counter-ions, i.e. 20 osmotically active particles. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Jedes Molekül liefert 1 Polyanion + 19 Gegenionen, also 20 osmotisch wirksame Teilchen. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0006",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3839,12 +3858,13 @@
     }
    ],
    "explain": {
-    "fr": "Le signe du potentiel de Donnan est celui de la charge protéique, du côté où la protéine est la plus concentrée en équivalents. Les ions diffusibles se répartissent en conséquence.",
-    "en": "The sign of the Donnan potential is that of the protein charge, on the side where the protein is more concentrated in equivalents. Diffusible ions distribute accordingly.",
-    "de": "Das Vorzeichen des Donnan-Potentials ist das der Proteinladung auf der Seite mit der höheren Äquivalentkonzentration. Die diffusiblen Ionen verteilen sich entsprechend."
+    "fr": "Le signe du potentiel de Donnan est celui de la charge protéique, du côté où la protéine est la plus concentrée en équivalents. Les ions diffusibles se répartissent en conséquence. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The sign of the Donnan potential is that of the protein charge, on the side where the protein is more concentrated in equivalents. Diffusible ions distribute accordingly. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Vorzeichen des Donnan-Potentials ist das der Proteinladung auf der Seite mit der höheren Äquivalentkonzentration. Die diffusiblen Ionen verteilen sich entsprechend. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0011",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3985,12 +4005,13 @@
     "de": "r = 1 + z*c0/(2c) = 1 + 20/300 = 1,067; V2 − V1 = 26 × ln 1,067 ≈ +1,7 mV."
    },
    "explain": {
-    "fr": "Le côté sans protéine (2) est positif. Le potentiel est faible car le KCl est abondant par rapport aux charges protéiques.",
-    "en": "The protein-free side (2) is positive. The potential is small because KCl is abundant compared with the protein charges.",
-    "de": "Die proteinfreie Seite (2) ist positiv. Das Potential ist klein, weil KCl gegenüber den Proteinladungen reichlich vorhanden ist."
+    "fr": "Le côté sans protéine (2) est positif. Le potentiel est faible car le KCl est abondant par rapport aux charges protéiques. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The protein-free side (2) is positive. The potential is small because KCl is abundant compared with the protein charges. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Die proteinfreie Seite (2) ist positiv. Das Potential ist klein, weil KCl gegenüber den Proteinladungen reichlich vorhanden ist. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0015",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4014,12 +4035,13 @@
     "de": "Donnan: (c + z*c0 − x)/(c + x) = (c + x)/(c − x) ⇒ x = z*c0·c/(z*c0 + 4c) = 20 × 150/620 ≈ 4,8 mmol/kg."
    },
    "explain": {
-    "fr": "Une partie des contre-ions K⁺ quitte le côté protéine accompagnée de Cl⁻, ce qui réduit la différence d’osmolalité.",
-    "en": "Some K⁺ counter-ions leave the protein side together with Cl⁻, which reduces the osmolality difference.",
-    "de": "Ein Teil der K⁺-Gegenionen verlässt die Proteinseite zusammen mit Cl⁻, was die Osmolalitätsdifferenz verringert."
+    "fr": "Une partie des contre-ions K⁺ quitte le côté protéine accompagnée de Cl⁻, ce qui réduit la différence d’osmolalité. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Some K⁺ counter-ions leave the protein side together with Cl⁻, which reduces the osmolality difference. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Ein Teil der K⁺-Gegenionen verlässt die Proteinseite zusammen mit Cl⁻, was die Osmolalitätsdifferenz verringert. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0016",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4227,12 +4249,13 @@
     "de": "Sei x das von B nach A gewanderte KCl: [K⁺]A = 100 + x, [Cl⁻]A = x, [K⁺]B = [Cl⁻]B = 75 − x. Donnan: (100 + x)·x = (75 − x)² ⇒ 250x = 5625 ⇒ x = 22,5 mmol/L."
    },
    "explain": {
-    "fr": "Le produit [K⁺]·[Cl⁻] doit être le même des deux côtés (deux ions diffusibles seulement).",
-    "en": "The product [K⁺]·[Cl⁻] must be the same on both sides (two diffusible ions only).",
-    "de": "Das Produkt [K⁺]·[Cl⁻] muss beidseits gleich sein (nur zwei diffusible Ionen)."
+    "fr": "Le produit [K⁺]·[Cl⁻] doit être le même des deux côtés (deux ions diffusibles seulement). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The product [K⁺]·[Cl⁻] must be the same on both sides (two diffusible ions only). Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das Produkt [K⁺]·[Cl⁻] muss beidseits gleich sein (nur zwei diffusible Ionen). Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0021",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4256,12 +4279,13 @@
     "de": "VB − VA = −(RT/F)·ln([K⁺]B/[K⁺]A) = −26 × ln(52,5/122,5) = −26 × (−0,847) ≈ +22 mV."
    },
    "explain": {
-    "fr": "Le côté de l’anion non diffusible (A) est négatif, comme attendu.",
-    "en": "The side of the non-diffusible anion (A) is negative, as expected.",
-    "de": "Die Seite des nicht diffusiblen Anions (A) ist erwartungsgemäß negativ."
+    "fr": "Le côté de l’anion non diffusible (A) est négatif, comme attendu. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The side of the non-diffusible anion (A) is negative, as expected. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Die Seite des nicht diffusiblen Anions (A) ist erwartungsgemäß negativ. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0022",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4417,12 +4441,13 @@
     }
    ],
    "explain": {
-    "fr": "Toujours partir de la chaîne de rapports. Le produit n’est valable que par paire cation-anion monovalents, jamais en multipliant trois ions.",
-    "en": "Always start from the chain of ratios. The product holds only pairwise for monovalent cation–anion pairs, never by multiplying three ions.",
-    "de": "Immer von der Kette der Verhältnisse ausgehen. Das Produkt gilt nur paarweise für einwertige Kation-Anion-Paare, nie als Produkt aus drei Ionen."
+    "fr": "Toujours partir de la chaîne de rapports. Le produit n’est valable que par paire cation-anion monovalents, jamais en multipliant trois ions. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Always start from the chain of ratios. The product holds only pairwise for monovalent cation–anion pairs, never by multiplying three ions. Answer derived from the course (no worked answer in the book).",
+    "de": "Immer von der Kette der Verhältnisse ausgehen. Das Produkt gilt nur paarweise für einwertige Kation-Anion-Paare, nie als Produkt aus drei Ionen. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0025",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4446,12 +4471,13 @@
     "de": "([Ca²⁺]2/[Ca²⁺]1)^(1/2) = [K⁺]2/[K⁺]1 = 1,2 ⇒ [Ca²⁺]2/[Ca²⁺]1 = 1,2² = 1,44."
    },
    "explain": {
-    "fr": "Un ion divalent est deux fois plus sensible au potentiel : son rapport de concentrations est le carré de celui d’un ion monovalent de même signe.",
-    "en": "A divalent ion is twice as sensitive to the potential: its concentration ratio is the square of that of a monovalent ion of the same sign.",
-    "de": "Ein zweiwertiges Ion ist doppelt so potentialempfindlich: Sein Konzentrationsverhältnis ist das Quadrat dessen eines einwertigen Ions gleichen Vorzeichens."
+    "fr": "Un ion divalent est deux fois plus sensible au potentiel : son rapport de concentrations est le carré de celui d’un ion monovalent de même signe. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "A divalent ion is twice as sensitive to the potential: its concentration ratio is the square of that of a monovalent ion of the same sign. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Ein zweiwertiges Ion ist doppelt so potentialempfindlich: Sein Konzentrationsverhältnis ist das Quadrat dessen eines einwertigen Ions gleichen Vorzeichens. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0026",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4626,12 +4652,13 @@
     "de": "Proteine nehmen 80 mL pro Liter ein: Wasseranteil 0,92. Molalität = 138/0,92 = 150 mmol/L Wasser."
    },
    "explain": {
-    "fr": "Diviser par la fraction aqueuse convertit une concentration par litre de plasma en concentration par litre d’eau.",
-    "en": "Dividing by the water fraction converts a concentration per litre of plasma into one per litre of water.",
-    "de": "Division durch den Wasseranteil rechnet eine Konzentration pro Liter Plasma in eine pro Liter Wasser um."
+    "fr": "Diviser par la fraction aqueuse convertit une concentration par litre de plasma en concentration par litre d’eau. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Dividing by the water fraction converts a concentration per litre of plasma into one per litre of water. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Division durch den Wasseranteil rechnet eine Konzentration pro Liter Plasma in eine pro Liter Wasser um. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0029",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4655,12 +4682,13 @@
     "de": "Interstitium: Kationen 156·r, Anionen 132/r, gleich ⇒ r = √(132/156) ≈ 0,920 (r = [Kation]I/[Kation]P). VI − VP = −26 × ln 0,920 ≈ +2,2 mV."
    },
    "explain": {
-    "fr": "L’interstitium est positif : le plasma, qui contient les protéines anioniques, est le côté négatif.",
-    "en": "The interstitium is positive: plasma, which holds the anionic proteins, is the negative side.",
-    "de": "Das Interstitium ist positiv: Das Plasma mit den anionischen Proteinen ist die negative Seite."
+    "fr": "L’interstitium est positif : le plasma, qui contient les protéines anioniques, est le côté négatif. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The interstitium is positive: plasma, which holds the anionic proteins, is the negative side. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das Interstitium ist positiv: Das Plasma mit den anionischen Proteinen ist die negative Seite. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0030",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4834,12 +4862,13 @@
     "de": "(PNa − PCl)/(PNa + PCl) = (1 − 3)/(1 + 3) = −0,5; ln(c2/c1) = ln 0,1 = −2,303. V2 − V1 = −26 × (−0,5) × (−2,303) ≈ −30 mV."
    },
    "explain": {
-    "fr": "Le côté dilué (2) est négatif car Cl⁻ y arrive plus vite que Na⁺.",
-    "en": "The dilute side (2) is negative because Cl⁻ arrives there faster than Na⁺.",
-    "de": "Die verdünnte Seite (2) ist negativ, weil Cl⁻ dort schneller ankommt als Na⁺."
+    "fr": "Le côté dilué (2) est négatif car Cl⁻ y arrive plus vite que Na⁺. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The dilute side (2) is negative because Cl⁻ arrives there faster than Na⁺. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Die verdünnte Seite (2) ist negativ, weil Cl⁻ dort schneller ankommt als Na⁺. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0035",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4863,12 +4892,13 @@
     "de": "Vint − Vext = −26 × ln[(25×140 + 12)/(25×5 + 145)] = −26 × ln(3512/270) = −26 × ln 13,0 ≈ −67 mV."
    },
    "explain": {
-    "fr": "La valeur est proche de EK (≈ −87 mV) mais pas égale : la faible fuite de Na⁺ la tire vers ENa.",
-    "en": "The value is close to EK (≈ −87 mV) but not equal: the small Na⁺ leak pulls it towards ENa.",
-    "de": "Der Wert liegt nahe EK (≈ −87 mV), aber nicht gleich: Das kleine Na⁺-Leck zieht ihn Richtung ENa."
+    "fr": "La valeur est proche de EK (≈ −87 mV) mais pas égale : la faible fuite de Na⁺ la tire vers ENa. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The value is close to EK (≈ −87 mV) but not equal: the small Na⁺ leak pulls it towards ENa. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Der Wert liegt nahe EK (≈ −87 mV), aber nicht gleich: Das kleine Na⁺-Leck zieht ihn Richtung ENa. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0036",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5319,12 +5349,13 @@
     "de": "ΔVel = (60/z)·log10(100) = 30 × 2 = +60 mV."
    },
    "explain": {
-    "fr": "Deux décades avec une pente de 30 mV par décade (ion divalent) : +60 mV. Un piège fréquent est d’oublier de diviser par z.",
-    "en": "Two decades with a slope of 30 mV per decade (divalent ion): +60 mV. A common trap is forgetting to divide by z.",
-    "de": "Zwei Dekaden bei einer Steigung von 30 mV pro Dekade (zweiwertiges Ion): +60 mV. Häufige Falle: die Division durch z vergessen."
+    "fr": "Deux décades avec une pente de 30 mV par décade (ion divalent) : +60 mV. Un piège fréquent est d’oublier de diviser par z. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Two decades with a slope of 30 mV per decade (divalent ion): +60 mV. A common trap is forgetting to divide by z. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Zwei Dekaden bei einer Steigung von 30 mV pro Dekade (zweiwertiges Ion): +60 mV. Häufige Falle: die Division durch z vergessen. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0044",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5348,12 +5379,13 @@
     "de": "Vel − Vel0 = −(60 mV) × pH = −60 × 7,40 = −444 mV."
    },
    "explain": {
-    "fr": "La tension est proportionnelle au pH car l’électrode de référence est à pH 0 et le pont supprime toute différence de potentiel entre les solutions.",
-    "en": "The voltage is proportional to pH because the reference electrode is at pH 0 and the bridge removes any potential difference between the solutions.",
-    "de": "Die Spannung ist proportional zum pH, weil die Referenzelektrode bei pH 0 liegt und die Brücke jede Potentialdifferenz zwischen den Lösungen beseitigt."
+    "fr": "La tension est proportionnelle au pH car l’électrode de référence est à pH 0 et le pont supprime toute différence de potentiel entre les solutions. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The voltage is proportional to pH because the reference electrode is at pH 0 and the bridge removes any potential difference between the solutions. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Die Spannung ist proportional zum pH, weil die Referenzelektrode bei pH 0 liegt und die Brücke jede Potentialdifferenz zwischen den Lösungen beseitigt. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0045",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5549,12 +5581,13 @@
     "de": "[Ag⁺] = S/[Cl⁻] = 1,6 × 10⁻¹⁰ / 0,1 = 1,6 × 10⁻⁹ mol/L = 1,6 nmol/L."
    },
    "explain": {
-    "fr": "Concentration minuscule, sans toxicité, mais bien définie : le potentiel est stable.",
-    "en": "A tiny but well-defined concentration, non-toxic: the potential is stable.",
-    "de": "Eine winzige, aber genau definierte, ungiftige Konzentration: Das Potential ist stabil."
+    "fr": "Concentration minuscule, sans toxicité, mais bien définie : le potentiel est stable. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "A tiny but well-defined concentration, non-toxic: the potential is stable. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Eine winzige, aber genau definierte, ungiftige Konzentration: Das Potential ist stabil. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0049",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5578,12 +5611,13 @@
     "de": "190 = 222 − 26·ln a ⇒ ln a = 32/26 = 1,23 ⇒ a = e^1,23 ≈ 3,4 mol/L."
    },
    "explain": {
-    "fr": "Le potentiel est inférieur au potentiel normal car l’activité du chlorure dépasse 1 mol/L ; on retrouve l’ordre de grandeur « plus de 3 mol/L » du KCl saturé.",
-    "en": "The potential is below the normal potential because chloride activity exceeds 1 mol/L; this matches the ‘above 3 mol/L’ order of magnitude of saturated KCl.",
-    "de": "Das Potential liegt unter dem Normalpotential, weil die Chloridaktivität 1 mol/L übersteigt; das passt zur Größenordnung „über 3 mol/L“ von gesättigtem KCl."
+    "fr": "Le potentiel est inférieur au potentiel normal car l’activité du chlorure dépasse 1 mol/L ; on retrouve l’ordre de grandeur « plus de 3 mol/L » du KCl saturé. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The potential is below the normal potential because chloride activity exceeds 1 mol/L; this matches the ‘above 3 mol/L’ order of magnitude of saturated KCl. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das Potential liegt unter dem Normalpotential, weil die Chloridaktivität 1 mol/L übersteigt; das passt zur Größenordnung „über 3 mol/L“ von gesättigtem KCl. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0050",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5757,64 +5791,77 @@
    "type": "qcm",
    "level": 3,
    "stem": {
-    "fr": "On mesure le pH avec une électrode de verre et une électrode de référence au calomel à KCl saturé. La tension ΔV entre les deux électrodes en fonction du pH est :",
-    "en": "pH is measured with a glass electrode and a saturated-KCl calomel reference electrode. The voltage ΔV between the two electrodes as a function of pH is:",
-    "de": "Der pH wird mit einer Glaselektrode und einer Kalomel-Referenzelektrode mit gesättigtem KCl gemessen. Die Spannung ΔV zwischen beiden Elektroden in Abhängigkeit vom pH ist:"
+    "fr": "Étalonnage d’un pH-mètre (électrode de verre + référence au calomel à KCl saturé) : quelles affirmations sont exactes ?",
+    "en": "Calibrating a pH meter (glass electrode + saturated-KCl calomel reference): which statements are correct?",
+    "de": "Kalibrierung eines pH-Meters (Glaselektrode + Kalomel-Referenz mit gesättigtem KCl): Welche Aussagen sind richtig?"
    },
    "options": [
     {
-     "fr": "proportionnelle au pH, sans terme constant",
-     "en": "proportional to pH, with no constant term",
-     "de": "proportional zum pH, ohne konstanten Term"
+     "fr": "Si la pente est connue, un seul tampon de pH connu suffit pour fixer la constante de l’appareil",
+     "en": "If the slope is known, a single buffer of known pH is enough to fix the instrument’s constant",
+     "de": "Ist die Steigung bekannt, genügt ein einziger Puffer bekannten pH-Werts, um die Gerätekonstante festzulegen"
     },
     {
-     "fr": "une fonction affine du pH, de pente ≈ −60 mV par unité",
-     "en": "an affine function of pH, slope ≈ −60 mV per unit",
-     "de": "eine affine Funktion des pH, Steigung ≈ −60 mV pro Einheit"
+     "fr": "La tension lue pour une solution de pH 0 n’est en général pas nulle",
+     "en": "The voltage read for a solution of pH 0 is generally not zero",
+     "de": "Die bei einer Lösung mit pH 0 gemessene Spannung ist im Allgemeinen nicht null"
     },
     {
-     "fr": "une fonction du logarithme du pH",
-     "en": "a function of the logarithm of pH",
-     "de": "eine Funktion des Logarithmus des pH"
+     "fr": "Passer d’un tampon pH 4 à un tampon pH 7 change la tension d’environ 180 mV à température ordinaire",
+     "en": "Going from a pH 4 buffer to a pH 7 buffer changes the voltage by about 180 mV at room temperature",
+     "de": "Der Wechsel von einem pH-4- zu einem pH-7-Puffer ändert die Spannung bei Raumtemperatur um etwa 180 mV"
     },
     {
-     "fr": "indépendante de la température",
-     "en": "independent of temperature",
-     "de": "temperaturunabhängig"
+     "fr": "Le potentiel de l’électrode de référence varie avec la teneur en chlorure de l’échantillon",
+     "en": "The reference electrode’s potential varies with the chloride content of the sample",
+     "de": "Das Potential der Referenzelektrode ändert sich mit dem Chloridgehalt der Probe"
+    },
+    {
+     "fr": "Doubler [H⁺] dans l’échantillon change la tension d’environ 60 mV",
+     "en": "Doubling [H⁺] in the sample changes the voltage by about 60 mV",
+     "de": "Eine Verdopplung von [H⁺] in der Probe ändert die Spannung um etwa 60 mV"
     }
    ],
    "correct": [
-    1
+    0,
+    1,
+    2
    ],
    "why": [
     {
-     "fr": "Faux : il reste la constante Ees0 − E0.",
-     "en": "False: the constant Ees0 − E0 remains.",
-     "de": "Falsch: Die Konstante Ees0 − E0 bleibt."
+     "fr": "Vrai : ΔV = K − 60·pH ; un point de mesure donne K.",
+     "en": "True: ΔV = K − 60·pH; one measurement point gives K.",
+     "de": "Richtig: ΔV = K − 60·pH; ein Messpunkt liefert K."
     },
     {
-     "fr": "Vrai : ΔV = K − (60 mV)·pH.",
-     "en": "True: ΔV = K − (60 mV)·pH.",
-     "de": "Richtig: ΔV = K − (60 mV)·pH."
+     "fr": "Vrai : il reste la constante K = Ees0 − E0, propre au montage.",
+     "en": "True: the set-up’s own constant K = Ees0 − E0 remains.",
+     "de": "Richtig: Es bleibt die Konstante K = Ees0 − E0 der Anordnung."
     },
     {
-     "fr": "Faux : le pH est déjà un logarithme.",
-     "en": "False: pH is already a logarithm.",
-     "de": "Falsch: Der pH ist bereits ein Logarithmus."
+     "fr": "Vrai : 3 unités de pH × ≈ 60 mV.",
+     "en": "True: 3 pH units × ≈ 60 mV.",
+     "de": "Richtig: 3 pH-Einheiten × ≈ 60 mV."
     },
     {
-     "fr": "Faux : la pente vaut 2,3RT/F.",
-     "en": "False: the slope is 2.3RT/F.",
-     "de": "Falsch: Die Steigung beträgt 2,3RT/F."
+     "fr": "Faux : le KCl saturé rend ce potentiel constant (E0).",
+     "en": "False: saturated KCl makes this potential constant (E0).",
+     "de": "Falsch: Gesättigtes KCl hält dieses Potential konstant (E0)."
+    },
+    {
+     "fr": "Faux : un facteur 2 ne vaut que log10 2 ≈ 0,3 unité de pH, soit ≈ 18 mV.",
+     "en": "False: a factor of 2 is only log10 2 ≈ 0.3 pH unit, i.e. ≈ 18 mV.",
+     "de": "Falsch: Ein Faktor 2 entspricht nur log10 2 ≈ 0,3 pH-Einheiten, also ≈ 18 mV."
     }
    ],
    "explain": {
-    "fr": "ΔV = Ees0 − E0 + (RT/F)·ln[H⁺] = K − 2,3(RT/F)·pH : droite qui ne passe pas par l’origine, d’où la nécessité d’étalonner.",
-    "en": "ΔV = Ees0 − E0 + (RT/F)·ln[H⁺] = K − 2.3(RT/F)·pH: a straight line not through the origin, hence the need for calibration.",
-    "de": "ΔV = Ees0 − E0 + (RT/F)·ln[H⁺] = K − 2,3(RT/F)·pH: eine Gerade, die nicht durch den Ursprung geht, daher Kalibrierung nötig."
+    "fr": "La tension est une fonction affine du pH (ΔV = K − 60 mV × pH) : la pente est fixée par 2,3RT/F, mais la constante K dépend de l’électrode, d’où l’étalonnage par des tampons. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The voltage is an affine function of pH (ΔV = K − 60 mV × pH): the slope is set by 2.3RT/F, but the constant K depends on the electrode, hence calibration with buffers. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Spannung ist eine affine Funktion des pH (ΔV = K − 60 mV × pH): Die Steigung ist durch 2,3RT/F festgelegt, die Konstante K hängt aber von der Elektrode ab, daher die Kalibrierung mit Puffern. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0053",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5838,12 +5885,13 @@
     "de": "2,0 = 60 × log10(x/145) ⇒ x = 145 × 10^(2/60) = 145 × 1,080 ≈ 157 mmol/L."
    },
    "explain": {
-    "fr": "Même fraction aqueuse et même coefficient d’activité que l’étalon : ces facteurs s’éliminent dans la différence des deux mesures.",
-    "en": "Same water fraction and activity coefficient as the standard: these factors cancel in the difference between the two readings.",
-    "de": "Gleicher Wasseranteil und Aktivitätskoeffizient wie beim Standard: Diese Faktoren fallen in der Differenz der beiden Messungen heraus."
+    "fr": "Même fraction aqueuse et même coefficient d’activité que l’étalon : ces facteurs s’éliminent dans la différence des deux mesures. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Same water fraction and activity coefficient as the standard: these factors cancel in the difference between the two readings. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Gleicher Wasseranteil und Aktivitätskoeffizient wie beim Standard: Diese Faktoren fallen in der Differenz der beiden Messungen heraus. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0054",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5867,12 +5915,13 @@
     "de": "Steigung für z = 2: 30 mV pro Dekade. Faktor 10^(0,2/30) = 1,0155 ⇒ 1,2 × 0,0155 ≈ 0,019 mmol/L."
    },
    "explain": {
-    "fr": "Un ion divalent donne une pente deux fois plus faible : à erreur de tension égale, l’erreur relative est doublée (≈ 1,5 % ici).",
-    "en": "A divalent ion gives a slope half as steep: for the same voltage error, the relative error is doubled (≈ 1.5 % here).",
-    "de": "Ein zweiwertiges Ion ergibt eine halb so steile Steigung: Bei gleichem Spannungsfehler verdoppelt sich der relative Fehler (hier ≈ 1,5 %)."
+    "fr": "Un ion divalent donne une pente deux fois plus faible : à erreur de tension égale, l’erreur relative est doublée (≈ 1,5 % ici). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "A divalent ion gives a slope half as steep: for the same voltage error, the relative error is doubled (≈ 1.5 % here). Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Ein zweiwertiges Ion ergibt eine halb so steile Steigung: Bei gleichem Spannungsfehler verdoppelt sich der relative Fehler (hier ≈ 1,5 %). Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0055",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -5896,12 +5945,13 @@
     "de": "7,20 = 6,1 + log10(20/c) ⇒ log10(20/c) = 1,1 ⇒ c = 20/12,6 ≈ 1,59 mmol/L."
    },
    "explain": {
-    "fr": "Le CO₂ traverse le téflon jusqu’à égalité de concentration ; il acidifie la solution interne de bicarbonate, dont le pH renseigne sur le CO₂ (et donc la PCO₂) de l’échantillon.",
-    "en": "CO₂ crosses the Teflon until concentrations are equal; it acidifies the internal bicarbonate solution, whose pH reports the sample’s CO₂ (hence PCO₂).",
-    "de": "CO₂ durchquert das Teflon bis zum Konzentrationsausgleich; es säuert die innere Hydrogencarbonatlösung an, deren pH das CO₂ (also den PCO₂) der Probe anzeigt."
+    "fr": "Le CO₂ traverse le téflon jusqu’à égalité de concentration ; il acidifie la solution interne de bicarbonate, dont le pH renseigne sur le CO₂ (et donc la PCO₂) de l’échantillon. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "CO₂ crosses the Teflon until concentrations are equal; it acidifies the internal bicarbonate solution, whose pH reports the sample’s CO₂ (hence PCO₂). Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "CO₂ durchquert das Teflon bis zum Konzentrationsausgleich; es säuert die innere Hydrogencarbonatlösung an, deren pH das CO₂ (also den PCO₂) der Probe anzeigt. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0056",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -6083,6 +6133,58 @@
     "de": "Boyle und Conway übertragen das Donnan-Modell auf die Zelle, wobei Na⁺ die Rolle des Proteins spielt: ein einfaches, genähertes, aber erklärendes Modell."
    },
    "id": "biophysique-06-0059",
+   "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Équations de l’équilibre de Donnan (interprétation quantitative)",
+    "en": "Donnan equilibrium equations (quantitative treatment)",
+    "de": "Gleichungen des Donnan-Gleichgewichts (quantitative Betrachtung)"
+   },
+   "type": "calc",
+   "level": 3,
+   "prompt": {
+    "fr": "Deux compartiments de même volume fixe contiennent du KCl à 120 mmol/kg. On ajoute côté 1 une protéine à 1,5 mmol/kg, de valence −12, totalement dissociée (contre-ions K⁺). Quelle est la différence d’osmolalité Osm1 − Osm2 à l’équilibre (mOsm/kg) ?",
+    "en": "Two compartments of equal fixed volume contain KCl at 120 mmol/kg. A protein at 1.5 mmol/kg, valence −12, fully dissociated (K⁺ counter-ions), is added to side 1. What is the osmolality difference Osm1 − Osm2 at equilibrium (mOsm/kg)?",
+    "de": "Zwei Kompartimente gleichen, festen Volumens enthalten KCl mit 120 mmol/kg. Auf Seite 1 kommt ein Protein mit 1,5 mmol/kg, Wertigkeit −12, vollständig dissoziiert (Gegenionen K⁺). Wie groß ist die Osmolalitätsdifferenz Osm1 − Osm2 im Gleichgewicht (mOsm/kg)?"
+   },
+   "answer": 2.15,
+   "unit": "mOsm/kg",
+   "tol": 0.03,
+   "steps": {
+    "fr": "z*c0 = 18 ; x = 18 × 120/(18 + 480) ≈ 4,34. Côté 1 : K⁺ = 120 + 18 − 4,34 = 133,66 ; Cl⁻ = 115,66 ; protéine 1,5 → 250,82. Côté 2 : 2 × 124,34 = 248,67. Différence ≈ 2,15 mOsm/kg.",
+    "en": "z*c0 = 18; x = 18 × 120/(18 + 480) ≈ 4.34. Side 1: K⁺ = 120 + 18 − 4.34 = 133.66; Cl⁻ = 115.66; protein 1.5 → 250.82. Side 2: 2 × 124.34 = 248.67. Difference ≈ 2.15 mOsm/kg.",
+    "de": "z*c0 = 18; x = 18 × 120/(18 + 480) ≈ 4,34. Seite 1: K⁺ = 120 + 18 − 4,34 = 133,66; Cl⁻ = 115,66; Protein 1,5 → 250,82. Seite 2: 2 × 124,34 = 248,67. Differenz ≈ 2,15 mOsm/kg."
+   },
+   "explain": {
+    "fr": "Le résultat se situe entre c0 = 1,5 (protéine neutre) et (z* + 1)c0 = 19,5 (sans ions diffusibles), tout près de c0 : les ions diffusibles abondants écrasent le supplément osmotique de l’effet Donnan. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The result lies between c0 = 1.5 (neutral protein) and (z* + 1)c0 = 19.5 (no diffusible ions), very close to c0: abundant diffusible ions flatten the osmotic surplus of the Donnan effect. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das Ergebnis liegt zwischen c0 = 1,5 (neutrales Protein) und (z* + 1)c0 = 19,5 (ohne diffusible Ionen), sehr nahe an c0: Reichlich diffusible Ionen drücken den osmotischen Zuschlag des Donnan-Effekts. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+   },
+   "id": "biophysique-06-0060",
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "chapter": {
+    "fr": "Électrodes sélectives",
+    "en": "Ion-selective electrodes",
+    "de": "Ionenselektive Elektroden"
+   },
+   "type": "tf",
+   "level": 2,
+   "statement": {
+    "fr": "En potentiométrie indirecte, l’échantillon est dilué d’un facteur connu avant la mesure, et l’électrode au sodium fournit alors une valeur comparable à la natrémie exprimée par litre de plasma.",
+    "en": "In indirect potentiometry, the sample is diluted by a known factor before measurement, and the sodium electrode then gives a value comparable to plasma sodium expressed per litre of plasma.",
+    "de": "Bei der indirekten Potentiometrie wird die Probe vor der Messung um einen bekannten Faktor verdünnt; die Natriumelektrode liefert dann einen Wert, der mit dem Plasmanatrium pro Liter Plasma vergleichbar ist."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Vrai : en direct (sans dilution), l’électrode donne une concentration (activité) molale, par kg d’eau ; la dilution préalable ramène à une valeur par litre de plasma, comme la natrémie classique.",
+    "en": "True: directly (undiluted) the electrode gives a molal concentration (activity), per kg of water; prior dilution brings the result back to a value per litre of plasma, like conventional plasma sodium.",
+    "de": "Richtig: Direkt (unverdünnt) liefert die Elektrode eine molale Konzentration (Aktivität) pro kg Wasser; die vorherige Verdünnung führt zu einem Wert pro Liter Plasma wie beim klassischen Plasmanatrium."
+   },
+   "id": "biophysique-06-0061",
    "source": "gen"
   }
  ]

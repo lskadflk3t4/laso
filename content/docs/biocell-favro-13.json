@@ -491,6 +491,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le cours affirme que la procaspase 3 (effectrice) n’a pas de prodomaine. En réalité elle en possède un, très court et sans domaine DED ni CARD : ce qui la distingue des initiatrices, c’est l’absence de domaine d’arrimage aux adaptateurs.",
+       "en": "⚠ The course states that procaspase 3 (effector) has no prodomain. In fact it has a very short one, with no DED or CARD domain: what sets it apart from initiators is the lack of a domain for docking onto adaptors.",
+       "de": "⚠ Der Kurs sagt, Procaspase 3 (Effektor) habe keine Prodomäne. Tatsächlich hat sie eine sehr kurze, ohne DED- oder CARD-Domäne: Von den Initiatoren unterscheidet sie das Fehlen einer Andockdomäne für Adapter."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Activation en cascade",
@@ -1405,15 +1414,15 @@
    "level": 1,
    "source": "gen",
    "statement": {
-    "fr": "Une cellule dont l’ADN porte des lésions irréparables est normalement éliminée par nécrose.",
-    "en": "A cell whose DNA carries irreparable damage is normally removed by necrosis.",
-    "de": "Eine Zelle mit irreparablen DNA-Schäden wird normalerweise durch Nekrose beseitigt."
+    "fr": "Contrairement à l’apoptose, la nécrose est un processus passif au cours duquel les enzymes lysosomales libérées peuvent léser les cellules voisines.",
+    "en": "Unlike apoptosis, necrosis is a passive process in which released lysosomal enzymes can damage neighbouring cells.",
+    "de": "Anders als die Apoptose ist die Nekrose ein passiver Vorgang, bei dem freigesetzte lysosomale Enzyme Nachbarzellen schädigen können."
    },
-   "answer": false,
+   "answer": true,
    "explain": {
-    "fr": "Elle est éliminée par apoptose, notamment via p53 et la voie mitochondriale.",
-    "en": "It is removed by apoptosis, notably via p53 and the mitochondrial pathway.",
-    "de": "Sie wird durch Apoptose beseitigt, insbesondere über p53 und den mitochondrialen Weg."
+    "fr": "Vrai : la membrane se rompt, le contenu cellulaire se répand et abîme les voisines, d’où l’inflammation. L’apoptose, elle, est active et garde tout emballé.",
+    "en": "True: the membrane ruptures, the cell contents spill out and harm the neighbours, hence the inflammation. Apoptosis, by contrast, is active and keeps everything packed.",
+    "de": "Richtig: Die Membran reißt, der Zellinhalt tritt aus und schädigt die Nachbarn, daher die Entzündung. Die Apoptose dagegen ist aktiv und hält alles verpackt."
    }
   },
   {
@@ -1427,62 +1436,73 @@
    "level": 2,
    "source": "gen",
    "stem": {
-    "fr": "À propos des rôles de l’apoptose :",
-    "en": "About the roles of apoptosis:",
-    "de": "Zu den Funktionen der Apoptose:"
+    "fr": "Dans quelle(s) situation(s) l’apoptose joue-t-elle un rôle physiologique ?",
+    "en": "In which situation(s) does apoptosis play a physiological role?",
+    "de": "In welcher (welchen) Situation(en) spielt die Apoptose eine physiologische Rolle?"
    },
    "options": [
     {
-     "fr": "Elle participe à la formation des doigts chez l’embryon de souris",
-     "en": "It helps form the digits in the mouse embryo",
-     "de": "Sie trägt zur Fingerbildung im Mäuseembryo bei"
+     "fr": "Individualisation des doigts dans la patte embryonnaire de souris",
+     "en": "Separation of the digits in the embryonic mouse paw",
+     "de": "Trennung der Zehen in der embryonalen Mäusepfote"
     },
     {
-     "fr": "Chez l’adulte, elle ne sert qu’à éliminer des cellules anormales",
-     "en": "In the adult, it only serves to remove abnormal cells",
-     "de": "Beim Erwachsenen dient sie nur der Beseitigung abnormer Zellen"
+     "fr": "Élimination, dans le thymus, des lymphocytes T qui reconnaissent les antigènes du soi",
+     "en": "Removal, in the thymus, of T lymphocytes that recognise self antigens",
+     "de": "Beseitigung von T-Lymphozyten im Thymus, die Selbstantigene erkennen"
     },
     {
-     "fr": "Dans le thymus, elle élimine les lymphocytes T dirigés contre le soi",
-     "en": "In the thymus, it removes self-reactive T lymphocytes",
-     "de": "Im Thymus beseitigt sie selbstreaktive T-Lymphozyten"
+     "fr": "Réparation d’un tissu par prolifération désordonnée de fibroblastes",
+     "en": "Tissue repair by disordered proliferation of fibroblasts",
+     "de": "Gewebereparatur durch ungeordnete Fibroblastenproliferation"
     },
     {
-     "fr": "Après ablation partielle du foie, l’apoptose y augmente",
-     "en": "After partial liver removal, apoptosis increases in it",
-     "de": "Nach Teilentfernung der Leber steigt dort die Apoptose"
+     "fr": "Suppression de cellules saines devenues inutiles",
+     "en": "Removal of healthy cells that are no longer needed",
+     "de": "Entfernung gesunder, nicht mehr benötigter Zellen"
+    },
+    {
+     "fr": "Repousse du foie après ablation d’une partie de l’organe",
+     "en": "Regrowth of the liver after part of the organ has been removed",
+     "de": "Nachwachsen der Leber nach Teilentfernung des Organs"
     }
    ],
    "correct": [
     0,
-    2
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "Vrai : mort des cellules entre les doigts.",
-     "en": "True: death of cells between the digits.",
-     "de": "Richtig: Tod der Zellen zwischen den Fingern."
+     "fr": "Vrai : les cellules situées entre les futurs doigts meurent.",
+     "en": "True: the cells between the future digits die.",
+     "de": "Richtig: Die Zellen zwischen den künftigen Zehen sterben."
     },
     {
-     "fr": "Faux : elle élimine aussi des cellules normales devenues inutiles.",
-     "en": "False: it also removes normal cells that are no longer needed.",
-     "de": "Falsch: Sie beseitigt auch normale, nicht mehr benötigte Zellen."
+     "fr": "Vrai : cela prévient l’auto-immunité.",
+     "en": "True: this prevents autoimmunity.",
+     "de": "Richtig: Das verhindert Autoimmunität."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : c’est la cicatrisation anarchique qui suit une nécrose.",
+     "en": "False: that is the disordered scarring that follows necrosis.",
+     "de": "Falsch: Das ist die ungeordnete Vernarbung nach einer Nekrose."
     },
     {
-     "fr": "Faux : c’est la prolifération qui augmente.",
-     "en": "False: proliferation increases.",
-     "de": "Falsch: Die Proliferation steigt."
+     "fr": "Vrai : c’est l’un des trois rôles de l’apoptose.",
+     "en": "True: this is one of the three roles of apoptosis.",
+     "de": "Richtig: Das ist eine der drei Aufgaben der Apoptose."
+    },
+    {
+     "fr": "Faux : la repousse passe par une hausse de la prolifération, pas de l’apoptose.",
+     "en": "False: regrowth relies on increased proliferation, not apoptosis.",
+     "de": "Falsch: Das Nachwachsen beruht auf vermehrter Proliferation, nicht auf Apoptose."
     }
    ],
    "explain": {
-    "fr": "L’apoptose ajuste la taille des organes dans les deux sens, avec la prolifération comme contrepoids.",
-    "en": "Apoptosis adjusts organ size both ways, with proliferation as the counterweight.",
-    "de": "Apoptose passt die Organgröße in beide Richtungen an, mit der Proliferation als Gegengewicht."
+    "fr": "L’apoptose règle le nombre de cellules, enlève les cellules inutiles et les cellules dangereuses ; la cicatrice fibreuse et la repousse du foie relèvent d’autres mécanismes.",
+    "en": "Apoptosis sets cell numbers and removes useless and dangerous cells; fibrous scarring and liver regrowth involve other mechanisms.",
+    "de": "Apoptose reguliert die Zellzahl und entfernt überflüssige und gefährliche Zellen; Narbenbildung und Lebernachwachsen beruhen auf anderen Mechanismen."
    }
   },
   {
@@ -1525,72 +1545,73 @@
    "level": 2,
    "source": "gen",
    "stem": {
-    "fr": "Concernant les caspases :",
-    "en": "Regarding caspases:",
-    "de": "Zu Caspasen:"
+    "fr": "Concernant la structure et la synthèse des caspases :",
+    "en": "Regarding the structure and synthesis of caspases:",
+    "de": "Zu Aufbau und Synthese der Caspasen:"
    },
    "options": [
     {
-     "fr": "Elles possèdent un acide aspartique dans leur site actif",
-     "en": "They have an aspartic acid in their active site",
-     "de": "Sie haben eine Asparaginsäure im aktiven Zentrum"
+     "fr": "Leur nom rappelle leur cystéine catalytique et leur coupure après un aspartate",
+     "en": "Their name recalls their catalytic cysteine and their cut after an aspartate",
+     "de": "Ihr Name erinnert an ihr katalytisches Cystein und den Schnitt nach einem Aspartat"
     },
     {
-     "fr": "Elles sont synthétisées sous forme de précurseurs inactifs",
-     "en": "They are made as inactive precursors",
-     "de": "Sie werden als inaktive Vorstufen gebildet"
+     "fr": "La forme active résulte de l’association d’une grande et d’une petite sous-unité libérées par coupure de la procaspase",
+     "en": "The active form results from the pairing of a large and a small subunit released by cleavage of the procaspase",
+     "de": "Die aktive Form entsteht aus einer großen und einer kleinen Untereinheit, die durch Spaltung der Procaspase frei werden"
     },
     {
-     "fr": "La caspase 9 est une caspase effectrice",
-     "en": "Caspase 9 is an effector caspase",
-     "de": "Caspase 9 ist eine Effektorcaspase"
+     "fr": "Les procaspases initiatrices portent un prodomaine d’interaction (DED ou CARD)",
+     "en": "Initiator procaspases carry an interaction prodomain (DED or CARD)",
+     "de": "Initiator-Procaspasen tragen eine Interaktions-Prodomäne (DED oder CARD)"
     },
     {
-     "fr": "La caspase 8 active peut couper la procaspase 3 et la rendre active",
-     "en": "Active caspase 8 can cleave procaspase 3 and activate it",
-     "de": "Aktive Caspase 8 kann Procaspase 3 spalten und aktivieren"
+     "fr": "Ce sont des sérine-protéases, comme la trypsine",
+     "en": "They are serine proteases, like trypsin",
+     "de": "Es sind Serinproteasen wie Trypsin"
     },
     {
-     "fr": "FADD et Apaf-1 regroupent les procaspases effectrices",
-     "en": "FADD and Apaf-1 cluster effector procaspases",
-     "de": "FADD und Apaf-1 bündeln Effektor-Procaspasen"
+     "fr": "Elles ne sont fabriquées qu’après réception d’un signal de mort",
+     "en": "They are only made after a death signal has been received",
+     "de": "Sie werden erst nach Empfang eines Todessignals gebildet"
     }
    ],
    "correct": [
+    0,
     1,
-    3
+    2
    ],
    "why": [
     {
-     "fr": "Faux : une cystéine ; elles coupent APRÈS un aspartate.",
-     "en": "False: a cysteine; they cut AFTER an aspartate.",
-     "de": "Falsch: ein Cystein; sie schneiden NACH einem Aspartat."
+     "fr": "Vrai : Cys + ASPartate.",
+     "en": "True: Cys + ASPartate.",
+     "de": "Richtig: Cys + ASPartat."
     },
     {
-     "fr": "Vrai : les procaspases.",
-     "en": "True: procaspases.",
-     "de": "Richtig: Procaspasen."
+     "fr": "Vrai : la caspase active est un hétérodimère grande/petite sous-unité.",
+     "en": "True: the active caspase is a large/small subunit heterodimer.",
+     "de": "Richtig: Die aktive Caspase ist ein Heterodimer aus großer und kleiner Untereinheit."
     },
     {
-     "fr": "Faux : elle est initiatrice.",
-     "en": "False: it is an initiator.",
-     "de": "Falsch: Sie ist eine Initiatorcaspase."
+     "fr": "Vrai : DED pour la procaspase 8, CARD pour la procaspase 9.",
+     "en": "True: DED for procaspase 8, CARD for procaspase 9.",
+     "de": "Richtig: DED bei Procaspase 8, CARD bei Procaspase 9."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Faux : leur site actif contient une cystéine.",
+     "en": "False: their active site contains a cysteine.",
+     "de": "Falsch: Ihr aktives Zentrum enthält ein Cystein."
     },
     {
-     "fr": "Faux : elles regroupent les procaspases initiatrices.",
-     "en": "False: they cluster initiator procaspases.",
-     "de": "Falsch: Sie bündeln Initiator-Procaspasen."
+     "fr": "Faux : toutes les cellules les fabriquent en permanence sous forme de procaspases inactives.",
+     "en": "False: all cells make them all the time as inactive procaspases.",
+     "de": "Falsch: Alle Zellen bilden sie ständig als inaktive Procaspasen."
     }
    ],
    "explain": {
-    "fr": "Cystéine au site actif, coupure après aspartate ; initiatrices 8 et 9, effectrice 3.",
-    "en": "Cysteine in the active site, cut after aspartate; initiators 8 and 9, effector 3.",
-    "de": "Cystein im aktiven Zentrum, Schnitt nach Aspartat; Initiatoren 8 und 9, Effektor 3."
+    "fr": "Les procaspases sont déjà présentes dans chaque cellule ; l’apoptose ne fait que les activer par coupure, ce qui permet une réponse rapide.",
+    "en": "Procaspases are already present in every cell; apoptosis only activates them by cleavage, which allows a fast response.",
+    "de": "Procaspasen sind in jeder Zelle bereits vorhanden; die Apoptose aktiviert sie nur durch Spaltung, was eine schnelle Antwort erlaubt."
    }
   },
   {
@@ -1604,74 +1625,75 @@
    "level": 2,
    "source": "gen",
    "stem": {
-    "fr": "Laquelle (lesquelles) de ces molécules est (sont) directement coupée(s) par les caspases effectrices ?",
-    "en": "Which of these molecules is (are) directly cleaved by effector caspases?",
-    "de": "Welche dieser Moleküle wird (werden) direkt von Effektorcaspasen gespalten?"
+    "fr": "Une cellule fabrique une forme mutée d’ICAD que les caspases ne peuvent plus couper. Si cette cellule entre en apoptose :",
+    "en": "A cell makes a mutant ICAD that caspases can no longer cleave. If this cell enters apoptosis:",
+    "de": "Eine Zelle bildet ein mutiertes ICAD, das Caspasen nicht mehr spalten können. Wenn diese Zelle in Apoptose geht:"
    },
    "options": [
     {
-     "fr": "ICAD",
-     "en": "ICAD",
-     "de": "ICAD"
+     "fr": "CAD reste retenue dans le cytosol",
+     "en": "CAD stays held in the cytosol",
+     "de": "CAD bleibt im Zytosol zurückgehalten"
     },
     {
-     "fr": "CAD",
-     "en": "CAD",
-     "de": "CAD"
+     "fr": "L’ADN n’est pas découpé en fragments réguliers",
+     "en": "The DNA is not cut into regular fragments",
+     "de": "Die DNA wird nicht in regelmäßige Fragmente geschnitten"
     },
     {
-     "fr": "Lamines nucléaires",
-     "en": "Nuclear lamins",
-     "de": "Kernlamine"
+     "fr": "Les lamines nucléaires peuvent encore être dégradées",
+     "en": "Nuclear lamins can still be degraded",
+     "de": "Die Kernlamine können weiterhin abgebaut werden"
     },
     {
-     "fr": "Séquences promotrices de l’ADN",
-     "en": "DNA promoter sequences",
-     "de": "DNA-Promotorsequenzen"
+     "fr": "Les caspases effectrices ne peuvent plus être activées",
+     "en": "Effector caspases can no longer be activated",
+     "de": "Effektorcaspasen können nicht mehr aktiviert werden"
     },
     {
-     "fr": "D’autres procaspases",
-     "en": "Other procaspases",
-     "de": "Weitere Procaspasen"
+     "fr": "Le NLS de CAD devient accessible",
+     "en": "CAD’s NLS becomes accessible",
+     "de": "Das NLS von CAD wird zugänglich"
     }
    ],
    "correct": [
     0,
-    2,
-    4
+    1,
+    2
    ],
    "why": [
     {
-     "fr": "Vrai : ce qui libère CAD.",
-     "en": "True: which frees CAD.",
-     "de": "Richtig: dadurch wird CAD frei."
+     "fr": "Vrai : ICAD intact continue de la séquestrer.",
+     "en": "True: intact ICAD keeps sequestering it.",
+     "de": "Richtig: Intaktes ICAD hält sie weiter fest."
     },
     {
-     "fr": "Faux : CAD est libérée, pas coupée.",
-     "en": "False: CAD is freed, not cleaved.",
-     "de": "Falsch: CAD wird freigesetzt, nicht gespalten."
+     "fr": "Vrai : sans CAD dans le noyau, pas de découpage régulier.",
+     "en": "True: without CAD in the nucleus, no regular cutting.",
+     "de": "Richtig: Ohne CAD im Kern keine regelmäßige Fragmentierung."
     },
     {
-     "fr": "Vrai : le noyau se fragmente.",
-     "en": "True: the nucleus fragments.",
-     "de": "Richtig: Der Kern zerfällt."
+     "fr": "Vrai : les lamines sont un substrat distinct des caspases.",
+     "en": "True: lamins are a separate caspase substrate.",
+     "de": "Richtig: Lamine sind ein eigenes Caspase-Substrat."
     },
     {
-     "fr": "Faux : une protéase ne coupe pas de l’ADN.",
-     "en": "False: a protease does not cut DNA.",
-     "de": "Falsch: Eine Protease schneidet keine DNA."
+     "fr": "Faux : ICAD agit en aval des caspases, pas sur leur activation.",
+     "en": "False: ICAD acts downstream of caspases, not on their activation.",
+     "de": "Falsch: ICAD wirkt nach den Caspasen, nicht auf deren Aktivierung."
     },
     {
-     "fr": "Vrai : amplification.",
-     "en": "True: amplification.",
-     "de": "Richtig: Verstärkung."
+     "fr": "Faux : ICAD continue de masquer ce signal d’adressage nucléaire.",
+     "en": "False: ICAD keeps masking this nuclear localisation signal.",
+     "de": "Falsch: ICAD verdeckt dieses Kernlokalisationssignal weiterhin."
     }
    ],
    "explain": {
-    "fr": "Les caspases sont des protéases : elles coupent des protéines (lamines, ICAD, procaspases, Bid), jamais de l’ADN.",
-    "en": "Caspases are proteases: they cut proteins (lamins, ICAD, procaspases, Bid), never DNA.",
-    "de": "Caspasen sind Proteasen: Sie spalten Proteine (Lamine, ICAD, Procaspasen, Bid), nie DNA."
-   }
+    "fr": "ICAD est le verrou de CAD : seules les conséquences qui passent par CAD disparaissent, le reste de la cascade continue. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "ICAD is CAD’s lock: only the effects that go through CAD disappear; the rest of the cascade goes on. Answer derived from the course (no worked correction in the book).",
+    "de": "ICAD ist das Schloss von CAD: Nur die Folgen, die über CAD laufen, fallen weg; der Rest der Kaskade läuft weiter. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "id": "biocell-favro-13-0007",
@@ -1732,72 +1754,73 @@
    "level": 2,
    "source": "gen",
    "stem": {
-    "fr": "Concernant la voie Fas :",
-    "en": "Regarding the Fas pathway:",
-    "de": "Zum Fas-Weg:"
+    "fr": "Un lymphocyte T entre en contact avec une cellule cible qui porte Fas-R. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "A T lymphocyte contacts a target cell carrying Fas-R. Which statement(s) is (are) correct?",
+    "de": "Ein T-Lymphozyt berührt eine Zielzelle mit Fas-R. Welche Aussage(n) ist (sind) richtig?"
    },
    "options": [
     {
-     "fr": "La cellule cible exprime Fas-L",
-     "en": "The target cell expresses Fas-L",
-     "de": "Die Zielzelle exprimiert Fas-L"
+     "fr": "Le lymphocyte n’a pas besoin d’entrer dans la cible : le contact de surface suffit à déclencher sa mort",
+     "en": "The lymphocyte need not enter the target: surface contact is enough to trigger its death",
+     "de": "Der Lymphozyt muss nicht in die Zielzelle eindringen: Der Oberflächenkontakt genügt, um ihren Tod auszulösen"
     },
     {
-     "fr": "Fas-L se lie aux domaines CRD de Fas-R",
-     "en": "Fas-L binds the CRD domains of Fas-R",
-     "de": "Fas-L bindet an die CRD-Domänen von Fas-R"
+     "fr": "Le ligand regroupe les récepteurs par trois, ce qui modifie la conformation de leurs domaines DD",
+     "en": "The ligand groups the receptors in threes, which changes the shape of their DD domains",
+     "de": "Der Ligand bündelt die Rezeptoren zu dritt, was die Konformation ihrer DD-Domänen ändert"
     },
     {
-     "fr": "Fas-R se dimérise",
-     "en": "Fas-R dimerises",
-     "de": "Fas-R dimerisiert"
+     "fr": "FADD est recrutée par son domaine CARD",
+     "en": "FADD is recruited through its CARD domain",
+     "de": "FADD wird über seine CARD-Domäne rekrutiert"
     },
     {
-     "fr": "Le DD de Fas-R s’associe au DD de FADD",
-     "en": "The DD of Fas-R binds the DD of FADD",
-     "de": "Die DD von Fas-R bindet an die DD von FADD"
+     "fr": "Les procaspases 8 rapprochées se coupent les unes les autres",
+     "en": "The clustered procaspases 8 cleave one another",
+     "de": "Die gebündelten Procaspasen 8 spalten sich gegenseitig"
     },
     {
-     "fr": "Le complexe formé sous la membrane s’appelle l’apoptosome",
-     "en": "The complex formed under the membrane is called the apoptosome",
-     "de": "Der unter der Membran gebildete Komplex heißt Apoptosom"
+     "fr": "La caspase 3 est la première caspase activée dans cette voie",
+     "en": "Caspase 3 is the first caspase activated in this pathway",
+     "de": "Caspase 3 ist die erste in diesem Weg aktivierte Caspase"
     }
    ],
    "correct": [
+    0,
     1,
     3
    ],
    "why": [
     {
-     "fr": "Faux : elle exprime Fas-R ; Fas-L est sur le lymphocyte T.",
-     "en": "False: it expresses Fas-R; Fas-L is on the T lymphocyte.",
-     "de": "Falsch: Sie exprimiert Fas-R; Fas-L sitzt auf dem T-Lymphozyten."
+     "fr": "Vrai : Fas-L du lymphocyte se lie à Fas-R à la surface de la cible.",
+     "en": "True: the lymphocyte’s Fas-L binds Fas-R on the target’s surface.",
+     "de": "Richtig: Fas-L des Lymphozyten bindet Fas-R auf der Oberfläche der Zielzelle."
     },
     {
-     "fr": "Vrai : domaines extracellulaires riches en cystéines.",
-     "en": "True: cysteine-rich extracellular domains.",
-     "de": "Richtig: cysteinreiche extrazelluläre Domänen."
+     "fr": "Vrai : trimérisation de Fas-R.",
+     "en": "True: Fas-R trimerisation.",
+     "de": "Richtig: Trimerisierung von Fas-R."
     },
     {
-     "fr": "Faux : il se trimérise.",
-     "en": "False: it trimerises.",
-     "de": "Falsch: Er trimerisiert."
+     "fr": "Faux : FADD se lie à Fas-R par son domaine DD (CARD = Apaf-1 et procaspase 9).",
+     "en": "False: FADD binds Fas-R through its DD domain (CARD = Apaf-1 and procaspase 9).",
+     "de": "Falsch: FADD bindet Fas-R über seine DD-Domäne (CARD = Apaf-1 und Procaspase 9)."
     },
     {
-     "fr": "Vrai : interaction homophile.",
-     "en": "True: homophilic interaction.",
-     "de": "Richtig: homophile Wechselwirkung."
+     "fr": "Vrai : auto-activation par protéolyse mutuelle.",
+     "en": "True: self-activation by mutual proteolysis.",
+     "de": "Richtig: Selbstaktivierung durch gegenseitige Proteolyse."
     },
     {
-     "fr": "Faux : c’est le DISC.",
-     "en": "False: it is the DISC.",
-     "de": "Falsch: Es ist der DISC."
+     "fr": "Faux : la caspase 8 (initiatrice) vient d’abord, puis elle active la caspase 3.",
+     "en": "False: caspase 8 (initiator) comes first, then activates caspase 3.",
+     "de": "Falsch: Zuerst kommt Caspase 8 (Initiator), die dann Caspase 3 aktiviert."
     }
    ],
    "explain": {
-    "fr": "Fas-L (lymphocyte) → Fas-R trimérisé → DD–DD avec FADD → DED–DED avec procaspases 8 → DISC.",
-    "en": "Fas-L (lymphocyte) → trimerised Fas-R → DD–DD with FADD → DED–DED with procaspases 8 → DISC.",
-    "de": "Fas-L (Lymphozyt) → trimerisierter Fas-R → DD–DD mit FADD → DED–DED mit Procaspasen 8 → DISC."
+    "fr": "Ordre à retenir : Fas-L → Fas-R trimérisé → FADD (DD) → procaspases 8 (DED) → caspase 8 → caspase 3.",
+    "en": "Order to remember: Fas-L → trimerised Fas-R → FADD (DD) → procaspases 8 (DED) → caspase 8 → caspase 3.",
+    "de": "Merkreihenfolge: Fas-L → trimerisierter Fas-R → FADD (DD) → Procaspasen 8 (DED) → Caspase 8 → Caspase 3."
    }
   },
   {
@@ -1864,74 +1887,75 @@
    "level": 2,
    "source": "gen",
    "stem": {
-    "fr": "À propos de l’apoptosome :",
-    "en": "About the apoptosome:",
-    "de": "Zum Apoptosom:"
+    "fr": "Une lignée cellulaire n’exprime plus Apaf-1. D’après le cours, que peut-on prévoir ?",
+    "en": "A cell line no longer expresses Apaf-1. Based on the course, what can be predicted?",
+    "de": "Eine Zelllinie exprimiert kein Apaf-1 mehr. Was lässt sich laut Kurs vorhersagen?"
    },
    "options": [
     {
-     "fr": "Il se forme dans l’espace intermembranaire mitochondrial",
-     "en": "It forms in the mitochondrial intermembrane space",
-     "de": "Es bildet sich im mitochondrialen Intermembranraum"
+     "fr": "Le cytochrome c peut encore sortir des mitochondries",
+     "en": "Cytochrome c can still leave the mitochondria",
+     "de": "Cytochrom c kann die Mitochondrien weiterhin verlassen"
     },
     {
-     "fr": "Il contient du cytochrome c, Apaf-1 et des procaspases 9",
-     "en": "It contains cytochrome c, Apaf-1 and procaspases 9",
-     "de": "Es enthält Cytochrom c, Apaf-1 und Procaspasen 9"
+     "fr": "Le cytochrome c libéré ne peut plus rassembler les procaspases 9",
+     "en": "Released cytochrome c can no longer gather procaspases 9",
+     "de": "Freigesetztes Cytochrom c kann die Procaspasen 9 nicht mehr sammeln"
     },
     {
-     "fr": "Apaf-1 lie le cytochrome c par son domaine WD40",
-     "en": "Apaf-1 binds cytochrome c through its WD40 domain",
-     "de": "Apaf-1 bindet Cytochrom c über seine WD40-Domäne"
+     "fr": "La voie Fas peut encore activer la caspase 3 par la caspase 8",
+     "en": "The Fas pathway can still activate caspase 3 via caspase 8",
+     "de": "Der Fas-Weg kann Caspase 3 weiterhin über Caspase 8 aktivieren"
     },
     {
-     "fr": "Apaf-1 lie la procaspase 9 par une interaction DED–DED",
-     "en": "Apaf-1 binds procaspase 9 through a DED–DED interaction",
-     "de": "Apaf-1 bindet Procaspase 9 über eine DED–DED-Wechselwirkung"
+     "fr": "La caspase 8 ne peut plus être activée",
+     "en": "Caspase 8 can no longer be activated",
+     "de": "Caspase 8 kann nicht mehr aktiviert werden"
     },
     {
-     "fr": "Cette voie aboutit à l’activation de la procaspase 3",
-     "en": "This pathway leads to activation of procaspase 3",
-     "de": "Dieser Weg führt zur Aktivierung der Procaspase 3"
+     "fr": "Bcl-2 devient pro-apoptotique",
+     "en": "Bcl-2 becomes pro-apoptotic",
+     "de": "Bcl-2 wird pro-apoptotisch"
     }
    ],
    "correct": [
+    0,
     1,
-    2,
-    4
+    2
    ],
    "why": [
     {
-     "fr": "Faux : il se forme dans le cytosol.",
-     "en": "False: it forms in the cytosol.",
-     "de": "Falsch: Es bildet sich im Zytosol."
+     "fr": "Vrai : la sortie du cytochrome c dépend de Bax/Bak et de Bcl-2, pas d’Apaf-1.",
+     "en": "True: cytochrome c release depends on Bax/Bak and Bcl-2, not on Apaf-1.",
+     "de": "Richtig: Die Freisetzung hängt von Bax/Bak und Bcl-2 ab, nicht von Apaf-1."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : Apaf-1 est l’adaptateur entre cytochrome c (WD40) et procaspase 9 (CARD) ; sans lui, pas d’apoptosome.",
+     "en": "True: Apaf-1 is the adaptor between cytochrome c (WD40) and procaspase 9 (CARD); without it, no apoptosome.",
+     "de": "Richtig: Apaf-1 verbindet Cytochrom c (WD40) und Procaspase 9 (CARD); ohne es kein Apoptosom."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : la voie extrinsèque utilise FADD, pas Apaf-1.",
+     "en": "True: the extrinsic pathway uses FADD, not Apaf-1.",
+     "de": "Richtig: Der extrinsische Weg nutzt FADD, nicht Apaf-1."
     },
     {
-     "fr": "Faux : interaction CARD–CARD.",
-     "en": "False: CARD–CARD interaction.",
-     "de": "Falsch: CARD–CARD-Wechselwirkung."
+     "fr": "Faux : la caspase 8 est activée dans le DISC, sans Apaf-1.",
+     "en": "False: caspase 8 is activated in the DISC, without Apaf-1.",
+     "de": "Falsch: Caspase 8 wird im DISC aktiviert, ohne Apaf-1."
     },
     {
-     "fr": "Vrai : comme la voie extrinsèque.",
-     "en": "True: like the extrinsic pathway.",
-     "de": "Richtig: wie der extrinsische Weg."
+     "fr": "Faux : le rôle de Bcl-2 ne dépend pas d’Apaf-1.",
+     "en": "False: Bcl-2’s role does not depend on Apaf-1.",
+     "de": "Falsch: Die Rolle von Bcl-2 hängt nicht von Apaf-1 ab."
     }
    ],
    "explain": {
-    "fr": "Apoptosome cytosolique : cytochrome c (WD40 d’Apaf-1) + procaspase 9 (CARD–CARD) → caspase 9 → caspase 3.",
-    "en": "Cytosolic apoptosome: cytochrome c (Apaf-1 WD40) + procaspase 9 (CARD–CARD) → caspase 9 → caspase 3.",
-    "de": "Zytosolisches Apoptosom: Cytochrom c (WD40 von Apaf-1) + Procaspase 9 (CARD–CARD) → Caspase 9 → Caspase 3."
-   }
+    "fr": "Sans Apaf-1, la voie mitochondriale est coupée après la sortie du cytochrome c, mais la voie des récepteurs de mort reste fonctionnelle. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Without Apaf-1, the mitochondrial pathway is cut after cytochrome c release, but the death-receptor pathway still works. Answer derived from the course (no worked correction in the book).",
+    "de": "Ohne Apaf-1 bricht der mitochondriale Weg nach der Cytochrom-c-Freisetzung ab, der Todesrezeptorweg funktioniert aber weiter. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "id": "biocell-favro-13-0011",
@@ -2015,73 +2039,75 @@
    "level": 3,
    "source": "gen",
    "stem": {
-    "fr": "Concernant le déclenchement de la voie mitochondriale :",
-    "en": "Regarding the triggering of the mitochondrial pathway:",
-    "de": "Zur Auslösung des mitochondrialen Wegs:"
+    "fr": "Une cellule tumorale surexprime fortement Bcl-2. D’après le cours, que peut-on attendre ?",
+    "en": "A tumour cell strongly overexpresses Bcl-2. Based on the course, what can be expected?",
+    "de": "Eine Tumorzelle überexprimiert Bcl-2 stark. Was ist laut Kurs zu erwarten?"
    },
    "options": [
     {
-     "fr": "La coupure de Bid par la caspase 8 relie la voie des récepteurs de mort à la voie mitochondriale",
-     "en": "Cleavage of Bid by caspase 8 links the death-receptor pathway to the mitochondrial pathway",
-     "de": "Die Spaltung von Bid durch Caspase 8 verbindet den Todesrezeptor-Weg mit dem mitochondrialen Weg"
+     "fr": "Après une lésion de l’ADN, la sortie du cytochrome c est freinée",
+     "en": "After DNA damage, cytochrome c release is held back",
+     "de": "Nach einem DNA-Schaden wird die Cytochrom-c-Freisetzung gebremst"
     },
     {
-     "fr": "Bid agit directement sur la membrane mitochondriale pour libérer le cytochrome c",
-     "en": "Bid acts directly on the mitochondrial membrane to release cytochrome c",
-     "de": "Bid wirkt direkt auf die Mitochondrienmembran, um Cytochrom c freizusetzen"
+     "fr": "p53 ne peut plus s’accumuler après une lésion de l’ADN",
+     "en": "p53 can no longer accumulate after DNA damage",
+     "de": "p53 kann sich nach einem DNA-Schaden nicht mehr anreichern"
     },
     {
-     "fr": "Une lésion de l’ADN fait baisser la concentration de p53",
-     "en": "DNA damage lowers p53 concentration",
-     "de": "Ein DNA-Schaden senkt die p53-Konzentration"
+     "fr": "L’assemblage de l’apoptosome devient plus rare",
+     "en": "Apoptosome assembly becomes less frequent",
+     "de": "Das Apoptosom wird seltener gebildet"
     },
     {
-     "fr": "p53 favorise la transcription de gènes pro-apoptotiques comme Bax",
-     "en": "p53 promotes transcription of pro-apoptotic genes such as Bax",
-     "de": "p53 fördert die Transkription pro-apoptotischer Gene wie Bax"
+     "fr": "La caspase 8 activée par Fas peut encore activer directement la procaspase 3",
+     "en": "Caspase 8 activated by Fas can still directly activate procaspase 3",
+     "de": "Durch Fas aktivierte Caspase 8 kann Procaspase 3 weiterhin direkt aktivieren"
     },
     {
-     "fr": "Bcl-XL favorise la libération du cytochrome c",
-     "en": "Bcl-XL promotes cytochrome c release",
-     "de": "Bcl-XL fördert die Cytochrom-c-Freisetzung"
+     "fr": "Bid ne peut plus être coupé par la caspase 8",
+     "en": "Bid can no longer be cleaved by caspase 8",
+     "de": "Bid kann nicht mehr von Caspase 8 gespalten werden"
     }
    ],
    "correct": [
     0,
+    2,
     3
    ],
    "why": [
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : Bcl-2 bloque la libération du cytochrome c.",
+     "en": "True: Bcl-2 blocks cytochrome c release.",
+     "de": "Richtig: Bcl-2 blockiert die Cytochrom-c-Freisetzung."
     },
     {
-     "fr": "Faux : d’après le cours, Bid agit indirectement via Bax et Bak.",
-     "en": "False: according to the course, Bid acts indirectly via Bax and Bak.",
-     "de": "Falsch: Laut Kurs wirkt Bid indirekt über Bax und Bak."
+     "fr": "Faux : Bcl-2 agit sur la mitochondrie, en aval de p53.",
+     "en": "False: Bcl-2 acts on the mitochondrion, downstream of p53.",
+     "de": "Falsch: Bcl-2 wirkt an den Mitochondrien, nach p53."
     },
     {
-     "fr": "Faux : p53 s’accumule.",
-     "en": "False: p53 accumulates.",
-     "de": "Falsch: p53 reichert sich an."
+     "fr": "Vrai : moins de cytochrome c dans le cytosol, moins d’apoptosome.",
+     "en": "True: less cytochrome c in the cytosol, fewer apoptosomes.",
+     "de": "Richtig: Weniger Cytochrom c im Zytosol, weniger Apoptosomen."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : ce lien direct caspase 8 → caspase 3 ne passe pas par la mitochondrie.",
+     "en": "True: this direct caspase 8 → caspase 3 link bypasses the mitochondrion.",
+     "de": "Richtig: Diese direkte Verbindung Caspase 8 → Caspase 3 umgeht die Mitochondrien."
     },
     {
-     "fr": "Faux : elle la bloque.",
-     "en": "False: it blocks it.",
-     "de": "Falsch: Es blockiert sie."
+     "fr": "Faux : la coupure de Bid a lieu en amont ; c’est son effet final (via Bax/Bak) qui est contré.",
+     "en": "False: Bid cleavage happens upstream; it is its final effect (via Bax/Bak) that is countered.",
+     "de": "Falsch: Die Spaltung von Bid erfolgt vorher; gehemmt wird ihre Endwirkung (über Bax/Bak)."
     }
    ],
    "explain": {
-    "fr": "Deux portes vers la mitochondrie : Bid (depuis la voie Fas) et p53 (depuis une lésion de l’ADN).",
-    "en": "Two doors to the mitochondrion: Bid (from the Fas pathway) and p53 (from DNA damage).",
-    "de": "Zwei Türen zum Mitochondrium: Bid (vom Fas-Weg) und p53 (von einem DNA-Schaden)."
-   }
+    "fr": "Bcl-2 agit au dernier verrou de la voie intrinsèque (la sortie du cytochrome c) : tout ce qui est en amont continue, et la voie Fas garde son accès direct à la caspase 3. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Bcl-2 acts at the last lock of the intrinsic pathway (cytochrome c release): everything upstream still happens, and the Fas pathway keeps its direct access to caspase 3. Answer derived from the course (no worked correction in the book).",
+    "de": "Bcl-2 wirkt am letzten Riegel des intrinsischen Wegs (Cytochrom-c-Freisetzung): Alles davor läuft weiter, und der Fas-Weg behält seinen direkten Zugang zu Caspase 3. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
   },
   {
    "id": "biocell-favro-13-0013",
@@ -2120,15 +2146,309 @@
    "level": 2,
    "source": "gen",
    "statement": {
-    "fr": "Le cytochrome c est une protéine enchâssée dans la membrane mitochondriale interne.",
-    "en": "Cytochrome c is a protein embedded in the inner mitochondrial membrane.",
-    "de": "Cytochrom c ist ein in die innere Mitochondrienmembran eingebettetes Protein."
+    "fr": "Pendant l’apoptose, le cytochrome c quitte l’espace intermembranaire des mitochondries et rejoint le cytosol, où Apaf-1 vient s’y lier.",
+    "en": "During apoptosis, cytochrome c leaves the mitochondrial intermembrane space for the cytosol, where Apaf-1 binds to it.",
+    "de": "Während der Apoptose verlässt Cytochrom c den Intermembranraum der Mitochondrien und gelangt ins Zytosol, wo Apaf-1 daran bindet."
    },
-   "answer": false,
+   "answer": true,
    "explain": {
-    "fr": "C’est un transporteur mobile d’électrons situé dans l’espace intermembranaire ; c’est pourquoi il peut être libéré dans le cytosol.",
-    "en": "It is a mobile electron carrier located in the intermembrane space; that is why it can be released into the cytosol.",
-    "de": "Es ist ein mobiler Elektronenüberträger im Intermembranraum; deshalb kann es ins Zytosol freigesetzt werden."
+    "fr": "Vrai : au repos, ce transporteur mobile d’électrons est dans l’espace intermembranaire ; une fois libéré, il est reconnu par le domaine WD40 d’Apaf-1 et l’apoptosome se forme dans le cytosol.",
+    "en": "True: at rest this mobile electron carrier sits in the intermembrane space; once released, it is recognised by Apaf-1’s WD40 domain and the apoptosome forms in the cytosol.",
+    "de": "Richtig: In Ruhe sitzt dieser mobile Elektronenüberträger im Intermembranraum; freigesetzt wird er von der WD40-Domäne von Apaf-1 erkannt, und das Apoptosom bildet sich im Zytosol."
+   }
+  },
+  {
+   "id": "biocell-favro-13-0015",
+   "chapter": {
+    "fr": "À quoi sert l’apoptose ?",
+    "en": "What is apoptosis for?",
+    "de": "Wozu dient Apoptose?"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Un rat adulte reçoit du phénobarbital pendant plusieurs jours, puis le traitement est arrêté. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "An adult rat receives phenobarbital for several days, then the treatment is stopped. Which statement(s) is (are) correct?",
+    "de": "Eine erwachsene Ratte erhält mehrere Tage Phenobarbital, dann wird die Behandlung abgesetzt. Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Pendant le traitement, les hépatocytes se divisent davantage",
+     "en": "During treatment, hepatocytes divide more",
+     "de": "Während der Behandlung teilen sich die Hepatozyten vermehrt"
+    },
+    {
+     "fr": "Après l’arrêt, l’apoptose augmente dans le foie",
+     "en": "After stopping, apoptosis increases in the liver",
+     "de": "Nach dem Absetzen nimmt die Apoptose in der Leber zu"
+    },
+    {
+     "fr": "Après l’arrêt, le foie garde définitivement sa taille augmentée",
+     "en": "After stopping, the liver keeps its enlarged size permanently",
+     "de": "Nach dem Absetzen bleibt die Leber dauerhaft vergrößert"
+    },
+    {
+     "fr": "Le retour à la taille initiale prend environ une semaine",
+     "en": "Returning to the initial size takes about one week",
+     "de": "Die Rückkehr zur Ausgangsgröße dauert etwa eine Woche"
+    },
+    {
+     "fr": "Les hépatocytes en excès meurent par nécrose, avec inflammation",
+     "en": "The excess hepatocytes die by necrosis, with inflammation",
+     "de": "Die überzähligen Hepatozyten sterben durch Nekrose mit Entzündung"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : le phénobarbital stimule les divisions.",
+     "en": "True: phenobarbital stimulates divisions.",
+     "de": "Richtig: Phenobarbital regt Teilungen an."
+    },
+    {
+     "fr": "Vrai : l’apoptose élimine l’excédent.",
+     "en": "True: apoptosis removes the excess.",
+     "de": "Richtig: Apoptose entfernt den Überschuss."
+    },
+    {
+     "fr": "Faux : il revient à sa taille d’origine.",
+     "en": "False: it returns to its original size.",
+     "de": "Falsch: Sie kehrt zur Ausgangsgröße zurück."
+    },
+    {
+     "fr": "Vrai : environ une semaine.",
+     "en": "True: about one week.",
+     "de": "Richtig: etwa eine Woche."
+    },
+    {
+     "fr": "Faux : c’est une apoptose, donc sans inflammation.",
+     "en": "False: this is apoptosis, hence no inflammation.",
+     "de": "Falsch: Es handelt sich um Apoptose, also ohne Entzündung."
+    }
+   ],
+   "explain": {
+    "fr": "Chez l’adulte, apoptose et divisions s’équilibrent : quand le foie est trop gros, l’apoptose augmente ; quand il en manque, la prolifération augmente.",
+    "en": "In the adult, apoptosis and divisions balance each other: when the liver is too big, apoptosis rises; when part is missing, proliferation rises.",
+    "de": "Beim Erwachsenen halten sich Apoptose und Teilungen die Waage: Ist die Leber zu groß, steigt die Apoptose; fehlt ein Teil, steigt die Proliferation."
+   }
+  },
+  {
+   "id": "biocell-favro-13-0016",
+   "chapter": {
+    "fr": "La voie des récepteurs de mort",
+    "en": "The death-receptor pathway",
+    "de": "Der Todesrezeptor-Weg"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "prompt": {
+    "fr": "Associez chaque domaine protéique à la liaison qu’il assure.",
+    "en": "Match each protein domain with the binding it provides.",
+    "de": "Ordnen Sie jeder Proteindomäne die Bindung zu, die sie vermittelt."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "CRD (Fas-R)",
+      "en": "CRD (Fas-R)",
+      "de": "CRD (Fas-R)"
+     },
+     "right": {
+      "fr": "Reconnaissance de Fas-L, côté extracellulaire",
+      "en": "Recognition of Fas-L, extracellular side",
+      "de": "Erkennung von Fas-L, extrazelluläre Seite"
+     }
+    },
+    {
+     "left": {
+      "fr": "DD",
+      "en": "DD",
+      "de": "DD"
+     },
+     "right": {
+      "fr": "Liaison entre Fas-R et FADD",
+      "en": "Link between Fas-R and FADD",
+      "de": "Verbindung zwischen Fas-R und FADD"
+     }
+    },
+    {
+     "left": {
+      "fr": "DED",
+      "en": "DED",
+      "de": "DED"
+     },
+     "right": {
+      "fr": "Liaison entre FADD et la procaspase 8",
+      "en": "Link between FADD and procaspase 8",
+      "de": "Verbindung zwischen FADD und Procaspase 8"
+     }
+    },
+    {
+     "left": {
+      "fr": "CARD",
+      "en": "CARD",
+      "de": "CARD"
+     },
+     "right": {
+      "fr": "Liaison entre Apaf-1 et la procaspase 9",
+      "en": "Link between Apaf-1 and procaspase 9",
+      "de": "Verbindung zwischen Apaf-1 und Procaspase 9"
+     }
+    },
+    {
+     "left": {
+      "fr": "WD40 (Apaf-1)",
+      "en": "WD40 (Apaf-1)",
+      "de": "WD40 (Apaf-1)"
+     },
+     "right": {
+      "fr": "Fixation du cytochrome c",
+      "en": "Binding of cytochrome c",
+      "de": "Bindung von Cytochrom c"
+     }
+    }
+   ],
+   "explain": {
+    "fr": "DD, DED et CARD font des interactions homophiles (un domaine se lie à un domaine du même type) ; CRD et WD40 reconnaissent un autre partenaire (Fas-L, cytochrome c).",
+    "en": "DD, DED and CARD make homophilic interactions (a domain binds a domain of the same type); CRD and WD40 recognise a different partner (Fas-L, cytochrome c).",
+    "de": "DD, DED und CARD gehen homophile Bindungen ein (eine Domäne bindet eine gleichartige); CRD und WD40 erkennen einen anderen Partner (Fas-L, Cytochrom c)."
+   }
+  },
+  {
+   "id": "biocell-favro-13-0017",
+   "chapter": {
+    "fr": "La voie mitochondriale",
+    "en": "The mitochondrial pathway",
+    "de": "Der mitochondriale Weg"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "prompt": {
+    "fr": "Associez chaque molécule ou complexe à l’endroit où il se trouve (ou agit) au cours de l’apoptose.",
+    "en": "Match each molecule or complex with where it is found (or acts) during apoptosis.",
+    "de": "Ordnen Sie jedes Molekül bzw. jeden Komplex dem Ort zu, an dem es sich während der Apoptose befindet (oder wirkt)."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Fas-L",
+      "en": "Fas-L",
+      "de": "Fas-L"
+     },
+     "right": {
+      "fr": "Surface du lymphocyte T",
+      "en": "Surface of the T lymphocyte",
+      "de": "Oberfläche des T-Lymphozyten"
+     }
+    },
+    {
+     "left": {
+      "fr": "DISC",
+      "en": "DISC",
+      "de": "DISC"
+     },
+     "right": {
+      "fr": "Sous la membrane plasmique de la cellule cible",
+      "en": "Beneath the target cell’s plasma membrane",
+      "de": "Unter der Plasmamembran der Zielzelle"
+     }
+    },
+    {
+     "left": {
+      "fr": "Cytochrome c d’une cellule saine",
+      "en": "Cytochrome c in a healthy cell",
+      "de": "Cytochrom c einer gesunden Zelle"
+     },
+     "right": {
+      "fr": "Espace intermembranaire mitochondrial",
+      "en": "Mitochondrial intermembrane space",
+      "de": "Mitochondrialer Intermembranraum"
+     }
+    },
+    {
+     "left": {
+      "fr": "Apoptosome",
+      "en": "Apoptosome",
+      "de": "Apoptosom"
+     },
+     "right": {
+      "fr": "Cytosol",
+      "en": "Cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "left": {
+      "fr": "CAD libérée d’ICAD",
+      "en": "CAD freed from ICAD",
+      "de": "Von ICAD befreite CAD"
+     },
+     "right": {
+      "fr": "Noyau, où elle coupe l’ADN",
+      "en": "Nucleus, where it cuts DNA",
+      "de": "Zellkern, wo sie die DNA schneidet"
+     }
+    }
+   ],
+   "explain": {
+    "fr": "Les localisations sont des pièges classiques : le DISC est sous-membranaire, l’apoptosome cytosolique, et le cytochrome c n’atteint le cytosol qu’au cours de l’apoptose.",
+    "en": "Locations are classic traps: the DISC is beneath the membrane, the apoptosome is cytosolic, and cytochrome c reaches the cytosol only during apoptosis.",
+    "de": "Die Lokalisationen sind klassische Fallen: Der DISC liegt unter der Membran, das Apoptosom im Zytosol, und Cytochrom c gelangt erst während der Apoptose ins Zytosol."
+   }
+  },
+  {
+   "id": "biocell-favro-13-0018",
+   "chapter": {
+    "fr": "La voie mitochondriale",
+    "en": "The mitochondrial pathway",
+    "de": "Der mitochondriale Weg"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "statement": {
+    "fr": "La caspase 3 intervient aussi bien dans la voie extrinsèque que dans la voie intrinsèque.",
+    "en": "Caspase 3 takes part in both the extrinsic and the intrinsic pathway.",
+    "de": "Caspase 3 ist sowohl am extrinsischen als auch am intrinsischen Weg beteiligt."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Vrai : c’est la caspase effectrice commune ; la caspase 8 (voie Fas) comme la caspase 9 (apoptosome) activent la procaspase 3.",
+    "en": "True: it is the shared effector caspase; both caspase 8 (Fas pathway) and caspase 9 (apoptosome) activate procaspase 3.",
+    "de": "Richtig: Sie ist die gemeinsame Effektorcaspase; sowohl Caspase 8 (Fas-Weg) als auch Caspase 9 (Apoptosom) aktivieren Procaspase 3."
+   }
+  },
+  {
+   "id": "biocell-favro-13-0019",
+   "chapter": {
+    "fr": "Qu’est-ce que l’apoptose ?",
+    "en": "What is apoptosis?",
+    "de": "Was ist Apoptose?"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "front": {
+    "fr": "Pourquoi l’apoptose ne laisse-t-elle ni inflammation ni cicatrice ?",
+    "en": "Why does apoptosis leave neither inflammation nor a scar?",
+    "de": "Warum hinterlässt Apoptose weder Entzündung noch Narbe?"
+   },
+   "back": {
+    "fr": "La membrane reste intacte et la cellule se découpe en corps apoptotiques que les phagocytes avalent (repérés grâce à la phosphatidylsérine exposée) : rien ne se répand, et les cellules voisines comblent simplement l’espace.",
+    "en": "The membrane stays intact and the cell breaks into apoptotic bodies that phagocytes engulf (spotted by the exposed phosphatidylserine): nothing spills out, and neighbouring cells simply fill the gap.",
+    "de": "Die Membran bleibt intakt, und die Zelle zerfällt in apoptotische Körperchen, die Phagozyten aufnehmen (erkannt am exponierten Phosphatidylserin): Nichts tritt aus, und die Nachbarzellen füllen einfach die Lücke."
+   },
+   "explain": {
+    "fr": "À l’inverse, la nécrose libère le contenu cellulaire, ce qui lèse les voisines, déclenche l’inflammation et aboutit à une cicatrice fibreuse.",
+    "en": "Necrosis, by contrast, releases the cell contents, which harms neighbours, triggers inflammation and ends in a fibrous scar.",
+    "de": "Die Nekrose dagegen setzt den Zellinhalt frei, schädigt die Nachbarn, löst eine Entzündung aus und endet in einer fibrösen Narbe."
    }
   }
  ]

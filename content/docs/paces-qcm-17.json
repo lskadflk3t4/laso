@@ -405,9 +405,9 @@
      {
       "t": "p",
       "text": {
-       "fr": "Si l'on néglige les pertes de charge, la pression artérielle d'un sujet couché est la même partout, puisque tous les points sont à la hauteur du cœur. Debout, on ajoute ρ g h sous le cœur et on le retranche au-dessus. Le bras est à peu près à la hauteur du cœur dans toutes les positions : la tension qu'on y mesure ne dépend donc pas de la posture.",
-       "en": "If head losses are neglected, the arterial pressure of a lying subject is the same everywhere, since all points are at heart level. Standing, add ρ g h below the heart and subtract it above. The arm is roughly at heart level in every position: the pressure measured there therefore does not depend on posture.",
-       "de": "Vernachlässigt man Druckverluste, ist der arterielle Druck im Liegen überall gleich, da alle Punkte auf Herzhöhe liegen. Im Stehen addiert man ρ g h unterhalb des Herzens und zieht es oberhalb ab. Der Arm befindet sich in jeder Haltung etwa auf Herzhöhe: Der dort gemessene Druck hängt also nicht von der Haltung ab."
+       "fr": "Si l'on néglige les pertes de charge, la pression artérielle d'un sujet couché est la même partout, puisque tous les points sont à la hauteur du cœur. Debout, on ajoute ρ g h sous le cœur et on le retranche au-dessus. Le bras est à peu près à la hauteur du cœur dans toutes les positions : la tension qu'on y mesure ne dépend donc pas de la posture. La pression artérielle moyenne se calcule par PAM ≈ PD + (PS − PD)/3 : une tension de 150/90 mmHg donne 110 mmHg.",
+       "en": "If head losses are neglected, the arterial pressure of a lying subject is the same everywhere, since all points are at heart level. Standing, add ρ g h below the heart and subtract it above. The arm is roughly at heart level in every position: the pressure measured there therefore does not depend on posture. Mean arterial pressure is computed as MAP ≈ DP + (SP − DP)/3: a blood pressure of 150/90 mmHg gives 110 mmHg.",
+       "de": "Vernachlässigt man Druckverluste, ist der arterielle Druck im Liegen überall gleich, da alle Punkte auf Herzhöhe liegen. Im Stehen addiert man ρ g h unterhalb des Herzens und zieht es oberhalb ab. Der Arm befindet sich in jeder Haltung etwa auf Herzhöhe: Der dort gemessene Druck hängt also nicht von der Haltung ab. Der arterielle Mitteldruck berechnet sich als MAD ≈ DD + (SD − DD)/3: Ein Blutdruck von 150/90 mmHg ergibt 110 mmHg."
       }
      },
      {
@@ -465,7 +465,7 @@
      },
      {
       "t": "formula",
-      "expr": "Q = S₁ v₁ = S₂ v₂          P + ρ g z + ½ ρ v² = constante",
+      "expr": "Q = S₁ v₁ = S₂ v₂          P + ρ g z + ½ ρ v² = const.",
       "where": [
        {
         "sym": "Q",
@@ -669,9 +669,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "⚠ Le corrigé du QCM 142 qualifie de « vraie » la phrase niant l'existence d'une conservation de la masse, tout en expliquant que cette conservation existe (équation de continuité) : la phrase est donc fausse. Il juge aussi fausse l'idée qu'un fluide incompressible garde une masse volumique constante, alors que c'est la définition même de l'incompressibilité.",
-       "en": "⚠ The answer to MCQ 142 labels as 'true' the sentence denying any conservation of mass, while explaining that this conservation exists (continuity equation): the sentence is therefore false. It also judges false the idea that an incompressible fluid keeps a constant density, although this is the very definition of incompressibility.",
-       "de": "⚠ Die Lösung zu Frage 142 nennt den Satz, der eine Massenerhaltung bestreitet, „richtig“, erklärt aber zugleich, dass diese Erhaltung existiert (Kontinuitätsgleichung): Der Satz ist also falsch. Außerdem hält sie die Aussage für falsch, ein inkompressibles Fluid behalte eine konstante Dichte, obwohl genau das die Definition der Inkompressibilität ist."
+       "fr": "⚠ Le corrigé du QCM 142 qualifie de « vraie » la phrase niant l'existence d'une conservation de la masse, tout en expliquant que cette conservation existe (équation de continuité) : la phrase est donc fausse.",
+       "en": "⚠ The answer to MCQ 142 labels as 'true' the sentence denying any conservation of mass, while explaining that this conservation exists (continuity equation): the sentence is therefore false.",
+       "de": "⚠ Die Lösung zu Frage 142 nennt den Satz, der eine Massenerhaltung bestreitet, „richtig“, erklärt aber zugleich, dass diese Erhaltung existiert (Kontinuitätsgleichung): Der Satz ist also falsch."
       }
      }
     ]
@@ -693,7 +693,7 @@
      },
      {
       "t": "formula",
-      "expr": "ΔP = R × Q        R = 8 η L / (π r⁴)        Puissance dissipée = ΔP × Q",
+      "expr": "ΔP = R × Q        R = 8 η L / (π r⁴)        P_diss = ΔP × Q",
       "where": [
        {
         "sym": "ΔP",
@@ -717,6 +717,14 @@
          "fr": "longueur et rayon du tube",
          "en": "length and radius of the tube",
          "de": "Länge und Radius des Rohres"
+        }
+       },
+       {
+        "sym": "P_diss",
+        "text": {
+         "fr": "puissance dissipée par les frottements (W)",
+         "en": "power dissipated by friction (W)",
+         "de": "durch Reibung dissipierte Leistung (W)"
         }
        }
       ],
@@ -937,9 +945,9 @@
      {
       "t": "p",
       "text": {
-       "fr": "La vitesse critique est celle pour laquelle Re atteint environ 2000 : en dessous, l'écoulement est forcément laminaire. Si le débit limite d'une artère est de 1 L·min⁻¹, un débit de 3 L·min⁻¹ donne Re ≈ 6000 : le régime peut encore être laminaire, mais il n'est plus garanti.",
-       "en": "The critical velocity is the one at which Re reaches about 2000: below it, flow is necessarily laminar. If the limiting flow of an artery is 1 L·min⁻¹, a flow of 3 L·min⁻¹ gives Re ≈ 6000: the regime may still be laminar, but this is no longer guaranteed.",
-       "de": "Die kritische Geschwindigkeit ist jene, bei der Re etwa 2000 erreicht: Darunter ist die Strömung zwingend laminar. Liegt der Grenzfluss einer Arterie bei 1 L·min⁻¹, ergibt ein Fluss von 3 L·min⁻¹ Re ≈ 6000: Die Strömung kann noch laminar sein, garantiert ist das aber nicht mehr."
+       "fr": "La vitesse critique est celle pour laquelle Re atteint environ 2000 : en dessous, l'écoulement est forcément laminaire. Si le débit limite d'une artère est de 0,8 L·min⁻¹, un débit de 2 L·min⁻¹ donne Re ≈ 2000 × 2/0,8 = 5000 : le régime peut encore être laminaire, mais il n'est plus garanti.",
+       "en": "The critical velocity is the one at which Re reaches about 2000: below it, flow is necessarily laminar. If the limiting flow of an artery is 0.8 L·min⁻¹, a flow of 2 L·min⁻¹ gives Re ≈ 2000 × 2/0.8 = 5000: the regime may still be laminar, but this is no longer guaranteed.",
+       "de": "Die kritische Geschwindigkeit ist jene, bei der Re etwa 2000 erreicht: Darunter ist die Strömung zwingend laminar. Liegt der Grenzfluss einer Arterie bei 0,8 L·min⁻¹, ergibt ein Fluss von 2 L·min⁻¹ Re ≈ 2000 × 2/0,8 = 5000: Die Strömung kann noch laminar sein, garantiert ist das aber nicht mehr."
       }
      },
      {
@@ -1071,9 +1079,9 @@
         "de": "Die Blutviskosität steigt mit dem Hämatokrit und sinkt mit steigender Scherrate (die Erythrozyten lösen sich voneinander und richten sich aus)."
        },
        {
-        "fr": "Pour comparer deux liquides à un taux de cisaillement donné, on compare les contraintes τ = η × γ̇ : à 20 s⁻¹, 40 Pa·s donnent 800 Pa et 35 Pa·s donnent 700 Pa.",
-        "en": "To compare two liquids at a given shear rate, compare the stresses τ = η × γ̇: at 20 s⁻¹, 40 Pa·s give 800 Pa and 35 Pa·s give 700 Pa.",
-        "de": "Um zwei Flüssigkeiten bei gegebener Scherrate zu vergleichen, vergleicht man die Spannungen τ = η × γ̇: Bei 20 s⁻¹ ergeben 40 Pa·s 800 Pa und 35 Pa·s 700 Pa."
+        "fr": "Pour comparer deux liquides à un taux de cisaillement donné, on compare les contraintes τ = η × γ̇ : à 25 s⁻¹, 12 Pa·s donnent 300 Pa et 8 Pa·s donnent 200 Pa.",
+        "en": "To compare two liquids at a given shear rate, compare the stresses τ = η × γ̇: at 25 s⁻¹, 12 Pa·s give 300 Pa and 8 Pa·s give 200 Pa.",
+        "de": "Um zwei Flüssigkeiten bei gegebener Scherrate zu vergleichen, vergleicht man die Spannungen τ = η × γ̇: Bei 25 s⁻¹ ergeben 12 Pa·s 300 Pa und 8 Pa·s 200 Pa."
        },
        {
         "fr": "La viscosité cinématique est la viscosité dynamique divisée par la masse volumique (et non par la vitesse) ; elle s'exprime en m²·s⁻¹ ou en stokes.",
@@ -1143,9 +1151,9 @@
      {
       "t": "p",
       "text": {
-       "fr": "Sur le diagramme tension-rayon, on porte le rayon en abscisse et la tension en ordonnée. La loi de Laplace y est une droite passant par l'origine, de pente ΔP. La paroi, elle, répond par une courbe d'élasticité : presque plate tant que l'élastine travaille seule, puis très raide quand le collagène se tend. Le rayon d'équilibre du vaisseau se lit à l'intersection de la droite et de la courbe.",
-       "en": "On the tension-radius diagram the radius is on the x-axis and the tension on the y-axis. Laplace's law appears as a straight line through the origin, with slope ΔP. The wall responds with an elasticity curve: almost flat while elastin works alone, then very steep when collagen tightens. The equilibrium radius of the vessel is read at the intersection of the line and the curve.",
-       "de": "Im Spannungs-Radius-Diagramm trägt man den Radius auf der Abszisse und die Spannung auf der Ordinate auf. Das Laplace-Gesetz ist dort eine Ursprungsgerade mit der Steigung ΔP. Die Wand antwortet mit einer Elastizitätskurve: fast flach, solange das Elastin allein arbeitet, dann sehr steil, wenn sich das Kollagen spannt. Der Gleichgewichtsradius des Gefäßes liegt im Schnittpunkt von Gerade und Kurve."
+       "fr": "Sur le diagramme tension-rayon, on porte le rayon en abscisse et la tension en ordonnée. La loi de Laplace y est une droite passant par l'origine, de pente ΔP. La paroi, elle, répond par sa courbe d'élasticité (souvent appelée courbe de Hooke) : presque plate tant que l'élastine travaille seule, puis très raide quand le collagène se tend. Le rayon d'équilibre du vaisseau se lit à l'intersection de la droite et de la courbe.",
+       "en": "On the tension-radius diagram the radius is on the x-axis and the tension on the y-axis. Laplace's law appears as a straight line through the origin, with slope ΔP. The wall responds with its elasticity curve (often called the Hooke curve): almost flat while elastin works alone, then very steep when collagen tightens. The equilibrium radius of the vessel is read at the intersection of the line and the curve.",
+       "de": "Im Spannungs-Radius-Diagramm trägt man den Radius auf der Abszisse und die Spannung auf der Ordinate auf. Das Laplace-Gesetz ist dort eine Ursprungsgerade mit der Steigung ΔP. Die Wand antwortet mit ihrer Elastizitätskurve (oft Hooke-Kurve genannt): fast flach, solange das Elastin allein arbeitet, dann sehr steil, wenn sich das Kollagen spannt. Der Gleichgewichtsradius des Gefäßes liegt im Schnittpunkt von Gerade und Kurve."
       }
      },
      {
@@ -1342,32 +1350,32 @@
     "kind": "imprecise"
    },
    {
-    "where": "QCM 142, corrigés b et d",
+    "where": "QCM 142, corrigé b",
     "claim": {
-     "fr": "Le corrigé dit « vraie » pour la phrase affirmant qu'aucune conservation de la masse n'existe pour un fluide, et « fausse » pour la constance de la masse volumique d'un fluide incompressible.",
-     "en": "The answer says 'true' for the sentence stating that no conservation of mass exists for a fluid, and 'false' for the constant density of an incompressible fluid.",
-     "de": "Die Lösung nennt den Satz, für ein Fluid gebe es keine Massenerhaltung, „richtig“ und die konstante Dichte eines inkompressiblen Fluids „falsch“."
+     "fr": "Le corrigé qualifie de « vraie » la phrase niant toute conservation de la masse dans un fluide, tout en expliquant que cette conservation existe.",
+     "en": "The answer labels as 'true' the sentence denying any conservation of mass in a fluid, while explaining that this conservation exists.",
+     "de": "Die Lösung nennt den Satz, der jede Massenerhaltung in einem Fluid bestreitet, „richtig“, erklärt aber zugleich, dass diese Erhaltung existiert."
     },
     "fix": {
-     "fr": "La masse se conserve (équation de continuité), donc la phrase qui le nie est fausse ; et un fluide incompressible a, par définition, une masse volumique constante.",
-     "en": "Mass is conserved (continuity equation), so the sentence denying it is false; and an incompressible fluid has, by definition, a constant density.",
-     "de": "Die Masse bleibt erhalten (Kontinuitätsgleichung), der bestreitende Satz ist also falsch; und ein inkompressibles Fluid hat definitionsgemäß eine konstante Dichte."
+     "fr": "La masse se conserve (équation de continuité) : la phrase qui le nie est fausse.",
+     "en": "Mass is conserved (continuity equation): the sentence denying it is false.",
+     "de": "Die Masse bleibt erhalten (Kontinuitätsgleichung): Der Satz, der das bestreitet, ist falsch."
     },
     "kind": "inconsistency"
    },
    {
     "where": "QCM 149, corrigé e",
     "claim": {
-     "fr": "Le corrigé raisonne à tension constante et conclut qu'une pression plus forte réduit le rayon.",
-     "en": "The answer reasons at constant tension and concludes that a higher pressure reduces the radius.",
-     "de": "Die Lösung argumentiert bei konstanter Spannung und folgert, ein höherer Druck verkleinere den Radius."
+     "fr": "Le corrigé juge fausse l'idée qu'une hausse isolée de la pression intravasculaire agrandit le rayon, en raisonnant à tension constante.",
+     "en": "The answer judges false the idea that an isolated rise in intravascular pressure enlarges the radius, reasoning at constant tension.",
+     "de": "Die Lösung hält die Aussage, ein alleiniger Anstieg des intravasalen Drucks vergrößere den Radius, für falsch und argumentiert bei konstanter Spannung."
     },
     "fix": {
-     "fr": "La tension n'est pas constante : quand ΔP augmente, la droite de Laplace se redresse et croise la courbe élastique à un rayon plus grand.",
-     "en": "Tension is not constant: when ΔP rises, the Laplace line steepens and crosses the elastic curve at a larger radius.",
-     "de": "Die Spannung ist nicht konstant: Steigt ΔP, wird die Laplace-Gerade steiler und schneidet die elastische Kurve bei größerem Radius."
+     "fr": "La tension n'est pas constante : quand ΔP augmente, la droite de Laplace se redresse et croise la courbe de la paroi à un rayon plus grand ; l'affirmation est donc vraie.",
+     "en": "Tension is not constant: when ΔP rises, the Laplace line steepens and crosses the wall curve at a larger radius; the statement is therefore true.",
+     "de": "Die Spannung ist nicht konstant: Steigt ΔP, wird die Laplace-Gerade steiler und schneidet die Wandkurve bei größerem Radius; die Aussage ist also richtig."
     },
-    "kind": "imprecise"
+    "kind": "key"
    },
    {
     "where": "QCM 151, corrigé d",
@@ -1381,7 +1389,7 @@
      "en": "A steeper line always crosses the wall curve: a rise in ΔP opens the vessel. The risk of closure comes from a fall in ΔP or a rise in tone.",
      "de": "Eine steilere Gerade schneidet die Wandkurve immer: Ein Anstieg von ΔP öffnet das Gefäß. Verschlussgefahr entsteht durch sinkendes ΔP oder steigenden Tonus."
     },
-    "kind": "error"
+    "kind": "key"
    },
    {
     "where": "QCM 152, corrigé c",
@@ -1411,9 +1419,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "On retrouve chaque dimension à partir de la définition de la grandeur.",
-    "en": "Each dimension is recovered from the definition of the quantity.",
-    "de": "Jede Dimension ergibt sich aus der Definition der Größe."
+    "fr": "On retrouve chaque dimension à partir de la définition de la grandeur. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Each dimension is recovered from the definition of the quantity. Answer derived from the course (no correction in the book).",
+    "de": "Jede Dimension ergibt sich aus der Definition der Größe. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Parmi ces équations aux dimensions, lesquelles sont correctes ?",
@@ -1479,7 +1487,8 @@
      "en": "η/ρ is expressed in m²·s⁻¹.",
      "de": "η/ρ wird in m²·s⁻¹ angegeben."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0002",
@@ -1492,9 +1501,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Retenez 1 mmHg ≈ 133 Pa : 100 mmHg font à peu près 13,3 kPa.",
-    "en": "Remember 1 mmHg ≈ 133 Pa: 100 mmHg is about 13.3 kPa.",
-    "de": "Merke 1 mmHg ≈ 133 Pa: 100 mmHg sind etwa 13,3 kPa."
+    "fr": "Retenez 1 mmHg ≈ 133 Pa : 100 mmHg font à peu près 13,3 kPa. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Remember 1 mmHg ≈ 133 Pa: 100 mmHg is about 13.3 kPa. Answer derived from the course (no correction in the book).",
+    "de": "Merke 1 mmHg ≈ 133 Pa: 100 mmHg sind etwa 13,3 kPa. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Convertissez une pression de 90 mmHg en kilopascals (1 mmHg = 133,3 Pa).",
@@ -1508,7 +1517,8 @@
     "fr": "90 × 133,3 = 11 997 Pa ≈ 12,0 kPa.",
     "en": "90 × 133.3 = 11 997 Pa ≈ 12.0 kPa.",
     "de": "90 × 133,3 = 11 997 Pa ≈ 12,0 kPa."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0003",
@@ -1521,40 +1531,40 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La statique obéit à Pascal ; dès qu'un fluide réel s'écoule, la viscosité fait chuter la pression le long du trajet.",
-    "en": "Statics obeys Pascal; as soon as a real fluid flows, viscosity makes pressure drop along the path.",
-    "de": "Die Statik folgt Pascal; sobald ein reales Fluid strömt, lässt die Viskosität den Druck längs des Weges fallen."
+    "fr": "Au repos, la pression ne dépend que de la profondeur et de la masse volumique (ΔP = ρ g Δh) ; en écoulement, un fluide réel perd de la pression le long du trajet. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "At rest, pressure depends only on depth and density (ΔP = ρ g Δh); in flow, a real fluid loses pressure along its path. Answer derived from the course (no correction in the book).",
+    "de": "In Ruhe hängt der Druck nur von Tiefe und Dichte ab (ΔP = ρ g Δh); beim Strömen verliert ein reales Fluid entlang des Weges Druck. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "À propos des pressions dans un fluide :",
-    "en": "About pressures in a fluid:",
-    "de": "Zu den Drücken in einem Fluid:"
+    "fr": "Une cuve d'eau est au repos (ρ = 10³ kg·m⁻³, g = 10 m·s⁻²). Les points A et B sont à 20 cm sous la surface, aux deux bouts de la cuve ; le point C est à 70 cm sous la surface.",
+    "en": "A tank of water is at rest (ρ = 10³ kg·m⁻³, g = 10 m·s⁻²). Points A and B are 20 cm below the surface, at the two ends of the tank; point C is 70 cm below the surface.",
+    "de": "Ein Wassertank ist in Ruhe (ρ = 10³ kg·m⁻³, g = 10 m·s⁻²). Die Punkte A und B liegen 20 cm unter der Oberfläche an beiden Enden des Tanks; Punkt C liegt 70 cm unter der Oberfläche."
    },
    "options": [
     {
-     "fr": "Dans un liquide au repos, deux points de même altitude ont la même pression.",
-     "en": "In a liquid at rest two points at the same height have the same pressure.",
-     "de": "In einer ruhenden Flüssigkeit haben zwei Punkte gleicher Höhe denselben Druck."
+     "fr": "A et B sont à la même pression.",
+     "en": "A and B are at the same pressure.",
+     "de": "A und B haben denselben Druck."
     },
     {
-     "fr": "En statique, la différence de pression entre deux points est proportionnelle à leur dénivellation.",
-     "en": "In statics the pressure difference between two points is proportional to their height difference.",
-     "de": "In der Statik ist der Druckunterschied zweier Punkte proportional zu ihrem Höhenunterschied."
+     "fr": "P_C − P_A vaut environ 5 kPa.",
+     "en": "P_C − P_A is about 5 kPa.",
+     "de": "P_C − P_A beträgt etwa 5 kPa."
     },
     {
-     "fr": "Dans un liquide réel qui s'écoule dans un tube horizontal, deux points éloignés de même altitude ont la même pression.",
-     "en": "In a real liquid flowing in a horizontal tube two distant points at the same height have the same pressure.",
-     "de": "In einer realen Flüssigkeit, die durch ein waagerechtes Rohr strömt, haben zwei entfernte Punkte gleicher Höhe denselben Druck."
+     "fr": "P_C − P_A dépend de la forme de la cuve.",
+     "en": "P_C − P_A depends on the shape of the tank.",
+     "de": "P_C − P_A hängt von der Form des Tanks ab."
     },
     {
-     "fr": "Un fluide réel immobile peut être traité comme un fluide parfait.",
-     "en": "A real fluid at rest can be treated as a perfect fluid.",
-     "de": "Ein ruhendes reales Fluid kann wie ein ideales behandelt werden."
+     "fr": "Avec de l'huile (ρ = 900 kg·m⁻³) à la place de l'eau, P_C − P_A serait plus faible.",
+     "en": "With oil (ρ = 900 kg·m⁻³) instead of water, P_C − P_A would be smaller.",
+     "de": "Mit Öl (ρ = 900 kg·m⁻³) statt Wasser wäre P_C − P_A kleiner."
     },
     {
-     "fr": "Un pascal est la pression exercée par une masse de 1 kg posée sur 1 m².",
-     "en": "One pascal is the pressure exerted by a mass of 1 kg resting on 1 m².",
-     "de": "Ein Pascal ist der Druck, den eine Masse von 1 kg auf 1 m² ausübt."
+     "fr": "Si cette eau s'écoule ensuite dans un long tuyau horizontal, deux manomètres placés au début et à la fin du tuyau indiquent la même pression.",
+     "en": "If this water then flows through a long horizontal pipe, two gauges placed at the start and at the end of the pipe show the same pressure.",
+     "de": "Fließt dieses Wasser anschließend durch ein langes waagerechtes Rohr, zeigen zwei Manometer am Anfang und am Ende des Rohres denselben Druck."
     }
    ],
    "correct": [
@@ -1564,31 +1574,32 @@
    ],
    "why": [
     {
-     "fr": "Loi de Pascal avec Δh = 0.",
-     "en": "Pascal's law with Δh = 0.",
-     "de": "Pascal-Gesetz mit Δh = 0."
+     "fr": "Même profondeur dans un liquide au repos : même pression.",
+     "en": "Same depth in a liquid at rest: same pressure.",
+     "de": "Gleiche Tiefe in ruhender Flüssigkeit: gleicher Druck."
     },
     {
-     "fr": "ΔP = ρ g Δh.",
-     "en": "ΔP = ρ g Δh.",
-     "de": "ΔP = ρ g Δh."
+     "fr": "ρ g Δh = 1000 × 10 × 0,5 = 5000 Pa.",
+     "en": "ρ g Δh = 1000 × 10 × 0.5 = 5000 Pa.",
+     "de": "ρ g Δh = 1000 × 10 × 0,5 = 5000 Pa."
     },
     {
-     "fr": "Les frottements créent une perte de charge entre les deux points.",
-     "en": "Friction creates a head loss between the two points.",
-     "de": "Die Reibung erzeugt einen Druckverlust zwischen den beiden Punkten."
+     "fr": "Seule la dénivellation compte, pas la forme du récipient.",
+     "en": "Only the height difference counts, not the shape of the vessel.",
+     "de": "Nur der Höhenunterschied zählt, nicht die Form des Gefäßes."
     },
     {
-     "fr": "Sans mouvement, la viscosité ne se manifeste pas.",
-     "en": "Without motion viscosity does not show.",
-     "de": "Ohne Bewegung macht sich die Viskosität nicht bemerkbar."
+     "fr": "ΔP est proportionnelle à ρ : 900 × 10 × 0,5 = 4500 Pa.",
+     "en": "ΔP is proportional to ρ: 900 × 10 × 0.5 = 4500 Pa.",
+     "de": "ΔP ist proportional zu ρ: 900 × 10 × 0,5 = 4500 Pa."
     },
     {
-     "fr": "1 Pa = 1 N·m⁻², et 1 N est le poids d'environ 100 g.",
-     "en": "1 Pa = 1 N·m⁻², and 1 N is the weight of about 100 g.",
-     "de": "1 Pa = 1 N·m⁻², und 1 N ist das Gewicht von etwa 100 g."
+     "fr": "L'eau est un fluide réel : la viscosité crée une perte de charge le long du tuyau.",
+     "en": "Water is a real fluid: viscosity causes a head loss along the pipe.",
+     "de": "Wasser ist ein reales Fluid: Die Viskosität erzeugt einen Druckverlust längs des Rohres."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0004",
@@ -1601,9 +1612,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La colonne de sang entre le cœur et la cheville ajoute son poids ; couché, la valeur resterait 95 mmHg.",
-    "en": "The blood column between heart and ankle adds its weight; lying down, the value would remain 95 mmHg.",
-    "de": "Die Blutsäule zwischen Herz und Knöchel fügt ihr Gewicht hinzu; im Liegen bliebe der Wert 95 mmHg."
+    "fr": "La colonne de sang entre le cœur et la cheville ajoute son poids ; couché, la valeur resterait 95 mmHg. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The blood column between heart and ankle adds its weight; lying down, the value would remain 95 mmHg. Answer derived from the course (no correction in the book).",
+    "de": "Die Blutsäule zwischen Herz und Knöchel fügt ihr Gewicht hinzu; im Liegen bliebe der Wert 95 mmHg. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un sujet debout a une pression artérielle moyenne de 95 mmHg au niveau du cœur. Quelle est-elle au niveau de la cheville, située 1,20 m plus bas ? (ρ = 10³ kg·m⁻³, g = 10 m·s⁻², 1 mmHg = 133 Pa, pertes de charge négligées)",
@@ -1617,7 +1628,8 @@
     "fr": "ρ g h = 1000 × 10 × 1,2 = 12 000 Pa = 90 mmHg. Sous le cœur on ajoute : 95 + 90 = 185 mmHg.",
     "en": "ρ g h = 1000 × 10 × 1.2 = 12 000 Pa = 90 mmHg. Below the heart we add: 95 + 90 = 185 mmHg.",
     "de": "ρ g h = 1000 × 10 × 1,2 = 12 000 Pa = 90 mmHg. Unterhalb des Herzens addiert man: 95 + 90 = 185 mmHg."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0005",
@@ -1630,16 +1642,17 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "PAM = 70 + 60/3 = 90 mmHg, et en position couchée tous les points sont au niveau du cœur.",
-    "en": "MAP = 70 + 60/3 = 90 mmHg, and when lying all points are at heart level.",
-    "de": "MAP = 70 + 60/3 = 90 mmHg, und im Liegen liegen alle Punkte auf Herzhöhe."
+    "fr": "PAM = 70 + 60/3 = 90 mmHg, et en position couchée tous les points sont au niveau du cœur. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "MAP = 70 + 60/3 = 90 mmHg, and when lying all points are at heart level. Answer derived from the course (no correction in the book).",
+    "de": "MAP = 70 + 60/3 = 90 mmHg, und im Liegen liegen alle Punkte auf Herzhöhe. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "statement": {
     "fr": "Chez un sujet dont la pression est de 130/70 mmHg au bras, la pression artérielle moyenne mesurée au mollet en position couchée est d'environ 90 mmHg (pertes de charge négligées).",
     "en": "In a subject with 130/70 mmHg at the arm, mean arterial pressure measured at the calf while lying is about 90 mmHg (head losses neglected).",
     "de": "Bei einer Person mit 130/70 mmHg am Arm beträgt der im Liegen an der Wade gemessene arterielle Mitteldruck etwa 90 mmHg (Druckverluste vernachlässigt)."
    },
-   "answer": true
+   "answer": true,
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0006",
@@ -1652,74 +1665,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Fluide parfait, incompressible, régime permanent : alors P + ρ g z + ½ρv² se conserve.",
-    "en": "Perfect, incompressible fluid, steady flow: then P + ρ g z + ½ρv² is conserved.",
-    "de": "Ideales, inkompressibles Fluid, stationäre Strömung: Dann bleibt P + ρ g z + ½ρv² erhalten."
+    "fr": "Bernoulli conserve l'énergie par unité de volume d'un fluide parfait, incompressible, en régime permanent ; au repos il redonne Pascal. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Bernoulli conserves the energy per unit volume of a perfect, incompressible fluid in steady flow; at rest it gives back Pascal's law. Answer derived from the course (no correction in the book).",
+    "de": "Bernoulli erhält die Energie pro Volumeneinheit eines idealen, inkompressiblen Fluids bei stationärer Strömung; in Ruhe ergibt er das Pascal-Gesetz. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Le théorème de Bernoulli :",
-    "en": "Bernoulli's theorem:",
-    "de": "Der Bernoulli-Satz:"
+    "fr": "Dans l'équation P + ρ g z + ½ ρ v² = constante, appliquée le long d'un écoulement :",
+    "en": "In the equation P + ρ g z + ½ ρ v² = constant, applied along a flow:",
+    "de": "In der Gleichung P + ρ g z + ½ ρ v² = konstant, angewandt entlang einer Strömung:"
    },
    "options": [
     {
-     "fr": "exprime la conservation de l'énergie totale par unité de volume",
-     "en": "expresses the conservation of total energy per unit volume",
-     "de": "drückt die Erhaltung der Gesamtenergie pro Volumeneinheit aus"
+     "fr": "le terme ½ ρ v² s'exprime en pascals, comme P",
+     "en": "the term ½ ρ v² is expressed in pascals, like P",
+     "de": "der Term ½ ρ v² wird wie P in Pascal angegeben"
     },
     {
-     "fr": "s'applique à un fluide visqueux pourvu que l'écoulement soit laminaire",
-     "en": "applies to a viscous fluid provided flow is laminar",
-     "de": "gilt für ein viskoses Fluid, sofern die Strömung laminar ist"
+     "fr": "pour un fluide immobile, on retrouve la loi de l'hydrostatique",
+     "en": "for a fluid at rest, the hydrostatic law is recovered",
+     "de": "für ein ruhendes Fluid erhält man das hydrostatische Grundgesetz"
     },
     {
-     "fr": "suppose une masse volumique constante",
-     "en": "assumes a constant density",
-     "de": "setzt eine konstante Dichte voraus"
+     "fr": "l'équation reste valable pour le sang dans les capillaires, où la viscosité domine",
+     "en": "the equation remains valid for blood in the capillaries, where viscosity dominates",
+     "de": "die Gleichung gilt auch für das Blut in den Kapillaren, wo die Viskosität dominiert"
     },
     {
-     "fr": "suppose que la vitesse du fluide ne varie pas le long du tube",
-     "en": "assumes that fluid velocity does not vary along the tube",
-     "de": "setzt voraus, dass sich die Geschwindigkeit längs des Rohres nicht ändert"
+     "fr": "dans un tuyau horizontal, là où la vitesse augmente, la pression latérale diminue",
+     "en": "in a horizontal pipe, where velocity increases, lateral pressure decreases",
+     "de": "in einem waagerechten Rohr sinkt der Seitendruck dort, wo die Geschwindigkeit steigt"
     },
     {
-     "fr": "additionne trois termes dont la somme s'appelle la charge",
-     "en": "adds three terms whose sum is called the head",
-     "de": "addiert drei Terme, deren Summe Gesamtdruck heißt"
+     "fr": "pour un fluide parfait, la constante diminue progressivement le long du tuyau",
+     "en": "for a perfect fluid, the constant gradually decreases along the pipe",
+     "de": "für ein ideales Fluid nimmt die Konstante längs des Rohres allmählich ab"
     }
    ],
    "correct": [
     0,
-    2,
-    4
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "Chaque terme est une pression, donc une énergie volumique.",
-     "en": "Each term is a pressure, hence an energy per volume.",
-     "de": "Jeder Term ist ein Druck, also eine Energie pro Volumen."
+     "fr": "Chaque terme est une pression, c'est-à-dire une énergie par unité de volume.",
+     "en": "Each term is a pressure, i.e. an energy per unit volume.",
+     "de": "Jeder Term ist ein Druck, also eine Energie pro Volumeneinheit."
     },
     {
-     "fr": "Il exige un fluide sans viscosité.",
-     "en": "It requires a fluid without viscosity.",
-     "de": "Er verlangt ein Fluid ohne Viskosität."
+     "fr": "Avec v = 0, il reste P + ρ g z = constante : c'est la loi de Pascal.",
+     "en": "With v = 0, P + ρ g z = constant remains: this is Pascal's law.",
+     "de": "Mit v = 0 bleibt P + ρ g z = konstant: das Pascal-Gesetz."
     },
     {
-     "fr": "Le fluide est incompressible.",
-     "en": "The fluid is incompressible.",
-     "de": "Das Fluid ist inkompressibel."
+     "fr": "Bernoulli exige un fluide sans viscosité ; dans les capillaires il faut Poiseuille.",
+     "en": "Bernoulli requires a fluid without viscosity; in capillaries Poiseuille is needed.",
+     "de": "Bernoulli setzt ein Fluid ohne Viskosität voraus; in Kapillaren braucht man Poiseuille."
     },
     {
-     "fr": "La vitesse change avec la section ; c'est justement ce que le théorème relie à la pression.",
-     "en": "Velocity changes with the section; that is exactly what the theorem links to pressure.",
-     "de": "Die Geschwindigkeit ändert sich mit dem Querschnitt; genau das verknüpft der Satz mit dem Druck."
+     "fr": "Si ½ ρ v² augmente à z constant, P doit baisser pour garder la somme.",
+     "en": "If ½ ρ v² rises at constant z, P must fall to keep the sum.",
+     "de": "Steigt ½ ρ v² bei konstantem z, muss P sinken, damit die Summe gleich bleibt."
     },
     {
-     "fr": "Pression statique, de pesanteur et cinétique.",
-     "en": "Static, gravitational and kinetic pressure.",
-     "de": "Statischer Druck, Schweredruck und Staudruck."
+     "fr": "Sans frottement, la charge totale se conserve : elle ne diminue pas.",
+     "en": "Without friction the total head is conserved: it does not decrease.",
+     "de": "Ohne Reibung bleibt die Gesamtenergie erhalten: Sie nimmt nicht ab."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0007",
@@ -1732,9 +1746,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "L'écart entre pression terminale et pression latérale est la pression cinétique.",
-    "en": "The gap between terminal and lateral pressure is the kinetic pressure.",
-    "de": "Der Unterschied zwischen Gesamtdruck und Seitendruck ist der Staudruck."
+    "fr": "L'écart entre pression terminale et pression latérale est la pression cinétique. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The gap between terminal and lateral pressure is the kinetic pressure. Answer derived from the course (no correction in the book).",
+    "de": "Der Unterschied zwischen Gesamtdruck und Seitendruck ist der Staudruck. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un cathéter mesure dans une artère horizontale une pression terminale de 12 125 Pa et une pression latérale de 12 000 Pa. Quelle est la vitesse du sang ? (ρ = 10³ kg·m⁻³)",
@@ -1748,7 +1762,8 @@
     "fr": "½ρv² = 125 Pa, donc v² = 250/1000 = 0,25 et v = 0,5 m·s⁻¹ = 50 cm·s⁻¹.",
     "en": "½ρv² = 125 Pa, so v² = 250/1000 = 0.25 and v = 0.5 m·s⁻¹ = 50 cm·s⁻¹.",
     "de": "½ρv² = 125 Pa, also v² = 250/1000 = 0,25 und v = 0,5 m·s⁻¹ = 50 cm·s⁻¹."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0008",
@@ -1761,40 +1776,40 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Un anévrisme ralentit le sang et augmente la pression sur sa paroi, ce qui favorise son extension.",
-    "en": "An aneurysm slows blood and raises the pressure on its wall, which favours its growth.",
-    "de": "Ein Aneurysma verlangsamt das Blut und erhöht den Druck auf seine Wand, was sein Wachstum begünstigt."
+    "fr": "Dans une dilatation le sang ralentit et la pression sur la paroi augmente, ce qui tend à agrandir encore un anévrisme ; le débit et la charge ne changent pas. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "In a dilatation blood slows down and the pressure on the wall rises, which tends to enlarge an aneurysm further; flow and head do not change. Answer derived from the course (no correction in the book).",
+    "de": "In einer Erweiterung wird das Blut langsamer und der Druck auf die Wand steigt, was ein Aneurysma weiter vergrößert; Volumenstrom und Gesamtdruck ändern sich nicht. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Une artère coronaire présente une dilatation localisée. En négligeant les frottements, par rapport aux segments voisins de calibre normal :",
-    "en": "A coronary artery has a localised dilatation. Neglecting friction, compared with the neighbouring segments of normal calibre:",
-    "de": "Eine Koronararterie weist eine umschriebene Erweiterung auf. Unter Vernachlässigung der Reibung gilt im Vergleich zu den normal weiten Nachbarsegmenten:"
+    "fr": "Un fluide parfait s'écoule dans un tuyau horizontal dont la section passe de 2 cm² à 6 cm² (élargissement, comme dans un anévrisme). Dans la partie large, par rapport à la partie étroite :",
+    "en": "A perfect fluid flows in a horizontal pipe whose cross-section goes from 2 cm² to 6 cm² (widening, as in an aneurysm). In the wide part, compared with the narrow part:",
+    "de": "Ein ideales Fluid strömt in einem waagerechten Rohr, dessen Querschnitt von 2 cm² auf 6 cm² zunimmt (Erweiterung wie bei einem Aneurysma). Im weiten Teil, verglichen mit dem engen:"
    },
    "options": [
     {
-     "fr": "la vitesse du sang y est plus faible",
-     "en": "blood velocity is lower there",
-     "de": "die Blutgeschwindigkeit ist dort geringer"
+     "fr": "la vitesse est divisée par 3",
+     "en": "velocity is divided by 3",
+     "de": "ist die Geschwindigkeit durch 3 geteilt"
     },
     {
-     "fr": "la pression latérale y est plus élevée",
-     "en": "lateral pressure is higher there",
-     "de": "der Seitendruck ist dort höher"
+     "fr": "la pression latérale est plus élevée",
+     "en": "lateral pressure is higher",
+     "de": "ist der Seitendruck höher"
     },
     {
-     "fr": "la pression terminale y est différente",
-     "en": "terminal pressure is different there",
-     "de": "der Gesamtdruck ist dort anders"
+     "fr": "la charge totale est plus élevée",
+     "en": "total head is higher",
+     "de": "ist der Gesamtdruck höher"
     },
     {
-     "fr": "le débit y est plus grand",
-     "en": "flow is larger there",
-     "de": "der Fluss ist dort größer"
+     "fr": "le débit est trois fois plus faible",
+     "en": "flow rate is three times lower",
+     "de": "ist der Volumenstrom dreimal kleiner"
     },
     {
-     "fr": "la résistance à l'écoulement y est plus faible",
-     "en": "resistance to flow is lower there",
-     "de": "der Strömungswiderstand ist dort geringer"
+     "fr": "la pression cinétique est divisée par 9",
+     "en": "kinetic pressure is divided by 9",
+     "de": "ist der Staudruck durch 9 geteilt"
     }
    ],
    "correct": [
@@ -1804,31 +1819,32 @@
    ],
    "why": [
     {
-     "fr": "Même débit dans une section plus grande.",
-     "en": "Same flow through a larger section.",
-     "de": "Gleicher Fluss durch größeren Querschnitt."
+     "fr": "Continuité : S × v constant, une section triple impose une vitesse trois fois plus faible.",
+     "en": "Continuity: S × v is constant, so a tripled section imposes a velocity three times lower.",
+     "de": "Kontinuität: S × v ist konstant, ein dreifacher Querschnitt erzwingt eine dreimal kleinere Geschwindigkeit."
     },
     {
-     "fr": "La pression cinétique baisse, la pression statique monte.",
-     "en": "Kinetic pressure falls, static pressure rises.",
-     "de": "Der Staudruck sinkt, der statische Druck steigt."
+     "fr": "La pression cinétique baisse, donc la pression latérale monte pour garder la charge.",
+     "en": "Kinetic pressure falls, so lateral pressure rises to keep the head constant.",
+     "de": "Der Staudruck sinkt, also steigt der Seitendruck, damit der Gesamtdruck gleich bleibt."
     },
     {
-     "fr": "La charge se conserve en l'absence de frottement.",
-     "en": "Head is conserved in the absence of friction.",
-     "de": "Ohne Reibung bleibt der Gesamtdruck erhalten."
+     "fr": "Sans frottement la charge se conserve d'une section à l'autre.",
+     "en": "Without friction the head is conserved from one section to the next.",
+     "de": "Ohne Reibung bleibt der Gesamtdruck von Querschnitt zu Querschnitt erhalten."
     },
     {
      "fr": "Le débit est le même dans toutes les sections.",
-     "en": "Flow is the same through every section.",
-     "de": "Der Fluss ist in allen Querschnitten gleich."
+     "en": "Flow rate is the same in every section.",
+     "de": "Der Volumenstrom ist in allen Querschnitten gleich."
     },
     {
-     "fr": "La résistance varie comme 1/r⁴.",
-     "en": "Resistance varies as 1/r⁴.",
-     "de": "Der Widerstand geht mit 1/r⁴."
+     "fr": "½ ρ v² varie comme v² : (1/3)² = 1/9.",
+     "en": "½ ρ v² varies as v²: (1/3)² = 1/9.",
+     "de": "½ ρ v² ändert sich mit v²: (1/3)² = 1/9."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0009",
@@ -1841,73 +1857,75 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Q = π r⁴ ΔP / (8 η L) : tout se lit dans cette formule.",
-    "en": "Q = π r⁴ ΔP / (8 η L): everything can be read from this formula.",
-    "de": "Q = π r⁴ ΔP / (8 η L): Alles lässt sich aus dieser Formel ablesen."
+    "fr": "Avec Q = π r⁴ ΔP / (8 η L), une petite baisse du rayon a un effet énorme : c'est ainsi que les artérioles règlent la résistance vasculaire. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "With Q = π r⁴ ΔP / (8 η L), a small fall in radius has a huge effect: this is how arterioles regulate vascular resistance. Answer derived from the course (no correction in the book).",
+    "de": "Mit Q = π r⁴ ΔP / (8 η L) hat eine kleine Radiusabnahme eine enorme Wirkung: So regeln die Arteriolen den Gefäßwiderstand. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "Un segment d'artère rigide de rayon r et de longueur L est parcouru par du sang supposé newtonien, en régime laminaire. La chute de pression entre ses extrémités est ΔP et le débit Q.",
-    "en": "A rigid artery segment of radius r and length L carries blood assumed Newtonian, in laminar flow. The pressure drop between its ends is ΔP and the flow is Q.",
-    "de": "Ein starres Arteriensegment mit Radius r und Länge L wird von als newtonsch angenommenem Blut laminar durchströmt. Der Druckabfall zwischen den Enden ist ΔP, der Fluss Q."
+    "fr": "Sous l'effet d'une vasoconstriction, le rayon d'une artériole passe de 20 à 16 µm (−20 %) ; sa longueur ne change pas et l'écoulement suit la loi de Poiseuille.",
+    "en": "Under vasoconstriction, the radius of an arteriole falls from 20 to 16 µm (−20 %); its length does not change and flow follows Poiseuille's law.",
+    "de": "Durch eine Vasokonstriktion sinkt der Radius einer Arteriole von 20 auf 16 µm (−20 %); ihre Länge bleibt gleich, und die Strömung folgt dem Hagen-Poiseuille-Gesetz."
    },
    "options": [
     {
-     "fr": "À ΔP constante, doubler la longueur divise le débit par deux.",
-     "en": "At constant ΔP, doubling the length halves the flow.",
-     "de": "Bei konstantem ΔP halbiert eine Verdopplung der Länge den Fluss."
+     "fr": "À ΔP constante, le débit est multiplié par environ 0,41.",
+     "en": "At constant ΔP, flow is multiplied by about 0.41.",
+     "de": "Bei konstantem ΔP wird der Fluss mit etwa 0,41 multipliziert."
     },
     {
-     "fr": "À ΔP constante, diviser le rayon par deux divise le débit par huit.",
-     "en": "At constant ΔP, halving the radius divides flow by eight.",
-     "de": "Bei konstantem ΔP sinkt der Fluss bei halbem Radius auf ein Achtel."
+     "fr": "Pour garder le même débit, ΔP doit être multipliée par environ 2,4.",
+     "en": "To keep the same flow, ΔP must be multiplied by about 2.4.",
+     "de": "Um denselben Fluss zu halten, muss ΔP mit etwa 2,4 multipliziert werden."
     },
     {
-     "fr": "La puissance dissipée par frottement vaut ΔP × Q.",
-     "en": "The power dissipated by friction is ΔP × Q.",
-     "de": "Die durch Reibung dissipierte Leistung ist ΔP × Q."
+     "fr": "La résistance de l'artériole augmente de 20 %.",
+     "en": "The resistance of the arteriole increases by 20 %.",
+     "de": "Der Widerstand der Arteriole steigt um 20 %."
     },
     {
-     "fr": "Le débit est indépendant de la viscosité.",
-     "en": "Flow is independent of viscosity.",
-     "de": "Der Fluss ist unabhängig von der Viskosität."
+     "fr": "Si en plus la viscosité du sang augmente (hématocrite élevé), la résistance augmente encore.",
+     "en": "If blood viscosity also rises (high haematocrit), resistance increases further.",
+     "de": "Steigt zusätzlich die Blutviskosität (hoher Hämatokrit), nimmt der Widerstand weiter zu."
     },
     {
-     "fr": "La résistance du segment est proportionnelle à L⁴.",
-     "en": "The resistance of the segment is proportional to L⁴.",
-     "de": "Der Widerstand des Segments ist proportional zu L⁴."
+     "fr": "À débit constant, la puissance dissipée ΔP × Q ne change pas.",
+     "en": "At constant flow, the dissipated power ΔP × Q does not change.",
+     "de": "Bei konstantem Fluss ändert sich die dissipierte Leistung ΔP × Q nicht."
     }
    ],
    "correct": [
     0,
-    2
+    1,
+    3
    ],
    "why": [
     {
-     "fr": "Q est inversement proportionnel à L.",
-     "en": "Q is inversely proportional to L.",
-     "de": "Q ist umgekehrt proportional zu L."
+     "fr": "Q varie comme r⁴ : 0,8⁴ = 0,41.",
+     "en": "Q varies as r⁴: 0.8⁴ = 0.41.",
+     "de": "Q ändert sich mit r⁴: 0,8⁴ = 0,41."
     },
     {
-     "fr": "Le débit varie comme r⁴ : il est divisé par seize.",
-     "en": "Flow varies as r⁴: it is divided by sixteen.",
-     "de": "Der Fluss geht mit r⁴: Er sinkt auf ein Sechzehntel."
+     "fr": "R est multipliée par 1/0,41 ≈ 2,44, donc ΔP = R Q aussi.",
+     "en": "R is multiplied by 1/0.41 ≈ 2.44, so ΔP = R Q is too.",
+     "de": "R wird mit 1/0,41 ≈ 2,44 multipliziert, also auch ΔP = R Q."
     },
     {
-     "fr": "Pression × débit est une énergie par unité de temps.",
-     "en": "Pressure × flow is an energy per unit time.",
-     "de": "Druck × Fluss ist eine Energie pro Zeit."
+     "fr": "R varie comme 1/r⁴ : elle augmente d'environ 144 %, pas de 20 %.",
+     "en": "R varies as 1/r⁴: it rises by about 144 %, not 20 %.",
+     "de": "R ändert sich mit 1/r⁴: Er steigt um etwa 144 %, nicht um 20 %."
     },
     {
-     "fr": "La viscosité figure au numérateur de la résistance.",
-     "en": "Viscosity appears in the numerator of the resistance.",
-     "de": "Die Viskosität steht im Zähler des Widerstands."
+     "fr": "η est au numérateur de R = 8 η L / (π r⁴).",
+     "en": "η is in the numerator of R = 8 η L / (π r⁴).",
+     "de": "η steht im Zähler von R = 8 η L / (π r⁴)."
     },
     {
-     "fr": "La puissance 4 porte sur le rayon, au dénominateur.",
-     "en": "The fourth power applies to the radius, in the denominator.",
-     "de": "Die vierte Potenz betrifft den Radius im Nenner."
+     "fr": "ΔP augmente à Q constant, donc la puissance dissipée augmente aussi.",
+     "en": "ΔP rises at constant Q, so the dissipated power rises too.",
+     "de": "ΔP steigt bei konstantem Q, also steigt auch die dissipierte Leistung."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0010",
@@ -1920,9 +1938,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La résistance du réseau est celle d'un capillaire divisée par leur nombre ; attention au diamètre donné à la place du rayon.",
-    "en": "The network's resistance is that of one capillary divided by their number; beware of the diameter given instead of the radius.",
-    "de": "Der Widerstand des Netzes ist der einer Kapillare geteilt durch ihre Anzahl; Achtung: gegeben ist der Durchmesser, nicht der Radius."
+    "fr": "La résistance du réseau est celle d'un capillaire divisée par leur nombre ; attention au diamètre donné à la place du rayon. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The network's resistance is that of one capillary divided by their number; beware of the diameter given instead of the radius. Answer derived from the course (no correction in the book).",
+    "de": "Der Widerstand des Netzes ist der einer Kapillare geteilt durch ihre Anzahl; Achtung: gegeben ist der Durchmesser, nicht der Radius. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un réseau de 4 × 10⁶ capillaires identiques en parallèle (diamètre 20 µm, longueur 2 mm) reçoit un débit total de 0,6 L·min⁻¹. Le sang a une viscosité de 3,14 × 10⁻³ Pa·s. Quelle est la chute de pression à travers le réseau ?",
@@ -1936,7 +1954,8 @@
     "fr": "Q = 0,6 × 10⁻³ / 60 = 10⁻⁵ m³·s⁻¹ ; r = 10⁻⁵ m, donc r⁴ = 10⁻²⁰ m⁴. ΔP = 8 η L Q / (n π r⁴) = (8 × 3,14 × 10⁻³ × 2 × 10⁻³ × 10⁻⁵) / (4 × 10⁶ × 3,14 × 10⁻²⁰) = 5,024 × 10⁻¹⁰ / 1,256 × 10⁻¹³ = 4000 Pa.",
     "en": "Q = 0.6 × 10⁻³ / 60 = 10⁻⁵ m³·s⁻¹; r = 10⁻⁵ m, so r⁴ = 10⁻²⁰ m⁴. ΔP = 8 η L Q / (n π r⁴) = (8 × 3.14 × 10⁻³ × 2 × 10⁻³ × 10⁻⁵) / (4 × 10⁶ × 3.14 × 10⁻²⁰) = 5.024 × 10⁻¹⁰ / 1.256 × 10⁻¹³ = 4000 Pa.",
     "de": "Q = 0,6 × 10⁻³ / 60 = 10⁻⁵ m³·s⁻¹; r = 10⁻⁵ m, also r⁴ = 10⁻²⁰ m⁴. ΔP = 8 η L Q / (n π r⁴) = (8 × 3,14 × 10⁻³ × 2 × 10⁻³ × 10⁻⁵) / (4 × 10⁶ × 3,14 × 10⁻²⁰) = 5,024 × 10⁻¹⁰ / 1,256 × 10⁻¹³ = 4000 Pa."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0011",
@@ -1949,9 +1968,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Les résistances à l'écoulement se combinent exactement comme des résistances électriques.",
-    "en": "Flow resistances combine exactly like electrical resistances.",
-    "de": "Strömungswiderstände kombinieren sich genau wie elektrische Widerstände."
+    "fr": "Les résistances à l'écoulement se combinent exactement comme des résistances électriques. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Flow resistances combine exactly like electrical resistances. Answer derived from the course (no correction in the book).",
+    "de": "Strömungswiderstände kombinieren sich genau wie elektrische Widerstände. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Deux résistances hydrauliques de 6 et 3 unités sont montées en parallèle, et l'ensemble est en série avec une résistance de 4 unités. Quelle est la résistance équivalente ?",
@@ -1965,7 +1984,8 @@
     "fr": "Parallèle : 6 × 3 / (6 + 3) = 2. Série : 2 + 4 = 6 unités.",
     "en": "Parallel: 6 × 3 / (6 + 3) = 2. Series: 2 + 4 = 6 units.",
     "de": "Parallel: 6 × 3 / (6 + 3) = 2. Reihe: 2 + 4 = 6 Einheiten."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0012",
@@ -1978,9 +1998,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Sous 2000 l'écoulement est laminaire : aucun souffle n'est audible.",
-    "en": "Below 2000 flow is laminar: no murmur is audible.",
-    "de": "Unter 2000 ist die Strömung laminar: Es ist kein Geräusch zu hören."
+    "fr": "Sous 2000 l'écoulement est laminaire : aucun souffle n'est audible. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Below 2000 flow is laminar: no murmur is audible. Answer derived from the course (no correction in the book).",
+    "de": "Unter 2000 ist die Strömung laminar: Es ist kein Geräusch zu hören. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Dans une artère de 1 cm de diamètre, le sang (ρ = 10³ kg·m⁻³, η = 4 × 10⁻³ Pa·s) circule à 0,5 m·s⁻¹. Calculez le nombre de Reynolds.",
@@ -1994,7 +2014,8 @@
     "fr": "Re = ρ v d / η = 1000 × 0,5 × 0,01 / (4 × 10⁻³) = 1250.",
     "en": "Re = ρ v d / η = 1000 × 0.5 × 0.01 / (4 × 10⁻³) = 1250.",
     "de": "Re = ρ v d / η = 1000 × 0,5 × 0,01 / (4 × 10⁻³) = 1250."
-   }
+   },
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0013",
@@ -2007,9 +2028,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Re double quand le débit double ; il suffit de situer la valeur par rapport à 2000 et 10 000.",
-    "en": "Re doubles when flow doubles; just place the value relative to 2000 and 10 000.",
-    "de": "Re verdoppelt sich mit dem Fluss; man ordnet den Wert einfach relativ zu 2000 und 10 000 ein."
+    "fr": "Re double quand le débit double ; il suffit de situer la valeur par rapport à 2000 et 10 000. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Re doubles when flow doubles; just place the value relative to 2000 and 10 000. Answer derived from the course (no correction in the book).",
+    "de": "Re verdoppelt sich mit dem Fluss; man ordnet den Wert einfach relativ zu 2000 und 10 000 ein. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Dans une artère rigide, le débit en dessous duquel l'écoulement est toujours laminaire est de 2 L·min⁻¹. On peut dire que :",
@@ -2074,7 +2095,8 @@
      "en": "The proportionality between Re and Q is enough.",
      "de": "Die Proportionalität zwischen Re und Q genügt."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0014",
@@ -2087,74 +2109,76 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Newtonien = viscosité constante ; le sang total, lui, se fluidifie quand il est cisaillé.",
-    "en": "Newtonian = constant viscosity; whole blood, however, thins when sheared.",
-    "de": "Newtonsch = konstante Viskosität; Vollblut wird dagegen unter Scherung dünnflüssiger."
+    "fr": "Le sang total est rhéofluidifiant et sa viscosité croît avec l'hématocrite ; la viscosité cinématique est η/ρ. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Whole blood is shear-thinning and its viscosity grows with haematocrit; kinematic viscosity is η/ρ. Answer derived from the course (no correction in the book).",
+    "de": "Vollblut ist scherverdünnend, und seine Viskosität wächst mit dem Hämatokrit; die kinematische Viskosität ist η/ρ. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
-    "fr": "À propos de la viscosité :",
-    "en": "About viscosity:",
-    "de": "Zur Viskosität:"
+    "fr": "Un échantillon de sang total est étudié au viscosimètre (η ≈ 4 × 10⁻³ Pa·s, ρ = 10³ kg·m⁻³).",
+    "en": "A sample of whole blood is studied in a viscometer (η ≈ 4 × 10⁻³ Pa·s, ρ = 10³ kg·m⁻³).",
+    "de": "Eine Vollblutprobe wird im Viskosimeter untersucht (η ≈ 4 × 10⁻³ Pa·s, ρ = 10³ kg·m⁻³)."
    },
    "options": [
     {
-     "fr": "Elle permet de distinguer fluides newtoniens et non newtoniens.",
-     "en": "It distinguishes Newtonian from non-Newtonian fluids.",
-     "de": "Sie unterscheidet newtonsche von nicht-newtonschen Fluiden."
+     "fr": "Si l'on double le taux de cisaillement, la viscosité apparente mesurée diminue.",
+     "en": "If the shear rate is doubled, the measured apparent viscosity decreases.",
+     "de": "Verdoppelt man die Scherrate, sinkt die gemessene scheinbare Viskosität."
     },
     {
-     "fr": "Celle du sang diminue quand le taux de cisaillement augmente.",
-     "en": "That of blood decreases when the shear rate increases.",
-     "de": "Die des Blutes sinkt mit steigender Scherrate."
+     "fr": "Un sang d'hématocrite 55 % est plus visqueux qu'un sang d'hématocrite 40 %.",
+     "en": "Blood with a haematocrit of 55 % is more viscous than blood with a haematocrit of 40 %.",
+     "de": "Blut mit 55 % Hämatokrit ist viskoser als Blut mit 40 % Hämatokrit."
     },
     {
-     "fr": "Celle du sang diminue quand l'hématocrite augmente.",
-     "en": "That of blood decreases when haematocrit increases.",
-     "de": "Die des Blutes sinkt mit steigendem Hämatokrit."
+     "fr": "Le plasma seul, sans cellules, se comporte à peu près comme un fluide newtonien.",
+     "en": "Plasma alone, without cells, behaves roughly like a Newtonian fluid.",
+     "de": "Plasma allein, ohne Zellen, verhält sich annähernd wie ein newtonsches Fluid."
     },
     {
-     "fr": "La viscosité cinématique est la viscosité dynamique divisée par la masse volumique.",
-     "en": "Kinematic viscosity is dynamic viscosity divided by density.",
-     "de": "Die kinematische Viskosität ist die dynamische Viskosität geteilt durch die Dichte."
+     "fr": "Sa viscosité cinématique vaut environ 4 × 10⁻⁶ m²·s⁻¹.",
+     "en": "Its kinematic viscosity is about 4 × 10⁻⁶ m²·s⁻¹.",
+     "de": "Seine kinematische Viskosität beträgt etwa 4 × 10⁻⁶ m²·s⁻¹."
     },
     {
-     "fr": "Un fluide newtonien est un fluide de viscosité nulle.",
-     "en": "A Newtonian fluid is a fluid of zero viscosity.",
-     "de": "Ein newtonsches Fluid ist ein Fluid mit Viskosität null."
+     "fr": "Le sang total est un fluide rhéoépaississant.",
+     "en": "Whole blood is a shear-thickening fluid.",
+     "de": "Vollblut ist ein scherverdickendes Fluid."
     }
    ],
    "correct": [
     0,
     1,
+    2,
     3
    ],
    "why": [
     {
-     "fr": "Selon qu'elle dépend ou non du taux de cisaillement.",
-     "en": "According to whether or not it depends on the shear rate.",
-     "de": "Je nachdem, ob sie von der Scherrate abhängt."
+     "fr": "Le sang est rhéofluidifiant : les globules se désagrègent et s'alignent.",
+     "en": "Blood is shear-thinning: red cells disaggregate and line up.",
+     "de": "Blut ist scherverdünnend: Die Erythrozyten lösen sich voneinander und richten sich aus."
     },
     {
-     "fr": "Le sang est rhéofluidifiant.",
-     "en": "Blood is shear-thinning.",
-     "de": "Blut ist scherverdünnend."
+     "fr": "Plus de globules rouges, plus de frottements internes.",
+     "en": "More red cells, more internal friction.",
+     "de": "Mehr Erythrozyten, mehr innere Reibung."
     },
     {
-     "fr": "Plus de globules rouges, plus de frottements : elle augmente.",
-     "en": "More red cells, more friction: it increases.",
-     "de": "Mehr Erythrozyten, mehr Reibung: Sie steigt."
+     "fr": "Ce sont surtout les globules rouges qui rendent le sang non newtonien.",
+     "en": "It is mainly the red cells that make blood non-Newtonian.",
+     "de": "Vor allem die Erythrozyten machen das Blut nicht-newtonsch."
     },
     {
-     "fr": "ν = η/ρ, en m²·s⁻¹ ou en stokes.",
-     "en": "ν = η/ρ, in m²·s⁻¹ or in stokes.",
-     "de": "ν = η/ρ, in m²·s⁻¹ oder Stokes."
+     "fr": "ν = η/ρ = 4 × 10⁻³ / 10³ = 4 × 10⁻⁶ m²·s⁻¹ (0,04 stokes).",
+     "en": "ν = η/ρ = 4 × 10⁻³ / 10³ = 4 × 10⁻⁶ m²·s⁻¹ (0.04 stokes).",
+     "de": "ν = η/ρ = 4 × 10⁻³ / 10³ = 4 × 10⁻⁶ m²·s⁻¹ (0,04 Stokes)."
     },
     {
-     "fr": "Sa viscosité est constante, pas nulle ; viscosité nulle = fluide parfait.",
-     "en": "Its viscosity is constant, not zero; zero viscosity = perfect fluid.",
-     "de": "Seine Viskosität ist konstant, nicht null; Viskosität null = ideales Fluid."
+     "fr": "C'est l'inverse : sa viscosité baisse quand le cisaillement augmente.",
+     "en": "The opposite: its viscosity falls as shear increases.",
+     "de": "Umgekehrt: Seine Viskosität sinkt bei steigender Scherung."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0015",
@@ -2167,16 +2191,17 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Sa viscosité augmente avec le cisaillement : il est rhéoépaississant. Un fluide newtonien garderait la même viscosité.",
-    "en": "Its viscosity increases with shear: it is shear-thickening. A Newtonian fluid would keep the same viscosity.",
-    "de": "Ihre Viskosität steigt mit der Scherung: Sie ist scherverdickend. Ein newtonsches Fluid behielte dieselbe Viskosität."
+    "fr": "Sa viscosité augmente avec le cisaillement : il est rhéoépaississant. Un fluide newtonien garderait la même viscosité. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Its viscosity increases with shear: it is shear-thickening. A Newtonian fluid would keep the same viscosity. Answer derived from the course (no correction in the book).",
+    "de": "Ihre Viskosität steigt mit der Scherung: Sie ist scherverdickend. Ein newtonsches Fluid behielte dieselbe Viskosität. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "statement": {
     "fr": "Un liquide dont la viscosité apparente vaut 2, 4, 6 puis 8 Pa·s pour des taux de cisaillement de 10, 20, 30 puis 40 s⁻¹ est newtonien, puisque les deux séries sont proportionnelles.",
     "en": "A liquid whose apparent viscosity is 2, 4, 6 then 8 Pa·s for shear rates of 10, 20, 30 then 40 s⁻¹ is Newtonian, since the two series are proportional.",
     "de": "Eine Flüssigkeit, deren scheinbare Viskosität bei Scherraten von 10, 20, 30 und 40 s⁻¹ 2, 4, 6 und 8 Pa·s beträgt, ist newtonsch, da beide Reihen proportional sind."
    },
-   "answer": false
+   "answer": false,
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0016",
@@ -2189,73 +2214,75 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le vaisseau reste ouvert tant que la droite de Laplace coupe la courbe de la paroi ; un tonus trop fort ou une pression trop faible suppriment l'intersection.",
-    "en": "The vessel stays open as long as the Laplace line crosses the wall curve; too much tone or too little pressure removes the intersection.",
-    "de": "Das Gefäß bleibt offen, solange die Laplace-Gerade die Wandkurve schneidet; zu viel Tonus oder zu wenig Druck heben den Schnittpunkt auf."
+    "fr": "Le vaisseau reste ouvert tant que la droite de Laplace coupe la courbe de la paroi ; un tonus trop fort ou une pression trop faible suppriment l'intersection. Réponse déduite du cours : le corrigé du livre compte à tort une hausse de ΔP parmi les causes d'occlusion (voir erratum).",
+    "en": "The vessel stays open as long as the Laplace line crosses the wall curve; too strong a tone or too low a pressure removes the intersection. Answer derived from the course: the book's key wrongly counts a rise in ΔP among the causes of occlusion (see erratum).",
+    "de": "Das Gefäß bleibt offen, solange die Laplace-Gerade die Wandkurve schneidet; ein zu starker Tonus oder ein zu niedriger Druck beseitigt den Schnittpunkt. Antwort aus dem Kursstoff abgeleitet: Die Lösung des Buches zählt fälschlich einen Anstieg von ΔP zu den Verschlussursachen (siehe Erratum)."
    },
    "stem": {
-    "fr": "Un vaisseau musculo-élastique possède un rayon d'équilibre non nul. Le risque d'occlusion apparaît si :",
-    "en": "A musculo-elastic vessel has a non-zero equilibrium radius. A risk of occlusion appears if:",
-    "de": "Ein muskulär-elastisches Gefäß hat einen von null verschiedenen Gleichgewichtsradius. Verschlussgefahr entsteht, wenn:"
+    "fr": "Sur le diagramme tension-rayon d'une artériole musculaire, la droite de Laplace coupe actuellement la courbe de la paroi. On peut dire que :",
+    "en": "On the tension-radius diagram of a muscular arteriole, the Laplace line currently crosses the wall curve. One can say that:",
+    "de": "Im Spannungs-Radius-Diagramm einer muskulären Arteriole schneidet die Laplace-Gerade derzeit die Wandkurve. Man kann sagen:"
    },
    "options": [
     {
-     "fr": "le tonus vasomoteur augmente à pression transmurale constante",
-     "en": "vasomotor tone rises at constant transmural pressure",
-     "de": "der Gefäßtonus bei konstantem transmuralem Druck steigt"
+     "fr": "une vasoconstriction intense, qui relève le palier de tonus, peut supprimer l'intersection et fermer le vaisseau",
+     "en": "intense vasoconstriction, which raises the tone plateau, can remove the intersection and close the vessel",
+     "de": "eine starke Vasokonstriktion, die das Tonusplateau anhebt, kann den Schnittpunkt beseitigen und das Gefäß verschließen"
     },
     {
-     "fr": "le tonus vasomoteur diminue à pression transmurale constante",
-     "en": "vasomotor tone falls at constant transmural pressure",
-     "de": "der Gefäßtonus bei konstantem transmuralem Druck sinkt"
+     "fr": "une chute de la pression transmurale (hémorragie) aplatit la droite et expose au collapsus du vaisseau",
+     "en": "a fall in transmural pressure (haemorrhage) flattens the line and exposes the vessel to collapse",
+     "de": "ein Abfall des transmuralen Drucks (Blutung) flacht die Gerade ab und gefährdet das Gefäß, zu kollabieren"
     },
     {
-     "fr": "la pression transmurale diminue sans changement de la paroi",
-     "en": "transmural pressure falls with no change in the wall",
-     "de": "der transmurale Druck bei unveränderter Wand sinkt"
+     "fr": "une poussée hypertensive redresse la droite : le rayon d'équilibre augmente",
+     "en": "a hypertensive surge steepens the line: the equilibrium radius increases",
+     "de": "ein Blutdruckanstieg macht die Gerade steiler: Der Gleichgewichtsradius nimmt zu"
     },
     {
-     "fr": "la pression transmurale augmente sans changement de la paroi",
-     "en": "transmural pressure rises with no change in the wall",
-     "de": "der transmurale Druck bei unveränderter Wand steigt"
+     "fr": "un vasodilatateur abaisse le palier et rapproche le vaisseau de la fermeture",
+     "en": "a vasodilator lowers the plateau and brings the vessel closer to closure",
+     "de": "ein Vasodilatator senkt das Plateau und bringt das Gefäß näher an den Verschluss"
     },
     {
-     "fr": "la proportion d'élastine augmente",
-     "en": "the proportion of elastin increases",
-     "de": "der Elastinanteil zunimmt"
+     "fr": "la pente de la droite de Laplace est égale au rayon du vaisseau",
+     "en": "the slope of the Laplace line equals the vessel radius",
+     "de": "die Steigung der Laplace-Geraden ist gleich dem Gefäßradius"
     }
    ],
    "correct": [
     0,
+    1,
     2
    ],
    "why": [
     {
-     "fr": "Le palier de la courbe monte au-dessus de la droite de Laplace.",
-     "en": "The plateau of the curve rises above the Laplace line.",
-     "de": "Das Plateau der Kurve steigt über die Laplace-Gerade."
+     "fr": "Si le palier passe au-dessus de la droite, il n'y a plus de rayon d'équilibre.",
+     "en": "If the plateau rises above the line, there is no equilibrium radius any more.",
+     "de": "Liegt das Plateau über der Geraden, gibt es keinen Gleichgewichtsradius mehr."
     },
     {
-     "fr": "La courbe descend : l'intersection est encore plus sûre.",
-     "en": "The curve moves down: the intersection is even safer.",
-     "de": "Die Kurve sinkt: Der Schnittpunkt ist noch sicherer."
+     "fr": "Une droite moins inclinée peut passer sous le palier : c'est la pression critique de fermeture.",
+     "en": "A less steep line can pass below the plateau: this is the critical closing pressure.",
+     "de": "Eine flachere Gerade kann unter dem Plateau verlaufen: Das ist der kritische Verschlussdruck."
     },
     {
-     "fr": "La droite s'aplatit et finit par passer sous le palier.",
-     "en": "The line flattens and ends up passing below the plateau.",
-     "de": "Die Gerade wird flacher und verläuft schließlich unter dem Plateau."
+     "fr": "Une droite plus raide coupe la courbe plus à droite, donc à un rayon plus grand.",
+     "en": "A steeper line crosses the curve further right, i.e. at a larger radius.",
+     "de": "Eine steilere Gerade schneidet die Kurve weiter rechts, also bei größerem Radius."
     },
     {
-     "fr": "La droite se redresse : le vaisseau s'élargit.",
-     "en": "The line steepens: the vessel widens.",
-     "de": "Die Gerade wird steiler: Das Gefäß weitet sich."
+     "fr": "Abaisser le palier rend l'intersection encore plus sûre.",
+     "en": "Lowering the plateau makes the intersection even safer.",
+     "de": "Ein niedrigeres Plateau macht den Schnittpunkt noch sicherer."
     },
     {
-     "fr": "La paroi devient plus souple, le rayon d'équilibre persiste.",
-     "en": "The wall becomes more supple, the equilibrium radius persists.",
-     "de": "Die Wand wird nachgiebiger, der Gleichgewichtsradius bleibt bestehen."
+     "fr": "T = ΔP × r : la pente est la pression transmurale ΔP.",
+     "en": "T = ΔP × r: the slope is the transmural pressure ΔP.",
+     "de": "T = ΔP × r: Die Steigung ist der transmurale Druck ΔP."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "paces-qcm-17-0017",
@@ -2365,6 +2392,370 @@
      }
     }
    ]
+  },
+  {
+   "id": "paces-qcm-17-0019",
+   "chapter": {
+    "fr": "Types de fluides et statique : la loi de Pascal",
+    "en": "Types of fluids and statics: Pascal's law",
+    "de": "Arten von Fluiden und Statik: das Pascal-Gesetz"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "stem": {
+    "fr": "À propos des fluides :",
+    "en": "About fluids:",
+    "de": "Zu Fluiden:"
+   },
+   "options": [
+    {
+     "fr": "Un gaz enfermé dans une seringue bouchée peut être comprimé en enfonçant le piston.",
+     "en": "A gas trapped in a sealed syringe can be compressed by pushing the plunger.",
+     "de": "Ein Gas in einer verschlossenen Spritze lässt sich durch Eindrücken des Kolbens komprimieren."
+    },
+    {
+     "fr": "Lorsqu'un liquide réel s'écoule, une partie de son énergie est convertie en chaleur.",
+     "en": "When a real liquid flows, part of its energy is converted into heat.",
+     "de": "Wenn eine reale Flüssigkeit strömt, wird ein Teil ihrer Energie in Wärme umgewandelt."
+    },
+    {
+     "fr": "Un fluide parfait ne peut pas être immobile.",
+     "en": "A perfect fluid cannot be at rest.",
+     "de": "Ein ideales Fluid kann nicht in Ruhe sein."
+    },
+    {
+     "fr": "Le sang immobile dans un tube fermé peut être traité comme un fluide parfait pour calculer les pressions.",
+     "en": "Blood at rest in a closed tube can be treated as a perfect fluid to compute pressures.",
+     "de": "Ruhendes Blut in einem geschlossenen Rohr kann zur Druckberechnung als ideales Fluid behandelt werden."
+    },
+    {
+     "fr": "Un débit volumique s'exprime en m²·s⁻¹.",
+     "en": "A volume flow rate is expressed in m²·s⁻¹.",
+     "de": "Ein Volumenstrom wird in m²·s⁻¹ angegeben."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Les gaz sont compressibles.",
+     "en": "Gases are compressible.",
+     "de": "Gase sind kompressibel."
+    },
+    {
+     "fr": "Les frottements visqueux dissipent de l'énergie sous forme de chaleur.",
+     "en": "Viscous friction dissipates energy as heat.",
+     "de": "Viskose Reibung wandelt Energie in Wärme um."
+    },
+    {
+     "fr": "Un fluide parfait peut être au repos ; il n'a simplement pas de viscosité.",
+     "en": "A perfect fluid can be at rest; it simply has no viscosity.",
+     "de": "Ein ideales Fluid kann ruhen; es hat lediglich keine Viskosität."
+    },
+    {
+     "fr": "Sans mouvement, la viscosité n'intervient pas.",
+     "en": "Without motion, viscosity plays no role.",
+     "de": "Ohne Bewegung spielt die Viskosität keine Rolle."
+    },
+    {
+     "fr": "Un débit est un volume par unité de temps : m³·s⁻¹ (L³·T⁻¹).",
+     "en": "A flow rate is a volume per unit time: m³·s⁻¹ (L³·T⁻¹).",
+     "de": "Ein Volumenstrom ist Volumen pro Zeit: m³·s⁻¹ (L³·T⁻¹)."
+    }
+   ],
+   "derived": true,
+   "explain": {
+    "fr": "Gaz et liquides sont des fluides ; seul le fluide réel en mouvement perd de l'énergie par frottement. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Gases and liquids are fluids; only a real fluid in motion loses energy through friction. Answer derived from the course (no correction in the book).",
+    "de": "Gase und Flüssigkeiten sind Fluide; nur ein strömendes reales Fluid verliert durch Reibung Energie. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-17-0020",
+   "chapter": {
+    "fr": "Continuité et théorème de Bernoulli",
+    "en": "Continuity and Bernoulli's theorem",
+    "de": "Kontinuität und Bernoulli-Satz"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "prompt": {
+    "fr": "Le sang circule à 0,2 m·s⁻¹ dans une artère de 10 mm de diamètre, qui se rétrécit ensuite à 4 mm de diamètre. Quelle est la vitesse moyenne dans le rétrécissement ?",
+    "en": "Blood flows at 0.2 m·s⁻¹ in an artery 10 mm in diameter, which then narrows to 4 mm in diameter. What is the mean velocity in the narrowing?",
+    "de": "Blut fließt mit 0,2 m·s⁻¹ in einer Arterie von 10 mm Durchmesser, die sich dann auf 4 mm Durchmesser verengt. Wie groß ist die mittlere Geschwindigkeit in der Engstelle?"
+   },
+   "answer": 1.25,
+   "unit": "m/s",
+   "tol": 0.02,
+   "steps": {
+    "fr": "S₁ v₁ = S₂ v₂, donc v₂ = v₁ × (d₁/d₂)² = 0,2 × (10/4)² = 0,2 × 6,25 = 1,25 m·s⁻¹.",
+    "en": "S₁ v₁ = S₂ v₂, so v₂ = v₁ × (d₁/d₂)² = 0.2 × (10/4)² = 0.2 × 6.25 = 1.25 m·s⁻¹.",
+    "de": "S₁ v₁ = S₂ v₂, also v₂ = v₁ × (d₁/d₂)² = 0,2 × (10/4)² = 0,2 × 6,25 = 1,25 m·s⁻¹."
+   },
+   "derived": true,
+   "explain": {
+    "fr": "Le débit se conserve : la vitesse varie comme l'inverse du carré du diamètre. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Flow is conserved: velocity varies as the inverse square of the diameter. Answer derived from the course (no correction in the book).",
+    "de": "Der Volumenstrom bleibt erhalten: Die Geschwindigkeit ändert sich mit dem Kehrwert des Durchmesserquadrats. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-17-0021",
+   "chapter": {
+    "fr": "Continuité et théorème de Bernoulli",
+    "en": "Continuity and Bernoulli's theorem",
+    "de": "Kontinuität und Bernoulli-Satz"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "prompt": {
+    "fr": "Avec une sonde de Pitot (un tube face au courant, un tube perpendiculaire), la différence de niveau du liquide dans les deux tubes est de 5 cm. Quelle est la vitesse de l'écoulement ? (g = 10 m·s⁻², conditions de Bernoulli)",
+    "en": "With a Pitot probe (one tube facing the stream, one perpendicular), the liquid levels in the two tubes differ by 5 cm. What is the flow velocity? (g = 10 m·s⁻², Bernoulli conditions)",
+    "de": "Bei einer Pitot-Sonde (ein Rohr gegen die Strömung, eines senkrecht dazu) unterscheiden sich die Flüssigkeitsspiegel um 5 cm. Wie groß ist die Strömungsgeschwindigkeit? (g = 10 m·s⁻², Bernoulli-Bedingungen)"
+   },
+   "answer": 1.0,
+   "unit": "m/s",
+   "tol": 0.02,
+   "steps": {
+    "fr": "v = √(2 g Δh) = √(2 × 10 × 0,05) = √1 = 1 m·s⁻¹.",
+    "en": "v = √(2 g Δh) = √(2 × 10 × 0.05) = √1 = 1 m·s⁻¹.",
+    "de": "v = √(2 g Δh) = √(2 × 10 × 0,05) = √1 = 1 m·s⁻¹."
+   },
+   "derived": true,
+   "explain": {
+    "fr": "La dénivellation des deux tubes mesure la pression cinétique ½ρv² = ρ g Δh. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The height difference of the two tubes measures the kinetic pressure ½ρv² = ρ g Δh. Answer derived from the course (no correction in the book).",
+    "de": "Der Höhenunterschied der beiden Rohre misst den Staudruck ½ρv² = ρ g Δh. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-17-0022",
+   "chapter": {
+    "fr": "La paroi des vaisseaux : loi de Laplace et diagramme tension-rayon",
+    "en": "The vessel wall: Laplace's law and the tension-radius diagram",
+    "de": "Die Gefäßwand: Laplace-Gesetz und Spannungs-Radius-Diagramm"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "stem": {
+    "fr": "Un patient de 80 ans a une aorte plus rigide qu'à 20 ans. À propos des propriétés mécaniques des artères :",
+    "en": "An 80-year-old patient has a stiffer aorta than at 20. About the mechanical properties of arteries:",
+    "de": "Ein 80-jähriger Patient hat eine steifere Aorta als mit 20 Jahren. Zu den mechanischen Eigenschaften der Arterien:"
+   },
+   "options": [
+    {
+     "fr": "L'aorte amortit moins bien l'éjection systolique, car elle stocke moins d'énergie élastique.",
+     "en": "The aorta damps systolic ejection less well, because it stores less elastic energy.",
+     "de": "Die Aorta dämpft den systolischen Auswurf schlechter, weil sie weniger elastische Energie speichert."
+    },
+    {
+     "fr": "La perte de distensibilité avec l'âge est un phénomène normal.",
+     "en": "Loss of distensibility with age is a normal phenomenon.",
+     "de": "Der Verlust an Dehnbarkeit mit dem Alter ist ein normaler Vorgang."
+    },
+    {
+     "fr": "À pression transmurale égale, un vaisseau de rayon double supporte une tension pariétale quadruple.",
+     "en": "At equal transmural pressure, a vessel with twice the radius bears four times the wall tension.",
+     "de": "Bei gleichem transmuralem Druck trägt ein Gefäß mit doppeltem Radius die vierfache Wandspannung."
+    },
+    {
+     "fr": "L'artère pulmonaire, soumise à des pressions plus basses, est plus distensible que l'aorte.",
+     "en": "The pulmonary artery, exposed to lower pressures, is more distensible than the aorta.",
+     "de": "Die Pulmonalarterie, die niedrigeren Drücken ausgesetzt ist, ist dehnbarer als die Aorta."
+    },
+    {
+     "fr": "À rayon égal, la tension pariétale est proportionnelle à la pression transmurale.",
+     "en": "At equal radius, wall tension is proportional to the transmural pressure.",
+     "de": "Bei gleichem Radius ist die Wandspannung proportional zum transmuralen Druck."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "L'élasticité permet d'emmagasiner l'énergie en systole et de la rendre en diastole.",
+     "en": "Elasticity stores energy in systole and returns it in diastole.",
+     "de": "Die Elastizität speichert Energie in der Systole und gibt sie in der Diastole zurück."
+    },
+    {
+     "fr": "Les artères se rigidifient avec l'âge.",
+     "en": "Arteries stiffen with age.",
+     "de": "Arterien werden mit dem Alter steifer."
+    },
+    {
+     "fr": "T = ΔP × r : la tension double seulement (rayon à la puissance 1).",
+     "en": "T = ΔP × r: tension only doubles (radius to the first power).",
+     "de": "T = ΔP × r: Die Spannung verdoppelt sich nur (Radius in erster Potenz)."
+    },
+    {
+     "fr": "C'est un vaisseau à basse pression, plus souple que l'aorte.",
+     "en": "It is a low-pressure vessel, more compliant than the aorta.",
+     "de": "Es ist ein Niederdruckgefäß, nachgiebiger als die Aorta."
+    },
+    {
+     "fr": "T = ΔP × r.",
+     "en": "T = ΔP × r.",
+     "de": "T = ΔP × r."
+    }
+   ],
+   "derived": true,
+   "explain": {
+    "fr": "Les grosses artères sont des réservoirs élastiques dont la souplesse diminue avec l'âge ; Laplace relie tension, pression et rayon. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Large arteries are elastic reservoirs whose compliance decreases with age; Laplace links tension, pressure and radius. Answer derived from the course (no correction in the book).",
+    "de": "Die großen Arterien sind elastische Speicher, deren Dehnbarkeit mit dem Alter abnimmt; Laplace verknüpft Spannung, Druck und Radius. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-17-0023",
+   "chapter": {
+    "fr": "Continuité et théorème de Bernoulli",
+    "en": "Continuity and Bernoulli's theorem",
+    "de": "Kontinuität und Bernoulli-Satz"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Une carotide (assimilée à un tuyau horizontal, sang supposé fluide parfait) présente une plaque qui réduit localement sa section de moitié. Au niveau de la plaque :",
+    "en": "A carotid artery (treated as a horizontal pipe, blood assumed to be a perfect fluid) has a plaque that locally halves its cross-section. At the plaque:",
+    "de": "Eine Karotis (als waagerechtes Rohr betrachtet, Blut als ideales Fluid angenommen) hat eine Plaque, die ihren Querschnitt lokal halbiert. Im Bereich der Plaque:"
+   },
+   "options": [
+    {
+     "fr": "la vitesse moyenne double",
+     "en": "mean velocity doubles",
+     "de": "verdoppelt sich die mittlere Geschwindigkeit"
+    },
+    {
+     "fr": "la pression cinétique est multipliée par 4",
+     "en": "kinetic pressure is multiplied by 4",
+     "de": "vervierfacht sich der Staudruck"
+    },
+    {
+     "fr": "la pression latérale baisse",
+     "en": "lateral pressure falls",
+     "de": "sinkt der Seitendruck"
+    },
+    {
+     "fr": "le débit diminue de moitié",
+     "en": "flow rate is halved",
+     "de": "halbiert sich der Volumenstrom"
+    },
+    {
+     "fr": "la baisse de pression latérale s'explique par la loi de Poiseuille",
+     "en": "the fall in lateral pressure is explained by Poiseuille's law",
+     "de": "erklärt sich der Abfall des Seitendrucks durch das Hagen-Poiseuille-Gesetz"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "S × v constant : section divisée par 2, vitesse multipliée par 2.",
+     "en": "S × v constant: section halved, velocity doubled.",
+     "de": "S × v konstant: Querschnitt halbiert, Geschwindigkeit verdoppelt."
+    },
+    {
+     "fr": "½ρv² varie comme v² : 2² = 4.",
+     "en": "½ρv² varies as v²: 2² = 4.",
+     "de": "½ρv² ändert sich mit v²: 2² = 4."
+    },
+    {
+     "fr": "La charge se conserve : si ½ρv² monte, P baisse.",
+     "en": "Head is conserved: if ½ρv² rises, P falls.",
+     "de": "Der Gesamtdruck bleibt erhalten: Steigt ½ρv², sinkt P."
+    },
+    {
+     "fr": "Le débit est le même dans toutes les sections.",
+     "en": "Flow rate is the same in every section.",
+     "de": "Der Volumenstrom ist in allen Querschnitten gleich."
+    },
+    {
+     "fr": "Un fluide parfait n'a pas de viscosité : c'est Bernoulli avec la continuité qui s'applique.",
+     "en": "A perfect fluid has no viscosity: Bernoulli together with continuity applies.",
+     "de": "Ein ideales Fluid hat keine Viskosität: Es gelten Bernoulli und Kontinuität."
+    }
+   ],
+   "derived": true,
+   "explain": {
+    "fr": "Sténose d'un fluide parfait : le débit et la charge se conservent, la vitesse monte, la pression latérale baisse (effet Venturi). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Stenosis with a perfect fluid: flow and head are conserved, velocity rises, lateral pressure falls (Venturi effect). Answer derived from the course (no correction in the book).",
+    "de": "Stenose bei idealem Fluid: Volumenstrom und Gesamtdruck bleiben erhalten, die Geschwindigkeit steigt, der Seitendruck sinkt (Venturi-Effekt). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-17-0024",
+   "chapter": {
+    "fr": "Régimes d'écoulement et nombre de Reynolds",
+    "en": "Flow regimes and the Reynolds number",
+    "de": "Strömungsformen und Reynolds-Zahl"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "prompt": {
+    "fr": "En amont d'une sténose artérielle, le diamètre est de 9 mm et la vitesse de 0,2 m·s⁻¹. Dans la sténose, la vitesse atteint 1,8 m·s⁻¹. Calculez le nombre de Reynolds dans la sténose (ρ = 10³ kg·m⁻³, η = 4 × 10⁻³ Pa·s).",
+    "en": "Upstream of an arterial stenosis, the diameter is 9 mm and the velocity 0.2 m·s⁻¹. In the stenosis, velocity reaches 1.8 m·s⁻¹. Compute the Reynolds number in the stenosis (ρ = 10³ kg·m⁻³, η = 4 × 10⁻³ Pa·s).",
+    "de": "Vor einer arteriellen Stenose beträgt der Durchmesser 9 mm und die Geschwindigkeit 0,2 m·s⁻¹. In der Stenose erreicht die Geschwindigkeit 1,8 m·s⁻¹. Berechnen Sie die Reynolds-Zahl in der Stenose (ρ = 10³ kg·m⁻³, η = 4 × 10⁻³ Pa·s)."
+   },
+   "answer": 1350,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Vitesse × 9, donc section ÷ 9 et diamètre ÷ 3 : d = 3 mm. Re = ρ v d / η = 1000 × 1,8 × 0,003 / 0,004 = 1350.",
+    "en": "Velocity × 9, so section ÷ 9 and diameter ÷ 3: d = 3 mm. Re = ρ v d / η = 1000 × 1.8 × 0.003 / 0.004 = 1350.",
+    "de": "Geschwindigkeit × 9, also Querschnitt ÷ 9 und Durchmesser ÷ 3: d = 3 mm. Re = ρ v d / η = 1000 × 1,8 × 0,003 / 0,004 = 1350."
+   },
+   "derived": true,
+   "explain": {
+    "fr": "Re = 1350 < 2000 : pas de souffle au repos ; si le débit double à l'effort, Re ≈ 2700 entre dans la zone instable et un souffle peut apparaître. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Re = 1350 < 2000: no murmur at rest; if flow doubles on exertion, Re ≈ 2700 enters the unstable zone and a murmur may appear. Answer derived from the course (no correction in the book).",
+    "de": "Re = 1350 < 2000: kein Geräusch in Ruhe; verdoppelt sich der Fluss bei Belastung, liegt Re ≈ 2700 im instabilen Bereich, und ein Geräusch kann auftreten. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
+  },
+  {
+   "id": "paces-qcm-17-0025",
+   "chapter": {
+    "fr": "Types de fluides et statique : la loi de Pascal",
+    "en": "Types of fluids and statics: Pascal's law",
+    "de": "Arten von Fluiden und Statik: das Pascal-Gesetz"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "prompt": {
+    "fr": "Un tube en U contient de l'eau (ρ = 1000 kg·m⁻³). Dans une branche, on verse une colonne d'huile non miscible de 20 cm (ρ = 850 kg·m⁻³). De combien de centimètres la surface libre de l'huile dépasse-t-elle celle de l'eau dans l'autre branche ?",
+    "en": "A U-tube contains water (ρ = 1000 kg·m⁻³). In one limb, a 20 cm column of immiscible oil (ρ = 850 kg·m⁻³) is poured. By how many centimetres does the free surface of the oil stand above that of the water in the other limb?",
+    "de": "Ein U-Rohr enthält Wasser (ρ = 1000 kg·m⁻³). In einen Schenkel gießt man eine 20 cm hohe Säule nicht mischbaren Öls (ρ = 850 kg·m⁻³). Um wie viele Zentimeter liegt die freie Öloberfläche höher als die Wasseroberfläche im anderen Schenkel?"
+   },
+   "answer": 3,
+   "unit": "cm",
+   "tol": 0.02,
+   "steps": {
+    "fr": "850 × 20 = 1000 × h, donc l'eau monte de h = 17 cm au-dessus de l'interface. Écart des surfaces : 20 − 17 = 3 cm.",
+    "en": "850 × 20 = 1000 × h, so the water rises h = 17 cm above the interface. Difference between surfaces: 20 − 17 = 3 cm.",
+    "de": "850 × 20 = 1000 × h, also steigt das Wasser h = 17 cm über die Grenzfläche. Unterschied der Oberflächen: 20 − 17 = 3 cm."
+   },
+   "derived": true,
+   "explain": {
+    "fr": "On égalise les pressions sur l'horizontale de l'interface, dans l'eau : ρ_huile × h_huile = ρ_eau × h_eau. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Equalise pressures on the horizontal through the interface, in the water: ρ_oil × h_oil = ρ_water × h_water. Answer derived from the course (no correction in the book).",
+    "de": "Man setzt die Drücke auf der Waagerechten durch die Grenzfläche im Wasser gleich: ρ_Öl × h_Öl = ρ_Wasser × h_Wasser. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   }
   }
  ]
 }

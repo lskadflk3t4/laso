@@ -1,6 +1,6 @@
 # Errata — errors found in the source documents
 
-**1758 problems** in total: **642** in **82 of the 83 course documents** and **1116** in **165 of the 176 reference-book chapters**.
+**1976 problems** in total: **642** in **82 of the 83 course documents** and **1334** in **172 of the 177 reference-book chapters**.
 
 In the app, each erratum appears at the place it occurs in the chapter (⚠ box), on the document's *Errata* tab and on the global *Errata* page. Drill questions follow the correct version; where a question keeps the source's wording, its explanation says so. Wrong answer keys were corrected.
 
@@ -1162,12 +1162,12 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Capsule 6 A2 et QCM 5E – IC95 % | Imprecise | IC95 % = intervalle où il y a 95 % de chances de trouver la vraie valeur du RR (compté vrai). | En toute rigueur, la méthode produit des intervalles contenant la vraie valeur dans 95 % des répétitions. |
 | Capsule 6 B – exemple mort subite | Factual error | RR = 3,08 ; FE = 0,68 ; FA = 0,21 %. | 0,4 % / 0,1333 % = 3,00 ; FE ≈ 0,67 ; FA ≈ 0,20 % (l’OR = 3,01 est juste). |
 
-# Part 2 — Reference books (1116: 490 × imprecise, 308 × factual error, 230 × inconsistency, 88 × wrong answer key)
+# Part 2 — Reference books (1334: 605 × imprecise, 336 × factual error, 265 × inconsistency, 128 × wrong answer key)
 
 ## Biologie cellulaire UE2 (Favro & Nicolle)
 
 ### Introduction à la cellule
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 5 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1176,6 +1176,8 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 1, §3 et Tableau 3.1 | Imprecise | Les bactéries n'auraient pas de cytosquelette. | Elles n'ont pas le cytosquelette eucaryote, mais possèdent des protéines homologues (FtsZ de type tubuline, MreB de type actine, crescentine) qui forment des filaments. |
 | Partie 1, §2.1 Généralités | Imprecise | Le métabolisme des eucaryotes est présenté comme aérobie. | La plupart sont aérobies, mais des levures fermentent et certains protistes sont anaérobies. |
 | Partie 1, §2.1 Remarques | Imprecise | Un adulte compterait 10¹⁴ cellules. | Les estimations récentes donnent environ 3 × 10¹³ cellules humaines ; 10¹⁴ correspond plutôt à l'ordre de grandeur cellules + bactéries du microbiote. |
+| Partie 1, §3 Particularités des bactéries | Imprecise | Le génome bactérien serait toujours un seul chromosome circulaire. | C'est le cas général, mais certaines bactéries ont deux chromosomes (Vibrio cholerae) ou un chromosome linéaire (Borrelia burgdorferi). |
+| Partie 1, §4.1 Structure des virus et Fig. 4.1 | Inconsistency | Les virus mesureraient en général 10 à 100 nm, les plus grands restant plus petits que les petites bactéries. | La figure du VIH du livre indique elle-même 90–120 nm ; la plupart des virus font environ 20–300 nm et les virus géants (jusqu'à ≈ 1 µm) dépassent certaines petites bactéries. |
 
 ### La membrane plasmique
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 7 errata*
@@ -1183,15 +1185,15 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Partie 2, §8 Cholestérol | Imprecise | Le cholestérol serait absent des membranes d'organites et servirait de marqueur spécifique de la membrane plasmique. | RE, Golgi, endosomes et lysosomes contiennent du cholestérol (moins que la membrane plasmique) ; seules les membranes mitochondriales en sont très pauvres. |
-| Partie 2, §7 Fig. 7.2 vs §8 | Inconsistency | Le texte donne ≈ 25 % de cholestérol parmi les lipides, la figure de répartition une proportion bien plus élevée. | La proportion varie selon la membrane étudiée (jusqu'à près de 1 cholestérol pour 1 phospholipide dans le globule rouge) ; il faut préciser la référence et l'unité (masse ou moles). |
 | Partie 2, §9 d) Mouvements des lipides | Imprecise | Le flip-flop nécessiterait des flippases consommant de l'ATP. | Les flippases/floppases sont ATP-dépendantes, mais les scramblases catalysent un flip-flop bidirectionnel sans ATP. |
 | Partie 2, §11 Généralités | Imprecise | 10 % des phospholipides seraient glycosylés. | Les glycolipides de la membrane plasmique sont surtout des sphingoglycolipides sans phosphate ; ce sont des lipides glycosylés, pas des phospholipides glycosylés. |
 | Partie 2, Corrigé QCM 1 | Inconsistency | La justification affirme que l'épaisseur de la membrane est constante d'un type cellulaire à l'autre. | Le cours lui-même indique qu'elle varie (radeaux lipidiques). L'item E est faux surtout à cause de l'unité : 7,5 nm et non 7,5 µm. |
-| Partie 2, Corrigé QCM 13 | Wrong answer key | La justification dit que l'osmose ne fait intervenir aucun canal. | L'eau traverse en grande partie par les aquaporines (canaux à eau). L'item reste faux car il parle de canaux ioniques, mais la justification est erronée. |
+| Partie 2, Corrigé QCM 13 | Factual error | La justification dit que l'osmose ne fait intervenir aucun canal. | L'eau traverse en grande partie par les aquaporines (canaux à eau). L'item reste faux car il parle de canaux ioniques, mais la justification est erronée. |
 | Partie 2, Corrigé QCM 13 | Imprecise | Le fonctionnement des canaux ioniques est présenté comme dépendant du potentiel de membrane. | Seuls les canaux voltage-dépendants le sont ; beaucoup sont activés par un ligand ou sont des canaux de fuite toujours ouverts. |
+| Partie 2, §11.2 a) Groupes sanguins | Imprecise | Groupe A = fucose + galactosamine, groupe B = fucose + galactose, sucres portés par des glycolipides. | Le fucose fait partie de l'antigène H commun (groupe O compris) ; le sucre spécifique est la N-acétylgalactosamine (A) ou le galactose (B), sur glycolipides et glycoprotéines. |
 
 ### Le cytosquelette
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 8 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1199,25 +1201,32 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 3, §21 2. Cils et flagelles | Factual error | Le microtubule B des doublets aurait 9 protofilaments. | Le tubule B en compte 10 à 11 ; il partage une partie de la paroi du tubule A (13 protofilaments). |
 | Partie 3, §21 1.b) Fonctions du centrosome | Factual error | Le fuseau se dupliquerait pendant la phase S. | C'est le centrosome (paire de centrioles) qui se duplique en phase S ; le fuseau se forme en prophase. |
 | Partie 3, §21 1.a) Centriole | Imprecise | Le microtubule C serait relié au microtubule A du (même) triplet. | Le lien A–C relie le tubule A d'un triplet au tubule C du triplet voisin. |
-| Partie 3, §19 Myosines | Imprecise | La phosphorylation serait indispensable à l'activation des myosines et à l'assemblage de la myosine II. | Vrai pour la myosine II lisse et non musculaire ; dans le muscle squelettique, les filaments épais sont permanents et la régulation passe par Ca²⁺–troponine. |
+| Partie 3, §19 Myosines et Corrigé QCM 7 B | Imprecise | La phosphorylation serait indispensable à l'activation des myosines et à l'assemblage de la myosine II (filaments épais du sarcomère dits faits de myosine II phosphorylée). | Vrai pour la myosine II lisse et non musculaire ; dans le muscle squelettique, les filaments épais sont permanents et la régulation passe par Ca²⁺–troponine. |
 | Partie 3, §17 2. Thymosine | Imprecise | La thymosine inhiberait la nucléation spontanée. | La thymosine β4 séquestre l'actine G monomérique ; la baisse de nucléation en est une conséquence. |
 | Partie 3, §23 Remarque virus | Imprecise | EBV et papillomavirus provoqueraient mononucléose et cancer de l'utérus en ciblant les FI. | La transformation par HPV dépend surtout des oncoprotéines E6/E7 (p53, Rb) et concerne le col utérin ; l'atteinte des kératines (E1^E4) est un phénomène associé. |
 | Partie 3, §24 et Corrigé QCM 16 A | Wrong answer key | Les lamines seraient présentes dans le noyau de toutes les cellules eucaryotes (item compté juste). | Les lamines sont propres aux métazoaires ; levures et plantes n'en ont pas. L'item devrait être nuancé (« des cellules animales »). |
+| Partie 3, §19 et Corrigé QCM 6 D | Factual error | Les myosines I et V n'auraient qu'une seule tête. | La myosine I a bien une seule tête, mais la myosine V est un dimère à deux têtes qui avance pas à pas sur l'actine ; elle reste non filamentaire. |
+| Partie 3, §21 2. Cils (bras radiaire) | Imprecise | Les bras radiaires seraient faits de protéines non encore caractérisées. | Dépassé : une vingtaine de protéines des rayons radiaires (RSP) sont identifiées ; ils relient les doublets à la gaine centrale et régulent le battement. |
+| Partie 3, §24 Récapitulatif | Imprecise | La famille des gènes de FI compterait environ 50 membres. | Chez l'humain, on recense environ 70 gènes de FI (dont plus de 50 kératines) ; les 6 classes restent valables. |
 
 ### Le système endomembranaire
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 13 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Partie 4, §34 Note (Fig. 34.2) et Corrigé QCM 12 E | Wrong answer key | L'exocytose constitutive TGN → membrane utiliserait des vésicules COP I (item E compté juste). | COP I sert au transport rétrograde Golgi → RE et intra-Golgi ; il n'intervient pas dans l'exocytose constitutive. L'item E devrait être faux (ou n'être vrai que pour la clathrine de l'exocytose régulée). |
 | Partie 4, §33 3.b) Protéolyse | Factual error | Le peptide CLIP du CMH II serait coupé par des protéases du Golgi. | La chaîne invariante est dégradée en CLIP dans les compartiments endo-lysosomaux (MIIC), puis HLA-DM échange CLIP contre le peptide antigénique. |
-| Partie 4, §34 a) Dynamine (et QCM 13 D) | Imprecise | La dynamine « faciliterait la fusion » au col et serait une protéine G monomérique. | La dynamine assure la fission du col ; c'est une grande GTPase oligomérique, pas une petite protéine G monomérique. |
+| Partie 4, §34 a) Dynamine (et QCM 13 D) | Imprecise | La dynamine serait une protéine G monomérique (QCM 13 D compté juste) qui « facilite la fusion » au col. | C'est une grande GTPase oligomérique, pas une petite protéine G monomérique ; la « fusion » du col correspond à la fission qui détache la vésicule. |
 | Partie 4, §34 a) ARF | Imprecise | ARF s'insérerait dans la membrane du RE grâce à son acide gras. | ARF1 (myristoylé) agit surtout sur le Golgi, le TGN et les endosomes ; la GTPase du RE est Sar1. |
 | Partie 4, §34 c) Exemple 2 | Imprecise | Le récepteur du M6P reviendrait au Golgi dans des vésicules recouvertes de clathrine. | Le recyclage endosome → TGN dépend principalement du rétromère. |
 | Partie 4, §30 Classification des endosomes | Imprecise | pH ≈ 7,4 pour l'endosome précoce, 6,5 pour l'endosome tardif. | Valeurs usuelles : endosome précoce ≈ 6,0–6,5, tardif ≈ 5,0–5,5, lysosome ≈ 4,5–5. |
 | Partie 4, §31 b) Autophagie | Imprecise | La vacuole autophagique naîtrait d'une citerne en continuité avec le TGN. | Le phagophore se forme principalement au contact du RE (omégasome), avec des apports membranaires multiples. |
-| Partie 4, §29 Description de l'AG | Imprecise | ERGIC = réseau cis-golgien ; un seul dictyosome chez l'animal. | L'ERGIC est un compartiment distinct en amont du CGN ; chez les mammifères, de nombreuses piles forment un ruban golgien. |
+| Partie 4, §29 Description de l'AG et Corrigé QCM 4 A | Imprecise | ERGIC = réseau cis-golgien ; un seul dictyosome chez l'animal. | L'ERGIC est un compartiment distinct en amont du CGN ; chez les mammifères, de nombreuses piles forment un ruban golgien. |
 | Partie 4, Corrigé QCM 16 D | Inconsistency | La correction écrit « Ran-GDP est soluble ». | Il s'agit de Rab (Rab-GDP soluble, Rab-GTP membranaire) ; Ran est la GTPase du transport nucléaire. |
+| Partie 4, §32 Translocation (début) | Imprecise | La synthèse de toutes les protéines commencerait dans le cytosol. | Sauf les protéines codées par l'ADN mitochondrial (13 chez l'humain), traduites dans la matrice mitochondriale. |
+| Partie 4, §34 a) Résumé COP I / clathrine | Imprecise | Dynamine et Hsp70 interviendraient aussi pour les vésicules COP I. | Elles sont propres à la clathrine ; COP I se détache sans dynamine et perd son manteau après hydrolyse du GTP d'ARF. |
+| Partie 4, Corrigé QCM 13 E | Inconsistency | Les vésicules devraient être déshabillées « avant de perdre leur revêtement ». | Sens voulu : elles perdent leur manteau avant d'être transportées sur les microtubules. |
+| Partie 4, §34 c) Exemple 1 (KDEL) | Imprecise | Les résidentes du RE iraient au Golgi pour y parfaire leur maturation. | Elles s'en échappent avec le flux vésiculaire ; le récepteur KDEL les récupère, sans rôle de maturation démontré. |
 
 ### Mitochondries et péroxysomes
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
@@ -1235,7 +1244,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Partie 5, QCM 11 | Inconsistency | Les propositions A et D sont identiques (« cytochrome c oxydase »), et le complexe III n'est pas proposé. | L'une des deux devait sans doute être la cytochrome c réductase (complexe III), qui pompe aussi des protons ; les sites de pompage sont I, III et IV. |
 
 ### Noyau interphasique
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 10 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1246,26 +1255,26 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Fiche 47, remarques | Inconsistency | Les interactions entre H1 conduiraient aux fibres de type A (11 nm). | Contradiction avec le paragraphe précédent : les interactions entre H1 forment la fibre de 30 nm (type B) ; la fibre de 11 nm est le collier de nucléosomes. |
 | Fiche 47 vs QCM 5D | Inconsistency | Le cours donne un nucléosome de 11 nm, mais la correction valide « 10 nm ». | Les deux valeurs (≈ 10–11 nm) circulent ; le cours devrait choisir une valeur et s'y tenir. |
 | Fiche 50 étape 1 (complexes d'importation) | Imprecise | Les complexes d'importation seraient formés d'importine et de Ran. | Le complexe d'import (importine + cargo NLS) se forme sans Ran ; Ran-GTP intervient dans le noyau pour le dissocier. Ran-GTP fait partie du complexe d'export. |
-| Fiche 49 (filaments cytosoliques du pore) | Imprecise | Les filaments de la face cytosolique du pore seraient des microfilaments du cytosquelette. | Ce sont des fibrilles faites de nucléoporines, propres au complexe du pore, pas des filaments d'actine. |
-| Corrigé QCM 4, item A | Wrong answer key | La justification affirme que l'acétylation des extrémités des histones nucléosomiques permet la condensation. | L'acétylation entraîne la décondensation (le cours le dit lui-même) ; l'item est faux parce que H1 n'est pas la cible concernée, pas pour cette raison. |
-| Corrigé QCM 7, item A | Wrong answer key | L'item « les petites molécules traversent par diffusion simple » est compté faux, au motif qu'elles passent par les canaux latéraux. | Le cours dit lui-même qu'elles diffusent sans énergie ; passer par les canaux latéraux est une diffusion passive. Le refus de l'item est discutable (au mieux « imprécis » : diffusion par les pores, pas à travers la bicouche). |
+| Fiche 49 (filaments cytosoliques du pore) | Imprecise | Les filaments de la face cytosolique du pore (et de la cage) seraient des microfilaments du cytosquelette. | Ce sont des fibrilles faites de nucléoporines, propres au complexe du pore, pas des filaments d'actine. |
+| Corrigé QCM 4, item A | Factual error | La justification affirme que l'acétylation des extrémités des histones nucléosomiques permet la condensation. | L'acétylation entraîne la décondensation (le cours le dit lui-même). La réponse « faux » reste juste, mais pour une autre raison : ce sont les histones nucléosomiques, et non les histones non nucléosomiques, dont l'acétylation décompacte la chromatine. |
 
 ### Jonctions cellulaires et molécules d'adhésion
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 8 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Fiche 62 §1 (structure des cadhérines) | Factual error | Les 5 à 6 répétitions de cadhérine seraient dans « le gros domaine transmembranaire ». | Elles forment le grand domaine extracellulaire ; le segment transmembranaire est une simple hélice courte. |
 | Fiche 62 §3a (cadhérines desmosomales) | Factual error | Les desmosomes sont présentés comme des jonctions cellule/matrice. | Les desmosomes sont des jonctions d'ancrage cellule/cellule ; les hémidesmosomes sont les jonctions cellule/matrice. |
-| Corrigé QCM 7, item C | Wrong answer key | La justification dit que « les connexines » sont composées de 6 protéines à 4 domaines transmembranaires. | C'est le connexon qui est fait de 6 connexines ; chaque connexine a 4 domaines transmembranaires. |
+| Corrigé QCM 7, item C | Factual error | La justification dit que « les connexines » sont composées de 6 protéines à 4 domaines transmembranaires. | C'est le connexon qui est fait de 6 connexines ; chaque connexine a 4 domaines transmembranaires. |
 | Fiche 60 §3 vs tableau récapitulatif | Inconsistency | Seules les Ig-CAM seraient Ca²⁺-indépendantes. | Le tableau du même chapitre classe le syndécane (protéoglycane membranaire) comme Ca²⁺-indépendant aussi. |
 | Fiche 64 §1 (Ig-CAM et cytosquelette) | Imprecise | Les Ig-CAM ne se lieraient pas au cytosquelette. | Certaines isoformes (N-CAM-180, ICAM-1) interagissent par leur queue cytoplasmique avec des protéines liées à l'actine (spectrine, α-actinine, ERM). |
 | Fiche 61 §2 (nombre de sous-unités) | Imprecise | 14 sous-unités α et 9 sous-unités β chez l'Homme. | Les chiffres actuels sont 18 α et 8 β (24 intégrines) ; les valeurs du cours sont anciennes. |
 | Fiche 57 §1 (connexines) | Imprecise | 14 types de connexines chez l'Homme. | Le génome humain code environ 21 connexines. |
-| Fiche 61 remarques (récepteurs β2) | Imprecise | La sous-famille β2 « appartiendrait » à trois récepteurs, dont « gp150/95 ». | C'est l'inverse : LFA-1, Mac-1 et p150,95 appartiennent à la sous-famille β2 ; le nom usuel est p150,95. |
+| Fiche 61 remarques (récepteurs β2 et β3) | Imprecise | La sous-famille β2 « appartiendrait » à trois récepteurs, dont « gp150/95 » ; le récepteur β3 des plaquettes est appelé « gpIIb ». | C'est l'inverse : LFA-1, Mac-1 et p150,95 (nom usuel) appartiennent à la sous-famille β2. Le récepteur plaquettaire est αIIbβ3 = complexe gpIIb/IIIa (gpIIb = sous-unité αIIb seule). |
+| Fiche 57 §1 (remarque sur les connexons) | Imprecise | Un connexon fait d'un seul ou de plusieurs types de connexines serait « homotypique » ou « hétérotypique ». | Nomenclature actuelle : connexon homomérique/hétéromérique ; homotypique/hétérotypique décrit un canal dont les deux connexons sont identiques/différents. |
 
 ### Matrice extracellulaire
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 8 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1275,8 +1284,9 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Fiche 68 tableau 68.1 (kératane sulfate) | Imprecise | Kératane sulfate localisé dans les poumons et les artères. | Ses localisations typiques sont la cornée, le cartilage (aggrécane) et l'os. |
 | Fiche 70 §1a (masse de la fibronectine) | Imprecise | La fibronectine serait un dimère d'environ 220 kDa. | Chaque sous-unité fait ~220–250 kDa ; le dimère dépasse 440 kDa. |
 | Fiche 69 §b (nombre de collagènes) | Imprecise | Une vingtaine de types de collagène formés à partir de 25 chaînes α. | On connaît aujourd'hui 28 types de collagène et plus de 40 chaînes α ; les chiffres du cours sont anciens. |
-| Corrigé QCM 2, item B | Wrong answer key | La justification dit que laminine et fibronectine « ne sont pas volumineuses ». | Le cours lui-même qualifie la laminine de grande taille (~850 kDa). L'item est faux car ce ne sont pas des protéines fibreuses et elles sont plus petites que collagène/élastine. |
+| Corrigé QCM 2, item B | Inconsistency | La justification dit que laminine et fibronectine « ne sont pas volumineuses ». | Le cours lui-même qualifie la laminine de grande taille (~850 kDa). L'item est faux car ce ne sont pas des protéines fibreuses et elles sont plus petites que collagène/élastine. |
 | Fiche 69 §c étape 3 (glycosylation du collagène) | Imprecise | O-glycosylation du collagène dans l'appareil de Golgi. | La glycosylation des hydroxylysines du collagène a lieu dans le RE, avant la formation de la triple hélice. |
+| Corrigé QCM 10, item A | Imprecise | Os et cartilage seraient pauvres en fibres élastiques car ils ne changent ni de taille ni de forme. | Vrai pour l'os et le cartilage hyalin ; le cartilage élastique (pavillon de l'oreille, épiglotte) est riche en fibres élastiques. |
 
 ### Communications cellulaires
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 8 errata*
@@ -1284,16 +1294,16 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Fiche 76 §2 (prostaglandines) | Factual error | Les prostaglandines activeraient, comme les stéroïdes, un récepteur intracellulaire régulant la transcription. | La plupart des prostaglandines agissent via des RCPG membranaires (EP, FP, IP, DP, TP). |
-| Fiche 77 §1 (domaines) | Inconsistency | Les récepteurs nucléaires comporteraient « 5 domaines », mais seuls A/B, C, D, E sont décrits. | La nomenclature classique compte les domaines A/B, C, D, E et F. |
-| Fiche 77 §1 + corrigé QCM 6C (NLS) | Wrong answer key | Le NLS serait situé dans le domaine E (item « NLS dans le domaine D » compté faux). | Chez les récepteurs des stéroïdes, le NLS principal est à la jonction C–D (charnière) ; un second signal peut dépendre du domaine E. L'item D n'est pas clairement faux. |
+| Fiche 77 §1 + corrigé QCM 6C (NLS) | Wrong answer key | Le NLS serait situé dans le domaine E (item « NLS dans le domaine D » compté faux). | Chez les récepteurs des stéroïdes, le NLS principal est à la jonction C–D (charnière) ; le domaine E ne porte qu'un second signal dépendant de l'hormone. L'item 6C du livre (NLS dans le domaine D) n'est donc pas franchement faux. |
 | Fiche 77 §2 + corrigé QCM 7A | Imprecise | Le récepteur libre serait cytosolique (généralisé à tous les récepteurs des stéroïdes). | Vrai pour le récepteur des glucocorticoïdes ; les récepteurs des œstrogènes ou des hormones thyroïdiennes sont surtout nucléaires sans ligand. |
 | Fiche 79 §3 (GTPase de α) | Imprecise | α hydrolyserait son GTP « suite au détachement du premier messager ». | L'hydrolyse est intrinsèque et chronométrée, indépendante du départ du ligand. |
-| Fiche 79 §4b (PKC) | Imprecise | PKC = « protéine kinase calcium-dépendante ». | PKC signifie protéine kinase C ; seules les isoformes conventionnelles exigent Ca²⁺, toutes sont activées par le DAG (sauf les atypiques). |
-| Fiche 80 §2–3 (dimérisation) | Imprecise | Les récepteurs enzymes seraient monomères au repos et dimérisés par deux ligands, y compris celui de l'insuline. | Le récepteur de l'insuline est un dimère préformé (α₂β₂) ; l'insuline l'active par changement de conformation. |
+| Fiche 79 §4b (PKC) | Imprecise | PKC = « protéine kinase calcium-dépendante », activée par le DAG. | Seules les PKC conventionnelles exigent DAG + Ca²⁺ ; les nouvelles répondent au DAG seul, les atypiques ni au DAG ni au Ca²⁺. |
 | Fig. 75.1 (légende) | Inconsistency | La légende énumère « paracrine, synaptique, endocrine et synaptique ». | Il faut lire endocrine, paracrine, autocrine et synaptique (l'autocrine est oubliée). |
+| Fiche 79 §3 + corrigé QCM 11B (ancrage de γ) | Imprecise | α et γ seraient toutes deux liées à des acides gras (« acylées »). | α est acylée (myristate/palmitate) mais γ est prénylée (isoprénoïde) ; le point juste est que α et γ (pas β) portent l'ancre lipidique. |
+| Fiche 76 §2 (hormones thyroïdiennes) | Imprecise | T3 et T4 traverseraient la membrane par simple diffusion, comme les stéroïdes. | Leur entrée cellulaire dépend surtout de transporteurs (MCT8, MCT10, OATP1C1) ; leur récepteur reste bien nucléaire. |
 
 ### Cycle cellulaire et mitose
-*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 4 errata*
+*Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1301,6 +1311,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Fiche 84 §2 + corrigé QCM 3A (cohésine) | Imprecise | La cohésine se mettrait en place pendant la phase S. | La cohésine est chargée sur la chromatine dès la fin de mitose/G1 ; la cohésion entre sœurs s'établit en S, pendant la réplication. |
 | Fiche 91 §2 (myosine de l'anneau) | Imprecise | La déphosphorylation de la myosine lui permettrait d'interagir avec l'actine. | La myosine II de l'anneau est activée par phosphorylation de sa chaîne légère régulatrice ; seule la levée de phosphorylations inhibitrices liées au MPF correspond à une déphosphorylation. |
 | Fiche 86 §5 (anneau contractile) | Imprecise | L'anneau contractile se mettrait en place en télophase (corrigé QCM 6D). | Son assemblage commence dès l'anaphase, sous le fuseau central ; il se contracte surtout en télophase–cytodiérèse. |
+| Fiche 83 §3 + corrigés QCM 2C/2D (molécules d'ADN) | Imprecise | Une cellule humaine aurait 46 molécules d'ADN en G1 et 92 en G2. | Vrai pour l'ADN nucléaire seulement ; s'y ajoutent de nombreuses copies d'ADN mitochondrial. |
 
 ### Méiose
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 3 errata*
@@ -1319,8 +1330,8 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §102.1 Les Cdk | Inconsistency | Le texte annonce quatre Cdk chez les vertébrés (Cdk1 à Cdk4) mais le tableau des complexes cite aussi Cdk6. | Il existe plus de quatre Cdk ; pour le cycle, retenir Cdk1, Cdk2, Cdk4 et Cdk6. |
 | §102.2 d) Ubiquitinylation par APC | Factual error | Le paragraphe sur l’APC attribue au SCF une activité variable déclenchée par Cdc20. | C’est l’APC dont l’activité varie et que Cdc20 active ; le SCF a une activité constante (le livre le dit lui-même plus haut et dans le corrigé 9 A). |
 | §102.2 c) / §105 / Fig. 105.1 (p21) | Inconsistency | Les cibles de p21 changent selon l’endroit : G1-Cdk + G1/S-Cdk, ou G1/S-Cdk + S-Cdk. | p21 inhibe surtout les complexes à Cdk2 (G1/S-Cdk et S-Cdk) et bloque ainsi l’entrée en S ; le livre devrait donner une seule version. |
-| QCM 11 E (corrigé) | Wrong answer key | Le corrigé valide que p53 est mutée dans plus d’un cancer sur deux, alors que le cours parle de la moitié des cancers. | La fréquence admise est d’environ 50 % ; « plus d’un sur deux » n’est pas ce que dit le cours, l’item est ambigu. |
 | QCM 4 C (corrigé) | Imprecise | Le corrigé tient pour vrai que seules les protéines ubiquitinylées sont dégradées par le protéasome. | C’est la règle générale, mais quelques protéines (ex. ornithine décarboxylase) sont dégradées sans ubiquitine ; « seules » est trop absolu. |
+| QCM 10 C (corrigé) / §105 | Imprecise | Le corrigé tient pour faux qu’une lésion de l’ADN en G1 inhibe Cdc25 : l’inhibition de Cdc25 serait propre à G2. | Dans le modèle simplifié du cours c’est exact, mais en G1 la lésion entraîne aussi la dégradation rapide de Cdc25A (voie des kinases Chk1/Chk2), ce qui laisse Cdk2 inhibée en attendant la voie p53 ; la proposition n’est donc pas fausse en biologie actuelle. |
 
 ### Apoptose
 *Source: `Biologie cellulaire UE2 (Favro & Nicolle)` · 3 errata*
@@ -1339,21 +1350,23 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Chaînes latérales polaires non ionisables | Factual error | Le livre attribue la chaîne latérale amide non ionisable à N et à G. | Les aminoacides à amide sont l’asparagine (N) et la glutamine (Q) ; la glycine (G) n’a qu’un H comme chaîne latérale. |
-| § Modèle concerté (MWC) | Factual error | Le livre écrit que T₀ est favorisée avec L < 1, L étant la constante d’équilibre entre T₀ et R₀. | Avec L = [T₀]/[R₀], la prédominance de T impose L > 1 (typiquement L ≫ 1) ; L < 1 signifierait que R domine. |
-| § Liaison d’un ligand sur un seul site (énergie libre) | Imprecise | L’énergie libre de liaison est écrite RT log Ka = RT log Kd. | Il faut ΔG° = −RT ln Ka = +RT ln Kd : logarithme népérien et signes opposés, puisque Kd = 1/Ka. |
 | § Configuration du Cα | Inconsistency | Le livre affirme que chaque aminoacide sauf la glycine existe sous deux stéréoisomères. | Isoleucine et thréonine ont deux centres chiraux, donc quatre stéréoisomères, comme le livre l’indique d’ailleurs plus loin. |
+| Introduction (âge de l’Univers) | Imprecise | L’Univers aurait environ quinze milliards d’années. | Estimation dépassée : l’âge actuellement admis est d’environ 13,8 milliards d’années. |
+| § La fonction α-aminoacide (liaison peptidique cis/trans) | Imprecise | La forme trans serait la plus favorable sauf pour les liaisons impliquant la proline. | Pour les liaisons X–Pro aussi, la forme trans reste majoritaire ; la forme cis y est seulement bien plus fréquente qu’ailleurs (cohérent avec la phrase du livre sur « certaines » liaisons X–Pro cis). |
 
 ### Chapitre 2 — Nucléotides et acides nucléiques
-*Source: `Toute la biochimie (Weinman & Méhul)` · 3 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § RNA de transfert | Factual error | Les bases rares des tRNA apparaîtraient après la synthèse de la chaîne polypeptidique. | Il s’agit de modifications post-transcriptionnelles de la chaîne polynucléotidique du tRNA lui-même, pas d’une chaîne polypeptidique. |
 | § Formes alternatives du DNA (texte vs tableau 2.3) | Inconsistency | Le texte indique une inclinaison des bases de 19° pour le DNA-A, le tableau 20°. | Petite incohérence interne ; on retient environ 20°. |
 | § RNA ribosomiques | Imprecise | Les rRNA eucaryotes sont présentés comme 28S, 18S et 5S. | Il faut ajouter le rRNA 5,8S, présent dans la grande sous-unité avec le 28S et le 5S. |
+| § Nucléosides (tableau 2.1) vs § RNA de transfert | Inconsistency | Dans la cellule, la thymine ne serait liée qu’au désoxyribose. | La boucle TψC des tRNA, décrite par le livre lui-même, contient de la ribothymidine (thymine + ribose) ; la règle vaut pour le DNA, pas pour tous les RNA. |
+| § Formes alternatives du DNA (DNA-Z) | Imprecise | Le rôle biologique du DNA-Z ne serait pas connu. | Énoncé dépassé : du DNA-Z se forme transitoirement in vivo (surenroulement négatif lors de la transcription) et il est reconnu par des protéines à domaine Zα (ADAR1, ZBP1) de l’immunité innée. |
 
 ### Chapitre 3 — Glucides et glycoconjugués
-*Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1361,57 +1374,76 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Structure cyclique, cétoses (fructose) | Inconsistency | Le texte indique environ un tiers de β-fructofuranose et deux tiers de β-fructopyranose. | La figure correspondante donne 20 % et 80 % ; les valeurs mesurées sont d’environ 25–30 % de β-furanose et 70 % de β-pyranose : texte et figure divergent. |
 | § Protéoglycanes (syndécane) | Factual error | Le syndécane porterait trois chaînes de kératane sulfate et deux de chondroïtine sulfate. | Le syndécane porte surtout des chaînes d’héparane sulfate (avec parfois de la chondroïtine sulfate), pas de kératane sulfate. |
 | § Glycosaminoglycanes (pont de liaison) | Imprecise | Tous les GAG sauf l’hyaluronate posséderaient le pont Gal-Gal-Xyl de fixation à Ser/Thr. | Le kératane sulfate n’utilise pas ce pont : il est porté par des N-glycanes (Asn) ou des O-glycanes à GalNAc ; le livre mentionne lui-même sa liaison N. |
+| § Protéoglycanes (localisation du kératane sulfate) | Factual error | Le kératane sulfate se trouverait dans la corne, les griffes et les ongles. | Confusion avec la kératine : ces structures sont kératinisées ; le kératane sulfate est surtout dans la cornée, le cartilage et l’os. |
+| § Protéoglycanes (agrécanes) | Imprecise | Les « agrécanes » seraient les assemblages supramoléculaires formés sur l’hyaluronate. | L’agrécane est le protéoglycane (core + chondroïtine/kératane sulfate) ; l’assemblage sur l’hyaluronate est un agrégat de protéoglycanes. |
+| § Glycoprotéines (O-glycanes, squelette) | Inconsistency | Le squelette des O-glycanes serait fait de galactose et de N-acétylgalactosamine. | Il est fait de galactose et de N-acétylglucosamine, comme le montre la figure du livre ; la GalNAc est dans le core. |
+| § Glycoprotéines (part glucidique) | Inconsistency | La part glucidique d’une glycoprotéine irait jusqu’à 70 % de sa masse. | Le livre donne lui-même jusqu’à 80 % pour les mucines ; la borne de 70 % est trop basse. |
+| § Lipopolysaccharides | Imprecise | Les LPS causeraient le « syndrome de choc toxique ». | Le LPS (endotoxine) provoque un choc septique endotoxinique ; le syndrome de choc toxique est dû aux superantigènes de staphylocoques et streptocoques. |
 
 ### Chapitre 4 — Lipides et membranes cellulaires
-*Source: `Toute la biochimie (Weinman & Méhul)` · 1 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 2 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| § Glycérophospholipides (têtes polaires) | Imprecise | Les alcools de tête sont classés en chargés positivement (éthanolamine, choline), neutres (sérine, glycérol) ou négatifs (inositol bisphosphate). | Ce classement ne vaut que pour l’alcool isolé ; avec le phosphate, PC et PE sont neutres, tandis que la phosphatidylsérine et le phosphatidylglycérol portent une charge nette négative. |
+| § Glycérophospholipides (têtes polaires) | Imprecise | Les alcools de tête sont classés en chargés positivement (éthanolamine, choline), neutres (sérine, glycérol) ou négatifs (inositol bisphosphate). | Ce classement ne vaut que pour l’alcool isolé ; avec le phosphate, PC et PE sont neutres, tandis que la phosphatidylsérine, le phosphatidylglycérol et les phosphoinositides portent une charge nette négative. |
+| § Membranes biologiques (glycophorine) | Imprecise | La glycophorine des globules rouges est fixée à la spectrine. | L’ancrage est indirect : la glycophorine C se lie à la protéine 4.1, elle-même fixée au réseau spectrine–actine ; la bande 3 passe par l’ankyrine. |
 
 ### Chapitre 5 — Cinétique enzymatique
-*Source: `Toute la biochimie (Weinman & Méhul)` · 2 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § V₀ en fonction de [E] (unité d’enzyme) | Imprecise | L’unité d’enzyme est définie comme la quantité donnant une mole de produit par unité de temps. | L’unité internationale (U) vaut 1 µmol de substrat transformé par minute ; le katal (SI) vaut 1 mol par seconde (1 U ≈ 16,7 nkat). |
 | § Signification physique de A et de E | Factual error | La fraction de molécules activées et la constante de vitesse sont écrites avec e^(−ΔH‡/RT), puis avec un terme e^(−ΔS‡/R). | La population de l’état de transition dépend de ΔG‡ ; avec ΔG‡ = ΔH‡ − TΔS‡ on obtient k = (kBT/h)·e^(+ΔS‡/R)·e^(−ΔH‡/RT), donc le signe du terme entropique est positif. |
+| § Signification physique de kcat | Imprecise | Le kcat de la plupart des enzymes se situe entre 10² et 10⁴ s⁻¹. | Les données compilées depuis (Bar-Even et al., Biochemistry 2011) donnent un kcat médian d’environ 10 s⁻¹ ; les valeurs de 10² à 10⁴ s⁻¹ sont au-dessus de la moyenne. |
+| Tableau 5.1 / § critère kcat/KM | Inconsistency | Triose phosphate isomérase : kcat 4,3 × 10³ s⁻¹, KM 4,7 × 10⁻⁴ M, kcat/KM 2,4 × 10⁸ ; anhydrase carbonique citée entre 10⁸ et 10⁹ M⁻¹·s⁻¹. | 4,3 × 10³ / 4,7 × 10⁻⁴ ≈ 9 × 10⁶ ; 2,4 × 10⁸ correspond au KM ≈ 1,8 × 10⁻⁵ M de la forme aldéhyde. Le tableau donne 8,3 × 10⁷ pour l’anhydrase carbonique, juste sous 10⁸. |
 
 ### Stratégies moléculaires de la catalyse enzymatique
-*Source: `Toute la biochimie (Weinman & Méhul)` · 9 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 12 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Modèle serrure-clé | Inconsistency | Le livre écrit que la réaction libère « l’enzyme S » inchangé. | Il s’agit de l’enzyme E ; S désigne le substrat. |
-| Tableau 6.1 (cystéine) | Inconsistency | Cystéine notée S⁻ avec une charge nulle à pH 7. | À pH 7, la cystéine est surtout –SH (neutre, pKa ≈ 8) ; S⁻ porterait une charge −1. |
 | Effet de proximité (KM des groupes prosthétiques) | Imprecise | KM des enzymes à groupe prosthétique « de l’ordre de 10⁻⁴ », présenté comme très bas. | 10⁻⁴ M est un KM ordinaire ; les groupes prosthétiques sont liés bien plus fortement (Kd souvent < 10⁻⁸ M) ou de façon covalente. |
 | Effet Circé | Imprecise | L’effet Circé de Jencks est présenté comme une diffusion accélérée par champ électrique (SOD). | L’effet Circé désigne l’usage de l’énergie de liaison pour payer la perte d’entropie et déstabiliser le substrat ; le cas de la SOD relève du guidage électrostatique. |
 | Stabilisation de l’état de transition (équation de vitesse) | Imprecise | V₀ écrit égal à (kT/h)·e^(−ΔG‡/RT), sans [S]. | Cette expression est la constante de vitesse ; la vitesse vaut ce terme × [S]. |
 | Lysozyme | Inconsistency | Structure du lysozyme de Phillips décrite avec la structure secondaire du lysozyme du phage T4 ; Asp 52 stabilise un ion carbonium. | Phillips a étudié le lysozyme du blanc d’œuf, protéine distincte de celle du phage T4. Les données actuelles montrent un intermédiaire covalent glycosyl-Asp 52. |
 | Tyrosyl-tRNA synthétase | Inconsistency | Boucle mobile formée de « Lys 230 et Lys 133 » ; enzyme d’E. coli. | La boucle est Lys 230–Lys 233 (le texte le dit ensuite) ; l’enzyme de Fersht est celui de Bacillus stearothermophilus. |
-| Tableau 6.3 (origine vitaminique) | Factual error | Lipoamide rattaché à la vitamine A, cis-rétinal à la vitamine K. | Colonne décalée : le rétinal dérive de la vitamine A ; la vitamine K est elle-même le coenzyme ; le lipoamide ne vient pas d’une vitamine chez l’homme. |
 | Pyridoxal phosphate | Factual error | L’étape initiale de toutes les réactions à PLP serait une transamination. | C’est une transimination (échange Lys → acide aminé dans la base de Schiff) ; la transamination n’est qu’une des réactions possibles ensuite. |
+| Forces de liaison (loi de Coulomb) | Imprecise | Constante diélectrique environ 80 fois plus forte dans l’eau que dans le site actif. | 80 est la constante relative de l’eau (vide = 1) ; l’intérieur protéique vaut ≈ 2–20, d’où un rapport de 4 à 40 environ. |
+| Effet de proximité (KM) | Imprecise | Les KM sont présentés comme des constantes de dissociation. | KM = (k₋₁ + k₂)/k₁ n’égale Kd que si k₂ ≪ k₋₁ ; c’est en général une mesure approchée de l’affinité. |
+| Tableau 6.4 (vitamine E) | Imprecise | Un déficit en vitamine E inhiberait la production du sperme. | Effet décrit chez le rat ; chez l’homme, la carence donne surtout ataxie, neuropathie périphérique et anémie hémolytique. |
+| Protéine kinases (Lys 72) | Factual error | La Lys 72 invariante serait proche des phosphates β et γ de l’ATP. | Dans la kinase cAMP-dépendante, Lys 72 lie les phosphates α et β (avec Glu 91) ; le phosphate γ est entouré par d’autres résidus. |
+| Cofacteurs métalliques (zinc) | Imprecise | Carboxypeptidase A, alcool déshydrogénase et anhydrase carbonique cités comme enzymes à zinc « souvent en doigts de zinc ». | Le zinc y est catalytique ; les doigts de zinc sont des motifs de structure liant l’ADN (facteurs de transcription, récepteurs nucléaires). |
 
 ### Mécanismes de régulation de l’activité enzymatique
-*Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Représentation de Hill | Imprecise | n serait toujours supérieur à 1. | Seulement en coopérativité positive ; n = 1 sans coopérativité, n < 1 en coopérativité négative. |
 | Enzymes allostériques (aspartokinases) | Imprecise | Deux aspartokinases chez E. coli. | E. coli possède trois isoenzymes (thréonine-sensible, lysine-sensible, et une contrôlée par la méthionine). |
 | Inhibiteurs-médicaments (5-fluorouracile) | Imprecise | Le 5-fluorouracile serait lui-même l’analogue du dUMP lié à la thymidylate synthase. | Le 5-FU doit être converti en FdUMP (nucléotide) ; c’est le FdUMP qui forme le complexe covalent. |
-| Inactivation (cyanure) | Imprecise | Le cyanure est classé parmi les inactivateurs à liaison covalente irréversible. | La fixation du cyanure au fer de la cytochrome oxydase est réversible (antidotes efficaces) ; ce n’est pas une liaison covalente. |
+| Inactivation (cyanure) | Imprecise | Le cyanure est classé parmi les inactivateurs à liaison covalente irréversible. | Le cyanure se coordonne de façon réversible au métal (fer de la cytochrome oxydase), d’où l’efficacité des antidotes ; ce n’est pas une modification covalente irréversible de la protéine. |
+| Inactivation (DIFP) | Imprecise | Le DIFP réagirait avec les hydroxyles des sérines, y compris celles du site actif. | Seule la sérine catalytique, hyperréactive, est modifiée (Ser 195 seule dans la chymotrypsine). |
+| Inhibiteurs-médicaments (TS et DHFR) | Imprecise | Thymidylate synthase et DHFR seraient des enzymes de la biosynthèse du dUMP et du dTMP. | Elles servent à la synthèse du dTMP (méthylation du dUMP, régénération du THF), pas à celle du dUMP. |
+| Enzymes allostériques (voie du CTP) | Imprecise | La voie de l’ATCase mènerait au CTP en six étapes. | On compte huit réactions enzymatiques du carbamyl phosphate + aspartate au CTP. |
+| Enzymes allostériques (sous-unités) | Imprecise | Les enzymes allostériques seraient nécessairement constitués de plusieurs sous-unités. | Cas général, non obligatoire : la glucokinase monomérique a une cinétique sigmoïde. |
+| Ouverture partie III (ATP) | Imprecise | L’énergie serait contenue dans les deux dernières liaisons phosphate de l’ATP. | L’énergie libérée vient de la plus grande stabilité des produits (ADP + Pi), pas d’une énergie stockée dans la liaison. |
 
 ### Métabolisme du glucose : glycolyse, pentoses phosphate, glycogène, gluconéogenèse
-*Source: `Toute la biochimie (Weinman & Méhul)` · 5 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Glycolyse – phosphoglycérate mutase | Factual error | Le phosphoryle passerait de la position 2 à la position 3. | Dans le sens glycolytique, il passe de C3 à C2 (3-PG → 2-PG). |
 | Métabolisme du galactose | Inconsistency | L’UDP-glucose serait régénéré par la galactose 1-phosphate uridyltransférase. | C’est l’UDP-galactose 4-épimérase qui régénère l’UDP-glucose ; la transférase le consomme. |
-| Régulation de la phosphorylase musculaire | Inconsistency | Adrénaline et insuline auraient « ces deux effets » conduisant à plus de glucose disponible. | Seule l’adrénaline accroît la glycogénolyse ; l’insuline la réduit. |
+| Régulation de la phosphorylase musculaire | Imprecise | Adrénaline activant et insuline freinant la phosphorylase sont suivies de « ces deux effets » augmentant le glucose : l’insuline semble y contribuer. | Seules l’adrénaline, la stimulation nerveuse et l’AMP accroissent la glycogénolyse musculaire ; l’insuline la réduit. |
 | Gluconéogenèse (besoins en glucose) | Imprecise | Le glucose serait la seule source d’énergie du cerveau. | En jeûne prolongé, le cerveau utilise aussi les corps cétoniques ; les érythrocytes, eux, dépendent strictement du glucose. |
 | Gluconéogenèse (nombre de réactions) | Inconsistency | Dix réactions dans chaque voie, dont sept communes. | Avec 7 réactions communes + 4 propres, la gluconéogenèse depuis le pyruvate compte 11 réactions. |
+| Origine et transport du glucose (GLUT) | Imprecise | Seuls GLUT1 à GLUT5 ; GLUT1 et GLUT3 dans tous les tissus. | 14 GLUT connus (SLC2A) ; GLUT1 quasi ubiquitaire, GLUT3 surtout neuronal. |
+| Cancer et glycolyse | Imprecise | La forte glycolyse tumorale serait due surtout à l’hypoxie. | Elle persiste en présence d’O₂ (effet Warburg), entretenue par des oncogènes et HIF-1. |
+| Gluconéogenèse (tissus glucodépendants) | Factual error | La médullo-surrénale dépendrait du glucose. | C’est la médullaire rénale qui est glucodépendante. |
 
 ### Métabolisme des acides gras : β-oxydation et biosynthèse
 *Source: `Toute la biochimie (Weinman & Méhul)` · 2 errata*
@@ -1422,14 +1454,17 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | β-oxydation (acyl-CoA déshydrogénase) | Imprecise | L’acyl-CoA déshydrogénase serait liée à la membrane interne comme la succinate déshydrogénase. | Les acyl-CoA déshydrogénases sont surtout des enzymes solubles de la matrice (sauf celle des chaînes très longues) et passent par l’ETF. |
 
 ### Métabolisme des acides aminés : désamination oxydative et devenir des squelettes carbonés
-*Source: `Toute la biochimie (Weinman & Méhul)` · 1 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Erreurs innées (phénylcétonurie) | Factual error | Fréquence de la phénylcétonurie donnée à 1 sur 20 nouveau-nés. | Environ 1/10 000 à 1/20 000 naissances en Europe (≈ 1/16 000 en France) ; elle reste la plus fréquente de ces maladies. |
+| Le pyruvate comme point d’entrée (tryptophane) | Factual error | Deux atomes de carbone du tryptophane se retrouveraient dans l’alanine. | C’est trois : la cynuréninase libère une alanine entière formée du Cα, du Cβ et du carboxyle du tryptophane. |
+| L’oxaloacétate et l’α-cétoglutarate comme point d’entrée (Pro, Arg, His) | Imprecise | Proline, arginine et histidine présentées comme des acides aminés « à cinq carbones » ; l’intermédiaire de l’histidine nommé 4-imidazole 5-propionate. | Seule la proline a 5 C ; arginine et histidine en ont 6 mais livrent un squelette à 5 C (le glutamate). L’intermédiaire est le 4-imidazolone-5-propionate. |
+| Erreurs innées (dépistage de la phénylcétonurie) | Factual error | Le dépistage de la phénylcétonurie se ferait sur le sang du cordon. | Il se fait sur une goutte de sang prélevée au talon vers le 3ᵉ jour (test de Guthrie) : à la naissance, la phénylalanine n’est pas encore élevée, le placenta l’ayant éliminée. |
 
 ### Cycle de l’acide citrique
-*Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1437,32 +1472,43 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Réaction 5 (succinyl CoA synthétase) | Inconsistency | L’enzyme serait un hétérodimère de type α₂β₂. | α₂β₂ est un tétramère (E. coli) ; l’enzyme des mammifères est un dimère αβ. |
 | Réaction 6 (succinate → oxaloacétate) | Factual error | Cette phase régénérerait l’oxaloacétate à partir du pyruvate. | L’oxaloacétate est régénéré à partir du succinate (via fumarate et malate). |
 | Réactions anaplérotiques (pyruvate carboxylase) | Factual error | Un taux élevé d’acétyl CoA signalerait un besoin d’oxalate. | Il signale un besoin d’oxaloacétate ; l’oxalate est un composé différent. |
+| Complexe pyruvate déshydrogénase (structure) | Imprecise | Cœur de 8 trimères de E2, 24 copies d’E1 α₂β₂, 12 copies d’E3 « dimère αβ ». | Mélange E. coli (cœur cubique 24:24:12 chaînes, E1 homodimère) et mammifères (E1 α₂β₂, cœur de 60 E2) ; E3 est un homodimère. |
+| Réaction 5 (succinyl CoA synthétase, domaines) | Factual error | Le NDP serait fixé sur la sous-unité β au niveau d’un repliement de Rossmann. | La sous-unité β fixe le nucléotide par un domaine ATP-grasp ; le repliement de Rossmann est sur α et fixe le CoA. |
+| Réactions anaplérotiques (enzyme malique) | Imprecise | L’enzyme malique formerait l’oxaloacétate à partir du pyruvate. | Elle forme du malate (carboxylation réductrice, NADPH), ensuite oxydé en oxaloacétate par la malate déshydrogénase. |
 
 ### Phosphorylation oxydative
-*Source: `Toute la biochimie (Weinman & Méhul)` · 5 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Chaînes bactériennes (schéma E. coli) | Factual error | Un cytochrome c figurerait dans la chaîne aérobie d’E. coli. | E. coli n’a pas de cytochrome c respiratoire ; l’ubiquinol est oxydé par les quinol oxydases bo₃ ou bd. |
 | Complexe I (codage génétique) | Imprecise | Partie membranaire entièrement mitochondriale, bras matriciel entièrement nucléaire. | Le bras membranaire contient 7 sous-unités codées par la mitochondrie mais aussi de nombreuses sous-unités nucléaires. |
+| Complexe I (trajet des électrons) | Imprecise | Après le QH₂ lié, les électrons traverseraient des centres Fe-S de la partie membranaire. | Tous les centres Fe-S sont dans le bras matriciel ; le centre N2 réduit Q à la jonction des bras ; le bras membranaire pompe les H⁺ sans centre redox. |
+| Complexe I (composition) | Imprecise | Le complexe I des mammifères aurait 42 sous-unités. | Les structures de cryo-microscopie (2016) en montrent 45 (44 différentes), dont 14 centrales conservées. |
 | Cycle Q | Imprecise | Le complexe III pomperait quatre protons depuis la matrice par paire d’électrons. | 4 H⁺ sont libérés côté P mais seuls 2 H⁺ sont pris dans la matrice (cf. l’équation du livre lui-même). |
 | ATP synthase (sous-unité a) | Factual error | L’arginine 210 de la sous-unité a serait protonée lors de la translocation. | L’arginine reste chargée et ne transporte pas de proton ; seul le carboxylate de la sous-unité c est alternativement protoné. |
 | Bilan (4 H⁺ par ATP) | Imprecise | Les 4 protons par ATP seraient tous dus au fonctionnement de l’ATP synthase (anneau c₁₂). | Chez les mammifères l’anneau compte 8 sous-unités c (≈ 2,7 H⁺/ATP) ; environ 1 H⁺ de plus sert au transport de l’ADP et du Pi. |
 
 ### Photosynthèse et cycle de Calvin
-*Source: `Toute la biochimie (Weinman & Méhul)` · 3 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| Conversion du CO₂ (schéma Calvin) | Imprecise | Saccharose et amidon seraient synthétisés dans le cytoplasme. | L’amidon est synthétisé dans le stroma du chloroplaste ; seul le saccharose est cytosolique. |
+| Conversion du CO₂ (localisation des produits) | Imprecise | La fixation du carbone se poursuivrait dans le cytoplasme jusqu’au saccharose et à l’amidon. | L’amidon est synthétisé dans le stroma du chloroplaste ; seul le saccharose est cytosolique. |
+| Membranes thylacoïdes et photosystèmes | Imprecise | Les bactéries photosynthétiques, y compris pourpres, auraient des membranes thylacoïdes. | Seules les cyanobactéries ont des thylacoïdes ; les bactéries pourpres utilisent des membranes intracytoplasmiques issues de la membrane plasmique. |
+| Photosystèmes de type II (oxydant fort) | Inconsistency | Tout photosystème II formerait un oxydant fort qui prend ses électrons à H₂S ou H₂O. | Seul P680•⁺ (organismes oxygéniques) oxyde l’eau ; chez les bactéries pourpres P•⁺ est modéré et réduit par un cytochrome (transport cyclique), ce que le livre décrit lui-même plus loin. |
+| Photosystème II (LHC-II) | Imprecise | LHC-II porterait 7 Chl a, 6 Chl b et 2 caroténoïdes. | Structure de 2004 : 8 Chl a, 6 Chl b et 4 caroténoïdes par monomère. |
+| Couplage PS II–PS I (composition du cytochrome bf) | Imprecise | Le complexe bf aurait quatre sous-unités et deux hèmes dans le cytochrome b₅₆₃. | Huit sous-unités par monomère (4 grandes + 4 petites) et un hème supplémentaire cₙ près du site de réduction de la quinone. |
 | Couplage PS II–PS I (bilan cytochrome bf) | Factual error | La réaction du cytochrome bf et de la plastocyanine est notée comme alimentée par l’énergie lumineuse. | Cette réaction est exergonique et indépendante de la lumière ; seuls PS II et PS I utilisent des photons. |
 | Conversion du CO₂ (localisation de la rubisco) | Factual error | La rubisco serait localisée sur la face stromale des membranes thylacoïdes. | La rubisco est une enzyme soluble du stroma. |
 
 ### Intégration et régulation du métabolisme énergétique
-*Source: `Toute la biochimie (Weinman & Méhul)` · 2 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
+| Fig. 14.1 (compartiments) | Imprecise | La phosphorylation oxydative est classée dans la matrice mitochondriale. | Elle a lieu dans la membrane interne mitochondriale (chaîne respiratoire, ATP synthase). |
+| Interconversion des métabolites (sérine) | Imprecise | Le 3-phosphoglycérate serait un α-cétoacide transaminé en sérine. | Il est d’abord oxydé en 3-phosphohydroxypyruvate ; c’est celui-ci qui est transaminé (3-phosphosérine → sérine). |
 | Interconversion des métabolites (aminoacides cétoformateurs) | Factual error | Les aminoacides cétoformateurs pourraient donner du 3-phosphoglycéraldéhyde et donc du glycérol. | Fournir un triose phosphate rend un aminoacide glucoformateur ; les cétoformateurs ne donnent qu’acétyl CoA / acétoacétate. |
 | Adrénaline | Imprecise | L’adrénaline augmenterait le fructose 2,6-bisphosphate (sans précision de tissu). | Vrai dans le muscle cardiaque ; dans le foie l’adrénaline, comme le glucagon, l’abaisse et favorise la néoglucogenèse. |
 
@@ -1476,23 +1522,30 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Synthèse de la cystéine (schéma) | Factual error | L’enzyme qui coupe la cystathionine est appelée cystathionine α-lyase. | C’est la cystathionine γ-lyase (cystathionase). |
 
 ### Biosynthèse des nucléotides
-*Source: `Toute la biochimie (Weinman & Méhul)` · 4 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| Synthèse de novo des pyrimidines (régulation) | Imprecise | L’ATCase serait l’enzyme clé de régulation (CTP inhibe, ATP active), sans précision d’espèce. | Valable chez E. coli ; chez les mammifères, la régulation principale porte sur la CPS II (UTP inhibe ; PRPP, ATP activent). |
+| Synthèse de novo des pyrimidines (régulation) | Imprecise | L’ATCase est donnée comme l’une des enzymes clés de la régulation (CTP inhibe, ATP active), sans préciser l’espèce. | Valable chez E. coli ; chez les mammifères, la régulation principale porte sur la CPS II (UTP inhibe ; PRPP, ATP activent). |
 | Désoxyribonucléotides | Imprecise | Toutes les ribonucléotide réductases utiliseraient un radical tyrosyle. | Seulement la classe I ; classe II : adénosylcobalamine ; classe III : radical glycyle. |
 | Thymidylate | Imprecise | La DHFR régénérerait directement le N⁵,N¹⁰-méthylène-THF. | La DHFR forme du THF ; la sérine hydroxyméthyltransférase le convertit en méthylène-THF. |
 | Synthèse du NAD⁺ | Factual error | Le nicotinate est appelé vitamine B6. | Le nicotinate (niacine) est la vitamine B3 (PP) ; la B6 est la pyridoxine. |
+| Figure 16.7A (récupération des purines) | Inconsistency | La légende nomme « adénosine phosphoribosyltransférase » l’enzyme qui agit sur l’adénine et appelle « inositate » le produit formé à partir de l’hypoxanthine. | Il s’agit de l’adénine phosphoribosyltransférase (APRT, substrat = la base, comme le dit le texte) ; le produit de l’hypoxanthine est l’inosinate (IMP), sans rapport avec l’inositol. |
 
 ### Biosynthèse des lipides membranaires et des stéroïdes
-*Source: `Toute la biochimie (Weinman & Méhul)` · 3 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Biosynthèse des triacylglycérols | Imprecise | La synthèse des TAG s’effectuerait essentiellement dans le foie. | Le tissu adipeux et l’intestin sont aussi des sites majeurs ; le foie exporte ses TAG en VLDL. |
 | Hormones stéroïdes | Imprecise | Toutes les hormones stéroïdes passeraient par la progestérone. | Les androgènes humains sont surtout formés par la voie Δ⁵ (prégnénolone → 17-OH-prégnénolone → DHEA), sans progestérone. |
 | Vitamines A | Imprecise | Le β-carotène donnerait directement du rétinol, dont l’oxydation donnerait le 11-cis-rétinal, source de l’acide rétinoïque. | Le clivage donne du rétinal tout-trans ; le 11-cis-rétinal naît d’une isomérase ; l’acide rétinoïque vient du rétinal tout-trans. |
+| Glycérophospholipides (stratégie 1) | Imprecise | Le CDP-diacylglycérol estérifierait la sérine ou l’inositol. | Vrai pour l’inositol ; chez les mammifères la phosphatidylsérine vient surtout d’un échange de tête polaire sur la PE ou la PC (la voie CDP-DAG + sérine est bactérienne et levurienne). |
+| Régulation du cholestérol (statines) | Imprecise | Les plaques d’athérosclérose seraient à l’origine d’infarctus du myocarde ou d’hémorragies cérébrales. | Elles causent surtout des infarctus du myocarde et des AVC ischémiques ; les hémorragies cérébrales relèvent surtout de l’hypertension. |
+| Hormones stéroïdes (motif Δ⁴-3-céto) | Inconsistency | Le motif Δ⁴-3-céto serait commun à toutes les hormones stéroïdes sauf les œstrogènes. | La dihydrotestostérone (Δ⁴ réduite par la 5α-réductase), que le livre cite, et la DHEA (3β-OH, Δ⁵) ne l’ont pas. |
+| Eicosanoïdes (thromboxanes) | Imprecise | Les thromboxanes auraient un cycle de six atomes de carbone avec un éther intracyclique. | Le cycle à six chaînons compte cinq carbones et un oxygène (oxane). |
+| Vitamines E, K et quinones (plastoquinone) | Imprecise | La plastoquinone transporterait des électrons dans les chaînes respiratoires. | La plastoquinone fonctionne dans la chaîne photosynthétique des chloroplastes ; l’ubiquinone dans la chaîne respiratoire. |
+| Vitamines E, K et quinones (dolichols) | Inconsistency | Les dolichols activeraient les oses à fixer sur les lipides (glycolipides) comme sur les protéines. | Le dolichol phosphate sert à la glycosylation des protéines (N-glycosylation surtout) ; les glycolipides reçoivent leurs oses de sucres-nucléotides (UDP-oses), comme le livre l’indique pour les cérébrosides. |
 
 ### Réplication du DNA
 *Source: `Toute la biochimie (Weinman & Méhul)` · 2 errata*
@@ -1503,7 +1556,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | DNA polymérases (fidélité) | Imprecise | La fidélité < 1 erreur / 10¹⁰ serait due à la seule exonucléase de relecture. | Sélection + relecture ≈ 10⁻⁷ ; la réparation des mésappariements apporte le reste. |
 
 ### Biosynthèse du RNA
-*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1512,8 +1565,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Opéron lactose | Factual error | L’inducteur est nommé α-1,6-allolactose. | L’allolactose est le galactosyl-β(1→6)-glucose : la liaison est β. |
 | RNA polymérase II, promoteurs | Imprecise | La TATA box serait située entre −30 et −100. | La TATA box est vers −25/−30 ; CAAT et GC box sont plus en amont. |
 | Épissage alternatif | Imprecise | Environ 30 % des gènes humains seraient épissés alternativement. | Plus de 90 % des gènes humains à plusieurs exons le sont (données actuelles). |
-| Doigt de zinc | Imprecise | L’hélice du doigt de zinc serait souvent de type 3₁₀. | Dans le doigt C₂H₂ classique, l’hélice de reconnaissance est une hélice α. |
+| Doigt de zinc | Imprecise | L’hélice du doigt de zinc serait souvent de type 3₁₀. | Dans le doigt C₂H₂ classique, l’hélice de reconnaissance est une hélice α (seule son extrémité peut être 3₁₀). |
 | Récepteurs nucléaires | Imprecise | Les récepteurs stéroïdiens non liés seraient surtout nucléaires ; fonctions d’activation appelées TAF1/TAF2. | GR non lié est surtout cytoplasmique (avec hsp90) ; ER/PR surtout nucléaires. Les fonctions sont nommées AF-1/AF-2. |
+| RNA polymérase II, complexe basal | Factual error | Pol II entrerait dans le complexe basal avec un CTD phosphorylé. | Pol II est recrutée avec un CTD non phosphorylé ; TFIIH le phosphoryle au démarrage de la transcription. |
+| RNA polymérase II, TBP | Factual error | La TBP assurerait une transcription « unidimensionnelle ». | Il faut lire unidirectionnelle : la TBP fixe le sens de départ de Pol II. |
+| Superfamille des récepteurs nucléaires | Imprecise | Des dérivés de la vitamine D figureraient parmi les rétinoïdes. | Les rétinoïdes dérivent de la vitamine A ; la vitamine D active est un sécostéroïde (récepteur VDR). |
 
 ### Biosynthèse des protéines
 *Source: `Toute la biochimie (Weinman & Méhul)` · 2 errata*
@@ -1524,7 +1580,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Terminaison | Imprecise | RF-3 serait sans fonction connue et les trois RF dissocieraient le ribosome. | RF-3 est une GTPase qui recycle RF-1/RF-2 ; la séparation des sous-unités est surtout due à RRF + EF-G. |
 
 ### Oxygène : transport et mise en réserve
-*Source: `Toute la biochimie (Weinman & Méhul)` · 5 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1533,23 +1589,26 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Myoglobine, texte vs figure 21.2 | Inconsistency | Écart du fer au plan : 0,3 Å dans le texte, 0,4 Å dans la figure. | Les deux valeurs sont dans la fourchette usuelle (≈ 0,3–0,4 Å) mais le livre se contredit. |
 | Rôle du fer, porphine | Imprecise | Les électrons π seraient délocalisés sur les C, N et H du cycle. | La délocalisation porte sur les atomes de C et N du système conjugué, pas sur les H. |
 | Drépanocytose, historique | Imprecise | La découverte de Pauling est située « dans les années 1950 ». | L’article de Pauling sur l’HbS (« maladie moléculaire ») date de 1949. |
+| Désoxyhémoglobine S, homozygotes | Imprecise | Espérance de vie des homozygotes SS d’une trentaine d’années au plus. | Dépassé : survie médiane ≈ 45–65 ans dans les pays à revenus élevés grâce au dépistage et aux traitements ; mortalité infantile encore forte sans accès aux soins. |
+| Pathologie des gènes de l’hémoglobine | Imprecise | Plus de 500 variants de structure de l’hémoglobine décrits. | Chiffre dépassé : bien plus de 1 000 variants connus aujourd’hui (HbVar : ≈ 1 800 variants et mutations thalassémiques). |
 
 ### Système immunitaire
-*Source: `Toute la biochimie (Weinman & Méhul)` · 6 errata*
+*Source: `Toute la biochimie (Weinman & Méhul)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Organisation des gènes des immunoglobulines | Factual error | Les familles κ et λ contiendraient des segments V, J et D. | Les chaînes légères n’ont pas de segment D : V, J et C seulement. |
 | Immunoglobulinopathies | Factual error | La maladie des chaînes lourdes serait due à des plasmocytes non néoplasiques. | C’est une prolifération monoclonale maligne lymphoplasmocytaire/plasmocytaire. |
 | Classes des immunoglobulines | Inconsistency | Les IgM seraient toujours pentamériques, mais servent aussi de récepteur membranaire des B. | L’IgM membranaire est monomérique ; l’IgM sécrétée est surtout pentamérique (parfois hexamérique). |
-| Récepteur des cellules T, CD3 | Imprecise | CD3 serait formé de cinq chaînes formant trois dimères. | Les dimères γε, δε, ζζ comptent six chaînes (quatre types). |
+| Récepteur des cellules T, CD3 | Imprecise | CD3 serait formé de cinq chaînes formant trois dimères. | Les dimères γε, δε, ζζ comptent six chaînes de quatre types ; « cinq » ne vaut que pour les types de chaînes décrits autrefois (γ, δ, ε, ζ, η). |
 | Site de liaison de l’antigène | Imprecise | Un anticorps monoclonal est défini comme reconnaissant un seul épitope. | Monoclonal = issu d’un seul clone de lymphocytes B ; l’unicité de l’épitope en est la conséquence. |
 | Introduction, modèle endosymbiotique | Imprecise | Les flagelles figureraient parmi les génomes fusionnés de la cellule eucaryote. | Seules les origines endosymbiotiques des mitochondries et chloroplastes sont établies. |
+| Classes des immunoglobulines (IgG) / Lymphocytes T et B | Inconsistency | Toutes les IgG seraient des opsonines, alors que le livre attribue aussi aux TH2 des isotypes d’IgG non opsonisants. | L’opsonisation est surtout le fait d’IgG1 et IgG3, qui lient fortement les récepteurs Fcγ ; IgG2 et IgG4 les lient faiblement. |
 
 ## Anatomie en QCM (Tutorat Toulouse)
 
 ### L’ostéologie (partie I)
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 9 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1562,6 +1621,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Crâne, QCM 8 (C) | Wrong answer key | Le corrigé valide le passage du nerf axillaire par le foramen rond. | Le foramen rond transmet le nerf maxillaire (V2), comme le corrigé de la question suivante le sous-entend ; le nerf axillaire est un nerf du plexus brachial. |
 | Crâne, QCM 9 (D) | Imprecise | La correction réduit le contenu de la fissure orbitaire supérieure à trois nerfs et une veine. | Elle livre passage aux nerfs III, IV, VI et aux trois branches de V1 (frontal, lacrymal, nasociliaire), ainsi qu’aux veines ophtalmiques. |
 | Thorax, QCM 9 (A) | Imprecise | Le corrigé fait participer la clavicule à la délimitation de l’ouverture supérieure du thorax. | L’ouverture supérieure est bordée par T1, les 1res côtes et leurs cartilages et le bord supérieur du manubrium ; la clavicule est en avant et au-dessus, hors de ce cadre. |
+| Rachis, QCM 6 (E) | Imprecise | La correction place les processus mamillaire et accessoire sur le processus transverse. | Seul le processus accessoire est sur le processus transverse (à sa racine, en arrière) ; le processus mamillaire est sur le bord dorsal du processus articulaire cranial. |
 
 ### Généralités en anatomie (partie I)
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 10 errata*
@@ -1573,23 +1633,21 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Ossification, QCM 15 (B) | Wrong answer key | Le corrigé affirme que le cartilage de conjugaison est d’une nature complètement différente du cartilage hyalin. | Le cartilage de conjugaison est du cartilage hyalin, organisé en zones (réserve, prolifération, hypertrophie, calcification). |
 | Articulations, QCM 5 (B) | Imprecise | Le labrum est décrit comme discoïde. | Le labrum est un anneau (annulaire) fixé au pourtour d’une cavité ; ce sont certains ménisques qui sont discoïdes. |
 | Articulations, QCM 8 (E) | Imprecise | Une articulation bicondylienne (double ellipsoïde) n’aurait qu’un degré de liberté. | Le genou bicondylien a un degré principal (flexion–extension) mais permet aussi une rotation axiale genou fléchi ; beaucoup d’ouvrages lui donnent deux degrés. |
-| Articulations, QCM 9 (E) | Imprecise | La circumduction est dite associer les trois axes. | La circumduction combine flexion–extension et abduction–adduction (deux axes) ; la rotation n’y est pas nécessaire. |
+| Muscles, QCM 5 (C) | Imprecise | Les récepteurs des tendons renseigneraient en permanence sur le degré d’étirement du muscle. | Les organes tendineux de Golgi détectent surtout la tension du tendon ; l’étirement du muscle est capté par les fuseaux neuromusculaires. |
 | Vaisseaux, QCM 7 (E) | Imprecise | La correction limite les valvules aux veines situées sous le cœur (sauf la veine cave caudale). | Les valvules sont surtout nombreuses dans les veines des membres, y compris du membre supérieur, situées au-dessus du cœur ; de nombreuses veines sous-cardiaques (système porte, veines rénales) en sont dépourvues. |
 | Système nerveux, QCM 5 (correction) | Inconsistency | La justification sur l’épaisseur de myéline est attribuée à la lettre E, alors que E est comptée juste. | Cette justification concerne l’item C (épaisseur de myéline), qui est l’item compté faux. |
 | Système nerveux, QCM 5 (B) | Imprecise | Un axone serait soit myélinisé en entier, soit pas du tout. | Même un axone myélinisé a des portions nues : segment initial, nœuds de Ranvier et arborisation terminale. |
 | Système nerveux, QCM 8 (C) | Wrong answer key | Le corrigé juge faux que le système nerveux périphérique puisse contenir des corps cellulaires (« que du câblage »). | Les ganglions spinaux et végétatifs, qui font partie du SNP, contiennent des corps neuronaux ; le livre parle lui-même de relais ganglionnaire du SNOV. |
 
 ### Généralités en anatomie (partie II)
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 3 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 1 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 3 (C) | Wrong answer key | Le corrigé valide que les tendons portent des fuseaux neuromusculaires. | Les fuseaux neuromusculaires sont dans le corps charnu ; les tendons contiennent les organes tendineux de Golgi. Le QCM 17 (D) relie d’ailleurs les fuseaux à la longueur du muscle. |
 | QCM 36 (B, C) | Wrong answer key | Le corrigé (CD) compte vrai le raccourcissement pendant la contraction isométrique et faux la plus grande amplitude du muscle long. | La réponse cohérente avec le reste de la série (QCM 7, 17, 34) est BD : pas de raccourcissement en isométrique, et un muscle long se raccourcit davantage. |
-| QCM 7 (D) et 34 (B) | Imprecise | Éloigner l’insertion distale du centre de rotation diminuerait l’effet dynamique du muscle. | C’est vrai pour la proportion de force perpendiculaire (angle de traction), mais le moment de rotation peut augmenter car le bras de levier s’allonge ; la formulation est à comprendre dans le modèle du cours. |
 
 ### Le système cardiovasculaire (partie I)
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 7 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1599,7 +1657,8 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Système aortique, QCM 8 (A) | Imprecise | L’artère du renflement lombaire est présentée comme une branche dorsale directe de l’aorte abdominale. | Elle naît d’une artère intercostale postérieure ou lombale (T9–L2), donc indirectement, et souvent à l’étage thoracique bas. |
 | Système cave, QCM 2 (B, correction) | Factual error | La correction indique « carotide interne » comme second constituant du tronc veineux brachio-céphalique. | Il s’agit de la veine jugulaire interne : un tronc veineux ne peut pas naître d’une artère. |
 | Système cave, QCM 3 (D) | Imprecise | La veine cave caudale traverse le diaphragme en regard de T9. | La plupart des références situent l’orifice de la veine cave en T8 (œsophage T10, aorte T12) ; T9 est une approximation propre à ce cours. |
-| Système cave, QCM 9 (E, correction) | Imprecise | La grande veine lymphatique drainerait toute la lymphe sus-diaphragmatique. | Elle ne draine que le quart supérieur droit (moitié droite de la tête, du cou, du thorax et le membre thoracique droit) ; le reste rejoint le conduit thoracique. |
+| Système aortique, QCM 10 (E) / QCM 8 (C) | Inconsistency | Le corrigé tient pour vrai que toutes les collatérales dorsales sont paires, alors qu’il dit l’artère du renflement lombaire, dorsale, impaire. | La règle « dorsales paires » vaut pour les intercostales et les lombales ; l’artère du renflement lombaire en est l’exception (une seule, le plus souvent à gauche). |
+| Système cave, QCM 1 (C) / QCM 10 (C) | Inconsistency | Le livre compte trois veines hépatiques à un endroit et deux veines hépatiques rejoignant la veine cave à un autre. | Il y a trois veines hépatiques principales (droite, intermédiaire, gauche) ; l’intermédiaire et la gauche se réunissent souvent en un tronc commun, d’où deux ou trois abouchements dans la veine cave. |
 
 ### Le système cardiovasculaire (partie II)
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 2 errata*
@@ -1607,24 +1666,26 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 26 (E) | Wrong answer key | Le corrigé compte faux que la veine brachio-céphalique droite soit plus verticale que la gauche. | Le tronc droit est court et presque vertical, le gauche oblique ; le livre valide d’ailleurs cette affirmation dans la partie I (système cave, QCM 4 D). L’item E devrait être compté juste. |
-| QCM 17 (E) | Imprecise | L’aorte se terminerait au niveau du disque L4–L5. | La bifurcation aortique se projette le plus souvent sur le corps de L4 ; le niveau du disque L4–L5 correspond plutôt à l’origine de la veine cave caudale (L5). |
+| QCM 17 (E) | Imprecise | L’aorte se terminerait au niveau du disque L4–L5. | La bifurcation aortique varie de L3 à L5 ; elle se projette le plus souvent sur le corps de L4 (environ deux tiers des cas), le disque L4–L5 n’étant atteint que dans une minorité de cas. |
 
 ### Le système nerveux (partie I)
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 11 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 13 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Moelle épinière, QCM 9 (D) | Imprecise | La pie-mère s’arrêterait avec la moelle en L2. | La pie-mère se prolonge sous le cône terminal par le filum terminal, jusqu’au coccyx ; c’est la moelle, pas la pie-mère, qui s’arrête vers L2. |
-| Tronc cérébral, QCM 5 (B) | Factual error | La gouttière basilaire du pont serait due au poids propre du pont. | Elle correspond au trajet de l’artère basilaire entre les deux reliefs des faisceaux pyramidaux. |
+| Tronc cérébral, QCM 5 (B) | Factual error | La gouttière basilaire du pont serait due au poids propre du pont. | La gouttière basilaire est une dépression médiane qui loge l’artère basilaire, entre les deux reliefs formés par les faisceaux pyramidaux ; le poids de l’organe n’y est pour rien. |
 | Tronc cérébral, QCM 6 (E) et 7 (B) | Inconsistency | Le corrigé affirme que le pont n’a pas de face dorsale, puis que la face dorsale du pont donne le cervelet. | Le pont a une face dorsale, cachée par le cervelet, qui forme la moitié supérieure du plancher du 4e ventricule ; les deux affirmations sont incompatibles. |
 | SNP, QCM 1 (A) | Factual error | La correction affirme que le système nerveux périphérique n’a pas de corps neuronaux. | Les ganglions spinaux et végétatifs, que le livre range lui-même dans le SNP (QCM 4 E), contiennent des corps neuronaux. |
 | SNP, QCM 4 (B) | Factual error | Le plexus sacro-coccygien est formé de S4, S5 et « C1 ». | Il s’agit du nerf coccygien (Co1), pas du premier nerf cervical. |
-| SNP, QCM 10 (D) et 7 (E) | Wrong answer key | Le XI est compté mixte car il recevrait des branches végétatives du vague, alors que la correction du QCM 7 le présente comme moteur pur. | Le nerf accessoire est moteur (sterno-cléido-mastoïdien, trapèze) ; sa racine bulbaire, qui accompagne le vague, est branchio-motrice et non végétative. |
-| SNOV, QCM 3 (C) et 7 (B) | Wrong answer key | Les ganglions parasympathiques des nerfs crâniens seraient intracrâniens. | Ciliaire, ptérygo-palatin, otique et sub-mandibulaire sont extra-crâniens (orbite, fosses de la face, région sub-mandibulaire). |
+| SNP, QCM 10 (D) | Wrong answer key | Le XI serait un nerf mixte parce qu’il recevrait des fibres végétatives du nerf vague et de la moelle. | Le nerf accessoire est moteur (sterno-cléido-mastoïdien, trapèze) ; sa racine bulbaire, qui rejoint le vague, est motrice et non végétative, et sa racine spinale vient des premiers segments cervicaux. |
+| SNOV, QCM 3 (C) et 7 (B) | Wrong answer key | Les ganglions parasympathiques où relaient les nerfs crâniens seraient situés dans le crâne. | Ciliaire, ptérygo-palatin, otique et sub-mandibulaire sont extra-crâniens (orbite, fosses de la face, région sub-mandibulaire). |
 | SNOV, QCM 7 (E) | Imprecise | La correction explique qu’il y a moins de 31 ganglions prévertébraux parce que certains sont fusionnés. | La fusion concerne les ganglions de la chaîne latéro-vertébrale (environ 22–23 paires) ; les ganglions prévertébraux (cœliaques, mésentériques, aortico-rénaux) ne sont qu’une poignée. |
 | SNOV, QCM 9 (C) | Imprecise | Tous les viscères auraient une double innervation ortho- et parasympathique. | Certains effecteurs n’ont qu’une innervation orthosympathique : médullosurrénale, glandes sudoripares, muscles arrecteurs, la plupart des vaisseaux. |
 | Grandes voies, QCM 11 (C, correction) | Factual error | La voie proprioceptive inconsciente se terminerait dans le thalamus. | Elle se termine dans le cervelet (tractus spino-cérébelleux), comme le livre l’écrit au QCM 12 (E). |
 | Grandes voies, QCM 12 (A) | Wrong answer key | Le corrigé valide que toutes les afférences atteignent ou traversent le thalamus. | La voie proprioceptive inconsciente gagne le cervelet sans passer par le thalamus (et l’olfaction le contourne aussi) ; l’item A devrait être faux. |
+| SNOV, QCM 2 (B), 4 (A), 10 (C) | Imprecise | Les centres orthosympathiques médullaires s’étendraient de C8 à L1. | Les neurones pré-ganglionnaires orthosympathiques (colonne intermédio-latérale) occupent en général les segments T1 à L2 (C8 à L2 dans certains traités) : la limite basse L1 du livre est trop haute. |
+| Grandes voies, QCM 11 (A) | Imprecise | La voie de la douleur passerait dans le cordon ventral de la moelle. | La douleur et la température montent surtout dans le tractus spino-thalamique latéral, situé dans le cordon latéral (système antéro-latéral) ; le cordon ventral porte surtout le tact grossier. |
 
 ### Le système nerveux (partie II)
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 7 errata*
@@ -1640,7 +1701,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 48 (E) | Wrong answer key | Le corrigé compte faux que l’ouverture médiane du 4e ventricule le fasse communiquer avec les espaces sous-arachnoïdiens. | C’est exactement son rôle (foramen de Magendie) ; le livre valide d’ailleurs cette communication aux QCM 28 (D) et 54 (B). |
 
 ### Le membre thoracique (I) : de l’épaule à la main
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 13 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 14 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1657,6 +1718,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Vascularisation, QCM 6 B et C | Wrong answer key | Grille : C vraie, B fausse ; correction : C expliquée comme fausse. | B (brachiale profonde avec le nerf radial, en arrière de l’humérus) est vraie ; C est fausse (la brachiale se termine au coude). Réponse : B et E. |
 | Vascularisation, QCM 7 C | Factual error | L’artère brachiale donnerait l’artère brachiale et l’artère ulnaire. | Coquille : elle se divise en artères radiale et ulnaire. |
 | Vascularisation, QCM 8 E et 9 A, C | Wrong answer key | L’ulnaire ne donnerait pas l’arcade superficielle ; l’artère principale du pouce et la collatérale radiale de l’index viendraient de l’ulnaire. | L’ulnaire est la source principale de l’arcade superficielle ; la principale du pouce et la radiale de l’index naissent de l’artère radiale. |
+| Vascularisation, QCM 4 B | Wrong answer key | L’« artère longue thoracique » n’existerait pas ; le dentelé ventral serait irrigué par la thoraco-dorsale (B comptée fausse). | C’est un ancien synonyme de l’artère thoracique latérale, qui irrigue le dentelé ventral avec la thoraco-dorsale ; B est défendable. |
 
 ### Le membre thoracique (II) : révision transversale
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 5 errata*
@@ -1670,12 +1732,12 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 93 E | Inconsistency | L’extenseur ulnaire du carpe ne s’insérerait pas sur l’épicondyle latéral. | Il naît bien de l’épicondyle latéral, comme l’admettent les QCM 36 et 96 du même chapitre : E est vraie. |
 
 ### Le rachis (I) : colonne, cou, thorax et diaphragme
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 9 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Articulations thoraco-lombales, QCM 10 C | Imprecise | Le ligament sur-épineux descendrait jusqu’au coccyx. | Classiquement il se termine sur le sacrum (crête sacrale médiane) et devient mince ou absent au bas de la région lombale. |
-| Myologie thoraco-lombale, QCM 7 E | Factual error | Proposition hors sujet sur le nerf ulnaire (moitié latérale du 4ᵉ doigt), comptée juste. | Hors thème et fausse : l’ulnaire innerve la moitié médiale du 4ᵉ doigt. |
+| Myologie thoraco-lombale, QCM 7 E | Wrong answer key | Proposition hors sujet sur le nerf ulnaire (moitié latérale du 4ᵉ doigt), comptée juste. | Hors thème et fausse : l’ulnaire innerve la moitié médiale du 4ᵉ doigt. |
 | Jonction cranio-rachidienne, QCM 8 A–B | Imprecise | L’inclinaison serait permise à l’atlanto-axoïdienne, la flexion-extension non. | C1–C2 est presque purement rotatoire (avec un peu de flexion-extension) ; l’inclinaison se fait surtout à l’atlanto-occipitale. |
 | Myologie cranio-rachidienne, QCM 3 D et 7 E | Imprecise | Le grand droit postérieur s’insérerait sur l’occipital et le temporal. | Il ne se termine que sur l’occipital (ligne nuchale inférieure). |
 | Myologie cranio-rachidienne, QCM 10 B | Factual error | Le tubercule antérieur des transverses C4–C6 recevrait les scalènes antérieur et moyen. | Seul le scalène antérieur naît des tubercules antérieurs ; le moyen naît des tubercules postérieurs. |
@@ -1683,6 +1745,8 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Cage thoracique, QCM 1 A | Imprecise | Les articulations sterno-costales seraient des synchondroses. | Seule la 1ʳᵉ l’est ; les côtes 2 à 7 s’unissent au sternum par des synoviales planes. |
 | Cage thoracique, QCM 4 B | Imprecise | Tous les ligaments costo-transversaires s’inséreraient sur le col de la côte. | Le ligament latéral se fixe sur le tubercule costal, au-delà du col. |
 | Cage thoracique, QCM 9 B | Wrong answer key | L’orifice de la veine cave caudale en T8 est compté faux (T9 retenu). | La plupart des références le placent en T8 (parfois T8–T9) ; la proposition ne devrait pas être comptée fausse. |
+| Myologie cranio-rachidienne, QCM 15 E (corrigé) | Imprecise | Les infra-hyoïdiens seraient innervés par des branches de C2–C3. | Incomplet : anse cervicale (C1–C3) ; le thyro-hyoïdien reçoit des fibres de C1 via le nerf hypoglosse. |
+| Cage thoracique, QCM 2 A (corrigé) | Inconsistency | La justification annonce une articulation en ventral et une en dorsal. | Trois types : un ventral (sterno-costal) et deux dorsaux (costo-vertébral, costo-transversaire), comme le dit la QCM 3 A. |
 
 ### Le rachis (II) : vertèbres, thorax et révision
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 3 errata*
@@ -1694,7 +1758,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 50 C et E | Wrong answer key | Grille A, B, C, D : sillon de la 8ᵉ côte sur le bord crânial (vrai) ; tête de la 7ᵉ côte avec T6–T7 (faux). | Le sillon costal suit le bord caudal (QCM 33, 39) et la 7ᵉ côte s’articule avec T6 et T7 (QCM 43) : réponse A, B, D, E. |
 
 ### Le membre pelvien (partie I)
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 17 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 21 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1702,6 +1766,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Coxo-fémorale, QCM 1 E | Wrong answer key | Le ligament de la tête s'insérerait en haut et en dedans de la tête (l'item « inférieur et médial » compté faux). | La fossette de la tête est légèrement sous le centre (et en arrière) de la face médiale ; l'item était défendable. |
 | Coxo-fémorale, QCM 4 E | Wrong answer key | Le pubo-fémoral naîtrait de la branche ischio-pubienne. | Il naît de l'éminence ilio-pubienne et de la branche ilio-pubienne (supérieure) du pubis ; l'item était vrai. |
 | Coxo-fémorale, QCM 7 E | Imprecise | Une atteinte du ligament de la tête peut nécroser la tête fémorale. | Chez l'adulte la tête dépend surtout des branches de la circonflexe médiale ; l'artère du ligament compte surtout chez l'enfant. |
+| Coxo-fémorale, QCM 9 E (corrigé) | Imprecise | L'angle de couverture de la tête devrait être supérieur à 30°. | Le seuil habituel de normalité de l'angle centre-bord (VCE) est 25° ; 20–25° est limite, moins de 20° signe une dysplasie. |
 | Myologie de la hanche, QCM 14 et 18 | Imprecise | Le gracile appartiendrait au plan profond, avec le grand adducteur. | La plupart des traités en font l'adducteur le plus superficiel et le plus médial ; c'est une convention du cours. |
 | Myologie de la hanche, QCM 17 C | Imprecise | Le grand adducteur serait fléchisseur de la hanche. | Sa partie dorsale (ischio-condylienne, innervée par le sciatique) étend la hanche. |
 | Genou, QCM 8 E | Imprecise | Le ligament adipeux serait situé entre le rétinaculum et le tendon du quadriceps. | Ce repli (pli infra-patellaire) relie le corps adipeux sous-patellaire à l'échancrure intercondylienne. |
@@ -1712,8 +1777,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Myologie de la jambe, QCM 11 C et 15 C | Imprecise | Le triceps sural aurait quatre chefs (plantaire grêle inclus) à terminaison commune. | Le triceps a trois chefs (deux gastrocnémiens + soléaire) ; le plantaire est un muscle distinct dont le tendon longe ou rejoint le tendon calcanéen. |
 | Myologie du pied, QCM 3 B | Wrong answer key | Le court fléchisseur des orteils aurait une double innervation (plantaires médial et latéral). | Il est innervé par le seul nerf plantaire médial. |
 | Myologie du pied, QCM 6 D | Imprecise | Le dos du pied aurait trois muscles intrinsèques. | On n'y décrit que le court extenseur des orteils et le court extenseur de l'hallux. |
+| Myologie du pied, QCM 10 C (corrigé) | Imprecise | Le court fléchisseur de l'hallux naîtrait des cunéiformes médial et intermédiaire. | Classiquement il naît de la face plantaire du cuboïde et du cunéiforme latéral (et d'une expansion du tendon du tibial postérieur) ; l'item « cunéiformes intermédiaire et latéral » était au moins en partie juste. |
+| Myologie du pied, QCM 5 A et 11 A | Imprecise | Le carré plantaire serait le seul muscle du plan moyen ; lombricaux et interosseux seraient des muscles profonds. | La plupart des traités placent les lombricaux dans le plan moyen, avec le carré plantaire et les tendons du long fléchisseur ; les interosseux sont, eux, bien profonds. |
 | Innervation, QCM 1 B et D | Imprecise | L'ilio-hypogastrique et l'ilio-inguinal seraient des nerfs sensitifs purs. | Ils innervent aussi les muscles inférieurs de la paroi abdominale (oblique interne, transverse). |
 | Innervation, QCM 10 E | Wrong answer key | La face dorsale de la jambe aurait la même innervation qu'en ventral (saphène en dedans, fibulaire superficiel en dehors). | En arrière, le mollet dépend surtout du nerf sural (tibial + fibulaire commun) ; le saphène reste médial. |
+| Vascularisation, QCM 4 D (corrigé) | Wrong answer key | L'artère glutéale supérieure n'irriguerait pas le grand glutéal, seulement le moyen et le petit. | Sa branche superficielle irrigue le grand glutéal (avec la glutéale inférieure) ; sa branche profonde le moyen et le petit glutéal. L'item était vrai. |
 | Vascularisation, QCM 11 D | Inconsistency | « Le réseau veineux superficiel provient de la veine dorsale du pied » compté faux sans justification. | L'item est vrai : les deux saphènes naissent de l'arcade veineuse dorsale (la question 10 A du livre l'admet pour la petite saphène). |
 
 ### Le membre pelvien (partie II) : ostéologie et synthèse
@@ -1727,23 +1795,24 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 79 B | Wrong answer key | Le ligament deltoïde tendu entre malléole interne et naviculaire (compté faux). | Le faisceau tibio-naviculaire du deltoïde relie bien ces deux os (questions 16 E et 22 E le comptent vrai). |
 | QCM 82 | Wrong answer key | Muscles innervés uniquement par l'obturateur : pectiné, long et grand adducteurs (A, B, C). | Le pectiné dépend du fémoral et le grand adducteur a aussi le sciatique ; réponse cohérente : long et court adducteurs (B, D). |
 | QCM 102 | Wrong answer key | Grille B, C : la tibio-fibulaire proximale ne serait pas synoviale plane, les surfaces distales seraient cartilagineuses, les ligaments ne stabiliseraient pas la cheville. | Réponse cohérente avec le reste du livre : A, C, D, E (la tibio-fibulaire distale est une syndesmose sans cartilage). |
-| QCM 104 A | Imprecise | Le nerf fémoral traversant la lacune musculaire de l'anneau fémoral : compté faux. | Le nerf passe bien par la lacune musculaire ; seul le rattachement à « l'anneau fémoral » (partie médiale de la lacune vasculaire) est impropre. |
+| QCM 104 A | Wrong answer key | Le nerf fémoral traversant la lacune musculaire de l'anneau fémoral : compté faux. | Le nerf passe bien par la lacune musculaire, et la question 98 B emploie la même tournure « … de l'anneau fémoral » en la comptant vraie : l'item devrait être vrai (réponse A, C, D). |
 
 ### Le crâne et la face
-*Source: `Anatomie en QCM (Tutorat Toulouse)` · 10 errata*
+*Source: `Anatomie en QCM (Tutorat Toulouse)` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Crâne, QCM 1 E | Wrong answer key | La suture sagittale serait aussi appelée suture métopique (compté vrai). | La suture métopique (frontale) sépare les deux moitiés du frontal ; la sagittale sépare les pariétaux. L'item est faux. |
 | Crâne, QCM 2 B | Imprecise | Il existerait 4 fontanelles. | Il y a 6 fontanelles : antérieure et postérieure (impaires), sphénoïdales et mastoïdiennes (paires), soit 4 types. |
-| Crâne, QCM 5 C | Wrong answer key | « Il existe deux cornets qui font communiquer l'air extérieur avec l'intérieur » (compté vrai). | Il y a trois cornets (le livre le dit en face, QCM 6 C), et ce sont des reliefs, pas des orifices de communication. |
+| Crâne, QCM 5 C | Wrong answer key | « Il existe deux cornets qui font communiquer l'air extérieur avec l'intérieur » (compté vrai). | Il y a trois cornets de chaque côté (l'ethmoïde n'en porte que deux, supérieur et moyen ; le livre lui-même décrit l'inférieur, Face QCM 6 C) ; ce sont des reliefs osseux qui réchauffent et humidifient l'air, pas des orifices de communication. |
 | Crâne, QCM 8 A | Wrong answer key | « Le rocher désigne la partie pétreuse du temporal » compté faux, avec la correction « squameuse ». | Rocher et partie pétreuse sont synonymes ; l'item est vrai. |
-| Crâne, QCM 10 A et 11 E | Imprecise | Le nerf optique traverserait l'étage antérieur. | Le canal optique est à la jonction des étages antérieur et moyen ; de nombreux traités le placent dans l'étage moyen. |
+| Crâne, QCM 10 A, 11 C et 11 E | Imprecise | Le nerf optique et l'artère ophtalmique traverseraient l'étage antérieur (compté ainsi dans trois corrigés). | Le canal optique, entre le corps et la petite aile du sphénoïde, est à la jonction des étages antérieur et moyen ; de nombreux traités le placent dans l'étage moyen. Suivre la convention de son cours. |
 | Face, QCM 2 A | Wrong answer key | « L'os maxillaire est pneumatique car creusé de sinus » compté faux, sans justification. | Le maxillaire contient le sinus maxillaire : l'item est vrai. |
 | Face, QCM 3 C | Wrong answer key | La lame perpendiculaire de l'ethmoïde porterait le processus pyramidal (compté vrai). | Le processus pyramidal appartient au palatin (le livre le liste lui-même parmi ses processus, QCM 2). |
-| Face, QCM 4 B | Imprecise | L'os zygomatique n'aurait que deux processus, frontal et temporal. | On lui décrit aussi un processus (bord) maxillaire. |
-| Face, QCM 5 E | Imprecise | L'os nasal aurait trois bords. | Il a quatre bords : supérieur, inférieur, médial et latéral. |
-| Face, QCM 7 A | Imprecise | La mandibule ne serait pas un os impair. | Chez l'adulte c'est un os unique, médian et impair ; les deux moitiés se soudent dans la première année. |
+| Face, QCM 5 E | Wrong answer key | L'os nasal aurait trois bords, latéral, médial et inférieur (compté vrai). | Il a quatre bords : il faut ajouter le bord supérieur, épais, articulé avec le frontal. L'item est faux. |
+| Face, QCM 7 A | Wrong answer key | « La mandibule est un os impair de la face » compté faux, avec la correction « os pairs fusionnés ». | Chez l'adulte la mandibule est un os unique, médian et impair (avec le vomer, l'un des deux os impairs de la face) ; ses deux moitiés se soudent à la symphyse dans la première année. L'item est vrai. |
+| Face, QCM 1 B | Factual error | Le vomer serait articulé « avec la lame perpendiculaire de l'ethmoïde et le vomer » (compté vrai). | Un os ne s'articule pas avec lui-même : le second partenaire est le sphénoïde (le vomer touche aussi les maxillaires et les palatins en bas). |
+| Face, corrigé du QCM 4 A | Inconsistency | La correction donne à l'os de la pommette une face « orbitaire », une face « orbitale » et une face latérale. | « Orbitaire » et « orbitale » désignent la même face : les trois faces de l'os zygomatique sont latérale (cutanée), orbitaire et temporale. |
 
 ### Les questions à enchaînement : révision globale
 *Source: `Anatomie en QCM (Tutorat Toulouse)` · 7 errata*
@@ -1752,7 +1821,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 |---|---|---|---|
 | Question 1 | Imprecise | La malléole fibulaire porterait une facette triangulaire à base inférieure. | La facette est triangulaire à sommet inférieur (base en haut). |
 | Question 14 | Imprecise | Les muscles du pharynx sont innervés par le glosso-pharyngien. | Le IX n'innerve que le stylo-pharyngien ; la plupart des muscles du pharynx dépendent du X (plexus pharyngien). C'est la moins mauvaise réponse proposée. |
-| Question 15 | Imprecise | Les muscles extrinsèques de l'œil sont innervés par le trochléaire. | Le IV n'innerve que l'oblique supérieur ; le III et le VI innervent les autres. |
+| Question 15 | Imprecise | Les muscles extrinsèques de l'œil sont innervés par le trochléaire. | Le IV n'innerve que l'oblique supérieur ; le VI innerve le droit latéral et le III tous les autres. C'est la moins mauvaise réponse proposée. |
 | Questions 45, 49, 50 | Inconsistency | Renvois aux questions 44 et 28. | Il faut lire 43 (gracile) pour la 45 et 48 (coraco-brachial) pour les 49 et 50. |
 | Question 65 | Inconsistency | Les propositions A et B sont identiques. | Le fléchisseur radial du carpe va de l'épicondyle médial à la base du 2e métacarpien ; une des deux propositions devait être différente. |
 | Question 76 | Wrong answer key | Par le tibial postérieur, le nerf tibial permettrait rotation médiale, adduction et éversion (B, C, D). | Le tibial postérieur est inverseur, pas éverseur : réponse cohérente B, C, E. |
@@ -1761,7 +1830,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 ## Biophysique (4e éd.)
 
 ### Compartiments liquidiens de l’organisme
-*Source: `Biophysique (4e éd.)` · 9 errata*
+*Source: `Biophysique (4e éd.)` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1771,19 +1840,22 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Remarques 2 (hématocrite) | Inconsistency | L’hématocrite (≈ 0,45) traduirait une répartition de l’eau sanguine d’environ 45 % cellulaire / 55 % plasmatique. | L’hématocrite est une fraction de volume ; avec les fractions aqueuses (0,72 hématies, 0,93 plasma) on obtient ≈ 39 % / 61 %, comme le livre le calcule lui-même au QCM 1-13. |
 | § Substances neutres (glucose) | Factual error | Le glucose ne pourrait entrer qu’en présence d’insuline dans la plupart des cellules. | L’entrée insulinodépendante (GLUT4) concerne surtout muscle, cœur et tissu adipeux ; cerveau, hématies, foie, rein captent le glucose sans insuline. |
 | Tableau 1-V, note (6) (phosphates) | Inconsistency | Environ 4/5 des phosphates seraient divalents, ce qui expliquerait l’écart entre mmol et mEq du tableau. | 4/5 divalents donnent 1,8 mEq/mmol, mais le tableau utilise 1,6 (2 mEq pour 1,25 mmol, 140 mEq pour 87,5 mmol), ce qui correspondrait à 3/5 divalents. |
-| Tableau 1-V (colonne mmol/L d’eau plasmatique) | Inconsistency | Les molalités plasmatiques données (Na 150, Cl 109, K et autres ions inchangés) sont présentées comme issues des molarités. | Avec φ = 0,93 annoncé dans le texte, chaque molarité devrait être divisée par 0,93 (Na ≈ 153, Cl ≈ 111, K ≈ 4,3…) ; le tableau n’applique pas cette correction uniformément. |
+| Tableau 1-V (colonne mmol/L d’eau plasmatique) | Inconsistency | Les molalités plasmatiques données (Na 150, Cl 109, K et autres ions inchangés) sont présentées comme issues des molarités. | Avec φ = 0,93 annoncé dans le texte, chaque molarité devrait être divisée par 0,93 (Na ≈ 153, Cl ≈ 111, K ≈ 4,3…) ; seul HCO₃⁻ (26 → 28) est converti correctement, Ca et Mg étant arrondis à 0,5 près. |
 | § Choix du traceur (mannitol) | Inconsistency | Le mannitol aurait la même masse molaire que le glucose, 180 g/mol. | Le mannitol (C₆H₁₄O₆) a une masse molaire de 182 g/mol, valeur d’ailleurs utilisée dans l’exercice 1-2 (2 mmol = 364 mg). |
 | Corrigé exercice 1-1, question 2 | Imprecise | La correction parle d’« osmolalité du sodium » de 150 mmol/L. | Il s’agit de la molalité (concentration molale) du sodium ; l’osmolalité désigne le total des osmoles par kg d’eau. |
+| § Structure de la matière (énergies de liaison) | Imprecise | Les liaisons covalentes vaudraient 400 à 800 kJ/mol. | Fourchette trop étroite : C–C ≈ 350, C–N ≈ 305, C–O ≈ 360 kJ/mol, N≡N ≈ 945 kJ/mol ; on retient « quelques centaines de kJ/mol », très au-dessus des 0,5–20 kJ/mol des liaisons intermoléculaires. |
+| Tableau 1-IV note (5) et tableau 1-V (Ca²⁺, Mg²⁺ ionisés) | Imprecise | Calcium ionisé 1,5 mmol/L sur 2,5 de calcium total ; magnésium ionisé 1 mmol/L. | Valeurs normales : Ca²⁺ ionisé ≈ 1,15–1,30 mmol/L (≈ la moitié du total), Mg²⁺ ionisé ≈ 0,5–0,7 mmol/L ; 1,5 mmol/L de Ca²⁺ ionisé correspondrait à une hypercalcémie. |
 
 ### Équilibre hydrosodé
-*Source: `Biophysique (4e éd.)` · 4 errata*
+*Source: `Biophysique (4e éd.)` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Signification de la natrémie, point 2 (premier maillon) | Inconsistency | Le livre cite comme exception une augmentation de la fraction aqueuse du plasma due à une hyperprotidémie ou une hyperlipémie. | Ces états diminuent la fraction aqueuse (le livre le dit lui-même plus haut pour l'hyponatrémie isotonique) ; c'est cette diminution qui abaisse la natrémie sans baisse du sodium molal. |
-| Réponses aux QCM, QCM 2-7 | Imprecise | Le rapport des volumes cellulaires est calculé comme 140/32 = 1,06. | Coquille : il s'agit de 140/132 ≈ 1,06 (natrémie avant perfusion 132 mmol/L) ; la réponse retenue est juste. |
 | Corrigé exercice 2-2, questions 3 et 4 | Inconsistency | Le calcul repart d'une osmolalité totale de 285 mOsm/L, comme si l'urée était encore à 5 mmol/L. | Après l'injection d'urée de la question 2, l'osmolalité totale vaut 287 mOsm/L ; le plus juste est de raisonner sur l'osmolalité efficace (280). Les volumes trouvés (14 L, 21 L, flux 0,15 L) ne changent pratiquement pas. |
-| Corrigé exercice 2-4, question 3 | Imprecise | Le livre indique qu'une fois le glucose à l'équilibre, la natrémie augmente et redevient normale. | La question compare à l'état d'admission (160 mmol/L) : la natrémie baisse. Elle n'atteint 140 que si le rein excrète aussi les ~300 mmol de sodium gagnés par adaptation ; à stock sodé inchangé, (c·V) constant donne environ 148 mmol/L. |
+| Corrigé exercice 2-4, question 3 | Imprecise | Le livre indique qu'une fois le glucose à l'équilibre, la natrémie augmente et revient vers la normale (par rapport à l'admission). | La question compare à l'état d'admission (160 mmol/L) : la natrémie baisse. Elle n'atteint 140 que si le rein excrète aussi les ~300 mmol de sodium gagnés par adaptation ; à stock sodé inchangé, (c·V) constant donne environ 148 mmol/L. |
+| § Osmolalité efficace, Intérêt 1 et Déterminants (potassium intracellulaire) | Inconsistency | Le potassium représenterait plus de 95 % des cations intracellulaires. | D'après le tableau ionique du chapitre 1 (K⁺ 160, Na⁺ 10, Mg²⁺ 19, Ca²⁺ 2 mmol/L d'eau), le K⁺ fait environ 84 % des cations cellulaires ; il reste largement dominant, ce qui suffit au raisonnement. |
+| Exercices 2-4 et 2-6 (insuline et glucose) | Imprecise | L'insuline rendrait la membrane cellulaire perméable au glucose ; sans elle, le glucose ne pourrait pas entrer dans les cellules. | Seule l'entrée par GLUT4 (muscle, tissu adipeux) dépend de l'insuline ; cerveau, hématies, foie et rein captent le glucose sans insuline. Le modèle « glucose efficace sans insuline » reste une bonne approximation pour l'hyperglycémie du diabétique. |
 
 ### Équilibre acidobasique
 *Source: `Biophysique (4e éd.)` · 12 errata*
@@ -1804,17 +1876,18 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Corrigé de l’exercice 3-8, question 3a | Imprecise | La masse molaire du bicarbonate de sodium est donnée en g/L. | Une masse molaire s’exprime en g/mol : M(NaHCO₃) = 84 g/mol ; une solution à 14 g/L est donc 1/6 mol/L. |
 
 ### Chapitre 4 — Déplacements moléculaires dans les solutions
-*Source: `Biophysique (4e éd.)` · 7 errata*
+*Source: `Biophysique (4e éd.)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Filtration (condition de conservativité) | Factual error | La condition de flux conservatif en filtration est écrite avec le coefficient de diffusion D_i : D_i·S·d²P/dx² = 0. | Il s’agit d’une coquille : la dérivée de Q_F = −L_H·L·S·dP/dx donne L_H·L·S·d²P/dx² = 0. La conclusion (profil de pression linéaire) reste juste. |
-| § Notion de gradient (exemple médical) | Imprecise | Un rétrécissement aortique est dit très serré au-delà d’un gradient ventricule–aorte de 50 mmHg. | Les critères actuels de sténose aortique sévère utilisent un gradient moyen ≥ 40 mmHg (ou Vmax ≥ 4 m/s, surface < 1 cm²) ; 50 mmHg est un ancien critère pic à pic. |
+| § Notion de gradient (exemple médical) | Imprecise | Un rétrécissement aortique est dit très serré au-delà d’un gradient ventricule–aorte de 50 mmHg. | Les recommandations actuelles retiennent pour la sténose aortique sévère un gradient moyen ≥ 40 mmHg (ou Vmax ≥ 4 m/s, surface ≤ 1 cm²) ; 50 mmHg est un seuil de recommandations plus anciennes. |
 | § Courant électrique (migration en solution) | Factual error | Le courant de migration, opposé au gradient de potentiel, est dit aller du potentiel le plus négatif vers le plus positif. | Opposé à grad V signifie du potentiel le plus élevé vers le plus bas, dans le sens de E = −grad V ; la parenthèse inverse le sens. |
 | § Ultrafiltration, relation (4-16) | Inconsistency | Q_UF y est écrit égal à +L_H·S·P_eff, juste après Q_UF = −L_H·S·(ΔP − ΔΠ) avec P_eff = ΔP − ΔΠ. | Avec les mêmes conventions de signe, il faut Q_UF = −L_H·S·P_eff (forme reprise au chapitre 5, relation 5-2) ; sans signe, la relation ne vaut qu’en valeur absolue. |
 | § Potentiel d’équilibre d’un ion | Imprecise | Le livre affirme qu’à 37 °C, RT vaut 26 mV. | C’est RT/F qui vaut ≈ 26,7 mV (RT ≈ 2,58 kJ/mol). Le facteur décimal exact est ≈ 61,5 mV, arrondi à 60 mV. |
 | § Potentiel d’équilibre / figure 4-9 / relation 4-21 | Inconsistency | Le potentiel d’équilibre est défini dans le texte comme une valeur absolue, mais utilisé avec son signe dans la légende de figure et dans I_i = −Γ_i·S·(ΔV − V_eq-i). | Pour les relations de courant, V_eq-i doit être algébrique : V_eq-i = −(RT/z_iF)·ln(c_i2/c_i1), avec la même convention que ΔV = V₂ − V₁. |
 | § Transfert purement électrique (Γ = Σ Γ_i) et corrigé de l’exercice 4-3 | Imprecise | Γ_i y est appelé « conductivité » (la conductance de la membrane serait la somme des conductivités Γ_i). | Γ_i = Λ_i/L est une conductance surfacique (S/m²) ; la conductivité est Λ_i (S/m). Γ est une somme de conductances. |
+| § Notations (coefficient de friction, loi de Stokes) | Imprecise | La loi f = 6πηr est attribuée à « Stockes ». | Le nom correct est Stokes (George Gabriel Stokes) : loi de Stokes. |
 
 ### Chapitre 5 — Diffusion et convection simultanées du solvant (l’eau) à travers une membrane
 *Source: `Biophysique (4e éd.)` · 8 errata*
@@ -1827,7 +1900,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Déterminants de la filtration glomérulaire / Insuffisance rénale | Inconsistency | La relation du glomérule est écrite tantôt avec un signe −, tantôt sans (q_UF = ±K_f·[(P_CG − P_T) − Π]). | Avec P_eff = (P_CG − P_T) − Π, le débit vers la chambre urinaire vaut +K_f·P_eff en valeur absolue ; le signe − n’apparaît qu’avec un axe orienté de la chambre vers le sang. |
 | § Insuffisance rénale (définition) | Imprecise | L’insuffisance rénale est définie par un DFG < 110 mL/min (homme) ou < 95 mL/min (femme). | Les définitions cliniques actuelles retiennent un DFG < 60 mL/min/1,73 m² (ou des marqueurs d’atteinte rénale) depuis plus de 3 mois ; 60–90 = DFG légèrement diminué. |
 | Réponses QCM 5-5 et 5-6 | Inconsistency | L’osmolalité plasmatique est obtenue directement par Δϑ/1,86. | D’après le cours, Δϑ/1,86 donne l’activité osmotique ; l’osmolalité vraie est A_osm/γ (γ ≈ 0,94). La conclusion comparative reste valable. |
-| Corrigés des exercices 5-1 et 5-2 | Imprecise | La pression osmotique est calculée avec 24 cmH₂O par mOsm/L. | Le texte et la réponse au QCM 5-1 donnent ≈ 26 cmH₂O par mOsm/L à 37 °C ; 24 correspond à environ 20 °C. La température utilisée n’est pas précisée. |
+| Corrigés des exercices 5-1 et 5-2 | Imprecise | La pression osmotique est calculée avec 24 cmH₂O par mOsm/L. | Le texte et la réponse au QCM 5-1 donnent ≈ 26 cmH₂O par mOsm/L à 37 °C. 24 cmH₂O correspondrait à environ 10 °C (≈ 25 à 20 °C) ; le corrigé ne précise pas la température. À 37 °C, on trouverait h ≈ 9,2 cm (au lieu de 8,75) dans l’exercice 5-1 et ≈ 2 100 cmH₂O (≈ 2 atm) dans l’exercice 5-2 : l’ordre de grandeur ne change pas. |
 | Corrigé de l’exercice 5-4 | Wrong answer key | Les débits de filtration utilisés (50 et 40 nL/min) diffèrent de ceux de l’énoncé (60 et 50 nL/min), et K_f est donné à 4,35 nL/min/mmHg. | Avec les valeurs du corrigé, K_f = 50/(42 − 30) ≈ 4,2 nL/min/mmHg ; avec celles de l’énoncé, τ et c_s changent aussi (60/200 = 30 %, c_s ≈ 93 g/L). |
 
 ### Diffusion et migration électrique simultanées des ions : effet Donnan, potentiel de diffusion et électrodes
@@ -1854,13 +1927,13 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Stimulus dépolarisant sous-liminaire | Factual error | Dans le paragraphe sur la dépolarisation, le texte dit qu’un stimulus hyperpolarisant fait baisser \|Vm\|. | Coquille : c’est le stimulus dépolarisant qui diminue la valeur absolue de Vm ; l’hyperpolarisant l’augmente. |
 | § Synapses | Imprecise | Acétylcholine et noradrénaline présentées comme les médiateurs les plus répandus ; PPSI attribué à une hausse de la seule perméabilité au K⁺. | Vrai pour le système nerveux périphérique ; dans le SNC dominent le glutamate (excitateur) et le GABA/la glycine (inhibiteurs), et beaucoup de PPSI passent par des canaux Cl⁻. |
 | § Fibres musculaires striées | Imprecise | La contraction du muscle squelettique est rattachée à une entrée de calcium pendant le potentiel d’action. | Dans le muscle squelettique, le Ca²⁺ provient essentiellement du réticulum sarcoplasmique (couplage tubules T – récepteurs à la ryanodine) ; l’entrée extracellulaire est accessoire, contrairement au myocarde. |
-| Exercice 7-3, corrigé 4b | Inconsistency | La ddp entre lumière tubulaire et espace péritubulaire est donnée égale à 3,2 mV. | Les données de la figure (lumière +2 mV, péritubulaire 0 mV) donnent 2 mV ; la conclusion (réabsorption nette de Cl⁻, car ECl ≈ 3,6 mV) reste valable. |
-| Exercice 7-3, corrigé 2b | Inconsistency | Pour la membrane basale, le calcul est intitulé « potentiel d’équilibre du potassium à travers la membrane apicale ». | Il s’agit de la membrane basale ; la valeur (72 mV) est la même car lumière et espace péritubulaire ont la même [K⁺]. |
+| Exercice 7-3, corrigés 2b et 4b | Inconsistency | Le calcul du K⁺ pour la membrane basale est intitulé « membrane apicale » (2b) ; la ddp lumière–espace péritubulaire est donnée égale à 3,2 mV (4b). | 2b concerne la membrane basale (même valeur, 72 mV, car même [K⁺] dans la lumière et l’espace péritubulaire) ; la figure (lumière +2 mV, péritubulaire 0 mV) donne 2 mV, et la conclusion (réabsorption nette de Cl⁻, ECl ≈ 3,6 mV) reste valable. |
 | Exercice 7-4 | Inconsistency | RT/F n’est pas précisé ; les questions 4a-4c sont calculées avec 26 (écrit « 26 mM »). | Les valeurs de exp(FVm/RT) du tableau et le résultat PK/PNa = 60 ne sont cohérents qu’avec RT/F ≈ 26,7 mV (37 °C) ; avec 26 mV on trouverait PK/PNa ≈ 90. L’unité est le mV, pas le mM. |
-| Exercice 7-2, corrigé 3a et 3e | Inconsistency | Le corrigé écrit [Cl⁻]int = 122 mmol/L et numérote « e » la question sur la relation d’Edelman. | Il s’agit de [Cl⁻]ext = 122 mmol/L (le Cl⁻ intracellulaire vaut ≈ 5 mmol/L), et de la question 3d. |
+| Exercice 7-2, corrigés 2c et 3a | Inconsistency | L’apport de NaCl est écrit « 60 mmol/L » ; après la charge en KCl, le corrigé écrit [Cl⁻]int = 122 mmol/L. | L’apport est une quantité (60 mmol) ; c’est [Cl⁻]ext qui vaut 122 mmol/L (le Cl⁻ intracellulaire vaut ≈ 5 mmol/L). |
+| Exercice 7-2, corrigé 3c | Factual error | La charge de KCl augmenterait la kaliémie de 40 %. | [K⁺]ext passe de 3 à 5 mmol/L : +67 % (40 % = 2/5, rapporté à la valeur finale) ; la conclusion (hausse relative bien plus forte que pour Na⁺, ≈ 2 %) reste juste. |
 
 ### Activité électrique du cœur
-*Source: `Biophysique (4e éd.)` · 8 errata*
+*Source: `Biophysique (4e éd.)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1872,17 +1945,20 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Tracé ECG (onde P) | Imprecise | L’onde P serait normalement positive en D1, D2 et D3. | P est positive en D1, D2 et aVF ; en D3 elle peut être plate, biphasique ou négative chez le sujet sain. |
 | § Axe électrique / figure 19 | Inconsistency | Les axes sont nommés tantôt « de Bailey », tantôt « de Bayley ». | L’orthographe correcte est Bayley. |
 | Exercice 8-1, corrigé | Inconsistency | Pour le triangle PHQ′, le corrigé écrit de nouveau r1² = r² + rd·cosθ + d²/4. | Il s’agit de r2² ; la suite du calcul (r2² − r1² = 2rd·cosθ) l’utilise bien ainsi. |
+| § Troubles de la conduction (blocs de branche) | Imprecise | Un bloc d’une seule branche du His n’entraînerait généralement pas de retard de la contraction ventriculaire. | La conduction AV n’est pas retardée (PR normal), mais le ventricule du côté bloqué est activé tardivement par voie myocardique : qRs élargi (≥ 0,12 s si complet) et asynchronisme ventriculaire. |
 
 ### Accidents de l’électricité
-*Source: `Biophysique (4e éd.)` · 5 errata*
+*Source: `Biophysique (4e éd.)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
+| Ouverture du chapitre / § Incidence globale | Inconsistency | Environ 130 morts par an, puis environ 140 morts par an hors foudre. | Les deux chiffres ne sont pas réconciliés (périodes de référence non précisées) ; retenir l’ordre de grandeur 130-140 décès par an hors foudre. |
 | § Conduction, impédance cutanée / correction QCM 9-2a | Inconsistency | La peau aurait sous 50 V une résistance de 1 Ω à 100 kΩ. | La correction du même livre indique 1 kΩ, valeur plausible ; 1 Ω est une coquille. |
 | Tableau 9-II | Factual error | Le trajet main gauche-pieds (et deux mains-pieds) aurait un facteur F de 1,5. | Ce trajet est la référence du facteur de courant de cœur, donc F = 1 (valeur de la norme CEI 60479, de même pour deux mains-pieds). |
 | Légende figure 9-2 | Factual error | La période réfractaire relative serait une phase d’hyperexcitabilité et la période supranormale une phase d’hypo-excitabilité. | C’est l’inverse : en période réfractaire relative le seuil est élevé ; la période supranormale est celle d’excitabilité accrue. La vulnérabilité tient à l’hétérogénéité de la repolarisation. |
-| Correction QCM 9-3e | Wrong answer key | Les accidents en courant continu seraient rares à cause de sa dangerosité intrinsèque. | La réponse (faux) est juste mais la justification est confuse : le continu est moins dangereux (seuils 3 à 4 fois plus hauts) et peu utilisé à haute tension. |
+| Correction QCM 9-3e | Imprecise | Les accidents en courant continu seraient rares à cause de sa dangerosité intrinsèque. | La réponse (faux) est juste mais la justification est mal formulée : le continu est moins dangereux (seuils 3 à 4 fois plus hauts) et peu utilisé à haute tension. |
 | § Électroporation | Imprecise | Les pores se formeraient dans la « paroi » cellulaire. | Chez l’humain c’est la membrane plasmique qui est perforée ; les cellules animales n’ont pas de paroi. |
+| § Différents aspects cliniques | Imprecise | Les brûlures causeraient un « choc cardiogénique par hypovolémie ». | Un choc par perte de volume est un choc hypovolémique ; le choc cardiogénique désigne une défaillance de la pompe cardiaque. |
 
 ### Biophysique des fonctions sensorielles
 *Source: `Biophysique (4e éd.)` · 2 errata*
@@ -1893,7 +1969,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Sensibilité | Imprecise | Un bâtonnet pourrait déclencher un potentiel d’action sous l’effet d’un seul photon. | Le bâtonnet répond bien à un photon, mais par une hyperpolarisation graduée, sans potentiel d’action ; les potentiels d’action naissent dans les cellules ganglionnaires. |
 
 ### Biophysique de l’audition
-*Source: `Biophysique (4e éd.)` · 11 errata*
+*Source: `Biophysique (4e éd.)` · 16 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1908,9 +1984,14 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Électrocochléogramme | Factual error | On moyennerait pour diminuer le rapport signal/bruit. | Le moyennage augmente le rapport signal/bruit (≈ √N pour N réponses). |
 | Corrigé exercice 11-2 | Wrong answer key | La différence de sonie serait de 15 phones (≈ 30 et ≈ 50 phones lus). | 50 − 30 = 20 phones. |
 | Corrigé exercice 11-5 | Wrong answer key | 1 536 Hz est appelé « harmonique 3 du sol ». | 512 × 3 = 1 536 Hz est l’harmonique 3 du do ; c’est l’harmonique 2 du sol qui vaut ≈ 1 534 Hz. |
+| § Rappel anatomique (organe de Corti) | Factual error | Le tunnel de Corti contiendrait un liquide voisin de l’endolymphe. | Sa cortilymphe ressemble à la périlymphe (riche en Na⁺) ; l’endolymphe (K⁺) reste au-dessus de la lame réticulaire. |
+| § Oreille moyenne (réflexe stapédien) | Imprecise | Le réflexe stapédien atténuerait d’environ 30 dB les sons de 4 000 Hz. | Il atténue surtout les fréquences graves (sous ≈ 1 000–2 000 Hz) et protège peu contre les aigus. |
+| § Codage de la sonie (recrutement) | Inconsistency | Pour un son fort, la zone vibrante s’étalerait surtout vers l’apex, d’où l’effet Burton. | L’excitation s’étale surtout vers la base (aigus), comme le montre l’effet de masque décrit par le livre ; cette explication de l’effet Burton est douteuse. |
+| § Explorations fonctionnelles (conduction aérienne) | Imprecise | La conduction aérienne serait testée avec un microphone, l’autre oreille masquée par un microphone émettant un bruit blanc. | Le son est délivré par un écouteur ; un microphone est un capteur, comme le livre le dit lui-même. |
+| § Surdités de perception (maladie de Ménière) | Imprecise | La maladie de Ménière serait une surdité d’origine vasculaire. | Elle est rattachée à un hydrops endolymphatique, de cause encore discutée. |
 
 ### Biophysique de la vision
-*Source: `Biophysique (4e éd.)` · 10 errata*
+*Source: `Biophysique (4e éd.)` · 15 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1920,25 +2001,32 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Pigments (rhodopsine) | Imprecise | Le rétinal passerait de la forme 11-cis à la forme « 11-trans ». | Le photoproduit est le rétinal tout-trans (all-trans). |
 | § Rétine (macula) | Imprecise | Dans la macula, les récepteurs seraient exclusivement des cônes. | Seule la fovéa centrale (fovéola) est dépourvue de bâtonnets ; le reste de la macula en contient. |
 | Figure 12-21 (légende) | Inconsistency | La stimulation du centre augmenterait la fréquence de décharge de la cellule bipolaire. | Les bipolaires ne produisent pas de potentiels d’action (le livre le dit lui-même) ; c’est la fréquence de décharge de la cellule ganglionnaire qui augmente. |
-| Corrigé exercice 12-4 | Wrong answer key | L’angle limite est calculé avec δ (≈ 2,9 µm) au lieu de 2δ, d’où θ ≈ 0,45′ et une acuité théorique de ~22/10. | Avec la séparation 2δ ≈ 5,8 µm à 22 mm, θ ≈ 2,6 × 10⁻⁴ rad ≈ 0,9′, soit une acuité théorique d’environ 11/10. |
-| Corrigé exercice 12-2 | Wrong answer key | Le diamètre de la tache est calculé avec les distances au sommet cornéen (rapport 1/23), alors que la pupille est à 4 mm du sommet. | Le cône lumineux part de la pupille : convergence à 19 mm, rétine à 18 mm, tache ≈ 4 × 1/19 ≈ 0,21 mm. |
+| Corrigé exercice 12-4 | Wrong answer key | L’angle limite est calculé avec δ (≈ 2,9 µm) au lieu de 2δ, d’où θ ≈ 0,45′ et une acuité théorique de ~22/10. | 5,8 µm / 22 mm = 2,6 × 10⁻⁴ rad ≈ 0,9′ (≈ 11/10) ; mesuré depuis le centre optique (17 mm), ≈ 1,2′, soit une acuité limite d’environ 9/10 dans ce modèle. |
+| Corrigé exercice 12-2 | Imprecise | Le diamètre de la tache est calculé avec les distances au sommet cornéen (rapport 1/23), alors que la pupille est à 4 mm du sommet. | Le cône lumineux part de la pupille (4 mm derrière le sommet) : tache = 4 × (23,05 − 22,28)/(23,05 − 4) ≈ 0,16 mm ; le résultat du livre (0,17 mm) est proche malgré une formule inadaptée. |
 | § Correction chirurgicale | Imprecise | Les techniques sont nommées « kéractectomie radiaire » et « kératectomie photoradiative ». | Termes corrects : kératotomie radiaire et kératectomie photoréfractive (PKR). |
 | § Physiopathologie des voies nerveuses | Inconsistency | Renvoi à la figure 12-16 (dioptre orienté) pour le trajet des voies optiques. | Le trajet des voies est sur la figure 12-15. |
+| § Luminance (vision photopique) | Imprecise | La vision photopique mettrait en jeu les cônes et les bâtonnets. | Aux luminances photopiques les bâtonnets sont saturés : la vision diurne (et Vλ) repose sur les cônes. |
+| § Ordres de grandeur des luminances (minimum minimorum) | Factual error | Le seuil absolu correspondrait à 2 à 5 photons arrivant simultanément sur un même bâtonnet. | Un bâtonnet répond à un seul photon ; le seuil de perception demande ≈ 5 à 10 photons absorbés par des bâtonnets différents (Hecht, 1942). |
+| § Pigments visuels (rhodopsine) | Factual error | La rhodopsine aurait une masse molaire d’environ 270 000. | Protéine d’environ 350 acides aminés, sa masse est d’environ 40 000 g/mol (≈ 40 kDa). |
+| Corrigé QCM 12-2 | Inconsistency | Le caractère hyperopique viendrait de la focale verticale, en arrière de la rétine. | La focale verticale est sur la rétine ; c’est la focale horizontale qui est en arrière. Les réponses retenues restent justes. |
+| Corrigé exercice 12-5 (d) | Inconsistency | Le verre torique aurait +3 δ dans le méridien horizontal et +1 δ dans le vertical. | D’après les parties précédentes, il faut +3 δ dans le méridien vertical et +1 δ dans l’horizontal ; les rayons (200 et 600 mm) ne changent pas. |
 
 ### Rayonnements électromagnétiques
-*Source: `Biophysique (4e éd.)` · 6 errata*
+*Source: `Biophysique (4e éd.)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Tableau des énergies d’ionisation | Imprecise | Valeurs : H 13,54 eV, N 14,24 eV. | Valeurs de référence : H 13,60 eV, N 14,53 eV (C 11,26, O 13,62). |
 | § Rayonnements non ionisants | Imprecise | Le seuil de 13,6 eV est justifié par l’ionisation de l’eau. | La molécule H₂O s’ionise dès ≈ 12,6 eV ; 13,6 eV correspond à H et O et reste une convention. |
-| § Système à deux états | Imprecise | Le passage A → B s’accompagnerait de l’absorption de la quantité hν − ΔE. | Le système gagne ΔE ; l’excédent hν − ΔE n’est pas absorbé par la transition (il part par exemple en énergie cinétique de l’électron éjecté). |
+| § Système à deux états | Imprecise | Le passage A → B s’accompagnerait de l’absorption de la quantité hν − ΔE. | Pour une transition entre deux niveaux liés, le système gagne exactement ΔE et l’absorption exige hν ≈ ΔE (résonance) ; l’excédent hν − ΔE n’existe que si B appartient à un continuum (ionisation), où il devient l’énergie cinétique de l’électron éjecté. |
 | Exercice 13-1 / corrigé | Inconsistency | L’énoncé place la mesure à 10 cm de l’émetteur, le corrigé à R = 10 000 m. | Seule la distance de 10 km donne une puissance réaliste (≈ 500 W) ; à 10 cm on obtiendrait ≈ 5 × 10⁻⁸ W. |
-| Corrigé exercice 13-2 | Wrong answer key | Énergie des photons au seuil : « 6,8 + 12 = 20 eV ». | 6,8 + 12 = 18,8 eV (ν0 ≈ 4,5 × 10¹⁵ Hz, λ ≈ 66 nm) ; la conclusion (UV ionisant) reste juste. |
-| Corrigé exercice 13-5 | Wrong answer key | a ≈ 3 × 10⁻⁵ et borne supérieure v = 10¹⁶ Hz, d’où Φ ≈ 196 W. | a ≈ 3 × 10⁻¹⁵ W·s·sr⁻¹ ; le spectre s’étend jusqu’à 3 × 10¹⁶ Hz, donc la part ionisante (3,3 × 10¹⁵ → 3 × 10¹⁶ Hz) vaut 4π × ½ × 2,67 × 10¹⁶ × 2,7 × 10⁻¹⁵ ≈ 450 W. |
+| Corrigé exercice 13-2 | Imprecise | Énergie des photons au seuil : « 6,8 + 12 = 20 eV ». | 6,8 + 12 = 18,8 eV, soit ≈ 19 eV (ν0 ≈ 4,5 × 10¹⁵ Hz, λ ≈ 66 nm) ; la conclusion (UV ionisant) reste juste. |
+| Corrigé exercice 13-5 | Wrong answer key | a ≈ 3 × 10⁻⁵ et borne supérieure v = 10¹⁶ Hz, d’où Φ ≈ 196 W. | a ≈ 3 × 10⁻¹⁵ W·s·sr⁻¹ ; le spectre s’étend jusqu’à 3 × 10¹⁶ Hz, donc la part ionisante (3,3 × 10¹⁵ → 3 × 10¹⁶ Hz) vaut 4π × ½ × 2,67 × 10¹⁶ × 2,7 × 10⁻¹⁵ ≈ 450 W (196 W correspond à une intégration arrêtée à tort à 10¹⁶ Hz). |
+| § Spectre continu (unité de la densité spectrale) | Inconsistency | La densité spectrale est dite en « watts par seconde par stéradian », tout en étant notée W·s·sr⁻¹. | Il s’agit de watts par hertz et par stéradian : W·Hz⁻¹·sr⁻¹ = W·s·sr⁻¹ (watt-seconde, et non watt par seconde). |
+| § Rayonnements non ionisants / corrigés 13-2 et 13-4 | Inconsistency | Le texte ne range parmi les ionisants que les rayons X et γ (UV A et B non ionisants), alors que les corrigés placent le seuil dans l’UV et qualifient d’ionisant un UV de ≈ 19 eV. | Le seuil de 13,6 eV (λ ≈ 91 nm) tombe dans l’UV lointain : l’UV extrême de longueur d’onde < 91 nm est lui aussi ionisant, en plus des X et γ. |
 
 ### Radioactivité
-*Source: `Biophysique (4e éd.)` · 9 errata*
+*Source: `Biophysique (4e éd.)` · 15 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1947,10 +2035,16 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Constante radioactive et période (fig. 14-3) | Imprecise | La droite semi-logarithmique a pour ordonnée à l’origine N₀. | En ordonnée on porte ln N : l’ordonnée à l’origine est ln N₀. |
 | § Activité (loi de Poisson) | Imprecise | ± 2 écarts types autour de la moyenne : 96 % de chances. | Pour une loi normale, l’intervalle ± 2σ contient 95,4 % des valeurs. |
 | § Filiation Mo/Tc | Inconsistency | La constante du ⁹⁹ᵐTc est notée λ₁, comme celle du ⁹⁹Mo. | Il s’agit de λ₂ ≈ 0,693/6 h ≈ 0,115 h⁻¹. |
-| § Équilibre séculaire | Factual error | Période du ²²²Rn : 4,2 jours. | La période du radon 222 est 3,82 jours. |
+| § Équilibre séculaire | Factual error | Période du ²²²Rn : 4,2 jours ; période du ²²⁶Ra : 1 620 ans. | La période du radon 222 est 3,82 jours ; celle du radium 226 est ≈ 1 600 ans (1 620 ans est une ancienne valeur). |
 | § Émission α | Factual error | Les α de 4,8 et 4,6 MeV seraient émis par la transformation du ²²²Rn. | Ces deux groupes (≈ 4,78 et 4,60 MeV) proviennent de la désintégration ²²⁶Ra → ²²²Rn ; le ²²²Rn émet des α de ≈ 5,49 MeV. |
 | § Émission β⁻ | Imprecise | L’antineutrino est décrit comme une particule de masse nulle. | Sa masse est extrêmement faible mais non nulle (oscillations des neutrinos) ; « quasi nulle » est correct à ce niveau. |
-| Corrigé exercice 14-4 | Wrong answer key | Activité du ⁴⁰K de 400 mg de potassium : ≈ 16 Bq. | Avec les données de l’énoncé : n ≈ 6 × 10²¹ × 1,1 × 10⁻⁴ ≈ 6,6 × 10¹⁷ noyaux, λ ≈ 1,7 × 10⁻¹⁷ s⁻¹, donc A ≈ 11 Bq. |
+| Corrigé exercice 14-4 | Wrong answer key | Activité du ⁴⁰K de 400 mg de potassium : ≈ 16 Bq. | Avec les données de l’énoncé : n ≈ 6 × 10²¹ × 1,1 × 10⁻⁴ ≈ 6,6 × 10¹⁷ noyaux, λ ≈ 1,7 × 10⁻¹⁷ s⁻¹, donc A = λn ≈ 11 Bq ; 16 Bq correspond à n/T, sans le facteur ln 2. |
+| Tableau 14-I | Imprecise | Proton 1,00759 u (938,21 MeV), neutron 1,00898 u (939,51 MeV) ; 1 MeV = 1,77 × 10⁻³⁰ kg. | Ces masses sont exprimées dans l’ancienne échelle physique (¹⁶O = 16). Dans l’échelle actuelle (¹²C = 12) : proton 1,00728 u (938,27 MeV), neutron 1,00866 u (939,57 MeV) ; 1 MeV/c² = 1,78 × 10⁻³⁰ kg. |
+| § Stabilité des noyaux / émissions β⁻ et β⁺ | Inconsistency | Avec Z en abscisse et N en ordonnée, les émetteurs β⁻ (excès de neutrons) sont dits situés au-dessous de la zone de stabilité et les émetteurs β⁺ au-dessus. | Dans ce repère, un excès de neutrons place le noyau au-dessus de la vallée de stabilité et un excès de protons au-dessous ; les positions ne s’inversent que si Z est porté en ordonnée (comme dans la figure des transformations). |
+| Corrigé exercice 14-3 | Wrong answer key | La partie linéaire finale du graphe semi-logarithmique de l’activité totale correspondrait au radioélément de plus courte période. | Le radioélément de courte période disparaît le premier : la partie linéaire finale a la pente −λ du radioélément de plus longue période (ici 3 h). |
+| § Émission α (usage médical) | Imprecise | Les α ne seraient utilisées en médecine que pour des thérapies de contact. | Énoncé dépassé : des émetteurs α sont aussi injectés en radiothérapie interne vectorisée (²²³Ra contre les métastases osseuses du cancer de la prostate ; ligands marqués à l’²²⁵Ac) ; l’α agit au contact des cellules ciblées après transport par le sang. |
+| § Émission β⁺ / capture électronique (¹⁸F) | Imprecise | ¹⁸F : période de 112 min ; transformation (β⁺, γ) dans 97 % des cas. | T(¹⁸F) ≈ 109,8 min (≈ 110 min). Son β⁺ (≈ 97 %) mène directement à l’état fondamental de ¹⁸O, sans γ nucléaire : les seuls photons sont les deux photons d’annihilation de 511 keV. |
+| § Fission nucléaire | Imprecise | La fission est présentée comme la fragmentation spontanée de noyaux très lourds. | La fission spontanée existe mais reste rare ; la fission exploitée (réacteurs, production du ⁹⁹Mo) est induite par la capture d’un neutron, par exemple par l’²³⁵U. |
 
 ### Interactions entre les rayonnements ionisants et la matière
 *Source: `Biophysique (4e éd.)` · 8 errata*
@@ -1958,16 +2052,16 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Interaction avec un électron (ionisation) | Factual error | Énergie cinétique de l’électron éjecté : (W_L − ΔE). | C’est ΔE − W_L, positive puisque ΔE ≥ W_L. |
-| § Ionisation de l’eau | Imprecise | Une ionisation de l’eau nécessite au moins 13,6 eV. | Le potentiel d’ionisation de H₂O est ≈ 12,6 eV ; 13,6 eV est la valeur conventionnelle (H, O). |
+| § Ionisation de l’eau | Imprecise | Une ionisation de l’eau nécessite au moins 13,6 eV. | Le potentiel d’ionisation de H₂O est ≈ 12,6 eV ; 13,6 eV est celui de l’atome d’hydrogène (≈ oxygène), utilisé comme valeur conventionnelle. |
 | § Neutrons rapides / corrigé 15-3 | Inconsistency | La perte d’énergie du neutron sur l’hydrogène serait « maximale (50 %) » ; le corrigé de l’exercice 15-3 trouve 100 % pour un choc frontal. | 100 % est le maximum (choc frontal) ; 50 % est la perte moyenne sur l’hydrogène. |
 | § Effet photo-électrique (discontinuités) | Factual error | Au-delà d’une énergie de liaison, le photon interagirait « avec les photons de cette couche ». | Il s’agit des électrons de cette couche. |
 | § Importance relative (tableau du plomb) | Factual error | Plomb : Compton dominant entre 500 keV et 1 MeV, création de paires au-delà de 1 MeV. | La création de paires est impossible sous 1,022 MeV et ne domine dans le plomb qu’au-delà d’environ 5 MeV ; Compton domine de ~0,5 à ~5 MeV. |
-| § Absorption et diffusion | Imprecise | μd/μt dépasse 4 pour les tissus de 50 keV à 1,5 MeV. | Vrai vers 50–200 keV ; le rapport diminue ensuite (≈ 1,3 à 1 MeV). |
+| § Absorption et diffusion | Imprecise | μd/μt dépasse 4 pour les tissus de 50 keV à 1,5 MeV. | Vrai seulement vers 50–150 keV (≈ 4,4 à 50 et 150 keV) ; le rapport baisse ensuite : ≈ 3,6 à 200 keV, ≈ 1,3 à 1 MeV, ≈ 1 à 1,5 MeV (tables NIST, eau). |
 | Exercice 15-1 / corrigé | Inconsistency | L’énoncé donne des β de 364 keV et ρ ≈ 1,3 g·cm⁻³ ; le corrigé utilise 606 keV et ρ = 1,1. | 364 keV est l’énergie du γ principal de l’¹³¹I ; l’énergie β maximale est 606 keV. Avec 606 keV et ρ ≈ 1,1, P_max ≈ 0,85 mm. |
 | Corrigé exercice 15-2 | Wrong answer key | Rapport des TEL α/β à même énergie : 330. | Avec la formule (15-1) : (zα/zβ)²·(mα/mβ) = 4 × 4/5,5 × 10⁻⁴ ≈ 2,9 × 10⁴. Cette formule non relativiste surestime le rapport pour des électrons de quelques centaines de keV ou plus. |
 
 ### Détection des rayonnements ionisants
-*Source: `Biophysique (4e éd.)` · 4 errata*
+*Source: `Biophysique (4e éd.)` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1975,9 +2069,10 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Statistique de comptage | Imprecise | L’intervalle Y ± 2√Y contiendrait le résultat dans 96 % des cas. | Pour une loi normale, ± 2σ correspond à 95,4 % (≈ 95 %) ; 95 % exactement correspond à ± 1,96σ. |
 | § Scintillation solide, photomultiplicateur | Inconsistency | Le texte indique 10 à 12 dynodes, la légende de la figure 9 à 12. | Incohérence mineure : retenir « une dizaine de dynodes ». |
 | § Détecteurs thermoluminescents | Imprecise | Les cristaux mesureraient des « doses d’exposition » de 5 × 10⁻⁵ à 200 Gy. | Le gray est l’unité de dose absorbée ; l’exposition s’exprime en C/kg. |
+| Exercice 16-4 / § Photomultiplicateur | Inconsistency | L’exercice prend 12 dynodes multipliant chacune par 7 (gain ≈ 1,4 × 10¹⁰), alors que le texte donne 3 à 6 électrons par dynode et un gain pouvant atteindre 10⁹. | Les valeurs de l’exercice sortent de la fourchette du cours ; avec 3 à 6 par dynode et 12 dynodes, le gain va d’environ 5 × 10⁵ à 2 × 10⁹. Le raisonnement (gain = kⁿ) reste juste. |
 
 ### Dosimétrie
-*Source: `Biophysique (4e éd.)` · 4 errata*
+*Source: `Biophysique (4e éd.)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -1985,22 +2080,27 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Kerma et dose dans des matériaux différents | Factual error | Le Z moyen de l’air vaudrait environ 14,5. | Le numéro atomique effectif de l’air est ≈ 7,6 ; 14,5 correspond à sa masse atomique moyenne. |
 | § Irradiation interne, formule du débit de dose β | Factual error | La formule 21,31 × Eβ × C est donnée avec Eβ en eV (et porte le même numéro qu’une autre formule). | Avec C en mCi·g⁻¹ et Ḋ en Gy·h⁻¹, Eβ doit être en MeV (1 mCi/g × 1 MeV ≈ 21,3 Gy/h). |
 | Tableau des constantes Γ | Factual error | Γ du thallium 201 ≈ 270 × 10⁻¹⁵ Gy·h⁻¹·Bq⁻¹ à 1 m. | Valeur invraisemblable (proche du ⁶⁰Co) pour un émetteur de X de 69–80 keV ; attendu du même ordre que le ⁹⁹ᵐTc, environ 10–20 × 10⁻¹⁵. |
+| § Dose absorbée (dose intégrale) | Imprecise | Dose intégrale uniforme = D × V, V étant le volume. | D (J·kg⁻¹) × volume ne donne pas des joules : il faut la masse, DI = D × m = D·ρ·V. |
+| Corrigé de l’exercice 17-1 (cible d’eau) | Wrong answer key | Dose dans l’eau calculée avec μ*/ρ = 0,0225 cm²·g⁻¹ (≈ 0,675 µGy), et 0,0233 cm²·g⁻¹ converti en 0,233 × 10⁻¹ m²·kg⁻¹. | L’énoncé donne 0,0255 cm²·g⁻¹ pour l’eau : D ≈ 0,77 µGy, un peu plus (et non un peu moins) que dans l’air (0,70 µGy). 0,0233 cm²·g⁻¹ = 0,233 × 10⁻² m²·kg⁻¹. |
+| Corrigé de l’exercice 17-4 (échauffement d’une cible d’eau) | Wrong answer key | Débit porté à 3,1 Gy·h⁻¹ à 1 cm, puis 0,62 Gy en 2 h et ΔT ≈ 0,15 × 10⁻³ °C. | 3,1 Gy·h⁻¹ × 2 h = 6,2 Gy, d’où ΔT ≈ 6,2 × 10⁻³ / 4,18 ≈ 1,5 × 10⁻³ °C (erreur d’un facteur 10). La conclusion, un échauffement très difficile à mesurer, reste juste. |
 
 ### Effets biologiques des rayonnements ionisants
-*Source: `Biophysique (4e éd.)` · 7 errata*
+*Source: `Biophysique (4e éd.)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Tableau des facteurs de pondération tissulaire | Imprecise | Le livre donne W_T = 0,20 pour les gonades, 0,05 pour le sein, etc. | Valeurs CIPR 60 (1990), remplacées par la CIPR 103 (2007) : gonades 0,08 ; sein 0,12 ; autres 0,12 ; vessie, foie, œsophage, thyroïde 0,04. |
-| § Effet oxygène | Factual error | OER ≈ 1 pour des TEL ≥ 100 eV·µm⁻¹ ; deux HO• formeraient un « radical H₂O₂• ». | Il s’agit de 100 keV·µm⁻¹ ; 2 HO• → H₂O₂, molécule non radicalaire (le radical peroxyde est HO₂•). |
+| § Effet oxygène | Factual error | OER ≈ 1 pour des TEL ≥ 100 eV·µm⁻¹. | Il s’agit de 100 keV·µm⁻¹ (mille fois plus), cohérent avec le maximum d’EBR vers 100 keV·µm⁻¹. |
 | § Influence du cycle cellulaire | Imprecise | Radiosensibilité maximale en G2, minimale en G1. | La phase la plus radiorésistante est la fin de S ; G2/M est la plus sensible ; G1 est variable. |
 | § Irradiations massives et globales | Imprecise | DL50/30 j et seuils du SAR exprimés en Sv. | Les effets déterministes s’expriment en dose absorbée (Gy) ; le sievert est réservé à l’évaluation du risque stochastique. |
 | § Radiosensibilité des tissus, œil | Imprecise | Risque de cataracte au-delà de 10 à 20 Gy. | La CIPR (2011) retient un seuil d’environ 0,5 Gy pour le cristallin. |
 | § Principaux cancers radio-induits | Factual error | Les leucémies lymphoïdes ne seraient pas radio-induites ; le strontium est cité parmi les émetteurs α. | Seule la LLC n’est pas radio-induite (la LAL l’est) ; le ⁹⁰Sr est un émetteur β⁻. |
-| Corrigé de l’exercice 18-1 | Wrong answer key | Pour 0,5 Gy, le corrigé donne S_A = 0,0821, S_B = 0,535, S = 0,309, et décrit la courbe du mélange comme ayant un épaulement initial. | e^(−0,25) = 0,779, e^(−0,0625) = 0,939, S = 0,859. Un mélange de deux exponentielles donne en semi-log une pente forte puis plus faible (courbe concave vers le haut), pas un épaulement. |
+| Corrigé de l’exercice 18-1 | Wrong answer key | Pour 0,5 Gy, le corrigé donne S_A = 0,0821, S_B = 0,535, S = 0,309, et décrit la courbe du mélange comme ayant un épaulement initial. | Pour 0,5 Gy : e^(−0,25) = 0,779, e^(−0,0625) = 0,939, S = 0,859 (les valeurs imprimées sont celles de 5 Gy). Un mélange de deux exponentielles donne en semi-log une pente forte puis plus faible (courbe concave vers le haut), pas un épaulement. |
+| § Régulation du cycle cellulaire | Factual error | Les cyclines seraient activées par une kinase ; la p53 inhiberait les kinases qui activent les cyclines. | Les cyclines activent des kinases dépendantes des cyclines (CDK) ; la p53 induit p21, qui inhibe les complexes cycline-CDK de G1. |
+| § Quantification des effets stochastiques, faibles doses | Imprecise | Aucun excès de cancer décelé sous ≈ 100 mSv chez l’adulte ; la radiobiologie montrerait que l’extrapolation linéaire surestime le risque. | Position de l’auteur, non consensuelle et dépassée : INWORKS (2023, ≈ 310 000 travailleurs) trouve ≈ +52 % de mortalité par cancer solide par Gy, estimation plus forte encore sous 100 mGy ; la CIPR conserve la LNT. |
 
 ### Hygiène et protection dans l’emploi des rayonnements ionisants
-*Source: `Biophysique (4e éd.)` · 7 errata*
+*Source: `Biophysique (4e éd.)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2011,9 +2111,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Tableaux des limites de dose | Factual error | Public : 150 mSv (peau) et 50 mSv (cristallin) ; catégorie B : cristallin 50 mSv ; catégorie A : cristallin 150 mSv. | Public : peau 50 mSv, cristallin 15 mSv ; catégorie B : cristallin 45 mSv ; depuis la directive 2013/59/Euratom, cristallin des travailleurs 20 mSv/an. |
 | Corrigé de l’exercice 19-2 | Wrong answer key | La dose d’un vol Paris–New York est donnée comme ≈ 39 mSv. | Le calcul (48,4 mSv/an pendant 25 210 s) donne ≈ 39 µSv, soit 0,039 mSv. |
 | Corrigé de l’exercice 19-3 | Wrong answer key | Irradiation naturelle « 2 400 mSv/an » ; 50 mSv atteints en 21 ans. | Il s’agit de 2,4 mSv/an ; la limite de catégorie A du chapitre est 20 mSv/an (50 était l’ancienne limite), soit 20/2,4 ≈ 8,3 ans. |
+| § Principes de la radioprotection (cadre réglementaire) | Imprecise | Directives 96/29 et 97/43 transposées en droit français ; ASN (contrôle) et IRSN (expertise). | Dépassé : la directive 2013/59/Euratom a remplacé ces deux textes (transposée en France en 2018) ; l’ASN et l’IRSN ont fusionné le 1er janvier 2025 en ASNR (Autorité de sûreté nucléaire et de radioprotection). |
+| Encadré 1 (dépistage du cancer du sein) | Imprecise | Mammographie de dépistage annuelle conseillée dès 40 ans ; plus de 40 000 cas et 11 000 décès par an. | Le dépistage organisé français concerne les femmes de 50 à 74 ans sans risque particulier, avec une mammographie tous les deux ans ; chiffres actuels ≈ 61 000 nouveaux cas (2023) et ≈ 12 000 décès par an. |
 
 ### Images analogiques et numériques
-*Source: `Biophysique (4e éd.)` · 5 errata*
+*Source: `Biophysique (4e éd.)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2021,20 +2123,20 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Visualisation, fonction gamma / corrigé 20-5 | Inconsistency | Le texte dit la courbe γ < 1 convexe et γ > 1 concave ; le corrigé dit γ < 1 concave. | x^γ est concave pour γ < 1 et convexe pour γ > 1 : le corrigé est correct, le texte emploie les mots à l’envers. |
 | § Obtention des images numériques (formule d’échantillonnage) | Imprecise | Le centre du pixel est placé en Δ(c + ½), Δ(l + ½) et la formule réutilise un numéro d’équation. | Avec des pixels numérotés à partir de 1 et couvrant [Δ(c − 1), Δc], le centre est en Δ(c − ½), Δ(l − ½). |
 | § Image visuelle / § Avantages | Inconsistency | 200 à 250 gris perçus à un endroit, 30 à 60 gris distincts sur une image analogique à un autre. | Les deux ordres de grandeur ne sont pas reliés par le livre ; le second concerne ce qu’un film présente simultanément dans des conditions réelles de lecture. |
-| Corrigé 20-2 | Imprecise | La relation finale entre les inverses des contrastes est écrite avec un terme constant β/α. | Le calcul donne 1/C_A = 1/C_S + (2β/α)/(S₁ − S₂) : le terme ajouté dépend de la différence des signaux et β compte deux fois (une fois par point). La conclusion (C_A < C_S sauf si β = 0) reste juste. |
+| Corrigé 20-2 | Imprecise | Dans le calcul du contraste de l’image pour A = αS + β, le dénominateur est écrit avec un seul β (S₁ + S₂ + β/α). | Chaque point apporte son β : le dénominateur vaut α(S₁ + S₂) + 2β, d’où C_A = (S₁ − S₂)/(S₁ + S₂ + 2β/α) et 1/C_A = 1/C_S + (2β/α)/(S₁ − S₂). La conclusion du livre (C_A < C_S sauf si β = 0) reste juste. |
+| § Inconvénients de l’image numérique (compression) | Imprecise | Pour des raisons de responsabilité médicale, seuls les algorithmes de compression sans perte seraient utilisables. | Les recommandations actuelles (sociétés de radiologie britannique, allemande, canadienne ; position de l’ESR, 2011) admettent une compression irréversible « diagnostiquement acceptable », avec des taux maximaux fixés par type d’examen (environ 5 à 30) ; l’image originale reste exigée dans certains cas (mesures quantitatives, planification de radiothérapie). |
 
 ### Tomographie numérisée
-*Source: `Biophysique (4e éd.)` · 4 errata*
+*Source: `Biophysique (4e éd.)` · 3 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | Exercice 21-1 (énoncé) | Factual error | L’image vaudrait 1 à l’intérieur du cercle unité et aussi 1 à l’extérieur. | Il faut 0 à l’extérieur : c’est un disque uniforme, comme le suppose le corrigé. |
-| Corrigé 21-2 | Imprecise | Seules les images invariantes par rotation auraient un sinogramme présentant une symétrie. | Une image symétrique par rapport à OY vérifie ℛθ(ρ) = ℛ(180°−θ)(−ρ) : son sinogramme a un centre de symétrie, pas forcément un axe. |
+| Corrigé 21-2 | Wrong answer key | Seules les images invariantes par rotation auraient un sinogramme symétrique ; une image symétrique par rapport à OY n’aurait pas forcément de sinogramme à axe de symétrie. | La symétrie par rapport à OY donne ℛ(180°−θ)(ρ) = ℛθ(ρ) : le sinogramme a toujours un axe de symétrie, la ligne horizontale θ = 90°. |
 | § Rétroprojection filtrée discrète | Inconsistency | L’échange filtrage/rétroprojection serait possible « comme dans le cas discret ». | Le paragraphe traite le cas discret ; la comparaison vise le cas continu. |
-| § Qualité / § Approche algébrique | Inconsistency | Nombre de projections nécessaire : au moins πN/2 à un endroit, T ≥ N à un autre. | Les deux critères viennent de raisonnements différents (échantillonnage angulaire pour l’un, décompte d’équations pour l’autre) ; le livre ne les relie pas. Retenir πN/2 pour la rétroprojection filtrée. |
 
 ### Imagerie radiologique
-*Source: `Biophysique (4e éd.)` · 6 errata*
+*Source: `Biophysique (4e éd.)` · 9 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2044,9 +2146,12 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Risques pour les patients (exemple PDL) | Factual error | 0,02 × 45 × 0,017 donnerait environ 0,15 mSv. | Le produit vaut 0,0153 ; avec le PDL exprimé en mGy·cm (900 mGy·cm), on obtient environ 15 mSv. |
 | Corrigé 22-1 | Factual error | L’atténuation par un écran de plomb prédominerait pour les photons les plus énergétiques. | C’est l’inverse : l’absorption photo-électrique varie en 1/E³, les photons de basse énergie sont les plus atténués. La conclusion (flux transmis inférieur à 0,9 Φ) reste vraie, justement parce que 90 % est la transmission des photons les plus énergétiques. |
 | Corrigé 22-2 | Inconsistency | La formule approchée du contraste est citée sous le numéro de l’équation du diffusé. | Il s’agit de la relation C_R ≈ ½\|μ − ν\|x ; le résultat numérique (≈ 0,013) est correct. |
+| § Contraste de l’image radiante vs § Origine du contraste | Inconsistency | Rayons durs (100–130 kV) utilisés en particulier pour les radiographies osseuses. | Contredit la classification du même chapitre (petits os : rayons mous ; gros os : 60–70 kV ; thorax : rayons durs) ; c’est elle qu’il faut retenir. |
+| § Tomodensitométrie, Systèmes de détection | Factual error | Scanners actuels : plusieurs cercles complets de détecteurs fixes et émetteur tournant ; jusqu’à 64 barrettes ; tour en 750 ms ; détecteurs surtout au xénon. | Les scanners multibarrettes utilisent la géométrie de 3e génération (arc de détecteurs tournant avec le tube) ; données datées : jusqu’à 256–320 rangées, rotation ≈ 0,25–0,35 s, détecteurs solides. |
+| § Risques pour les patients (protection) | Imprecise | Hors urgence, examiner les femmes en âge de procréer dans les 10 jours suivant les règles. | Règle dépassée (CIPR 84) : on recherche une grossesse possible et l’on applique la règle des 28 jours ; la règle des 10 jours n’est gardée, au plus, que pour les examens pelviens à forte dose. |
 
 ### Imagerie par résonance magnétique
-*Source: `Biophysique (4e éd.)` · 7 errata*
+*Source: `Biophysique (4e éd.)` · 11 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2056,28 +2161,37 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Tableau 23-IV | Inconsistency | Colonne T1 à 2 T avec des valeurs de 1 000 à 2 000 ms, la substance grise passant sous la blanche. | Incohérent avec les colonnes 0,5 T et 1 T ; T1 n’augmente que modérément avec le champ et la graisse reste de l’ordre de quelques centaines de ms. |
 | § Codage de x et de y | Factual error | Gradients écrits comme des champs transversaux, module √(B₀² + (i·x)²). | Un gradient d’IRM est une variation linéaire de la composante parallèle à B₀ : B = B₀ + G·x. |
 | Corrigé 23-1 | Factual error | Les rayonnements ionisants auraient des énergies 400 000 fois plus grandes que 176 neV. | 13,6 eV / 1,76 × 10⁻⁷ eV ≈ 7,7 × 10⁷. |
-| Corrigé 23-3 | Wrong answer key | Valeur intermédiaire de M_L écrite 0,123·M₀. | 1 − 2·e^(−0,5) = −0,213 : module 0,213·M₀ (valeur que la suite du corrigé utilise) ; le résultat final 0,129 est juste. |
+| Corrigé 23-3 | Inconsistency | Valeur intermédiaire de M_L écrite 0,123·M₀. | 1 − 2·e^(−0,5) = −0,213 : module 0,213·M₀ (valeur que la suite du corrigé utilise) ; simple faute de frappe, le résultat final 0,129 est juste. |
+| § Relaxation transversale | Imprecise | T2 de l’eau liquide ≈ 250 ms. | L’eau pure a un T2 de l’ordre de 2–3 s (LCR ≈ 1–2 s) ; quelques centaines de ms valent pour l’eau tissulaire. |
+| § Spectrométrie RMN in vivo | Factual error | À l’effort, les pics de l’ATP baissent et celui du Pi monte. | C’est la phosphocréatine qui baisse (tampon de l’ATP) ; le Pi monte et l’ATP reste presque constant. |
+| § Risques de l’IRM / Conclusion | Imprecise | Pacemaker = contre-indication formelle à l’IRM. | Dépassé : des pacemakers compatibles IRM sous conditions existent depuis 2011 ; seuls les modèles non compatibles sont contre-indiqués. |
+| § Réalisation du champ magnétique principal | Imprecise | Champs des appareils : 0,5 à 4 T, surtout 1 et 1,5 T. | Dépassé : 1,5 et 3 T en routine, 7 T autorisé en clinique depuis 2017. |
 
 ### Imagerie par ultrasons
-*Source: `Biophysique (4e éd.)` · 6 errata*
+*Source: `Biophysique (4e éd.)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Résolution en profondeur | Inconsistency | La résolution en profondeur serait d’autant plus fine que le facteur de qualité est grand. | Δx = Q·λ₀ : elle est d’autant plus fine que Q est petit (amortissement rapide), ce que montre la figure du même paragraphe. |
 | § Gain en profondeur, éq. 24-17 | Factual error | Gain théorique G(t) = 10^(2αCt/10), soit 2αC dB·s⁻¹. | Un écho reçu au temps t vient de x = Ct/2 ; la perte aller-retour est 2αx = αCt dB. La pente correcte est αC dB·s⁻¹. |
-| Corrigé exercice 24-2 | Wrong answer key | Le corrigé prend R = 0,1 pour l’interface muscle-sang (transmission 0,9) et trouve 24,1 dB. | Le tableau du chapitre donne R = 0,1 %, soit 0,001 : la transmission est 0,999 par interface et l’atténuation totale vaut pratiquement 25 dB (rapport ≈ 3,2 × 10⁻³). |
+| Corrigé exercice 24-2 | Wrong answer key | Le corrigé prend R = 0,1 pour l’interface muscle-sang (transmission 0,9), puis écrit 0,81 × 10^(−2,5) = 3,9 × 10⁻³ et trouve 24,1 dB. | Le tableau du chapitre donne R = 0,1 %, soit 0,001 : transmission 0,999 par interface, I₂/I₁ ≈ 3,2 × 10⁻³, soit pratiquement 25 dB. (Même avec 0,81, le produit vaudrait 2,6 × 10⁻³ et non 3,9 × 10⁻³.) |
 | Corrigé exercice 24-5 | Wrong answer key | Le corrigé annonce R = 6,2 % et un rapport de brillances 10^0,2 = 1,58. | (0,2/3,2)² = 0,39 % (6,25 % est le rapport des amplitudes). Avec α = 5 dB·cm⁻¹ et un kyste de 2 cm, l’exposant 2αx/10 vaut 2 : le rapport est 100 (20 dB). |
-| § Notions fondamentales ; titre « Protection et production » | Imprecise | La longueur d’onde est notée γ dans la liste des relations, et un titre parle de « protection » des ultrasons. | Coquilles : la longueur d’onde est λ (comme dans la suite du chapitre) et le titre vise la détection et la production des ultrasons. |
 | § Risques | Imprecise | La cavitation serait la création de bulles d’air. | Ce sont des bulles de gaz dissous et de vapeur formées dans le liquide lors des phases de dépression. |
+| § Atténuation des ultrasons (réflexion spéculaire) | Imprecise | Une interface réfléchissante = une discontinuité de la célérité. | La réflexion naît d’un saut d’impédance Z = ρC ; la célérité seule règle la réfraction. |
+| § Atténuation des ultrasons (diffusion) | Inconsistency | Diffusion par des particules de taille ≈ λ, « analogue à la diffusion Rayleigh ». | Le régime Rayleigh concerne des diffuseurs ≪ λ, comme les hématies (7 µm) citées pour le Doppler. |
+| § Effet piézo-électrique | Factual error | Effet découvert en 1880 sur quartz, tourmaline et pechblende. | La pechblende n’est pas piézo-électrique ; les Curie ont utilisé quartz, tourmaline, topaze, sel de Seignette… |
 
 ### Imagerie scintigraphique
-*Source: `Biophysique (4e éd.)` · 3 errata*
+*Source: `Biophysique (4e éd.)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Détecteurs de positons spécialisés (TEP) | Inconsistency | La collimation électronique donnerait au TEP une sensibilité 10 000 fois supérieure à celle de la gammacaméra. | Le même chapitre donne environ 1/2 000 (0,05 %) pour la gammacaméra et environ 10 % pour le TEP : le rapport est de l’ordre de 200, pas de 10 000. |
 | Corrigé exercice 25-3 | Wrong answer key | Le corrigé trouve une résolution du collimateur de 0,85 cm à 1 cm et de 3,4 cm à 10 cm. | Avec 1/μ = 0,047 cm : 0,3 × 3 / (2 − 0,094) ≈ 0,47 cm et 0,3 × 12 / 1,906 ≈ 1,9 cm. Les valeurs du livre correspondent à 1/μ = 0,47 cm, erreur d’un facteur 10. |
 | § Détecteurs à semi-conducteurs | Imprecise | CdTe est nommé « tellure de cadmium ». | Le composé s’appelle tellurure de cadmium. |
+| § Émetteurs de positons et ¹⁸FDG | Imprecise | Le traceur est appelé « 18-fluoro-2-déoxyglucose », un 2-désoxyglucose dont un OH est remplacé par ¹⁸F. | « 18 » est le nombre de masse, pas une position. Nom correct : 2-[¹⁸F]fluoro-2-désoxy-D-glucose, glucose dont l’OH du carbone 2 est remplacé par ¹⁸F. |
+| § Émetteurs de positons et ¹⁸FDG (indications) | Imprecise | La TEP au ¹⁸FDG aurait une spécificité élevée pour le tissu tumoral. | Le FDG est aussi capté par l’inflammation et l’infection : faux positifs fréquents, spécificité nettement inférieure à la sensibilité. |
+| Tableau 25-V (²⁰¹Tl, myocarde) | Imprecise | 100 MBq de ²⁰¹Tl délivreraient environ 6 mSv au corps entier. | Les estimations actuelles sont d’environ 0,14 à 0,22 mSv/MBq, soit 14 à 22 mSv pour 100 MBq. |
 
 ### Traitement des images numériques
 *Source: `Biophysique (4e éd.)` · 5 errata*
@@ -2091,16 +2205,20 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | § Convolution ; exercice 26-5 et son corrigé | Inconsistency | Les renvois citent l’exercice 25-5, l’exercice 25-2 et la définition (25-6). | Il s’agit des exercices 26-5 et 26-2 et de la définition (26-6) de ce chapitre. |
 
 ### Applications biologiques des radioéléments
-*Source: `Biophysique (4e éd.)` · 3 errata*
+*Source: `Biophysique (4e éd.)` · 7 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | § Critères de qualité, éq. 27-6 | Imprecise | Le coefficient de variation est défini par l’écart maximal à la moyenne divisé par la moyenne. | La définition statistique standard du CV est l’écart-type divisé par la moyenne ; l’écart maximal dépend beaucoup du nombre de mesures. |
 | Exercice 27-2, tableau | Imprecise | La concentration de T3 est donnée en pM·L⁻¹. | pM signifie déjà picomole par litre ; l’unité correcte est pmol·L⁻¹ (ou pM). |
 | § Marquages non isotopiques (chimioluminescence) | Imprecise | Les sensibilités sont exprimées en M (5 × 10⁻¹⁹ M et 10⁻¹⁸ M). | Ces ordres de grandeur correspondent à des quantités détectables (moles, de l’ordre de l’attomole) plutôt qu’à des concentrations molaires ; plus loin le chapitre donne lui-même 10⁻¹² mol·L⁻¹ comme meilleure concentration détectable. |
+| § Test de Schilling ; § Récepteurs spécifiques (facteur intrinsèque) | Factual error | La vitamine B12 serait absorbée au niveau du jéjunum (absorption jéjunale permise par le facteur intrinsèque). | Le complexe vitamine B12–facteur intrinsèque est absorbé dans l’iléon terminal, pas dans le jéjunum. Le test de Schilling est aujourd’hui pratiquement abandonné. |
+| § Dosages par compétition (logit) / corrigé de l’exercice 27-2 | Inconsistency | Le texte définit le logit avec ln, le corrigé de l’exercice le calcule avec log décimal. | Les deux bases linéarisent la courbe, mais les valeurs diffèrent d’un facteur 2,303 ; il faut indiquer la base utilisée et s’y tenir. |
+| § Dosage des formes libres des hormones (T3) | Imprecise | La T3 liée se répartirait en 40 % TBG, 35 % albumine et 25 % TBPA. | La TBG transporte la majeure partie de la T3 et l’albumine l’essentiel du reste ; la transthyrétine (TBPA) a très peu d’affinité pour la T3. |
+| § Marquages non isotopiques (fluorescence) | Imprecise | La fluorescence est décrite de façon générale comme durant quelques centaines de microsecondes. | Seuls certains marqueurs (chélates de lanthanides comme l’europium) ont une émission aussi longue ; la fluorescence ordinaire dure de l’ordre de la nanoseconde. |
 
 ### Radiothérapie et curiethérapie
-*Source: `Biophysique (4e éd.)` · 5 errata*
+*Source: `Biophysique (4e éd.)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2109,18 +2227,24 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Tableau 28-I | Imprecise | Période du césium 137 : 27 ans. | La valeur admise est d’environ 30 ans (30,1 ans). |
 | § Effet oxygène | Imprecise | Les protons sont cités, avec les neutrons, comme rayonnements à TEL élevé pour lesquels l’effet oxygène disparaît. | Les protons utilisés en thérapie sont des rayonnements de faible TEL (sauf à l’extrême fin du parcours) et conservent un effet oxygène comparable à celui des photons ; neutrons rapides et ions carbone sont les vrais exemples de TEL élevé. |
 | Tableau 28-II (titre) | Inconsistency | Le second tableau porte le même titre que le premier (radioéléments de la curiethérapie par sources scellées). | Ce tableau décrit les radioéléments des sources NON scellées, comme l’indique le texte qui y renvoie. |
+| § Hadronthérapie | Imprecise | Ions carbone : seulement quelques centres (Japon, Allemagne) et un projet français, ETOILE, en développement à Lyon. | Information dépassée : ETOILE n’a pas été construit ; d’autres centres d’ions carbone ont ouvert depuis (Italie, Autriche, Chine notamment). |
+| § Action biologique (CPSNS) / § Alpha-immunothérapie | Inconsistency | Tous les radioéléments de la curiethérapie par sources non scellées agiraient par une émission β⁻. | Le chapitre décrit lui-même l’alpha-immunothérapie au ²¹³Bi, qui agit par des particules α : la règle vaut pour la plupart des traitements, pas pour tous. |
+| § Alpha-immunothérapie | Imprecise | L’alpha-immunothérapie au ²¹³Bi serait utilisée avec succès pour traiter lymphomes et leucémies. | Il s’agit d’une approche expérimentale (essais cliniques de phase précoce), pas d’un traitement établi. |
 
 ## Toute la PACES en QCM (UE1–UE7)
 
 ### UE1 — Chimie générale
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 14 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 17 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 6 (corrigé) | Imprecise | Zr et Lu auraient chacun 2 électrons de valence. | Les électrons d d'une sous-couche incomplète comptent : Zr (4d² 5s²) en a 4, Lu (5d¹ 6s²) en a 3. |
 | QCM 15 (corrigé, proposition d) | Factual error | Le rayon atomique diminuerait en descendant une colonne. | Il augmente vers le bas (une couche de plus à chaque période) ; le sodium est donc le plus petit des alcalins cités. |
 | QCM 16–17 (corrigés) | Inconsistency | L'arsenic est placé en 4ᵉ période dans un corrigé et en 5ᵉ dans le suivant. | As (Z = 33, [Ar] 3d¹⁰ 4s² 4p³) est en 4ᵉ période, colonne 15. |
+| QCM 19 (corrigé, proposition e) | Factual error | L'ion Ce²⁺ aurait la configuration [Xe] 4f² 6s². | Cette écriture compte 58 électrons, comme l'atome neutre ; Ce²⁺ (56 e⁻) serait [Xe] 4f². Les ions usuels du cérium sont Ce³⁺ et Ce⁴⁺. |
+| QCM 26 (corrigé, proposition c) | Wrong answer key | k à 40 °C est calculée vers 4,67·10⁻⁴ s⁻¹, et la proposition à 4,67·10⁻⁶ s⁻¹ n'est pas retenue. | Arrhenius donne k(40 °C) = 1,46·10⁻⁵ × e^(−1,14) ≈ 4,68·10⁻⁶ s⁻¹ (k diminue quand on refroidit) : la proposition c est exacte. |
 | QCM 32 (corrigé, proposition d) | Factual error | L'accélération par chauffage montrerait que la réaction est endothermique. | Toute réaction est accélérée par la chaleur (Arrhenius) ; l'effet sur la vitesse ne renseigne pas sur le signe de ΔH. |
+| QCM 33 (énoncé et corrigé) | Inconsistency | Avec ΔrG° = −272 kJ, le corrigé obtient Kp ≈ 3. | −272 kJ donnerait K ≈ 10⁴⁷ ; Kp ≈ 3 correspond à ΔrG° ≈ −2,7 kJ (facteur 100 dans les données). Les conclusions qualitatives sont inchangées. |
 | QCM 34 (corrigé, proposition d) | Factual error | Le tétrapropylammonium serait un électrophile, qualifié de carbocation. | L'azote d'un ammonium quaternaire a un octet complet, sans orbitale vacante : ce n'est pas un carbocation et il n'accepte pas de doublet. |
 | QCM 34 (corrigé, proposition e) | Imprecise | Les acides de Lewis seraient des composés neutres à orbitale vacante. | Un acide de Lewis est un accepteur de doublet, neutre (AlCl₃, BF₃) ou chargé (H⁺, Fe³⁺, carbocations). |
 | QCM 39 (corrigé, propositions c et d) | Inconsistency | Le corrigé dit CaCO₃ insoluble, puis rejette l'affirmation « CaCO₃ est insoluble » en invoquant CaO. | Le carbonate de calcium est très peu soluble dans l'eau : l'affirmation d'insolubilité est exacte. |
@@ -2133,65 +2257,78 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 66 (corrigé, proposition c) | Factual error | ½ (7,1 + 12,9) est donné égal à 10,5. | La demi-somme vaut 10,0 ; la solution de NaHS reste basique. |
 
 ### UE1 — Chimie organique
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 4 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 80 (corrigé) | Imprecise | Les azotes du cycle de la créatinine seraient tétraédriques, donc le cycle replié. | Un azote conjugué avec un C=O ou un C=N voisin est plan (type sp²) ; le cycle est pratiquement plan, sans être aromatique. |
+| QCM 90 (corrigé) | Imprecise | La notation cis/trans serait réservée aux cycles et Z/E aux alcènes. | cis/trans s'emploie aussi pour les alcènes du type RCH=CHR' ; Z/E est le système général des doubles liaisons. |
 | QCM 103 et 105 (corrigés) | Imprecise | La règle de Zaïtsev expliquerait que l'alcène E soit majoritaire devant Z. | Zaïtsev concerne la régiosélectivité (alcène le plus substitué) ; la préférence E/Z est une question de stabilité stérique. |
 | QCM 106 (corrigé) | Imprecise | Deux noms numérotés en sens opposés seraient acceptables pour le même chloroalcane. | À ensembles d'indices égaux, le premier préfixe cité (chloro) reçoit l'indice le plus petit : seul le nom en 2-chloro est correct. |
 | QCM 117 (corrigé) | Imprecise | En milieu acide, l'éthanol attaquerait le carbone le moins substitué de l'époxyde. | Cette orientation vaut en milieu basique ; en milieu acide, l'attaque se fait en général sur le carbone le plus substitué de l'époxyde protoné. |
 
 ### Biochimie structurale et enzymologie : le cours derrière les QCM
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 28 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 35 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
+| QCM 120 et 128 (corrigés) | Imprecise | L’« α-dextrine » serait deux glucoses liés en α1→6, puis l’enzyme qui coupe les liaisons α1→6. | Les dextrines limites sont de petits oligosides ramifiés ; l’enzyme qui coupe leur liaison α1→6 est l’α-dextrinase (isomaltase). |
 | QCM 133 (corrigé, item e) | Imprecise | La justification parle de l’unique extrémité réductrice d’une molécule de glucose. | Il s’agit de la molécule de glycogène : une seule extrémité réductrice, de nombreuses extrémités non réductrices. |
 | QCM 137 (corrigé) | Imprecise | L’aglycone de l’amygdaline serait l’acide cyanhydrique. | L’aglycone est le mandélonitrile (cyanhydrine du benzaldéhyde), qui libère secondairement HCN. |
 | QCM 139 (corrigé, item e) | Inconsistency | Le texte du corrigé qualifie de fausse l’affirmation « la lysine est basique », tout en la décrivant comme dibasique. | La lysine est bien un acide aminé basique : l’item est exact. |
 | QCM 140 (corrigé, item c) | Factual error | Il serait exact que l’histidine n’a pas de noyau aromatique. | L’imidazole est un hétérocycle aromatique : l’item est faux. |
 | QCM 144 (corrigé) | Factual error | Les arginines seraient N-glycosylées pendant la traduction. | La N-glycosylation porte sur l’asparagine (Asn-X-Ser/Thr). |
-| QCM 147 (item e) | Imprecise | L’acétylcholine n’agirait que dans le parasympathique, pas dans l’orthosympathique. | Elle est aussi le médiateur des neurones préganglionnaires sympathiques (et des fibres sudorales). |
+| QCM 147 (item e) | Wrong answer key | L’acétylcholine n’agirait que dans le parasympathique, pas dans l’orthosympathique. | Elle est aussi le médiateur des neurones préganglionnaires sympathiques (et des fibres sudorales). |
 | QCM 152 (corrigé) | Factual error | Proline à partir de l’acide glutamique jugée fausse ; DOPA par hydrolyse de la tyrosine ; la méthionine acétylerait ; la valine ne serait pas glucoformatrice. | La proline dérive bien du glutamate (confirmé au QCM 233) ; la DOPA naît d’une hydroxylation ; la méthionine donne des méthyles via la SAM ; la valine est purement glucoformatrice et c’est la leucine qui est purement cétogène. |
+| QCM 155 (corrigé, item b) | Wrong answer key | L’arginine serait la plus basique parce que son guanidinium fixerait trois protons (pKb = 12,5). | Le guanidinium ne fixe qu’un proton ; sa basicité vient de la délocalisation de la charge, et 12,5 est le pKa de la chaîne latérale. L’item, tel que rédigé, est faux. |
 | QCM 158 (corrigé, item e) | Factual error | Le « bon cholestérol » serait celui qui est oxydé (estérifié). | Le bon cholestérol est celui des HDL ; l’oxydation des LDL les rend athérogènes, et estérifié ne signifie pas oxydé. |
 | QCM 159 (corrigé, item d) | Factual error | Le corrigé déclare exact l’item selon lequel le diagnostic montre une activité enzymatique augmentée dans les leucocytes ou fibroblastes. | On recherche une activité diminuée : la maladie vient d’un déficit enzymatique. |
-| QCM 165 (corrigé, item d) | Factual error | La lipase hormonosensible hydrolyserait les triglycérides dans le compartiment intravasculaire. | Elle est intra-adipocytaire et activée à jeun ; dans les vaisseaux agit la lipoprotéine lipase. |
-| QCM 169 (corrigé, item a) | Inconsistency | L’item plaçant l’hydroxyle du cholestérol en position 5 est dit « exact » alors que la justification le situe en position 3. | L’hydroxyle est en C3 : l’item est faux. |
+| QCM 162 (corrigé, items d et e) | Imprecise | La Δ15-désaturase végétale convertirait l’acide linoléique en acide « dilinoléique ». | Elle produit l’acide α-linolénique (C18:3 ω-3) ; la Δ12 transforme l’oléique en linoléique. |
+| QCM 165 (corrigé, items a et d) | Factual error | La lipase hormonosensible hydrolyserait les triglycérides dans le compartiment intravasculaire ; VLDL et chylomicrons contiendraient 88 % de triglycérides. | Elle est intra-adipocytaire et activée à jeun ; dans les vaisseaux agit la lipoprotéine lipase. Les VLDL ne contiennent qu’environ 50–60 % de triglycérides (85–90 % pour les chylomicrons) ; l’item a reste exact. |
+| QCM 169 (corrigé, items a et d) | Factual error | L’item plaçant l’hydroxyle du cholestérol en 5 est dit exact alors que la justification le met en 3 ; l’acide cholique porterait ses OH en 3, 8 et 12. | L’hydroxyle du cholestérol est en C3 (item a faux) ; ceux de l’acide cholique sont en 3, 7 et 12. |
 | QCM 170 (item e) / QCM 181 (item e) | Inconsistency | Le γ-linolénique comme précurseur de l’arachidonique est jugé faux au QCM 170 et exact au QCM 181. | C’est exact : γ-linolénique → dihomo-γ-linolénique → arachidonique. |
 | QCM 172 (item e) | Imprecise | Les globosides ne seraient pas synthétisés à partir du glucocérébroside mais « à partir des céramides ». | Le glucosylcéramide (glucocérébroside) est précisément le premier intermédiaire, suivi du lactosylcéramide : l’item est défendable comme exact. |
 | QCM 182 (corrigé, item a) | Factual error | La phospholipase C donnerait acide phosphatidique + choline à partir de la lécithine. | La phospholipase C donne diacylglycérol + phosphocholine ; c’est la D qui donne l’acide phosphatidique, comme le dit le corrigé du QCM 185. |
+| QCM 184 (corrigé, items b et e) | Wrong answer key | L’ancrage ionique de la lipoprotéine lipase par des arginines et des lysines est déclaré faux ; son action « donnerait des chylomicrons et des VLDL ». | Ses domaines basiques se lient bien aux héparane-sulfates de l’endothélium : l’item b est défendable comme exact. Elle transforme chylomicrons et VLDL en remnants et en IDL. |
 | QCM 188 (corrigé, items b et e) | Factual error | Une protéine globulaire aurait une structure figée ; une protéine hydrophobe tournerait ses résidus polaires vers les lipides. | La structure tertiaire est dynamique ; dans une membrane, ce sont les résidus apolaires qui sont au contact des lipides. |
-| QCM 195 (item e) | Factual error | Aucune enzyme ne pourrait couper un pont disulfure in vivo. | La thiorédoxine, la glutarédoxine et la protéine disulfure-isomérase réduisent ou réarrangent les ponts disulfure dans la cellule. |
-| QCM 201 (corrigé, item e) | Factual error | L’absence d’effet d’un réducteur prouverait qu’une protéine ne contient pas de cystéine. | Cela montre seulement l’absence de pont disulfure entre chaînes ; des cystéines libres ou des ponts internes restent possibles. |
+| QCM 195 (corrigé, items d et e) | Factual error | Aucune enzyme ne pourrait couper un pont disulfure in vivo ; l’hydrolyse totale des protéines couperait les ponts disulfure. | La thiorédoxine, la glutarédoxine et la protéine disulfure-isomérase réduisent ou réarrangent les ponts disulfure dans la cellule. L’hydrolyse ne coupe que les liaisons peptidiques et libère la cystine ; il faut une oxydation performique ou une réduction pour ouvrir le pont. |
+| QCM 201 (corrigé, items b et e) | Factual error | L’absence d’effet d’un réducteur prouverait qu’une protéine ne contient pas de cystéine ; le dalton serait exactement la masse d’un atome d’hydrogène. | Cela montre seulement l’absence de pont disulfure entre chaînes. Le dalton vaut 1/12 de la masse du ¹²C ; l’hydrogène pèse 1,008 Da, l’égalité n’est qu’approchée. |
 | QCM 203 (corrigé, items c et e) | Factual error | Ordre d’élution en exclusion stérique : (c), puis (a) et (b) ; deux bandes en SDS-PAGE réductrice. | Le tétramère (a) de 120 kDa sort d’abord, puis (b) et (c) ensemble ; en SDS-PAGE les trois protéines donnent des chaînes de 30 kDa, donc une seule bande. |
 | QCM 207 (corrigé) | Factual error | Le Km serait égal à la moitié de la vitesse maximale (7,35). | Le Km est la concentration de substrat donnant Vmax/2, soit 6 µmol/L d’après le tableau. |
 | QCM 209 (corrigé, item c) | Factual error | La chymotrypsine serait une proenzyme, puisqu’elle accomplit la protéolyse. | La proenzyme est le chymotrypsinogène ; la chymotrypsine est la forme active. |
+| QCM 217 (corrigé, item c) | Imprecise | L’oxyanion ne serait stabilisé que par une liaison hydrogène avec un N–H de l’enzyme. | Le trou oxyanion, préexistant, fournit deux liaisons hydrogène (N–H de Gly 193 et Ser 195) ; l’item est faux à cause de l’oxygène « tétravalent » et du trou « transitoire ». |
 | QCM 219 (corrigé, item e) | Factual error | Il n’existerait pas de vitesse initiale pour une enzyme allostérique. | On mesure aussi des vitesses initiales pour ces enzymes ; c’est la courbe v₀ = f([S]) qui est sigmoïde.  |
+| QCM 221 (corrigé, item d) | Inconsistency | L’item « l’enzyme 2 a la plus forte affinité » est rejeté au motif que KM2 < KM3. | Ce motif soutiendrait plutôt l’item ; la vraie raison est que l’enzyme 1 a le plus petit KM (10⁻⁵ M contre 2 × 10⁻⁵ M). |
 | QCM 225 (item d) | Factual error | L’aspartate transcarbamylase appartiendrait aux hydrolases (classe 3). | C’est une transférase (classe 2) ; l’item est faux parce qu’elle est de type K et non V. |
 | QCM 228 (corrigé, items c et e) | Factual error | La vitamine C augmenterait le Tm « du cholestérol » et ne serait pas couplée à la vitamine E. | Il s’agit du Tm du collagène ; l’ascorbate régénère le tocophérol, donc l’item e est faux. |
-| QCM 229 (corrigé, items b et d) | Inconsistency | Le couple FMN/FMNH₂ ne se rencontrerait que dans la chaîne respiratoire, alors que le même corrigé cite le FMN comme coenzyme d’une enzyme de désamination des acides aminés. | Le FMN n’est pas réservé au complexe I : la L-aminoacide oxydase l’utilise aussi. |
+| QCM 229 (corrigé, items a, b et d) | Factual error | Les flavines porteraient leurs électrons par réduction du ribitol-phosphate ; le couple FMN/FMNH₂ ne servirait qu’à la chaîne respiratoire, alors que le même corrigé cite une enzyme de désamination à FMN. | Les électrons sont portés par le noyau isoalloxazine, le ribitol-phosphate n’est qu’un bras ; le FMN n’est pas réservé au complexe I (la L-aminoacide oxydase l’utilise aussi). |
 | QCM 230 (corrigé, item e) | Factual error | Le katal transformerait une mole de substrat en une minute. | Le katal correspond à une mole par seconde (le corrigé du QCM 211 l’utilise correctement). |
 | QCM 231 (corrigé, items c et e) | Factual error | En inhibition non compétitive, Vmax serait constante et Km augmenterait ; la levée de l’inhibition compétitive par excès de substrat est annoncée « fausse ». | Non compétitif : Km inchangé, Vmax diminuée. L’inhibition compétitive est bien levée par un excès de substrat. |
+| QCM 232 (corrigé, item d) | Imprecise | Le coenzyme A ne contiendrait pas de nucléotide à adénine mais une adénosine 3′,5′-diphosphate. | Ce 3′-phospho-ADP est précisément un nucléotide à adénine : l’item peut être accepté. |
 | QCM 233 (corrigé, item b) | Factual error | Le GABA proviendrait du glutamate par désamination. | Il s’agit d’une décarboxylation (glutamate décarboxylase à phosphate de pyridoxal) : tel qu’il est rédigé, l’item est faux. |
 | QCM 239 (item b) | Imprecise | La 5-lipoxygénase retirerait un hydrogène du carbone 5 et le remplacerait par OOH. | L’hydrogène est arraché au carbone 7 (méthylène bis-allylique) et l’oxygène se fixe sur le carbone 5, donnant le 5-HPETE. |
 
 ### Biologie moléculaire : du gène à la protéine, et les outils pour l’étudier
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 8 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 13 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 247 (corrigé) | Factual error | Le corrigé pose qu’une mégabase vaut un milliard de paires et que le génome humain fait un peu moins de 3 mégabases. | 1 Mb = 10⁶ pb ; le génome haploïde humain vaut environ 3 000 Mb, soit 3 Gb. |
+| QCM 242 (corrigé) | Imprecise | La densité de l’ADN serait inversement proportionnelle au % d’A + T. | Elle croît linéairement avec le % de G + C, donc décroît quand A + T augmente : ce n’est pas une proportionnalité inverse. |
 | QCM 246 (corrigé) | Imprecise | Le corrigé écrit que des gènes mitochondriaux peuvent avoir des introns et compte 22 séquences non codantes pour 2 ARNr et 22 ARNt. | L’ADN mitochondrial humain n’a pas d’introns (certaines levures et plantes en ont) ; 2 + 22 font 24 ARN non codants. |
+| QCM 247 (corrigé) | Factual error | Le corrigé pose qu’une mégabase vaut un milliard de paires et que le génome humain fait un peu moins de 3 mégabases. | 1 Mb = 10⁶ pb ; le génome haploïde humain vaut environ 3 000 Mb, soit 3 Gb. |
+| QCM 253 (tableau du corrigé) | Factual error | La drosophile aurait 6 500 gènes et le maïs 55 000, d’où un homme « trois fois moins riche » que le maïs. | Drosophile ≈ 13 600 gènes de protéines (2000) ; maïs ≈ 32 500 (annotation de référence 2009) ; rapport homme/maïs ≈ 1,5 à 2. |
+| QCM 256 (corrigé) | Imprecise | Les SINE ne seraient plus capables de se transposer. | Non autonomes, les SINE (Alu) se déplacent encore grâce à la machinerie des LINE ; des insertions Alu récentes causent des maladies. |
 | QCM 258 (corrigé) | Inconsistency | Le corrigé nie que les microsatellites soient des répétitions en tandem. | Un microsatellite est une courte répétition en tandem (STR), comme le dit d’ailleurs le corrigé 263. |
 | QCM 264, 268, 276 (corrigés) | Imprecise | La polymérase δ ferait les deux brins et les télomères ; la polymérase α serait « la primase ». | Modèle actuel : ε pour le brin direct, δ pour le brin retardé ; la primase est une sous-unité du complexe polymérase α–primase. |
 | QCM 286 (corrigé) | Imprecise | Le 5-bromo-uracile serait en général sous forme énol. | La forme céto domine ; la forme énol est seulement plus fréquente que pour la thymine, d’où les mésappariements avec G. |
+| QCM 291 (corrigé) | Imprecise | La photolyase manquerait seulement chez l’homme et les primates. | Elle manque chez tous les mammifères placentaires ; on la trouve chez les bactéries, les plantes, de nombreux animaux non mammifères et les marsupiaux. |
 | QCM 299 et 311 (corrigés) | Factual error | L’attaque par le 2’-OH de l’adénosine de branchement serait la deuxième transestérification ; le lasso serait de l’ADN ; la guanine liée en 2’–5’ appartiendrait à l’exon amont. | C’est la première transestérification ; le lasso est de l’ARN intronique ; la guanine est le premier nucléotide de l’intron. |
 | QCM 326 (corrigé) | Imprecise | L’insuline phosphorylerait eIF4E. | La voie de l’insuline phosphoryle les 4E-BP, ce qui libère eIF4E pour eIF4G. |
+| QCM 331 (corrigé) | Imprecise | Le lactose se fixerait lui-même sur le répresseur LacI. | L’inducteur qui se fixe est l’allolactose, isomère du lactose produit par la β-galactosidase. |
 | QCM 351–352 (corrigés) | Inconsistency | Cadre de lecture de 1 080 nucléotides, mais position 1166 placée dans la partie codante. | Comptée depuis l’AUG, la position 1166 dépasse le stop : elle est dans le 3’UTR. |
 
 ### UE1 — Concours blancs : la révision transversale derrière les trois épreuves
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 28 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 34 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2199,15 +2336,20 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Concours 1, QCM 12 (corrigé, item e) | Factual error | Une réaction exothermique aurait une variation d’entropie négative. | Exothermique signifie ΔrH < 0 ; le signe de ΔrS est indépendant. |
 | Concours 1, QCM 21 (corrigé, item c) | Factual error | La glutamine aurait deux fonctions amine et une cétone. | Elle porte une amine α, un acide carboxylique et un amide en bout de chaîne latérale. |
 | Concours 1, QCM 26 (corrigé, item a) | Factual error | L’halogénation d’un alcane est qualifiée de substitution nucléophile radicalaire. | C’est une substitution radicalaire en chaîne ; aucun nucléophile n’intervient. |
-| Concours 1, QCM 29 (corrigé, items b et e) | Factual error | ΔrG ne serait pas nul à l’équilibre (le livre invoque −RT ln K), et p(Z) vaudrait f(Z)·P₀. | −RT ln K est ΔrG° ; ΔrG = 0 à l’équilibre. La pression partielle se calcule avec la pression totale à l’équilibre, P₀(n₀ + 2x)/n₀. |
+| Concours 1, QCM 26 (corrigé, items a et d) | Inconsistency | La proposition a (alcène) est corrigée comme si elle portait sur un alcane et déclarée fausse ; la d (alcane dans un alcool) est validée par un ion ponté. | Telles qu’imprimées, a est vraie (addition électrophile sur l’alcène) et d est fausse (un alcane ne forme pas d’ion ponté) ; le raisonnement correspond aux énoncés inversés. |
+| Concours 1, QCM 29 (corrigé, item b) | Wrong answer key | ΔrG ne serait pas nul à l’équilibre (le livre invoque −RT ln K). | −RT ln K est ΔrG° ; ΔrG = ΔrG° + RT ln Q s’annule à l’équilibre. |
+| Concours 1, QCM 29 (corrigé, item e) | Wrong answer key | La pression partielle de Z vaudrait f(Z)·P₀, P₀ étant la pression initiale. | Dans un récipient rigide, la pression totale à l’équilibre vaut P₀(n₀ + 2x)/n₀ : p(Z) = f(Z)·P₀(n₀ + 2x)/n₀, pas f(Z)·P₀. |
+| Concours 1, QCM 33 (corrigé) | Imprecise | La troponine et la tropomyosine se dissocieraient du filament d’actine. | Elles restent liées au filament fin ; la tropomyosine se déplace dans le sillon de l’actine et démasque les sites de la myosine. |
 | Concours 1, QCM 50 (corrigé) | Factual error | Les VLDL transporteraient des triglycérides d’origine exogène. | Les VLDL hépatiques transportent les triglycérides endogènes ; les chylomicrons, les exogènes. |
 | Concours 2, QCM 69 (corrigé, item b) | Factual error | Le césium est noté [Xe]5s¹. | Césium (Z = 55, 6ᵉ période) : [Xe]6s¹. |
+| Concours 2, QCM 71 (corrigé, item e) | Wrong answer key | L’ajout de HI à pression constante ne déplacerait pas l’équilibre dans le sens 2, alors que le corrigé précise que ce sens consomme HI. | Ajouter HI rend Q > K : le système évolue dans le sens 2 (HI → H₂ + I₂), comme dans le calcul du QCM suivant ; la proposition est vraie. |
 | Concours 2, QCM 74 (corrigé, item e) | Factual error | Le mélange équimolaire NH₃ + CH₃COOH serait une bonne solution tampon à pH 7. | Le pH vaut 7,0 mais se situe à plus de deux unités des deux pKa : le pouvoir tampon est très faible. |
 | Concours 2, QCM 77 (corrigé) | Factual error | En hyperventilation, la baisse des H⁺ ferait diminuer le pH. | Moins de H⁺ = pH plus élevé (alcalose respiratoire) ; le bicarbonate baisse légèrement. |
 | Concours 2, QCM 83 (corrigé, item d) | Inconsistency | Le livre valide « un électron et 2 H⁺ pour une mole de Br₂ » tout en écrivant la demi-équation avec 2 e⁻ et 4 H⁺. | 2 BrO⁻ + 4 H⁺ + 2 e⁻ ⇌ Br₂ + 2 H₂O : deux électrons et quatre protons par mole de Br₂. |
 | Concours 2, QCM 88 (corrigé) | Imprecise | L’enthalpie libre de formation est calculée avec l’entropie absolue S° du composé. | Il faudrait l’entropie de formation ΔfS° (composé moins éléments) ; le classement des deux isomères reste valable. |
 | Concours 2, QCM 94 (corrigé) | Imprecise | Le réactif d’Edman est appelé isocyanate de phényle. | C₆H₅–N=C=S est le phénylisothiocyanate. |
-| Concours 2, QCM 98 (corrigé) | Factual error | La thréonine est rangée parmi les aromatiques et la séquence retenue est Y-Q-A-A-F. | Les aromatiques sont Phe, Tyr, Trp ; seule Y-A-A-F-Q donne Tyr et Gln libres plus un tripeptide Ala₂Phe. |
+| Concours 2, QCM 95 (corrigé, affirmation 5) | Factual error | L’hydrolysat obtenu par HCl 6 N contiendrait de la glutamine. | La glutamine est désamidée en glutamate pendant l’hydrolyse acide (le tryptophane est détruit) : l’hydrolysat contient Glu, pas Gln. |
+| Concours 2, QCM 98 (corrigé) | Wrong answer key | La thréonine est rangée parmi les aromatiques et la séquence retenue est Y-Q-A-A-F. | Les aromatiques sont Phe, Tyr, Trp ; seule Y-A-A-F-Q donne Tyr et Gln libres plus un tripeptide Ala₂Phe. |
 | Concours 2, QCM 99 (corrigé, affirmation 1) | Imprecise | L’affinité de CO serait 25 000 fois celle de O₂. | Environ 200 à 250 fois pour l’hémoglobine ; 25 000 concerne l’hème isolé. |
 | Concours 2, QCM 100 (corrigé, item c) | Factual error | Le peptide L-W-K-P-E ne contiendrait aucun résidu basique ; l’histidine est citée parmi les sites de la trypsine. | Il contient une lysine, mais la liaison Lys–Pro résiste à la trypsine ; celle-ci ne coupe qu’après Lys et Arg. |
 | Concours 2, QCM 105 et concours 3, QCM 180 (corrigés) | Inconsistency | Les proportions de séquences répétées diffèrent d’un corrigé à l’autre ; le nombre d’exons serait toujours proportionnel à la taille de la protéine. | Séquences codantes ≈ 1,5–2 %, séquences répétées ≈ 50 % ; la relation exons/taille n’est qu’une tendance. |
@@ -2215,28 +2357,56 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Concours 3, QCM 121 (corrigé, item c) | Imprecise | Le dioxygène n’aurait aucun électron célibataire. | Vrai sur le schéma de Lewis, mais O₂ fondamental est un biradical (deux électrons non appariés dans les orbitales π*). |
 | Concours 3, QCM 124 (corrigé) | Factual error | CF₄ est donné comme molécule apolaire formant des liaisons hydrogène. | CF₄ n’a pas d’hydrogène ; une liaison H exige un H lié à N, O ou F. |
 | Concours 3, QCM 126 (corrigé, item d) | Imprecise | La température serait un facteur cinétique et non thermodynamique. | Elle modifie K si ΔrH ≠ 0 ; ici ΔrH° < 0, chauffer déplace l’équilibre dans le sens inverse. |
+| Concours 3, QCM 126 (corrigé, item e) | Wrong answer key | La constante de l’équilibre pyruvate/lactate, à pH fixé, serait plus grande à pH 10 qu’à pH 7. | La réaction consomme H⁺ : K’ = K·[H⁺] est environ 1000 fois plus grande à pH 7 ; la proposition Kc(pH 7) > Kc(pH 10) est vraie. |
 | Concours 3, QCM 145 (corrigé, item a) | Factual error | Une base faible en solution aqueuse aurait un pH inférieur à 7 ; BH⁺ est appelé anion. | pH = 7 + ½(pKa − pC) > 7 ; BH⁺ est un cation. |
 | Concours 3, QCM 156 (corrigé) | Factual error | Au-dessous de son pI, l’histidine serait chargée négativement. | Sous le pI, la charge nette est positive. |
 | Concours 3, QCM 158 (corrigé, item d) | Factual error | L’acide hyaluronique aurait un faible caractère cationique. | C’est un polyanion (carboxylates), non sulfaté. |
 | Concours 3, QCM 159 (corrigé) | Factual error | L’acide arachidonique appartiendrait à la famille ω-3. | C’est un ω-6 (20:4 Δ5,8,11,14). |
-| Concours 3, QCM 162 (corrigé, item d) | Factual error | Le pôle acide d’un acide gras ne s’associerait pas aux molécules d’eau. | Le carboxyle forme des liaisons hydrogène avec l’eau : c’est la tête hydrophile. |
-| Concours 3, QCM 163 (corrigé, item e) | Factual error | Prostaglandines et leucotriènes auraient une demi-vie longue. | Leur demi-vie est très brève (secondes à minutes) ; ils agissent localement. |
-| Concours 3, QCM 167 (corrigé) | Factual error | La réduction du D-fructose ne donnerait que du D-sorbitol. | Elle donne un mélange de D-sorbitol et de D-mannitol ; le fructose est aussi un précurseur du mannitol. |
+| Concours 3, QCM 162 (corrigé, item d) | Wrong answer key | Le pôle acide d’un acide gras ne s’associerait pas aux molécules d’eau. | Le carboxyle forme des liaisons hydrogène avec l’eau : c’est la tête hydrophile. |
+| Concours 3, QCM 163 (corrigé, item e) | Wrong answer key | Prostaglandines et leucotriènes auraient une demi-vie longue. | Leur demi-vie est très brève (secondes à minutes) ; ils agissent localement. |
+| Concours 3, QCM 167 (corrigé) | Wrong answer key | La réduction du D-fructose ne donnerait que du D-sorbitol. | Elle donne un mélange de D-sorbitol et de D-mannitol ; le fructose est aussi un précurseur du mannitol. |
 | Concours 3, QCM 168 et 169 (corrigés) | Imprecise | Le saccharose serait le seul diholoside naturel non réducteur ; l’asparagine est abrégée « Asp ». | Le tréhalose est lui aussi non réducteur ; l’asparagine s’abrège Asn. |
 
-### Embryologie : les quatre premières semaines
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
+### Histologie : méthodes et grands tissus
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 10 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 303, 309, 310, 312 (corrigés) | Factual error | Les cellules de la masse cellulaire interne seraient totipotentes. | Elles sont pluripotentes : elles ne peuvent plus former le trophoblaste. La totipotence est limitée au zygote et aux premiers blastomères. |
+| QCM 185 (corrigé) | Imprecise | Le corrigé justifie la proposition c en disant que la congélation pour faire des coupes stoppe toute activité enzymatique. | C’est l’inverse : la coupe à congélation est la technique de choix pour conserver puis révéler les activités enzymatiques (histoenzymologie). La proposition c est fausse pour une autre raison : les monocytes du sang s’étudient sur frottis ou en suspension, pas sur coupes. |
+| QCM 222 (corrigé) | Factual error | Le corrigé dit que le glycogène des glandes utérines est excrété pendant l’ovulation. | Le glycogène s’accumule dans les cellules glandulaires juste après l’ovulation et il est excrété pendant la phase sécrétoire (lutéale), prêt pour une éventuelle implantation une semaine plus tard ; il n’est pas libéré au moment même de l’ovulation. |
+| QCM 230 (corrigé) | Imprecise | Le corrigé dit que la graisse brune n’existe dans l’espèce humaine qu’au début de la vie. | Elle est surtout abondante chez le nouveau-né, mais l’imagerie (TEP) a montré depuis 2009 que l’adulte garde du tissu adipeux brun actif, en petite quantité, surtout dans les régions cervicale, sus-claviculaire et para-vertébrale. |
+| QCM 243 et 246 (corrigés) | Inconsistency | Un corrigé définit les cellules bordantes comme des ostéoblastes au repos, l’autre les assimile aux cellules ostéoprogénitrices. | Les deux corrigés se contredisent. Définition habituelle : les cellules bordantes sont des ostéoblastes aplatis et inactifs, réactivables ; les cellules ostéoprogénitrices sont une population distincte de précurseurs (périoste, endoste, stroma médullaire). |
+| QCM 245 (corrigé) | Factual error | Le corrigé dit que la parathormone se fixe sur des récepteurs situés sur les précurseurs des ostéoclastes. | Les récepteurs de la parathormone (PTH1R) sont portés par les cellules de la lignée ostéoblastique (ostéoblastes, cellules bordantes, ostéocytes) ; ces cellules produisent alors du RANKL, qui active les précurseurs des ostéoclastes. L’effet de la PTH sur l’ostéoclasie est donc indirect. |
+| QCM 257 (corrigé) | Imprecise | Le corrigé définit la vitesse de sédimentation comme le temps nécessaire aux cellules du sang pour sédimenter. | La vitesse de sédimentation est une distance mesurée en un temps fixé : la hauteur, en millimètres, de plasma clair au-dessus des hématies après une heure, dans un tube vertical de sang rendu incoagulable. Elle reflète surtout la chute des hématies. |
+| QCM 266 et 269 (corrigés) | Inconsistency | Un corrigé dit que l’axone synthétise les neurotransmetteurs, l’autre que le péricaryon est le lieu de synthèse des neuromédiateurs. | Les deux sont incomplets et se contredisent. Les neuropeptides sont fabriqués dans le corps cellulaire puis transportés ; les petits neurotransmetteurs (acétylcholine, amines, acides aminés) sont synthétisés dans la terminaison par des enzymes elles-mêmes fabriquées dans le corps cellulaire. |
+| QCM 284, 285 et 294 (corrigés) | Imprecise | Les corrigés affirment qu’aucun renouvellement du muscle cardiaque n’est possible. | Le renouvellement est très faible mais pas nul : la datation au carbone 14 montre qu’environ 1 % des cardiomyocytes sont remplacés chaque année chez l’adulte jeune, moins avec l’âge. Faute de cellules satellites, il ne suffit pas à réparer un infarctus. |
+| QCM 289 et 292 (corrigés) | Inconsistency | Un corrigé compte environ une cellule satellite pour 100 noyaux d’une fibre musculaire, l’autre une pour 100 cellules musculaires. | Le rapport se compte en noyaux : chez l’adulte, les cellules satellites représentent quelques pour cent des noyaux situés sous la lame basale. Comme une fibre possède des centaines de noyaux, elle a plusieurs cellules satellites, et non une pour cent fibres. |
+| QCM 294 (corrigé) | Factual error | Pour refuser des cavéoles aux fibres musculaires squelettiques, le corrigé dit que les cavéoles s’observent dans le muscle lisse. | Le sarcolemme des fibres squelettiques est lui aussi riche en cavéoles (cavéoline 3, dont les mutations causent une myopathie) ; les cavéoles sont seulement plus nombreuses et plus visibles dans le muscle lisse. La proposition e du QCM 294 est donc exacte. |
+
+### Embryologie : les quatre premières semaines
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 16 errata*
+
+| Where | Type | The source says | Correct |
+|---|---|---|---|
+| QCM 303, 309, 310 (corrigés) | Factual error | Les cellules de la masse cellulaire interne seraient totipotentes. | Elles sont pluripotentes : elles ne peuvent plus former le trophoblaste. La totipotence est limitée au zygote et aux premiers blastomères. |
 | QCM 306 (corrigé) | Factual error | La membrane pellucide, assimilée au chorion, se mettrait en place à la suite de la fécondation. | La zone pellucide est sécrétée autour de l’ovocyte pendant la croissance folliculaire ; la fécondation la modifie seulement. Le chorion est une annexe distincte (trophoblaste + mésoblaste extra-embryonnaire). |
 | QCM 341 et 343 (corrigés) | Inconsistency | Fermeture des neuropores à J29 et J30 dans un corrigé, à J24 et J26 dans l’autre. | Les deux corrigés sont incompatibles. Repères classiques : antérieur vers J25–J26, postérieur vers J27–J28. |
 | QCM 341 (corrigé) | Imprecise | Les signaux de la chorde inhiberaient la sécrétion de BMP-4. | Noggine, chordine et follistatine se lient à BMP-4 dans le milieu extracellulaire et l’empêchent d’atteindre son récepteur ; sa sécrétion n’est pas touchée (le corrigé 349 le dit bien). |
 | QCM 350 (corrigé) | Factual error | L’homéodomaine serait constitué de deux hélices alpha. | Il comporte trois hélices alpha ; les hélices 2 et 3 forment le motif hélice-coude-hélice qui reconnaît l’ADN. |
+| QCM 304 (corrigé) | Wrong answer key | Le corrigé ne retient que la proposition d comme fausse et affirme que les premières divisions de segmentation sont synchrones. | Chez l’homme, la segmentation est asynchrone dès les premières divisions : la proposition e est donc exacte. En revanche la proposition a est fausse selon le corrigé lui-même, puisque l’implantation ne fait que commencer en fin de première semaine : la réponse attendue est a et d. |
+| QCM 303 (corrigé) | Factual error | Le trophectoderme compterait dix fois plus de cellules que le bouton embryonnaire. | Dans le blastocyste humain (J5–J7), le trophectoderme représente environ les deux tiers des cellules, soit deux à trois fois plus que la masse cellulaire interne, pas dix fois plus. |
+| QCM 307 (corrigé) | Imprecise | La réaction corticale serait déclenchée par l’oscilline apportée par le spermatozoïde. | Donnée dépassée : l’oscilline n’est plus retenue comme facteur actif. Le facteur spermatique admis aujourd’hui est la phospholipase C zêta (PLCζ), qui produit de l’IP₃ et déclenche les oscillations calciques à l’origine de la réaction corticale. |
+| QCM 312 (corrigé) | Wrong answer key | Aucune proposition n’est cochée, alors que le texte du corrigé explique que la totipotence des cellules précoces permet le diagnostic préimplantatoire. | Le corrigé se contredit : d’après son propre texte, la proposition c est exacte (au stade de quelques blastomères, le prélèvement d’une cellule n’empêche pas le développement). |
+| QCM 317 (corrigé) | Factual error | L’hypoblaste se formerait à partir de l’épiblaste. | Épiblaste et hypoblaste se séparent tous deux à partir de la masse cellulaire interne ; l’hypoblaste ne dérive pas de l’épiblaste (c’est l’entoblaste définitif, plus tard, qui vient de l’épiblaste et le remplace). |
+| QCM 321 (corrigé) | Imprecise | Des jumeaux monozygotes séparés avant l’implantation auraient chacun leur placenta (annexes bichoriales). | Seule une séparation avant la différenciation du trophoblaste (avant J4, morula) donne deux chorions. Une séparation au stade blastocyste (J4–J8), encore avant la fin de l’implantation, donne des jumeaux monochoriaux biamniotiques, le cas le plus fréquent. |
+| QCM 329 (corrigé) | Wrong answer key | L’absence de signal de latéralisation ne pourrait pas entraîner de situs inversus, celui-ci résultant seulement d’un signal inversé. | Sans flux nodal (cils immobiles, par exemple dans le syndrome de Kartagener), la latéralité se fixe au hasard : environ la moitié des sujets ont un situs inversus. La proposition e est donc exacte. |
+| QCM 334 (corrigé) | Imprecise | L’épithélium du « conduit auditif (ouïe) » aurait une origine entoblastique. | Seuls l’oreille moyenne et la trompe auditive sont tapissées d’un épithélium entoblastique (première poche pharyngienne). L’épithélium sensoriel de l’audition, dans l’oreille interne, vient de la placode otique, ectoblastique, et le conduit auditif externe est lui aussi ectoblastique. |
+| Corrigés 335 à 339 | Inconsistency | Les textes de correction de cette série ne correspondent pas aux énoncés de même numéro (le corrigé 335 traite des somites, 336 de la plaque chordale, 337 de la neurulation, 338 des bourgeons de membres, 339 du tube digestif). | Il faut lire : énoncé 335 (neurulation) → corrigé 337 ; 336 (bourgeons) → 338 ; 337 (tube digestif) → 339 ; 338 (somites) → 335 ; 339 (plaque chordale) → 336. |
+| QCM 340 (corrigé) | Factual error | Les somites se différencieraient à partir du 25ᵉ jour. | La première paire de somites apparaît vers J20, en fin de troisième semaine ; vers J25 l’embryon en compte déjà une quinzaine de paires environ. |
+| QCM 347 (corrigé) | Imprecise | L’entoblaste ne donnerait que la muqueuse du tube digestif. | L’entoblaste ne donne que l’épithélium de la muqueuse (et les glandes qui en dérivent) ; le chorion et la musculaire muqueuse, comme les autres tuniques, viennent de la splanchnopleure. |
 
 ### UE2 — Reproduction, et concours blancs de l’UE2
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 10 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 12 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2250,9 +2420,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Corrigé 382 | Imprecise | Sous progestérone, les cellules de l’endomètre synthétiseraient de grandes quantités de collagène. | La phase sécrétoire se caractérise par des glandes chargées de glycogène et de mucus, pas par une synthèse de collagène. |
 | Corrigé 391 | Factual error | Les IgM seraient les seules immunoglobulines à ne pas traverser la barrière placentaire. | Seules les IgG traversent (transport actif par récepteur) ; IgM, IgA, IgE et IgD ne passent pas. |
 | Corrigé 398 | Imprecise | Le fuseau de la première mitose se formerait à partir d’un centrosome maternel et du centriole proximal paternel. | L’ovocyte humain n’a plus de centrioles : le centrosome du zygote dérive du centriole proximal du spermatozoïde, entouré de matériel péricentriolaire maternel. |
+| Corrigé 385 | Imprecise | La fusion des gamètes nécessiterait la fertiline, présente au départ dans la membrane de l’acrosome. | La fertiline est une protéine de la membrane plasmique de la tête, non indispensable ; la protéine de fusion exposée par la réaction acrosomique est Izumo1, qui se lie à Juno sur l’ovocyte. |
+| Corrigé 397 | Imprecise | La fusion dépolariserait la membrane de l’ovocyte, et cette dépolarisation ferait entrer le calcium qui déclenche l’exocytose des granules corticaux. | Chez les mammifères, le calcium est surtout libéré des réserves du réticulum (voie phospholipase C zêta – IP3, l’enzyme étant apportée par le spermatozoïde) ; l’entrée de calcium extérieur entretient ensuite les oscillations. |
 
 ### UE2 — Concours blancs : la révision transversale de biologie cellulaire, histologie, embryologie et reproduction
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 16 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 21 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
@@ -2272,6 +2444,11 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Concours 3, QCM 134 (corrigé) | Factual error | Le cytochrome c serait une protéine insérée dans la membrane mitochondriale interne. | C’est une protéine soluble de l’espace intermembranaire, périphérique, faiblement liée à la membrane interne. |
 | Concours 3, QCM 164 (corrigé) | Factual error | Après la fusion des gamètes, l’ovocyte II « achève sa mitose ». | L’ovocyte II achève sa deuxième division de méiose. |
 | Concours 3, QCM 169 (corrigé) | Factual error | Une spermatogonie Ap donnerait 8 spermatozoïdes, les spermatogonies B entrant directement en méiose. | Chaque B donne par mitose 2 spermatocytes I : une Ap fournit 16 spermatozoïdes. |
+| Concours 1, QCM 10 (corrigé) | Imprecise | Les phosphorylations de Cdk1 par Wee1 et Myt1 auraient lieu en début de mitose. | Elles ont lieu en S et G2 et gardent le MPF inactif ; c’est leur retrait par Cdc25 qui déclenche l’entrée en mitose. |
+| Concours 1, QCM 11 (corrigé) | Imprecise | FLIP inhiberait la formation du complexe DISC. | FLIP est recruté dans le DISC (qui se forme) et y bloque l’activation de la caspase 8. |
+| Concours 2, QCM 108 (corrigé) | Wrong answer key | Les villosités crampons se développeraient au niveau de la plaque choriale ; la plaque basale ne serait pas leur point d’ancrage. | Les villosités crampons se fixent à la plaque basale par la coque cytotrophoblastique : la proposition e était exacte. |
+| Concours 3, QCM 136 (corrigé) | Wrong answer key | La voie intrinsèque correspondrait à une altération de la chaîne respiratoire, que le Western blot de Bax, Bcl-2 et des caspases démontrerait. | La voie intrinsèque passe par la perméabilisation de la membrane externe et la sortie du cytochrome c ; ces résultats sont compatibles avec une atteinte mitochondriale mais ne démontrent pas un défaut de la chaîne respiratoire (proposition c non démontrée). |
+| Concours 3, QCM 161 (corrigé) | Wrong answer key | La somitogenèse appartiendrait à la 3ᵉ semaine et non à la 4ᵉ. | Elle commence vers J20 et se poursuit pendant toute la 4ᵉ semaine (et la 5ᵉ) : la proposition c était exacte. |
 
 ### UE3 — Liquides, gaz et solutions
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 3 errata*
@@ -2298,7 +2475,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 64, propositions b et d (corrigé) | Factual error | Les rayons X ne seraient « pas ionisants » puisqu’ils ne le sont qu’indirectement. | Ce sont des rayonnements ionisants (indirectement) et ils sont absorbés par la matière. |
+| QCM 64, proposition d (corrigé) | Factual error | Les rayons X ne seraient « pas ionisants » puisqu’ils ne le sont qu’indirectement. | Ce sont des rayonnements ionisants, même si l’ionisation passe par les électrons qu’ils mettent en mouvement : la proposition est fausse. |
 | QCM 65, proposition e (corrigé) | Wrong answer key | La capture électronique « n’est pas isobarique » serait vrai, par conservation du nombre de masse. | La conservation de A signifie justement que la transformation est isobarique : la proposition est fausse. |
 | QCM 67 (corrigé) | Imprecise | h·ν est pris pour l’énergie totale des deux photons puis divisé par deux. | h·ν ≈ 1,0 MeV est l’énergie de chaque photon, donc l’énergie totale de chaque particule ; 0,5 MeV n’est que son énergie cinétique. |
 | QCM 68 (corrigé) | Wrong answer key | Pour λ = 3000 cm, la fréquence est calculée à 10⁸ Hz en divisant par 3. | 3000 cm = 30 m : ν = 10⁷ Hz. La proposition « dix millions de hertz » est exacte. |
@@ -2307,14 +2484,15 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | QCM 85 (corrigé) | Wrong answer key | 42,6 × 2 = 87,2 MHz ; impulsions π/2 et π de 1,9 ns et 3,81 ns. | 42,6 × 2 = 85,2 MHz ; avec B₁ = 0,3 T, t(π/2) ≈ 19,6 ns et t(π) ≈ 39,1 ns. |
 
 ### UE3 — Rayonnements particulaires
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 5 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 6 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
+| QCM 90 (énoncé / corrigé) | Inconsistency | Le corrigé donne 5,366 MeV pour l’α alors que l’énoncé fixe sa masse à 4,0002 u. | Avec 4,0002 u on obtient E_α ≈ 7,26 − 0,22 ≈ 7,04 MeV ; 5,366 MeV suppose M(α) = 4,0020 u (coquille probable). |
 | QCM 88 (corrigé) | Wrong answer key | L’irradiation du patient dépendrait de la période physique et non de la période biologique ; les propositions sur la période effective sont écartées. | La durée et l’importance de l’irradiation interne dépendent de la période effective, qui combine les deux ; plus elle est longue, plus l’irradiation se prolonge. |
 | QCM 102 (corrigé) | Inconsistency | L’efficacité absolue est calculée avec 359 coups alors que le comptage obtenu juste avant est de 180 ; la fixation thyroïdienne de 45 % n’est pas utilisée. | Efficacité absolue = 0,20 × πr²/(4πR²) = 2 × 10⁻⁵. Si la source est la thyroïde, son activité est 45 % de 8,97 MBq, soit environ 4 MBq et 80 coups par seconde. |
 | QCM 110, proposition c (corrigé) | Wrong answer key | Six vagues par minute correspondraient à une fréquence de 10 Hz. | 6 / 60 s = 0,1 Hz ; c’est la période qui vaut 10 s. La proposition est exacte. |
-| QCM 112, proposition d (corrigé) | Imprecise | Un gain en tension de 43 dB est converti par 10·log(V₂/V₁), d’où 10 V en sortie. | Pour des tensions, G = 20·log(V₂/V₁) : 43 dB correspond à un facteur 141, soit environ 71 mV. |
+| QCM 112, proposition d (corrigé) | Factual error | Un gain en tension de 43 dB est converti par 10·log(V₂/V₁), d’où 10 V en sortie. | Pour des tensions, G = 20·log(V₂/V₁) : 43 dB correspond à un facteur 141, soit environ 71 mV. |
 | QCM 115, proposition b (corrigé) | Factual error | La vision scotopique dépendrait aussi des cônes. | Elle est assurée exclusivement par les bâtonnets (maximum vers 505 nm) ; les cônes servent à la vision photopique (555 nm). |
 
 ### UE3 — Les très basses fréquences du spectre électromagnétique
@@ -2339,38 +2517,83 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 138, corrigé | Imprecise | Le corrigé pose 760 mmHg = 1 atm = 101 360 Pa, et écrit la même valeur sous la forme 1,013 « Pa ». | L'atmosphère normale vaut 101 325 Pa, soit 1013,25 hPa ou 1,013 bar ; 1 mmHg = 133,3 Pa. |
-| QCM 142, corrigés b et d | Inconsistency | Le corrigé dit « vraie » pour la phrase affirmant qu'aucune conservation de la masse n'existe pour un fluide, et « fausse » pour la constance de la masse volumique d'un fluide incompressible. | La masse se conserve (équation de continuité), donc la phrase qui le nie est fausse ; et un fluide incompressible a, par définition, une masse volumique constante. |
-| QCM 149, corrigé e | Imprecise | Le corrigé raisonne à tension constante et conclut qu'une pression plus forte réduit le rayon. | La tension n'est pas constante : quand ΔP augmente, la droite de Laplace se redresse et croise la courbe élastique à un rayon plus grand. |
-| QCM 151, corrigé d | Factual error | Le corrigé affirme qu'une augmentation de ΔP rend un vasospasme possible. | Une droite plus inclinée coupe toujours la courbe de la paroi : la hausse de ΔP ouvre le vaisseau. Le risque de fermeture vient d'une baisse de ΔP ou d'une hausse du tonus. |
+| QCM 142, corrigé b | Inconsistency | Le corrigé qualifie de « vraie » la phrase niant toute conservation de la masse dans un fluide, tout en expliquant que cette conservation existe. | La masse se conserve (équation de continuité) : la phrase qui le nie est fausse. |
+| QCM 149, corrigé e | Wrong answer key | Le corrigé juge fausse l'idée qu'une hausse isolée de la pression intravasculaire agrandit le rayon, en raisonnant à tension constante. | La tension n'est pas constante : quand ΔP augmente, la droite de Laplace se redresse et croise la courbe de la paroi à un rayon plus grand ; l'affirmation est donc vraie. |
+| QCM 151, corrigé d | Wrong answer key | Le corrigé affirme qu'une augmentation de ΔP rend un vasospasme possible. | Une droite plus inclinée coupe toujours la courbe de la paroi : la hausse de ΔP ouvre le vaisseau. Le risque de fermeture vient d'une baisse de ΔP ou d'une hausse du tonus. |
 | QCM 152, corrigé c | Imprecise | Le corrigé justifie la baisse de pression latérale dans le rétrécissement par la loi de Poiseuille. | Pour un fluide idéal il n'y a pas de viscosité ; la baisse résulte du théorème de Bernoulli combiné à la continuité. |
 
 ### UE3 — Électrophysiologie
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 3 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 4 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 167, corrigé d | Imprecise | Le corrigé appelle sommation temporelle l'addition de deux stimulations infraliminaires qui surviennent au même instant. | Deux stimulations simultanées en des points voisins réalisent une sommation spatiale ; la sommation temporelle additionne des stimulations successives et rapprochées au même point. |
-| QCM 169, corrigé | Factual error | Pour l'intégration par le corps cellulaire, le corrigé écarte la variation graduelle du potentiel et retient une propagation non décrémentielle et orientée. | L'intégration somatique repose sur des potentiels gradués qui se somment et se propagent en s'atténuant ; la propagation non décrémentielle et orientée appartient au potentiel d'action axonal. |
-| QCM 176, corrigé b | Inconsistency | Le corrigé soutient qu'une stimulation infraliminaire ne provoque pas de dépolarisation exponentielle. | La membrane au repos est un circuit RC : un échelon de courant infraliminaire charge la capacité selon une exponentielle de constante de temps τ = RC, ce que le QCM 175 reconnaît d'ailleurs. |
+| QCM 169, corrigé | Wrong answer key | Pour l'intégration par le corps cellulaire, le corrigé écarte la variation graduelle du potentiel et retient une propagation non décrémentielle et orientée. | L'intégration somatique repose sur des potentiels gradués qui se somment et se propagent en s'atténuant ; la propagation non décrémentielle et orientée appartient au potentiel d'action axonal. |
+| QCM 176, corrigé b | Wrong answer key | Le corrigé soutient qu'une stimulation rectangulaire infraliminaire ne provoque pas de dépolarisation d'allure exponentielle. | La membrane au repos est un circuit RC : un échelon de courant infraliminaire charge la capacité selon une exponentielle de constante de temps τ = RC, constante que le corrigé du QCM 167 chiffre lui-même (1 à 20 ms). La proposition est vraie. |
+| QCM 166, corrigé d | Wrong answer key | Le corrigé juge fausse l'idée que certains récepteurs de l'acétylcholine puissent fermer des canaux K⁺, au motif que ces récepteurs s'ouvrent quand ils sont activés. | Ce motif ne vaut que pour le récepteur nicotinique (récepteur-canal). Les récepteurs muscariniques, métabotropes, agissent sur d'autres canaux : certains ferment des canaux K⁺ (courant M des neurones), d'autres en ouvrent (cœur). La proposition est vraie. |
 
 ### UE3 — Régulation du milieu intérieur
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 6 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 8 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 181, corrigés b et e | Factual error | Le corrigé juge que le protéinate ajouté laisse inchangé le potentiel chimique de l'eau, et nie tout excès d'ions diffusibles dans le compartiment de la protéine à l'équilibre. | Ajouter un soluté abaisse le potentiel chimique de l'eau. À l'équilibre de Donnan, l'égalité des produits [Na⁺][Cl⁻] avec des concentrations inégales du côté de la protéine impose une somme d'ions diffusibles plus grande de ce côté. |
-| QCM 187, corrigé c | Imprecise | Le corrigé conclut à une hyperhydratation globale en cas de bilan sodé positif avec osmolarité normale. | À osmolarité inchangée, aucune eau n'entre dans les cellules : seul le secteur extracellulaire est augmenté. |
+| QCM 182, corrigé c | Inconsistency | σ y est défini comme l'aire des pores fermés au soluté sur l'aire totale de la membrane, alors que la formule (1 − σ) k S est validée. | Pour que (1 − σ) k S soit l'aire ouverte au soluté, σ doit être rapporté à l'aire des pores, non à celle de la membrane. |
+| QCM 185, corrigé c | Imprecise | l'acidose lactique de l'effort contribuerait à l'apparition des crampes. | Idée abandonnée : les crampes d'effort relèvent surtout de la fatigue neuromusculaire ; le lactate est un carburant réutilisé, pas la cause des crampes. |
+| QCM 187, corrigé c | Wrong answer key | Le corrigé conclut à une hyperhydratation globale en cas de bilan sodé positif avec osmolarité normale. | À osmolarité inchangée, aucune eau n'entre dans les cellules : seul le secteur extracellulaire est augmenté. |
 | QCM 188, corrigés b et c | Inconsistency | Le corrigé classe comme fausse la proposition disant que les globules se ratatinent, puis conclut lui-même que le globule se ratatine en milieu hypertonique. | Avec 400 mosmol·L⁻¹ d'osmoles efficaces, le milieu est hypertonique : la proposition « les globules se ratatinent » est vraie. |
-| QCM 194, corrigé d | Inconsistency | Le corrigé dit vraie la baisse du débit de filtration glomérulaire, mais justifie par une hausse de ce débit. | Moins de pression oncotique signifie moins d'opposition à la filtration : le débit tend à augmenter, la proposition est fausse. |
+| QCM 194, corrigé d | Inconsistency | Le corrigé dit vraie la baisse du débit de filtration glomérulaire, mais justifie par une hausse de ce débit. | Selon le raisonnement du corrigé (moins de pression oncotique, moins d'opposition à la filtration), le débit tend à augmenter : la proposition devrait être fausse. Une baisse ne survient qu'indirectement, par hypovolémie. |
 | QCM 204, corrigé b | Imprecise | Le corrigé écrit que l'ADH se fixe sur une protéine G. | L'hormone se lie à un récepteur membranaire (V2) qui est couplé à une protéine G ; c'est le récepteur, non la protéine G, qui fixe l'hormone. |
 | QCM 210, corrigé d | Factual error | Le corrigé affirme que la différence entre eau extracellulaire et volume plasmatique fournit le volume intracellulaire. | Cette différence est le volume interstitiel. Volume intracellulaire = eau totale − volume extracellulaire. |
 
-### UE4 — Outils mathématiques
+### UE3 — Solutions
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 1 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
+| QCM 214, corrigé e | Imprecise | l'urée ne serait pas osmotiquement active, à la différence du glucose. | L'urée est une osmole (comptée par la cryoscopie et dans la formule calculée) mais inefficace, car elle traverse les membranes. |
+
+### UE3 — Concours blancs
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 27 errata*
+
+| Where | Type | The source says | Correct |
+|---|---|---|---|
+| QCM 4 (corrigé) | Inconsistency | Le corrigé affirme ΔH = ΔU pour ce gaz parfait, puis calcule ΔH = m c_p ΔT. | Pour un gaz parfait, U et H ne dépendent que de T mais ne sont pas égales : ΔH = ΔU + nRΔT. Le résultat retenu (≈ 1463 cal, plus grand que ΔU ≈ 1254 cal) est juste ; seule la phrase ΔH = ΔU est fausse. |
+| QCM 5 (corrigé) | Factual error | Le corrigé décrit la mousse comme l'état liquide et attribue à l'émulsion un comportement de gaz à bulles. | C'est l'inverse : une mousse disperse un gaz (bulles) dans un liquide ; une émulsion disperse des gouttelettes d'un liquide dans un autre liquide non miscible. |
+| QCM 32 (corrigé) | Wrong answer key | Le corrigé trouve ε = 40 cm²·mol⁻¹ et retient « autre réponse ». | 0,4 / (0,01 mol·L⁻¹ × 1 cm) = 40 L·mol⁻¹·cm⁻¹ ; comme 1 L = 1000 cm³, cela fait 4 × 10⁴ cm²·mol⁻¹, valeur qui figurait parmi les propositions. |
+| QCM 11 (corrigé) | Wrong answer key | Le corrigé admet que l'iode 125 peut aussi se transformer en tellure 125 par émission β⁺. | L'écart de masse atomique (0,0002 u ≈ 0,19 MeV) est inférieur au seuil de 1,022 MeV (2 mₑc²) exigé par la β⁺ : seule la capture électronique est possible, ce qui est bien le cas réel de l'iode 125. |
+| QCM 41 (corrigé) | Wrong answer key | Le corrigé écrit la réaction avec du thallium 201 comme cible et un seul neutron éjecté, type (p ; n). | La cible est le ²⁰³Tl : ²⁰³Tl + p → ²⁰¹Pb + 3 n. La conservation de A (203 + 1 = 201 + 3) impose trois neutrons : réaction (p, 3n), réalisée au cyclotron. |
+| QCM 19 (corrigé) | Imprecise | Le corrigé dit que l'effet Compton ne produit globalement pas d'électron. | L'effet Compton met en mouvement un électron (électron Compton, ou de recul) en plus du photon diffusé : c'est une ionisation. Dire qu'il « produit un électron » est la formulation habituelle des cours. |
+| QCM 40 (corrigé) | Imprecise | Le corrigé attribue aux rayons X une origine « thermoélectrique ». | Les rayons X naissent du cortège électronique : freinage d'électrons rapides (spectre continu) ou réarrangement du cortège (raies caractéristiques). Le chauffage du filament sert seulement à libérer les électrons à la cathode. |
+| QCM 48 (corrigé) | Factual error | Le corrigé convertit 1,14 × 10⁻⁴ mGy·h⁻¹ en 0,114 × 10⁻⁴ µGy·h⁻¹. | 1,14 × 10⁻⁴ mGy·h⁻¹ = 0,114 µGy·h⁻¹ (facteur 10³ entre mGy et µGy) : le facteur 10⁻⁴ restant est de trop. La proposition retenue (0,114 µGy) est bien la bonne. La limite de 1 mSv par an (soit 1/8760 mSv par heure) est une dose efficace, qui s'exprime en sieverts : 0,114 µSv·h⁻¹ ; l'énoncé admet 1 Sv ≈ 1 Gy pour ces photons. |
+| QCM 18 (corrigé) | Imprecise | Le corrigé dit que le traceur de la TEP est administré par voie « vénérienne ». | Il faut lire voie veineuse (intraveineuse) : le traceur, par exemple le ¹⁸F-FDG, est injecté dans une veine, d'où une source interne au patient. |
+| QCM 29 (corrigé) | Wrong answer key | Le corrigé trouve une concentration osmolaire de 0,23 osmol·L⁻¹ (230 mosm·L⁻¹). | Avec ses propres données : 0,05 × 2 + 0,05 × 3 + 0,02 + 0,01 = 0,28 osmol·L⁻¹, soit 280 mosm·L⁻¹ : la proposition à 280 était la bonne. |
+| QCM 59–61 (énoncé et corrigé) | Imprecise | L'exercice attribue au lactate une masse molaire de 27 Da. | Le lactate (C₃H₅O₃⁻) pèse environ 89 g·mol⁻¹ (acide lactique 90). Le calcul reste un bon entraînement, mais cette valeur n'est pas réelle. |
+| QCM 63 b (corrigé) | Wrong answer key | Le corrigé affirme que le coefficient de dissociation d'un électrolyte faible est fixe pour une espèce donnée et ne change pas d'une solution à l'autre (donc pas avec la concentration). | C'est la constante d'équilibre (Ka) qui est fixe à température donnée ; le coefficient de dissociation α augmente quand on dilue (loi de dilution d'Ostwald, α ≈ √(Ka/C)). Il dépend aussi du pH du milieu (effet d'ion commun, milieu tamponné). |
+| QCM 91 c (corrigé) | Wrong answer key | Le corrigé affirme que la conductivité thermique de l'eau diminue entre 37 et 41 °C. | Dans ce domaine, la conductivité thermique de l'eau liquide augmente avec la température (environ 0,60 W·m⁻¹·K⁻¹ à 20 °C et 0,63 vers 40 °C, maximum vers 130 °C) : la proposition était vraie. |
+| QCM 91 d (corrigé) | Wrong answer key | Le corrigé déclare vrai que l'ion sodium est plus mobile que l'ion potassium dans l'eau (sa justification porte en fait sur H₃O⁺). | Na⁺, plus petit à l'état nu, est plus hydraté : son rayon hydraté est plus grand et sa mobilité plus faible que celle de K⁺ (environ 5,2 contre 7,6 × 10⁻⁸ m²·V⁻¹·s⁻¹ à 25 °C). |
+| QCM 94 e (corrigé) | Imprecise | Le corrigé calcule P_O₂ = 22 × 1 = 22 atm. | La fraction molaire vaut 0,22, d'où P_O₂ = 0,22 × 1 atm = 0,22 atm ; la proposition (0,22 atm) est juste, seul le calcul écrit est faux. |
+| QCM 51 (corrigé) | Factual error | Le corrigé tient pour vrai que la pression artérielle se mesure debout, bras le long du corps, et jamais couché. | La mesure de référence se fait assis (ou couché), bras soutenu, brassard à hauteur du cœur ; la mesure couchée est courante et sert à rechercher une hypotension orthostatique (couché puis debout). Un bras pendant place le brassard sous le cœur et surestime la pression. |
+| QCM 78 e (corrigé) | Imprecise | Le corrigé écrit que la viscosité augmente quand la température augmente, sans distinguer liquides et gaz. | La viscosité d'un liquide (eau, sang) diminue quand la température monte ; celle d'un gaz augmente. La proposition « diminue pour les gaz comme pour les liquides » est bien fausse, mais à cause des gaz. |
+| QCM 80 d (corrigé) | Wrong answer key | Le corrigé valide que, dans la loi de Poiseuille, la résistance est inversement proportionnelle au débit. | R = 8ηL/(πr⁴) ne dépend que de la viscosité et de la géométrie ; elle ne varie pas avec le débit. R = ΔP/Q est une définition : si Q double, c'est ΔP qui double. |
+| QCM 95 c (corrigé) | Wrong answer key | Le corrigé affirme que les cellules nodales ne possèdent que des canaux calciques de type T, pas de type L. | Les cellules du nœud sinusal possèdent des canaux T et L ; c'est même le courant calcique de type L qui porte la phase ascendante de leur potentiel d'action (d'où l'effet ralentisseur des inhibiteurs calciques). Les canaux T participent surtout à la fin de la dépolarisation diastolique lente. |
+| QCM 56 (corrigé) | Inconsistency | Le corrigé calcule 80 × 40 % = 3,2 L, parle d'une prise de 4 L puis ajoute 6 L, et obtient 18 L pour valider 18,8 L. | 80 × 40 % = 32 L ; la prise de poids est 86 − 80 = 6 kg ≈ 6 L ; avec un interstitium à 15 % (12 L) on obtient 18 L, et 18,8 L suppose un interstitium à 16 % (12,8 L). La proposition n'est vraie qu'avec cette convention. |
+| QCM 57 (corrigé) | Factual error | Le corrigé donne une osmolarité totale de 260 mosm·L⁻¹ et réduit l'osmolarité efficace au seul sodium. | Osmolarité calculée = 2 × Na⁺ + urée + glucose = 250 + 10 + 5 = 265 ; l'osmolarité efficace compte aussi le glucose : 250 + 5 = 255 (seule l'urée, qui traverse librement les membranes, en est exclue). |
+| QCM 75 b (corrigé) | Imprecise | Le corrigé écrit « si la teneur en eau augmente » là où il parle de la graisse. | Il faut lire : si la teneur en graisse augmente, la proportion d'eau du corps diminue, car le tissu adipeux contient peu d'eau. |
+| QCM 75 e (corrigé) | Imprecise | Le corrigé dit que l'interstitium ne contient qu'environ 15 % de l'eau totale, l'eau étant surtout intracellulaire (40 %). | Ces pourcentages se rapportent au poids du corps, pas à l'eau totale : l'interstitium (≈ 15 % du poids) contient environ un quart de l'eau totale, le secteur intracellulaire (≈ 40 % du poids) environ les deux tiers. La proposition e reste fausse. |
+| QCM 88 c (corrigé) | Imprecise | Le corrigé situe le pH acceptable entre 7,35 et 7,54. | Le pH artériel normal est compris entre 7,35 et 7,45 (coquille sur la borne haute). |
+| QCM 90 a et c (corrigé) | Wrong answer key | Le corrigé déclare que le métabolisme d'un homéotherme ne dépend pas des conditions extérieures, et attribue à la « fusion » une hausse de 500 % de la production de chaleur. | Un homéotherme maintient sa température centrale justement en ajustant sa thermogenèse : hors de la zone de neutralité thermique, son métabolisme dépend de l'ambiance (le corrigé admet lui-même qu'il peut être multiplié par plus de 5 au froid). Le mécanisme visé est le frisson. |
+| QCM 97 a (corrigé) | Imprecise | Le corrigé dit que les ATPases de type P ne transportent qu'un seul ion. | La Na⁺/K⁺-ATPase et la H⁺/K⁺-ATPase gastrique sont des ATPases de type P et échangent deux ions différents. Le type P se définit par son intermédiaire phosphorylé, pas par le nombre d'ions. |
+| QCM 100 (corrigé) | Wrong answer key | Le corrigé dit que l'ADH augmente la réabsorption intestinale de l'eau et que c'est une baisse de l'osmolalité plasmatique qui stimule sa synthèse. | L'ADH agit sur le rein (aquaporines 2 du tube collecteur) ; sa sécrétion est stimulée par une hausse de l'osmolalité plasmatique (et par une forte baisse de volémie). Une baisse d'osmolalité la freine : la proposition d était vraie. |
+
+### UE4 — Outils mathématiques
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 3 errata*
+
+| Where | Type | The source says | Correct |
+|---|---|---|---|
 | QCM 14 (corrigé) | Imprecise | Dans la variation de la constante, l'exposant est noté avec a + M. | L'exposant correct est −(a + K)t, puisque le second membre est en e^(−Kt) ; le résultat final M/(a + K) × e^(−Kt) donné ensuite est bien cohérent avec a + K. |
+| QCM 1 (corrigé) | Imprecise | Le corrigé écrit des égalités du type 1 mm⁻³ = 10⁶ L, 1 m⁻³ = 10⁻³ L et 1 cm⁻³ = 10³ L. | Un volume à la puissance −1 donne des L⁻¹ : 1 mm³ = 10⁻⁶ L, donc 1 mm⁻³ = 10⁶ L⁻¹ (de même 1 m⁻³ = 10⁻³ L⁻¹, 1 cm⁻³ = 10³ L⁻¹). Les valeurs en mol·L⁻¹ obtenues ensuite sont justes. |
+| QCM 18 e (corrigé) | Inconsistency | Le corrigé déclare fausse la proposition d(log a) = da / (a ln 10), puis établit lui-même cette expression. | Comme log a = ln a / ln 10, d(log a) = (1/ln 10) × da/a = da / (a ln 10) : la proposition est exacte. |
 
 ### UE4 — Statistique descriptive
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 1 errata*
@@ -2391,35 +2614,38 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 57 (corrigé) | Factual error | L'intervalle de pari à 95 % d'un dosage N(20 ; 4) est donné comme [16 ; 24]. | µ ± 1,96σ = 20 ± 7,84, soit environ [12 ; 28]. L'intervalle [16 ; 24] est µ ± σ et ne contient qu'environ 68 % des sujets. |
+| QCM 57 (corrigé) | Wrong answer key | L'intervalle de pari à 95 % d'un dosage N(20 ; 4) est donné comme [16 ; 24]. | µ ± 1,96σ = 20 ± 7,84, soit environ [12 ; 28] : c'est la proposition à retenir. L'intervalle [16 ; 24] est µ ± σ et ne contient qu'environ 68 % des sujets. |
 | QCM 86 (corrigé) | Factual error | L'écart réduit comparant 25/100 et 125/900 est annoncé à environ 3,98. | Avec π = 0,15 : z = 0,111 / √(0,1275 × (1/100 + 1/900)) ≈ 2,95, ce qui redonne bien χ² ≈ 8,71. Conclusion inchangée. |
-| QCM 96 (corrigé) | Factual error | Pour 5 et 17 paires discordantes, le corrigé trouve z ≈ 3,27 et χ² = 10,70, soit un p proche de 0,001. | z = (0,5 − 5/22)/√(0,25/22) = 12/√22 ≈ 2,56 et χ² ≈ 6,55. Le degré de signification est compris entre 0,01 et 0,02 : seule la proposition « significative à p < 0,02 » est justifiée. |
-| QCM 103 (corrigé) | Factual error | Avec y = −1,48 x + 278,47 et y = 182, le corrigé obtient x = 62,2. | (278,47 − 182)/1,48 ≈ 65,2. Aucune des valeurs proposées ne convient de toute façon. |
+| QCM 96 (corrigé) | Wrong answer key | Pour 5 et 17 paires discordantes, le corrigé trouve z ≈ 3,27 et χ² = 10,70, soit un p proche de 0,001. | z = (0,5 − 5/22)/√(0,25/22) = 12/√22 ≈ 2,56 et χ² ≈ 6,55. Le degré de signification est compris entre 0,01 et 0,02 : seule la proposition « significative à p < 0,02 » est justifiée ; « p < 0,01 » et « p < 0,005 » ne le sont pas. |
+| QCM 103 (corrigé) | Factual error | Avec y = −1,48 x + 278,47 et y = 182, le corrigé obtient x = 62,2. | (278,47 − 182)/1,48 ≈ 65,2 ; avec la méthode du corrigé, la réponse reste « autre réponse ». Remarque : X et Y étant toutes deux aléatoires, la droite faite pour prédire X est celle de X en Y, qui donne environ 71,4. |
 
 ### UE4 — Applications aux sciences de la vie
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 2 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 4 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 120 (corrigé) | Imprecise | Le corrigé écrit que l'incidence est toujours inférieure à la prévalence. | Faux en général : comme prévalence ≈ incidence × durée, une maladie brève (durée inférieure à l'unité de temps choisie) a une incidence supérieure à sa prévalence. On peut seulement dire que l'affirmation « l'incidence est plus grande que la prévalence » n'est pas une règle. |
-| QCM 144 (corrigé) | Factual error | Le corrigé calcule 2 675 sujets par groupe, soit 5 350 au total, et retient la tranche de 1 000 à 10 000 patients. | La formule employée est celle d'un seul échantillon comparé à une proportion théorique. Pour deux groupes parallèles (π₁ = 0,10 ; π₂ = 0,08 ; z_α = 1,96 ; z_2β = 1,645), n ≈ 5 320 par groupe et près de 10 640 au total, donc entre 10 000 et 100 000 ; l'essai finalement réalisé avec 2 × 5 000 patients est cohérent avec cet ordre de grandeur. |
+| QCM 111 (corrigé) | Wrong answer key | Le corrigé juge fausse l'idée que la spécificité se calcule chez les non-malades, au motif qu'une population n'est pas accessible. | Par définition, Sp = P(T⁻ \| non-malade) : elle se calcule (s'estime, sur échantillon) uniquement chez les non-malades, comme le livre le fait lui-même au QCM 122 (86/94). La proposition est exacte. |
+| QCM 120 (corrigé) | Imprecise | Le corrigé écrit que l'incidence est toujours inférieure à la prévalence. | Ce n'est vrai que si l'on compte comme « prévalence » tous les cas présents au cours de la même période. Avec la prévalence à un instant donné (la définition du livre), une maladie brève peut avoir une incidence annuelle bien supérieure à sa prévalence, puisque prévalence ≈ incidence × durée. |
+| QCM 144 (corrigé) | Wrong answer key | Le corrigé calcule 2 675 sujets par groupe, soit 5 350 au total, et retient la tranche de 1 000 à 10 000 patients. | La formule employée est celle d'un seul échantillon comparé à une proportion théorique. Pour deux groupes parallèles (π₁ = 0,10 ; π₂ = 0,08 ; z_α = 1,96 ; z_2β = 1,645), n ≈ 5 320 par groupe et près de 10 640 au total, donc entre 10 000 et 100 000 ; l'essai finalement réalisé avec 2 × 5 000 patients est cohérent avec cet ordre de grandeur. |
+| QCM 143 (corrigé) | Inconsistency | Dans les données du corrigé, la puissance est notée 1 − β = 0,05. | La puissance choisie est 0,95 (β = 0,05), valeur que le corrigé utilise d'ailleurs deux lignes plus bas. |
 
 ### UE4 — Informatique médicale
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 2 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 148 (corrigé) | Factual error | Le corrigé retient les soins de courte durée comme champ non couvert par le PMSI. | Le PMSI couvre le court séjour (MCO), le SSR, la psychiatrie et l'HAD. Le champ non couvert de la liste est celui des soins de longue durée. |
+| QCM 148 (corrigé) | Wrong answer key | Le corrigé retient les soins de courte durée comme champ non couvert par le PMSI. | Le PMSI couvre le court séjour (MCO), le SSR, la psychiatrie et l'HAD. Le champ non couvert de la liste est celui des soins de longue durée. |
 | QCM 149 (corrigé) | Imprecise | Le sigle CIM est développé avec « malades » au lieu de « maladies ». | CIM signifie classification internationale des maladies (ICD en anglais). |
 
 ### UE4 — Concours blancs : la boîte à outils
-*Source: `Toute la PACES en QCM (UE1–UE7)` · 3 errata*
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 4 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
-| QCM 9 (corrigé) | Factual error | La borne supérieure de l'intervalle de confiance, après zéro cas sur 90, est obtenue en posant que la fréquence inconnue vaut 0,008 ; résultat annoncé 0,022 à 5 % et 0,033 à 1 %. | La borne se définit par (1 − pₛ)ⁿ = α/2 (ou α en unilatéral), sans supposer p connu : pour n = 90 on trouve environ 0,040 à 5 % et 0,057 à 1 % (0,033 et 0,050 en unilatéral). |
+| QCM 9 (corrigé) | Wrong answer key | La borne supérieure de l'intervalle de confiance, après zéro cas sur 90, est obtenue en posant que la fréquence inconnue vaut 0,008 ; résultat annoncé 0,022 à 5 % et 0,033 à 1 %. | La borne se définit par (1 − pₛ)ⁿ = α/2 (ou α en unilatéral), sans supposer p connu : pour n = 90 on trouve environ 0,040 à 5 % et 0,057 à 1 % (0,033 et 0,050 en unilatéral). Les propositions donnant 0,04 pour la longueur de l'intervalle et 0,057 à 1 % sont donc exactes, contrairement au corrigé. |
 | QCM 13 (corrigé) | Factual error | Choisir l'hypothèse alternative a posteriori serait acceptable, puisqu'elle ne servirait qu'au moment de conclure. | L'hypothèse alternative (et donc le caractère uni- ou bilatéral) se fixe avant l'examen des données ; la choisir après revient à doubler le risque α. |
-| QCM 46 (corrigé) | Inconsistency | Le calcul du nombre de sujets emploie 1,96 pour le risque α de 5 %. | 1,96 est le seuil bilatéral ; les questions précédentes ayant posé un test unilatéral, la valeur cohérente serait 1,645 (environ 172 sujets par groupe). |
+| QCM 46 (corrigé) | Inconsistency | Le calcul du nombre de sujets emploie 1,96 pour le risque α de 5 %. | 1,96 est le seuil bilatéral, alors que les QCM 43 et 44 ont posé un test unilatéral ; la valeur cohérente serait 1,645 (environ 172 sujets par groupe). Calculer l'effectif en bilatéral reste une convention prudente fréquente, mais le choix doit être annoncé. |
+| QCM 25 (corrigé, remarque hors concours) | Factual error | Le test apparié sur les deux techniques (t ≈ 4,12 à 24 ddl) serait significatif même au risque 0,0001. | Le seuil bilatéral de Student à 24 ddl vaut 3,745 à 0,001 mais environ 4,65 à 0,0001 : t = 4,12 est significatif à 0,001 (p ≈ 0,0004), pas à 0,0001. |
 
 ### UE5 — Généralités d'anatomie
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 1 errata*
@@ -2443,13 +2669,47 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 |---|---|---|---|
 | QCM 102 (corrigé) | Imprecise | Les crêtes iliaques se projetteraient en L3-L4. | La ligne joignant le sommet des crêtes iliaques croise le rachis à hauteur de L4 ou de l'espace L4-L5 ; c'est le repère utilisé pour la ponction lombaire. |
 
-### UE5 — Appareil respiratoire
+### UE5 — Neuroanatomie et peau
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 4 errata*
+
+| Where | Type | The source says | Correct |
+|---|---|---|---|
+| QCM 125 (corrigé) | Factual error | Le parasympathique ne se trouverait que dans la moelle cervicale (noyaux des nerfs crâniens) et la moelle sacrée. | Les noyaux parasympathiques crâniens (III, VII, IX, X) sont dans le tronc cérébral, pas dans la moelle cervicale ; la partie sacrée est en S2–S4. Le corrigé du QCM 124 dit bien « tronc cérébral ». |
+| QCM 143 (corrigé) | Factual error | Chez le gaucher, les aires du langage seraient à droite. | Environ 75 à 80 % des gauchers ont le langage dans l'hémisphère gauche ; seule une minorité a une dominance droite ou bilatérale. |
+| QCM 159 (corrigé) | Factual error | La glande lacrymale serait innervée par le nerf supra-orbitaire, branche du V1. | Le supra-orbitaire innerve le front. La glande dépend du nerf lacrymal (V1) ; ses fibres sécrétoires (VII, relais ptérygo-palatin) l'atteignent par un rameau du V2 (nerf zygomatique). |
+| Encadré « Pour en savoir plus » (mort encéphalique), après le QCM 157 | Imprecise | Le cœur battrait grâce à son propre « système de conduction nerveuse » ; le réflexe de toux serait assuré par le IX. | Le tissu nodal est fait de cellules musculaires cardiaques spécialisées : l'automatisme est myogène, pas nerveux. La toux passe surtout par le X ; le IX porte surtout le réflexe nauséeux. |
+
+### UE5 — Système appendiculaire
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 2 errata*
+
+| Where | Type | The source says | Correct |
+|---|---|---|---|
+| QCM 180 (corrigé) | Imprecise | Le grand rond s'insérerait sur le tubercule mineur. | Il s'insère sur la crête du tubercule mineur (lèvre médiale du sillon intertuberculaire), comme l'indique le corrigé du QCM 210 ; le tubercule mineur reçoit le subscapulaire. |
+| QCM 205 (corrigé) | Imprecise | Le fléchisseur superficiel fléchirait les phalanges proximales. | Il se termine sur P2 et fléchit surtout l'interphalangienne proximale (P2 sur P1) ; son effet sur P1 n'est qu'accessoire. |
+
+### UE5 — Appareil respiratoire
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 3 errata*
 
 | Where | Type | The source says | Correct |
 |---|---|---|---|
 | QCM 279 (corrigé) | Factual error | La crosse de l'aorte serait située au niveau C4. | La crosse aortique se projette sur T4 ; elle est entièrement thoracique. Il s'agit d'une confusion entre C et T. |
 | QCM 280 (corrigé) | Imprecise | Le récessus costo-diaphragmatique serait compris entre plèvre viscérale et plèvre pariétale. | Ce récessus est limité par deux portions de plèvre pariétale, costale et diaphragmatique, qui s'accolent au repos ; le poumon n'y entre qu'en inspiration. |
+| QCM 278 (corrigé) | Imprecise | Le dôme pleural serait en contact avec la clavicule. | Il dépasse le tiers médial de la clavicule de 2 à 3 cm sans la toucher (vaisseaux subclaviers et scalènes entre les deux) ; il s'élève au-dessus de l'orifice supérieur du thorax, bordé par la 1re côte. |
+
+### UE5 — Appareil digestif et endocrinien
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 1 errata*
+
+| Where | Type | The source says | Correct |
+|---|---|---|---|
+| QCM 315e (corrigé) | Inconsistency | La proposition porte sur la veine mésentérique supérieure, mais le corrigé ne parle que de l'artère, qu'il place en avant du processus unciné. | Artère ET veine mésentériques supérieures passent toutes deux en avant du processus unciné (la veine à droite de l'artère) : la proposition sur la veine est donc fausse, pour la même raison. |
+
+### UE5 — Appareil uro-génital et sein
+*Source: `Toute la PACES en QCM (UE1–UE7)` · 2 errata*
+
+| Where | Type | The source says | Correct |
+|---|---|---|---|
+| QCM 331 (corrigé) | Imprecise | Le corrigé attribue la lubrification vaginale lors de l'excitation aux glandes vestibulaires et aux glandes du col. | L'essentiel vient d'un transsudat plasmatique à travers la paroi vaginale congestionnée ; col et glandes vestibulaires n'apportent qu'un complément. Le point « muqueuse sans glandes » reste exact. |
+| QCM 332 (corrigé) | Factual error | Le corrigé présente le muscle ilio-coccygien comme le chef sphinctérien de l'élévateur de l'anus. | L'ilio-coccygien appartient à la partie élévatrice (avec le pubo-coccygien) ; la partie sphinctérienne est le pubo-rectal. Le point utile reste vrai : il fait partie du diaphragme pelvien, pas du périnée superficiel. |
 
 ### UE5 — Concours blancs : révision générale d'anatomie
 *Source: `Toute la PACES en QCM (UE1–UE7)` · 6 errata*

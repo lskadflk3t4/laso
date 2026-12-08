@@ -376,9 +376,9 @@
       "t": "callout",
       "kind": "erratum",
       "text": {
-       "fr": "Le livre prend comme critère de rétrécissement aortique très serré un gradient ventricule–aorte supérieur à 50 mmHg. Les critères actuels de sténose aortique sévère retiennent plutôt un gradient MOYEN ≥ 40 mmHg (ou une vitesse maximale ≥ 4 m/s, ou une surface < 1 cm²) ; 50 mmHg correspond à un ancien critère de gradient pic à pic.",
-       "en": "The book takes a ventricle–aorta gradient above 50 mmHg as the criterion for very tight aortic stenosis. Current criteria for severe aortic stenosis rather use a MEAN gradient ≥ 40 mmHg (or peak velocity ≥ 4 m/s, or area < 1 cm²); 50 mmHg corresponds to an older peak-to-peak criterion.",
-       "de": "Das Buch nimmt einen Ventrikel-Aorta-Gradienten über 50 mmHg als Kriterium einer hochgradigen Aortenstenose. Aktuelle Kriterien der schweren Aortenstenose verwenden eher einen MITTLEREN Gradienten ≥ 40 mmHg (oder Spitzengeschwindigkeit ≥ 4 m/s oder Fläche < 1 cm²); 50 mmHg entspricht einem älteren Spitze-zu-Spitze-Kriterium."
+       "fr": "⚠ Le livre prend comme critère de rétrécissement aortique très serré un gradient ventricule–aorte supérieur à 50 mmHg. Les recommandations actuelles définissent la sténose aortique sévère par un gradient MOYEN ≥ 40 mmHg (ou une vitesse maximale ≥ 4 m/s, ou une surface valvulaire ≤ 1 cm²) ; le seuil de 50 mmHg appartient à des recommandations plus anciennes.",
+       "en": "⚠ The book takes a ventricle–aorta gradient above 50 mmHg as the criterion for very tight aortic stenosis. Current guidelines define severe aortic stenosis by a MEAN gradient ≥ 40 mmHg (or peak velocity ≥ 4 m/s, or valve area ≤ 1 cm²); the 50 mmHg threshold belongs to older guidelines.",
+       "de": "⚠ Das Buch nimmt einen Ventrikel-Aorta-Gradienten über 50 mmHg als Kriterium einer hochgradigen Aortenstenose. Aktuelle Leitlinien definieren die schwere Aortenstenose über einen MITTLEREN Gradienten ≥ 40 mmHg (oder Spitzengeschwindigkeit ≥ 4 m/s oder Klappenöffnungsfläche ≤ 1 cm²); die Schwelle von 50 mmHg stammt aus älteren Leitlinien."
       }
      }
     ]
@@ -439,6 +439,15 @@
        "fr": "On raisonne par mole : la force de frottement d’une mole qui avance à v_i est N·f_i·v_i, d’où le facteur N.",
        "en": "We reason per mole: the friction force on one mole moving at v_i is N·f_i·v_i, hence the factor N.",
        "de": "Man rechnet pro Mol: Die Reibungskraft eines Mols mit Geschwindigkeit v_i ist N·f_i·v_i, daher der Faktor N."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre écrit « loi de Stockes » ; il s’agit de la loi de Stokes (George Gabriel Stokes).",
+       "en": "⚠ The book writes “Stockes’ law”; it is Stokes’ law (George Gabriel Stokes).",
+       "de": "⚠ Das Buch schreibt „Stockes-Gesetz“; gemeint ist das Stokes-Gesetz (George Gabriel Stokes)."
       }
      },
      {
@@ -1590,6 +1599,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Pour écrire que la filtration est conservative, le livre dérive Q_F et obtient « D_i·S·d²P/dx² = 0 » : le coefficient de diffusion D_i n’a rien à faire ici (coquille). Il faut L_H·L·S·d²P/dx² = 0 ; la conclusion, un profil de pression linéaire, reste juste.",
+       "en": "⚠ To state that filtration is conservative, the book differentiates Q_F and writes “D_i·S·d²P/dx² = 0”: the diffusion coefficient D_i does not belong here (typo). It should be L_H·L·S·d²P/dx² = 0; the conclusion, a linear pressure profile, is still right.",
+       "de": "⚠ Um auszudrücken, dass die Filtration konservativ ist, leitet das Buch Q_F ab und schreibt „D_i·S·d²P/dx² = 0“: Der Diffusionskoeffizient D_i gehört hier nicht hin (Druckfehler). Richtig ist L_H·L·S·d²P/dx² = 0; die Schlussfolgerung, ein linearer Druckverlauf, bleibt richtig."
+      }
+     },
+     {
       "t": "table",
       "head": [
        {
@@ -2245,7 +2263,7 @@
      },
      {
       "t": "formula",
-      "expr": "V₂ − V₁ = −(R·T/(z_i·F))·ln(c_i2/c_i1)      V_eq-i ≈ (61,5 mV/z_i)·log₁₀(c_i2/c_i1) à 37 °C",
+      "expr": "V₂ − V₁ = −(R·T/(z_i·F))·ln(c_i2/c_i1)      |V_eq-i| ≈ (61,5 mV/|z_i|)·|log₁₀(c_i2/c_i1)| à 37 °C",
       "where": [
        {
         "sym": "R·T/F",
@@ -2668,9 +2686,9 @@
      "de": "Eine Aortenstenose gilt ab einem Ventrikel-Aorta-Gradienten von 50 mmHg als hochgradig."
     },
     "fix": {
-     "fr": "Les critères actuels de sténose aortique sévère utilisent un gradient moyen ≥ 40 mmHg (ou Vmax ≥ 4 m/s, surface < 1 cm²) ; 50 mmHg est un ancien critère pic à pic.",
-     "en": "Current criteria for severe aortic stenosis use a mean gradient ≥ 40 mmHg (or Vmax ≥ 4 m/s, area < 1 cm²); 50 mmHg is an old peak-to-peak criterion.",
-     "de": "Aktuelle Kriterien der schweren Aortenstenose verwenden einen mittleren Gradienten ≥ 40 mmHg (oder Vmax ≥ 4 m/s, Fläche < 1 cm²); 50 mmHg ist ein altes Spitze-zu-Spitze-Kriterium."
+     "fr": "Les recommandations actuelles retiennent pour la sténose aortique sévère un gradient moyen ≥ 40 mmHg (ou Vmax ≥ 4 m/s, surface ≤ 1 cm²) ; 50 mmHg est un seuil de recommandations plus anciennes.",
+     "en": "Current guidelines use a mean gradient ≥ 40 mmHg (or Vmax ≥ 4 m/s, area ≤ 1 cm²) for severe aortic stenosis; 50 mmHg is a threshold from older guidelines.",
+     "de": "Aktuelle Leitlinien verwenden für die schwere Aortenstenose einen mittleren Gradienten ≥ 40 mmHg (oder Vmax ≥ 4 m/s, Fläche ≤ 1 cm²); 50 mmHg ist eine Schwelle älterer Leitlinien."
     },
     "kind": "imprecise"
    },
@@ -2743,6 +2761,20 @@
      "de": "Γ_i = Λ_i/L ist ein flächenbezogener Leitwert (S/m²); die Leitfähigkeit ist Λ_i (S/m). Γ ist eine Summe von Leitwerten."
     },
     "kind": "imprecise"
+   },
+   {
+    "where": "§ Notations (coefficient de friction, loi de Stokes)",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "La loi f = 6πηr est attribuée à « Stockes ».",
+     "en": "The law f = 6πηr is attributed to “Stockes”.",
+     "de": "Das Gesetz f = 6πηr wird „Stockes“ zugeschrieben."
+    },
+    "fix": {
+     "fr": "Le nom correct est Stokes (George Gabriel Stokes) : loi de Stokes.",
+     "en": "The correct name is Stokes (George Gabriel Stokes): Stokes’ law.",
+     "de": "Der korrekte Name ist Stokes (George Gabriel Stokes): Stokes-Gesetz."
+    }
    }
   ]
  },
@@ -2886,12 +2918,13 @@
     "de": "V̄ = M/ρ = 342 g ÷ 1,59 g/mL ≈ 215 mL."
    },
    "explain": {
-    "fr": "Volume molaire = masse d’une mole divisée par la masse volumique.",
-    "en": "Molar volume = mass of one mole divided by density.",
-    "de": "Molvolumen = Masse eines Mols geteilt durch die Dichte."
+    "fr": "Volume molaire = masse d’une mole divisée par la masse volumique. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Molar volume = mass of one mole divided by density. Answer derived from the course (no worked correction in the book).",
+    "de": "Molvolumen = Masse eines Mols geteilt durch die Dichte. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0004",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3089,9 +3122,9 @@
      "de": "Sie sinkt mit steigender Temperatur, da u’ = zFD’/RT"
     },
     {
-     "fr": "Elle s’exprime en siemens",
-     "en": "It is expressed in siemens",
-     "de": "Sie wird in Siemens angegeben"
+     "fr": "Elle a le même signe pour Na⁺ et pour Cl⁻",
+     "en": "It has the same sign for Na⁺ and for Cl⁻",
+     "de": "Sie hat für Na⁺ und Cl⁻ dasselbe Vorzeichen"
     }
    ],
    "correct": [
@@ -3121,9 +3154,9 @@
      "de": "Falsch: D’ enthält bereits RT; u’ folgt b’, das mit T steigt."
     },
     {
-     "fr": "Faux : le siemens est l’unité d’une conductance.",
-     "en": "False: the siemens is the unit of a conductance.",
-     "de": "Falsch: Siemens ist die Einheit eines Leitwerts."
+     "fr": "Faux : z vaut +1 pour Na⁺ et −1 pour Cl⁻ ; u’ a le signe de z.",
+     "en": "False: z is +1 for Na⁺ and −1 for Cl⁻; u’ has the sign of z.",
+     "de": "Falsch: z ist +1 für Na⁺ und −1 für Cl⁻; u’ hat das Vorzeichen von z."
     }
    ],
    "explain": {
@@ -3239,12 +3272,13 @@
     "de": "i = z·F·J = 2 × 96 500 × 2,0 × 10⁻⁹ = 3,86 × 10⁻⁴ A = 0,386 mA."
    },
    "explain": {
-    "fr": "Chaque mole d’un ion divalent porte 2F coulombs.",
-    "en": "Each mole of a divalent ion carries 2F coulombs.",
-    "de": "Jedes Mol eines zweiwertigen Ions trägt 2F Coulomb."
+    "fr": "Chaque mole d’un ion divalent porte 2F coulombs. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Each mole of a divalent ion carries 2F coulombs. Answer derived from the course (no worked correction in the book).",
+    "de": "Jedes Mol eines zweiwertigen Ions trägt 2F Coulomb. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0010",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3614,12 +3648,13 @@
     "de": "|j| = P·S·Δc = 0,180 L/min × 20 mmol/L = 3,6 mmol/min."
    },
    "explain": {
-    "fr": "P·S a la dimension d’un débit ; multiplié par Δc, il donne un débit molaire.",
-    "en": "P·S has the dimension of a flow rate; multiplied by Δc it gives a molar flow.",
-    "de": "P·S hat die Dimension eines Volumenstroms; mal Δc ergibt es einen Molfluss."
+    "fr": "P·S a la dimension d’un débit ; multiplié par Δc, il donne un débit molaire. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "P·S has the dimension of a flow rate; multiplied by Δc it gives a molar flow. Answer derived from the course (no worked correction in the book).",
+    "de": "P·S hat die Dimension eines Volumenstroms; mal Δc ergibt es einen Molfluss. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0017",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3691,12 +3726,13 @@
     "de": "10 wechseln von 1 nach 2, 3 von 2 nach 1; Bilanz 10 − 3 = 7 von 1 nach 2."
    },
    "explain": {
-    "fr": "Mouvement individuel aléatoire, flux net déterminé par la différence de nombre.",
-    "en": "Random individual movement, net flux set by the difference in number.",
-    "de": "Zufällige Einzelbewegung, Nettofluss durch die Zahlendifferenz bestimmt."
+    "fr": "Mouvement individuel aléatoire, flux net déterminé par la différence de nombre. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Random individual movement, net flux set by the difference in number. Answer derived from the course (no worked correction in the book).",
+    "de": "Zufällige Einzelbewegung, Nettofluss durch die Zahlendifferenz bestimmt. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0020",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3812,12 +3848,13 @@
     "de": "20 mOsm/L = 20 osmol/m³; ΔΠ = 8,31 × 310 × 20 ≈ 51 500 Pa ≈ 51,5 kPa."
    },
    "explain": {
-    "fr": "Convertir en osmol/m³ et T en kelvins : le produit RTc est directement en pascals.",
-    "en": "Convert to osmol/m³ and T to kelvins: the product RTc is directly in pascals.",
-    "de": "In osmol/m³ und Kelvin umrechnen: RTc ergibt direkt Pascal."
+    "fr": "Convertir en osmol/m³ et T en kelvins : le produit RTc est directement en pascals. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Convert to osmol/m³ and T to kelvins: the product RTc is directly in pascals. Answer derived from the course (no worked correction in the book).",
+    "de": "In osmol/m³ und Kelvin umrechnen: RTc ergibt direkt Pascal. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0023",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3910,12 +3947,13 @@
     "de": "ΔP = P₂ − P₁ = −35; ΔΠ = Π₂ − Π₁ = −25; Q_UF = −4 × (−35 + 25) = +40 mL/min, also von 1 nach 2."
    },
    "explain": {
-    "fr": "La pression hydrostatique pousse l’eau vers 2, l’osmose la rappelle vers 1 ; il reste 10 mmHg de pression efficace.",
-    "en": "Hydrostatic pressure pushes water towards 2, osmosis pulls it back to 1; 10 mmHg of effective pressure remains.",
-    "de": "Der hydrostatische Druck schiebt Wasser nach 2, die Osmose zieht es nach 1 zurück; es bleiben 10 mmHg effektiver Druck."
+    "fr": "La pression hydrostatique pousse l’eau vers 2, l’osmose la rappelle vers 1 ; il reste 10 mmHg de pression efficace. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Hydrostatic pressure pushes water towards 2, osmosis pulls it back to 1; 10 mmHg of effective pressure remains. Answer derived from the course (no worked correction in the book).",
+    "de": "Der hydrostatische Druck schiebt Wasser nach 2, die Osmose zieht es nach 1 zurück; es bleiben 10 mmHg effektiver Druck. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0025",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4009,12 +4047,13 @@
     "de": "T = c_F/c_R = 6/8 = 0,75; σ = 1 − T = 0,25."
    },
    "explain": {
-    "fr": "En convection pure, transmittance et réflexion sont complémentaires.",
-    "en": "In pure convection, transmittance and reflection are complementary.",
-    "de": "Bei reiner Konvektion ergänzen sich Transmittanz und Reflexion zu 1."
+    "fr": "En convection pure, transmittance et réflexion sont complémentaires. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "In pure convection, transmittance and reflection are complementary. Answer derived from the course (no worked correction in the book).",
+    "de": "Bei reiner Konvektion ergänzen sich Transmittanz und Reflexion zu 1. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0028",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4108,12 +4147,13 @@
     "de": "j = Q·T·c_R = 0,050 × 0,6 × 10 = 0,3 mmol/min."
    },
    "explain": {
-    "fr": "C’est aussi Q × c_F : ce qui apparaît dans le filtrat par unité de temps.",
-    "en": "It is also Q × c_F: what appears in the filtrate per unit time.",
-    "de": "Es ist auch Q × c_F: was pro Zeiteinheit im Filtrat erscheint."
+    "fr": "C’est aussi Q × c_F : ce qui apparaît dans le filtrat par unité de temps. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "It is also Q × c_F: what appears in the filtrate per unit time. Answer derived from the course (no worked correction in the book).",
+    "de": "Es ist auch Q × c_F: was pro Zeiteinheit im Filtrat erscheint. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0030",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4309,12 +4349,13 @@
     "de": "I = −Γ·S·ΔV = −(2 × 10⁻³ S/cm² × 0,5 cm²) × (−0,020 V) = +2 × 10⁻⁵ A = +20 µA."
    },
    "explain": {
-    "fr": "V₁ > V₂ : le courant purement électrique descend le potentiel, donc va de 1 vers 2.",
-    "en": "V₁ > V₂: the purely electrical current goes down the potential, so from 1 to 2.",
-    "de": "V₁ > V₂: Der rein elektrische Strom fließt das Potential hinab, also von 1 nach 2."
+    "fr": "V₁ > V₂ : le courant purement électrique descend le potentiel, donc va de 1 vers 2. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "V₁ > V₂: the purely electrical current goes down the potential, so from 1 to 2. Answer derived from the course (no worked correction in the book).",
+    "de": "V₁ > V₂: Der rein elektrische Strom fließt das Potential hinab, also von 1 nach 2. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0034",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4338,12 +4379,13 @@
     "de": "|V_eq| = (26,7/1) × ln(110/10) = 26,7 × 2,398 ≈ 64 mV."
    },
    "explain": {
-    "fr": "Loi de Nernst : (RT/|z|F) × ln du rapport des concentrations.",
-    "en": "Nernst law: (RT/|z|F) × ln of the concentration ratio.",
-    "de": "Nernst-Gleichung: (RT/|z|F) × ln des Konzentrationsverhältnisses."
+    "fr": "Loi de Nernst : (RT/|z|F) × ln du rapport des concentrations. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Nernst law: (RT/|z|F) × ln of the concentration ratio. Answer derived from the course (no worked correction in the book).",
+    "de": "Nernst-Gleichung: (RT/|z|F) × ln des Konzentrationsverhältnisses. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0035",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4528,12 +4570,13 @@
     "de": "C̄ = (15 + 5)/2 = 10 mmol/L. j = 0,100 × 10 + 0,6 × 0,005 × 10 = 1,00 + 0,03 = 1,03 mmol/min."
    },
    "explain": {
-    "fr": "Quand la convection est faible devant la diffusion, la concentration moyenne dans la membrane est la moyenne arithmétique.",
-    "en": "When convection is small compared with diffusion, the mean concentration in the membrane is the arithmetic mean.",
-    "de": "Ist die Konvektion klein gegenüber der Diffusion, ist die mittlere Membrankonzentration das arithmetische Mittel."
+    "fr": "Quand la convection est faible devant la diffusion, la concentration moyenne dans la membrane est la moyenne arithmétique. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "When convection is small compared with diffusion, the mean concentration in the membrane is the arithmetic mean. Answer derived from the course (no worked correction in the book).",
+    "de": "Ist die Konvektion klein gegenüber der Diffusion, ist die mittlere Membrankonzentration das arithmetische Mittel. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0039",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4977,12 +5020,13 @@
     "de": "D’ = kT/f = kT/(6πηr): D’ ist umgekehrt proportional zu r; 1,2/3 = 0,4."
    },
    "explain": {
-    "fr": "Einstein + Stokes : à T et η fixés, D’ ∝ 1/r.",
-    "en": "Einstein + Stokes: at fixed T and η, D’ ∝ 1/r.",
-    "de": "Einstein + Stokes: Bei festem T und η gilt D’ ∝ 1/r."
+    "fr": "Einstein + Stokes : à T et η fixés, D’ ∝ 1/r. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Einstein + Stokes: at fixed T and η, D’ ∝ 1/r. Answer derived from the course (no worked correction in the book).",
+    "de": "Einstein + Stokes: Bei festem T und η gilt D’ ∝ 1/r. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-04-0048",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {

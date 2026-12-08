@@ -300,7 +300,7 @@
      },
      {
       "t": "formula",
-      "expr": "D(t) = N(t)·Ω/4π = N(t)·G   ;   G ≈ r²/(4d²) (r ≪ d)",
+      "expr": "D(t) = N(t)·Ω/4π = N(t)·G   ;   Ω = 2π·(1 − d/√(d² + r²))   ;   G ≈ r²/(4d²) (r ≪ d)",
       "where": [
        {
         "sym": "D(t)",
@@ -334,7 +334,12 @@
          "de": "Radius der Eintrittsfläche, Abstand Quelle–Detektor"
         }
        }
-      ]
+      ],
+      "note": {
+       "fr": "La formule exacte de Ω (face circulaire dans l’axe de la source) se réduit à πr²/d² quand r ≪ d ; près du détecteur, l’approximation surestime G (r = 3 cm à d = 4 cm : G exact = 0,10, approché ≈ 0,14).",
+       "en": "The exact formula for Ω (circular face on the source axis) reduces to πr²/d² when r ≪ d; close to the detector the approximation overestimates G (r = 3 cm at d = 4 cm: exact G = 0.10, approximate ≈ 0.14).",
+       "de": "Die exakte Formel für Ω (kreisförmige Fläche in der Achse der Quelle) geht für r ≪ d in πr²/d² über; nahe am Detektor überschätzt die Näherung G (r = 3 cm bei d = 4 cm: exakt G = 0,10, genähert ≈ 0,14)."
+      }
      },
      {
       "t": "svg",
@@ -1400,6 +1405,15 @@
        "en": "The text counts 10 to 12 dynodes, the PM figure caption 9 to 12: a slight internal inconsistency of no consequence (the order of magnitude is about ten).",
        "de": "Der Text nennt 10 bis 12 Dynoden, die Bildlegende zum PM 9 bis 12: leichte, folgenlose Inkonsistenz (Größenordnung etwa zehn)."
       }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Un exercice du livre fait multiplier chaque dynode par 7 (12 dynodes, gain ≈ 1,4 × 10¹⁰), au-delà de ce qu’annonce le texte (3 à 6 par dynode, gain jusqu’à 10⁹). Avec les valeurs du cours, 12 dynodes donnent un gain de ~5 × 10⁵ (k = 3) à ~2 × 10⁹ (k = 6).",
+       "en": "⚠ One of the book’s exercises has each dynode multiply by 7 (12 dynodes, gain ≈ 1.4 × 10¹⁰), beyond what the text states (3 to 6 per dynode, gain up to 10⁹). With the course values, 12 dynodes give a gain of ~5 × 10⁵ (k = 3) to ~2 × 10⁹ (k = 6).",
+       "de": "⚠ Eine Übung des Buches lässt jede Dynode mit 7 vervielfachen (12 Dynoden, Verstärkung ≈ 1,4 × 10¹⁰), mehr als der Text angibt (3 bis 6 pro Dynode, Verstärkung bis 10⁹). Mit den Kurswerten ergeben 12 Dynoden eine Verstärkung von ~5 × 10⁵ (k = 3) bis ~2 × 10⁹ (k = 6)."
+      }
      }
     ]
    },
@@ -2090,6 +2104,20 @@
      "de": "Gray ist die Einheit der Energiedosis; die Exposition wird in C/kg angegeben."
     },
     "kind": "imprecise"
+   },
+   {
+    "where": "Exercice 16-4 / § Photomultiplicateur",
+    "kind": "inconsistency",
+    "claim": {
+     "fr": "L’exercice prend 12 dynodes multipliant chacune par 7 (gain ≈ 1,4 × 10¹⁰), alors que le texte donne 3 à 6 électrons par dynode et un gain pouvant atteindre 10⁹.",
+     "en": "The exercise uses 12 dynodes each multiplying by 7 (gain ≈ 1.4 × 10¹⁰), whereas the text gives 3 to 6 electrons per dynode and a gain of up to 10⁹.",
+     "de": "Die Übung nimmt 12 Dynoden mit je Faktor 7 an (Verstärkung ≈ 1,4 × 10¹⁰), der Text dagegen 3 bis 6 Elektronen pro Dynode und eine Verstärkung bis 10⁹."
+    },
+    "fix": {
+     "fr": "Les valeurs de l’exercice sortent de la fourchette du cours ; avec 3 à 6 par dynode et 12 dynodes, le gain va d’environ 5 × 10⁵ à 2 × 10⁹. Le raisonnement (gain = kⁿ) reste juste.",
+     "en": "The exercise values fall outside the course range; with 3 to 6 per dynode and 12 dynodes, the gain ranges from about 5 × 10⁵ to 2 × 10⁹. The reasoning (gain = kⁿ) remains correct.",
+     "de": "Die Werte der Übung liegen außerhalb des Kursbereichs; mit 3 bis 6 pro Dynode und 12 Dynoden reicht die Verstärkung von etwa 5 × 10⁵ bis 2 × 10⁹. Der Ansatz (Verstärkung = kⁿ) bleibt richtig."
+    }
    }
   ]
  },
@@ -2186,9 +2214,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le facteur géométrique est le rapport de la surface du disque (πr²) à celle de la sphère de rayon d (4πd²).",
-    "en": "The geometric factor is the ratio of the disc area (πr²) to the area of the sphere of radius d (4πd²).",
-    "de": "Der Geometriefaktor ist das Verhältnis der Scheibenfläche (πr²) zur Kugelfläche mit Radius d (4πd²)."
+    "fr": "Le facteur géométrique est le rapport de la surface du disque (πr²) à celle de la sphère de rayon d (4πd²). Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "The geometric factor is the ratio of the disc area (πr²) to the area of the sphere of radius d (4πd²). Answer derived from the course formulas (no answer key in the book).",
+    "de": "Der Geometriefaktor ist das Verhältnis der Scheibenfläche (πr²) zur Kugelfläche mit Radius d (4πd²). Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un détecteur à face d’entrée circulaire de rayon 2 cm est placé à 20 cm d’une source ponctuelle. Calculer le facteur géométrique G (approximation r ≪ d).",
@@ -2202,7 +2230,8 @@
     "fr": "G ≈ r²/(4d²) = 4/(4 × 400) = 1/400 = 0,0025 (0,25 % des particules émises atteignent le détecteur).",
     "en": "G ≈ r²/(4d²) = 4/(4 × 400) = 1/400 = 0.0025 (0.25% of emitted particles reach the detector).",
     "de": "G ≈ r²/(4d²) = 4/(4 × 400) = 1/400 = 0,0025 (0,25 % der emittierten Teilchen erreichen den Detektor)."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0003",
@@ -2215,9 +2244,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le taux de comptage est le produit du taux d’émission par le facteur géométrique et par l’efficacité.",
-    "en": "The count rate is the emission rate times the geometric factor times the efficiency.",
-    "de": "Die Zählrate ist Emissionsrate × Geometriefaktor × Ansprechvermögen."
+    "fr": "Le taux de comptage est le produit du taux d’émission par le facteur géométrique et par l’efficacité. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "The count rate is the emission rate times the geometric factor times the efficiency. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Die Zählrate ist Emissionsrate × Geometriefaktor × Ansprechvermögen. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une source de 2 × 10⁵ Bq (une particule par désintégration) est comptée avec G = 0,01 et e = 0,6, sans temps mort. Quel taux de comptage attend-on (coups/s) ?",
@@ -2231,7 +2260,8 @@
     "fr": "C = N·e·G = 2 × 10⁵ × 0,6 × 0,01 = 1 200 coups/s.",
     "en": "C = N·e·G = 2 × 10⁵ × 0.6 × 0.01 = 1,200 counts/s.",
     "de": "C = N·e·G = 2 × 10⁵ × 0,6 × 0,01 = 1 200 Impulse/s."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0004",
@@ -2324,9 +2354,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le produit eD·τ mesure la fraction du temps passée « aveugle » ; ici 0,5, d’où une perte importante.",
-    "en": "The product eD·τ measures the fraction of time spent “blind”; here 0.5, hence a large loss.",
-    "de": "Das Produkt eD·τ misst den Anteil „blinder“ Zeit; hier 0,5, daher ein großer Verlust."
+    "fr": "Le produit eD·τ mesure la fraction du temps passée « aveugle » ; ici 0,5, d’où une perte importante. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "The product eD·τ measures the fraction of time spent “blind”; here 0.5, hence a large loss. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Das Produkt eD·τ misst den Anteil „blinder“ Zeit; hier 0,5, daher ein großer Verlust. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un compteur non paralysable de temps mort τ = 50 µs reçoit et pourrait enregistrer e·D = 10 000 particules/s. Quel taux C mesure-t-il réellement (coups/s) ?",
@@ -2340,7 +2370,8 @@
     "fr": "C = eD/(1 + eDτ) = 10 000/(1 + 10 000 × 5 × 10⁻⁵) = 10 000/1,5 ≈ 6 667 coups/s (un tiers de pertes).",
     "en": "C = eD/(1 + eDτ) = 10,000/(1 + 10,000 × 5 × 10⁻⁵) = 10,000/1.5 ≈ 6,667 counts/s (one third lost).",
     "de": "C = eD/(1 + eDτ) = 10 000/(1 + 10 000 × 5 × 10⁻⁵) = 10 000/1,5 ≈ 6 667 Impulse/s (ein Drittel Verlust)."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0006",
@@ -2375,9 +2406,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Pour une loi de Poisson, l’écart-type relatif vaut 1/√N.",
-    "en": "For a Poisson law, the relative standard deviation is 1/√N.",
-    "de": "Bei Poisson ist die relative Standardabweichung 1/√N."
+    "fr": "Pour une loi de Poisson, l’écart-type relatif vaut 1/√N. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "For a Poisson law, the relative standard deviation is 1/√N. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Bei Poisson ist die relative Standardabweichung 1/√N. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "On enregistre 6 400 coups. Quelle est la précision relative de la mesure (en %), définie comme 1/√N ?",
@@ -2391,7 +2422,8 @@
     "fr": "√6 400 = 80 ; p = 80/6 400 = 1/80 = 0,0125 = 1,25 %.",
     "en": "√6,400 = 80; p = 80/6,400 = 1/80 = 0.0125 = 1.25%.",
     "de": "√6 400 = 80; p = 80/6 400 = 1/80 = 0,0125 = 1,25 %."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0008",
@@ -2404,9 +2436,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Au-delà de 30 coups, on utilise l’approximation normale : la vraie valeur est dans Y* ± 2√Y* avec ≈ 95 % de chances.",
-    "en": "Above 30 counts, the normal approximation applies: the true value lies within Y* ± 2√Y* with ≈95% probability.",
-    "de": "Ab 30 Impulsen gilt die Normalnäherung: Der wahre Wert liegt mit ≈95 % in Y* ± 2√Y*."
+    "fr": "Au-delà de 30 coups, on utilise l’approximation normale : la vraie valeur est dans Y* ± 2√Y* avec ≈ 95 % de chances. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "Above 30 counts, the normal approximation applies: the true value lies within Y* ± 2√Y* with ≈95% probability. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Ab 30 Impulsen gilt die Normalnäherung: Der wahre Wert liegt mit ≈95 % in Y* ± 2√Y*. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une mesure donne 2 500 coups. Quelle est la borne supérieure de l’intervalle à environ 95 % (Y* + 2√Y*) ?",
@@ -2420,7 +2452,8 @@
     "fr": "√2 500 = 50 ; 2 × 50 = 100 ; intervalle [2 400 ; 2 600].",
     "en": "√2,500 = 50; 2 × 50 = 100; interval [2,400; 2,600].",
     "de": "√2 500 = 50; 2 × 50 = 100; Intervall [2 400; 2 600]."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0009",
@@ -2433,9 +2466,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La précision relative ne dépend que du nombre de coups : 1/√N. Pour gagner un facteur k en précision, il faut k² fois plus de coups.",
-    "en": "Relative precision depends only on the number of counts: 1/√N. To gain a factor k in precision, k² times more counts are needed.",
-    "de": "Die relative Genauigkeit hängt nur von der Impulszahl ab: 1/√N. Für einen Genauigkeitsgewinn um den Faktor k braucht man k²-mal mehr Impulse."
+    "fr": "La précision relative ne dépend que du nombre de coups : 1/√N. Pour gagner un facteur k en précision, il faut k² fois plus de coups. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Relative precision depends only on the number of counts: 1/√N. To gain a factor k in precision, k² times more counts are needed. Answer derived from the course (no answer key in the book).",
+    "de": "Die relative Genauigkeit hängt nur von der Impulszahl ab: 1/√N. Für einen Genauigkeitsgewinn um den Faktor k braucht man k²-mal mehr Impulse. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Comptage d’échantillons radioactifs : quelles propositions sont exactes ?",
@@ -2501,7 +2534,8 @@
      "en": "That is the usual approximation threshold.",
      "de": "Das ist die übliche Näherungsschwelle."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "biophysique-16-0010",
@@ -2821,19 +2855,19 @@
     "de": "Gasdetektoren"
    },
    "type": "tf",
-   "level": 2,
+   "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Dans ce cas particulier, nombre de coups × énergie connue par particule donne l’énergie ; mais en général (spectre inconnu) le GM ne mesure pas l’énergie.",
-    "en": "In this special case, counts × known energy per particle gives the energy; but in general (unknown spectrum) the GM does not measure energy.",
-    "de": "In diesem Sonderfall ergibt Impulszahl × bekannte Energie pro Teilchen die Energie; allgemein (unbekanntes Spektrum) misst das GM-Rohr keine Energie."
+    "fr": "Connaître l’énergie de chaque photon ne suffit pas : à forte activité, le long temps mort du GM (≈ 100 µs) fait perdre une grande partie des coups. Le calcul n’est envisageable que pour de très faibles intensités.",
+    "en": "Knowing each photon’s energy is not enough: at high activity the GM’s long dead time (≈ 100 µs) loses a large share of the counts. The calculation is only feasible at very low intensities.",
+    "de": "Die Energie jedes Photons zu kennen reicht nicht: Bei hoher Aktivität gehen durch die lange Totzeit des GM (≈ 100 µs) viele Impulse verloren. Die Rechnung ist nur bei sehr geringen Intensitäten möglich."
    },
    "statement": {
-    "fr": "Si l’on connaît parfaitement la nature et l’énergie de chaque particule d’une émission, un compteur Geiger-Müller peut permettre d’estimer l’énergie déposée.",
-    "en": "If the nature and energy of each particle of an emission are perfectly known, a Geiger-Müller counter can allow the deposited energy to be estimated.",
-    "de": "Sind Art und Energie jedes Teilchens einer Emission genau bekannt, kann ein Geiger-Müller-Zähler eine Abschätzung der deponierten Energie erlauben."
+    "fr": "Pour estimer la dose près d’une source γ monoénergétique d’énergie connue et de forte activité, il suffit de multiplier le nombre de coups d’un compteur Geiger-Müller par l’énergie d’un photon.",
+    "en": "To estimate the dose near a high-activity monoenergetic γ source of known energy, it is enough to multiply a Geiger-Müller counter’s number of counts by the energy of one photon.",
+    "de": "Um die Dosis nahe einer hochaktiven monoenergetischen γ-Quelle bekannter Energie abzuschätzen, genügt es, die Impulszahl eines Geiger-Müller-Zählrohrs mit der Energie eines Photons zu multiplizieren."
    },
-   "answer": true
+   "answer": false
   },
   {
    "id": "biophysique-16-0016",
@@ -3005,9 +3039,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le nombre de photons de scintillation est proportionnel à l’énergie absorbée.",
-    "en": "The number of scintillation photons is proportional to the absorbed energy.",
-    "de": "Die Zahl der Szintillationsphotonen ist proportional zur absorbierten Energie."
+    "fr": "Le nombre de photons de scintillation est proportionnel à l’énergie absorbée. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "The number of scintillation photons is proportional to the absorbed energy. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Die Zahl der Szintillationsphotonen ist proportional zur absorbierten Energie. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un γ de 364 keV est totalement absorbé dans un cristal NaI(Tl). Avec environ 40 eV par photon de scintillation, combien de photons de scintillation sont produits ?",
@@ -3021,7 +3055,8 @@
     "fr": "n = 364 000 eV / 40 eV = 9 100 photons.",
     "en": "n = 364,000 eV / 40 eV = 9,100 photons.",
     "de": "n = 364 000 eV / 40 eV = 9 100 Photonen."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0020",
@@ -3034,9 +3069,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Les multiplications se succèdent : on élève le facteur par dynode à la puissance du nombre de dynodes.",
-    "en": "Multiplications are successive: raise the per-dynode factor to the power of the number of dynodes.",
-    "de": "Die Vervielfachungen folgen aufeinander: Faktor pro Dynode hoch Zahl der Dynoden."
+    "fr": "Les multiplications se succèdent : on élève le facteur par dynode à la puissance du nombre de dynodes. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "Multiplications are successive: raise the per-dynode factor to the power of the number of dynodes. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Die Vervielfachungen folgen aufeinander: Faktor pro Dynode hoch Zahl der Dynoden. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un PM possède 10 dynodes, chacune multipliant le nombre d’électrons par 4. Quel est son gain total ?",
@@ -3050,7 +3085,8 @@
     "fr": "Gain = 4¹⁰ = 1 048 576 ≈ 10⁶.",
     "en": "Gain = 4¹⁰ = 1,048,576 ≈ 10⁶.",
     "de": "Verstärkung = 4¹⁰ = 1 048 576 ≈ 10⁶."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0021",
@@ -3143,9 +3179,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La fenêtre est centrée sur l’énergie du pic photoélectrique.",
-    "en": "The window is centred on the photopeak energy.",
-    "de": "Das Fenster ist auf die Photopeak-Energie zentriert."
+    "fr": "La fenêtre est centrée sur l’énergie du pic photoélectrique. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "The window is centred on the photopeak energy. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Das Fenster ist auf die Photopeak-Energie zentriert. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Pour le ⁹⁹ᵐTc (140 keV), on règle une fenêtre de ± 10 % centrée sur le pic. Quelle est la borne supérieure de la fenêtre (keV) ?",
@@ -3159,7 +3195,8 @@
     "fr": "10 % de 140 = 14 keV ; fenêtre [126 ; 154] keV.",
     "en": "10% of 140 = 14 keV; window [126; 154] keV.",
     "de": "10 % von 140 = 14 keV; Fenster [126; 154] keV."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-16-0023",
@@ -3403,6 +3440,156 @@
      }
     }
    ]
+  },
+  {
+   "id": "biophysique-16-0027",
+   "type": "calc",
+   "chapter": {
+    "fr": "Caractéristiques générales des compteurs",
+    "en": "General characteristics of counters",
+    "de": "Allgemeine Eigenschaften von Zählern"
+   },
+   "level": 3,
+   "prompt": {
+    "fr": "Une face d’entrée circulaire de rayon 3 cm est placée à 4 cm d’une source ponctuelle, dans son axe. Calculer le facteur géométrique G exact, avec Ω = 2π(1 − d/√(d² + r²)).",
+    "en": "A circular entrance face of radius 3 cm is placed 4 cm from a point source, on its axis. Compute the exact geometric factor G, with Ω = 2π(1 − d/√(d² + r²)).",
+    "de": "Eine kreisförmige Eintrittsfläche mit Radius 3 cm steht 4 cm von einer Punktquelle entfernt, in deren Achse. Berechnen Sie den exakten Geometriefaktor G mit Ω = 2π(1 − d/√(d² + r²))."
+   },
+   "answer": 0.1,
+   "unit": "",
+   "tol": 0.02,
+   "steps": {
+    "fr": "√(16 + 9) = 5 ; Ω = 2π(1 − 4/5) = 0,4π sr ; G = Ω/4π = 0,10. (L’approximation r²/4d² donnerait 9/64 ≈ 0,14 : elle surestime G quand le détecteur est proche.)",
+    "en": "√(16 + 9) = 5; Ω = 2π(1 − 4/5) = 0.4π sr; G = Ω/4π = 0.10. (The approximation r²/4d² would give 9/64 ≈ 0.14: it overestimates G when the detector is close.)",
+    "de": "√(16 + 9) = 5; Ω = 2π(1 − 4/5) = 0,4π sr; G = Ω/4π = 0,10. (Die Näherung r²/4d² ergäbe 9/64 ≈ 0,14: Sie überschätzt G bei nahem Detektor.)"
+   },
+   "explain": {
+    "fr": "La formule approchée suppose r ≪ d ; ici r et d sont du même ordre, il faut la formule exacte. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "The approximate formula assumes r ≪ d; here r and d are of the same order, so the exact formula is needed. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Die Näherungsformel setzt r ≪ d voraus; hier sind r und d gleich groß, also braucht man die exakte Formel. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "biophysique-16-0028",
+   "type": "calc",
+   "chapter": {
+    "fr": "Statistique de comptage",
+    "en": "Counting statistics",
+    "de": "Zählstatistik"
+   },
+   "level": 2,
+   "prompt": {
+    "fr": "Un comptage de 100 s donne 45 000 coups, avec G = 0,05 et e = 0,30 (bruit de fond négligé). Quelle est l’activité de la source (Bq) ?",
+    "en": "A 100 s count gives 45,000 counts, with G = 0.05 and e = 0.30 (background neglected). What is the source activity (Bq)?",
+    "de": "Eine 100-s-Zählung ergibt 45 000 Impulse bei G = 0,05 und e = 0,30 (Untergrund vernachlässigt). Wie groß ist die Aktivität der Quelle (Bq)?"
+   },
+   "answer": 30000,
+   "unit": "Bq",
+   "tol": 0.01,
+   "steps": {
+    "fr": "A = coups/(t·G·e) = 45 000/(100 × 0,05 × 0,30) = 45 000/1,5 = 30 000 Bq.",
+    "en": "A = counts/(t·G·e) = 45,000/(100 × 0.05 × 0.30) = 45,000/1.5 = 30,000 Bq.",
+    "de": "A = Impulse/(t·G·e) = 45 000/(100 × 0,05 × 0,30) = 45 000/1,5 = 30 000 Bq."
+   },
+   "explain": {
+    "fr": "On remonte du taux de comptage à l’activité en divisant par le facteur géométrique et par l’efficacité. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "One goes back from count rate to activity by dividing by the geometric factor and the efficiency. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Von der Zählrate zur Aktivität gelangt man durch Division durch Geometriefaktor und Ansprechvermögen. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "biophysique-16-0029",
+   "type": "calc",
+   "chapter": {
+    "fr": "Statistique de comptage",
+    "en": "Counting statistics",
+    "de": "Zählstatistik"
+   },
+   "level": 2,
+   "prompt": {
+    "fr": "Avec le même montage et la même durée de comptage, un échantillon donne 48 000 coups, puis 12 000 coups 3 heures plus tard. Période approximative du radioélément (h) ?",
+    "en": "With the same set-up and counting time, a sample gives 48,000 counts, then 12,000 counts 3 hours later. Approximate half-life of the radionuclide (h)?",
+    "de": "Mit gleicher Anordnung und Zähldauer ergibt eine Probe 48 000 Impulse und 3 Stunden später 12 000 Impulse. Ungefähre Halbwertszeit des Radionuklids (h)?"
+   },
+   "answer": 1.5,
+   "unit": "h",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Rapport 48 000/12 000 = 4 = 2² : deux périodes en 3 h, donc T = 1,5 h. (Formule : T = t·ln 2/ln(C₁/C₂).)",
+    "en": "Ratio 48,000/12,000 = 4 = 2²: two half-lives in 3 h, so T = 1.5 h. (Formula: T = t·ln 2/ln(C₁/C₂).)",
+    "de": "Verhältnis 48 000/12 000 = 4 = 2²: zwei Halbwertszeiten in 3 h, also T = 1,5 h. (Formel: T = t·ln 2/ln(C₁/C₂).)"
+   },
+   "explain": {
+    "fr": "G et e étant identiques, le rapport des comptages égale le rapport des activités. L’incertitude de chaque comptage (± 2√N) se répercute sur T. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "Since G and e are identical, the count ratio equals the activity ratio. The uncertainty of each count (± 2√N) carries over to T. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Da G und e gleich sind, entspricht das Impulsverhältnis dem Aktivitätsverhältnis. Die Unsicherheit jeder Zählung (± 2√N) überträgt sich auf T. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "biophysique-16-0030",
+   "type": "calc",
+   "chapter": {
+    "fr": "Détecteurs à scintillation solide",
+    "en": "Solid scintillation detectors",
+    "de": "Festkörper-Szintillationsdetektoren"
+   },
+   "level": 3,
+   "prompt": {
+    "fr": "2 000 électrons sont arrachés à la photocathode d’un PM de gain 10⁶. Quelle charge (en C, valeur absolue) est recueillie sur l’anode ? (e = 1,6 × 10⁻¹⁹ C)",
+    "en": "2,000 electrons are released from the photocathode of a PM with gain 10⁶. What charge (in C, absolute value) is collected on the anode? (e = 1.6 × 10⁻¹⁹ C)",
+    "de": "2 000 Elektronen werden aus der Photokathode eines PM mit Verstärkung 10⁶ gelöst. Welche Ladung (in C, Betrag) wird an der Anode gesammelt? (e = 1,6 × 10⁻¹⁹ C)"
+   },
+   "answer": 3.2e-10,
+   "unit": "C",
+   "tol": 0.02,
+   "steps": {
+    "fr": "N = 2 000 × 10⁶ = 2 × 10⁹ électrons ; Q = 2 × 10⁹ × 1,6 × 10⁻¹⁹ = 3,2 × 10⁻¹⁰ C.",
+    "en": "N = 2,000 × 10⁶ = 2 × 10⁹ electrons; Q = 2 × 10⁹ × 1.6 × 10⁻¹⁹ = 3.2 × 10⁻¹⁰ C.",
+    "de": "N = 2 000 × 10⁶ = 2 × 10⁹ Elektronen; Q = 2 × 10⁹ × 1,6 × 10⁻¹⁹ = 3,2 × 10⁻¹⁰ C."
+   },
+   "explain": {
+    "fr": "La charge recueillie est proportionnelle au nombre de photoélectrons, donc à l’énergie déposée dans le cristal. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "The collected charge is proportional to the number of photoelectrons, hence to the energy deposited in the crystal. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Die gesammelte Ladung ist proportional zur Zahl der Photoelektronen und damit zur im Kristall deponierten Energie. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "id": "biophysique-16-0031",
+   "type": "calc",
+   "chapter": {
+    "fr": "Spectrométrie gamma et applications",
+    "en": "Gamma spectrometry and applications",
+    "de": "Gammaspektrometrie und Anwendungen"
+   },
+   "level": 3,
+   "prompt": {
+    "fr": "Un photon de 662 keV (¹³⁷Cs) subit dans le cristal un seul effet Compton de plein fouet, puis le photon diffusé s’échappe. Énergie déposée (keV), c’est-à-dire position du front Compton ? (mc² = 511 keV)",
+    "en": "A 662 keV photon (¹³⁷Cs) undergoes a single head-on Compton event in the crystal, then the scattered photon escapes. Energy deposited (keV), i.e. the position of the Compton edge? (mc² = 511 keV)",
+    "de": "Ein 662-keV-Photon (¹³⁷Cs) erfährt im Kristall einen einzigen frontalen Compton-Stoß, dann entweicht das gestreute Photon. Deponierte Energie (keV), also Lage der Compton-Kante? (mc² = 511 keV)"
+   },
+   "answer": 477.7,
+   "unit": "keV",
+   "tol": 0.01,
+   "steps": {
+    "fr": "W_e = E·2E/(mc² + 2E) = 662 × 1 324/(511 + 1 324) ≈ 477,7 keV ; le photon rétrodiffusé emporte ≈ 184,3 keV.",
+    "en": "W_e = E·2E/(mc² + 2E) = 662 × 1,324/(511 + 1,324) ≈ 477.7 keV; the backscattered photon carries ≈ 184.3 keV.",
+    "de": "W_e = E·2E/(mc² + 2E) = 662 × 1 324/(511 + 1 324) ≈ 477,7 keV; das rückgestreute Photon trägt ≈ 184,3 keV."
+   },
+   "explain": {
+    "fr": "C’est l’énergie maximale qu’un Compton unique peut déposer : elle marque la limite haute du fond Compton, nettement sous le pic photoélectrique (662 keV). Plusieurs Compton successifs peuvent déposer davantage. Réponse déduite des formules du cours (pas de corrigé dans le livre).",
+    "en": "This is the maximum energy a single Compton event can deposit: it marks the upper limit of the Compton continuum, well below the photopeak (662 keV). Several successive Compton events can deposit more. Answer derived from the course formulas (no answer key in the book).",
+    "de": "Das ist die maximale Energie, die ein einzelner Compton-Stoß deponieren kann: Sie markiert die Obergrenze des Compton-Kontinuums, deutlich unter dem Photopeak (662 keV). Mehrere Compton-Stöße können mehr deponieren. Antwort aus den Formeln des Kurses abgeleitet (keine Lösung im Buch)."
+   },
+   "source": "gen",
+   "derived": true
   }
  ]
 }

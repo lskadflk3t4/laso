@@ -461,7 +461,7 @@
     "blocks": [
      {
       "t": "formula",
-      "expr": "Palmityl-CoA + 7 FAD + 7 NAD⁺ + 7 CoA + 7 H₂O → 8 acétyl-CoA + 7 FADH₂ + 7 NADH + 7 H⁺",
+      "expr": "Palmityl-CoA + 7 FAD + 7 NAD⁺ + 7 CoA + 7 H₂O → 8 acetyl-CoA + 7 FADH₂ + 7 NADH + 7 H⁺",
       "where": [
        {
         "sym": "7",
@@ -929,7 +929,7 @@
      },
      {
       "t": "formula",
-      "expr": "8 acétyl-CoA + 7 ATP + 14 NADPH + 6 H⁺ → palmitate + 14 NADP⁺ + 8 CoA + 6 H₂O + 7 ADP + 7 Pi",
+      "expr": "8 acetyl-CoA + 7 ATP + 14 NADPH + 6 H⁺ → palmitate + 14 NADP⁺ + 8 CoA + 6 H₂O + 7 ADP + 7 Pi",
       "where": [
        {
         "sym": "7 ATP",
@@ -1960,10 +1960,335 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La carboxylase phosphorylée produit moins de malonyl-CoA : la porte mitochondriale s’ouvre aux acides gras.",
-    "en": "The phosphorylated carboxylase makes less malonyl-CoA: the mitochondrial gate opens to fatty acids.",
-    "de": "Die phosphorylierte Carboxylase bildet weniger Malonyl-CoA: das mitochondriale Tor öffnet sich für Fettsäuren."
-   }
+    "fr": "La carboxylase phosphorylée produit moins de malonyl-CoA : la porte mitochondriale s’ouvre aux acides gras. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The phosphorylated carboxylase makes less malonyl-CoA: the mitochondrial gate opens to fatty acids. Answer derived from the course (no answer key in the book).",
+    "de": "Die phosphorylierte Carboxylase bildet weniger Malonyl-CoA: das mitochondriale Tor öffnet sich für Fettsäuren. Antwort aus dem Kurs abgeleitet (kein Lösungsschlüssel im Buch)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biochimie-weinman-09-0016",
+   "chapter": {
+    "fr": "Vue d’ensemble",
+    "en": "Overview",
+    "de": "Überblick"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "L’acétyl-CoA oriente le pyruvate vers la gluconéogenèse quand les graisses fournissent déjà l’énergie ; les triglycérides, réduits et anhydres, forment l’essentiel des réserves.",
+    "en": "Acetyl-CoA steers pyruvate towards gluconeogenesis when fats already supply energy; triglycerides, reduced and anhydrous, make up most of the reserves.",
+    "de": "Acetyl-CoA lenkt Pyruvat zur Gluconeogenese, wenn Fette bereits Energie liefern; die reduzierten, wasserfreien Triglyceride bilden den Großteil der Reserven."
+   },
+   "stem": {
+    "fr": "Pyruvate, acétyl-CoA et réserves d’énergie :",
+    "en": "Pyruvate, acetyl-CoA and energy reserves:",
+    "de": "Pyruvat, Acetyl-CoA und Energiereserven:"
+   },
+   "options": [
+    {
+     "fr": "L’acétyl-CoA active le complexe pyruvate déshydrogénase.",
+     "en": "Acetyl-CoA activates the pyruvate dehydrogenase complex.",
+     "de": "Acetyl-CoA aktiviert den Pyruvatdehydrogenase-Komplex."
+    },
+    {
+     "fr": "L’acétyl-CoA active la pyruvate carboxylase.",
+     "en": "Acetyl-CoA activates pyruvate carboxylase.",
+     "de": "Acetyl-CoA aktiviert die Pyruvatcarboxylase."
+    },
+    {
+     "fr": "Chez l’adulte, les triglycérides fournissent environ les quatre cinquièmes des réserves énergétiques.",
+     "en": "In adults, triglycerides provide about four fifths of energy reserves.",
+     "de": "Beim Erwachsenen liefern Triglyceride etwa vier Fünftel der Energiereserven."
+    },
+    {
+     "fr": "Le glycogène représente environ un cinquième des réserves énergétiques.",
+     "en": "Glycogen represents about one fifth of energy reserves.",
+     "de": "Glykogen macht etwa ein Fünftel der Energiereserven aus."
+    },
+    {
+     "fr": "Les graisses stockent beaucoup d’énergie car elles sont très réduites et peu hydratées.",
+     "en": "Fats store much energy because they are highly reduced and barely hydrated.",
+     "de": "Fette speichern viel Energie, weil sie stark reduziert und kaum hydratisiert sind."
+    }
+   ],
+   "correct": [
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : il l’inhibe.",
+     "en": "False: it inhibits it.",
+     "de": "Falsch: es hemmt ihn."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : moins de 1 % ; c’est la part des protéines qui avoisine un cinquième.",
+     "en": "False: under 1%; it is the protein share that is close to one fifth.",
+     "de": "Falsch: unter 1 %; der Proteinanteil liegt bei etwa einem Fünftel."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
+  },
+  {
+   "id": "biochimie-weinman-09-0017",
+   "chapter": {
+    "fr": "β-oxydation",
+    "en": "β-oxidation",
+    "de": "β-Oxidation"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La spécificité de longueur porte sur la première enzyme (déshydrogénase) ; les peroxysomes ne raccourcissent les chaînes que jusqu’à environ C8.",
+    "en": "Chain-length specificity lies in the first enzyme (dehydrogenase); peroxisomes shorten chains only down to about C8.",
+    "de": "Die Kettenlängenspezifität liegt beim ersten Enzym (Dehydrogenase); Peroxisomen verkürzen Ketten nur bis etwa C8."
+   },
+   "stem": {
+    "fr": "Spécificités de la β-oxydation :",
+    "en": "Specific features of β-oxidation:",
+    "de": "Besonderheiten der β-Oxidation:"
+   },
+   "options": [
+    {
+     "fr": "Plusieurs acyl-CoA déshydrogénases se répartissent les longueurs de chaîne.",
+     "en": "Several acyl-CoA dehydrogenases share out the chain lengths.",
+     "de": "Mehrere Acyl-CoA-Dehydrogenasen teilen sich die Kettenlängen."
+    },
+    {
+     "fr": "La β-cétothiolase n’accepte que les chaînes de 16 carbones.",
+     "en": "β-Ketothiolase accepts only 16-carbon chains.",
+     "de": "Die β-Ketothiolase akzeptiert nur Ketten mit 16 Kohlenstoffen."
+    },
+    {
+     "fr": "L’hydratation du trans-Δ²-énoyl-CoA donne un isomère L.",
+     "en": "Hydration of trans-Δ²-enoyl-CoA gives an L isomer.",
+     "de": "Die Hydratisierung von trans-Δ²-Enoyl-CoA ergibt ein L-Isomer."
+    },
+    {
+     "fr": "Dans les peroxysomes, l’oxydation s’arrête vers l’octanoyl-CoA.",
+     "en": "In peroxisomes, oxidation stops at about octanoyl-CoA.",
+     "de": "In Peroxisomen endet die Oxidation etwa beim Octanoyl-CoA."
+    },
+    {
+     "fr": "La thiolyse utilise une molécule d’eau pour couper le β-cétoacyl-CoA.",
+     "en": "Thiolysis uses a water molecule to cleave β-ketoacyl-CoA.",
+     "de": "Die Thiolyse spaltet β-Ketoacyl-CoA mit einem Wassermolekül."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : hydratase, déshydrogénase NAD⁺ et thiolase ont une large spécificité.",
+     "en": "False: hydratase, NAD⁺ dehydrogenase and thiolase have broad specificity.",
+     "de": "Falsch: Hydratase, NAD⁺-Dehydrogenase und Thiolase sind breit spezifisch."
+    },
+    {
+     "fr": "Vrai : L-3-hydroxyacyl-CoA.",
+     "en": "True: L-3-hydroxyacyl-CoA.",
+     "de": "Richtig: L-3-Hydroxyacyl-CoA."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : c’est une molécule de CoA (–SH) qui coupe la liaison.",
+     "en": "False: a CoA molecule (–SH) cleaves the bond.",
+     "de": "Falsch: ein CoA-Molekül (–SH) spaltet die Bindung."
+    }
+   ]
+  },
+  {
+   "id": "biochimie-weinman-09-0018",
+   "chapter": {
+    "fr": "Corps cétoniques",
+    "en": "Ketone bodies",
+    "de": "Ketonkörper"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Deux acétyl-CoA se condensent, un troisième donne l’HMG-CoA, dont la coupure libère l’acétoacétate ; celui-ci est réduit ou se décarboxyle spontanément.",
+    "en": "Two acetyl-CoA condense, a third gives HMG-CoA, whose cleavage releases acetoacetate; this is reduced or decarboxylates spontaneously.",
+    "de": "Zwei Acetyl-CoA kondensieren, ein drittes ergibt HMG-CoA, dessen Spaltung Acetoacetat freisetzt; dieses wird reduziert oder decarboxyliert spontan."
+   },
+   "prompt": {
+    "fr": "Associez chaque étape de la cétogenèse hépatique à son produit.",
+    "en": "Match each step of hepatic ketogenesis with its product.",
+    "de": "Ordnen Sie jedem Schritt der hepatischen Ketogenese sein Produkt zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "3-cétothiolase (2 acétyl-CoA)",
+      "en": "3-ketothiolase (2 acetyl-CoA)",
+      "de": "3-Ketothiolase (2 Acetyl-CoA)"
+     },
+     "right": {
+      "fr": "acétoacétyl-CoA",
+      "en": "acetoacetyl-CoA",
+      "de": "Acetoacetyl-CoA"
+     }
+    },
+    {
+     "left": {
+      "fr": "HMG-CoA synthase (+ acétyl-CoA)",
+      "en": "HMG-CoA synthase (+ acetyl-CoA)",
+      "de": "HMG-CoA-Synthase (+ Acetyl-CoA)"
+     },
+     "right": {
+      "fr": "3-hydroxy-3-méthylglutaryl-CoA",
+      "en": "3-hydroxy-3-methylglutaryl-CoA",
+      "de": "3-Hydroxy-3-methylglutaryl-CoA"
+     }
+    },
+    {
+     "left": {
+      "fr": "enzyme de clivage de l’HMG-CoA",
+      "en": "HMG-CoA cleavage enzyme",
+      "de": "HMG-CoA-Spaltenzym"
+     },
+     "right": {
+      "fr": "acétoacétate + acétyl-CoA",
+      "en": "acetoacetate + acetyl-CoA",
+      "de": "Acetoacetat + Acetyl-CoA"
+     }
+    },
+    {
+     "left": {
+      "fr": "réduction de l’acétoacétate par le NADH",
+      "en": "reduction of acetoacetate by NADH",
+      "de": "Reduktion von Acetoacetat durch NADH"
+     },
+     "right": {
+      "fr": "D-3-hydroxybutyrate",
+      "en": "D-3-hydroxybutyrate",
+      "de": "D-3-Hydroxybutyrat"
+     }
+    },
+    {
+     "left": {
+      "fr": "décarboxylation spontanée de l’acétoacétate",
+      "en": "spontaneous decarboxylation of acetoacetate",
+      "de": "spontane Decarboxylierung von Acetoacetat"
+     },
+     "right": {
+      "fr": "acétone",
+      "en": "acetone",
+      "de": "Aceton"
+     }
+    }
+   ]
+  },
+  {
+   "id": "biochimie-weinman-09-0019",
+   "chapter": {
+    "fr": "Biosynthèse et régulation",
+    "en": "Biosynthesis and regulation",
+    "de": "Biosynthese und Regulation"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L’acétyl-CoA carboxylase (biotine, ATP) engage la voie ; la thioestérase fixe la longueur à C16 ; une amorce à 3 C donne les chaînes impaires.",
+    "en": "Acetyl-CoA carboxylase (biotin, ATP) commits the pathway; the thioesterase fixes the length at C16; a 3-C primer gives odd chains.",
+    "de": "Die Acetyl-CoA-Carboxylase (Biotin, ATP) leitet den Weg ein; die Thioesterase legt die Länge auf C16 fest; ein C3-Starter ergibt ungeradzahlige Ketten."
+   },
+   "stem": {
+    "fr": "Acétyl-CoA carboxylase et acide gras synthase :",
+    "en": "Acetyl-CoA carboxylase and fatty acid synthase:",
+    "de": "Acetyl-CoA-Carboxylase und Fettsäuresynthase:"
+   },
+   "options": [
+    {
+     "fr": "L’acétyl-CoA carboxylase porte un groupe prosthétique biotine.",
+     "en": "Acetyl-CoA carboxylase carries a biotin prosthetic group.",
+     "de": "Die Acetyl-CoA-Carboxylase trägt eine prosthetische Biotingruppe."
+    },
+    {
+     "fr": "La formation du malonyl-CoA est réversible et ne consomme pas d’ATP.",
+     "en": "Malonyl-CoA formation is reversible and uses no ATP.",
+     "de": "Die Malonyl-CoA-Bildung ist reversibel und verbraucht kein ATP."
+    },
+    {
+     "fr": "Une thioestérase libère le palmitate et limite la longueur de la chaîne.",
+     "en": "A thioesterase releases palmitate and limits chain length.",
+     "de": "Eine Thioesterase setzt Palmitat frei und begrenzt die Kettenlänge."
+    },
+    {
+     "fr": "Les acides gras à nombre impair de carbones partent d’un propionyl-ACP.",
+     "en": "Odd-numbered fatty acids start from a propionyl-ACP.",
+     "de": "Ungeradzahlige Fettsäuren starten mit einem Propionyl-ACP."
+    },
+    {
+     "fr": "Le bras phosphopantéthéine de l’ACP fait passer le substrat d’un site actif à l’autre.",
+     "en": "The phosphopantetheine arm of ACP moves the substrate from one active site to the next.",
+     "de": "Der Phosphopantethein-Arm des ACP bringt das Substrat von einem aktiven Zentrum zum nächsten."
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Faux : elle est irréversible et coûte un ATP par malonyl-CoA.",
+     "en": "False: it is irreversible and costs one ATP per malonyl-CoA.",
+     "de": "Falsch: sie ist irreversibel und kostet ein ATP pro Malonyl-CoA."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    },
+    {
+     "fr": "Vrai.",
+     "en": "True.",
+     "de": "Richtig."
+    }
+   ]
   }
  ]
 }

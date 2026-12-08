@@ -56,9 +56,9 @@
    "de": "Ödem = Kapillardruck zu hoch, Proteine zu niedrig oder Wand zu durchlässig."
   },
   {
-   "fr": "Le glomérule filtre beaucoup (≈ 170 L/jour) sans jamais réabsorber.",
-   "en": "The glomerulus filters a lot (≈ 170 L/day) without ever reabsorbing.",
-   "de": "Der Glomerulus filtriert viel (≈ 170 L/Tag), ohne je rückzuresorbieren."
+   "fr": "Le glomérule filtre beaucoup (≈ 170 L/jour) et, le long de son capillaire, le sens de filtration ne s’inverse jamais (au pire P_eff = 0).",
+   "en": "The glomerulus filters a lot (≈ 170 L/day) and, along its capillary, the direction of filtration never reverses (at worst P_eff = 0).",
+   "de": "Der Glomerulus filtriert viel (≈ 170 L/Tag), und entlang seiner Kapillare kehrt sich die Filtrationsrichtung nie um (höchstens P_eff = 0)."
   },
   {
    "fr": "DFG = K_f × [(P_CG − P_T) − Π] ; chaque terme correspond à une cause d’insuffisance rénale.",
@@ -210,7 +210,7 @@
        "en": "Dutrochet’s osmometer",
        "de": "Dutrochet-Osmometer"
       },
-      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"150\" width=\"300\" height=\"100\" class=\"fl s\"/><rect x=\"150\" y=\"120\" width=\"120\" height=\"80\" class=\"f1 s\"/><line x1=\"150\" y1=\"200\" x2=\"270\" y2=\"200\" class=\"s\" stroke-width=\"4\" stroke-dasharray=\"6,3\"/><rect x=\"203\" y=\"20\" width=\"14\" height=\"100\" class=\"s\" fill=\"none\"/><rect x=\"203\" y=\"55\" width=\"14\" height=\"65\" class=\"f1\"/><line x1=\"230\" y1=\"55\" x2=\"230\" y2=\"150\" class=\"s\"/><text class=\"t\" x=\"236\" y=\"105\" font-size=\"14\">h</text><line x1=\"120\" y1=\"240\" x2=\"120\" y2=\"205\" class=\"s\" stroke-width=\"2\"/><polygon points=\"120,205 125,215 115,215\" class=\"f3\"/><line x1=\"300\" y1=\"205\" x2=\"300\" y2=\"240\" class=\"s\" stroke-width=\"2\"/><polygon points=\"300,240 295,230 305,230\" class=\"f3\"/><text class=\"tm\" x=\"90\" y=\"225\" font-size=\"12\">Q_D</text><text class=\"tm\" x=\"308\" y=\"225\" font-size=\"12\">Q_F</text><text class=\"t\" x=\"380\" y=\"160\" data-k=\"a\" font-size=\"13\"></text><text class=\"t\" x=\"380\" y=\"200\" data-k=\"b\" font-size=\"13\"></text><text class=\"t\" x=\"380\" y=\"240\" data-k=\"c\" font-size=\"13\"></text><text class=\"t\" x=\"380\" y=\"60\" data-k=\"d\" font-size=\"13\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 260\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"150\" width=\"300\" height=\"100\" class=\"fl s\"/><rect x=\"150\" y=\"120\" width=\"120\" height=\"80\" class=\"f1 s\"/><line x1=\"150\" y1=\"200\" x2=\"270\" y2=\"200\" class=\"s\" stroke-width=\"4\" stroke-dasharray=\"6,3\"/><rect x=\"203\" y=\"20\" width=\"14\" height=\"100\" class=\"s\" fill=\"none\"/><rect x=\"203\" y=\"55\" width=\"14\" height=\"65\" class=\"f1\"/><line x1=\"230\" y1=\"55\" x2=\"230\" y2=\"150\" class=\"s\"/><text class=\"t\" x=\"236\" y=\"105\" font-size=\"14\">h</text><line x1=\"180\" y1=\"235\" x2=\"180\" y2=\"185\" class=\"s\" stroke-width=\"2\"/><polygon points=\"180,185 185,195 175,195\" class=\"f3\"/><line x1=\"240\" y1=\"185\" x2=\"240\" y2=\"235\" class=\"s\" stroke-width=\"2\"/><polygon points=\"240,235 235,225 245,225\" class=\"f3\"/><text class=\"tm\" x=\"150\" y=\"232\" font-size=\"12\">Q_D</text><text class=\"tm\" x=\"248\" y=\"232\" font-size=\"12\">Q_F</text><text class=\"t\" x=\"380\" y=\"160\" data-k=\"a\" font-size=\"13\"></text><text class=\"t\" x=\"380\" y=\"200\" data-k=\"b\" font-size=\"13\"></text><text class=\"t\" x=\"380\" y=\"240\" data-k=\"c\" font-size=\"13\"></text><text class=\"t\" x=\"380\" y=\"60\" data-k=\"d\" font-size=\"13\"></text></svg>",
       "labels": {
        "a": {
         "fr": "solution étudiée",
@@ -892,6 +892,15 @@
        "en": "Effective osmolality = total osmolality − urea (urea crosses cell membranes and causes no water transfer). In a renal failure patient, a high total osmolality can hide a low effective osmolality, hence hyponatraemia and water overload.",
        "de": "Effektive Osmolalität = Gesamtosmolalität − Harnstoff (Harnstoff passiert Zellmembranen und bewirkt keinen Wassertransport). Bei Niereninsuffizienz kann eine hohe Gesamtosmolalität eine niedrige effektive Osmolalität verbergen, also Hyponatriämie und Wasserüberladung."
       }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Dans les corrigés des QCM 5-5 et 5-6, le livre divise directement le delta cryoscopique par 1,86 et appelle le résultat « osmolalité ». D’après son propre cours, ce quotient est l’activité osmotique ; l’osmolalité vraie vaut A_osm/γ (γ ≈ 0,94 pour le plasma). La comparaison patient / sujet sain reste valable, mais les valeurs absolues sont des activités.",
+       "en": "In the answers to MCQs 5-5 and 5-6, the book divides the freezing-point depression directly by 1.86 and calls the result “osmolality”. According to its own course, this quotient is the osmotic activity; true osmolality is A_osm/γ (γ ≈ 0.94 for plasma). The patient vs healthy comparison remains valid, but the absolute values are activities.",
+       "de": "In den Lösungen zu MCQ 5-5 und 5-6 teilt das Buch die Gefrierpunktserniedrigung direkt durch 1,86 und nennt das Ergebnis „Osmolalität“. Nach seinem eigenen Kurs ist dieser Quotient die osmotische Aktivität; die wahre Osmolalität ist A_osm/γ (γ ≈ 0,94 für Plasma). Der Vergleich Patient / Gesunder bleibt gültig, die Absolutwerte sind aber Aktivitäten."
+      }
      }
     ]
    },
@@ -1151,7 +1160,7 @@
        "en": "Pressure profile along a systemic capillary",
        "de": "Druckprofil entlang einer systemischen Kapillare"
       },
-      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"200\" x2=\"560\" y2=\"200\" class=\"s\" stroke-width=\"2\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"20\" class=\"s\" stroke-width=\"2\"/><line x1=\"60\" y1=\"40\" x2=\"540\" y2=\"160\" class=\"s\" stroke-width=\"3\"/><line x1=\"60\" y1=\"100\" x2=\"540\" y2=\"100\" class=\"s\" stroke-width=\"3\" stroke-dasharray=\"8,5\"/><polygon points=\"60,40 300,100 60,100\" class=\"f1\" opacity=\"0.5\"/><polygon points=\"300,100 540,160 540,100\" class=\"f2\" opacity=\"0.5\"/><text class=\"t\" x=\"420\" y=\"135\" font-size=\"14\">ΔP</text><text class=\"t\" x=\"420\" y=\"92\" font-size=\"14\">ΔΠ</text><text class=\"tm\" x=\"80\" y=\"85\" data-k=\"a\" font-size=\"12\"></text><text class=\"tm\" x=\"360\" y=\"190\" data-k=\"b\" font-size=\"12\"></text><text class=\"tm\" x=\"40\" y=\"225\" data-k=\"c\" font-size=\"12\"></text><text class=\"tm\" x=\"480\" y=\"225\" data-k=\"d\" font-size=\"12\"></text></svg>",
+      "svg": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><line x1=\"60\" y1=\"200\" x2=\"560\" y2=\"200\" class=\"s\" stroke-width=\"2\"/><line x1=\"60\" y1=\"200\" x2=\"60\" y2=\"20\" class=\"s\" stroke-width=\"2\"/><line x1=\"60\" y1=\"40\" x2=\"540\" y2=\"160\" class=\"s\" stroke-width=\"3\"/><line x1=\"60\" y1=\"100\" x2=\"540\" y2=\"100\" class=\"s\" stroke-width=\"3\" stroke-dasharray=\"8,5\"/><polygon points=\"60,40 300,100 60,100\" class=\"f1\" opacity=\"0.5\"/><polygon points=\"300,100 540,160 540,100\" class=\"f2\" opacity=\"0.5\"/><text class=\"t\" x=\"440\" y=\"160\" font-size=\"14\">ΔP</text><text class=\"t\" x=\"420\" y=\"92\" font-size=\"14\">ΔΠ</text><text class=\"tm\" x=\"80\" y=\"85\" data-k=\"a\" font-size=\"12\"></text><text class=\"tm\" x=\"360\" y=\"190\" data-k=\"b\" font-size=\"12\"></text><text class=\"tm\" x=\"40\" y=\"225\" data-k=\"c\" font-size=\"12\"></text><text class=\"tm\" x=\"480\" y=\"225\" data-k=\"d\" font-size=\"12\"></text></svg>",
       "labels": {
        "a": {
         "fr": "sortie d’eau",
@@ -1404,37 +1413,46 @@
      {
       "t": "scale",
       "title": {
-       "fr": "Débit de filtration glomérulaire de l’adulte jeune (pour 1,73 m²)",
-       "en": "Glomerular filtration rate of young adults (per 1.73 m²)",
-       "de": "Glomeruläre Filtrationsrate junger Erwachsener (pro 1,73 m²)"
+       "fr": "DFG de l’adulte jeune et seuils d’insuffisance rénale du livre (mL/min pour 1,73 m²)",
+       "en": "GFR of young adults and the book’s renal-failure thresholds (mL/min per 1.73 m²)",
+       "de": "GFR junger Erwachsener und die Niereninsuffizienz-Grenzwerte des Buches (mL/min pro 1,73 m²)"
       },
       "items": [
        {
         "label": {
-         "fr": "Homme",
-         "en": "Man",
-         "de": "Mann"
+         "fr": "Homme : normale",
+         "en": "Man: normal",
+         "de": "Mann: normal"
         },
         "value": 125,
         "unit": "mL/min"
        },
        {
         "label": {
-         "fr": "Femme",
-         "en": "Woman",
-         "de": "Frau"
+         "fr": "Homme : seuil (normale − 15)",
+         "en": "Man: threshold (normal − 15)",
+         "de": "Mann: Grenzwert (normal − 15)"
         },
         "value": 110,
         "unit": "mL/min"
        },
        {
         "label": {
-         "fr": "≈ par seconde (×60 → mL/min)",
-         "en": "≈ per second (×60 → mL/min)",
-         "de": "≈ pro Sekunde (×60 → mL/min)"
+         "fr": "Femme : normale",
+         "en": "Woman: normal",
+         "de": "Frau: normal"
         },
-        "value": 2,
-        "unit": "mL/s"
+        "value": 110,
+        "unit": "mL/min"
+       },
+       {
+        "label": {
+         "fr": "Femme : seuil (normale − 15)",
+         "en": "Woman: threshold (normal − 15)",
+         "de": "Frau: Grenzwert (normal − 15)"
+        },
+        "value": 95,
+        "unit": "mL/min"
        }
       ]
      },
@@ -1459,8 +1477,8 @@
       "t": "p",
       "text": {
        "fr": "Le glomérule réalise une filtration tangentielle du plasma à travers trois couches : endothélium capillaire, membrane basale glomérulaire, épithélium urinaire. Pour un glomérule, le débit d’ultrafiltration dépend de l’aire S du filtre, de sa perméabilité hydraulique L_H et de la pression efficace moyenne. ΔP est l’écart entre pression capillaire glomérulaire P_CG et pression dans la chambre urinaire P_T ; la pression oncotique de l’ultrafiltrat est négligée (pas de protéines).",
-       "en": "The glomerulus performs tangential filtration of plasma through three layers: capillary endothelium, glomerular basement membrane, urinary epithelium. For one glomerulus, the ultrafiltration rate depends on filter area S, its hydraulic permeability L_H and the mean effective pressure. ΔP is the difference between glomerular capillary pressure P_CG and pressure in the urinary space P_T; the ultrafiltrate’s oncotic pressure is neglected (no proteins).",
-       "de": "Der Glomerulus filtriert Plasma tangential durch drei Schichten: Kapillarendothel, glomeruläre Basalmembran, Harnepithel. Für einen Glomerulus hängt die Ultrafiltrationsrate von der Filterfläche S, ihrer hydraulischen Permeabilität L_H und dem mittleren effektiven Druck ab. ΔP ist die Differenz zwischen glomerulärem Kapillardruck P_CG und Druck im Harnraum P_T; der onkotische Druck des Ultrafiltrats wird vernachlässigt (keine Proteine)."
+       "en": "The glomerulus performs tangential filtration of plasma through three layers: capillary endothelium, glomerular basement membrane, epithelium on the urinary side (podocytes of Bowman’s capsule). For one glomerulus, the ultrafiltration rate depends on filter area S, its hydraulic permeability L_H and the mean effective pressure. ΔP is the difference between glomerular capillary pressure P_CG and pressure in the urinary space P_T; the ultrafiltrate’s oncotic pressure is neglected (no proteins).",
+       "de": "Der Glomerulus filtriert Plasma tangential durch drei Schichten: Kapillarendothel, glomeruläre Basalmembran, Epithel auf der Harnseite (Podozyten der Bowman-Kapsel). Für einen Glomerulus hängt die Ultrafiltrationsrate von der Filterfläche S, ihrer hydraulischen Permeabilität L_H und dem mittleren effektiven Druck ab. ΔP ist die Differenz zwischen glomerulärem Kapillardruck P_CG und Druck im Harnraum P_T; der onkotische Druck des Ultrafiltrats wird vernachlässigt (keine Proteine)."
       }
      },
      {
@@ -2088,6 +2106,15 @@
       }
      },
      {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "Les corrigés des exercices 5-1 et 5-2 calculent avec 24 cmH₂O par mOsm/L, alors que le cours et le QCM 5-1 donnent ≈ 26 cmH₂O à 37 °C (24 correspondrait à ≈ 10 °C). À 37 °C, la montée de l’exercice 5-1 serait ≈ 9,2 cm au lieu de 8,75 ; les conclusions qualitatives restent justes.",
+       "en": "The solutions to exercises 5-1 and 5-2 use 24 cmH₂O per mOsm/L, whereas the course and MCQ 5-1 give ≈ 26 cmH₂O at 37 °C (24 would correspond to ≈ 10 °C). At 37 °C, the rise in exercise 5-1 would be ≈ 9.2 cm instead of 8.75; the qualitative conclusions remain correct.",
+       "de": "Die Lösungen der Übungen 5-1 und 5-2 rechnen mit 24 cmH₂O pro mOsm/L, während Kurs und MCQ 5-1 ≈ 26 cmH₂O bei 37 °C angeben (24 entspräche ≈ 10 °C). Bei 37 °C betrüge der Anstieg in Übung 5-1 ≈ 9,2 cm statt 8,75; die qualitativen Schlüsse bleiben richtig."
+      }
+     },
+     {
       "t": "h",
       "text": {
        "fr": "Globule rouge : volume maximal et résistance de la membrane",
@@ -2352,9 +2379,9 @@
      "de": "Der osmotische Druck wird mit 24 cmH₂O pro mOsm/L berechnet."
     },
     "fix": {
-     "fr": "Le texte et la réponse au QCM 5-1 donnent ≈ 26 cmH₂O par mOsm/L à 37 °C ; 24 correspond à environ 20 °C. La température utilisée n’est pas précisée.",
-     "en": "The text and the answer to MCQ 5-1 give ≈ 26 cmH₂O per mOsm/L at 37 °C; 24 corresponds to about 20 °C. The temperature used is not stated.",
-     "de": "Text und Antwort zu MCQ 5-1 nennen ≈ 26 cmH₂O pro mOsm/L bei 37 °C; 24 entspricht etwa 20 °C. Die verwendete Temperatur wird nicht angegeben."
+     "fr": "Le texte et la réponse au QCM 5-1 donnent ≈ 26 cmH₂O par mOsm/L à 37 °C. 24 cmH₂O correspondrait à environ 10 °C (≈ 25 à 20 °C) ; le corrigé ne précise pas la température. À 37 °C, on trouverait h ≈ 9,2 cm (au lieu de 8,75) dans l’exercice 5-1 et ≈ 2 100 cmH₂O (≈ 2 atm) dans l’exercice 5-2 : l’ordre de grandeur ne change pas.",
+     "en": "The text and the answer to MCQ 5-1 give ≈ 26 cmH₂O per mOsm/L at 37 °C. 24 cmH₂O would correspond to about 10 °C (≈ 25 at 20 °C); the solution does not state the temperature. At 37 °C one would find h ≈ 9.2 cm (instead of 8.75) in exercise 5-1 and ≈ 2,100 cmH₂O (≈ 2 atm) in exercise 5-2: the order of magnitude is unchanged.",
+     "de": "Text und Antwort zu MCQ 5-1 nennen ≈ 26 cmH₂O pro mOsm/L bei 37 °C. 24 cmH₂O entspräche etwa 10 °C (≈ 25 bei 20 °C); die Lösung nennt keine Temperatur. Bei 37 °C ergäbe sich in Übung 5-1 h ≈ 9,2 cm (statt 8,75) und in Übung 5-2 ≈ 2 100 cmH₂O (≈ 2 atm): Die Größenordnung bleibt gleich."
     },
     "kind": "imprecise"
    },
@@ -2466,12 +2493,13 @@
     "de": "Π = 8,31 × 310 × 2 ≈ 5 152 Pa; h = Π/(ρg) = 5 152/9 810 ≈ 0,525 m ≈ 52,5 cm."
    },
    "explain": {
-    "fr": "Environ 26 cm d’eau par mOsm/L à 37 °C : doubler l’écart double la colonne.",
-    "en": "About 26 cm of water per mOsm/L at 37 °C: doubling the difference doubles the column.",
-    "de": "Etwa 26 cm Wasser pro mOsm/L bei 37 °C: doppelte Differenz, doppelte Säule."
+    "fr": "Environ 26 cm d’eau par mOsm/L à 37 °C : doubler l’écart double la colonne. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "About 26 cm of water per mOsm/L at 37 °C: doubling the difference doubles the column. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Etwa 26 cm Wasser pro mOsm/L bei 37 °C: doppelte Differenz, doppelte Säule. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0002",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -2598,9 +2626,9 @@
       "de": "Bewegliche Membran"
      },
      "right": {
-      "fr": "Osmolalités égales, pas de ΔP",
-      "en": "Equal osmolalities, no ΔP",
-      "de": "Gleiche Osmolalitäten, kein ΔP"
+      "fr": "Volumes modifiés, osmolalités égalisées, pas de ΔP",
+      "en": "Volumes changed, osmolalities equalised, no ΔP",
+      "de": "Volumina verändert, Osmolalitäten ausgeglichen, kein ΔP"
      }
     },
     {
@@ -2622,9 +2650,9 @@
       "de": "Für alle Stoffe durchlässige Membran"
      },
      "right": {
-      "fr": "Concentrations égalisées, ni osmose ni ΔP",
-      "en": "Concentrations equalised, neither osmosis nor ΔP",
-      "de": "Konzentrationen ausgeglichen, weder Osmose noch ΔP"
+      "fr": "Les solutés passent : pas d’osmose, volumes et pressions inchangés",
+      "en": "Solutes cross: no osmosis, volumes and pressures unchanged",
+      "de": "Gelöste Stoffe passieren: keine Osmose, Volumina und Drücke unverändert"
      }
     }
    ],
@@ -2770,12 +2798,13 @@
     }
    ],
    "explain": {
-    "fr": "La paroi capillaire, perméable à l’eau et aux petits solutés mais pas aux protéines, protège la volémie ; l’excès finit en œdème.",
-    "en": "The capillary wall, permeable to water and small solutes but not proteins, protects blood volume; the excess ends up as oedema.",
-    "de": "Die für Wasser und kleine Stoffe, nicht aber für Proteine durchlässige Kapillarwand schützt das Blutvolumen; der Überschuss wird zum Ödem."
+    "fr": "La paroi capillaire, perméable à l’eau et aux petits solutés mais pas aux protéines, protège la volémie ; l’excès finit en œdème. Réponse déduite du cours avec des valeurs propres (pas de corrigé dans le livre).",
+    "en": "The capillary wall, permeable to water and small solutes but not proteins, protects blood volume; the excess ends up as oedema. Answer derived from the course with own values (no worked answer in the book).",
+    "de": "Die für Wasser und kleine Stoffe, nicht aber für Proteine durchlässige Kapillarwand schützt das Blutvolumen; der Überschuss wird zum Ödem. Antwort aus dem Kurs mit eigenen Werten abgeleitet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0008",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -2961,12 +2990,13 @@
     "de": "300 mOsm/L ÷ 2 = 150 mmol/L; 0,150 × 58,5 ≈ 8,8 g/L (≈ 9 g/L, „physiologische Kochsalzlösung“)."
    },
    "explain": {
-    "fr": "Chaque NaCl donne deux particules (Na⁺ et Cl⁻).",
-    "en": "Each NaCl gives two particles (Na⁺ and Cl⁻).",
-    "de": "Jedes NaCl liefert zwei Teilchen (Na⁺ und Cl⁻)."
+    "fr": "Chaque NaCl donne deux particules (Na⁺ et Cl⁻). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Each NaCl gives two particles (Na⁺ and Cl⁻). Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Jedes NaCl liefert zwei Teilchen (Na⁺ und Cl⁻). Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0012",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3060,12 +3090,13 @@
     "de": "A_osm = 0,60/1,86 ≈ 0,323 osmol/kg = 323 mOsm/kg."
    },
    "explain": {
-    "fr": "La cryoscopie donne l’activité osmotique, pas directement l’osmolalité.",
-    "en": "Cryoscopy gives osmotic activity, not osmolality directly.",
-    "de": "Die Kryoskopie liefert die osmotische Aktivität, nicht direkt die Osmolalität."
+    "fr": "La cryoscopie donne l’activité osmotique, pas directement l’osmolalité. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Cryoscopy gives osmotic activity, not osmolality directly. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Die Kryoskopie liefert die osmotische Aktivität, nicht direkt die Osmolalität. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0016",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3169,12 +3200,13 @@
     "de": "γ = A_osm/[osM] = 300/320 ≈ 0,94."
    },
    "explain": {
-    "fr": "Le rapport mesuré/calculé traduit l’écart à l’idéalité.",
-    "en": "The measured/calculated ratio reflects departure from ideality.",
-    "de": "Das Verhältnis gemessen/berechnet spiegelt die Abweichung von der Idealität."
+    "fr": "Le rapport mesuré/calculé traduit l’écart à l’idéalité. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The measured/calculated ratio reflects departure from ideality. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das Verhältnis gemessen/berechnet spiegelt die Abweichung von der Idealität. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0018",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3198,12 +3230,13 @@
     "de": "0,58/1,86 ≈ 0,312 osmol → 312 mOsm/L; 312 − 30 = 282 mOsm/L."
    },
    "explain": {
-    "fr": "L’urée n’est pas une osmole efficace ; ici l’osmolalité efficace est basse malgré une osmolalité totale élevée, ce qui signe une surcharge hydrique (hyponatrémie).",
-    "en": "Urea is not an effective osmole; here effective osmolality is low despite a high total osmolality, which signals water overload (hyponatraemia).",
-    "de": "Harnstoff ist kein effektives Osmol; hier ist die effektive Osmolalität trotz hoher Gesamtosmolalität niedrig, was auf Wasserüberladung (Hyponatriämie) hinweist."
+    "fr": "L’urée n’est pas une osmole efficace ; ici l’osmolalité efficace est basse malgré une osmolalité totale élevée, ce qui signe une surcharge hydrique (hyponatrémie). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Urea is not an effective osmole; here effective osmolality is low despite a high total osmolality, which signals water overload (hyponatraemia). Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Harnstoff ist kein effektives Osmol; hier ist die effektive Osmolalität trotz hoher Gesamtosmolalität niedrig, was auf Wasserüberladung (Hyponatriämie) hinweist. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0019",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3367,12 +3400,13 @@
     "de": "100/50 000 = 0,002 mol/L = 2 mOsm/L (nicht dissoziiert)."
    },
    "explain": {
-    "fr": "Même à forte concentration pondérale, une macromolécule ne fait que quelques mOsm/L.",
-    "en": "Even at high mass concentration, a macromolecule gives only a few mOsm/L.",
-    "de": "Selbst bei hoher Massenkonzentration ergibt ein Makromolekül nur wenige mOsm/L."
+    "fr": "Même à forte concentration pondérale, une macromolécule ne fait que quelques mOsm/L. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Even at high mass concentration, a macromolecule gives only a few mOsm/L. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Selbst bei hoher Massenkonzentration ergibt ein Makromolekül nur wenige mOsm/L. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0022",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3568,12 +3602,13 @@
     "de": "Mittleres ΔP = (36 + 14)/2 = 25 mmHg; mittleres P_eff = 25 − 25 = 0 mmHg."
    },
    "explain": {
-    "fr": "Profil linéaire : la moyenne est la demi-somme des extrémités. Ici, sorties et retours se compensent.",
-    "en": "Linear profile: the mean is half the sum of the end values. Here outflow and return balance.",
-    "de": "Lineares Profil: Mittelwert = halbe Summe der Endwerte. Hier gleichen sich Aus- und Rückstrom aus."
+    "fr": "Profil linéaire : la moyenne est la demi-somme des extrémités. Ici, sorties et retours se compensent. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Linear profile: the mean is half the sum of the end values. Here outflow and return balance. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Lineares Profil: Mittelwert = halbe Summe der Endwerte. Hier gleichen sich Aus- und Rückstrom aus. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0026",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3597,12 +3632,13 @@
     "de": "25 − 19 = +6 mmHg: Nettofiltration ins Interstitium."
    },
    "explain": {
-    "fr": "Une baisse de la pression oncotique rend la moyenne positive : c’est le mécanisme des œdèmes hypoprotidémiques.",
-    "en": "A fall in oncotic pressure makes the mean positive: this is the mechanism of hypoproteinaemic oedema.",
-    "de": "Ein Abfall des onkotischen Drucks macht den Mittelwert positiv: Mechanismus hypoproteinämischer Ödeme."
+    "fr": "Une baisse de la pression oncotique rend la moyenne positive : c’est le mécanisme des œdèmes hypoprotidémiques. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "A fall in oncotic pressure makes the mean positive: this is the mechanism of hypoproteinaemic oedema. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Ein Abfall des onkotischen Drucks macht den Mittelwert positiv: Mechanismus hypoproteinämischer Ödeme. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0027",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3649,9 +3685,9 @@
       "de": "Venenthrombose"
      },
      "right": {
-      "fr": "Pression hydrostatique capillaire ↑",
-      "en": "Capillary hydrostatic pressure ↑",
-      "de": "Kapillärer hydrostatischer Druck ↑"
+      "fr": "Pression hydrostatique capillaire ↑ en amont d’un obstacle veineux",
+      "en": "Capillary hydrostatic pressure ↑ upstream of a venous obstruction",
+      "de": "Kapillärer hydrostatischer Druck ↑ vor einem venösen Hindernis"
      }
     },
     {
@@ -3673,9 +3709,9 @@
       "de": "Linksherzinsuffizienz"
      },
      "right": {
-      "fr": "Œdème aigu du poumon par pression ↑",
-      "en": "Acute pulmonary oedema from raised pressure",
-      "de": "Akutes Lungenödem durch Druckanstieg"
+      "fr": "Pression capillaire pulmonaire ↑ (œdème aigu du poumon)",
+      "en": "Pulmonary capillary pressure ↑ (acute pulmonary oedema)",
+      "de": "Pulmonalkapillärer Druck ↑ (akutes Lungenödem)"
      }
     }
    ],
@@ -3718,9 +3754,9 @@
    "type": "qcm",
    "level": 3,
    "stem": {
-    "fr": "Pourquoi le volume des œdèmes peut-il dépasser largement le volume plasmatique, sans pour autant croître indéfiniment ?",
-    "en": "Why can oedema volume far exceed plasma volume, yet not grow indefinitely?",
-    "de": "Warum kann das Ödemvolumen das Plasmavolumen weit übersteigen, ohne unbegrenzt zu wachsen?"
+    "fr": "À propos du volume des œdèmes généralisés, quelles affirmations sont exactes ?",
+    "en": "About the volume of generalised oedema, which statements are correct?",
+    "de": "Zum Volumen generalisierter Ödeme: Welche Aussagen sind richtig?"
    },
    "options": [
     {
@@ -3766,9 +3802,9 @@
      "de": "Falsch: nur bei gestörter Permeabilität."
     },
     {
-     "fr": "Vrai.",
-     "en": "True.",
-     "de": "Richtig."
+     "fr": "Vrai : ordre de grandeur donné par le cours, avant que la pression interstitielle ne stoppe la progression.",
+     "en": "True: order of magnitude given in the course, before interstitial pressure halts the progression.",
+     "de": "Richtig: im Kurs genannte Größenordnung, bevor der interstitielle Druck die Zunahme stoppt."
     }
    ],
    "explain": {
@@ -3881,12 +3917,13 @@
     "de": "0,3 g/L × 160 L/Tag = 48 g/Tag."
    },
    "explain": {
-    "fr": "Presque tout est réabsorbé : l’urine normale contient moins de 0,2 g/jour de protéines.",
-    "en": "Almost all is reabsorbed: normal urine contains less than 0.2 g/day of protein.",
-    "de": "Fast alles wird rückresorbiert: Normaler Urin enthält weniger als 0,2 g/Tag Protein."
+    "fr": "Presque tout est réabsorbé : l’urine normale contient moins de 0,2 g/jour de protéines. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Almost all is reabsorbed: normal urine contains less than 0.2 g/day of protein. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Fast alles wird rückresorbiert: Normaler Urin enthält weniger als 0,2 g/Tag Protein. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0032",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -3910,12 +3947,13 @@
     "de": "120 mL/min × 1 440 min/Tag = 172 800 mL ≈ 173 L/Tag."
    },
    "explain": {
-    "fr": "Ordre de grandeur à retenir : ≈ 170 L d’ultrafiltrat par jour.",
-    "en": "Order of magnitude to remember: ≈ 170 L of ultrafiltrate per day.",
-    "de": "Merkgröße: ≈ 170 L Ultrafiltrat pro Tag."
+    "fr": "Ordre de grandeur à retenir : ≈ 170 L d’ultrafiltrat par jour. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Order of magnitude to remember: ≈ 170 L of ultrafiltrate per day. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Merkgröße: ≈ 170 L Ultrafiltrat pro Tag. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0033",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4008,12 +4046,13 @@
     "de": "P_eff = (50 − 15) − 27 = 8 mmHg; q_UF = 5 × 8 = 40 nL/min."
    },
    "explain": {
-    "fr": "Seule la pression efficace moyenne compte, multipliée par K_f = L_H·S.",
-    "en": "Only the mean effective pressure counts, multiplied by K_f = L_H·S.",
-    "de": "Nur der mittlere effektive Druck zählt, multipliziert mit K_f = L_H·S."
+    "fr": "Seule la pression efficace moyenne compte, multipliée par K_f = L_H·S. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Only the mean effective pressure counts, multiplied by K_f = L_H·S. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Nur der mittlere effektive Druck zählt, multipliziert mit K_f = L_H·S. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0035",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4057,24 +4096,24 @@
      "de": "Eingang: niedriges Π, maximales P_eff"
     },
     {
-     "fr": "Filtration intense, les protéines se concentrent",
-     "en": "Intense filtration, proteins concentrate",
-     "de": "Starke Filtration, Proteine konzentrieren sich"
+     "fr": "Filtration intense, les protéines se concentrent vite",
+     "en": "Intense filtration, proteins concentrate quickly",
+     "de": "Starke Filtration, Proteine konzentrieren sich rasch"
     },
     {
-     "fr": "Π rejoint ΔP = P_CG − P_T",
-     "en": "Π reaches ΔP = P_CG − P_T",
-     "de": "Π erreicht ΔP = P_CG − P_T"
+     "fr": "Π atteint ΔP = P_CG − P_T : P_eff = 0 (équilibre de filtration)",
+     "en": "Π reaches ΔP = P_CG − P_T: P_eff = 0 (filtration equilibrium)",
+     "de": "Π erreicht ΔP = P_CG − P_T: P_eff = 0 (Filtrationsgleichgewicht)"
     },
     {
-     "fr": "P_eff = 0 : équilibre de filtration",
-     "en": "P_eff = 0: filtration equilibrium",
-     "de": "P_eff = 0: Filtrationsgleichgewicht"
+     "fr": "Au-delà, plus de filtration : protidémie et Π restent constantes",
+     "en": "Beyond, no more filtration: protein concentration and Π stay constant",
+     "de": "Danach keine Filtration mehr: Proteinkonzentration und Π bleiben konstant"
     },
     {
-     "fr": "Plus de filtration jusqu’à la sortie, sans inversion",
-     "en": "No more filtration until the exit, without reversal",
-     "de": "Keine Filtration mehr bis zum Ausgang, ohne Umkehr"
+     "fr": "Sortie : Π_s = ΔP, sans aucune inversion du débit",
+     "en": "Exit: Π_s = ΔP, with no reversal of flow",
+     "de": "Ausgang: Π_s = ΔP, ohne jede Flussumkehr"
     }
    ],
    "explain": {
@@ -4260,12 +4299,13 @@
     "de": "Cl = U·V/P = (8 000 µmol/L × 1,8 L/d)/100 µmol/L = 144 L/d; 144 000 mL/1 440 min = 100 mL/min."
    },
    "explain": {
-    "fr": "Mettre U et P dans la même unité, puis convertir L/jour en mL/min.",
-    "en": "Put U and P in the same unit, then convert L/day into mL/min.",
-    "de": "U und P in gleiche Einheit bringen, dann L/Tag in mL/min umrechnen."
+    "fr": "Mettre U et P dans la même unité, puis convertir L/jour en mL/min. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Put U and P in the same unit, then convert L/day into mL/min. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "U und P in gleiche Einheit bringen, dann L/Tag in mL/min umrechnen. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0042",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4389,16 +4429,16 @@
    "type": "match",
    "level": 2,
    "prompt": {
-    "fr": "Associer chaque élément à la mesure du DFG correspondante.",
-    "en": "Match each item with the corresponding GFR measurement.",
-    "de": "Ordne jedes Element der passenden GFR-Messung zu."
+    "fr": "Associer chaque caractéristique à la méthode d’évaluation du DFG correspondante.",
+    "en": "Match each feature with the corresponding method of assessing GFR.",
+    "de": "Ordne jedes Merkmal der passenden Methode zur GFR-Bestimmung zu."
    },
    "pairs": [
     {
      "left": {
-      "fr": "Perfusion intraveineuse continue",
-      "en": "Continuous intravenous infusion",
-      "de": "Kontinuierliche intravenöse Infusion"
+      "fr": "Méthode de référence, exige une perfusion intraveineuse continue",
+      "en": "Reference method, requires a continuous intravenous infusion",
+      "de": "Referenzmethode, erfordert eine kontinuierliche intravenöse Infusion"
      },
      "right": {
       "fr": "Clairance de l’inuline",
@@ -4408,9 +4448,9 @@
     },
     {
      "left": {
-      "fr": "Recueil des urines de 24 h",
-      "en": "24-h urine collection",
-      "de": "24-h-Urinsammlung"
+      "fr": "Recueil des urines de 24 h, puis U·V/P",
+      "en": "24-h urine collection, then U·V/P",
+      "de": "24-h-Urinsammlung, dann U·V/P"
      },
      "right": {
       "fr": "Clairance mesurée de la créatinine",
@@ -4420,26 +4460,14 @@
     },
     {
      "left": {
-      "fr": "Créatininémie + âge, sexe, poids",
-      "en": "Plasma creatinine + age, sex, weight",
-      "de": "Plasmakreatinin + Alter, Geschlecht, Gewicht"
+      "fr": "Créatininémie seule + âge, sexe, poids",
+      "en": "Plasma creatinine alone + age, sex, weight",
+      "de": "Plasmakreatinin allein + Alter, Geschlecht, Gewicht"
      },
      "right": {
       "fr": "Formule d’estimation",
       "en": "Estimation formula",
       "de": "Schätzformel"
-     }
-    },
-    {
-     "left": {
-      "fr": "Méthode de référence",
-      "en": "Reference method",
-      "de": "Referenzmethode"
-     },
-     "right": {
-      "fr": "Clairance de l’inuline",
-      "en": "Inulin clearance",
-      "de": "Inulin-Clearance"
      }
     }
    ],
@@ -4473,12 +4501,13 @@
     "de": "τ = 1 − c_e/c_s = 1 − 60/80 = 0,25."
    },
    "explain": {
-    "fr": "Conservation des protéines : q_P·c_e = (q_P − q_UF)·c_s.",
-    "en": "Protein conservation: q_P·c_e = (q_P − q_UF)·c_s.",
-    "de": "Proteinerhaltung: q_P·c_e = (q_P − q_UF)·c_s."
+    "fr": "Conservation des protéines : q_P·c_e = (q_P − q_UF)·c_s. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Protein conservation: q_P·c_e = (q_P − q_UF)·c_s. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Proteinerhaltung: q_P·c_e = (q_P − q_UF)·c_s. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0047",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4489,25 +4518,26 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Un globule rouge de 90 µm³ en milieu isotonique (300 mOsm/L) peut atteindre au maximum 150 µm³ (sphère). Concentration de NaCl (mmol/L) à laquelle il devient sphérique ?",
-    "en": "A 90 µm³ red cell in isotonic medium (300 mOsm/L) can reach at most 150 µm³ (sphere). NaCl concentration (mmol/L) at which it becomes spherical?",
-    "de": "Ein Erythrozyt von 90 µm³ in isotonem Milieu (300 mOsm/L) kann maximal 150 µm³ (Kugel) erreichen. Bei welcher NaCl-Konzentration (mmol/L) wird er kugelförmig?"
+    "fr": "Un globule rouge de 92 µm³ en milieu isotonique (300 mOsm/L) peut atteindre au maximum 138 µm³ (sphère). Concentration de NaCl (mmol/L) à laquelle il devient sphérique ?",
+    "en": "A 92 µm³ red cell in isotonic medium (300 mOsm/L) can reach at most 138 µm³ (sphere). NaCl concentration (mmol/L) at which it becomes spherical?",
+    "de": "Ein Erythrozyt von 92 µm³ in isotonem Milieu (300 mOsm/L) kann maximal 138 µm³ (Kugel) erreichen. Bei welcher NaCl-Konzentration (mmol/L) wird er kugelförmig?"
    },
-   "answer": 90,
+   "answer": 100,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "300 × 90 = c × 150 → c = 180 mOsm/L ; NaCl = 180/2 = 90 mmol/L.",
-    "en": "300 × 90 = c × 150 → c = 180 mOsm/L; NaCl = 180/2 = 90 mmol/L.",
-    "de": "300 × 90 = c × 150 → c = 180 mOsm/L; NaCl = 180/2 = 90 mmol/L."
+    "fr": "300 × 92 = c × 138 → c = 200 mOsm/L ; NaCl = 200/2 = 100 mmol/L.",
+    "en": "300 × 92 = c × 138 → c = 200 mOsm/L; NaCl = 200/2 = 100 mmol/L.",
+    "de": "300 × 92 = c × 138 → c = 200 mOsm/L; NaCl = 200/2 = 100 mmol/L."
    },
    "explain": {
-    "fr": "Les osmoles internes sont constantes ; l’équilibre osmotique impose l’égalité avec l’osmolalité externe.",
-    "en": "Internal osmoles are constant; osmotic equilibrium requires equality with external osmolality.",
-    "de": "Die inneren Osmole sind konstant; das osmotische Gleichgewicht verlangt Gleichheit mit der äußeren Osmolalität."
+    "fr": "Les osmoles internes sont constantes ; l’équilibre osmotique impose l’égalité avec l’osmolalité externe. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Internal osmoles are constant; osmotic equilibrium requires equality with external osmolality. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Die inneren Osmole sind konstant; das osmotische Gleichgewicht verlangt Gleichheit mit der äußeren Osmolalität. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0048",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4518,25 +4548,26 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Ce même globule (180 mOsm/L à l’état sphérique) est placé dans du NaCl à 60 mmol/L. Différence de pression transmembranaire en atmosphères à 37 °C ? (R = 8,31 ; 1 atm ≈ 1,013 × 10⁵ Pa)",
-    "en": "This same cell (180 mOsm/L when spherical) is placed in 60 mmol/L NaCl. Transmembrane pressure difference in atmospheres at 37 °C? (R = 8.31; 1 atm ≈ 1.013 × 10⁵ Pa)",
-    "de": "Derselbe Erythrozyt (180 mOsm/L als Kugel) kommt in 60 mmol/L NaCl. Transmembrane Druckdifferenz in Atmosphären bei 37 °C? (R = 8,31; 1 atm ≈ 1,013 × 10⁵ Pa)"
+    "fr": "Ce même globule (200 mOsm/L à l’état sphérique) est placé dans du NaCl à 70 mmol/L. Différence de pression transmembranaire en atmosphères à 37 °C ? (R = 8,31 ; 1 atm ≈ 1,013 × 10⁵ Pa)",
+    "en": "This same cell (200 mOsm/L when spherical) is placed in 70 mmol/L NaCl. Transmembrane pressure difference in atmospheres at 37 °C? (R = 8.31; 1 atm ≈ 1.013 × 10⁵ Pa)",
+    "de": "Derselbe Erythrozyt (200 mOsm/L als Kugel) kommt in 70 mmol/L NaCl. Transmembrane Druckdifferenz in Atmosphären bei 37 °C? (R = 8,31; 1 atm ≈ 1,013 × 10⁵ Pa)"
    },
    "answer": 1.53,
    "unit": "atm",
    "tol": 0.03,
    "steps": {
-    "fr": "Externe : 120 mOsm/L ; Δc = 60 osmol/m³ ; ΔP = 8,31 × 310 × 60 ≈ 1,55 × 10⁵ Pa ≈ 1,53 atm.",
-    "en": "External: 120 mOsm/L; Δc = 60 osmol/m³; ΔP = 8.31 × 310 × 60 ≈ 1.55 × 10⁵ Pa ≈ 1.53 atm.",
-    "de": "Außen: 120 mOsm/L; Δc = 60 osmol/m³; ΔP = 8,31 × 310 × 60 ≈ 1,55 × 10⁵ Pa ≈ 1,53 atm."
+    "fr": "Externe : 140 mOsm/L ; Δc = 200 − 140 = 60 osmol/m³ ; ΔP = 8,31 × 310 × 60 ≈ 1,55 × 10⁵ Pa ≈ 1,53 atm.",
+    "en": "External: 140 mOsm/L; Δc = 200 − 140 = 60 osmol/m³; ΔP = 8.31 × 310 × 60 ≈ 1.55 × 10⁵ Pa ≈ 1.53 atm.",
+    "de": "Außen: 140 mOsm/L; Δc = 200 − 140 = 60 osmol/m³; ΔP = 8,31 × 310 × 60 ≈ 1,55 × 10⁵ Pa ≈ 1,53 atm."
    },
    "explain": {
-    "fr": "Une fois la sphère atteinte, le volume est bloqué et l’écart d’osmolalité se traduit en surpression.",
-    "en": "Once the sphere is reached, volume is locked and the osmolality difference turns into overpressure.",
-    "de": "Ist die Kugel erreicht, ist das Volumen fixiert, und die Osmolalitätsdifferenz wird zu Überdruck."
+    "fr": "Une fois la sphère atteinte, le volume est bloqué et l’écart d’osmolalité se traduit en surpression. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Once the sphere is reached, volume is locked and the osmolality difference turns into overpressure. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Ist die Kugel erreicht, ist das Volumen fixiert, und die Osmolalitätsdifferenz wird zu Überdruck. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0049",
-   "source": "gen"
+   "source": "gen",
+   "derived": true
   },
   {
    "chapter": {
@@ -4629,12 +4660,155 @@
     "de": "q_P = (1 − 0,45) × 300 = 165 nL/min."
    },
    "explain": {
-    "fr": "Seul le plasma est filtré ; les globules occupent la fraction hématocrite.",
-    "en": "Only plasma is filtered; cells occupy the haematocrit fraction.",
-    "de": "Nur Plasma wird filtriert; die Zellen nehmen den Hämatokritanteil ein."
+    "fr": "Seul le plasma est filtré ; les globules occupent la fraction hématocrite. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Only plasma is filtered; cells occupy the haematocrit fraction. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Nur Plasma wird filtriert; die Zellen nehmen den Hämatokritanteil ein. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0051",
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "chapter": {
+    "fr": "Applications chiffrées (exercices du chapitre)",
+    "en": "Worked applications (chapter exercises)",
+    "de": "Rechenanwendungen (Übungen des Kapitels)"
+   },
+   "type": "calc",
+   "level": 3,
+   "prompt": {
+    "fr": "Osmomètre cylindrique plongé dans un grand volume d’eau pure, niveaux initialement égaux. La solution protéique occupe 6 cm de tube sous la surface de l’eau, et sa pression osmotique initiale vaut 40 cm d’eau. Hauteur d’ascension h à l’équilibre (densité 1) ?",
+    "en": "Cylindrical osmometer dipped in a large volume of pure water, levels initially equal. The protein solution fills 6 cm of tube below the water surface, and its initial osmotic pressure is 40 cm of water. Equilibrium rise h (density 1)?",
+    "de": "Zylindrisches Osmometer in einem großen Volumen reinen Wassers, Pegel anfangs gleich. Die Proteinlösung füllt 6 cm Rohr unter der Wasseroberfläche, ihr anfänglicher osmotischer Druck beträgt 40 cm Wasser. Steighöhe h im Gleichgewicht (Dichte 1)?"
+   },
+   "answer": 12.8,
+   "unit": "cm",
+   "tol": 0.02,
+   "steps": {
+    "fr": "La protéine se dilue dans (h + 6) cm : Π = 40 × 6/(h + 6). Équilibre : h = 240/(h + 6), soit h² + 6h − 240 = 0 → h = (−6 + √996)/2 ≈ 12,8 cm.",
+    "en": "The protein is diluted into (h + 6) cm: Π = 40 × 6/(h + 6). Equilibrium: h = 240/(h + 6), i.e. h² + 6h − 240 = 0 → h = (−6 + √996)/2 ≈ 12.8 cm.",
+    "de": "Das Protein verdünnt sich auf (h + 6) cm: Π = 40 × 6/(h + 6). Gleichgewicht: h = 240/(h + 6), also h² + 6h − 240 = 0 → h = (−6 + √996)/2 ≈ 12,8 cm."
+   },
+   "explain": {
+    "fr": "L’eau qui monte dilue la solution : la hauteur atteinte est bien inférieure aux 40 cm attendus sans dilution. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The rising water dilutes the solution: the height reached is far below the 40 cm expected without dilution. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das aufsteigende Wasser verdünnt die Lösung: Die erreichte Höhe liegt weit unter den ohne Verdünnung erwarteten 40 cm. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+   },
+   "id": "biophysique-05-0052",
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "chapter": {
+    "fr": "Applications chiffrées (exercices du chapitre)",
+    "en": "Worked applications (chapter exercises)",
+    "de": "Rechenanwendungen (Übungen des Kapitels)"
+   },
+   "type": "tf",
+   "level": 2,
+   "statement": {
+    "fr": "Un osmomètre trop court, fermé en haut par la même membrane dialysante qu’en bas, laisse l’eau s’écouler indéfiniment par le haut.",
+    "en": "An osmometer that is too short, closed at the top by the same dialysis membrane as at the bottom, lets water flow out of the top indefinitely.",
+    "de": "Ein zu kurzes Osmometer, oben mit derselben Dialysemembran verschlossen wie unten, lässt Wasser unbegrenzt oben austreten."
+   },
+   "answer": false,
+   "explain": {
+    "fr": "Faux : en haut aussi, l’osmose attire l’eau vers la solution et l’emporte sur la faible surpression ; un écoulement sans fin serait un mouvement perpétuel.",
+    "en": "False: at the top too, osmosis draws water towards the solution and outweighs the small overpressure; endless flow would be perpetual motion.",
+    "de": "Falsch: Auch oben zieht die Osmose Wasser zur Lösung hin und überwiegt den geringen Überdruck; ein endloser Fluss wäre ein Perpetuum mobile."
+   },
+   "id": "biophysique-05-0053",
    "source": "gen"
+  },
+  {
+   "chapter": {
+    "fr": "Tonicité et hémolyse",
+    "en": "Tonicity and haemolysis",
+    "de": "Tonizität und Hämolyse"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Hématocrite 42 % et 4,5 millions de globules rouges par mm³ de sang. Volume globulaire moyen (µm³) ?",
+    "en": "Haematocrit 42% and 4.5 million red cells per mm³ of blood. Mean corpuscular volume (µm³)?",
+    "de": "Hämatokrit 42 % und 4,5 Millionen Erythrozyten pro mm³ Blut. Mittleres Erythrozytenvolumen (µm³)?"
+   },
+   "answer": 93.3,
+   "unit": "µm³",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Les globules occupent 0,42 mm³ par mm³ de sang ; VGM = 0,42 mm³/(4,5 × 10⁶) ≈ 9,33 × 10⁻⁸ mm³ = 93,3 µm³ (1 mm³ = 10⁹ µm³).",
+    "en": "The cells occupy 0.42 mm³ per mm³ of blood; MCV = 0.42 mm³/(4.5 × 10⁶) ≈ 9.33 × 10⁻⁸ mm³ = 93.3 µm³ (1 mm³ = 10⁹ µm³).",
+    "de": "Die Zellen nehmen 0,42 mm³ pro mm³ Blut ein; MCV = 0,42 mm³/(4,5 × 10⁶) ≈ 9,33 × 10⁻⁸ mm³ = 93,3 µm³ (1 mm³ = 10⁹ µm³)."
+   },
+   "explain": {
+    "fr": "Le VGM est le point de départ du calcul du volume maximal (sphère) et donc de la tonicité qui fait éclater le globule. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The MCV is the starting point for computing the maximal (spherical) volume, hence the tonicity at which the cell bursts. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das MCV ist der Ausgangspunkt, um das maximale (Kugel-)Volumen und damit die Tonizität zu berechnen, bei der die Zelle platzt. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+   },
+   "id": "biophysique-05-0054",
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "chapter": {
+    "fr": "Le phénomène de Starling",
+    "en": "The Starling phenomenon",
+    "de": "Das Starling-Phänomen"
+   },
+   "type": "calc",
+   "level": 3,
+   "prompt": {
+    "fr": "Dans un capillaire systémique, le débit sanguin vaut 30 × 10⁻⁶ mm³/s et l’hématocrite 40 %. Pendant la première moitié du trajet, 0,6 × 10⁻⁶ mm³/s de plasma passent dans l’interstitium. Quelle fraction (%) du débit plasmatique fait ce détour ?",
+    "en": "In a systemic capillary, blood flow is 30 × 10⁻⁶ mm³/s and haematocrit 40%. During the first half of the path, 0.6 × 10⁻⁶ mm³/s of plasma passes into the interstitium. What fraction (%) of plasma flow takes this detour?",
+    "de": "In einer systemischen Kapillare beträgt der Blutfluss 30 × 10⁻⁶ mm³/s und der Hämatokrit 40 %. In der ersten Hälfte der Strecke treten 0,6 × 10⁻⁶ mm³/s Plasma ins Interstitium über. Welcher Anteil (%) des Plasmaflusses nimmt diesen Umweg?"
+   },
+   "answer": 3.33,
+   "unit": "%",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Débit plasmatique = 0,6 × 30 × 10⁻⁶ = 18 × 10⁻⁶ mm³/s ; fraction = 0,6/18 ≈ 3,3 %.",
+    "en": "Plasma flow = 0.6 × 30 × 10⁻⁶ = 18 × 10⁻⁶ mm³/s; fraction = 0.6/18 ≈ 3.3%.",
+    "de": "Plasmafluss = 0,6 × 30 × 10⁻⁶ = 18 × 10⁻⁶ mm³/s; Anteil = 0,6/18 ≈ 3,3 %."
+   },
+   "explain": {
+    "fr": "Moins de 5 % du plasma sort puis rentre : la protidémie, donc la pression oncotique, peut être considérée comme constante le long d’un capillaire systémique. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Less than 5% of the plasma leaves and returns: protein concentration, hence oncotic pressure, can be taken as constant along a systemic capillary. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Weniger als 5 % des Plasmas treten aus und wieder ein: Proteinkonzentration und damit onkotischer Druck gelten entlang einer systemischen Kapillare als konstant. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+   },
+   "id": "biophysique-05-0055",
+   "source": "gen",
+   "derived": true
+  },
+  {
+   "chapter": {
+    "fr": "Déterminants de la filtration glomérulaire",
+    "en": "Determinants of glomerular filtration",
+    "de": "Determinanten der glomerulären Filtration"
+   },
+   "type": "calc",
+   "level": 2,
+   "prompt": {
+    "fr": "Le plasma n’étant pas idéal, on prend pour la pression oncotique Π (mmHg) = 0,163·c + 0,003·c², avec c la protidémie en g/L. Que vaut Π pour c = 70 g/L ?",
+    "en": "Since plasma is not ideal, oncotic pressure is taken as Π (mmHg) = 0.163·c + 0.003·c², with c the protein concentration in g/L. What is Π for c = 70 g/L?",
+    "de": "Da Plasma nicht ideal ist, gilt für den onkotischen Druck Π (mmHg) = 0,163·c + 0,003·c², mit c als Proteinkonzentration in g/L. Wie groß ist Π bei c = 70 g/L?"
+   },
+   "answer": 26.1,
+   "unit": "mmHg",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Π = 0,163 × 70 + 0,003 × 4 900 = 11,41 + 14,70 ≈ 26,1 mmHg.",
+    "en": "Π = 0.163 × 70 + 0.003 × 4,900 = 11.41 + 14.70 ≈ 26.1 mmHg.",
+    "de": "Π = 0,163 × 70 + 0,003 × 4 900 = 11,41 + 14,70 ≈ 26,1 mmHg."
+   },
+   "explain": {
+    "fr": "Le terme en c² traduit la non-idéalité et la charge des protéines : quand la protidémie monte le long du glomérule, Π augmente plus vite que c. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The c² term reflects non-ideality and protein charge: as protein concentration rises along the glomerulus, Π increases faster than c. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Der c²-Term spiegelt Nichtidealität und Proteinladung wider: Steigt die Proteinkonzentration entlang des Glomerulus, nimmt Π schneller zu als c. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+   },
+   "id": "biophysique-05-0056",
+   "source": "gen",
+   "derived": true
   }
  ]
 }

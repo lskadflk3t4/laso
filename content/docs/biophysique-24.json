@@ -538,9 +538,9 @@
         "children": [
          {
           "label": {
-           "fr": "À chaque saut de célérité, selon Snell ; l’énergie renvoyée n’est pas perdue : elle forme l’image",
-           "en": "At each jump in sound speed, following Snell; the returned energy is not lost: it forms the image",
-           "de": "An jedem Sprung der Schallgeschwindigkeit, nach Snellius; die zurückgeworfene Energie ist nicht verloren: Sie erzeugt das Bild"
+           "fr": "À chaque saut d’impédance acoustique, selon Snell ; l’énergie renvoyée n’est pas perdue : elle forme l’image",
+           "en": "At each jump in acoustic impedance, following Snell; the returned energy is not lost: it forms the image",
+           "de": "An jedem Sprung der akustischen Impedanz, nach Snellius; die zurückgeworfene Energie ist nicht verloren: Sie erzeugt das Bild"
           }
          }
         ]
@@ -586,9 +586,9 @@
         "children": [
          {
           "label": {
-           "fr": "Particule de taille ≈ λ : réémission dans toutes les directions, sans changement de λ (analogue de Rayleigh) ; rend visibles de très petites structures",
-           "en": "Particle of size ≈ λ: re-emission in all directions with unchanged λ (Rayleigh-like); makes very small structures visible",
-           "de": "Teilchen der Größe ≈ λ: Abstrahlung in alle Richtungen ohne Änderung von λ (Rayleigh-ähnlich); macht sehr kleine Strukturen sichtbar"
+           "fr": "Particule plus petite que λ ou de taille comparable : réémission dans toutes les directions, sans changement de λ (analogue de Rayleigh) ; rend visibles de très petites structures",
+           "en": "Particle smaller than or comparable to λ: re-emission in all directions with unchanged λ (Rayleigh-like); makes very small structures visible",
+           "de": "Teilchen kleiner als oder vergleichbar mit λ: Abstrahlung in alle Richtungen ohne Änderung von λ (Rayleigh-ähnlich); macht sehr kleine Strukturen sichtbar"
           }
          }
         ]
@@ -739,6 +739,33 @@
        "en": "10 dB = intensity divided by 10; 20 dB = divided by 100; 3 dB ≈ divided by 2. Decibels add when factors multiply. And for an echo the path is double: both the outward and the return trip count.",
        "de": "10 dB = Intensität durch 10; 20 dB = durch 100; 3 dB ≈ durch 2. Dezibel addieren sich, wenn Faktoren sich multiplizieren. Und für ein Echo zählt der doppelte Weg: Hin- und Rückweg."
       }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre décrit l’interface qui réfléchit comme une « discontinuité de la célérité ». Ce qui crée l’écho est un saut d’impédance acoustique Z = ρC (R dépend de Z₁ et Z₂) ; un saut de célérité seul fixe l’angle de réfraction, pas la part réfléchie.",
+       "en": "⚠ The book describes the reflecting interface as a ‘discontinuity in sound speed’. What creates the echo is a jump in acoustic impedance Z = ρC (R depends on Z₁ and Z₂); a jump in speed alone sets the refraction angle, not the reflected fraction.",
+       "de": "⚠ Das Buch beschreibt die reflektierende Grenzfläche als „Sprung der Schallgeschwindigkeit“. Das Echo entsteht durch einen Sprung der akustischen Impedanz Z = ρC (R hängt von Z₁ und Z₂ ab); ein Geschwindigkeitssprung allein bestimmt den Brechungswinkel, nicht den reflektierten Anteil."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre attribue la diffusion à des particules de taille voisine de λ tout en la disant analogue à la diffusion Rayleigh. La diffusion Rayleigh concerne des diffuseurs beaucoup plus petits que λ ; c’est d’ailleurs le cas des globules rouges (7 µm pour λ ≈ 0,3 mm) que le livre cite plus loin pour le Doppler.",
+       "en": "⚠ The book attributes scattering to particles of size close to λ while calling it analogous to Rayleigh scattering. Rayleigh scattering concerns scatterers much smaller than λ; this is precisely the case of the red cells (7 µm for λ ≈ 0.3 mm) that the book cites later for Doppler.",
+       "de": "⚠ Das Buch schreibt die Streuung Teilchen von etwa der Größe λ zu und nennt sie zugleich Rayleigh-ähnlich. Rayleigh-Streuung betrifft Streuer, die viel kleiner als λ sind; genau das gilt für die Erythrozyten (7 µm bei λ ≈ 0,3 mm), die das Buch später beim Doppler anführt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans le corrigé de l’exercice sur un faisceau traversant muscle, vaisseau puis muscle, le livre prend R = 0,1 (transmission 0,9) à chaque paroi, alors que son propre tableau donne 0,1 % pour l’interface sang-muscle ; il fait aussi une erreur de produit (0,81 × 10^(−2,5) vaut 2,6 × 10⁻³, pas 3,9 × 10⁻³). Avec R = 0,001, les parois ne comptent presque pas et l’atténuation totale est d’environ 25 dB.",
+       "en": "⚠ In the worked answer to the exercise with a beam crossing muscle, vessel and muscle, the book takes R = 0.1 (transmission 0.9) at each wall, whereas its own table gives 0.1 % for the blood–muscle interface; it also makes a multiplication slip (0.81 × 10^(−2.5) is 2.6 × 10⁻³, not 3.9 × 10⁻³). With R = 0.001 the walls hardly count and the total attenuation is about 25 dB.",
+       "de": "⚠ In der Lösung der Aufgabe mit einem Bündel durch Muskel, Gefäß und Muskel setzt das Buch R = 0,1 (Transmission 0,9) an jeder Wand an, obwohl seine eigene Tabelle 0,1 % für die Grenzfläche Blut–Muskel angibt; außerdem verrechnet es sich (0,81 × 10^(−2,5) ergibt 2,6 × 10⁻³, nicht 3,9 × 10⁻³). Mit R = 0,001 spielen die Wände kaum eine Rolle, die Gesamtabschwächung beträgt etwa 25 dB."
+      }
      }
     ]
    },
@@ -755,6 +782,15 @@
        "fr": "On fabrique et l’on capte les ultrasons grâce à l’effet piézo-électrique, mis en évidence en 1880 par les frères Pierre et Jacques Curie sur des cristaux naturels (quartz, tourmaline). Aujourd’hui on emploie des céramiques ferroélectriques, robustes et faciles à usiner.",
        "en": "Ultrasound is produced and picked up thanks to the piezoelectric effect, demonstrated in 1880 by the brothers Pierre and Jacques Curie on natural crystals (quartz, tourmaline). Today ferroelectric ceramics are used, which are sturdy and easy to machine.",
        "de": "Ultraschall wird mithilfe des piezoelektrischen Effekts erzeugt und empfangen, den die Brüder Pierre und Jacques Curie 1880 an natürlichen Kristallen (Quarz, Turmalin) nachwiesen. Heute verwendet man ferroelektrische Keramiken, die robust und gut zu bearbeiten sind."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Le livre cite la pechblende parmi les cristaux sur lesquels les frères Curie ont découvert l’effet piézo-électrique. La pechblende (minerai d’uranium) est liée aux travaux de Marie Curie sur la radioactivité ; sa structure cristalline symétrique ne permet pas d’effet piézo-électrique. Les cristaux étudiés en 1880 étaient notamment le quartz, la tourmaline, la topaze et le sel de Seignette.",
+       "en": "⚠ The book lists pitchblende among the crystals on which the Curie brothers discovered the piezoelectric effect. Pitchblende (a uranium ore) is linked to Marie Curie’s work on radioactivity; its symmetric crystal structure rules out a piezoelectric effect. The crystals studied in 1880 included quartz, tourmaline, topaz and Rochelle salt.",
+       "de": "⚠ Das Buch nennt Pechblende unter den Kristallen, an denen die Brüder Curie den piezoelektrischen Effekt entdeckten. Pechblende (ein Uranerz) gehört zu Marie Curies Arbeiten über Radioaktivität; ihre symmetrische Kristallstruktur schließt einen piezoelektrischen Effekt aus. Untersucht wurden 1880 unter anderem Quarz, Turmalin, Topas und Seignettesalz."
       }
      },
      {
@@ -1749,6 +1785,15 @@
         }
        ]
       ]
+     },
+     {
+      "t": "callout",
+      "kind": "erratum",
+      "text": {
+       "fr": "⚠ Dans le corrigé de l’exercice sur une structure vue à travers un kyste, le livre annonce un coefficient de réflexion de 6,2 % : c’est le rapport des amplitudes ((Z₂ − Z₁)/(Z₂ + Z₁) ≈ 6,25 %) ; en intensité, R ≈ 0,39 %. Il conclut aussi à un rapport de brillances de 1,58, alors qu’avec ses propres données (5 dB·cm⁻¹, kyste de 2 cm) l’atténuation épargnée à l’aller-retour est de 20 dB, soit un rapport de 100.",
+       "en": "⚠ In the worked answer to the exercise on a structure seen through a cyst, the book gives a reflection coefficient of 6.2 %: that is the amplitude ratio ((Z₂ − Z₁)/(Z₂ + Z₁) ≈ 6.25 %); in intensity, R ≈ 0.39 %. It also concludes to a brightness ratio of 1.58, whereas with its own data (5 dB·cm⁻¹, 2 cm cyst) the attenuation spared over the round trip is 20 dB, i.e. a ratio of 100.",
+       "de": "⚠ In der Lösung der Aufgabe zu einer durch eine Zyste gesehenen Struktur nennt das Buch einen Reflexionskoeffizienten von 6,2 %: Das ist das Amplitudenverhältnis ((Z₂ − Z₁)/(Z₂ + Z₁) ≈ 6,25 %); in der Intensität ist R ≈ 0,39 %. Außerdem kommt es auf ein Helligkeitsverhältnis von 1,58, obwohl mit seinen eigenen Daten (5 dB·cm⁻¹, 2 cm Zyste) die auf Hin- und Rückweg eingesparte Abschwächung 20 dB beträgt, also ein Verhältnis von 100."
+      }
      }
     ]
    },
@@ -2302,14 +2347,14 @@
    {
     "where": "Corrigé exercice 24-2",
     "claim": {
-     "fr": "Le corrigé prend R = 0,1 pour l’interface muscle-sang (transmission 0,9) et trouve 24,1 dB.",
-     "en": "The solution takes R = 0.1 for the muscle–blood interface (transmission 0.9) and finds 24.1 dB.",
-     "de": "Die Lösung setzt R = 0,1 für die Grenzfläche Muskel–Blut (Transmission 0,9) und erhält 24,1 dB."
+     "fr": "Le corrigé prend R = 0,1 pour l’interface muscle-sang (transmission 0,9), puis écrit 0,81 × 10^(−2,5) = 3,9 × 10⁻³ et trouve 24,1 dB.",
+     "en": "The solution takes R = 0.1 for the muscle–blood interface (transmission 0.9), then writes 0.81 × 10^(−2.5) = 3.9 × 10⁻³ and finds 24.1 dB.",
+     "de": "Die Lösung setzt R = 0,1 für die Grenzfläche Muskel–Blut (Transmission 0,9), schreibt dann 0,81 × 10^(−2,5) = 3,9 × 10⁻³ und erhält 24,1 dB."
     },
     "fix": {
-     "fr": "Le tableau du chapitre donne R = 0,1 %, soit 0,001 : la transmission est 0,999 par interface et l’atténuation totale vaut pratiquement 25 dB (rapport ≈ 3,2 × 10⁻³).",
-     "en": "The chapter’s table gives R = 0.1 %, i.e. 0.001: transmission is 0.999 per interface and total attenuation is practically 25 dB (ratio ≈ 3.2 × 10⁻³).",
-     "de": "Die Tabelle des Kapitels nennt R = 0,1 %, also 0,001: Die Transmission beträgt 0,999 je Grenzfläche und die Gesamtabschwächung praktisch 25 dB (Verhältnis ≈ 3,2 × 10⁻³)."
+     "fr": "Le tableau du chapitre donne R = 0,1 %, soit 0,001 : transmission 0,999 par interface, I₂/I₁ ≈ 3,2 × 10⁻³, soit pratiquement 25 dB. (Même avec 0,81, le produit vaudrait 2,6 × 10⁻³ et non 3,9 × 10⁻³.)",
+     "en": "The chapter’s table gives R = 0.1 %, i.e. 0.001: transmission 0.999 per interface, I₂/I₁ ≈ 3.2 × 10⁻³, i.e. practically 25 dB. (Even with 0.81 the product would be 2.6 × 10⁻³, not 3.9 × 10⁻³.)",
+     "de": "Die Tabelle des Kapitels nennt R = 0,1 %, also 0,001: Transmission 0,999 je Grenzfläche, I₂/I₁ ≈ 3,2 × 10⁻³, also praktisch 25 dB. (Selbst mit 0,81 ergäbe das Produkt 2,6 × 10⁻³, nicht 3,9 × 10⁻³.)"
     },
     "kind": "key"
    },
@@ -2328,20 +2373,6 @@
     "kind": "key"
    },
    {
-    "where": "§ Notions fondamentales ; titre « Protection et production »",
-    "claim": {
-     "fr": "La longueur d’onde est notée γ dans la liste des relations, et un titre parle de « protection » des ultrasons.",
-     "en": "Wavelength is written γ in the list of relations, and a heading speaks of 'protection' of ultrasound.",
-     "de": "Die Wellenlänge wird in der Formelliste mit γ bezeichnet, und eine Überschrift spricht von „Schutz“ des Ultraschalls."
-    },
-    "fix": {
-     "fr": "Coquilles : la longueur d’onde est λ (comme dans la suite du chapitre) et le titre vise la détection et la production des ultrasons.",
-     "en": "Typos: wavelength is λ (as in the rest of the chapter) and the heading is about detection and production of ultrasound.",
-     "de": "Druckfehler: Die Wellenlänge ist λ (wie im weiteren Kapitel), und die Überschrift meint Detektion und Erzeugung von Ultraschall."
-    },
-    "kind": "imprecise"
-   },
-   {
     "where": "§ Risques",
     "claim": {
      "fr": "La cavitation serait la création de bulles d’air.",
@@ -2354,6 +2385,48 @@
      "de": "Es sind Blasen aus gelöstem Gas und Dampf, die in der Flüssigkeit während der Unterdruckphasen entstehen."
     },
     "kind": "imprecise"
+   },
+   {
+    "where": "§ Atténuation des ultrasons (réflexion spéculaire)",
+    "kind": "imprecise",
+    "claim": {
+     "fr": "Une interface réfléchissante = une discontinuité de la célérité.",
+     "en": "A reflecting interface = a discontinuity in sound speed.",
+     "de": "Reflektierende Grenzfläche = Sprung der Schallgeschwindigkeit."
+    },
+    "fix": {
+     "fr": "La réflexion naît d’un saut d’impédance Z = ρC ; la célérité seule règle la réfraction.",
+     "en": "Reflection arises from a jump in impedance Z = ρC; speed alone governs refraction.",
+     "de": "Reflexion entsteht durch einen Impedanzsprung Z = ρC; die Geschwindigkeit allein bestimmt die Brechung."
+    }
+   },
+   {
+    "where": "§ Atténuation des ultrasons (diffusion)",
+    "kind": "inconsistency",
+    "claim": {
+     "fr": "Diffusion par des particules de taille ≈ λ, « analogue à la diffusion Rayleigh ».",
+     "en": "Scattering by particles of size ≈ λ, ‘analogous to Rayleigh scattering’.",
+     "de": "Streuung an Teilchen der Größe ≈ λ, „analog zur Rayleigh-Streuung“."
+    },
+    "fix": {
+     "fr": "Le régime Rayleigh concerne des diffuseurs ≪ λ, comme les hématies (7 µm) citées pour le Doppler.",
+     "en": "The Rayleigh regime concerns scatterers ≪ λ, like the red cells (7 µm) cited for Doppler.",
+     "de": "Der Rayleigh-Bereich betrifft Streuer ≪ λ, wie die beim Doppler genannten Erythrozyten (7 µm)."
+    }
+   },
+   {
+    "where": "§ Effet piézo-électrique",
+    "kind": "error",
+    "claim": {
+     "fr": "Effet découvert en 1880 sur quartz, tourmaline et pechblende.",
+     "en": "Effect discovered in 1880 on quartz, tourmaline and pitchblende.",
+     "de": "Effekt 1880 an Quarz, Turmalin und Pechblende entdeckt."
+    },
+    "fix": {
+     "fr": "La pechblende n’est pas piézo-électrique ; les Curie ont utilisé quartz, tourmaline, topaze, sel de Seignette…",
+     "en": "Pitchblende is not piezoelectric; the Curies used quartz, tourmaline, topaz, Rochelle salt…",
+     "de": "Pechblende ist nicht piezoelektrisch; die Curies nutzten Quarz, Turmalin, Topas, Seignettesalz …"
+    }
    }
   ]
  },
@@ -2449,9 +2522,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "La longueur d’onde est la célérité divisée par la fréquence ; en échographie elle est inférieure au millimètre.",
-    "en": "Wavelength is speed divided by frequency; in ultrasonography it is below one millimetre.",
-    "de": "Die Wellenlänge ist Schallgeschwindigkeit durch Frequenz; in der Sonographie liegt sie unter einem Millimeter."
+    "fr": "La longueur d’onde est la célérité divisée par la fréquence ; en échographie elle est inférieure au millimètre. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Wavelength is speed divided by frequency; in ultrasonography it is below one millimetre. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Wellenlänge ist Schallgeschwindigkeit durch Frequenz; in der Sonographie liegt sie unter einem Millimeter. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une sonde émet à 7 MHz dans des tissus mous (C = 1 540 m·s⁻¹). Quelle est la longueur d’onde, en mm ?",
@@ -2465,7 +2538,8 @@
     "fr": "λ = C/ν = 1 540 / (7 × 10⁶) = 2,2 × 10⁻⁴ m = 0,22 mm.",
     "en": "λ = C/ν = 1,540 / (7 × 10⁶) = 2.2 × 10⁻⁴ m = 0.22 mm.",
     "de": "λ = C/ν = 1 540 / (7 × 10⁶) = 2,2 × 10⁻⁴ m = 0,22 mm."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0003",
@@ -2504,9 +2578,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On divise la différence des impédances par leur somme, puis on élève au carré : 99 % de l’énergie continue son chemin.",
-    "en": "Divide the impedance difference by the sum, then square: 99 % of the energy continues.",
-    "de": "Impedanzdifferenz durch Summe teilen, dann quadrieren: 99 % der Energie laufen weiter."
+    "fr": "On divise la différence des impédances par leur somme, puis on élève au carré : 99 % de l’énergie continue son chemin. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Divide the impedance difference by the sum, then square: 99 % of the energy continues. Answer derived from the course (no worked answer in the book).",
+    "de": "Impedanzdifferenz durch Summe teilen, dann quadrieren: 99 % der Energie laufen weiter. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Calculer le coefficient de réflexion R (en %) à l’interface entre de la graisse (Z = 1,35 × 10⁶ rayl) et du muscle (Z = 1,65 × 10⁶ rayl), en incidence quasi normale.",
@@ -2520,7 +2594,8 @@
     "fr": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0,30/3,00)² = 0,01 = 1 %.",
     "en": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0.30/3.00)² = 0.01 = 1 %.",
     "de": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0,30/3,00)² = 0,01 = 1 %."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0005",
@@ -2635,9 +2710,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La meilleure lame intermédiaire a pour impédance la moyenne géométrique des deux milieux qu’elle relie.",
-    "en": "The best intermediate plate has as impedance the geometric mean of the two media it joins.",
-    "de": "Die beste Zwischenschicht hat als Impedanz das geometrische Mittel der beiden verbundenen Medien."
+    "fr": "La meilleure lame intermédiaire a pour impédance la moyenne géométrique des deux milieux qu’elle relie. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The best intermediate plate has as impedance the geometric mean of the two media it joins. Answer derived from the course (no worked answer in the book).",
+    "de": "Die beste Zwischenschicht hat als Impedanz das geometrische Mittel der beiden verbundenen Medien. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Le cristal d’une sonde a une impédance de 30 × 10⁶ rayl et la peau de 1,5 × 10⁶ rayl. Quelle impédance (en 10⁶ rayl) doit avoir la lame d’adaptation pour transmettre le maximum d’intensité ?",
@@ -2651,7 +2726,8 @@
     "fr": "Z = √(Z₁·Z₂) = √(30 × 1,5) × 10⁶ = √45 × 10⁶ ≈ 6,7 × 10⁶ rayl.",
     "en": "Z = √(Z₁·Z₂) = √(30 × 1.5) × 10⁶ = √45 × 10⁶ ≈ 6.7 × 10⁶ rayl.",
     "de": "Z = √(Z₁·Z₂) = √(30 × 1,5) × 10⁶ = √45 × 10⁶ ≈ 6,7 × 10⁶ Rayl."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0008",
@@ -2664,9 +2740,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Dans les tissus mous, α en dB/cm vaut à peu près la fréquence en MHz ; on multiplie ensuite par l’épaisseur.",
-    "en": "In soft tissue, α in dB/cm is about the frequency in MHz; then multiply by the thickness.",
-    "de": "In Weichteilen entspricht α in dB/cm etwa der Frequenz in MHz; dann mit der Dicke multiplizieren."
+    "fr": "Dans les tissus mous, α en dB/cm vaut à peu près la fréquence en MHz ; on multiplie ensuite par l’épaisseur. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "In soft tissue, α in dB/cm is about the frequency in MHz; then multiply by the thickness. Answer derived from the course (no worked answer in the book).",
+    "de": "In Weichteilen entspricht α in dB/cm etwa der Frequenz in MHz; dann mit der Dicke multiplizieren. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un faisceau de 4 MHz traverse 6 cm de tissus mous (α ≈ 1 dB·cm⁻¹·MHz⁻¹). De combien de décibels son intensité est-elle atténuée sur ce trajet aller ?",
@@ -2680,7 +2756,8 @@
     "fr": "α = 1 × 4 = 4 dB·cm⁻¹ ; A = α·x = 4 × 6 = 24 dB, soit Iₓ/I₀ = 10^(−2,4) ≈ 4 × 10⁻³.",
     "en": "α = 1 × 4 = 4 dB·cm⁻¹; A = α·x = 4 × 6 = 24 dB, i.e. Iₓ/I₀ = 10^(−2.4) ≈ 4 × 10⁻³.",
     "de": "α = 1 × 4 = 4 dB·cm⁻¹; A = α·x = 4 × 6 = 24 dB, also Iₓ/I₀ = 10^(−2,4) ≈ 4 × 10⁻³."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0009",
@@ -2734,9 +2811,9 @@
       "de": "Streuung"
      },
      "right": {
-      "fr": "Réémission tous azimuts par une particule de taille voisine de λ",
-      "en": "Re-emission in all directions by a particle of size close to λ",
-      "de": "Abstrahlung in alle Richtungen durch ein Teilchen der Größe ≈ λ"
+      "fr": "Réémission tous azimuts par une particule plus petite que λ (hématie, par exemple)",
+      "en": "Re-emission in all directions by a particle smaller than λ (a red cell, for example)",
+      "de": "Abstrahlung in alle Richtungen durch ein Teilchen kleiner als λ (z. B. ein Erythrozyt)"
      }
     },
     {
@@ -2866,9 +2943,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On calcule d’abord Q, puis la durée d’amortissement τ = 2Q/ν₀.",
-    "en": "First compute Q, then the damping time τ = 2Q/ν₀.",
-    "de": "Zuerst Q berechnen, dann die Abklingzeit τ = 2Q/ν₀."
+    "fr": "On calcule d’abord Q, puis la durée d’amortissement τ = 2Q/ν₀. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "First compute Q, then the damping time τ = 2Q/ν₀. Answer derived from the course (no worked answer in the book).",
+    "de": "Zuerst Q berechnen, dann die Abklingzeit τ = 2Q/ν₀. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un transducteur de fréquence de résonance 5 MHz a une bande passante de 1 MHz. Au bout de combien de microsecondes l’intensité émise après l’impulsion a-t-elle chuté d’environ 85 % ?",
@@ -2882,7 +2959,8 @@
     "fr": "Q = ν₀/Δν = 5 ; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs.",
     "en": "Q = ν₀/Δν = 5; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs.",
     "de": "Q = ν₀/Δν = 5; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0013",
@@ -2895,9 +2973,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La zone proche est d’autant plus longue que le disque est large et la longueur d’onde courte.",
-    "en": "The near zone is longer when the disc is wide and the wavelength short.",
-    "de": "Das Nahfeld ist umso länger, je breiter die Scheibe und je kürzer die Wellenlänge."
+    "fr": "La zone proche est d’autant plus longue que le disque est large et la longueur d’onde courte. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The near zone is longer when the disc is wide and the wavelength short. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Nahfeld ist umso länger, je breiter die Scheibe und je kürzer die Wellenlänge. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un transducteur non focalisé de 10 mm de diamètre fonctionne à 3 MHz dans des tissus où C = 1 500 m·s⁻¹. À quelle distance z₀ (en mm) se termine la zone de Fresnel ?",
@@ -2911,7 +2989,8 @@
     "fr": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm ; z₀ = D²/(4λ₀) = 100 / (4 × 0,5) = 50 mm.",
     "en": "λ₀ = 1,500 / (3 × 10⁶) = 0.5 mm; z₀ = D²/(4λ₀) = 100 / (4 × 0.5) = 50 mm.",
     "de": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm; z₀ = D²/(4λ₀) = 100 / (4 × 0,5) = 50 mm."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0014",
@@ -3075,9 +3154,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La résolution axiale vaut Q longueurs d’onde : elle s’affine si Q baisse ou si la fréquence monte.",
-    "en": "Axial resolution equals Q wavelengths: it sharpens if Q falls or frequency rises.",
-    "de": "Die axiale Auflösung beträgt Q Wellenlängen: Sie wird feiner, wenn Q sinkt oder die Frequenz steigt."
+    "fr": "La résolution axiale vaut Q longueurs d’onde : elle s’affine si Q baisse ou si la fréquence monte. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Axial resolution equals Q wavelengths: it sharpens if Q falls or frequency rises. Answer derived from the course (no worked answer in the book).",
+    "de": "Die axiale Auflösung beträgt Q Wellenlängen: Sie wird feiner, wenn Q sinkt oder die Frequenz steigt. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Quelle est la résolution en profondeur (en mm) d’un transducteur de facteur de qualité 4 fonctionnant à 3 MHz dans des tissus où C = 1 500 m·s⁻¹ ?",
@@ -3091,7 +3170,8 @@
     "fr": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm ; Δx = Q·λ₀ = 4 × 0,5 = 2 mm.",
     "en": "λ₀ = 1,500 / (3 × 10⁶) = 0.5 mm; Δx = Q·λ₀ = 4 × 0.5 = 2 mm.",
     "de": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm; Δx = Q·λ₀ = 4 × 0,5 = 2 mm."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0017",
@@ -3104,9 +3184,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La largeur du faisceau au foyer croît avec la focale et la longueur d’onde, et diminue quand le diamètre augmente.",
-    "en": "Beam width at the focus grows with focal length and wavelength and decreases as the diameter increases.",
-    "de": "Die Bündelbreite im Fokus wächst mit Brennweite und Wellenlänge und sinkt mit zunehmendem Durchmesser."
+    "fr": "La largeur du faisceau au foyer croît avec la focale et la longueur d’onde, et diminue quand le diamètre augmente. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Beam width at the focus grows with focal length and wavelength and decreases as the diameter increases. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Bündelbreite im Fokus wächst mit Brennweite und Wellenlänge und sinkt mit zunehmendem Durchmesser. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Une sonde de 12 mm de diamètre est focalisée à 60 mm et émet avec λ₀ = 0,5 mm. Calculer la résolution latérale au foyer (en mm).",
@@ -3120,7 +3200,8 @@
     "fr": "δ ≈ 2,44·f·λ₀/D = 2,44 × 60 × 0,5 / 12 = 6,1 mm. (Profondeur de champ : 3·f²·λ₀/D² = 3 × 3 600 × 0,5 / 144 ≈ 37,5 mm.)",
     "en": "δ ≈ 2.44·f·λ₀/D = 2.44 × 60 × 0.5 / 12 = 6.1 mm. (Depth of field: 3·f²·λ₀/D² = 3 × 3,600 × 0.5 / 144 ≈ 37.5 mm.)",
     "de": "δ ≈ 2,44·f·λ₀/D = 2,44 × 60 × 0,5 / 12 = 6,1 mm. (Schärfentiefe: 3·f²·λ₀/D² = 3 × 3 600 × 0,5 / 144 ≈ 37,5 mm.)"
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0018",
@@ -3235,9 +3316,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Règle empirique : 40 divisé par la fréquence en MHz donne la profondeur utile en cm.",
-    "en": "Rule of thumb: 40 divided by the frequency in MHz gives the useful depth in cm.",
-    "de": "Faustregel: 40 geteilt durch die Frequenz in MHz ergibt die nutzbare Tiefe in cm."
+    "fr": "Règle empirique : 40 divisé par la fréquence en MHz donne la profondeur utile en cm. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Rule of thumb: 40 divided by the frequency in MHz gives the useful depth in cm. Answer derived from the course (no worked answer in the book).",
+    "de": "Faustregel: 40 geteilt durch die Frequenz in MHz ergibt die nutzbare Tiefe in cm. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Estimer la profondeur de pénétration (en cm) dans les tissus mous d’une sonde de 8 MHz.",
@@ -3251,7 +3332,8 @@
     "fr": "Pénétration ≈ 40 / ν(MHz) = 40 / 8 = 5 cm.",
     "en": "Penetration ≈ 40 / ν(MHz) = 40 / 8 = 5 cm.",
     "de": "Eindringtiefe ≈ 40 / ν(MHz) = 40 / 8 = 5 cm."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0021",
@@ -3264,9 +3346,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Il faut attendre le retour de l’écho le plus profond avant de tirer à nouveau.",
-    "en": "One must wait for the deepest echo to return before firing again.",
-    "de": "Vor dem nächsten Schuss muss das tiefste Echo zurück sein."
+    "fr": "Il faut attendre le retour de l’écho le plus profond avant de tirer à nouveau. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "One must wait for the deepest echo to return before firing again. Answer derived from the course (no worked answer in the book).",
+    "de": "Vor dem nächsten Schuss muss das tiefste Echo zurück sein. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "On veut explorer 15 cm de tissus mous (C = 1 540 m·s⁻¹). Quel délai minimal (en µs) doit séparer deux impulsions successives ?",
@@ -3280,7 +3362,8 @@
     "fr": "Aller-retour : 2 × 0,15 = 0,30 m ; t = 0,30 / 1 540 ≈ 1,95 × 10⁻⁴ s = 195 µs.",
     "en": "Round trip: 2 × 0.15 = 0.30 m; t = 0.30 / 1,540 ≈ 1.95 × 10⁻⁴ s = 195 µs.",
     "de": "Hin- und Rückweg: 2 × 0,15 = 0,30 m; t = 0,30 / 1 540 ≈ 1,95 × 10⁻⁴ s = 195 µs."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0022",
@@ -3293,9 +3376,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "L’écho subit l’atténuation deux fois : à l’aller et au retour.",
-    "en": "The echo suffers attenuation twice: on the way in and on the way back.",
-    "de": "Das Echo wird zweimal abgeschwächt: auf dem Hin- und auf dem Rückweg."
+    "fr": "L’écho subit l’atténuation deux fois : à l’aller et au retour. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The echo suffers attenuation twice: on the way in and on the way back. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Echo wird zweimal abgeschwächt: auf dem Hin- und auf dem Rückweg. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Dans un tissu où α = 3 dB·cm⁻¹, de combien de décibels faut-il amplifier l’écho d’une interface située à 5 cm de profondeur pour compenser l’atténuation ?",
@@ -3309,7 +3392,8 @@
     "fr": "Trajet aller et retour : 2 × 5 = 10 cm ; perte = 3 × 10 = 30 dB, soit un facteur 1 000 en intensité.",
     "en": "Path there and back: 2 × 5 = 10 cm; loss = 3 × 10 = 30 dB, i.e. a factor of 1,000 in intensity.",
     "de": "Hin- und Rückweg: 2 × 5 = 10 cm; Verlust = 3 × 10 = 30 dB, also Faktor 1 000 in der Intensität."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0023",
@@ -3348,9 +3432,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Chaque ligne coûte un aller-retour ; plus on veut de lignes ou de profondeur, moins on peut faire d’images par seconde.",
-    "en": "Each line costs one round trip; the more lines or depth wanted, the fewer frames per second are possible.",
-    "de": "Jede Linie kostet einen Hin- und Rückweg; je mehr Linien oder Tiefe, desto weniger Bilder pro Sekunde."
+    "fr": "Chaque ligne coûte un aller-retour ; plus on veut de lignes ou de profondeur, moins on peut faire d’images par seconde. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Each line costs one round trip; the more lines or depth wanted, the fewer frames per second are possible. Answer derived from the course (no worked answer in the book).",
+    "de": "Jede Linie kostet einen Hin- und Rückweg; je mehr Linien oder Tiefe, desto weniger Bilder pro Sekunde. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Un échographe explore 12 cm de profondeur avec 160 lignes par image (C = 1 540 m·s⁻¹). Quelle est la cadence maximale, en images par seconde ?",
@@ -3364,7 +3448,8 @@
     "fr": "N_max = C/(2·L·Z) = 1 540 / (2 × 160 × 0,12) = 1 540 / 38,4 ≈ 40 images/s.",
     "en": "N_max = C/(2·L·Z) = 1,540 / (2 × 160 × 0.12) = 1,540 / 38.4 ≈ 40 frames/s.",
     "de": "N_max = C/(2·L·Z) = 1 540 / (2 × 160 × 0,12) = 1 540 / 38,4 ≈ 40 Bilder/s."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0025",
@@ -3377,9 +3462,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Noir + arrière brillant = liquide. Très brillant + arrière noir = obstacle très réfléchissant (air, calcification).",
-    "en": "Black + bright behind = fluid. Very bright + black behind = highly reflective obstacle (air, calcification).",
-    "de": "Schwarz + hell dahinter = Flüssigkeit. Sehr hell + schwarz dahinter = stark reflektierendes Hindernis (Luft, Verkalkung)."
+    "fr": "Noir + arrière brillant = liquide. Très brillant + arrière noir = obstacle très réfléchissant (air, calcification). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Black + bright behind = fluid. Very bright + black behind = highly reflective obstacle (air, calcification). Answer derived from the course (no worked answer in the book).",
+    "de": "Schwarz + hell dahinter = Flüssigkeit. Sehr hell + schwarz dahinter = stark reflektierendes Hindernis (Luft, Verkalkung). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "stem": {
     "fr": "Sur une échographie thyroïdienne, on voit une formation ronde, noire, sans écho interne, avec des tissus plus brillants juste derrière elle. Il s’agit le plus probablement :",
@@ -3432,7 +3517,8 @@
      "en": "A highly reflective interface hides what is behind.",
      "de": "Eine stark reflektierende Grenzfläche verdeckt das Dahinterliegende."
     }
-   ]
+   ],
+   "derived": true
   },
   {
    "id": "biophysique-24-0026",
@@ -3591,9 +3677,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le décalage est proportionnel à la vitesse projetée sur l’axe du faisceau ; il tombe dans les fréquences audibles.",
-    "en": "The shift is proportional to the velocity projected on the beam axis; it falls in the audible frequencies.",
-    "de": "Die Verschiebung ist proportional zur auf die Bündelachse projizierten Geschwindigkeit; sie liegt im Hörbereich."
+    "fr": "Le décalage est proportionnel à la vitesse projetée sur l’axe du faisceau ; il tombe dans les fréquences audibles. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The shift is proportional to the velocity projected on the beam axis; it falls in the audible frequencies. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Verschiebung ist proportional zur auf die Bündelachse projizierten Geschwindigkeit; sie liegt im Hörbereich. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Du sang s’écoule à 0,77 m·s⁻¹ en s’éloignant d’une sonde de 4 MHz, l’axe du vaisseau faisant 60° avec le faisceau (C = 1 540 m·s⁻¹). Quelle est la valeur absolue du décalage Doppler, en Hz ?",
@@ -3607,7 +3693,8 @@
     "fr": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0,77 × 0,5 × 4 × 10⁶ / 1 540 = 2 000 Hz (fréquence reçue plus basse que ν₀ puisque le sang s’éloigne).",
     "en": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0.77 × 0.5 × 4 × 10⁶ / 1,540 = 2,000 Hz (received frequency lower than ν₀ since the blood moves away).",
     "de": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0,77 × 0,5 × 4 × 10⁶ / 1 540 = 2 000 Hz (Empfangsfrequenz niedriger als ν₀, da sich das Blut entfernt)."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0030",
@@ -3620,9 +3707,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "On inverse la formule Doppler ; il faut connaître l’angle pour obtenir une vitesse absolue.",
-    "en": "Invert the Doppler formula; the angle must be known to obtain an absolute velocity.",
-    "de": "Die Doppler-Formel umstellen; für eine absolute Geschwindigkeit muss der Winkel bekannt sein."
+    "fr": "On inverse la formule Doppler ; il faut connaître l’angle pour obtenir une vitesse absolue. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Invert the Doppler formula; the angle must be known to obtain an absolute velocity. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Doppler-Formel umstellen; für eine absolute Geschwindigkeit muss der Winkel bekannt sein. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
     "fr": "Avec une sonde de 2 MHz alignée sur l’axe du flux (θ = 0), on mesure un décalage Doppler de 1,3 kHz (C = 1 540 m·s⁻¹). Quelle est la vitesse du sang, en m·s⁻¹ ?",
@@ -3636,7 +3723,8 @@
     "fr": "V = |Δν|·C / (2·ν₀·cos θ) = 1 300 × 1 540 / (2 × 2 × 10⁶ × 1) ≈ 0,50 m·s⁻¹.",
     "en": "V = |Δν|·C / (2·ν₀·cos θ) = 1,300 × 1,540 / (2 × 2 × 10⁶ × 1) ≈ 0.50 m·s⁻¹.",
     "de": "V = |Δν|·C / (2·ν₀·cos θ) = 1 300 × 1 540 / (2 × 2 × 10⁶ × 1) ≈ 0,50 m·s⁻¹."
-   }
+   },
+   "derived": true
   },
   {
    "id": "biophysique-24-0031",
@@ -3853,22 +3941,75 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Le gain en profondeur suppose une atténuation normale partout ; derrière un liquide, il corrige une perte qui n’a pas eu lieu.",
-    "en": "Depth gain assumes normal attenuation everywhere; behind fluid it corrects a loss that did not occur.",
-    "de": "Der Tiefenausgleich nimmt überall normale Abschwächung an; hinter Flüssigkeit korrigiert er einen Verlust, den es nicht gab."
+    "fr": "Le gain en profondeur suppose une atténuation normale partout ; derrière un liquide, il corrige une perte qui n’a pas eu lieu : c’est le renforcement postérieur. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Depth gain assumes normal attenuation everywhere; behind a fluid it corrects a loss that did not happen: this is posterior enhancement. Answer derived from the course (no worked answer in the book).",
+    "de": "Die Tiefenverstärkung setzt überall normale Abschwächung voraus; hinter einer Flüssigkeit korrigiert sie einen Verlust, der nicht stattgefunden hat: die dorsale Schallverstärkung. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une interface est observée une fois à travers 2 cm de tissu mou (α = 5 dB·cm⁻¹ à la fréquence utilisée), une autre fois à travers un kyste de 2 cm qui n’atténue pas. Le gain en profondeur compense exactement l’atténuation des tissus mous. De combien de décibels l’écho vu à travers le kyste est-il trop amplifié ?",
-    "en": "An interface is observed once through 2 cm of soft tissue (α = 5 dB·cm⁻¹ at the frequency used), and once through a 2 cm cyst that does not attenuate. Depth gain exactly compensates soft-tissue attenuation. By how many decibels is the echo seen through the cyst over-amplified?",
-    "de": "Eine Grenzfläche wird einmal durch 2 cm Weichteile (α = 5 dB·cm⁻¹ bei der verwendeten Frequenz) und einmal durch eine 2 cm große, nicht schwächende Zyste betrachtet. Der Tiefenausgleich kompensiert genau die Weichteilabschwächung. Um wie viele Dezibel wird das durch die Zyste gesehene Echo zu stark verstärkt?"
+    "fr": "Avec une sonde de 4 MHz (α ≈ 1 dB·cm⁻¹·MHz⁻¹ dans les tissus mous), une même paroi est vue d’un côté à travers 3 cm de tissu mou, de l’autre à travers une poche liquide de 3 cm qui n’atténue pas. Le gain en profondeur est réglé pour les tissus mous. De combien de décibels l’écho vu à travers la poche liquide ressort-il plus fort ?",
+    "en": "With a 4 MHz probe (α ≈ 1 dB·cm⁻¹·MHz⁻¹ in soft tissue), the same wall is seen on one side through 3 cm of soft tissue and on the other through a 3 cm fluid pocket that does not attenuate. The depth gain is set for soft tissue. By how many decibels does the echo seen through the fluid pocket come out stronger?",
+    "de": "Mit einem 4-MHz-Schallkopf (α ≈ 1 dB·cm⁻¹·MHz⁻¹ in Weichteilen) wird dieselbe Wand auf einer Seite durch 3 cm Weichteilgewebe, auf der anderen durch eine 3 cm große, nicht abschwächende Flüssigkeitstasche gesehen. Die Tiefenverstärkung ist auf Weichteile eingestellt. Um wie viele Dezibel erscheint das durch die Flüssigkeit gesehene Echo stärker?"
    },
-   "answer": 20,
+   "answer": 24,
    "unit": "dB",
    "tol": 0.02,
    "steps": {
-    "fr": "Atténuation épargnée sur l’aller-retour dans le kyste : 2 × 5 × 2 = 20 dB, soit une intensité 100 fois plus forte après correction : c’est le renforcement postérieur.",
-    "en": "Attenuation spared on the round trip through the cyst: 2 × 5 × 2 = 20 dB, i.e. an intensity 100 times stronger after correction: this is posterior enhancement.",
-    "de": "Auf dem Hin- und Rückweg durch die Zyste eingesparte Abschwächung: 2 × 5 × 2 = 20 dB, also nach Korrektur eine 100-fach höhere Intensität: Das ist die dorsale Schallverstärkung."
+    "fr": "α = 1 × 4 = 4 dB·cm⁻¹ ; atténuation épargnée sur l’aller-retour dans la poche : 2 × 4 × 3 = 24 dB, soit un écho environ 250 fois plus intense après correction.",
+    "en": "α = 1 × 4 = 4 dB·cm⁻¹; attenuation spared over the round trip in the pocket: 2 × 4 × 3 = 24 dB, i.e. an echo about 250 times more intense after correction.",
+    "de": "α = 1 × 4 = 4 dB·cm⁻¹; auf Hin- und Rückweg in der Tasche eingesparte Abschwächung: 2 × 4 × 3 = 24 dB, also ein nach der Korrektur etwa 250-mal stärkeres Echo."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-24-0036",
+   "chapter": {
+    "fr": "Les modes d’examen : A, B, TM et B temps réel",
+    "en": "Examination modes: A, B, TM and real-time B",
+    "de": "Untersuchungsmodi: A, B, TM und Echtzeit-B"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "prompt": {
+    "fr": "En mode TM, on veut suivre une valve située à 5 cm de profondeur dans les tissus mous (C = 1 540 m·s⁻¹), en enregistrant au moins 20 lignes par cycle de mouvement. Quelle est la fréquence maximale du mouvement que l’on peut suivre, en Hz ?",
+    "en": "In TM mode we want to follow a valve 5 cm deep in soft tissue (C = 1 540 m·s⁻¹), recording at least 20 lines per cycle of motion. What is the maximum frequency of motion that can be followed, in Hz?",
+    "de": "Im TM-Modus soll eine Klappe in 5 cm Tiefe in Weichteilen (C = 1 540 m·s⁻¹) verfolgt werden, mit mindestens 20 Zeilen pro Bewegungszyklus. Welche maximale Bewegungsfrequenz lässt sich verfolgen, in Hz?"
+   },
+   "answer": 770,
+   "unit": "Hz",
+   "tol": 0.02,
+   "steps": {
+    "fr": "Une ligne exige un aller-retour : t = 2 × 0,05 / 1 540 ≈ 65 µs. Un cycle demande 20 lignes : 20 × 65 µs ≈ 1,3 ms. Fréquence maximale ≈ 1 / 1,3 ms ≈ 770 Hz.",
+    "en": "One line needs a round trip: t = 2 × 0.05 / 1 540 ≈ 65 µs. One cycle needs 20 lines: 20 × 65 µs ≈ 1.3 ms. Maximum frequency ≈ 1 / 1.3 ms ≈ 770 Hz.",
+    "de": "Eine Zeile braucht einen Hin- und Rückweg: t = 2 × 0,05 / 1 540 ≈ 65 µs. Ein Zyklus braucht 20 Zeilen: 20 × 65 µs ≈ 1,3 ms. Maximale Frequenz ≈ 1 / 1,3 ms ≈ 770 Hz."
+   },
+   "explain": {
+    "fr": "Le temps d’aller-retour limite la cadence des lignes ; c’est largement assez pour les mouvements cardiaques (quelques hertz). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The round-trip time limits the line rate; this is ample for heart movements (a few hertz). Answer derived from the course (no worked answer in the book).",
+    "de": "Die Laufzeit begrenzt die Zeilenrate; für Herzbewegungen (einige Hertz) reicht das reichlich. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+   },
+   "derived": true
+  },
+  {
+   "id": "biophysique-24-0037",
+   "chapter": {
+    "fr": "Réflexion et réfraction aux interfaces",
+    "en": "Reflection and refraction at interfaces",
+    "de": "Reflexion und Brechung an Grenzflächen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "statement": {
+    "fr": "Un faisceau ultrasonore qui passe obliquement d’un milieu lent vers un milieu où le son va plus vite s’écarte de la normale à l’interface.",
+    "en": "An ultrasound beam passing obliquely from a slow medium into one where sound travels faster bends away from the normal to the interface.",
+    "de": "Ein Ultraschallbündel, das schräg von einem langsamen in ein Medium mit höherer Schallgeschwindigkeit übertritt, wird vom Lot weggebrochen."
+   },
+   "answer": true,
+   "explain": {
+    "fr": "Snell : sin i / C₁ = sin t / C₂. Si C₂ > C₁, sin t > sin i, donc t > i : le faisceau transmis s’éloigne de la normale.",
+    "en": "Snell: sin i / C₁ = sin t / C₂. If C₂ > C₁, sin t > sin i, so t > i: the transmitted beam moves away from the normal.",
+    "de": "Snellius: sin i / C₁ = sin t / C₂. Ist C₂ > C₁, gilt sin t > sin i, also t > i: Das durchgelassene Bündel entfernt sich vom Lot."
    }
   }
  ]
