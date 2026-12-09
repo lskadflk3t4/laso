@@ -46,6 +46,52 @@ def map_terms(d, lang):
     return " ".join(sorted(w for w in set(re.findall(r"[^\W_]{3,}", txt)) if re.search(r"[^\W\d_]", w)))
 
 
+LANGS = ("fr", "en", "de")
+LABEL_ASK = {"fr": "Légende le schéma : {}", "en": "Label the diagram: {}", "de": "Beschrifte das Schema: {}"}
+LABEL_EXPL = {"fr": "Ce schéma vient de la partie « {} » du manuel : relis-la si une légende t'a échappé.",
+              "en": "This diagram comes from the textbook section “{}”: reread it if a label slipped your mind.",
+              "de": "Dieses Schema stammt aus dem Lehrbuchabschnitt „{}“: Lies ihn nach, falls dir eine Beschriftung fehlte."}
+
+
+def _labelable(lab):
+    """A drawing label is a good blank if it is a short name, not a sentence, a number or a formula."""
+    fr = (lab.get("fr") or "").strip()
+    return (2 <= len(fr) <= 36 and len(fr.split()) <= 6 and re.search(r"[A-Za-zÀ-ÿα-ω]", fr)
+            and " : " not in fr and "=" not in fr and all(len(lab.get(l) or fr) <= 46 for l in LANGS))
+
+
+def label_items(d):
+    """'Label the diagram' questions, one per chapter drawing with at least 3 distinct short labels.
+    The item points at its drawing (fig = [section, block]); the app reads the drawing from the lesson file.
+    Ids hash the drawing's title, so they stay stable when other blocks are added or moved."""
+    L = d.get("lesson")
+    if not L:
+        return []
+    out, used = [], set()
+    for si, s in enumerate(L["sections"]):
+        for bi, b in enumerate(s["blocks"]):
+            if b.get("t") != "svg":
+                continue
+            labels = b.get("labels") or {}
+            keys = [k for k in dict.fromkeys(re.findall(r'<text\b[^>]*\bdata-k="([^"]+)"', b["svg"]))
+                    if k in labels and _labelable(labels[k])]
+            if len({labels[k]["fr"].strip() for k in keys}) < 3:
+                continue
+            title = b.get("title") or s["title"]
+            h = hashlib.sha1(title["fr"].encode("utf-8")).hexdigest()[:6]
+            iid, n = f'{d["id"]}-fig-{h}', 2
+            while iid in used:
+                iid, n = f'{d["id"]}-fig-{h}-{n}', n + 1
+            used.add(iid)
+            out.append({
+                "id": iid, "chapter": s["title"], "type": "label", "level": 1 if len(keys) <= 4 else 2, "source": "gen",
+                "prompt": {l: LABEL_ASK[l].format(title.get(l) or title["fr"]) for l in LANGS},
+                "explain": b.get("caption") or {l: LABEL_EXPL[l].format(s["title"].get(l) or s["title"]["fr"]) for l in LANGS},
+                "fig": [si, bi], "ask": keys,
+            })
+    return out
+
+
 def main():
     docs = []
     problems = 0
@@ -75,6 +121,15 @@ def main():
         for it in d["items"]:
             if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
             seen.add(it["id"])
+    # generated "label the diagram" questions (not stored in content/docs)
+    n_label = 0
+    for d in docs:
+        gen = label_items(d)
+        for it in gen:
+            if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
+            seen.add(it["id"])
+        d["items"] = d["items"] + gen
+        n_label += len(gen)
 
     out = os.path.join(ROOT, "data")
     for sub in ("items", "lessons"):
@@ -138,7 +193,7 @@ def main():
     open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8").write(sw)
 
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
-    print(f"✓ {len(docs)} documents · {cat['nItems']} questions · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
+    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} diagram labelling) · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ offline bundle: {len(files)} files, {size/1e6:.1f} MB · sw version {version}")
 
 

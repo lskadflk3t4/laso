@@ -54,3 +54,11 @@ Every human-readable string is an object with three keys: `{"fr": "...", "en": "
 - Course files (fiches, diapos, polys de cours): roughly 1 item per 1.2 KB of source (a 40 KB fiche ≈ 30–35 items), mixing types: mostly qcm + tf, plus card, order (processes, sequences, steps), match (structure↔function, term↔definition), calc wherever the course has formulas.
 - Distractors must be plausible exam traps (the classic confusions of the topic), not silly.
 - Stick to the material's content; do not invent facts beyond standard first-year knowledge.
+
+
+## Generated type: `label` (don't write these by hand)
+`tools/build.py` adds one "label the diagram" question per chapter drawing (`svg` block) that has at least 3 distinct short labels
+(2–36 characters, ≤ 6 words, not a sentence, number or formula). The item is written only to `data/items/`, never to `content/docs/`:
+`{"id": "<doc>-fig-<hash>", "type": "label", "chapter", "level", "source": "gen", "prompt", "explain", "fig": [section, block], "ask": [label keys]}`.
+The id hashes the drawing's French title, so keep drawing titles stable once published (renaming one resets its progress).
+To get good labelling questions, give drawings short noun labels (one structure per `data-k`) rather than sentences.

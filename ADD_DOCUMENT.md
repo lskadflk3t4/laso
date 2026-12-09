@@ -37,4 +37,5 @@ git add -A && git commit -m "Add Fiche 9 - Mitochondrie" && git push
 ```
 
 `build.py` refuses to build if a document is invalid, and it prints the problems.
+It also turns every chapter drawing with 3+ short labels into a "label the diagram" question (see `tools/DRILL_SCHEMA.md`).
 It also regenerates `sw.js`, so installed apps download the new content next time they're online. They then show a "New version — reload" button.

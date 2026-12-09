@@ -10,7 +10,7 @@ const store = {
 
 /* ---------- UI strings ---------- */
 const UI = {
-fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cartes, ordres, calculs, associations.",items:"questions",docs:"documents",done:"répondues",acc:"réussite",chapters:"chapitres",
+fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cartes, ordres, calculs, associations, schémas à légender.",items:"questions",docs:"documents",done:"répondues",acc:"réussite",chapters:"chapitres",
  sheet:"Grille de réponses",sheetHint:"1 rond = 1 document · rempli selon ta maîtrise",mastery:"maîtrise",
  mixed:"Révision mixte",mixedD:"20 questions au hasard dans toutes les matières",errors:"Mes erreurs",errorsD:"Refaire ce que tu as raté",
  exam:"Examen blanc",examD:"QCM chronométrés, notés sur 20",new:"Jamais vues",newD:"20 questions que tu n'as jamais faites",
@@ -28,7 +28,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  examSet:"Matières de l'examen",examN:"Nombre de QCM",examGo:"Lancer l'examen",perQ:"1 min 30 par QCM · barème : 1 pt sans faute, 0,5 avec 1 discordance, 0,2 avec 2",
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
- types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association"},lv:["","Base","Compréhension","Concours"],
+ types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma"},labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
  fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
@@ -38,7 +38,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  origIntro:"Le texte du livre n'est pas inclus dans LASO. Ouvre ici ton propre fichier .md de ce livre : il reste sur ton appareil (et reste disponible hors ligne).",
  origPick:"Choisir le fichier du livre",origWrong:"Ce fichier ne correspond pas exactement à l'édition attendue : les chapitres peuvent être décalés.",origForget:"Oublier ce fichier",
  origLoaded:"Fichier chargé",collection:"Contenu",chaptersOf:"chapitres"},
-en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/false, flashcards, ordering, calculations, matching.",items:"questions",docs:"documents",done:"answered",acc:"accuracy",chapters:"chapters",
+en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/false, flashcards, ordering, calculations, matching, diagrams to label.",items:"questions",docs:"documents",done:"answered",acc:"accuracy",chapters:"chapters",
  sheet:"Answer sheet",sheetHint:"1 bubble = 1 document · filled by your mastery",mastery:"mastery",
  mixed:"Mixed review",mixedD:"20 random questions across all subjects",errors:"My mistakes",errorsD:"Redo what you got wrong",
  exam:"Mock exam",examD:"Timed MCQs, marked out of 20",new:"Never seen",newD:"20 questions you haven't done yet",
@@ -56,7 +56,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  examSet:"Exam subjects",examN:"Number of MCQs",examGo:"Start exam",perQ:"1 min 30 per MCQ · marking: 1 pt if perfect, 0.5 with 1 mismatch, 0.2 with 2",
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
- types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching"},lv:["","Basic","Understanding","Exam-hard"],
+ types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram"},labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
  fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
@@ -66,7 +66,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  origIntro:"The book's text is not included in LASO. Open your own .md file of this book here: it stays on your device (and stays available offline).",
  origPick:"Choose the book file",origWrong:"This file does not exactly match the expected edition: chapters may be shifted.",origForget:"Forget this file",
  origLoaded:"File loaded",collection:"Content",chaptersOf:"chapters"},
-de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Richtig/Falsch, Karteikarten, Reihenfolgen, Rechnungen, Zuordnungen.",items:"Fragen",docs:"Dokumente",done:"beantwortet",acc:"richtig",chapters:"Kapitel",
+de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Richtig/Falsch, Karteikarten, Reihenfolgen, Rechnungen, Zuordnungen, Schemata zum Beschriften.",items:"Fragen",docs:"Dokumente",done:"beantwortet",acc:"richtig",chapters:"Kapitel",
  sheet:"Antwortbogen",sheetHint:"1 Kreis = 1 Dokument · gefüllt nach deinem Können",mastery:"Beherrschung",
  mixed:"Gemischte Wiederholung",mixedD:"20 zufällige Fragen aus allen Fächern",errors:"Meine Fehler",errorsD:"Falsch Beantwortetes wiederholen",
  exam:"Probeklausur",examD:"MC-Fragen auf Zeit, Note von 20",new:"Noch nie gesehen",newD:"20 Fragen, die du noch nicht gemacht hast",
@@ -84,7 +84,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  examSet:"Fächer der Klausur",examN:"Anzahl MC-Fragen",examGo:"Klausur starten",perQ:"1 min 30 pro Frage · Wertung: 1 Pkt fehlerfrei, 0,5 bei 1 Abweichung, 0,2 bei 2",
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
- types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung"},lv:["","Basis","Verständnis","Prüfung"],
+ types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema"},labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
  fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
@@ -432,10 +432,10 @@ function block(b){
   }
 }
 const fig = (title, inner) => `<figure class="vz">${title ? `<figcaption>${H(title)}</figcaption>` : ''}${inner}</figure>`;
-function fillSvg(w){
-  const b = BLK[+w.dataset.b]; if (!b) return;
+function fillSvg(w, b = BLK[+w.dataset.b]){
+  if (!b) return null;
   const doc = new DOMParser().parseFromString(b.svg, 'image/svg+xml');
-  const svg = doc.documentElement; if (!svg || svg.nodeName.toLowerCase() !== 'svg') return;
+  const svg = doc.documentElement; if (!svg || svg.nodeName.toLowerCase() !== 'svg') return null;
   for (const el of [...svg.querySelectorAll('*')]){
     const n = el.nodeName.toLowerCase();
     if (['script','foreignobject','image','iframe','a','use','style'].includes(n)){ el.remove(); continue; }
@@ -446,6 +446,7 @@ function fillSvg(w){
   const live = document.importNode(svg, true);
   w.replaceChildren(live);
   fitSvg(live);
+  return live;
 }
 // Grow the viewBox so long (translated) labels are never clipped at the drawing's edge.
 function fitSvg(svg){
@@ -578,15 +579,82 @@ function newQ(){
   const q = {it, checked: false, sel: new Set(), ans: null, seq: [], val: '', match: [], flipped: false};
   if (it.type === 'order') q.pool = shuffle(it.steps.map((s, i) => i));
   if (it.type === 'match'){ q.rights = shuffle(it.pairs.map((p, i) => i)); q.match = it.pairs.map(() => -1); }
+  if (it.type === 'label'){ q.ks = null; q.lab = {}; q.act = null; }  // filled in once the drawing is loaded (labelPrep)
   D.q = q;
+}
+/* ---------- "label the diagram" questions ---------- */
+// The item points at a drawing of its chapter: it.fig = [section, block], it.ask = label keys that may be blanked.
+const LABEL_MAX = 6;
+const figOf = it => S.lessons[S.cat.docs[it.fi].id]?.sections[it.fig[0]]?.blocks[it.fig[1]];
+const labKey = o => (o?.fr || '').trim();
+function labelPrep(q){
+  const b = figOf(q.it); if (!b) return false;
+  if (!q.ks){
+    q.ks = shuffle(q.it.ask.filter(k => b.labels?.[k])).slice(0, LABEL_MAX);
+    const seen = new Set(); q.chips = [];
+    for (const k of shuffle(q.ks)){ const t = labKey(b.labels[k]); if (!seen.has(t)){ seen.add(t); q.chips.push(b.labels[k]); } }
+    q.act = q.ks[0];
+  }
+  return q.ks.length > 0;
+}
+function mountLabel(){
+  const q = D.q, it = q.it, b = figOf(it), w = $('#lsvg'); if (!b || !w) return;
+  const svg = fillSvg(w, b); if (!svg) return;
+  const NS = 'http://www.w3.org/2000/svg', chipOf = t => q.chips.find(c => labKey(c) === t);
+  if (!q.sorted){
+    // number the boxes in reading order (top to bottom, then left to right)
+    const pos = {};
+    for (const k of q.ks){ const el = svg.querySelector(`text[data-k="${CSS.escape(k)}"]`); let bb = {x: 0, y: 0}; try { bb = el.getBBox(); } catch (e) {} pos[k] = bb; }
+    q.ks.sort((a, c) => Math.abs(pos[a].y - pos[c].y) > 8 ? pos[a].y - pos[c].y : pos[a].x - pos[c].x);
+    q.sorted = true; if (!Object.keys(q.lab).length) q.act = q.ks[0];
+  }
+  q.ks.forEach((k, n) => {
+    for (const el of svg.querySelectorAll(`text[data-k="${CSS.escape(k)}"]`)){
+      let bb; try { bb = el.getBBox(); } catch (e) { continue; }
+      const fs = parseFloat(getComputedStyle(el).fontSize) || 14, cx = bb.x + bb.width / 2, cy = bb.y + bb.height / 2;
+      const pick = q.lab[k], right = pick === labKey(b.labels[k]);
+      const shown = q.checked ? T(b.labels[k]) : pick ? T(chipOf(pick)) : String(n + 1);
+      const st = q.checked ? (right ? 'ok' : 'no') : pick ? 'fill' : 'num';
+      el.style.visibility = 'hidden';
+      const g = document.createElementNS(NS, 'g'); g.setAttribute('class', `mk ${st}${!q.checked && q.act === k ? ' act' : ''}`);
+      g.setAttribute('role', 'button'); g.setAttribute('tabindex', q.checked ? '-1' : '0'); g.setAttribute('aria-label', `${n + 1}${pick ? ' : ' + shown : ''}`);
+      const r = document.createElementNS(NS, 'rect'), t = document.createElementNS(NS, 'text');
+      t.setAttribute('x', cx); t.setAttribute('y', cy); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'central');
+      t.setAttribute('font-size', st === 'num' ? Math.max(fs, 16) : fs); t.textContent = shown;
+      g.append(r, t); el.after(g);
+      let tw = bb.width; try { tw = Math.max(bb.width, t.getBBox().width); } catch (e) {}
+      const rw = Math.max(tw + 14, 34), rh = Math.max(bb.height + 10, fs + 12, 26);  // big enough to tap on a phone
+      r.setAttribute('x', cx - rw / 2); r.setAttribute('y', cy - rh / 2); r.setAttribute('width', rw); r.setAttribute('height', rh); r.setAttribute('rx', 6);
+      if (!q.checked){
+        const pickBox = () => { q.act = k; showDrill(); };
+        g.addEventListener('click', pickBox);
+        g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); pickBox(); } });
+      }
+    }
+  });
+  fitSvg(svg);
 }
 const fmtNum = x => { if (x === 0) return '0'; const a = Math.abs(x); return (a >= 1e5 || a < 1e-3) ? x.toExponential(3).replace(/\.?0+e/, 'e') : String(+x.toPrecision(6)); };
 function parseNum(s){ s = String(s).trim().replace(/\s/g, '').replace(/,/g, '.').replace(/[×x·*]10\^?([−-]?\d+)/i, 'e$1').replace(/−/g, '-'); const v = Number(s); return Number.isFinite(v) ? v : NaN; }
 function showDrill(){
   S.view = showDrill;
   const q = D.q, it = q.it, d = S.cat.docs[it.fi], L = 'ABCDEF', ex = D.opt.exam && it.type === 'qcm';
+  if (it.type === 'label' && !S.lessons[d.id]){
+    // the drawing lives in the chapter file: load it, then come back (skip the question if it can't be read)
+    app.innerHTML = `<div class="drill"><div class="loading">${esc(u('loading'))}</div></div>`;
+    loadLesson(d).then(() => { if (D.q === q) showDrill(); }).catch(() => { if (D.q === q) next(); });
+    return;
+  }
+  if (it.type === 'label' && !labelPrep(q)) return next();
   let body = '';
-  if (it.type === 'qcm'){
+  if (it.type === 'label'){
+    const used = new Set(Object.values(q.lab)), b = figOf(it);
+    const fixes = q.checked ? q.ks.map((k, n) => q.lab[k] === labKey(b.labels[k]) ? '' : `<li><b>${n + 1}.</b> <s>${esc(T(q.chips.find(c => labKey(c) === q.lab[k])))}</s> → ${H(b.labels[k])}</li>`).filter(Boolean) : [];
+    body = `<p class="stem">${H(it.prompt)}</p>${q.checked ? '' : `<p class="small muted" style="margin:-8px 0 12px">${u('labelHint')}</p>`}
+      <figure class="vz lbq"><div class="svgw" id="lsvg"></div></figure>
+      ${q.checked ? '' : `<div class="chips lchips">${q.chips.map((c, i) => `<button class="chip${used.has(labKey(c)) ? ' used' : ''}" data-lc="${i}">${esc(T(c))}</button>`).join('')}</div>`}
+      ${fixes.length ? `<div class="card-b"><strong>${u('sol')}</strong><ul style="margin:6px 0 0;padding-left:1.2em">${fixes.join('')}</ul></div>` : ''}`;
+  } else if (it.type === 'qcm'){
     body = `<p class="stem">${H(it.stem)}</p><p class="small muted" style="margin:-8px 0 12px">${u('selectHint')}</p><div class="opts">${it.options.map((o, i) => {
       let cls = q.sel.has(i) ? 'sel' : ''; if (q.checked && !ex) cls += it.correct.includes(i) ? ' ok' : (q.sel.has(i) ? ' no' : '');
       const why = q.checked && !ex && it.why?.[i] ? `<span class="why">${H(it.why[i])}</span>` : '';
@@ -611,7 +679,7 @@ function showDrill(){
   let fb = '';
   if (q.checked && !ex){
     const head = it.type === 'card' ? '' : `<strong>${q.ok ? u('correct') : u('wrong')}${it.type === 'qcm' && !q.ok ? ` · ${q.disc} ${u('discord')}` : ''}</strong>`;
-    fb = `<div class="fb ${it.type === 'card' ? 'nt' : (q.ok ? 'ok' : 'no')}">${head}<div class="exh">${u('simple')}</div><p class="ex">${H(it.explain)}</p>${d.lesson ? `<p class="small" style="margin:8px 0 0"><a href="#d-${d.id}-read">📖 ${esc(u('manual'))} : ${esc(T(d.title))}</a></p>` : ''}</div>`;
+    fb = `<div class="fb ${it.type === 'card' ? 'nt' : (q.ok ? 'ok' : 'no')}">${head}<div class="exh">${u('simple')}</div><p class="ex">${H(it.explain)}</p>${d.lesson ? `<p class="small" style="margin:8px 0 0"><a href="#d-${d.id}-read${it.fig ? '-' + it.fig[0] : ''}">📖 ${esc(u('manual'))} : ${esc(T(d.title))}</a></p>` : ''}</div>`;
   }
   const last = D.pos === D.list.length - 1;
   let act = '';
@@ -627,6 +695,7 @@ function showDrill(){
       ${body}${fb}<p class="src">${esc(d.file)}</p></article>
     <div class="actions">${act}</div></div>`;
   if (D.end) tickTimer();
+  if (it.type === 'label') mountLabel();
   bindDrill();
 }
 // A match pick is right if it is the pair's own right side, or one worded identically (duplicate labels).
@@ -638,6 +707,7 @@ function canCheck(){
   if (it.type === 'order') return q.seq.length === it.steps.length;
   if (it.type === 'calc') return q.val !== '' && !Number.isNaN(parseNum(q.val));
   if (it.type === 'match') return q.match.every(m => m >= 0);
+  if (it.type === 'label') return !!q.ks && q.ks.every(k => q.lab[k]);
   return false;
 }
 function bindDrill(){
@@ -651,6 +721,14 @@ function bindDrill(){
     if (b.dataset.tf != null){ q.ans = b.dataset.tf === 'true'; return showDrill(); }
     if (b.dataset.add != null){ q.seq.push(+b.dataset.add); return showDrill(); }
     if (b.dataset.rm != null){ q.seq.splice(+b.dataset.rm, 1); return showDrill(); }
+    if (b.dataset.lc != null){
+      if (!q.act) return;
+      q.lab[q.act] = labKey(q.chips[+b.dataset.lc]);
+      // move on to the next empty box (after the current one, wrapping around)
+      const i = q.ks.indexOf(q.act), order = [...q.ks.slice(i + 1), ...q.ks.slice(0, i)];
+      q.act = order.find(k => !q.lab[k]) || null;
+      return showDrill();
+    }
     if (b.id === 'flip'){ q.flipped = true; return showDrill(); }
     if (b.dataset.rate != null){ q.ok = b.dataset.rate === '1'; q.checked = true; record(it.id, q.ok); D.res.push({id: it.id, ok: q.ok}); return showDrill(); }
     if (b.id === 'chk') return check();
@@ -664,6 +742,7 @@ function check(){
   else if (it.type === 'order') ok = q.seq.every((si, k) => si === k);
   else if (it.type === 'calc'){ const v = parseNum(q.val), a = it.answer, tol = Math.max(it.tol || 0.02, 1e-9); ok = a === 0 ? Math.abs(v) <= tol : Math.abs(v - a) <= tol * Math.abs(a); }
   else if (it.type === 'match') ok = q.match.every((m, i) => mOk(it, q, i));
+  else if (it.type === 'label'){ const b = figOf(it); ok = q.ks.every(k => q.lab[k] === labKey(b.labels[k])); }
   q.ok = ok; q.checked = true; record(it.id, ok); D.res.push({id: it.id, ok, disc: q.disc});
   if (D.opt.exam && it.type === 'qcm') return next();
   showDrill(); const fb = document.querySelector('.fb'); fb && fb.scrollIntoView({block: 'nearest', behavior: 'smooth'});

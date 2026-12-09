@@ -337,3 +337,22 @@ figure.vz .cap{font-size:13.5px;color:var(--muted);margin-top:8px}
 .bookbox>summary .t{flex:1}
 .bookbox .listcol{padding:0 12px 12px}
 .chap.orig{max-width:820px} .chap.orig p{margin:6px 0} .chap.orig hr{border:0;border-top:2px dashed var(--line);margin:24px 0}
+
+/* "label the diagram" drill */
+.lbq{margin:6px 0 14px}
+.svgw .mk{cursor:pointer}
+.svgw .mk rect{fill:var(--card);stroke:var(--pen);stroke-width:1.8;stroke-dasharray:5 3}
+.svgw .mk text{fill:var(--ink);font-weight:700;font-family:var(--fb)}
+.svgw .mk.num text{fill:var(--pen)}
+.svgw .mk.fill rect{fill:var(--pen-bg);stroke-dasharray:none}
+.svgw .mk.act rect{fill:var(--pen-bg);stroke-width:3;stroke-dasharray:none}
+.svgw .mk.act.num text{fill:var(--pen)}
+.svgw .mk.ok{cursor:default} .svgw .mk.ok rect{fill:var(--ok-bg);stroke:var(--ok);stroke-dasharray:none}
+.svgw .mk.no{cursor:default} .svgw .mk.no rect{fill:var(--no-bg);stroke:var(--no);stroke-dasharray:none}
+.svgw .mk.ok text{fill:var(--ok)} .svgw .mk.no text{fill:var(--no)}
+.svgw .mk:focus-visible{outline:none} .svgw .mk:focus-visible rect{stroke-width:3.4}
+@media (prefers-reduced-motion:no-preference){.svgw .mk.act rect{animation:mkpulse 1.4s ease-in-out infinite}}
+@keyframes mkpulse{50%{stroke-opacity:.45}}
+.lchips{margin:0 0 6px}
+.lchips .chip{font-weight:600}
+.lchips .chip.used{opacity:.5;border-style:dashed}
