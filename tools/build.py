@@ -70,11 +70,11 @@ def label_items(d):
     out, used = [], set()
     for si, s in enumerate(L["sections"]):
         for bi, b in enumerate(s["blocks"]):
-            if b.get("t") != "svg":
+            if b.get("t") not in ("svg", "plate"):
                 continue
             labels = b.get("labels") or {}
-            keys = [k for k in dict.fromkeys(re.findall(r'<text\b[^>]*\bdata-k="([^"]+)"', b["svg"]))
-                    if k in labels and _labelable(labels[k])]
+            found = [p[0] for p in b["pins"]] if b["t"] == "plate" else re.findall(r'<text\b[^>]*\bdata-k="([^"]+)"', b["svg"])
+            keys = [k for k in dict.fromkeys(found) if k in labels and _labelable(labels[k])]
             if len({labels[k]["fr"].strip() for k in keys}) < 3:
                 continue
             title = b.get("title") or s["title"]
@@ -180,6 +180,7 @@ def main():
     files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/app.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
+    files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "plates", "*.svg")))
     files += ["data/catalog.json", "data/errata.json", "data/netmap.json"] + [f"data/mapterms-{l}.json" for l in ("fr", "en", "de")]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "items", "*.json")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "lessons", "*.json")))

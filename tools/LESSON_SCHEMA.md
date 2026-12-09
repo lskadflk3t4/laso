@@ -41,6 +41,7 @@ ERRATUM = `{"where": "short location, e.g. QCM 5 / §II.B / slide 12", "claim": 
 | `timeline` | `title`, `events: [{"date": "1952", "text": {..}}]` | dated timeline (history, development days J0–J6, laws) |
 | `scale` | `title`, `items: [{"label": {..}, "value": number, "unit": "nm"}]`, optional `log: true` | horizontal bar comparison (sizes, energies, masses, half-lives) |
 | `svg` | `title`, `svg` (a complete `<svg viewBox="…">` string), `labels: {"k1": {..}, ...}`, optional `caption` | custom drawing |
+| `plate` | `plate`, `src` (assets/plates/…svg), `size` [w,h], `vb` [x,y,w,h] (crop), `title`, `labels: {k: {..}}`, `pins: [[k, x, y], …]` (drawing units), `credit: {author, license, license_url, source}`, optional `r` (pin radius) | real anatomical illustration with numbered pins + legend |
 | `graph` | `model` (see below), optional `init: {param: value}`, optional `title`, `caption` | interactive graph with sliders (assets/graphs.js) |
 
 ### Rules for `svg`
@@ -48,6 +49,9 @@ ERRATUM = `{"where": "short location, e.g. QCM 5 / §II.B / slide 12", "claim": 
 - Colours: use these class names instead of fixed colours so dark mode works: `class="s"` (stroke ink, no fill), `class="f1"` (main fill), `class="f2"` (second fill), `class="f3"` (accent fill), `class="fl"` (light fill), `class="t"` (text), `class="tm"` (muted small text). You may still use stroke-width, opacity, rx, etc.
 - Every word inside the drawing comes from `labels`: write `<text class="t" x=".." y=".." data-k="k1"></text>` and put `"k1": {"fr","en","de"}` in `labels`. Symbols that are the same in every language (Na⁺, ATP, 5'→3', C1) may be written directly.
 - Keep it clean: ≤ 40 elements, font-size 12–16 in viewBox units around 600 wide, nothing overlapping.
+
+### Anatomy plates (`plate`)
+Plates are not written by hand: add an entry to `tools/plates_spec.py` (source drawing from the Bioicons collection, licence, optional crop, pins with fr/en/de labels, target sections) and run `python3 tools/place_plates.py <bioicons>/static/icons`. Only openly licensed drawings (CC0, CC BY) may be used, and the credit is always shown. Place each pin on the structure itself and check it on a rendered preview; pins closer than ~2 pin radii overlap, so crop the drawing (`crop`) to enlarge dense regions such as the carpus.
 
 ### Step-by-step replay
 Every `flow`, `cycle` and `timeline` gets a “Pas à pas” button in the app, which reveals the steps one at a time. Write steps as short, self-contained lines in the right order (the reader guesses the next one), and use a `cycle` whenever the last step leads back to the first.

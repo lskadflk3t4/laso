@@ -29,7 +29,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
  types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma"},labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
- graphTag:"Interactif",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
+ graphTag:"Interactif",plCredit:"Illustration",plMod:"numéros et légendes ajoutés par LASO",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
  says:"Le support dit",actually:"En réalité",errN:"erreurs repérées",errNone:"Aucune erreur repérée dans ce document.",where:"Où",
@@ -57,7 +57,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
  types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram"},labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
- graphTag:"Interactive",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
+ graphTag:"Interactive",plCredit:"Illustration",plMod:"numbers and labels added by LASO",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
  says:"The course says",actually:"Actually",errN:"errors found",errNone:"No errors found in this document.",where:"Where",
@@ -85,7 +85,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
  types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema"},labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
- graphTag:"Interaktiv",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
+ graphTag:"Interaktiv",plCredit:"Abbildung",plMod:"Nummern und Beschriftungen von LASO ergänzt",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
  says:"Die Unterlage sagt",actually:"Richtig ist",errN:"Fehler gefunden",errNone:"In diesem Dokument wurden keine Fehler gefunden.",where:"Wo",
@@ -403,6 +403,7 @@ async function renderReader(d, box, sec){
   for (const w of box.querySelectorAll('.gw[data-b]')) LGraph.mount(w, BLK[+w.dataset.b], S.lang);
   for (const c of box.querySelectorAll('.cyc[data-n]')) drawCycleRing(c);
   bindSteps(box);
+  bindPlates(box);
   // section links use plain scroll (keep hash route on the document)
   box.querySelector('.toc').onclick = e => { const a = e.target.closest('a[data-sec]'); if (!a) return; e.preventDefault(); const el = $('#sec-' + a.dataset.sec); el && el.scrollIntoView({behavior: 'smooth', block: 'start'}); history.replaceState(null, '', '#d-' + d.id + '-read-' + a.dataset.sec); };
   // mark sections read when scrolled past; highlight current
@@ -430,6 +431,9 @@ function block(b){
       return fig(b.title, `<div class="sc">${b.items.map((x, k) => `<div class="r"><span>${H(x.label)}</span><span class="b"><i style="width:${Math.max(1, ((vals[k] - mn) / ((mx - mn) || 1)) * 100).toFixed(1)}%"></i></span><span class="v">${esc(fmtNum(x.value))} ${esc(x.unit || '')}</span></div>`).join('')}</div>${b.log ? '<p class="cap">log</p>' : ''}`);
     }
     case 'svg': { BLK.push(b); return fig(b.title, `<div class="svgw" data-b="${BLK.length - 1}"></div>${b.caption ? `<p class="cap">${H(b.caption)}</p>` : ''}`); }
+    case 'plate': { BLK.push(b);
+      return `<figure class="vz plate"><figcaption>${H(b.title)}</figcaption><div class="svgw plw" data-b="${BLK.length - 1}"></div>
+        <ol class="plleg">${b.pins.map(([k], i) => `<li data-i="${i}" tabindex="0" role="button" aria-pressed="false"><b>${i + 1}</b><span>${H(b.labels[k])}</span></li>`).join('')}</ol>${plateCredit(b)}</figure>`; }
     case 'graph': { if (!window.LGraph?.models[b.model]) return ''; BLK.push(b);
       return `<figure class="vz gr"><figcaption><span class="gtag">📈 ${esc(u('graphTag'))}</span>${b.title ? H(b.title) : esc(LGraph.title(b.model, S.lang))}</figcaption><div class="gw" data-model="${esc(b.model)}" data-b="${BLK.length - 1}"></div></figure>`; }
     default: return '';
@@ -477,21 +481,47 @@ function bindSteps(box){
   box.addEventListener('keydown', e => { const f = e.target.closest?.('figure.stepping'); if (!f) return;
     if (e.key === 'ArrowRight'){ e.preventDefault(); stepAction(f, 'next'); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); stepAction(f, 'prev'); } else if (e.key === 'Escape') stepAction(f, 'stop'); });
 }
-function fillSvg(w, b = BLK[+w.dataset.b]){
+function fillSvg(w, b = BLK[+w.dataset.b], ask = null){
   if (!b) return null;
-  const doc = new DOMParser().parseFromString(b.svg, 'image/svg+xml');
+  const isPlate = b.t === 'plate', plateSrc = isPlate && /^assets\/plates\/[a-z0-9-]+\.svg$/.test(b.src) ? b.src : null;
+  const doc = new DOMParser().parseFromString(isPlate ? plateSvg(b, ask) : b.svg, 'image/svg+xml');
   const svg = doc.documentElement; if (!svg || svg.nodeName.toLowerCase() !== 'svg') return null;
   for (const el of [...svg.querySelectorAll('*')]){
     const n = el.nodeName.toLowerCase();
-    if (['script','foreignobject','image','iframe','a','use','style'].includes(n)){ el.remove(); continue; }
-    for (const at of [...el.attributes]){ if (/^on/i.test(at.name) || /href/i.test(at.name) || /url\(/i.test(at.value)) el.removeAttribute(at.name); }
+    const ownImg = n === 'image' && plateSrc && el.getAttribute('href') === plateSrc;
+    if (!ownImg && ['script','foreignobject','image','iframe','a','use','style'].includes(n)){ el.remove(); continue; }
+    for (const at of [...el.attributes]){ if (/^on/i.test(at.name) || (!ownImg && /href/i.test(at.name)) || /url\(/i.test(at.value)) el.removeAttribute(at.name); }
     const k = el.getAttribute('data-k'); if (k && b.labels?.[k]) el.textContent = T(b.labels[k]);
   }
   svg.setAttribute('role', 'img'); svg.setAttribute('aria-label', T(b.title));
   const live = document.importNode(svg, true);
   w.replaceChildren(live);
-  fitSvg(live);
+  if (!isPlate) fitSvg(live);   // a plate keeps its crop
   return live;
+}
+/* ---------- anatomy plates: an openly licensed drawing + numbered pins (+ legend) ---------- */
+// reading mode: numbered markers; drill mode (ask = keys to blank): small text holders the drill turns into boxes
+function plateSvg(b, ask){
+  const [x0, y0, w, h] = b.vb, r = b.r || Math.max(w, h) * 0.024, fs = r * 1.15;
+  let g = `<rect class="plbg" x="${x0}" y="${y0}" width="${w}" height="${h}"/><image href="${esc(b.src)}" x="0" y="0" width="${b.size[0]}" height="${b.size[1]}"/>`;
+  b.pins.forEach(([k, x, y], i) => {
+    if (ask){
+      if (ask.has(k)) g += `<text class="plk" data-pk="${esc(k)}" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-size="${fs}">00</text>`;
+      else g += `<circle class="pld" cx="${x}" cy="${y}" r="${r * 0.45}" stroke-width="${r * 0.18}"/>`;
+    } else g += `<g class="pin" data-i="${i}"><circle class="plm" cx="${x}" cy="${y}" r="${r}" stroke-width="${r * 0.2}"/><text class="pln" x="${x}" y="${y}" text-anchor="middle" dominant-baseline="central" font-size="${fs}">${i + 1}</text></g>`;
+  });
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x0} ${y0} ${w} ${h}">${g}</svg>`;
+}
+const plateCredit = b => { const c = b.credit || {}; return `<p class="cap plcr">${esc(u('plCredit'))} : ${esc(c.author || '')}, ${c.license_url ? `<a href="${esc(c.license_url)}" target="_blank" rel="noopener">${esc(c.license || '')}</a>` : esc(c.license || '')} — ${esc(u('plMod'))}</p>`; };
+function bindPlates(box){
+  const hl = (f, i) => { const on = f.dataset.hl === String(i) ? null : String(i);
+    if (on == null) delete f.dataset.hl; else f.dataset.hl = on;
+    f.classList.toggle('hlon', on != null);
+    f.querySelectorAll('.pin').forEach(p => p.classList.toggle('hl', p.dataset.i === on));
+    f.querySelectorAll('.plleg li').forEach(li => { const m = li.dataset.i === on; li.classList.toggle('hl', m); li.setAttribute('aria-pressed', m); }); };
+  box.addEventListener('click', e => { const f = e.target.closest('figure.plate'); if (!f) return;
+    const t = e.target.closest('.plleg li, .pin'); if (t) hl(f, t.dataset.i); });
+  box.addEventListener('keydown', e => { const li = e.target.closest?.('.plleg li'); if (li && (e.key === 'Enter' || e.key === ' ')){ e.preventDefault(); hl(li.closest('figure.plate'), li.dataset.i); } });
 }
 // Grow the viewBox so long (translated) labels are never clipped at the drawing's edge.
 function fitSvg(svg){
@@ -644,17 +674,19 @@ function labelPrep(q){
 }
 function mountLabel(){
   const q = D.q, it = q.it, b = figOf(it), w = $('#lsvg'); if (!b || !w) return;
-  const svg = fillSvg(w, b); if (!svg) return;
+  const svg = fillSvg(w, b, b.t === 'plate' ? new Set(q.ks) : null); if (!svg) return;
   const NS = 'http://www.w3.org/2000/svg', chipOf = t => q.chips.find(c => labKey(c) === t);
+  // box sizes are in drawing units: scale them to the plate (custom drawings are ≈ 600 units wide)
+  const K = b.t === 'plate' ? Math.max(b.vb[2], b.vb[3] * 0.8) / 440 : 1;
   if (!q.sorted){
     // number the boxes in reading order (top to bottom, then left to right)
     const pos = {};
-    for (const k of q.ks){ const el = svg.querySelector(`text[data-k="${CSS.escape(k)}"]`); let bb = {x: 0, y: 0}; try { bb = el.getBBox(); } catch (e) {} pos[k] = bb; }
+    for (const k of q.ks){ const el = svg.querySelector(`text[data-k="${CSS.escape(k)}"], text[data-pk="${CSS.escape(k)}"]`); let bb = {x: 0, y: 0}; try { bb = el.getBBox(); } catch (e) {} pos[k] = bb; }
     q.ks.sort((a, c) => Math.abs(pos[a].y - pos[c].y) > 8 ? pos[a].y - pos[c].y : pos[a].x - pos[c].x);
     q.sorted = true; if (!Object.keys(q.lab).length) q.act = q.ks[0];
   }
   q.ks.forEach((k, n) => {
-    for (const el of svg.querySelectorAll(`text[data-k="${CSS.escape(k)}"]`)){
+    for (const el of svg.querySelectorAll(`text[data-k="${CSS.escape(k)}"], text[data-pk="${CSS.escape(k)}"]`)){
       let bb; try { bb = el.getBBox(); } catch (e) { continue; }
       const fs = parseFloat(getComputedStyle(el).fontSize) || 14, cx = bb.x + bb.width / 2, cy = bb.y + bb.height / 2;
       const pick = q.lab[k], right = pick === labKey(b.labels[k]);
@@ -665,11 +697,11 @@ function mountLabel(){
       g.setAttribute('role', 'button'); g.setAttribute('tabindex', q.checked ? '-1' : '0'); g.setAttribute('aria-label', `${n + 1}${pick ? ' : ' + shown : ''}`);
       const r = document.createElementNS(NS, 'rect'), t = document.createElementNS(NS, 'text');
       t.setAttribute('x', cx); t.setAttribute('y', cy); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'central');
-      t.setAttribute('font-size', st === 'num' ? Math.max(fs, 16) : fs); t.textContent = shown;
+      t.setAttribute('font-size', st === 'num' ? Math.max(fs, 16 * K) : fs); t.textContent = shown;
       g.append(r, t); el.after(g);
       let tw = bb.width; try { tw = Math.max(bb.width, t.getBBox().width); } catch (e) {}
-      const rw = Math.max(tw + 14, 34), rh = Math.max(bb.height + 10, fs + 12, 26);  // big enough to tap on a phone
-      r.setAttribute('x', cx - rw / 2); r.setAttribute('y', cy - rh / 2); r.setAttribute('width', rw); r.setAttribute('height', rh); r.setAttribute('rx', 6);
+      const rw = Math.max(tw + 14 * K, 34 * K), rh = Math.max(bb.height + 10 * K, fs + 12 * K, 26 * K);  // big enough to tap on a phone
+      r.setAttribute('x', cx - rw / 2); r.setAttribute('y', cy - rh / 2); r.setAttribute('width', rw); r.setAttribute('height', rh); r.setAttribute('rx', 6 * K);
       if (!q.checked){
         const pickBox = () => { q.act = k; showDrill(); };
         g.addEventListener('click', pickBox);
@@ -677,7 +709,7 @@ function mountLabel(){
       }
     }
   });
-  fitSvg(svg);
+  if (b.t !== 'plate') fitSvg(svg);
 }
 const fmtNum = x => { if (x === 0) return '0'; const a = Math.abs(x); return (a >= 1e5 || a < 1e-3) ? x.toExponential(3).replace(/\.?0+e/, 'e') : String(+x.toPrecision(6)); };
 function parseNum(s){ s = String(s).trim().replace(/\s/g, '').replace(/,/g, '.').replace(/[×x·*]10\^?([−-]?\d+)/i, 'e$1').replace(/−/g, '-'); const v = Number(s); return Number.isFinite(v) ? v : NaN; }
@@ -696,7 +728,7 @@ function showDrill(){
     const used = new Set(Object.values(q.lab)), b = figOf(it);
     const fixes = q.checked ? q.ks.map((k, n) => q.lab[k] === labKey(b.labels[k]) ? '' : `<li><b>${n + 1}.</b> <s>${esc(T(q.chips.find(c => labKey(c) === q.lab[k])))}</s> → ${H(b.labels[k])}</li>`).filter(Boolean) : [];
     body = `<p class="stem">${H(it.prompt)}</p>${q.checked ? '' : `<p class="small muted" style="margin:-8px 0 12px">${u('labelHint')}</p>`}
-      <figure class="vz lbq"><div class="svgw" id="lsvg"></div></figure>
+      <figure class="vz lbq${b.t === 'plate' ? ' plate' : ''}"><div class="svgw${b.t === 'plate' ? ' plw' : ''}" id="lsvg"></div>${b.t === 'plate' ? plateCredit(b) : ''}</figure>
       ${q.checked ? '' : `<div class="chips lchips">${q.chips.map((c, i) => `<button class="chip${used.has(labKey(c)) ? ' used' : ''}" data-lc="${i}">${esc(T(c))}</button>`).join('')}</div>`}
       ${fixes.length ? `<div class="card-b"><strong>${u('sol')}</strong><ul style="margin:6px 0 0;padding-left:1.2em">${fixes.join('')}</ul></div>` : ''}`;
   } else if (it.type === 'qcm'){

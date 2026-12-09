@@ -416,3 +416,29 @@ figure.stp figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-con
 .stepbar .shint:empty{display:none}
 figure.stepping:focus{outline:none}
 @media (prefers-reduced-motion:reduce){.stepping .sfut,.stepping .sdone,.stepping .scur{transition:none}}
+
+/* anatomy plates (openly licensed drawings + numbered pins) */
+figure.plate .plw{border-radius:10px;overflow:hidden;background:#fff}
+figure.plate .plw svg{max-height:560px;margin:0 auto}
+.plw .plbg{fill:#fff}
+.plw .plm{fill:#1f4fd8;stroke:#fff;cursor:pointer;transition:fill .15s}
+.plw .pln{fill:#fff;font-weight:800;font-family:var(--fb);pointer-events:none}
+.plw .pin{cursor:pointer;transition:opacity .2s}
+.plw .pin.hl .plm{fill:#d43d1f}
+figure.plate.hlon .plw .pin:not(.hl){opacity:.3}
+.plw .pld{fill:#1f4fd8;stroke:#fff}
+.plleg{list-style:none;margin:12px 0 4px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 14px;font-size:14px}
+.plleg li{display:flex;align-items:baseline;gap:8px;padding:4px 6px;border-radius:8px;cursor:pointer}
+.plleg li:hover{background:var(--paper)}
+.plleg li b{flex:0 0 auto;min-width:22px;height:22px;border-radius:50%;background:var(--pen);color:var(--pen-ink);font-size:12px;display:inline-flex;align-items:center;justify-content:center}
+.plleg li.hl{background:var(--no-bg)} .plleg li.hl b{background:var(--no)}
+.plcr{font-size:12px !important}
+.plcr a{color:inherit}
+/* the labelling drill's boxes on a white plate */
+.plw .mk rect{fill:#fff} .plw .mk.fill rect,.plw .mk.act rect{fill:#e6edff}
+.plw .mk text{fill:#121826} .plw .mk.num text{fill:#1f4fd8}
+.plw .mk.ok rect{fill:#e1f5ee;stroke:#0f7d5c} .plw .mk.ok text{fill:#0f7d5c}
+.plw .mk.no rect{fill:#fde9e4;stroke:#d43d1f} .plw .mk.no text{fill:#d43d1f}
+.plw .mk rect{vector-effect:non-scaling-stroke;stroke-width:1.6px;stroke-dasharray:none}
+.plw .mk.act rect{stroke-width:2.6px} .plw .mk.ok rect,.plw .mk.no rect{stroke-width:2px}
+.plw .plk{font-family:var(--fb)}

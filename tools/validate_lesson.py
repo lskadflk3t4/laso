@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Validate textbook chapter JSON files. Usage: validate_lesson.py lessons/b01/*.json"""
-import json, sys, re
+import json, sys, re, os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 LANGS = ("fr", "en", "de")
 CALLOUTS = {"key", "trap", "tip", "mnemonic", "exam", "erratum"}
-VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph"}
+VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate"}
 # interactive graph models implemented in assets/graphs.js (keep in sync)
 GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk"}
 BAD_SVG = re.compile(r"<\s*(script|image|foreignObject|iframe|a\b)|on\w+\s*=|href\s*=|url\(", re.I)
@@ -101,6 +103,22 @@ def check_obj(d):
                 for k in re.findall(r'data-k="([^"]+)"', sv or ""):
                     if k not in labels: errs.append(f"{bw}: data-k {k!r} has no label")
                 if b.get("caption") is not None: L(b["caption"], bw + ".caption")
+            elif t == "plate":
+                L(b.get("title"), bw + ".title")
+                src = b.get("src") or ""
+                if not re.fullmatch(r"assets/plates/[a-z0-9-]+\.svg", src): errs.append(f"{bw}: bad plate src {src!r}")
+                elif not os.path.exists(os.path.join(ROOT, src)): errs.append(f"{bw}: missing file {src}")
+                for f in ("size", "vb"):
+                    v = b.get(f)
+                    if not (isinstance(v, list) and all(isinstance(x, (int, float)) for x in v) and len(v) == (2 if f == "size" else 4)): errs.append(f"{bw}: bad {f}")
+                labels = b.get("labels") or {}
+                for k, x in labels.items(): L(x, f"{bw}.labels.{k}")
+                pins = b.get("pins") or []
+                if len(pins) < 3: errs.append(f"{bw}: <3 pins")
+                for p in pins:
+                    if not (isinstance(p, list) and len(p) == 3 and p[0] in labels): errs.append(f"{bw}: bad pin {p!r}")
+                c = b.get("credit") or {}
+                if not (c.get("author") and c.get("license")): errs.append(f"{bw}: plate needs credit.author and credit.license")
             elif t == "graph":
                 if b.get("model") not in GRAPH_MODELS: errs.append(f"{bw}: unknown graph model {b.get('model')!r}")
                 for k in ("title", "caption"):
