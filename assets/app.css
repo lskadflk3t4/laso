@@ -392,3 +392,27 @@ figure.gr{border-color:color-mix(in srgb,var(--pen) 35%,var(--line))}
 .grow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:6px 0}
 .grow .btn{min-height:38px}
 .gsim{font-style:italic}
+
+/* step-by-step replay of flows, cycles and timelines */
+figure.stp figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}
+.stepgo{border:1px solid color-mix(in srgb,var(--pen) 45%,var(--line));background:var(--pen-bg);color:var(--pen);border-radius:999px;min-height:34px;padding:0 12px;font:700 13px var(--fb);cursor:pointer;white-space:nowrap}
+.stepgo:hover{border-color:var(--pen)}
+.stepping .sfut{opacity:.18;filter:blur(3px);transition:opacity .25s,filter .25s}
+.stepping .sdone{opacity:.55;transition:opacity .25s}
+.stepping .scur{opacity:1;filter:none;transition:opacity .25s,box-shadow .25s,transform .25s}
+.stepping .flow > .st.scur,.stepping .cyc > .nd.scur{background:var(--pen);color:var(--pen-ink);box-shadow:0 0 0 4px color-mix(in srgb,var(--pen) 30%,transparent)}
+.stepping .flow > .st.scur b,.stepping .cyc > .nd.scur b{color:var(--pen-ink)}
+.stepping .cyc > .nd.scur{z-index:2}
+.stepping .tl > li.scur .dot{box-shadow:0 0 0 3px var(--card),0 0 0 7px color-mix(in srgb,var(--pen) 35%,transparent)}
+.stepping .tl > li.scur > span:last-child{font-weight:700}
+.stepping .cyc path.arc{opacity:.4;transition:opacity .25s}
+.stepping .cyc path.arc.sfut{opacity:.08}
+.stepping .cyc path.arc.scur{opacity:1}
+.stepbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:12px;padding-top:12px;border-top:1px dashed var(--line)}
+.stepbar .btn{min-height:40px}
+.stepbar .sct{font-weight:700;font-variant-numeric:tabular-nums;min-width:6.5em;text-align:center}
+.stepbar .sx{margin-left:auto}
+.stepbar .shint{flex-basis:100%;margin:0}
+.stepbar .shint:empty{display:none}
+figure.stepping:focus{outline:none}
+@media (prefers-reduced-motion:reduce){.stepping .sfut,.stepping .sdone,.stepping .scur{transition:none}}

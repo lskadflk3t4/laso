@@ -29,7 +29,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
  types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma"},labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
- graphTag:"Interactif",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
+ graphTag:"Interactif",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
  says:"Le support dit",actually:"En réalité",errN:"erreurs repérées",errNone:"Aucune erreur repérée dans ce document.",where:"Où",
@@ -57,7 +57,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
  types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram"},labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
- graphTag:"Interactive",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
+ graphTag:"Interactive",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
  says:"The course says",actually:"Actually",errN:"errors found",errNone:"No errors found in this document.",where:"Where",
@@ -85,7 +85,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
  types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema"},labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
- graphTag:"Interaktiv",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
+ graphTag:"Interaktiv",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
  says:"Die Unterlage sagt",actually:"Richtig ist",errN:"Fehler gefunden",errNone:"In diesem Dokument wurden keine Fehler gefunden.",where:"Wo",
@@ -402,6 +402,7 @@ async function renderReader(d, box, sec){
   for (const w of box.querySelectorAll('.svgw[data-b]')) fillSvg(w);
   for (const w of box.querySelectorAll('.gw[data-b]')) LGraph.mount(w, BLK[+w.dataset.b], S.lang);
   for (const c of box.querySelectorAll('.cyc[data-n]')) drawCycleRing(c);
+  bindSteps(box);
   // section links use plain scroll (keep hash route on the document)
   box.querySelector('.toc').onclick = e => { const a = e.target.closest('a[data-sec]'); if (!a) return; e.preventDefault(); const el = $('#sec-' + a.dataset.sec); el && el.scrollIntoView({behavior: 'smooth', block: 'start'}); history.replaceState(null, '', '#d-' + d.id + '-read-' + a.dataset.sec); };
   // mark sections read when scrolled past; highlight current
@@ -420,10 +421,10 @@ function block(b){
     case 'table': return `<div class="tw"><table>${b.head?.length ? `<thead><tr>${b.head.map(h => `<th>${H(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${H(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     case 'callout': return `<div class="co ${esc(b.kind)}"><b class="k">${esc(u('co')[b.kind] || '')}</b>${H(b.text)}</div>`;
     case 'formula': return `<div class="fm"><div class="e">${esc(b.expr)}</div>${(b.where||[]).length ? `<dl>${b.where.map(w => `<dt>${esc(w.sym)}</dt><dd>${H(w.text)}</dd>`).join('')}</dl>` : ''}${b.note ? `<p class="small muted" style="margin:8px 0 0">${H(b.note)}</p>` : ''}</div>`;
-    case 'flow': return fig(b.title, `<div class="flow">${b.steps.map((s, k) => `${k ? '<span class="ar" aria-hidden="true">→</span>' : ''}<div class="st"><b>${k + 1}</b>${H(s)}</div>`).join('')}</div>`);
-    case 'cycle': { const n = b.steps.length; return fig(b.title, `<div class="cyc" data-n="${n}">${b.steps.map((s, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / n, x = 50 + 37 * Math.cos(a), y = 50 + 37 * Math.sin(a); return `<div class="nd" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%"><b>${k + 1}</b>${H(s)}</div>`; }).join('')}</div>`); }
+    case 'flow': return figStep(b.title, `<div class="flow">${b.steps.map((s, k) => `${k ? '<span class="ar" aria-hidden="true">→</span>' : ''}<div class="st"><b>${k + 1}</b>${H(s)}</div>`).join('')}</div>`);
+    case 'cycle': { const n = b.steps.length; return figStep(b.title, `<div class="cyc" data-n="${n}">${b.steps.map((s, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / n, x = 50 + 37 * Math.cos(a), y = 50 + 37 * Math.sin(a); return `<div class="nd" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%"><b>${k + 1}</b>${H(s)}</div>`; }).join('')}</div>`); }
     case 'tree': { const walk = ch => ch?.length ? `<ul>${ch.map(c => `<li><span class="lb">${H(c.label)}</span>${walk(c.children)}</li>`).join('')}</ul>` : ''; return fig(b.title, `<div class="tree"><ul><li><span class="lb">${H(b.root)}</span>${walk(b.children)}</li></ul></div>`); }
-    case 'timeline': return fig(b.title, `<ol class="tl">${b.events.map(e => `<li><span class="d">${esc(e.date)}</span><span class="dot"></span><span>${H(e.text)}</span></li>`).join('')}</ol>`);
+    case 'timeline': return figStep(b.title, `<ol class="tl">${b.events.map(e => `<li><span class="d">${esc(e.date)}</span><span class="dot"></span><span>${H(e.text)}</span></li>`).join('')}</ol>`);
     case 'scale': {
       const vals = b.items.map(x => b.log ? Math.log10(x.value) : x.value), mn = b.log ? Math.min(...vals) - .3 : 0, mx = Math.max(...vals);
       return fig(b.title, `<div class="sc">${b.items.map((x, k) => `<div class="r"><span>${H(x.label)}</span><span class="b"><i style="width:${Math.max(1, ((vals[k] - mn) / ((mx - mn) || 1)) * 100).toFixed(1)}%"></i></span><span class="v">${esc(fmtNum(x.value))} ${esc(x.unit || '')}</span></div>`).join('')}</div>${b.log ? '<p class="cap">log</p>' : ''}`);
@@ -435,6 +436,47 @@ function block(b){
   }
 }
 const fig = (title, inner) => `<figure class="vz">${title ? `<figcaption>${H(title)}</figcaption>` : ''}${inner}</figure>`;
+// sequences (flow, cycle, timeline) can be replayed one step at a time
+const figStep = (title, inner) => `<figure class="vz stp"><figcaption>${title ? H(title) : ''}<button type="button" class="stepgo" data-step="go">▶ ${esc(u('stepGo'))}</button></figcaption>${inner}</figure>`;
+/* ---------- step-by-step replay of flows, cycles and timelines ---------- */
+const stepItems = f => [...f.querySelectorAll('.flow > .st, .cyc > .nd, .tl > li')];
+function stepPaint(f){
+  const k = +f.dataset.k, items = stepItems(f), n = items.length, cyc = !!f.querySelector('.cyc');
+  items.forEach((el, i) => { el.classList.toggle('sdone', i < k); el.classList.toggle('scur', i === k); el.classList.toggle('sfut', i > k); el.setAttribute('aria-hidden', i > k ? 'true' : 'false'); });
+  f.querySelectorAll('.flow > .ar').forEach((el, j) => el.classList.toggle('sfut', j >= k));
+  f.querySelectorAll('.cyc path.arc').forEach(el => { const j = +el.dataset.i; el.classList.toggle('sfut', j >= k); el.classList.toggle('scur', j === k - 1); });
+  const bar = f.querySelector('.stepbar'), last = k >= n - 1;
+  bar.querySelector('.sct').textContent = `${u('step')} ${k + 1} / ${n}`;
+  bar.querySelector('[data-step="prev"]').disabled = k === 0;
+  const nx = bar.querySelector('[data-step="next"]');
+  nx.textContent = last ? (cyc ? `↻ ${u('stepLoop')}` : `↺ ${u('stepAgain')}`) : `${u('next')} →`;
+  bar.querySelector('.shint').textContent = last ? (cyc ? u('stepLoopHint') : '') : u('stepGuess');
+  const cur = items[k]; if (cur && f.dataset.scroll) cur.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+}
+function stepAction(f, act){
+  const n = stepItems(f).length; if (!n) return;
+  if (act === 'go'){
+    f.classList.add('stepping'); f.dataset.k = 0; delete f.dataset.scroll;
+    if (!f.querySelector('.stepbar')) f.insertAdjacentHTML('beforeend', `<div class="stepbar" role="group" aria-label="${esc(u('stepGo'))}"><button type="button" class="btn" data-step="prev">← ${esc(u('stepPrev'))}</button><span class="sct" aria-live="polite"></span><button type="button" class="btn p" data-step="next"></button><button type="button" class="btn sx" data-step="stop" aria-label="${esc(u('stepAll'))}">${esc(u('stepAll'))}</button><p class="shint small muted"></p></div>`);
+    f.querySelector('.stepgo').hidden = true; f.setAttribute('tabindex', '-1');
+  } else if (act === 'stop'){
+    f.classList.remove('stepping'); delete f.dataset.k; f.querySelector('.stepbar')?.remove(); f.querySelector('.stepgo').hidden = false;
+    stepItems(f).forEach(el => { el.classList.remove('sdone', 'scur', 'sfut'); el.removeAttribute('aria-hidden'); });
+    f.querySelectorAll('.sfut, .scur').forEach(el => el.classList.remove('sfut', 'scur'));
+    return;
+  } else {
+    let k = +f.dataset.k; f.dataset.scroll = 1;
+    if (act === 'prev') k = Math.max(0, k - 1);
+    else k = k >= n - 1 ? 0 : k + 1;
+    f.dataset.k = k;
+  }
+  stepPaint(f);
+}
+function bindSteps(box){
+  box.addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (!b) return; const f = b.closest('figure.stp'); if (f) stepAction(f, b.dataset.step); });
+  box.addEventListener('keydown', e => { const f = e.target.closest?.('figure.stepping'); if (!f) return;
+    if (e.key === 'ArrowRight'){ e.preventDefault(); stepAction(f, 'next'); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); stepAction(f, 'prev'); } else if (e.key === 'Escape') stepAction(f, 'stop'); });
+}
 function fillSvg(w, b = BLK[+w.dataset.b]){
   if (!b) return null;
   const doc = new DOMParser().parseFromString(b.svg, 'image/svg+xml');
@@ -469,7 +511,7 @@ function fitSvg(svg){
 function drawCycleRing(c){
   const n = +c.dataset.n;
   const arcs = Array.from({length: n}, (_, k) => { const a1 = -Math.PI / 2 + (k + .28) * 2 * Math.PI / n, a2 = -Math.PI / 2 + (k + .72) * 2 * Math.PI / n, r = 37;
-    return `<path d="M ${50 + r * Math.cos(a1)} ${50 + r * Math.sin(a1)} A ${r} ${r} 0 0 1 ${50 + r * Math.cos(a2)} ${50 + r * Math.sin(a2)}" fill="none" stroke="var(--pen)" stroke-width=".8" marker-end="url(#ah)"/>`; }).join('');
+    return `<path class="arc" data-i="${k}" d="M ${50 + r * Math.cos(a1)} ${50 + r * Math.sin(a1)} A ${r} ${r} 0 0 1 ${50 + r * Math.cos(a2)} ${50 + r * Math.sin(a2)}" fill="none" stroke="var(--pen)" stroke-width=".8" marker-end="url(#ah)"/>`; }).join('');
   c.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 100 100" aria-hidden="true"><defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="var(--pen)"/></marker></defs><circle cx="50" cy="50" r="37" fill="none" stroke="var(--pen-bg)" stroke-width="5"/>${arcs}</svg>`);
 }
 

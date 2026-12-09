@@ -49,6 +49,9 @@ ERRATUM = `{"where": "short location, e.g. QCM 5 / §II.B / slide 12", "claim": 
 - Every word inside the drawing comes from `labels`: write `<text class="t" x=".." y=".." data-k="k1"></text>` and put `"k1": {"fr","en","de"}` in `labels`. Symbols that are the same in every language (Na⁺, ATP, 5'→3', C1) may be written directly.
 - Keep it clean: ≤ 40 elements, font-size 12–16 in viewBox units around 600 wide, nothing overlapping.
 
+### Step-by-step replay
+Every `flow`, `cycle` and `timeline` gets a “Pas à pas” button in the app, which reveals the steps one at a time. Write steps as short, self-contained lines in the right order (the reader guesses the next one), and use a `cycle` whenever the last step leads back to the first.
+
 ### Interactive graphs (`graph`)
 Put one right after the paragraph that introduces the curve. `init` sets the starting slider values (e.g. `{"inh": "comp"}` to open on a competitive inhibitor); the dashed curve then shows the reference situation.
 
