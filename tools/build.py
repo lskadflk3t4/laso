@@ -92,6 +92,39 @@ def label_items(d):
     return out
 
 
+MOL_ASK = {"fr": "Quelle est cette molécule ?", "en": "Which molecule is this?", "de": "Welches Molekül ist das?"}
+MOL_EXPL = {"fr": "C’est : {} ({}).", "en": "This is: {} ({}).", "de": "Das ist: {} ({})."}
+
+
+def mol_items(d):
+    """'Which molecule is this?' questions: one per molecule of each `mol` block, with 3 wrong names
+    taken from the same block (same group first). Ids hash the set and the molecule's French name."""
+    import random
+    L = d.get("lesson")
+    if not L:
+        return []
+    out = []
+    for si, s in enumerate(L["sections"]):
+        for b in s["blocks"]:
+            if b.get("t") != "mol":
+                continue
+            flat = [(gi, m) for gi, g in enumerate(b["groups"]) for m in g["mols"]]
+            if len(flat) < 4:
+                continue
+            for gi, m in flat:
+                iid = f'{d["id"]}-mol-{hashlib.sha1((b.get("set", "") + m["name"]["fr"]).encode("utf-8")).hexdigest()[:6]}'
+                rnd = random.Random(iid)
+                same = [x for g2, x in flat if g2 == gi and x is not m]; other = [x for g2, x in flat if g2 != gi]
+                rnd.shuffle(same); rnd.shuffle(other)
+                wrong = (same + other)[:3]
+                grp = b["groups"][gi].get("label") or b["title"]
+                spec = {k: m[k] for k in ("smiles", "fischer", "haworth") if k in m}
+                out.append({"id": iid, "chapter": s["title"], "type": "mol", "level": 2 if b.get("set") in ("oses", "stereo") else 1, "source": "gen",
+                            "prompt": MOL_ASK, "mol": spec, "options": [m["name"]] + [x["name"] for x in wrong], "answer": 0,
+                            "explain": {l: MOL_EXPL[l].format(m["name"][l], grp.get(l) or grp["fr"]) for l in LANGS}})
+    return out
+
+
 def main():
     docs = []
     problems = 0
@@ -124,7 +157,7 @@ def main():
     # generated "label the diagram" questions (not stored in content/docs)
     n_label = 0
     for d in docs:
-        gen = label_items(d)
+        gen = label_items(d) + mol_items(d)
         for it in gen:
             if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
             seen.add(it["id"])
@@ -177,7 +210,7 @@ def main():
         json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
-    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/app.js"]
+    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "plates", "*.svg")))
@@ -194,7 +227,7 @@ def main():
     open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8").write(sw)
 
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
-    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} diagram labelling) · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
+    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules) · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ offline bundle: {len(files)} files, {size/1e6:.1f} MB · sw version {version}")
 
 

@@ -6,7 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 LANGS = ("fr", "en", "de")
 CALLOUTS = {"key", "trap", "tip", "mnemonic", "exam", "erratum"}
-VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate"}
+VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate", "mol"}
 # interactive graph models implemented in assets/graphs.js (keep in sync)
 GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk"}
 BAD_SVG = re.compile(r"<\s*(script|image|foreignObject|iframe|a\b)|on\w+\s*=|href\s*=|url\(", re.I)
@@ -103,6 +103,16 @@ def check_obj(d):
                 for k in re.findall(r'data-k="([^"]+)"', sv or ""):
                     if k not in labels: errs.append(f"{bw}: data-k {k!r} has no label")
                 if b.get("caption") is not None: L(b["caption"], bw + ".caption")
+            elif t == "mol":
+                L(b.get("title"), bw + ".title")
+                gs = b.get("groups") or []
+                if not gs: errs.append(f"{bw}: no groups")
+                for gi, g in enumerate(gs):
+                    if g.get("label") is not None: L(g["label"], f"{bw}.groups[{gi}].label")
+                    for mi, m in enumerate(g.get("mols") or []):
+                        L(m.get("name"), f"{bw}.groups[{gi}].mols[{mi}].name")
+                        kinds = [k for k in ("smiles", "fischer", "haworth") if k in m]
+                        if len(kinds) != 1: errs.append(f"{bw}.groups[{gi}].mols[{mi}]: needs exactly one of smiles/fischer/haworth")
             elif t == "plate":
                 L(b.get("title"), bw + ".title")
                 src = b.get("src") or ""

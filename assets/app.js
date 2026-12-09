@@ -28,8 +28,8 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  examSet:"Matières de l'examen",examN:"Nombre de QCM",examGo:"Lancer l'examen",perQ:"1 min 30 par QCM · barème : 1 pt sans faute, 0,5 avec 1 discordance, 0,2 avec 2",
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
- types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma"},labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
- graphTag:"Interactif",plCredit:"Illustration",plMod:"numéros et légendes ajoutés par LASO",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
+ types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma",mol:"Molécule"},molHide:"Masquer les noms",molShow:"Afficher les noms",molHint:"Noms masqués : touche une molécule pour vérifier.",molPick:"Choisis le bon nom.",labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
+ graphTag:"Interactif",molCredit:"Formules dessinées avec SmilesDrawer (licence MIT) ; structures vérifiées avec RDKit.",plCredit:"Illustration",plMod:"numéros et légendes ajoutés par LASO",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
  says:"Le support dit",actually:"En réalité",errN:"erreurs repérées",errNone:"Aucune erreur repérée dans ce document.",where:"Où",
@@ -56,8 +56,8 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  examSet:"Exam subjects",examN:"Number of MCQs",examGo:"Start exam",perQ:"1 min 30 per MCQ · marking: 1 pt if perfect, 0.5 with 1 mismatch, 0.2 with 2",
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
- types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram"},labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
- graphTag:"Interactive",plCredit:"Illustration",plMod:"numbers and labels added by LASO",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
+ types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram",mol:"Molecule"},molHide:"Hide names",molShow:"Show names",molHint:"Names hidden: tap a molecule to check.",molPick:"Pick the right name.",labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
+ graphTag:"Interactive",molCredit:"Formulas drawn with SmilesDrawer (MIT licence); structures checked with RDKit.",plCredit:"Illustration",plMod:"numbers and labels added by LASO",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
  says:"The course says",actually:"Actually",errN:"errors found",errNone:"No errors found in this document.",where:"Where",
@@ -84,8 +84,8 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  examSet:"Fächer der Klausur",examN:"Anzahl MC-Fragen",examGo:"Klausur starten",perQ:"1 min 30 pro Frage · Wertung: 1 Pkt fehlerfrei, 0,5 bei 1 Abweichung, 0,2 bei 2",
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
- types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema"},labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
- graphTag:"Interaktiv",plCredit:"Abbildung",plMod:"Nummern und Beschriftungen von LASO ergänzt",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
+ types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema",mol:"Molekül"},molHide:"Namen ausblenden",molShow:"Namen zeigen",molHint:"Namen verborgen: Tippe ein Molekül an, um nachzusehen.",molPick:"Wähle den richtigen Namen.",labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
+ graphTag:"Interaktiv",molCredit:"Formeln mit SmilesDrawer gezeichnet (MIT-Lizenz); Strukturen mit RDKit geprüft.",plCredit:"Abbildung",plMod:"Nummern und Beschriftungen von LASO ergänzt",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
  says:"Die Unterlage sagt",actually:"Richtig ist",errN:"Fehler gefunden",errNone:"In diesem Dokument wurden keine Fehler gefunden.",where:"Wo",
@@ -404,6 +404,10 @@ async function renderReader(d, box, sec){
   for (const c of box.querySelectorAll('.cyc[data-n]')) drawCycleRing(c);
   bindSteps(box);
   bindPlates(box);
+  for (const f of box.querySelectorAll('figure.molb')){ const b = BLK[+f.dataset.b]; for (const c of f.querySelectorAll('.molc')) LMol.draw(c.querySelector('.molsvg'), b.groups[+c.dataset.g].mols[+c.dataset.m]); }
+  box.addEventListener('click', e => { const f = e.target.closest('figure.molb'); if (!f) return;
+    if (e.target.closest('[data-molhide]')){ const on = f.classList.toggle('hidenames'); f.querySelectorAll('.molc.rev').forEach(c => c.classList.remove('rev')); e.target.closest('[data-molhide]').textContent = u(on ? 'molShow' : 'molHide'); return; }
+    const c = e.target.closest('.molc'); if (c && f.classList.contains('hidenames')) c.classList.toggle('rev'); });
   // section links use plain scroll (keep hash route on the document)
   box.querySelector('.toc').onclick = e => { const a = e.target.closest('a[data-sec]'); if (!a) return; e.preventDefault(); const el = $('#sec-' + a.dataset.sec); el && el.scrollIntoView({behavior: 'smooth', block: 'start'}); history.replaceState(null, '', '#d-' + d.id + '-read-' + a.dataset.sec); };
   // mark sections read when scrolled past; highlight current
@@ -431,6 +435,10 @@ function block(b){
       return fig(b.title, `<div class="sc">${b.items.map((x, k) => `<div class="r"><span>${H(x.label)}</span><span class="b"><i style="width:${Math.max(1, ((vals[k] - mn) / ((mx - mn) || 1)) * 100).toFixed(1)}%"></i></span><span class="v">${esc(fmtNum(x.value))} ${esc(x.unit || '')}</span></div>`).join('')}</div>${b.log ? '<p class="cap">log</p>' : ''}`);
     }
     case 'svg': { BLK.push(b); return fig(b.title, `<div class="svgw" data-b="${BLK.length - 1}"></div>${b.caption ? `<p class="cap">${H(b.caption)}</p>` : ''}`); }
+    case 'mol': { BLK.push(b); const bi = BLK.length - 1;
+      return `<figure class="vz molb" data-b="${bi}"><figcaption>${H(b.title)}<button type="button" class="stepgo" data-molhide>${esc(u('molHide'))}</button></figcaption><p class="small muted molhint">${esc(u('molHint'))}</p>
+        ${b.groups.map((g, gi) => `${g.label ? `<h4 class="molg">${H(g.label)}</h4>` : ''}<div class="molgrid">${g.mols.map((m, mi) => `<div class="molc" data-g="${gi}" data-m="${mi}" tabindex="0"><div class="molsvg"></div><div class="moln">${H(m.name)}</div></div>`).join('')}</div>`).join('')}
+        <p class="cap">${esc(u('molCredit'))}</p></figure>`; }
     case 'plate': { BLK.push(b);
       return `<figure class="vz plate"><figcaption>${H(b.title)}</figcaption><div class="svgw plw" data-b="${BLK.length - 1}"></div>
         <ol class="plleg">${b.pins.map(([k], i) => `<li data-i="${i}" tabindex="0" role="button" aria-pressed="false"><b>${i + 1}</b><span>${H(b.labels[k])}</span></li>`).join('')}</ol>${plateCredit(b)}</figure>`; }
@@ -654,7 +662,8 @@ function newQ(){
   const q = {it, checked: false, sel: new Set(), ans: null, seq: [], val: '', match: [], flipped: false};
   if (it.type === 'order') q.pool = shuffle(it.steps.map((s, i) => i));
   if (it.type === 'match'){ q.rights = shuffle(it.pairs.map((p, i) => i)); q.match = it.pairs.map(() => -1); }
-  if (it.type === 'label'){ q.ks = null; q.lab = {}; q.act = null; }  // filled in once the drawing is loaded (labelPrep)
+  if (it.type === 'label'){ q.ks = null; q.lab = {}; q.act = null; }
+  if (it.type === 'mol'){ q.order = shuffle(it.options.map((o, i) => i)); q.pick = null; }  // filled in once the drawing is loaded (labelPrep)
   D.q = q;
 }
 /* ---------- "label the diagram" questions ---------- */
@@ -724,7 +733,11 @@ function showDrill(){
   }
   if (it.type === 'label' && !labelPrep(q)) return next();
   let body = '';
-  if (it.type === 'label'){
+  if (it.type === 'mol'){
+    body = `<p class="stem">${H(it.prompt)}</p><figure class="vz molq"><div class="molsvg" id="molsvg"></div></figure><p class="small muted" style="margin:-4px 0 10px">${u('molPick')}</p>
+      <div class="opts">${q.order.map(i => { let cls = q.pick === i ? 'sel' : ''; if (q.checked) cls += i === it.answer ? ' ok' : (q.pick === i ? ' no' : '');
+        return `<button class="opt ${cls}" data-mo="${i}" ${q.checked ? 'disabled' : ''}><span>${H(it.options[i])}</span></button>`; }).join('')}</div>`;
+  } else if (it.type === 'label'){
     const used = new Set(Object.values(q.lab)), b = figOf(it);
     const fixes = q.checked ? q.ks.map((k, n) => q.lab[k] === labKey(b.labels[k]) ? '' : `<li><b>${n + 1}.</b> <s>${esc(T(q.chips.find(c => labKey(c) === q.lab[k])))}</s> → ${H(b.labels[k])}</li>`).filter(Boolean) : [];
     body = `<p class="stem">${H(it.prompt)}</p>${q.checked ? '' : `<p class="small muted" style="margin:-8px 0 12px">${u('labelHint')}</p>`}
@@ -773,6 +786,7 @@ function showDrill(){
     <div class="actions">${act}</div></div>`;
   if (D.end) tickTimer();
   if (it.type === 'label') mountLabel();
+  if (it.type === 'mol') LMol.draw($('#molsvg'), it.mol);
   bindDrill();
 }
 // A match pick is right if it is the pair's own right side, or one worded identically (duplicate labels).
@@ -785,6 +799,7 @@ function canCheck(){
   if (it.type === 'calc') return q.val !== '' && !Number.isNaN(parseNum(q.val));
   if (it.type === 'match') return q.match.every(m => m >= 0);
   if (it.type === 'label') return !!q.ks && q.ks.every(k => q.lab[k]);
+  if (it.type === 'mol') return q.pick != null;
   return false;
 }
 function bindDrill(){
@@ -798,6 +813,7 @@ function bindDrill(){
     if (b.dataset.tf != null){ q.ans = b.dataset.tf === 'true'; return showDrill(); }
     if (b.dataset.add != null){ q.seq.push(+b.dataset.add); return showDrill(); }
     if (b.dataset.rm != null){ q.seq.splice(+b.dataset.rm, 1); return showDrill(); }
+    if (b.dataset.mo != null){ q.pick = +b.dataset.mo; return showDrill(); }
     if (b.dataset.lc != null){
       if (!q.act) return;
       q.lab[q.act] = labKey(q.chips[+b.dataset.lc]);
@@ -819,6 +835,7 @@ function check(){
   else if (it.type === 'order') ok = q.seq.every((si, k) => si === k);
   else if (it.type === 'calc'){ const v = parseNum(q.val), a = it.answer, tol = Math.max(it.tol || 0.02, 1e-9); ok = a === 0 ? Math.abs(v) <= tol : Math.abs(v - a) <= tol * Math.abs(a); }
   else if (it.type === 'match') ok = q.match.every((m, i) => mOk(it, q, i));
+  else if (it.type === 'mol') ok = q.pick === it.answer;
   else if (it.type === 'label'){ const b = figOf(it); ok = q.ks.every(k => q.lab[k] === labKey(b.labels[k])); }
   q.ok = ok; q.checked = true; record(it.id, ok); D.res.push({id: it.id, ok, disc: q.disc});
   if (D.opt.exam && it.type === 'qcm') return next();

@@ -645,6 +645,347 @@
     },
     "blocks": [
      {
+      "t": "mol",
+      "set": "oses",
+      "title": {
+       "fr": "Les oses : projections de Fischer et de Haworth",
+       "en": "Monosaccharides: Fischer and Haworth projections",
+       "de": "Monosaccharide: Fischer- und Haworth-Projektion"
+      },
+      "groups": [
+       {
+        "label": {
+         "fr": "Fischer (forme ouverte, série D)",
+         "en": "Fischer (open chain, D series)",
+         "de": "Fischer (offenkettig, D-Reihe)"
+        },
+        "mols": [
+         {
+          "name": {
+           "fr": "D-glycéraldéhyde",
+           "en": "D-glyceraldehyde",
+           "de": "D-Glycerinaldehyd"
+          },
+          "fischer": {
+           "top": "CHO",
+           "rows": [
+            [
+             "H",
+             "OH"
+            ]
+           ],
+           "bottom": "CH₂OH"
+          }
+         },
+         {
+          "name": {
+           "fr": "D-glucose",
+           "en": "D-glucose",
+           "de": "D-Glucose"
+          },
+          "fischer": {
+           "top": "CHO",
+           "rows": [
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "HO",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "H",
+             "OH"
+            ]
+           ],
+           "bottom": "CH₂OH"
+          }
+         },
+         {
+          "name": {
+           "fr": "D-galactose",
+           "en": "D-galactose",
+           "de": "D-Galactose"
+          },
+          "fischer": {
+           "top": "CHO",
+           "rows": [
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "HO",
+             "H"
+            ],
+            [
+             "HO",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ]
+           ],
+           "bottom": "CH₂OH"
+          }
+         },
+         {
+          "name": {
+           "fr": "D-fructose",
+           "en": "D-fructose",
+           "de": "D-Fructose"
+          },
+          "fischer": {
+           "top": "CH₂OH",
+           "rows": [
+            "C=O",
+            [
+             "HO",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "H",
+             "OH"
+            ]
+           ],
+           "bottom": "CH₂OH"
+          }
+         },
+         {
+          "name": {
+           "fr": "D-ribose",
+           "en": "D-ribose",
+           "de": "D-Ribose"
+          },
+          "fischer": {
+           "top": "CHO",
+           "rows": [
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "H",
+             "OH"
+            ]
+           ],
+           "bottom": "CH₂OH"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Haworth (formes cycliques)",
+         "en": "Haworth (ring forms)",
+         "de": "Haworth (Ringformen)"
+        },
+        "mols": [
+         {
+          "name": {
+           "fr": "α-D-glucopyranose",
+           "en": "α-D-glucopyranose",
+           "de": "α-D-Glucopyranose"
+          },
+          "haworth": {
+           "ring": "pyranose",
+           "subs": [
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "CH₂OH",
+             "H"
+            ]
+           ],
+           "c1": 1
+          }
+         },
+         {
+          "name": {
+           "fr": "β-D-glucopyranose",
+           "en": "β-D-glucopyranose",
+           "de": "β-D-Glucopyranose"
+          },
+          "haworth": {
+           "ring": "pyranose",
+           "subs": [
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "CH₂OH",
+             "H"
+            ]
+           ],
+           "c1": 1
+          }
+         },
+         {
+          "name": {
+           "fr": "β-D-galactopyranose",
+           "en": "β-D-galactopyranose",
+           "de": "β-D-Galactopyranose"
+          },
+          "haworth": {
+           "ring": "pyranose",
+           "subs": [
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "CH₂OH",
+             "H"
+            ]
+           ],
+           "c1": 1
+          }
+         },
+         {
+          "name": {
+           "fr": "β-D-fructofuranose",
+           "en": "β-D-fructofuranose",
+           "de": "β-D-Fructofuranose"
+          },
+          "haworth": {
+           "ring": "furanose",
+           "subs": [
+            [
+             "OH",
+             "CH₂OH"
+            ],
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "CH₂OH",
+             "H"
+            ]
+           ],
+           "c1": 2
+          }
+         },
+         {
+          "name": {
+           "fr": "β-D-ribofuranose",
+           "en": "β-D-ribofuranose",
+           "de": "β-D-Ribofuranose"
+          },
+          "haworth": {
+           "ring": "furanose",
+           "subs": [
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "CH₂OH",
+             "H"
+            ]
+           ],
+           "c1": 1
+          }
+         },
+         {
+          "name": {
+           "fr": "β-D-2-désoxyribofuranose",
+           "en": "β-D-2-deoxyribofuranose",
+           "de": "β-D-2-Desoxyribofuranose"
+          },
+          "haworth": {
+           "ring": "furanose",
+           "subs": [
+            [
+             "OH",
+             "H"
+            ],
+            [
+             "H",
+             "H"
+            ],
+            [
+             "H",
+             "OH"
+            ],
+            [
+             "CH₂OH",
+             "H"
+            ]
+           ],
+           "c1": 1
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
       "t": "table",
       "head": [
        {
