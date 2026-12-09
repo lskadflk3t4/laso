@@ -29,7 +29,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
  types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma"},labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
- fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
+ graphTag:"Interactif",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
  says:"Le support dit",actually:"En réalité",errN:"erreurs repérées",errNone:"Aucune erreur repérée dans ce document.",where:"Où",
@@ -57,7 +57,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
  types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram"},labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
- fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
+ graphTag:"Interactive",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
  says:"The course says",actually:"Actually",errN:"errors found",errNone:"No errors found in this document.",where:"Where",
@@ -85,7 +85,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
  types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema"},labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
- fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
+ graphTag:"Interaktiv",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
  says:"Die Unterlage sagt",actually:"Richtig ist",errN:"Fehler gefunden",errNone:"In diesem Dokument wurden keine Fehler gefunden.",where:"Wo",
@@ -400,6 +400,7 @@ async function renderReader(d, box, sec){
       <div class="chapnav">${prev ? `<a class="btn" href="#d-${prev.id}-read">← ${esc(T(prev.title))}</a>` : '<span></span>'}<a class="btn p" href="#d-${d.id}-drill">${u('drillDoc')} →</a>${next ? `<a class="btn" href="#d-${next.id}-read">${esc(T(next.title))} →</a>` : ''}</div>
     </article></div>`;
   for (const w of box.querySelectorAll('.svgw[data-b]')) fillSvg(w);
+  for (const w of box.querySelectorAll('.gw[data-b]')) LGraph.mount(w, BLK[+w.dataset.b], S.lang);
   for (const c of box.querySelectorAll('.cyc[data-n]')) drawCycleRing(c);
   // section links use plain scroll (keep hash route on the document)
   box.querySelector('.toc').onclick = e => { const a = e.target.closest('a[data-sec]'); if (!a) return; e.preventDefault(); const el = $('#sec-' + a.dataset.sec); el && el.scrollIntoView({behavior: 'smooth', block: 'start'}); history.replaceState(null, '', '#d-' + d.id + '-read-' + a.dataset.sec); };
@@ -428,6 +429,8 @@ function block(b){
       return fig(b.title, `<div class="sc">${b.items.map((x, k) => `<div class="r"><span>${H(x.label)}</span><span class="b"><i style="width:${Math.max(1, ((vals[k] - mn) / ((mx - mn) || 1)) * 100).toFixed(1)}%"></i></span><span class="v">${esc(fmtNum(x.value))} ${esc(x.unit || '')}</span></div>`).join('')}</div>${b.log ? '<p class="cap">log</p>' : ''}`);
     }
     case 'svg': { BLK.push(b); return fig(b.title, `<div class="svgw" data-b="${BLK.length - 1}"></div>${b.caption ? `<p class="cap">${H(b.caption)}</p>` : ''}`); }
+    case 'graph': { if (!window.LGraph?.models[b.model]) return ''; BLK.push(b);
+      return `<figure class="vz gr"><figcaption><span class="gtag">📈 ${esc(u('graphTag'))}</span>${b.title ? H(b.title) : esc(LGraph.title(b.model, S.lang))}</figcaption><div class="gw" data-model="${esc(b.model)}" data-b="${BLK.length - 1}"></div></figure>`; }
     default: return '';
   }
 }

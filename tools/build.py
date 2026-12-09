@@ -177,7 +177,7 @@ def main():
         json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
-    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/app.js"]
+    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/app.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
     files += ["data/catalog.json", "data/errata.json", "data/netmap.json"] + [f"data/mapterms-{l}.json" for l in ("fr", "en", "de")]

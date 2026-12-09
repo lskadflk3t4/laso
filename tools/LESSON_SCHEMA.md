@@ -41,12 +41,33 @@ ERRATUM = `{"where": "short location, e.g. QCM 5 / §II.B / slide 12", "claim": 
 | `timeline` | `title`, `events: [{"date": "1952", "text": {..}}]` | dated timeline (history, development days J0–J6, laws) |
 | `scale` | `title`, `items: [{"label": {..}, "value": number, "unit": "nm"}]`, optional `log: true` | horizontal bar comparison (sizes, energies, masses, half-lives) |
 | `svg` | `title`, `svg` (a complete `<svg viewBox="…">` string), `labels: {"k1": {..}, ...}`, optional `caption` | custom drawing |
+| `graph` | `model` (see below), optional `init: {param: value}`, optional `title`, `caption` | interactive graph with sliders (assets/graphs.js) |
 
 ### Rules for `svg`
 - Self-contained: `<svg viewBox="0 0 W H" xmlns="http://www.w3.org/2000/svg">…</svg>`, only basic shapes (rect, circle, ellipse, line, polyline, polygon, path, text, g, marker/defs). No scripts, no images, no external refs, no `style` attributes with url().
 - Colours: use these class names instead of fixed colours so dark mode works: `class="s"` (stroke ink, no fill), `class="f1"` (main fill), `class="f2"` (second fill), `class="f3"` (accent fill), `class="fl"` (light fill), `class="t"` (text), `class="tm"` (muted small text). You may still use stroke-width, opacity, rx, etc.
 - Every word inside the drawing comes from `labels`: write `<text class="t" x=".." y=".." data-k="k1"></text>` and put `"k1": {"fr","en","de"}` in `labels`. Symbols that are the same in every language (Na⁺, ATP, 5'→3', C1) may be written directly.
 - Keep it clean: ≤ 40 elements, font-size 12–16 in viewBox units around 600 wide, nothing overlapping.
+
+### Interactive graphs (`graph`)
+Put one right after the paragraph that introduces the curve. `init` sets the starting slider values (e.g. `{"inh": "comp"}` to open on a competitive inhibitor); the dashed curve then shows the reference situation.
+
+| model | curve | parameters (`init` keys) |
+|---|---|---|
+| `mm` | Michaelis–Menten v₀ = f([S]) | `vmax`, `km`, `inh` (`none` `comp` `nonc` `unc`), `i` ([I]/Ki) |
+| `lb` | Lineweaver–Burk double reciprocal | same as `mm` |
+| `o2` | O₂–haemoglobin dissociation (+ myoglobin) | `ph`, `pco2`, `temp`, `bpg`, `hb` (`A` `F`) |
+| `starling` | Frank–Starling: stroke volume vs EDV | `ino`, `edv` |
+| `pv` | LV pressure–volume loop with ESPVR/EDPVR | `edv`, `pes`, `ees` |
+| `decay` | radioactive decay, physical vs effective half-life | `tp`, `tb` |
+| `att` | photon attenuation I/I₀, half-value layers | `mu`, `x` |
+| `titr` | weak-acid titration by NaOH (exact pH) | `pka`, `ca` |
+| `ion` | % ionised drug vs pH (stomach / intestine / plasma) | `kind` (`acid` `base`), `pka` |
+| `pk` | plasma concentration after oral dosing (single / repeated) | `dose`, `f`, `vd`, `th`, `ta`, `mode` (`once` `rep`), `tau` |
+| `dr` | log dose–response, partial agonist, antagonists | `ec` (log₁₀ M), `eff`, `ant` (`none` `comp` `nonc`), `b` |
+| `ghk` | resting potential vs [K⁺]o: Nernst EK and Goldman Vm | `ko`, `r` (PNa/PK) |
+
+`tools/place_graphs.py` lists where the current graphs are placed (re-running it is harmless). A new model must be added to `assets/graphs.js` and to `GRAPH_MODELS` in `tools/validate_lesson.py`.
 
 ## Size guide
 About 1 section per source section. Text volume roughly 0.5–0.8× the French source length per language (dense, no filler). Big polys may be 15–25 sections.

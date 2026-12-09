@@ -4,7 +4,9 @@ import json, sys, re
 
 LANGS = ("fr", "en", "de")
 CALLOUTS = {"key", "trap", "tip", "mnemonic", "exam", "erratum"}
-VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg"}
+VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph"}
+# interactive graph models implemented in assets/graphs.js (keep in sync)
+GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk"}
 BAD_SVG = re.compile(r"<\s*(script|image|foreignObject|iframe|a\b)|on\w+\s*=|href\s*=|url\(", re.I)
 
 
@@ -99,6 +101,11 @@ def check_obj(d):
                 for k in re.findall(r'data-k="([^"]+)"', sv or ""):
                     if k not in labels: errs.append(f"{bw}: data-k {k!r} has no label")
                 if b.get("caption") is not None: L(b["caption"], bw + ".caption")
+            elif t == "graph":
+                if b.get("model") not in GRAPH_MODELS: errs.append(f"{bw}: unknown graph model {b.get('model')!r}")
+                for k in ("title", "caption"):
+                    if b.get(k) is not None: L(b[k], f"{bw}.{k}")
+                if b.get("init") is not None and not isinstance(b["init"], dict): errs.append(f"{bw}: init must be an object")
             else:
                 errs.append(f"{bw}: unknown block type {t!r}")
     if nvis < min(6, 2 * len(secs)): errs.append(f"only {nvis} visual blocks (need ≥ 6, or ≥ 2 per section for short chapters)")

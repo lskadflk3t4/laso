@@ -279,6 +279,13 @@
       }
      },
      {
+      "t": "graph",
+      "model": "mm",
+      "init": {
+       "inh": "comp"
+      }
+     },
+     {
       "t": "formula",
       "expr": "V₀ = Vmax·[S] / ([S] + KMapp)   avec   KMapp = KM·(1 + [I]/KI)",
       "where": [
@@ -448,6 +455,13 @@
        "fr": "L’inhibiteur ne se lie qu’au complexe ES, jamais à l’enzyme libre. L’addition de substrat ne lève pas l’inhibition : au contraire, en fabriquant plus de ES, elle crée davantage de cibles. En tirant l’équilibre vers ESI inactif, l’inhibiteur abaisse à la fois KM apparent et kcat (donc Vmax), dans la même proportion. Les droites de Lineweaver-Burk sont parallèles. Ce type est rare avec un seul substrat, plus fréquent dans les réactions à plusieurs substrats.",
        "en": "The inhibitor binds only the ES complex, never the free enzyme. Adding substrate does not relieve inhibition: on the contrary, by making more ES it creates more targets. By pulling the equilibrium towards inactive ESI, the inhibitor lowers both apparent KM and kcat (hence Vmax) in the same proportion. Lineweaver-Burk lines are parallel. This type is rare with a single substrate, commoner in multi-substrate reactions.",
        "de": "Der Hemmstoff bindet nur an den ES-Komplex, nie an das freie Enzym. Mehr Substrat hebt die Hemmung nicht auf: im Gegenteil, mehr ES schafft mehr Angriffspunkte. Indem er das Gleichgewicht zum inaktiven ESI verschiebt, senkt der Hemmstoff das scheinbare KM und kcat (also Vmax) im gleichen Verhältnis. Die Lineweaver-Burk-Geraden sind parallel. Dieser Typ ist bei einem Substrat selten, häufiger bei Mehrsubstratreaktionen."
+      }
+     },
+     {
+      "t": "graph",
+      "model": "lb",
+      "init": {
+       "inh": "unc"
       }
      },
      {
