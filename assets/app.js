@@ -29,7 +29,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
  types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma",mol:"Molécule"},molHide:"Masquer les noms",molShow:"Afficher les noms",molHint:"Noms masqués : touche une molécule pour vérifier.",molPick:"Choisis le bon nom.",labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
- graphTag:"Interactif",molCredit:"Formules dessinées avec SmilesDrawer (licence MIT) ; structures vérifiées avec RDKit.",plCredit:"Illustration",plMod:"numéros et légendes ajoutés par LASO",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
+ graphTag:"Interactif",fbFig:"Le schéma du manuel",fbFigGo:"Voir dans le chapitre",molCredit:"Formules dessinées avec SmilesDrawer (licence MIT) ; structures vérifiées avec RDKit.",plCredit:"Illustration",plMod:"numéros et légendes ajoutés par LASO",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
  says:"Le support dit",actually:"En réalité",errN:"erreurs repérées",errNone:"Aucune erreur repérée dans ce document.",where:"Où",
@@ -57,7 +57,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
  types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram",mol:"Molecule"},molHide:"Hide names",molShow:"Show names",molHint:"Names hidden: tap a molecule to check.",molPick:"Pick the right name.",labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
- graphTag:"Interactive",molCredit:"Formulas drawn with SmilesDrawer (MIT licence); structures checked with RDKit.",plCredit:"Illustration",plMod:"numbers and labels added by LASO",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
+ graphTag:"Interactive",fbFig:"From the textbook",fbFigGo:"See it in the chapter",molCredit:"Formulas drawn with SmilesDrawer (MIT licence); structures checked with RDKit.",plCredit:"Illustration",plMod:"numbers and labels added by LASO",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
  says:"The course says",actually:"Actually",errN:"errors found",errNone:"No errors found in this document.",where:"Where",
@@ -85,7 +85,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
  types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema",mol:"Molekül"},molHide:"Namen ausblenden",molShow:"Namen zeigen",molHint:"Namen verborgen: Tippe ein Molekül an, um nachzusehen.",molPick:"Wähle den richtigen Namen.",labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
- graphTag:"Interaktiv",molCredit:"Formeln mit SmilesDrawer gezeichnet (MIT-Lizenz); Strukturen mit RDKit geprüft.",plCredit:"Abbildung",plMod:"Nummern und Beschriftungen von LASO ergänzt",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
+ graphTag:"Interaktiv",fbFig:"Aus dem Lehrbuch",fbFigGo:"Im Kapitel ansehen",molCredit:"Formeln mit SmilesDrawer gezeichnet (MIT-Lizenz); Strukturen mit RDKit geprüft.",plCredit:"Abbildung",plMod:"Nummern und Beschriftungen von LASO ergänzt",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
  says:"Die Unterlage sagt",actually:"Richtig ist",errN:"Fehler gefunden",errNone:"In diesem Dokument wurden keine Fehler gefunden.",where:"Wo",
@@ -662,9 +662,23 @@ function newQ(){
   const q = {it, checked: false, sel: new Set(), ans: null, seq: [], val: '', match: [], flipped: false};
   if (it.type === 'order') q.pool = shuffle(it.steps.map((s, i) => i));
   if (it.type === 'match'){ q.rights = shuffle(it.pairs.map((p, i) => i)); q.match = it.pairs.map(() => -1); }
-  if (it.type === 'label'){ q.ks = null; q.lab = {}; q.act = null; }
-  if (it.type === 'mol'){ q.order = shuffle(it.options.map((o, i) => i)); q.pick = null; }  // filled in once the drawing is loaded (labelPrep)
+  if (it.type === 'label'){ q.ks = null; q.lab = {}; q.act = null; }  // filled in once the drawing is loaded (labelPrep)
+  if (it.type === 'mol'){ q.order = shuffle(it.options.map((o, i) => i)); q.pick = null; }
   D.q = q;
+  if (it.see){ const d = S.cat.docs[it.fi]; if (!S.lessons[d.id]) loadLesson(d).catch(() => {}); }
+}
+/* ---------- the textbook figure shown with an answer (it.see = [section, block], picked at build time) ---------- */
+function fbFigure(it, d){
+  if (!it.see || D.opt.exam) return '';
+  const L = S.lessons[d.id], b = L?.sections[it.see[0]]?.blocks[it.see[1]]; if (!b) return '';
+  const html = block(b); if (!html) return '';
+  return `<details class="fbfig"${store.get('l3.fbfig', true) ? ' open' : ''}><summary>📊 ${esc(u('fbFig'))} · ${H(L.sections[it.see[0]].title)}</summary>${html}
+    <p class="small" style="margin:4px 0 0"><a href="#d-${d.id}-read-${it.see[0]}">${esc(u('fbFigGo'))} →</a></p></details>`;
+}
+// draw what block() left to be drawn after insertion (custom drawings, plates, cycle rings)
+function mountFigs(box){
+  for (const w of box.querySelectorAll('.svgw[data-b]')) fillSvg(w);
+  for (const c of box.querySelectorAll('.cyc[data-n]')) drawCycleRing(c);
 }
 /* ---------- "label the diagram" questions ---------- */
 // The item points at a drawing of its chapter: it.fig = [section, block], it.ask = label keys that may be blanked.
@@ -769,7 +783,8 @@ function showDrill(){
   let fb = '';
   if (q.checked && !ex){
     const head = it.type === 'card' ? '' : `<strong>${q.ok ? u('correct') : u('wrong')}${it.type === 'qcm' && !q.ok ? ` · ${q.disc} ${u('discord')}` : ''}</strong>`;
-    fb = `<div class="fb ${it.type === 'card' ? 'nt' : (q.ok ? 'ok' : 'no')}">${head}<div class="exh">${u('simple')}</div><p class="ex">${H(it.explain)}</p>${d.lesson ? `<p class="small" style="margin:8px 0 0"><a href="#d-${d.id}-read${it.fig ? '-' + it.fig[0] : ''}">📖 ${esc(u('manual'))} : ${esc(T(d.title))}</a></p>` : ''}</div>`;
+    const sec = it.fig ? it.fig[0] : it.see ? it.see[0] : null;
+    fb = `<div class="fb ${it.type === 'card' ? 'nt' : (q.ok ? 'ok' : 'no')}">${head}<div class="exh">${u('simple')}</div><p class="ex">${H(it.explain)}</p>${fbFigure(it, d)}${d.lesson ? `<p class="small" style="margin:8px 0 0"><a href="#d-${d.id}-read${sec != null ? '-' + sec : ''}">📖 ${esc(u('manual'))} : ${esc(T(d.title))}</a></p>` : ''}</div>`;
   }
   const last = D.pos === D.list.length - 1;
   let act = '';
@@ -787,6 +802,9 @@ function showDrill(){
   if (D.end) tickTimer();
   if (it.type === 'label') mountLabel();
   if (it.type === 'mol') LMol.draw($('#molsvg'), it.mol);
+  const ff = document.querySelector('.fbfig');
+  if (ff){ mountFigs(ff); ff.addEventListener('toggle', () => store.set('l3.fbfig', ff.open)); }
+  else if (q.checked && it.see && !S.lessons[d.id]) loadLesson(d).then(() => { if (D.q === q) showDrill(); }).catch(() => {});
   bindDrill();
 }
 // A match pick is right if it is the pair's own right side, or one worded identically (duplicate labels).

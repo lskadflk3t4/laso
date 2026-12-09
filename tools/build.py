@@ -18,6 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import validate as VI            # drill item checks
 import validate_lesson as VL     # chapter checks
+import see_also as SEE           # textbook figure shown with each answer
 
 ORDER = ["chimie", "physique", "biostat", "biochimie", "biocell", "histologie", "embryologie", "anatomie", "physiologie", "pharma", "shs", "methodo"]
 KIND = {"fiche": 0, "poly-cours": 1, "diapo": 2, "mindmap": 3, "schema": 3, "qcm": 4, "ed": 5, "exercices": 6, "livre": 7}
@@ -172,9 +173,11 @@ def main():
     by_sub = collections.defaultdict(list)
     errata = []
     catalog_docs = []
+    n_see = 0
     for i, d in enumerate(docs):
+        see = SEE.attach(d, d["items"]); n_see += len(see)
         for it in d["items"]:
-            by_sub[d["subject"]].append(dict(it, fi=i))
+            by_sub[d["subject"]].append(dict(it, fi=i, **({"see": see[it["id"]]} if it["id"] in see else {})))
         L = d.get("lesson")
         if L:
             json.dump(L, open(os.path.join(out, "lessons", d["id"] + ".json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
@@ -228,6 +231,7 @@ def main():
 
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
     print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules) · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
+    print(f"✓ {n_see} questions show a textbook figure with their answer")
     print(f"✓ offline bundle: {len(files)} files, {size/1e6:.1f} MB · sw version {version}")
 
 
