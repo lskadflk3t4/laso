@@ -6018,24 +6018,41 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Un cinquième du plasma qui traverse les reins est filtré. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
-    "en": "One fifth of the plasma crossing the kidneys is filtered. Answer derived from the course formulas (original numerical example, no answer key in the book).",
-    "de": "Ein Fünftel des die Niere durchströmenden Plasmas wird filtriert. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+    "fr": "Environ {=100*Cin/Cp|0} % du plasma qui traverse les reins est filtré (normale ≈ 20 %). Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "About {=100*Cin/Cp|0}% of the plasma crossing the kidneys is filtered (normal ≈ 20%). Answer derived from the course formulas (original numerical example, no answer key in the book).",
+    "de": "Etwa {=100*Cin/Cp|0} % des die Niere durchströmenden Plasmas werden filtriert (normal ≈ 20 %). Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Clairance de l'inuline 110 mL/min, clairance du PAH (non saturé) 550 mL/min. Calculez la fraction de filtration.",
-    "en": "Inulin clearance 110 mL/min, PAH clearance (unsaturated) 550 mL/min. Calculate the filtration fraction.",
-    "de": "Inulin-Clearance 110 mL/min, PAH-Clearance (ungesättigt) 550 mL/min. Berechnen Sie die Filtrationsfraktion."
+    "fr": "Clairance de l'inuline {Cin} mL/min, clairance du PAH (non saturé) {Cp} mL/min. Calculez la fraction de filtration.",
+    "en": "Inulin clearance {Cin} mL/min, PAH clearance (unsaturated) {Cp} mL/min. Calculate the filtration fraction.",
+    "de": "Inulin-Clearance {Cin} mL/min, PAH-Clearance (ungesättigt) {Cp} mL/min. Berechnen Sie die Filtrationsfraktion."
    },
    "answer": 0.2,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "FF = DFG / DPR = 110 / 550 = 0,20.",
-    "en": "FF = GFR / RPF = 110 / 550 = 0.20.",
-    "de": "FF = GFR / RPF = 110 / 550 = 0,20."
+    "fr": "FF = DFG / DPR = {Cin} / {Cp} = {=Cin/Cp|2}.",
+    "en": "FF = GFR / RPF = {Cin} / {Cp} = {=Cin/Cp|2}.",
+    "de": "FF = GFR / RPF = {Cin} / {Cp} = {=Cin/Cp|2}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Cin": {
+      "v": 110,
+      "min": 80,
+      "max": 140,
+      "step": 5
+     },
+     "Cp": {
+      "v": 550,
+      "min": 450,
+      "max": 700,
+      "step": 10
+     }
+    },
+    "expr": "Cin/Cp"
+   }
   },
   {
    "id": "physio-39-0023",

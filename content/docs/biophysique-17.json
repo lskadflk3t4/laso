@@ -1973,19 +1973,37 @@
     "de": "Die Integraldosis ist die gesamte absorbierte Energie; selbst eine letale Dosis entspricht sehr wenig Energie. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un volume tumoral de 0,4 kg reçoit une dose uniforme de 2 Gy. Quelle est la dose intégrale (en J) ?",
-    "en": "A 0.4 kg tumour volume receives a uniform 2 Gy. What is the integral dose (in J)?",
-    "de": "Ein Tumorvolumen von 0,4 kg erhält gleichmäßig 2 Gy. Wie groß ist die Integraldosis (J)?"
+    "fr": "Un volume tumoral de {m} kg reçoit une dose uniforme de {D} Gy. Quelle est la dose intégrale (en J) ?",
+    "en": "A {m} kg tumour volume receives a uniform {D} Gy. What is the integral dose (in J)?",
+    "de": "Ein Tumorvolumen von {m} kg erhält gleichmäßig {D} Gy. Wie groß ist die Integraldosis (J)?"
    },
    "answer": 0.8,
    "unit": "J",
    "tol": 0.01,
    "steps": {
-    "fr": "DI = D × m = 2 J/kg × 0,4 kg = 0,8 J.",
-    "en": "ID = D × m = 2 J/kg × 0.4 kg = 0.8 J.",
-    "de": "ID = D × m = 2 J/kg × 0,4 kg = 0,8 J."
+    "fr": "DI = D × m = {D} J/kg × {m} kg = {=D*m} J.",
+    "en": "ID = D × m = {D} J/kg × {m} kg = {=D*m} J.",
+    "de": "ID = D × m = {D} J/kg × {m} kg = {=D*m} J."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 0.4,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.1,
+      "dp": 1
+     },
+     "D": {
+      "v": 2,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "D*m"
+   }
   },
   {
    "id": "biophysique-17-0008",
@@ -2003,19 +2021,30 @@
     "de": "Bei niedriger Energie (Photoeffekt ∝ Z³) konzentriert Knochen die Dosis; um 1 MeV liegt das Verhältnis wieder nahe 1. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Dans un faisceau de photons de 50 keV, la dose mesurée dans l’air est 4 mGy. En prenant (μ*/ρ)os/(μ*/ρ)air ≈ 5,6, quelle dose reçoit l’os au même endroit (mGy) ?",
-    "en": "In a 50 keV photon beam, the dose measured in air is 4 mGy. Taking (μ*/ρ)bone/(μ*/ρ)air ≈ 5.6, what dose does bone receive at the same place (mGy)?",
-    "de": "In einem 50-keV-Photonenbündel beträgt die in Luft gemessene Dosis 4 mGy. Mit (μ*/ρ)Knochen/(μ*/ρ)Luft ≈ 5,6: Welche Dosis erhält Knochen am selben Ort (mGy)?"
+    "fr": "Dans un faisceau de photons de 50 keV, la dose mesurée dans l’air est {Da} mGy. En prenant (μ*/ρ)os/(μ*/ρ)air ≈ 5,6, quelle dose reçoit l’os au même endroit (mGy) ?",
+    "en": "In a 50 keV photon beam, the dose measured in air is {Da} mGy. Taking (μ*/ρ)bone/(μ*/ρ)air ≈ 5.6, what dose does bone receive at the same place (mGy)?",
+    "de": "In einem 50-keV-Photonenbündel beträgt die in Luft gemessene Dosis {Da} mGy. Mit (μ*/ρ)Knochen/(μ*/ρ)Luft ≈ 5,6: Welche Dosis erhält Knochen am selben Ort (mGy)?"
    },
    "answer": 22.4,
    "unit": "mGy",
    "tol": 0.01,
    "steps": {
-    "fr": "D_os = D_air × 5,6 = 4 × 5,6 = 22,4 mGy.",
-    "en": "D_bone = D_air × 5.6 = 4 × 5.6 = 22.4 mGy.",
-    "de": "D_Knochen = D_Luft × 5,6 = 4 × 5,6 = 22,4 mGy."
+    "fr": "D_os = D_air × 5,6 = {Da} × 5,6 = {=Da*5.6} mGy.",
+    "en": "D_bone = D_air × 5.6 = {Da} × 5.6 = {=Da*5.6} mGy.",
+    "de": "D_Knochen = D_Luft × 5,6 = {Da} × 5,6 = {=Da*5.6} mGy."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Da": {
+      "v": 4,
+      "min": 1,
+      "max": 10,
+      "step": 0.5
+     }
+    },
+    "expr": "Da*5.6"
+   }
   },
   {
    "id": "biophysique-17-0009",

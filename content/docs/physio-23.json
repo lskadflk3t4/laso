@@ -2259,17 +2259,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Un patient a un cortisol total de 450 nmol/l, dont 8 % libre. Quelle est la concentration de cortisol libre (nmol/l) ?",
-    "en": "A patient has total cortisol of 450 nmol/l, 8% of it free. What is the free cortisol concentration (nmol/l)?",
-    "de": "Ein Patient hat ein Gesamtcortisol von 450 nmol/l, davon 8 % frei. Wie hoch ist das freie Cortisol (nmol/l)?"
+    "fr": "Un patient a un cortisol total de {C} nmol/l, dont {p} % libre. Quelle est la concentration de cortisol libre (nmol/l) ?",
+    "en": "A patient has total cortisol of {C} nmol/l, {p}% of it free. What is the free cortisol concentration (nmol/l)?",
+    "de": "Ein Patient hat ein Gesamtcortisol von {C} nmol/l, davon {p} % frei. Wie hoch ist das freie Cortisol (nmol/l)?"
    },
    "answer": 36,
    "unit": "nmol/l",
    "tol": 0.02,
    "steps": {
-    "fr": "450 × 0,08 = 36 nmol/l.",
-    "en": "450 × 0.08 = 36 nmol/l.",
-    "de": "450 × 0,08 = 36 nmol/l."
+    "fr": "{C} × {=p/100|2} = {=C*p/100} nmol/l.",
+    "en": "{C} × {=p/100|2} = {=C*p/100} nmol/l.",
+    "de": "{C} × {=p/100|2} = {=C*p/100} nmol/l."
    },
    "id": "physio-23-0006",
    "chapter": {
@@ -2284,7 +2284,24 @@
     "en": "Only this small free fraction acts; if transcortin rises (pregnancy), total cortisol rises without excess active hormone. Original numerical example, answer calculated from the course (no worked answer in the book).",
     "de": "Nur dieser kleine freie Anteil wirkt; steigt Transcortin (Schwangerschaft), steigt das Gesamtcortisol ohne Überschuss an aktivem Hormon. Eigenes Zahlenbeispiel, Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 450,
+      "min": 200,
+      "max": 800,
+      "step": 10
+     },
+     "p": {
+      "v": 8,
+      "min": 4,
+      "max": 12,
+      "step": 1
+     }
+    },
+    "expr": "C*p/100"
+   }
   },
   {
    "type": "qcm",

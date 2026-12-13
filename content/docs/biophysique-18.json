@@ -2831,19 +2831,30 @@
     "de": "Die Äquivalentdosis gewichtet die Energiedosis nach der Schädlichkeit der Strahlung. Eigenes Zahlenbeispiel, Ergebnis berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un organe reçoit 3 mGy de particules α. Quelle est sa dose équivalente (mSv) avec W_R = 20 ?",
-    "en": "An organ receives 3 mGy of α particles. What is its equivalent dose (mSv) with W_R = 20?",
-    "de": "Ein Organ erhält 3 mGy α-Strahlung. Wie groß ist seine Äquivalentdosis (mSv) mit W_R = 20?"
+    "fr": "Un organe reçoit {D} mGy de particules α. Quelle est sa dose équivalente (mSv) avec W_R = 20 ?",
+    "en": "An organ receives {D} mGy of α particles. What is its equivalent dose (mSv) with W_R = 20?",
+    "de": "Ein Organ erhält {D} mGy α-Strahlung. Wie groß ist seine Äquivalentdosis (mSv) mit W_R = 20?"
    },
    "answer": 60,
    "unit": "mSv",
    "tol": 0.01,
    "steps": {
-    "fr": "H = 3 × 20 = 60 mSv.",
-    "en": "H = 3 × 20 = 60 mSv.",
-    "de": "H = 3 × 20 = 60 mSv."
+    "fr": "H = {D} × 20 = {=D*20} mSv.",
+    "en": "H = {D} × 20 = {=D*20} mSv.",
+    "de": "H = {D} × 20 = {=D*20} mSv."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 3,
+      "min": 1,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "D*20"
+   }
   },
   {
    "id": "biophysique-18-0002",

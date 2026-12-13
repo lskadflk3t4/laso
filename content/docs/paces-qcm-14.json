@@ -1365,17 +1365,28 @@
     "de": "2¹⁰ = 1024: Zehn Schichten teilen durch etwa tausend."
    },
    "prompt": {
-    "fr": "La couche de demi-atténuation du plomb pour des photons donnés vaut 4 mm. Quelle épaisseur, en mm, réduit le flux d’un facteur 1000 ?",
-    "en": "The half-value layer of lead for given photons is 4 mm. What thickness, in mm, reduces the flux by a factor of 1000?",
-    "de": "Die Halbwertsschicht von Blei für bestimmte Photonen beträgt 4 mm. Welche Dicke in mm verringert den Fluss um den Faktor 1000?"
+    "fr": "La couche de demi-atténuation du plomb pour des photons donnés vaut {c} mm. Quelle épaisseur, en mm, réduit le flux d’un facteur 1000 ?",
+    "en": "The half-value layer of lead for given photons is {c} mm. What thickness, in mm, reduces the flux by a factor of 1000?",
+    "de": "Die Halbwertsschicht von Blei für bestimmte Photonen beträgt {c} mm. Welche Dicke in mm verringert den Fluss um den Faktor 1000?"
    },
    "answer": 39.9,
    "unit": "mm",
    "tol": 0.03,
    "steps": {
-    "fr": "n = ln 1000 / ln 2 ≈ 9,97 couches ; x = 9,97 × 4 ≈ 40 mm.",
-    "en": "n = ln 1000 / ln 2 ≈ 9.97 layers; x = 9.97 × 4 ≈ 40 mm.",
-    "de": "n = ln 1000 / ln 2 ≈ 9,97 Schichten; x = 9,97 × 4 ≈ 40 mm."
+    "fr": "n = ln 1000 / ln 2 ≈ 9,97 couches ; x = 9,97 × {c} ≈ {=c*ln(1000)/ln(2)|1} mm.",
+    "en": "n = ln 1000 / ln 2 ≈ 9.97 layers; x = 9.97 × {c} ≈ {=c*ln(1000)/ln(2)|1} mm.",
+    "de": "n = ln 1000 / ln 2 ≈ 9,97 Schichten; x = 9,97 × {c} ≈ {=c*ln(1000)/ln(2)|1} mm."
+   },
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 4,
+      "min": 1,
+      "max": 10,
+      "step": 0.5
+     }
+    },
+    "expr": "c*ln(1000)/ln(2)"
    }
   },
   {

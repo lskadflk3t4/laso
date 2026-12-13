@@ -1705,19 +1705,37 @@
     "de": "Eine Elastizität über 1 heißt, die Ausgaben wachsen schneller als der Wohlstand; der OECD-Schnitt liegt nahe 1. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Les dépenses de santé d’un pays augmentent de 6 % pendant que son PIB augmente de 3 %. Quelle est l’élasticité des dépenses de santé au PIB ?",
-    "en": "A country’s health spending rises by 6% while its GDP rises by 3%. What is the elasticity of health spending to GDP?",
-    "de": "Die Gesundheitsausgaben eines Landes steigen um 6 %, das BIP um 3 %. Wie groß ist die Elastizität der Gesundheitsausgaben zum BIP?"
+    "fr": "Les dépenses de santé d’un pays augmentent de {d} % pendant que son PIB augmente de {g} %. Quelle est l’élasticité des dépenses de santé au PIB ?",
+    "en": "A country’s health spending rises by {d}% while its GDP rises by {g}%. What is the elasticity of health spending to GDP?",
+    "de": "Die Gesundheitsausgaben eines Landes steigen um {d} %, das BIP um {g} %. Wie groß ist die Elastizität der Gesundheitsausgaben zum BIP?"
    },
    "answer": 2,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "Élasticité = variation % des dépenses / variation % du PIB = 6 / 3 = 2.",
-    "en": "Elasticity = % change in spending / % change in GDP = 6 / 3 = 2.",
-    "de": "Elastizität = prozentuale Ausgabenänderung / prozentuale BIP-Änderung = 6 / 3 = 2."
+    "fr": "Élasticité = variation % des dépenses / variation % du PIB = {d} / {g} = {=d/g|2}.",
+    "en": "Elasticity = % change in spending / % change in GDP = {d} / {g} = {=d/g|2}.",
+    "de": "Elastizität = prozentuale Ausgabenänderung / prozentuale BIP-Änderung = {d} / {g} = {=d/g|2}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 6,
+      "min": 2,
+      "max": 12,
+      "step": 1
+     },
+     "g": {
+      "v": 3,
+      "min": 1,
+      "max": 6,
+      "step": 0.5
+     }
+    },
+    "expr": "d/g",
+    "if": "d-g"
+   }
   },
   {
    "id": "paces-qcm-47-0011",

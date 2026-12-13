@@ -5904,24 +5904,47 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Comme la résistance précapillaire domine, Pc est plus sensible à Pv qu'on ne le croit : 4/5 d'une hausse veineuse passent au capillaire. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
-    "en": "Because pre-capillary resistance dominates, Pc is more sensitive to Pv than expected: 4/5 of a venous rise reaches the capillary. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
-    "de": "Da der präkapilläre Widerstand überwiegt, reagiert Pc empfindlich auf Pv: 4/5 eines Venenanstiegs erreichen die Kapillare. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+    "fr": "Comme la résistance précapillaire domine, Pc est plus sensible à Pv qu'on ne le croit : ici {=100*r/(1+r)|0} % d'une hausse veineuse passent au capillaire. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Because pre-capillary resistance dominates, Pc is more sensitive to Pv than expected: here {=100*r/(1+r)|0}% of a venous rise reaches the capillary. Answer derived from the course formulas (original numerical example, no worked answer in the book).",
+    "de": "Da der präkapilläre Widerstand überwiegt, reagiert Pc empfindlich auf Pv: Hier erreichen {=100*r/(1+r)|0} % eines Venenanstiegs die Kapillare. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Pa = 100 mmHg, Pv = 8 mmHg, Ra/Rv = 4. Calculez la pression capillaire moyenne Pc (mmHg).",
-    "en": "Pa = 100 mmHg, Pv = 8 mmHg, Ra/Rv = 4. Calculate mean capillary pressure Pc (mmHg).",
-    "de": "Pa = 100 mmHg, Pv = 8 mmHg, Ra/Rv = 4. Berechnen Sie den mittleren Kapillardruck Pc (mmHg)."
+    "fr": "Pa = {Pa} mmHg, Pv = {Pv} mmHg, Ra/Rv = {r}. Calculez la pression capillaire moyenne Pc (mmHg).",
+    "en": "Pa = {Pa} mmHg, Pv = {Pv} mmHg, Ra/Rv = {r}. Calculate mean capillary pressure Pc (mmHg).",
+    "de": "Pa = {Pa} mmHg, Pv = {Pv} mmHg, Ra/Rv = {r}. Berechnen Sie den mittleren Kapillardruck Pc (mmHg)."
    },
    "answer": 26.4,
    "unit": "mmHg",
    "tol": 0.02,
    "steps": {
-    "fr": "Pc = (Pa + Pv × 4)/(1 + 4) = (100 + 32)/5 = 26,4 mmHg.",
-    "en": "Pc = (Pa + Pv × 4)/(1 + 4) = (100 + 32)/5 = 26.4 mmHg.",
-    "de": "Pc = (Pa + Pv × 4)/(1 + 4) = (100 + 32)/5 = 26,4 mmHg."
+    "fr": "Pc = (Pa + Pv × {r})/(1 + {r}) = ({Pa} + {=Pv*r})/{=1+r} = {=(Pa+Pv*r)/(1+r)|1} mmHg.",
+    "en": "Pc = (Pa + Pv × {r})/(1 + {r}) = ({Pa} + {=Pv*r})/{=1+r} = {=(Pa+Pv*r)/(1+r)|1} mmHg.",
+    "de": "Pc = (Pa + Pv × {r})/(1 + {r}) = ({Pa} + {=Pv*r})/{=1+r} = {=(Pa+Pv*r)/(1+r)|1} mmHg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Pa": {
+      "v": 100,
+      "min": 80,
+      "max": 130,
+      "step": 5
+     },
+     "Pv": {
+      "v": 8,
+      "min": 4,
+      "max": 15,
+      "step": 1
+     },
+     "r": {
+      "v": 4,
+      "min": 2,
+      "max": 6,
+      "step": 1
+     }
+    },
+    "expr": "(Pa+Pv*r)/(1+r)"
+   }
   },
   {
    "id": "physio-40-0040",

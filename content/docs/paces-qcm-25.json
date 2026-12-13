@@ -3418,22 +3418,41 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Chez les sujets sains, une glycémie à jeun suit N(5,0 ; 0,4) mmol/L. Quelle est la borne supérieure de l'intervalle de pari à 95 % pour un sujet sain ?",
-    "en": "In healthy subjects, fasting glucose follows N(5.0; 0.4) mmol/L. What is the upper bound of the 95 % prediction interval for a healthy subject?",
-    "de": "Bei Gesunden folgt die Nüchternglukose N(5,0; 0,4) mmol/L. Wie lautet die obere Grenze des 95-%-Schwankungsintervalls für eine gesunde Person?"
+    "fr": "Chez les sujets sains, une glycémie à jeun suit N({mu} ; {s}) mmol/L. Quelle est la borne supérieure de l'intervalle de pari à 95 % pour un sujet sain ?",
+    "en": "In healthy subjects, fasting glucose follows N({mu}; {s}) mmol/L. What is the upper bound of the 95 % prediction interval for a healthy subject?",
+    "de": "Bei Gesunden folgt die Nüchternglukose N({mu}; {s}) mmol/L. Wie lautet die obere Grenze des 95-%-Schwankungsintervalls für eine gesunde Person?"
    },
    "answer": 5.78,
    "unit": "mmol/L",
    "tol": 0.005,
    "steps": {
-    "fr": "µ + 1,96 σ = 5,0 + 1,96 × 0,4 = 5,0 + 0,784 ≈ 5,78 mmol/L (borne inférieure ≈ 4,22).",
-    "en": "µ + 1.96 σ = 5.0 + 1.96 × 0.4 = 5.0 + 0.784 ≈ 5.78 mmol/L (lower bound ≈ 4.22).",
-    "de": "µ + 1,96 σ = 5,0 + 1,96 × 0,4 = 5,0 + 0,784 ≈ 5,78 mmol/L (untere Grenze ≈ 4,22)."
+    "fr": "µ + 1,96 σ = {mu} + 1,96 × {s} = {mu} + {=1.96*s|3} ≈ {=mu+1.96*s|2} mmol/L (borne inférieure ≈ {=mu-1.96*s|2}).",
+    "en": "µ + 1.96 σ = {mu} + 1.96 × {s} = {mu} + {=1.96*s|3} ≈ {=mu+1.96*s|2} mmol/L (lower bound ≈ {=mu-1.96*s|2}).",
+    "de": "µ + 1,96 σ = {mu} + 1,96 × {s} = {mu} + {=1.96*s|3} ≈ {=mu+1.96*s|2} mmol/L (untere Grenze ≈ {=mu-1.96*s|2})."
    },
    "explain": {
     "fr": "Pour un individu, on encadre par µ ± 1,96 σ (et non σ/√n, réservé à une moyenne). Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "For one individual the interval is µ ± 1.96 σ (not σ/√n, which is for a mean). Answer derived from the course (no worked answer in the book).",
     "de": "Für eine Einzelperson gilt µ ± 1,96 σ (nicht σ/√n, das für einen Mittelwert gilt). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+   },
+   "gen": {
+    "vars": {
+     "mu": {
+      "v": 5.0,
+      "min": 4.4,
+      "max": 5.6,
+      "step": 0.1,
+      "dp": 1
+     },
+     "s": {
+      "v": 0.4,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "mu+1.96*s"
    }
   },
   {

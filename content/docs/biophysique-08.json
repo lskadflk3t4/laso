@@ -5125,17 +5125,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Sur un tracé à 25 mm/s, l’intervalle PR mesure 6,5 mm. Quelle est sa durée (s) ?",
-    "en": "On a 25 mm/s trace, the PR interval measures 6.5 mm. What is its duration (s)?",
-    "de": "Bei 25 mm/s misst das PR-Intervall 6,5 mm. Wie lang ist es (s)?"
+    "fr": "Sur un tracé à 25 mm/s, l’intervalle PR mesure {mm} mm. Quelle est sa durée (s) ?",
+    "en": "On a 25 mm/s trace, the PR interval measures {mm} mm. What is its duration (s)?",
+    "de": "Bei 25 mm/s misst das PR-Intervall {mm} mm. Wie lang ist es (s)?"
    },
    "answer": 0.26,
    "unit": "s",
    "tol": 0.02,
    "steps": {
-    "fr": "6,5 mm / 25 mm/s = 0,26 s > 0,20 s : bloc auriculoventriculaire du 1er degré si toutes les P sont conduites.",
-    "en": "6.5 mm / 25 mm/s = 0.26 s > 0.20 s: first-degree atrioventricular block if all Ps are conducted.",
-    "de": "6,5 mm / 25 mm/s = 0,26 s > 0,20 s: AV-Block I. Grades, wenn alle P übergeleitet werden."
+    "fr": "{mm} mm / 25 mm/s = {=mm/25|2} s. Normale : 0,12 à 0,20 s ; au-delà, bloc auriculoventriculaire du 1er degré si toutes les P sont conduites.",
+    "en": "{mm} mm / 25 mm/s = {=mm/25|2} s. Normal: 0.12 to 0.20 s; above that, first-degree atrioventricular block if all Ps are conducted.",
+    "de": "{mm} mm / 25 mm/s = {=mm/25|2} s. Normal: 0,12 bis 0,20 s; darüber AV-Block I. Grades, wenn alle P übergeleitet werden."
    },
    "id": "biophysique-08-0042",
    "chapter": {
@@ -5150,7 +5150,19 @@
     "en": "Normal: 0.12 to 0.20 s, i.e. 3 to 5 mm. Answer derived from the course (no worked answer in the book).",
     "de": "Normal: 0,12 bis 0,20 s, also 3 bis 5 mm. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "mm": {
+      "v": 6.5,
+      "min": 2,
+      "max": 9,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "mm/25"
+   }
   },
   {
    "type": "qcm",

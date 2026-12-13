@@ -9815,19 +9815,43 @@
     "de": "Man addiert, was in den Tubulus gelangt (Filtration, Sekretion), und zieht ab, was ihn verlässt (Rückresorption). Antwort aus dem Lehrstoff abgeleitet (keine Korrektur im Buch)."
    },
    "prompt": {
-    "fr": "Pour un médicament : clairance de filtration 25 mL/min, clairance de sécrétion 60 mL/min, clairance de réabsorption 35 mL/min. Quelle est sa clairance rénale (mL/min) ?",
-    "en": "For a drug: filtration clearance 25 mL/min, secretion clearance 60 mL/min, reabsorption clearance 35 mL/min. What is its renal clearance (mL/min)?",
-    "de": "Für ein Arzneimittel: Filtrationsclearance 25 mL/min, Sekretionsclearance 60 mL/min, Rückresorptionsclearance 35 mL/min. Wie groß ist die renale Clearance (mL/min)?"
+    "fr": "Pour un médicament : clairance de filtration {f} mL/min, clairance de sécrétion {s} mL/min, clairance de réabsorption {r} mL/min. Quelle est sa clairance rénale (mL/min) ?",
+    "en": "For a drug: filtration clearance {f} mL/min, secretion clearance {s} mL/min, reabsorption clearance {r} mL/min. What is its renal clearance (mL/min)?",
+    "de": "Für ein Arzneimittel: Filtrationsclearance {f} mL/min, Sekretionsclearance {s} mL/min, Rückresorptionsclearance {r} mL/min. Wie groß ist die renale Clearance (mL/min)?"
    },
    "answer": 50,
    "unit": "mL/min",
    "tol": 0.01,
    "steps": {
-    "fr": "Cl rénale = 25 + 60 − 35 = 50 mL/min.",
-    "en": "Renal Cl = 25 + 60 − 35 = 50 mL/min.",
-    "de": "Renale Cl = 25 + 60 − 35 = 50 mL/min."
+    "fr": "Cl rénale = {f} + {s} − {r} = {=f+s-r} mL/min.",
+    "en": "Renal Cl = {f} + {s} − {r} = {=f+s-r} mL/min.",
+    "de": "Renale Cl = {f} + {s} − {r} = {=f+s-r} mL/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 25,
+      "min": 10,
+      "max": 60,
+      "step": 5
+     },
+     "s": {
+      "v": 60,
+      "min": 20,
+      "max": 120,
+      "step": 5
+     },
+     "r": {
+      "v": 35,
+      "min": 5,
+      "max": 60,
+      "step": 5
+     }
+    },
+    "expr": "f+s-r",
+    "if": "f+s-r"
+   }
   },
   {
    "id": "paces-qcm-42-0075",

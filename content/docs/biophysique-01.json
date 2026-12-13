@@ -3908,19 +3908,31 @@
     "de": "Massenkonzentration durch molare Masse teilen. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une glycémie vaut 0,99 g/L (M glucose = 180 g/mol). Quelle est la concentration molaire en mmol/L ?",
-    "en": "A blood glucose is 0.99 g/L (M glucose = 180 g/mol). What is the molar concentration in mmol/L?",
-    "de": "Ein Blutzucker beträgt 0,99 g/L (M Glukose = 180 g/mol). Wie hoch ist die molare Konzentration in mmol/L?"
+    "fr": "Une glycémie vaut {C} g/L (M glucose = 180 g/mol). Quelle est la concentration molaire en mmol/L ?",
+    "en": "A blood glucose is {C} g/L (M glucose = 180 g/mol). What is the molar concentration in mmol/L?",
+    "de": "Ein Blutzucker beträgt {C} g/L (M Glukose = 180 g/mol). Wie hoch ist die molare Konzentration in mmol/L?"
    },
    "answer": 5.5,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "c = C/M = 0,99 / 180 = 5,5 × 10⁻³ mol/L = 5,5 mmol/L.",
-    "en": "c = C/M = 0.99 / 180 = 5.5 × 10⁻³ mol/L = 5.5 mmol/L.",
-    "de": "c = C/M = 0,99 / 180 = 5,5 × 10⁻³ mol/L = 5,5 mmol/L."
+    "fr": "c = C/M = {C} / 180 = {=C/180*1000|2} × 10⁻³ mol/L = {=C/180*1000|2} mmol/L.",
+    "en": "c = C/M = {C} / 180 = {=C/180*1000|2} × 10⁻³ mol/L = {=C/180*1000|2} mmol/L.",
+    "de": "c = C/M = {C} / 180 = {=C/180*1000|2} × 10⁻³ mol/L = {=C/180*1000|2} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 0.99,
+      "min": 0.6,
+      "max": 2.5,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "C/180*1000"
+   }
   },
   {
    "id": "biophysique-01-0017",

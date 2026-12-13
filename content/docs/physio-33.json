@@ -2187,19 +2187,38 @@
     "de": "Die Heliummenge bleibt erhalten: Sie verteilt sich auf Spirometer plus FRC. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Mesure de CRF par dilution : spiromètre de 3,0 L à 10 % d'hélium ; à l'équilibre, la concentration est de 6,0 %. Quelle est la CRF (L) ?",
-    "en": "FRC by dilution: 3.0 L spirometer with 10 % helium; at equilibrium the concentration is 6.0 %. What is the FRC (L)?",
-    "de": "FRC-Messung durch Verdünnung: 3,0-L-Spirometer mit 10 % Helium; im Gleichgewicht beträgt die Konzentration 6,0 %. Wie groß ist die FRC (L)?"
+    "fr": "Mesure de CRF par dilution : spiromètre de {V} L à 10 % d'hélium ; à l'équilibre, la concentration est de {C2} %. Quelle est la CRF (L) ?",
+    "en": "FRC by dilution: {V} L spirometer with 10 % helium; at equilibrium the concentration is {C2} %. What is the FRC (L)?",
+    "de": "FRC-Messung durch Verdünnung: {V}-L-Spirometer mit 10 % Helium; im Gleichgewicht beträgt die Konzentration {C2} %. Wie groß ist die FRC (L)?"
    },
    "answer": 2.0,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "CRF = 3,0 × (10 − 6)/6 = 3,0 × 0,667 = 2,0 L.",
-    "en": "FRC = 3.0 × (10 − 6)/6 = 3.0 × 0.667 = 2.0 L.",
-    "de": "FRC = 3,0 × (10 − 6)/6 = 3,0 × 0,667 = 2,0 L."
+    "fr": "CRF = {V} × (10 − {C2})/{C2} = {V} × {=(10-C2)/C2|3} = {=V*(10-C2)/C2|2} L.",
+    "en": "FRC = {V} × (10 − {C2})/{C2} = {V} × {=(10-C2)/C2|3} = {=V*(10-C2)/C2|2} L.",
+    "de": "FRC = {V} × (10 − {C2})/{C2} = {V} × {=(10-C2)/C2|3} = {=V*(10-C2)/C2|2} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "V": {
+      "v": 3.0,
+      "min": 2,
+      "max": 5,
+      "step": 0.5,
+      "dp": 1
+     },
+     "C2": {
+      "v": 6.0,
+      "min": 5,
+      "max": 8,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "V*(10-C2)/C2"
+   }
   },
   {
    "id": "physio-33-0004",

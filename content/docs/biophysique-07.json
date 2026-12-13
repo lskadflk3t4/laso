@@ -5746,17 +5746,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "On stimule un nerf et on recueille la réponse en deux points distants de 24 cm ; le décalage des réponses est de 4 ms. Quelle est la VCN (m/s) ?",
-    "en": "A nerve is stimulated and the response recorded at two points 24 cm apart; the responses are 4 ms apart. What is the NCV (m/s)?",
-    "de": "Ein Nerv wird gereizt und an zwei 24 cm entfernten Punkten abgeleitet; die Antworten liegen 4 ms auseinander. Wie groß ist die NLG (m/s)?"
+    "fr": "On stimule un nerf et on recueille la réponse en deux points distants de {d} cm ; le décalage des réponses est de {t} ms. Quelle est la VCN (m/s) ?",
+    "en": "A nerve is stimulated and the response recorded at two points {d} cm apart; the responses are {t} ms apart. What is the NCV (m/s)?",
+    "de": "Ein Nerv wird gereizt und an zwei {d} cm entfernten Punkten abgeleitet; die Antworten liegen {t} ms auseinander. Wie groß ist die NLG (m/s)?"
    },
    "answer": 60,
    "unit": "m/s",
    "tol": 0.02,
    "steps": {
-    "fr": "v = 0,24 m / 0,004 s = 60 m/s.",
-    "en": "v = 0.24 m / 0.004 s = 60 m/s.",
-    "de": "v = 0,24 m / 0,004 s = 60 m/s."
+    "fr": "v = {=d/100|2} m / {=t/1000|4} s = {=(d/100)/(t/1000)|1} m/s.",
+    "en": "v = {=d/100|2} m / {=t/1000|4} s = {=(d/100)/(t/1000)|1} m/s.",
+    "de": "v = {=d/100|2} m / {=t/1000|4} s = {=(d/100)/(t/1000)|1} m/s."
    },
    "id": "biophysique-07-0045",
    "chapter": {
@@ -5771,7 +5771,25 @@
     "en": "Typical value for a myelinated fibre. Answer derived from the course (no worked answer in the book).",
     "de": "Typischer Wert einer markhaltigen Faser. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 24,
+      "min": 10,
+      "max": 40,
+      "step": 2
+     },
+     "t": {
+      "v": 4,
+      "min": 2,
+      "max": 8,
+      "step": 0.5
+     }
+    },
+    "expr": "(d/100)/(t/1000)",
+    "if": "(10*d/t-40)*(80-10*d/t)"
+   }
   },
   {
    "type": "tf",

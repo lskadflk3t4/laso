@@ -1584,17 +1584,34 @@
     "de": "Beide Eliminationen addieren sich: Die effektive Halbwertszeit ist kürzer als die kürzere der beiden."
    },
    "prompt": {
-    "fr": "Un traceur a une période physique de 6 h et une période biologique de 12 h dans un organe. Quelle est sa période effective, en heures ?",
-    "en": "A tracer has a physical half-life of 6 h and a biological half-life of 12 h in an organ. What is its effective half-life, in hours?",
-    "de": "Ein Tracer hat eine physikalische Halbwertszeit von 6 h und in einem Organ eine biologische von 12 h. Wie groß ist die effektive Halbwertszeit in Stunden?"
+    "fr": "Un traceur a une période physique de {Tp} h et une période biologique de {Tb} h dans un organe. Quelle est sa période effective, en heures ?",
+    "en": "A tracer has a physical half-life of {Tp} h and a biological half-life of {Tb} h in an organ. What is its effective half-life, in hours?",
+    "de": "Ein Tracer hat eine physikalische Halbwertszeit von {Tp} h und in einem Organ eine biologische von {Tb} h. Wie groß ist die effektive Halbwertszeit in Stunden?"
    },
    "answer": 4,
    "unit": "h",
    "tol": 0.02,
    "steps": {
-    "fr": "1/T_eff = 1/6 + 1/12 = 3/12 → T_eff = 4 h.",
-    "en": "1/T_eff = 1/6 + 1/12 = 3/12 → T_eff = 4 h.",
-    "de": "1/T_eff = 1/6 + 1/12 = 3/12 → T_eff = 4 h."
+    "fr": "1/T_eff = 1/{Tp} + 1/{Tb} = {=1/Tp+1/Tb|4} h⁻¹ → T_eff = {=1/(1/Tp+1/Tb)|2} h.",
+    "en": "1/T_eff = 1/{Tp} + 1/{Tb} = {=1/Tp+1/Tb|4} h⁻¹ → T_eff = {=1/(1/Tp+1/Tb)|2} h.",
+    "de": "1/T_eff = 1/{Tp} + 1/{Tb} = {=1/Tp+1/Tb|4} h⁻¹ → T_eff = {=1/(1/Tp+1/Tb)|2} h."
+   },
+   "gen": {
+    "vars": {
+     "Tp": {
+      "v": 6,
+      "min": 2,
+      "max": 12,
+      "step": 1
+     },
+     "Tb": {
+      "v": 12,
+      "min": 4,
+      "max": 48,
+      "step": 2
+     }
+    },
+    "expr": "1/(1/Tp+1/Tb)"
    }
   },
   {

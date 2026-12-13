@@ -4538,17 +4538,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Kd = 5 µM. Quelle concentration de ligand libre (en µM) faut-il pour saturer 80 % des sites ?",
-    "en": "Kd = 5 µM. What free ligand concentration (in µM) is needed to saturate 80 % of the sites?",
-    "de": "Kd = 5 µM. Welche freie Ligandkonzentration (in µM) braucht man für 80 % Sättigung?"
+    "fr": "Kd = {Kd} µM. Quelle concentration de ligand libre (en µM) faut-il pour saturer {Y} % des sites ?",
+    "en": "Kd = {Kd} µM. What free ligand concentration (in µM) is needed to saturate {Y} % of the sites?",
+    "de": "Kd = {Kd} µM. Welche freie Ligandkonzentration (in µM) braucht man für {Y} % Sättigung?"
    },
    "answer": 20,
    "unit": "µM",
    "tol": 0.02,
    "steps": {
-    "fr": "Ȳ = [X]/(Kd+[X]) → [X] = Kd·Ȳ/(1−Ȳ) = 5 × 0,8/0,2 = 20 µM.",
-    "en": "Ȳ = [X]/(Kd+[X]) → [X] = Kd·Ȳ/(1−Ȳ) = 5 × 0.8/0.2 = 20 µM.",
-    "de": "Ȳ = [X]/(Kd+[X]) → [X] = Kd·Ȳ/(1−Ȳ) = 5 × 0,8/0,2 = 20 µM."
+    "fr": "Ȳ = [X]/(Kd+[X]) → [X] = Kd·Ȳ/(1−Ȳ) = {Kd} × {=Y/100|2}/{=1-Y/100|2} = {=Kd*Y/(100-Y)|3} µM.",
+    "en": "Ȳ = [X]/(Kd+[X]) → [X] = Kd·Ȳ/(1−Ȳ) = {Kd} × {=Y/100|2}/{=1-Y/100|2} = {=Kd*Y/(100-Y)|3} µM.",
+    "de": "Ȳ = [X]/(Kd+[X]) → [X] = Kd·Ȳ/(1−Ȳ) = {Kd} × {=Y/100|2}/{=1-Y/100|2} = {=Kd*Y/(100-Y)|3} µM."
    },
    "explain": {
     "fr": "Il faut 4 Kd pour 80 %, 9 Kd pour 90 %, 99 Kd pour 99 %. Réponse déduite du cours (pas de corrigé dans le livre).",
@@ -4557,7 +4557,24 @@
    },
    "id": "biochimie-weinman-01-0033",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Kd": {
+      "v": 5,
+      "min": 1,
+      "max": 20,
+      "step": 1
+     },
+     "Y": {
+      "v": 80,
+      "min": 50,
+      "max": 95,
+      "step": 5
+     }
+    },
+    "expr": "Kd*(Y/100)/(1-Y/100)"
+   }
   },
   {
    "chapter": {

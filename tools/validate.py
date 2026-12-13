@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Validate a batch JSON file against SCHEMA.md. Usage: validate.py data/b01.json [more...]"""
-import json, sys, collections
+import json, sys, collections, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import calcgen
 
 SUBJECTS = {"chimie", "physique", "biostat", "biochimie", "biocell", "anatomie", "histologie", "embryologie", "physiologie", "pharma", "shs", "methodo"}
 KINDS = {"fiche", "diapo", "poly-cours", "qcm", "exercices", "ed", "mindmap", "schema", "livre"}
@@ -85,6 +87,8 @@ def check_obj(d, with_stats=False):
             if not isinstance(it.get("answer"), (int, float)) or isinstance(it.get("answer"), bool): errs.append(f"{w}: answer must be a number")
             if not isinstance(it.get("unit"), str): errs.append(f"{w}: unit must be a string")
             if not isinstance(it.get("tol"), (int, float)): errs.append(f"{w}: tol must be a number")
+            if "gen" in it:
+                errs += calcgen.check(it, w)
         elif t == "match":
             L(it.get("prompt"), w + ".prompt")
             pr = it.get("pairs") or []

@@ -5430,17 +5430,28 @@
     "de": "Mittlere AS-Masse ≈ 110 Da (merken) erlaubt Abschätzung Größe ↔ Masse."
    },
    "prompt": {
-    "fr": "Avec une masse moyenne de 110 Da par acide aminé, combien d’AA compte environ une protéine de 55 kDa ?",
-    "en": "With an average mass of 110 Da per amino acid, about how many AAs does a 55 kDa protein contain?",
-    "de": "Bei mittlerer Masse von 110 Da pro Aminosäure: wie viele AS hat etwa ein 55-kDa-Protein?"
+    "fr": "Avec une masse moyenne de 110 Da par acide aminé, combien d’AA compte environ une protéine de {M} kDa ?",
+    "en": "With an average mass of 110 Da per amino acid, about how many AAs does a {M} kDa protein contain?",
+    "de": "Bei mittlerer Masse von 110 Da pro Aminosäure: wie viele AS hat etwa ein {M}-kDa-Protein?"
    },
    "answer": 500,
    "unit": "AA",
    "tol": 0.02,
    "steps": {
-    "fr": "55 000 Da ÷ 110 Da = 500 AA.",
-    "en": "55,000 Da ÷ 110 Da = 500 AA.",
-    "de": "55 000 Da ÷ 110 Da = 500 AS."
+    "fr": "{=M*1000} Da ÷ 110 Da = {=M*1000/110|0} AA.",
+    "en": "{=M*1000} Da ÷ 110 Da = {=M*1000/110|0} AA.",
+    "de": "{=M*1000} Da ÷ 110 Da = {=M*1000/110|0} AS."
+   },
+   "gen": {
+    "vars": {
+     "M": {
+      "v": 55,
+      "min": 20,
+      "max": 150,
+      "step": 5
+     }
+    },
+    "expr": "M*1000/110"
    }
   },
   {

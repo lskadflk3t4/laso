@@ -3485,24 +3485,42 @@
    "level": 2,
    "source": "gen",
    "prompt": {
-    "fr": "Un apnéiste quitte la surface avec 6 L de gaz dans les poumons et descend à 20 m. En négligeant les échanges gazeux, quel volume ce gaz occupe-t-il à cette profondeur ?",
-    "en": "A breath-hold diver leaves the surface with 6 L of gas in the lungs and descends to 20 m. Ignoring gas exchange, what volume does this gas occupy at that depth?",
-    "de": "Ein Apnoetaucher verlässt die Oberfläche mit 6 L Gas in der Lunge und taucht auf 20 m. Welches Volumen nimmt dieses Gas dort ein, wenn man den Gasaustausch vernachlässigt?"
+    "fr": "Un apnéiste quitte la surface avec {V} L de gaz dans les poumons et descend à {h} m. En négligeant les échanges gazeux, quel volume ce gaz occupe-t-il à cette profondeur ?",
+    "en": "A breath-hold diver leaves the surface with {V} L of gas in the lungs and descends to {h} m. Ignoring gas exchange, what volume does this gas occupy at that depth?",
+    "de": "Ein Apnoetaucher verlässt die Oberfläche mit {V} L Gas in der Lunge und taucht auf {h} m. Welches Volumen nimmt dieses Gas dort ein, wenn man den Gasaustausch vernachlässigt?"
    },
    "answer": 2,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Pression à 20 m = 1 + 20/10 = 3 atm. P₁V₁ = P₂V₂ → V₂ = 1 × 6 / 3 = 2 L.",
-    "en": "Pressure at 20 m = 1 + 20/10 = 3 atm. P₁V₁ = P₂V₂ → V₂ = 1 × 6 / 3 = 2 L.",
-    "de": "Druck in 20 m = 1 + 20/10 = 3 atm. P₁V₁ = P₂V₂ → V₂ = 1 × 6 / 3 = 2 L."
+    "fr": "Pression à {h} m = 1 + {h}/10 = {=1+h/10} atm. P₁V₁ = P₂V₂ → V₂ = 1 × {V} / {=1+h/10} = {=V/(1+h/10)|2} L.",
+    "en": "Pressure at {h} m = 1 + {h}/10 = {=1+h/10} atm. P₁V₁ = P₂V₂ → V₂ = 1 × {V} / {=1+h/10} = {=V/(1+h/10)|2} L.",
+    "de": "Druck in {h} m = 1 + {h}/10 = {=1+h/10} atm. P₁V₁ = P₂V₂ → V₂ = 1 × {V} / {=1+h/10} = {=V/(1+h/10)|2} L."
    },
    "explain": {
     "fr": "Loi de Boyle : à température constante, P × V reste constant. La compression élève les pressions partielles alvéolaires pendant la descente. Exemple chiffré personnel avec la loi de Boyle (connaissance générale ; pas de corrigé dans le livre).",
     "en": "Boyle's law: at constant temperature P × V stays constant. Compression raises alveolar partial pressures during the descent. Own numerical example using Boyle's law (general knowledge; no worked answer in the book).",
     "de": "Boyle-Gesetz: Bei konstanter Temperatur bleibt P × V konstant. Die Kompression erhöht beim Abstieg die alveolären Partialdrücke. Eigenes Zahlenbeispiel mit dem Boyle-Gesetz (Allgemeinwissen; keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "V": {
+      "v": 6,
+      "min": 4,
+      "max": 8,
+      "step": 0.5,
+      "dp": 1
+     },
+     "h": {
+      "v": 20,
+      "min": 10,
+      "max": 40,
+      "step": 10
+     }
+    },
+    "expr": "V/(1+h/10)"
+   }
   },
   {
    "id": "physio-37-0037",

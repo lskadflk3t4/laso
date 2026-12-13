@@ -2451,19 +2451,30 @@
     "de": "Mit jeder Halbwertszeit halbiert sich die Aktivität. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un patient reçoit du ⁹⁹ᵐTc (demi-vie 6 h). Quel pourcentage de l’activité initiale reste-t-il après 24 h ?",
-    "en": "A patient receives ⁹⁹ᵐTc (half-life 6 h). What percentage of the initial activity remains after 24 h?",
-    "de": "Ein Patient erhält ⁹⁹ᵐTc (Halbwertszeit 6 h). Wie viel Prozent der Anfangsaktivität bleiben nach 24 h?"
+    "fr": "Un patient reçoit du ⁹⁹ᵐTc (demi-vie 6 h). Quel pourcentage de l’activité initiale reste-t-il après {t} h ?",
+    "en": "A patient receives ⁹⁹ᵐTc (half-life 6 h). What percentage of the initial activity remains after {t} h?",
+    "de": "Ein Patient erhält ⁹⁹ᵐTc (Halbwertszeit 6 h). Wie viel Prozent der Anfangsaktivität bleiben nach {t} h?"
    },
    "answer": 6.25,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "24 h = 4 demi-vies ; (½)⁴ = 1/16 = 0,0625, soit 6,25 %.",
-    "en": "24 h = 4 half-lives; (½)⁴ = 1/16 = 0.0625, i.e. 6.25%.",
-    "de": "24 h = 4 Halbwertszeiten; (½)⁴ = 1/16 = 0,0625, also 6,25 %."
+    "fr": "{t} h = {=t/6|0} demi-vies ; (½) puissance {=t/6|0} = {=0.5^(t/6)|4}, soit {=100*0.5^(t/6)} %.",
+    "en": "{t} h = {=t/6|0} half-lives; (½) to the power {=t/6|0} = {=0.5^(t/6)|4}, i.e. {=100*0.5^(t/6)}%.",
+    "de": "{t} h = {=t/6|0} Halbwertszeiten; (½) hoch {=t/6|0} = {=0.5^(t/6)|4}, also {=100*0.5^(t/6)} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "t": {
+      "v": 24,
+      "min": 6,
+      "max": 48,
+      "step": 6
+     }
+    },
+    "expr": "100*0.5^(t/6)"
+   }
   },
   {
    "id": "physio-02-0005",

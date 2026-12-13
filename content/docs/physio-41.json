@@ -2734,24 +2734,48 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "À pH 7,4, le phosphate est donc ≈ 80 % sous forme HPO₄²⁻ et ≈ 20 % sous forme H₂PO₄⁻. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "At pH 7.4, phosphate is thus ≈ 80% HPO₄²⁻ and ≈ 20% H₂PO₄⁻. Answer derived from the course (no worked answer in the book).",
-    "de": "Bei pH 7,4 liegt Phosphat also zu ≈ 80 % als HPO₄²⁻ und ≈ 20 % als H₂PO₄⁻ vor. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
+    "fr": "pH = pKa + log(base/acide) : plus il y a de base, plus le pH dépasse le pKa (un rapport de 10 ajoute 1 unité). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "pH = pKa + log(base/acid): the more base, the further the pH rises above the pKa (a ratio of 10 adds 1 unit). Answer derived from the course (no worked answer in the book).",
+    "de": "pH = pKa + log(Base/Säure): Je mehr Base, desto weiter liegt der pH über dem pKa (ein Verhältnis von 10 bringt 1 Einheit). Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Un tampon de pKa 6,8 contient 4 mmol/l de base et 1 mmol/l d'acide. Quel est le pH ?",
-    "en": "A buffer of pKa 6.8 contains 4 mmol/l base and 1 mmol/l acid. What is the pH?",
-    "de": "Ein Puffer mit pKa 6,8 enthält 4 mmol/l Base und 1 mmol/l Säure. Wie hoch ist der pH?"
+    "fr": "Un tampon de pKa {pKa} contient {B} mmol/l de base et {A} mmol/l d'acide. Quel est le pH ?",
+    "en": "A buffer of pKa {pKa} contains {B} mmol/l base and {A} mmol/l acid. What is the pH?",
+    "de": "Ein Puffer mit pKa {pKa} enthält {B} mmol/l Base und {A} mmol/l Säure. Wie hoch ist der pH?"
    },
    "answer": 7.4,
    "unit": "",
    "tol": 0.005,
    "steps": {
-    "fr": "pH = 6,8 + log(4/1) = 6,8 + 0,60 = 7,40.",
-    "en": "pH = 6.8 + log(4/1) = 6.8 + 0.60 = 7.40.",
-    "de": "pH = 6,8 + log(4/1) = 6,8 + 0,60 = 7,40."
+    "fr": "pH = {pKa} + log({B}/{A}) = {pKa} + {=log(B/A)|2} = {=pKa+log(B/A)|2}.",
+    "en": "pH = {pKa} + log({B}/{A}) = {pKa} + {=log(B/A)|2} = {=pKa+log(B/A)|2}.",
+    "de": "pH = {pKa} + log({B}/{A}) = {pKa} + {=log(B/A)|2} = {=pKa+log(B/A)|2}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pKa": {
+      "v": 6.8,
+      "min": 6.0,
+      "max": 7.6,
+      "step": 0.1,
+      "dp": 1
+     },
+     "B": {
+      "v": 4,
+      "min": 1,
+      "max": 20,
+      "step": 1
+     },
+     "A": {
+      "v": 1,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "pKa+log(B/A)"
+   }
   },
   {
    "id": "physio-41-0009",

@@ -4314,24 +4314,41 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Un nouveau-né respire 35 fois par minute avec un volume courant de 16 ml. Quelle est sa ventilation minute (ml/min) ?",
-    "en": "A newborn breathes 35 times a minute with a tidal volume of 16 ml. What is its minute ventilation (ml/min)?",
-    "de": "Ein Neugeborenes atmet 35-mal pro Minute mit 16 ml Atemzugvolumen. Wie groß ist sein Atemminutenvolumen (ml/min)?"
+    "fr": "Un nouveau-né respire {f} fois par minute avec un volume courant de {VT} ml. Quelle est sa ventilation minute (ml/min) ?",
+    "en": "A newborn breathes {f} times a minute with a tidal volume of {VT} ml. What is its minute ventilation (ml/min)?",
+    "de": "Ein Neugeborenes atmet {f}-mal pro Minute mit {VT} ml Atemzugvolumen. Wie groß ist sein Atemminutenvolumen (ml/min)?"
    },
    "answer": 560,
    "unit": "ml/min",
    "tol": 0.02,
    "steps": {
-    "fr": "V̇E = f × VT = 35 × 16 = 560 ml/min.",
-    "en": "V̇E = f × VT = 35 × 16 = 560 ml/min.",
-    "de": "V̇E = f × VT = 35 × 16 = 560 ml/min."
+    "fr": "V̇E = f × VT = {f} × {VT} = {=f*VT} ml/min.",
+    "en": "V̇E = f × VT = {f} × {VT} = {=f*VT} ml/min.",
+    "de": "V̇E = f × VT = {f} × {VT} = {=f*VT} ml/min."
    },
    "explain": {
-    "fr": "Ordre de grandeur cohérent avec les ≈ 500 ml/min du livre. Exemple chiffré original (pas de corrigé dans le livre).",
-    "en": "Consistent with the book's ≈ 500 ml/min. Original numeric example (no answer key in the book).",
-    "de": "Passt zu den ≈ 500 ml/min des Buches. Eigenes Zahlenbeispiel (keine Lösung im Buch)."
+    "fr": "Ordre de grandeur cohérent avec les ≈ 500 ml/min du livre pour un nouveau-né. Exemple chiffré original (pas de corrigé dans le livre).",
+    "en": "Same order of magnitude as the book's ≈ 500 ml/min for a newborn. Original numeric example (no answer key in the book).",
+    "de": "Gleiche Größenordnung wie die ≈ 500 ml/min des Buches für ein Neugeborenes. Eigenes Zahlenbeispiel (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 35,
+      "min": 30,
+      "max": 50,
+      "step": 1
+     },
+     "VT": {
+      "v": 16,
+      "min": 12,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "f*VT"
+   }
   },
   {
    "id": "physio-49-0025",

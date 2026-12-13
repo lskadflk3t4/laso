@@ -277,7 +277,7 @@ async function homeClick(e){
     return startDrill(ids.map(id => S.byId.get(id)).filter(Boolean).slice(0, 30), {title: xu('due'), back: 'home'}); }
   if (m === 'errors' || m === 'exam' || m === 'errata') return go(m);
   await withLoading(loadAll);
-  let pool = [...S.byId.values()];
+  let pool = [...S.byId.values()].filter(it => !it.dup);
   if (m === 'new') pool = pool.filter(it => !S.prog[it.id]);
   startDrill(shuffle(pool).slice(0, 20), {title: u(m), back: 'home'});
 }
@@ -302,7 +302,7 @@ async function doSearch(q){
   box.innerHTML = `<div class="sec" style="margin-top:16px">
     ${docHits.length ? `<h3 style="margin-bottom:8px">📖 ${docHits.length} ${u('docs')}</h3><div class="listcol">${docHits.slice(0, 12).map(docLine).join('')}</div>` : ''}
     <div class="row" style="justify-content:space-between;margin-top:16px"><h3>${hits.length} ${u('items')}</h3>${hits.length ? `<button class="btn p" id="sgo">${u('drillThese')}</button>` : ''}</div>
-    <div class="reslist">${hits.slice(0, 40).map(it => `<div class="resit"><span class="tag">${u('types_')[it.type]}</span><span>${esc(T(it.stem || it.statement || it.front || it.prompt))}<span class="gl">${esc(T(S.cat.docs[it.fi].title))}</span></span></div>`).join('') || (docHits.length ? '' : `<p class="muted">${u('noRes')}</p>`)}</div></div>`;
+    <div class="reslist">${hits.slice(0, 40).map(it => `<div class="resit"><span class="tag">${u('types_')[it.type]}</span><span>${esc(qText(it))}<span class="gl">${esc(T(S.cat.docs[it.fi].title))}</span></span></div>`).join('') || (docHits.length ? '' : `<p class="muted">${u('noRes')}</p>`)}</div></div>`;
   const g = $('#sgo'); if (g) g.onclick = () => startDrill(hits.slice(0, 60), {title: q, back: 'home'});
 }
 const LS = o => o ? [o.fr, o.en, o.de] : [];
@@ -317,7 +317,7 @@ function showSubject(s){
     ${ds.length ? `<h2 style="margin:8px 0 10px">${u('courses')}</h2><div class="listcol">${ds.map(docLine).join('')}</div>` : ''}
     ${bs.length ? `<h2 style="margin:24px 0 10px">${u('books')}</h2><div class="listcol">${bs.map(docLine).join('')}</div>` : ''}`;
   app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go(b.dataset.h); if (b.dataset.d) go('d-' + b.dataset.d); };
-  $('#sall').onclick = async () => { await loadSubject(s); startDrill(shuffle(S.items[s]).slice(0, 20), {title: T(SUBN[s]), back: 's-' + s}); };
+  $('#sall').onclick = async () => { await loadSubject(s); startDrill(shuffle(S.items[s].filter(it => !it.dup)).slice(0, 20), {title: T(SUBN[s]), back: 's-' + s}); };
 }
 
 /* ---------- document (tabs) ---------- */
@@ -623,31 +623,154 @@ function showExamSetup(){
   S.view = showExamSetup; scrollTo(0, 0);
   const chosen = new Set(store.get('l3.examSubs', S.cat.subjects).filter(s => S.cat.subjects.includes(s)));
   const cols = new Set(store.get('l3.examCols', ['cours', 'livres']));
-  let n = store.get('l3.examN', 30);
+  let n = store.get('l3.examN', 30), pace = store.get('l3.examPace', 'comfort'), withCalc = store.get('l3.examCalc', false);
+  if (!(pace in EXAM_PACE)) pace = 'comfort';
+  const histHtml = () => {
+    const h = store.get('l3.exams.v1', []); if (!h.length) return `<p class="small muted">${eu('histNone')}</p>`;
+    const marks = h.map(e => e.s20), best = Math.max(...marks), mean = Math.round(marks.reduce((a, b) => a + b, 0) / marks.length * 10) / 10;
+    return `<p class="small"><b>${eu('best')}</b> ${fmtL(best, S.lang)} / 20 · <b>${eu('mean')}</b> ${fmtL(mean, S.lang)} / 20</p>
+      <div class="reslist">${h.slice(-8).reverse().map(e => `<div class="resit"><span class="dot ${e.s20 >= 10 ? '' : 'no'}"></span><span>${esc(new Date(e.t).toLocaleDateString(S.lang))} · ${e.n} ${u('items')} · <b>${fmtL(e.s20, S.lang)} / 20</b>${e.avg ? ` · ${fmtL(Math.round(e.avg), S.lang)} s/q` : ''}<span class="gl">${Object.entries(e.subs || {}).map(([s, [p, k]]) => `${esc(T(SUBN[s]))} ${fmtL(twenty(p, k), S.lang)}`).join(' · ')}</span></span></div>`).join('')}</div>`;
+  };
   const paint = () => {
-    app.innerHTML = `<div class="crumb"><button data-h="home">${u('home')}</button></div><h1>${u('exam')}</h1><p class="muted">${u('perQ')}</p>
+    app.innerHTML = `<div class="crumb"><button data-h="home">${u('home')}</button></div><h1>${u('exam')}</h1><p class="muted">${eu('marking')}</p>
+    <div class="row" style="margin-top:14px"><button class="btn p" id="efull" title="${esc(eu('fullD'))}">⏱ ${eu('full')}</button><span class="small muted">${eu('fullD')}</span></div>
     <div class="field" style="margin-top:16px"><span>${u('examSet')}</span><div class="chips">${S.cat.subjects.map(s => `<button class="chip ${chosen.has(s) ? 'on' : ''}" data-s="${s}">${esc(T(SUBN[s]))}</button>`).join('')}</div></div>
     ${(S.cat.books || []).length ? `<div class="field" style="margin-top:16px"><span>${u('collection')}</span><div class="chips">${[['cours', u('courses')], ['livres', u('books')]].map(([k, l]) => `<button class="chip ${cols.has(k) ? 'on' : ''}" data-c="${k}">${esc(l)}</button>`).join('')}</div></div>` : ''}
-    <div class="field" style="margin-top:16px"><span>${u('examN')}</span><div class="seg">${[15,30,50].map(k => `<button data-n="${k}" class="${n === k ? 'on' : ''}">${k}</button>`).join('')}</div></div>
-    <div class="row" style="margin-top:20px"><button class="btn p" id="ego" ${chosen.size ? '' : 'disabled'}>${u('examGo')}</button></div>`;
-    $('#ego').onclick = async () => {
-      store.set('l3.examSubs', [...chosen]); store.set('l3.examN', n); store.set('l3.examCols', [...cols]);
-      await withLoading(loadAll);
-      const pool = [...S.byId.values()].filter(it => it.type === 'qcm' && chosen.has(S.cat.docs[it.fi].subject) && cols.has(S.cat.docs[it.fi].collection || 'cours'));
-      const poly = shuffle(pool.filter(it => it.source === 'poly')), gen = shuffle(pool.filter(it => it.source !== 'poly'));
-      const pick = shuffle([...poly.slice(0, Math.ceil(n * .6)), ...gen].slice(0, n));
-      startDrill(pick, {title: u('exam'), back: 'exam', exam: true, secs: pick.length * 90});
-    };
+    <div class="field" style="margin-top:16px"><span>${u('examN')}</span><div class="seg">${[15, 30, 50, 80].map(k => `<button data-n="${k}" class="${n === k ? 'on' : ''}">${k}</button>`).join('')}</div></div>
+    <div class="field" style="margin-top:16px"><span>${eu('pace')}</span><div class="seg">${[['real', eu('paceReal')], ['comfort', eu('paceComfort')], ['free', eu('paceFree')]].map(([k, l]) => `<button data-p="${k}" class="${pace === k ? 'on' : ''}">${esc(l)}</button>`).join('')}</div>
+      <span class="small muted">${pace === 'free' ? '' : esc(eu(pace === 'real' ? 'paceRealD' : 'paceComfortD'))}${pace === 'free' ? '' : ' · ' + fmtDur(n * EXAM_PACE[pace])}</span></div>
+    <div class="field" style="margin-top:12px"><div class="chips"><button class="chip ${withCalc ? 'on' : ''}" id="ecalc">🧮 ${eu('withCalc')}</button></div></div>
+    <p class="small muted" style="margin-top:10px">${eu('spread')}</p>
+    <div class="row" style="margin-top:16px"><button class="btn p" id="ego" ${chosen.size ? '' : 'disabled'}>${u('examGo')}</button></div>
+    <section class="sec" style="margin-top:28px"><h2 style="margin-bottom:8px">${eu('hist')}</h2>${histHtml()}</section>`;
+    $('#ego').onclick = () => launch();
+    $('#efull').onclick = () => { n = 80; pace = 'real'; launch(); };
+    $('#ecalc').onclick = () => { withCalc = !withCalc; paint(); };
+  };
+  const launch = async () => {
+    if (!chosen.size) return;
+    store.set('l3.examSubs', [...chosen]); store.set('l3.examN', n); store.set('l3.examCols', [...cols]); store.set('l3.examPace', pace); store.set('l3.examCalc', withCalc);
+    await withLoading(loadAll);
+    const pick = examPick(n, chosen, cols, withCalc);
+    if (!pick.length) return toast(u('noRes'));
+    startDrill(pick, {title: u('exam'), back: 'exam', exam: true, secs: Math.round(pick.length * EXAM_PACE[pace])});
   };
   paint();
-  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } if (b.dataset.c){ cols.has(b.dataset.c) ? cols.delete(b.dataset.c) : cols.add(b.dataset.c); paint(); } };
+  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } if (b.dataset.p){ pace = b.dataset.p; paint(); } if (b.dataset.c){ cols.has(b.dataset.c) ? cols.delete(b.dataset.c) : cols.add(b.dataset.c); paint(); } };
 }
+// Share the questions equally between the chosen subjects (round robin, so a small subject's leftover goes to the others).
+// Within a subject, past-paper/poly questions come first. The paper is grouped by subject, like the real exam.
+function examPick(n, chosen, cols, withCalc){
+  const ok = it => !it.dup && chosen.has(S.cat.docs[it.fi].subject) && cols.has(S.cat.docs[it.fi].collection || 'cours');
+  const all = [...S.byId.values()].filter(ok);
+  const draw = (pool, k) => {
+    const by = {}; for (const it of pool) (by[S.cat.docs[it.fi].subject] ||= []).push(it);
+    const q = Object.fromEntries(Object.entries(by).map(([s, a]) => [s, [...shuffle(a.filter(it => it.source === 'poly')), ...shuffle(a.filter(it => it.source !== 'poly'))]]));
+    const out = [], subs = shuffle(Object.keys(q));
+    while (out.length < k && subs.some(s => q[s].length)) for (const s of subs){ if (out.length >= k) break; if (q[s].length) out.push(q[s].shift()); }
+    return out;
+  };
+  const nCalc = withCalc ? Math.round(n * 0.1) : 0;
+  const calcs = draw(all.filter(it => it.type === 'calc'), nCalc);
+  const qcms = draw(all.filter(it => it.type === 'qcm'), n - calcs.length);
+  const rank = s => S.cat.subjects.indexOf(s);
+  return shuffle([...qcms, ...calcs]).sort((a, b) => rank(S.cat.docs[a.fi].subject) - rank(S.cat.docs[b.fi].subject));
+}
+
+/* ---------- calculations with fresh numbers ----------
+   A calc item may carry gen = {vars: {name: {v, min, max, step, dp?}}, expr, if?}. Its prompt and steps use {name}
+   for a value and {=expression} or {=expression|decimals} for a worked intermediate. Each time the question is shown,
+   new values are drawn on the step grid and the answer is recomputed (tools/calcgen.py checks the same grammar). */
+function calcEval(src, v){
+  const s = String(src).replace(/\s+/g, ''); let i = 0;
+  const FN = {ln: Math.log, log: Math.log10, exp: Math.exp, sqrt: Math.sqrt, abs: Math.abs};
+  const fail = () => { throw new Error('expr: ' + src); };
+  function prim(){
+    if (s[i] === '('){ i++; const x = add(); if (s[i++] !== ')') fail(); return x; }
+    const m = /^(\d+(?:\.\d+)?(?:e[+-]?\d+)?|[A-Za-z_]\w*)/.exec(s.slice(i)); if (!m) fail();
+    i += m[0].length; const t = m[0];
+    if (/^\d/.test(t)) return +t;
+    if (s[i] === '(' && FN[t]){ i++; const x = add(); if (s[i++] !== ')') fail(); return FN[t](x); }
+    if (t === 'pi') return Math.PI;
+    if (!(t in v)) fail(); return v[t];
+  }
+  function pow(){ const b = prim(); if (s[i] === '^'){ i++; return b ** unary(); } return b; }
+  function unary(){ if (s[i] === '-'){ i++; return -unary(); } if (s[i] === '+'){ i++; return unary(); } return pow(); }
+  function mul(){ let x = unary(); while (s[i] === '*' || s[i] === '/'){ const o = s[i++], y = unary(); x = o === '*' ? x * y : x / y; } return x; }
+  function add(){ let x = mul(); while (s[i] === '+' || s[i] === '-'){ const o = s[i++], y = mul(); x = o === '+' ? x + y : x - y; } return x; }
+  const r = add(); if (i !== s.length) fail(); return r;
+}
+const decOf = x => { const t = String(x); return t.includes('e') ? 6 : (t.split('.')[1] || '').length; };
+const SUP = {'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹','-':'⁻'};
+function fmtL(x, l, dp){
+  if (!Number.isFinite(x)) return '?';
+  let t;
+  if (dp != null) t = x.toFixed(dp);
+  else { const a = Math.abs(x);
+    if (a !== 0 && (a >= 1e6 || a < 1e-3)){ const [m, e] = x.toExponential(2).split('e'); t = String(+m) + ' × 10' + String(+e).replace(/./g, c => SUP[c] || c); }
+    else t = String(+x.toPrecision(4)); }
+  t = t.replace(/^-/, '−');
+  return l === 'en' ? t : t.replace('.', ',');
+}
+const baseVals = it => Object.fromEntries(Object.entries(it.gen.vars).map(([n, s]) => [n, s.v]));
+function calcInst(it){
+  const g = it.gen, names = Object.keys(g.vars);
+  for (let k = 0; k < 80; k++){
+    const vals = {};
+    for (const n of names){ const s = g.vars[n], m = Math.round((s.max - s.min) / s.step); vals[n] = +(s.min + Math.floor(Math.random() * (m + 1)) * s.step).toFixed(Math.max(decOf(s.step), decOf(s.min))); }
+    if (names.every(n => vals[n] === g.vars[n].v)) continue;
+    try { const a = calcEval(g.expr, vals); if (Number.isFinite(a) && (!g.if || calcEval(g.if, vals) > 0)) return {vals, answer: a}; } catch (e) { break; }
+  }
+  return {vals: baseVals(it), answer: it.answer};
+}
+// fill the {name} / {=expr} placeholders of a {fr,en,de} string with the drawn values
+function inst(o, it, vals){
+  if (!o || !it.gen || !vals) return o;
+  const out = {};
+  for (const l of ['fr', 'en', 'de']){ if (typeof o[l] !== 'string') continue;
+    out[l] = o[l].replace(/\{=([^}|]+)(?:\|(\d))?\}|\{([A-Za-z_]\w*)\}/g, (m, e, dp, n) => {
+      if (n){ const s = it.gen.vars[n]; return s ? fmtL(vals[n], l, s.dp ?? Math.max(decOf(s.step), decOf(s.min))) : m; }
+      try { return fmtL(calcEval(e, vals), l, dp == null ? null : +dp); } catch (er) { return m; } }); }
+  return out;
+}
+// the question's text as shown in lists (calc templates with their original numbers)
+const qText = (it, vals) => T(inst(it.stem || it.statement || it.front || it.prompt, it, vals || (it.gen ? baseVals(it) : null)));
+
+/* ---------- exam: strings, history ---------- */
+const EU = {
+  fr:{pace:"Chrono",paceReal:"Rythme concours",paceRealD:"80 QCM en 50 min (≈ 37 s par question)",paceComfort:"Confort",paceComfortD:"1 min 30 par question",paceFree:"Sans chrono",
+    full:"Concours blanc complet",fullD:"80 questions · 50 min · toutes les matières cochées, regroupées par UE",withCalc:"Ajouter des calculs (≈ 10 %)",
+    marking:"Barème des QCM : 1 pt sans faute, 0,5 avec 1 discordance, 0,2 avec 2, 0 au-delà. Calcul : 1 ou 0. Une question sans réponse vaut 0.",
+    spread:"Les questions sont réparties à parts égales entre les matières choisies, en priorité celles des polys et annales.",
+    submit:"Valider",skip:"Passer",bySub:"Par matière",subj:"Matière",qs:"Questions",note:"Note /20",weak:"Chapitres à retravailler",lost:"pts perdus",
+    time:"Temps",avg:"Moyenne par question",target:"objectif",unans:"sans réponse",hist:"Tes examens blancs",histNone:"Aucun examen blanc pour l'instant.",best:"Meilleure note",mean:"Moyenne",
+    review:"Revoir la correction"},
+  en:{pace:"Timer",paceReal:"Exam pace",paceRealD:"80 MCQs in 50 min (≈ 37 s per question)",paceComfort:"Comfortable",paceComfortD:"1 min 30 per question",paceFree:"No timer",
+    full:"Full mock exam",fullD:"80 questions · 50 min · every ticked subject, grouped by UE",withCalc:"Add calculations (≈ 10 %)",
+    marking:"MCQ marking: 1 pt if perfect, 0.5 with 1 mismatch, 0.2 with 2, 0 beyond. Calculation: 1 or 0. An unanswered question scores 0.",
+    spread:"Questions are shared equally between the chosen subjects, past-paper and poly questions first.",
+    submit:"Submit",skip:"Skip",bySub:"By subject",subj:"Subject",qs:"Questions",note:"Mark /20",weak:"Chapters to work on",lost:"pts lost",
+    time:"Time",avg:"Average per question",target:"target",unans:"unanswered",hist:"Your mock exams",histNone:"No mock exam yet.",best:"Best mark",mean:"Average",
+    review:"Review the answers"},
+  de:{pace:"Zeit",paceReal:"Prüfungstempo",paceRealD:"80 MC-Fragen in 50 min (≈ 37 s pro Frage)",paceComfort:"Entspannt",paceComfortD:"1 min 30 pro Frage",paceFree:"Ohne Zeit",
+    full:"Komplette Probeklausur",fullD:"80 Fragen · 50 min · alle gewählten Fächer, nach UE gruppiert",withCalc:"Rechenaufgaben hinzufügen (≈ 10 %)",
+    marking:"Wertung MC: 1 Pkt fehlerfrei, 0,5 bei 1 Abweichung, 0,2 bei 2, sonst 0. Rechnung: 1 oder 0. Unbeantwortet zählt 0.",
+    spread:"Die Fragen werden gleichmäßig auf die gewählten Fächer verteilt, Altklausur- und Poly-Fragen zuerst.",
+    submit:"Abgeben",skip:"Überspringen",bySub:"Nach Fach",subj:"Fach",qs:"Fragen",note:"Note /20",weak:"Kapitel zum Nacharbeiten",lost:"Pkt verloren",
+    time:"Zeit",avg:"Schnitt pro Frage",target:"Ziel",unans:"unbeantwortet",hist:"Deine Probeklausuren",histNone:"Noch keine Probeklausur.",best:"Beste Note",mean:"Schnitt",
+    review:"Lösungen ansehen"}
+};
+const eu = k => (EU[S.lang] || EU.fr)[k] ?? EU.fr[k];
+const EXAM_PACE = {real: 50 * 60 / 80, comfort: 90, free: 0};
+const qPts = r => r ? (r.ok ? 1 : (r.type === 'qcm' && r.disc === 1) ? .5 : (r.type === 'qcm' && r.disc === 2) ? .2 : 0) : 0;
+const fmtDur = s => Math.floor(s / 60) + ' min ' + String(Math.round(s % 60)).padStart(2, '0') + ' s';
+const twenty = (p, n) => n ? Math.round(p / n * 200) / 10 : 0;
 
 /* ---------- drill engine ---------- */
 const D = {active: false};
 function startDrill(list, opt){
   if (!list.length) return;
-  Object.assign(D, {active: true, list, pos: 0, res: [], opt, q: null, end: opt.secs ? Date.now() + opt.secs * 1000 : 0});
+  Object.assign(D, {active: true, saved: false, list, pos: 0, res: [], opt, q: null, end: opt.secs ? Date.now() + opt.secs * 1000 : 0});
   clearInterval(D.tick); if (D.end) D.tick = setInterval(tickTimer, 1000);
   if (location.hash !== '#drill') history.pushState(null, '', '#drill');
   newQ(); showDrill(); scrollTo(0, 0);
@@ -664,6 +787,10 @@ function newQ(){
   if (it.type === 'match'){ q.rights = shuffle(it.pairs.map((p, i) => i)); q.match = it.pairs.map(() => -1); }
   if (it.type === 'label'){ q.ks = null; q.lab = {}; q.act = null; }  // filled in once the drawing is loaded (labelPrep)
   if (it.type === 'mol'){ q.order = shuffle(it.options.map((o, i) => i)); q.pick = null; }
+  // QCM options are shown in a new order each time, unless an option points at others ("aucune des propositions", "A et B")
+  if (it.type === 'qcm') q.order = it.nos ? it.options.map((o, i) => i) : shuffle(it.options.map((o, i) => i));
+  if (it.type === 'calc' && it.gen) Object.assign(q, calcInst(it));
+  q.t0 = Date.now();
   D.q = q;
   if (it.see){ const d = S.cat.docs[it.fi]; if (!S.lessons[d.id]) loadLesson(d).catch(() => {}); }
 }
@@ -738,7 +865,7 @@ const fmtNum = x => { if (x === 0) return '0'; const a = Math.abs(x); return (a 
 function parseNum(s){ s = String(s).trim().replace(/\s/g, '').replace(/,/g, '.').replace(/[×x·*]10\^?([−-]?\d+)/i, 'e$1').replace(/−/g, '-'); const v = Number(s); return Number.isFinite(v) ? v : NaN; }
 function showDrill(){
   S.view = showDrill;
-  const q = D.q, it = q.it, d = S.cat.docs[it.fi], L = 'ABCDEF', ex = D.opt.exam && it.type === 'qcm';
+  const q = D.q, it = q.it, d = S.cat.docs[it.fi], L = 'ABCDEF', ex = D.opt.exam && (it.type === 'qcm' || it.type === 'calc');
   if (it.type === 'label' && !S.lessons[d.id]){
     // the drawing lives in the chapter file: load it, then come back (skip the question if it can't be read)
     app.innerHTML = `<div class="drill"><div class="loading">${esc(u('loading'))}</div></div>`;
@@ -759,10 +886,11 @@ function showDrill(){
       ${q.checked ? '' : `<div class="chips lchips">${q.chips.map((c, i) => `<button class="chip${used.has(labKey(c)) ? ' used' : ''}" data-lc="${i}">${esc(T(c))}</button>`).join('')}</div>`}
       ${fixes.length ? `<div class="card-b"><strong>${u('sol')}</strong><ul style="margin:6px 0 0;padding-left:1.2em">${fixes.join('')}</ul></div>` : ''}`;
   } else if (it.type === 'qcm'){
-    body = `<p class="stem">${H(it.stem)}</p><p class="small muted" style="margin:-8px 0 12px">${u('selectHint')}</p><div class="opts">${it.options.map((o, i) => {
+    body = `<p class="stem">${H(it.stem)}</p><p class="small muted" style="margin:-8px 0 12px">${u('selectHint')}</p><div class="opts">${q.order.map((i, k) => {
+      const o = it.options[i];
       let cls = q.sel.has(i) ? 'sel' : ''; if (q.checked && !ex) cls += it.correct.includes(i) ? ' ok' : (q.sel.has(i) ? ' no' : '');
       const why = q.checked && !ex && it.why?.[i] ? `<span class="why">${H(it.why[i])}</span>` : '';
-      return `<button class="opt ${cls}" data-o="${i}" ${q.checked ? 'disabled' : ''}><span class="L">${L[i]}</span><span>${H(o)}</span>${why}</button>`; }).join('')}</div>`;
+      return `<button class="opt ${cls}" data-o="${i}" ${q.checked ? 'disabled' : ''}><span class="L">${L[k]}</span><span>${H(o)}</span>${why}</button>`; }).join('')}</div>`;
   } else if (it.type === 'tf'){
     body = `<p class="stem">${H(it.statement)}</p><div class="tf">${[true, false].map(v => { let cls = q.ans === v ? 'sel' : ''; if (q.checked) cls += v === it.answer ? ' ok' : (q.ans === v ? ' no' : '');
       return `<button class="opt ${cls}" data-tf="${v}" ${q.checked ? 'disabled' : ''}>${u(v ? 'tfT' : 'tfF')}</button>`; }).join('')}</div>`;
@@ -774,8 +902,8 @@ function showDrill(){
     body = `<p class="stem">${H(it.prompt)}</p><div class="order"><div class="pool"><div class="colh">${u('orderPool')}</div>${poolHtml}</div><div><div class="colh">${u('orderSeq')}</div>${seqHtml}</div></div>
       ${q.checked && !q.ok ? `<div class="card-b"><strong>${u('sol')}</strong><ol style="margin:6px 0 0;padding-left:1.3em">${it.steps.map(s => `<li>${H(s)}</li>`).join('')}</ol></div>` : ''}`;
   } else if (it.type === 'calc'){
-    body = `<p class="stem">${H(it.prompt)}</p><div class="calc"><input type="text" inputmode="decimal" id="cv" placeholder="${esc(u('calcPh'))}" value="${esc(q.val)}" ${q.checked ? 'disabled' : ''} autocomplete="off"><span class="u">${esc(it.unit)}</span></div>
-      ${q.checked ? `<div class="card-b"><strong>${u('sol')} : ${esc(fmtNum(it.answer))} ${esc(it.unit)}</strong><div style="margin-top:6px">${H(it.steps)}</div></div>` : ''}`;
+    body = `<p class="stem">${H(inst(it.prompt, it, q.vals))}</p><div class="calc"><input type="text" inputmode="decimal" id="cv" placeholder="${esc(u('calcPh'))}" value="${esc(q.val)}" ${q.checked ? 'disabled' : ''} autocomplete="off"><span class="u">${esc(it.unit)}</span></div>
+      ${q.checked && !ex ? `<div class="card-b"><strong>${u('sol')} : ${esc(it.gen ? fmtL(q.answer, S.lang) : fmtNum(it.answer))} ${esc(it.unit)}</strong><div style="margin-top:6px">${H(inst(it.steps, it, q.vals))}</div></div>` : ''}`;
   } else if (it.type === 'match'){
     body = `<p class="stem">${H(it.prompt)}</p>${it.pairs.map((p, i) => { const st = q.checked ? (mOk(it, q, i) ? 'ok' : 'no') : '';
       return `<div class="mrow ${st}"><div>${H(p.left)}</div><select data-m="${i}" ${q.checked ? 'disabled' : ''}><option value="-1">${u('matchPick')}</option>${q.rights.map(r => `<option value="${r}" ${q.match[i] === r ? 'selected' : ''}>${esc(T(it.pairs[r].right))}</option>`).join('')}</select>${q.checked && !mOk(it, q, i) ? `<span class="fix">→ ${H(p.right)}</span>` : ''}</div>`; }).join('')}`;
@@ -784,13 +912,13 @@ function showDrill(){
   if (q.checked && !ex){
     const head = it.type === 'card' ? '' : `<strong>${q.ok ? u('correct') : u('wrong')}${it.type === 'qcm' && !q.ok ? ` · ${q.disc} ${u('discord')}` : ''}</strong>`;
     const sec = it.fig ? it.fig[0] : it.see ? it.see[0] : null;
-    fb = `<div class="fb ${it.type === 'card' ? 'nt' : (q.ok ? 'ok' : 'no')}">${head}<div class="exh">${u('simple')}</div><p class="ex">${H(it.explain)}</p>${fbFigure(it, d)}${d.lesson ? `<p class="small" style="margin:8px 0 0"><a href="#d-${d.id}-read${sec != null ? '-' + sec : ''}">📖 ${esc(u('manual'))} : ${esc(T(d.title))}</a></p>` : ''}</div>`;
+    fb = `<div class="fb ${it.type === 'card' ? 'nt' : (q.ok ? 'ok' : 'no')}">${head}<div class="exh">${u('simple')}</div><p class="ex">${H(inst(it.explain, it, q.vals))}</p>${fbFigure(it, d)}${d.lesson ? `<p class="small" style="margin:8px 0 0"><a href="#d-${d.id}-read${sec != null ? '-' + sec : ''}">📖 ${esc(u('manual'))} : ${esc(T(d.title))}</a></p>` : ''}</div>`;
   }
   const last = D.pos === D.list.length - 1;
   let act = '';
   if (it.type === 'card' && !q.flipped) act = `<button class="btn p" id="flip">${u('reveal')}</button>`;
   else if (it.type === 'card' && !q.checked) act = `<button class="btn" data-rate="0">${u('again')}</button><button class="btn p" data-rate="1">${u('knew')}</button>`;
-  else if (!q.checked) act = `<button class="btn p" id="chk" ${canCheck() ? '' : 'disabled'}>${u('check')}</button>`;
+  else if (!q.checked) act = `<button class="btn p" id="chk" ${canCheck() ? '' : 'disabled'}>${ex ? ((it.type === 'calc' && q.val === '') || (it.type === 'qcm' && !q.sel.size) ? eu('skip') : eu('submit')) : u('check')}</button>`;
   else act = `<button class="btn p" id="nxt">${last ? u('finish') : u('next')} →</button>`;
   app.innerHTML = `<div class="drill">
     <div class="dtop"><div class="crumb" style="margin:0"><button id="dback">← ${u('back')}</button> · <span>${esc(D.opt.title)}</span></div>
@@ -814,7 +942,7 @@ function canCheck(){
   if (it.type === 'qcm') return true;
   if (it.type === 'tf') return q.ans !== null;
   if (it.type === 'order') return q.seq.length === it.steps.length;
-  if (it.type === 'calc') return q.val !== '' && !Number.isNaN(parseNum(q.val));
+  if (it.type === 'calc') return (D.opt.exam && q.val === '') || (q.val !== '' && !Number.isNaN(parseNum(q.val)));
   if (it.type === 'match') return q.match.every(m => m >= 0);
   if (it.type === 'label') return !!q.ks && q.ks.every(k => q.lab[k]);
   if (it.type === 'mol') return q.pick != null;
@@ -823,7 +951,7 @@ function canCheck(){
 function bindDrill(){
   const q = D.q, it = q.it;
   $('#dback').onclick = () => { D.active = false; clearInterval(D.tick); go(D.opt.back); };
-  const cv = $('#cv'); if (cv){ cv.oninput = e => { q.val = e.target.value; $('#chk') && ($('#chk').disabled = !canCheck()); }; cv.onkeydown = e => { if (e.key === 'Enter' && canCheck()) check(); }; if (!q.checked) cv.focus({preventScroll: true}); }
+  const cv = $('#cv'); if (cv){ cv.oninput = e => { q.val = e.target.value; const c = $('#chk'); if (c){ c.disabled = !canCheck(); if (D.opt.exam) c.textContent = q.val === '' ? eu('skip') : eu('submit'); } }; cv.onkeydown = e => { if (e.key === 'Enter' && canCheck()) check(); }; if (!q.checked) cv.focus({preventScroll: true}); }
   for (const s of document.querySelectorAll('select[data-m]')) s.onchange = e => { q.match[+e.target.dataset.m] = +e.target.value; $('#chk').disabled = !canCheck(); };
   app.onclick = e => {
     const b = e.target.closest('button'); if (!b || b.disabled) return;
@@ -841,34 +969,62 @@ function bindDrill(){
       return showDrill();
     }
     if (b.id === 'flip'){ q.flipped = true; return showDrill(); }
-    if (b.dataset.rate != null){ q.ok = b.dataset.rate === '1'; q.checked = true; record(it.id, q.ok); D.res.push({id: it.id, ok: q.ok}); return showDrill(); }
+    if (b.dataset.rate != null){ q.ok = b.dataset.rate === '1'; q.checked = true; record(it.id, q.ok); D.res.push({id: it.id, ok: q.ok, type: it.type, ms: Date.now() - q.t0}); return showDrill(); }
     if (b.id === 'chk') return check();
     if (b.id === 'nxt') return next();
   };
 }
 function check(){
   const q = D.q, it = q.it; let ok = false;
-  if (it.type === 'qcm'){ let d = 0; it.options.forEach((o, i) => { if (it.correct.includes(i) !== q.sel.has(i)) d++; }); q.disc = d; ok = d === 0; }
+  if (it.type === 'qcm'){ let d = 0; it.options.forEach((o, i) => { if (it.correct.includes(i) !== q.sel.has(i)) d++; }); q.disc = d; ok = d === 0;
+    if (D.opt.exam && !q.sel.size){ q.disc = 99; ok = false; } }  // in an exam a blank QCM scores 0, as on the real answer sheet
   else if (it.type === 'tf') ok = q.ans === it.answer;
   else if (it.type === 'order') ok = q.seq.every((si, k) => si === k);
-  else if (it.type === 'calc'){ const v = parseNum(q.val), a = it.answer, tol = Math.max(it.tol || 0.02, 1e-9); ok = a === 0 ? Math.abs(v) <= tol : Math.abs(v - a) <= tol * Math.abs(a); }
+  else if (it.type === 'calc'){ const v = q.val === '' ? NaN : parseNum(q.val), a = it.gen ? q.answer : it.answer, tol = Math.max(it.tol || 0.02, 1e-9); ok = a === 0 ? Math.abs(v) <= tol : Math.abs(v - a) <= tol * Math.abs(a); }
   else if (it.type === 'match') ok = q.match.every((m, i) => mOk(it, q, i));
   else if (it.type === 'mol') ok = q.pick === it.answer;
   else if (it.type === 'label'){ const b = figOf(it); ok = q.ks.every(k => q.lab[k] === labKey(b.labels[k])); }
-  q.ok = ok; q.checked = true; record(it.id, ok); D.res.push({id: it.id, ok, disc: q.disc});
-  if (D.opt.exam && it.type === 'qcm') return next();
+  q.ok = ok; q.checked = true; record(it.id, ok); D.res.push({id: it.id, ok, disc: q.disc, type: it.type, ms: Date.now() - q.t0, vals: q.vals, blank: D.opt.exam && (it.type === 'qcm' ? !q.sel.size : it.type === 'calc' && q.val === '')});
+  if (D.opt.exam && (it.type === 'qcm' || it.type === 'calc')) return next();
   showDrill(); const fb = document.querySelector('.fb'); fb && fb.scrollIntoView({block: 'nearest', behavior: 'smooth'});
 }
 function next(){ if (D.pos >= D.list.length - 1) return showEnd(); D.pos++; newQ(); showDrill(); scrollTo(0, 0); }
 function showEnd(){
   S.view = showEnd; clearInterval(D.tick); scrollTo(0, 0);
   const n = D.res.length, ok = D.res.filter(r => r.ok).length, exam = D.opt.exam;
-  const pts = exam ? D.res.reduce((a, r) => a + (r.ok ? 1 : r.disc === 1 ? .5 : r.disc === 2 ? .2 : 0), 0) : ok;
+  const pts = exam ? D.res.reduce((a, r) => a + qPts(r), 0) : ok;
   const wrong = D.res.filter(r => !r.ok).map(r => S.byId.get(r.id));
-  app.innerHTML = `<div class="drill"><div class="qc end"><p class="muted">${esc(D.opt.title)}</p><div class="big">${exam ? (Math.round(pts / D.list.length * 200) / 10) + ' / 20' : ok + ' / ' + n}</div>
+  let extra = '';
+  if (exam){
+    // every question of the paper counts, answered or not (an unanswered one scores 0)
+    const resOf = new Map(D.res.map(r => [r.id, r]));
+    const subs = {}, chap = {};
+    for (const it of D.list){
+      const d = S.cat.docs[it.fi], p = qPts(resOf.get(it.id));
+      (subs[d.subject] ||= [0, 0]); subs[d.subject][0] += p; subs[d.subject][1]++;
+      const key = d.id + '|' + T(it.chapter); (chap[key] ||= {d, ch: it.chapter, lost: 0, n: 0}); chap[key].lost += 1 - p; chap[key].n++;
+    }
+    const used = D.res.reduce((a, r) => a + (r.ms || 0), 0) / 1000, avg = n ? used / n : 0, target = D.opt.secs ? D.opt.secs / D.list.length : 0;
+    const weak = Object.values(chap).filter(c => c.lost > 0).sort((a, b) => b.lost - a.lost).slice(0, 6);
+    const s20 = twenty(pts, D.list.length);
+    if (!D.saved){
+      D.saved = true;
+      const h = store.get('l3.exams.v1', []);
+      h.push({t: Date.now(), n: D.list.length, done: n, s20, avg: Math.round(avg), subs});
+      store.set('l3.exams.v1', h.slice(-50));
+    }
+    extra = `<div class="sec" style="text-align:left;margin-top:18px">
+      <p class="small">${eu('time')} : ${fmtDur(used)} · ${eu('avg')} : ${fmtL(Math.round(avg), S.lang)} s${target ? ` (${eu('target')} ${fmtL(Math.round(target), S.lang)} s)` : ''}${D.list.length - n + D.res.filter(r => r.blank).length ? ` · ${D.list.length - n + D.res.filter(r => r.blank).length} ${eu('unans')}` : ''}</p>
+      <h3 style="margin:14px 0 6px">${eu('bySub')}</h3>
+      <div class="tw"><table><thead><tr><th>${eu('subj')}</th><th>${eu('qs')}</th><th>${eu('note')}</th></tr></thead><tbody>${Object.entries(subs).map(([s, [p, k]]) => `<tr><td>${esc(T(SUBN[s]))}</td><td>${k}</td><td><b>${fmtL(twenty(p, k), S.lang)}</b></td></tr>`).join('')}</tbody></table></div>
+      ${weak.length ? `<h3 style="margin:16px 0 6px">${eu('weak')}</h3><div class="reslist">${weak.map(c => `<a class="resit" href="#d-${c.d.id}-read"><span class="dot no"></span><span>${H(c.ch)} · ${fmtL(Math.round(c.lost * 10) / 10, S.lang)} ${eu('lost')}<span class="gl">${esc(T(c.d.title))}</span></span></a>`).join('')}</div>` : ''}
+      <h3 style="margin:16px 0 6px">${eu('review')}</h3></div>`;
+  }
+  app.innerHTML = `<div class="drill"><div class="qc end"><p class="muted">${esc(D.opt.title)}</p><div class="big">${exam ? fmtL(twenty(pts, D.list.length), S.lang) + ' / 20' : ok + ' / ' + n}</div>
     <p class="muted">${u('score')} · ${n ? pct(ok / n) : '–'}${exam ? ` · ${n} / ${D.list.length}` : ''}</p>
     <div class="row" style="justify-content:center;margin-top:14px">${wrong.length ? `<button class="btn p" id="redo">${u('redo')} · ${wrong.length}</button>` : ''}<button class="btn" id="eback">${u('back')}</button></div>
-    <div class="reslist">${D.res.map((r, k) => { const it = S.byId.get(r.id); return `<button class="resit" data-k="${k}"><span class="dot ${r.ok ? '' : 'no'}"></span><span>${esc(T(it.stem || it.statement || it.front || it.prompt))}</span></button>`; }).join('')}</div></div></div>`;
+    ${extra}
+    <div class="reslist">${D.res.map((r, k) => { const it = S.byId.get(r.id); return `<button class="resit" data-k="${k}"><span class="dot ${r.ok ? '' : 'no'}"></span><span>${esc(qText(it, r.vals))}</span></button>`; }).join('')}</div></div></div>`;
   D.active = false;
   const opt = D.opt;
   app.onclick = e => { const b = e.target.closest('button'); if (!b) return;
@@ -881,7 +1037,7 @@ addEventListener('popstate', () => { if (D.active && location.hash !== '#drill')
 /* ---------- progress backup (file) ---------- */
 function exportProgress(){
   const data = {app: 'laso', v: 1, saved: new Date().toISOString(), prog: S.prog, read: S.read,
-    prefs: {lang: S.lang, fr2: S.fr2, theme: store.get('l3.theme', 'auto'), examSubs: store.get('l3.examSubs', null), examN: store.get('l3.examN', null), examCols: store.get('l3.examCols', null)}};
+    prefs: {lang: S.lang, fr2: S.fr2, theme: store.get('l3.theme', 'auto'), examSubs: store.get('l3.examSubs', null), examN: store.get('l3.examN', null), examCols: store.get('l3.examCols', null)}, exams: store.get('l3.exams.v1', [])};
   const url = URL.createObjectURL(new Blob([JSON.stringify(data)], {type: 'application/json'}));
   const a = document.createElement('a'); a.href = url; a.download = `laso-progression-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
@@ -892,6 +1048,7 @@ async function importProgress(file){
   let n = 0;
   for (const [id, p] of Object.entries(data.prog)){ if (!p || typeof p !== 'object') continue; const cur = S.prog[id]; if (!cur || (p.t || 0) > (cur.t || 0)){ S.prog[id] = p; n++; } }
   for (const [id, r] of Object.entries(data.read || {})) S.read[id] = Object.assign({}, r, S.read[id]);
+  if (Array.isArray(data.exams)){ const h = store.get('l3.exams.v1', []), have = new Set(h.map(e => e.t)); store.set('l3.exams.v1', [...h, ...data.exams.filter(e => e && !have.has(e.t))].sort((a, b) => a.t - b.t).slice(-50)); }
   saveProg(); store.set('l3.read.v1', S.read);
   toast(xu('loaded').replace('{n}', n)); if (S.view === showHome) showHome();
 }

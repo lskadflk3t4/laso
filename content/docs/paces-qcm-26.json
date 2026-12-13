@@ -1964,19 +1964,44 @@
     "de": "Bei einer seltenen Krankheit beruhigt ein negativer Test sehr. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Même test (Se 0,90 ; Sp 0,80), même prévalence de 10 %. Calculez la valeur prédictive négative.",
-    "en": "Same test (Se 0.90; Sp 0.80), same prevalence of 10 %. Compute the negative predictive value.",
-    "de": "Derselbe Test (Se 0,90; Sp 0,80), dieselbe Prävalenz von 10 %. Berechnen Sie den negativen prädiktiven Wert."
+    "fr": "Même test (Se {Se} ; Sp {Sp}), même prévalence de {p} %. Calculez la valeur prédictive négative.",
+    "en": "Same test (Se {Se}; Sp {Sp}), same prevalence of {p} %. Compute the negative predictive value.",
+    "de": "Derselbe Test (Se {Se}; Sp {Sp}), dieselbe Prävalenz von {p} %. Berechnen Sie den negativen prädiktiven Wert."
    },
    "answer": 0.986,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "VPN = 0,90 × 0,80 / (0,90 × 0,80 + 0,10 × 0,10) = 0,72 / 0,73 ≈ 0,986.",
-    "en": "NPV = 0.90 × 0.80 / (0.90 × 0.80 + 0.10 × 0.10) = 0.72 / 0.73 ≈ 0.986.",
-    "de": "NPW = 0,90 × 0,80 / (0,90 × 0,80 + 0,10 × 0,10) = 0,72 / 0,73 ≈ 0,986."
+    "fr": "VPN = Sp × (1 − P) / (Sp × (1 − P) + (1 − Se) × P) = {=Sp*(1-p/100)|3} / ({=Sp*(1-p/100)|3} + {=(1-Se)*p/100|4}) ≈ {=Sp*(1-p/100)/(Sp*(1-p/100)+(1-Se)*p/100)|3}.",
+    "en": "NPV = Sp × (1 − P) / (Sp × (1 − P) + (1 − Se) × P) = {=Sp*(1-p/100)|3} / ({=Sp*(1-p/100)|3} + {=(1-Se)*p/100|4}) ≈ {=Sp*(1-p/100)/(Sp*(1-p/100)+(1-Se)*p/100)|3}.",
+    "de": "NPW = Sp × (1 − P) / (Sp × (1 − P) + (1 − Se) × P) = {=Sp*(1-p/100)|3} / ({=Sp*(1-p/100)|3} + {=(1-Se)*p/100|4}) ≈ {=Sp*(1-p/100)/(Sp*(1-p/100)+(1-Se)*p/100)|3}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Se": {
+      "v": 0.9,
+      "min": 0.7,
+      "max": 0.99,
+      "step": 0.01,
+      "dp": 2
+     },
+     "Sp": {
+      "v": 0.8,
+      "min": 0.7,
+      "max": 0.99,
+      "step": 0.01,
+      "dp": 2
+     },
+     "p": {
+      "v": 10,
+      "min": 1,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "Sp*(1-p/100)/(Sp*(1-p/100)+(1-Se)*p/100)"
+   }
   },
   {
    "id": "paces-qcm-26-0007",
@@ -2169,19 +2194,43 @@
     "de": "Inzidenz = neue Fälle bezogen auf Risikopersonen und Zeit. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On suit pendant 10 ans 400 personnes indemnes ; 60 développent la maladie. Quelle est l'incidence annuelle moyenne (en %) ?",
-    "en": "400 disease-free people are followed for 10 years; 60 develop the disease. What is the mean annual incidence (in %)?",
-    "de": "400 gesunde Personen werden 10 Jahre beobachtet; 60 erkranken. Wie groß ist die mittlere jährliche Inzidenz (in %)?"
+    "fr": "On suit pendant {Y} ans {N} personnes indemnes ; {c} développent la maladie. Quelle est l'incidence annuelle moyenne (en %) ?",
+    "en": "{N} disease-free people are followed for {Y} years; {c} develop the disease. What is the mean annual incidence (in %)?",
+    "de": "{N} gesunde Personen werden {Y} Jahre beobachtet; {c} erkranken. Wie groß ist die mittlere jährliche Inzidenz (in %)?"
    },
    "answer": 1.5,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "Incidence cumulée = 60/400 = 15 % sur 10 ans, soit 1,5 % par an en moyenne.",
-    "en": "Cumulative incidence = 60/400 = 15 % over 10 years, i.e. 1.5 % per year on average.",
-    "de": "Kumulative Inzidenz = 60/400 = 15 % über 10 Jahre, also im Mittel 1,5 % pro Jahr."
+    "fr": "Incidence cumulée = {c}/{N} = {=100*c/N} % sur {Y} ans, soit {=100*c/N/Y|2} % par an en moyenne.",
+    "en": "Cumulative incidence = {c}/{N} = {=100*c/N} % over {Y} years, i.e. {=100*c/N/Y|2} % per year on average.",
+    "de": "Kumulative Inzidenz = {c}/{N} = {=100*c/N} % über {Y} Jahre, also im Mittel {=100*c/N/Y|2} % pro Jahr."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Y": {
+      "v": 10,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     },
+     "N": {
+      "v": 400,
+      "min": 100,
+      "max": 1000,
+      "step": 50
+     },
+     "c": {
+      "v": 60,
+      "min": 10,
+      "max": 200,
+      "step": 5
+     }
+    },
+    "expr": "c/N/Y*100",
+    "if": "N-c"
+   }
   },
   {
    "id": "paces-qcm-26-0011",

@@ -1491,19 +1491,37 @@
     "de": "Die Sensitivität wird nur unter den Kranken berechnet. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un test est appliqué à 200 malades : 180 ont un résultat positif. Quelle est la sensibilité du test (en %) ?",
-    "en": "A test is applied to 200 sick people: 180 have a positive result. What is the test’s sensitivity (in %)?",
-    "de": "Ein Test wird bei 200 Kranken angewendet: 180 sind positiv. Wie hoch ist die Sensitivität (in %)?"
+    "fr": "Un test est appliqué à {N} malades : {VP} ont un résultat positif. Quelle est la sensibilité du test (en %) ?",
+    "en": "A test is applied to {N} sick people: {VP} have a positive result. What is the test’s sensitivity (in %)?",
+    "de": "Ein Test wird bei {N} Kranken angewendet: {VP} sind positiv. Wie hoch ist die Sensitivität (in %)?"
    },
    "answer": 90,
    "unit": "%",
    "tol": 0.01,
    "steps": {
-    "fr": "Se = VP / malades = 180 / 200 = 0,90, soit 90 %.",
-    "en": "Se = TP / sick = 180 / 200 = 0.90, i.e. 90%.",
-    "de": "Se = RP / Kranke = 180 / 200 = 0,90, also 90 %."
+    "fr": "Se = VP / malades = {VP} / {N} = {=VP/N|3}, soit {=100*VP/N|1} %.",
+    "en": "Se = TP / sick = {VP} / {N} = {=VP/N|3}, i.e. {=100*VP/N|1}%.",
+    "de": "Se = RP / Kranke = {VP} / {N} = {=VP/N|3}, also {=100*VP/N|1} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 200,
+      "min": 100,
+      "max": 500,
+      "step": 20
+     },
+     "VP": {
+      "v": 180,
+      "min": 50,
+      "max": 480,
+      "step": 10
+     }
+    },
+    "expr": "VP/N*100",
+    "if": "N-VP"
+   }
   },
   {
    "id": "paces-qcm-48-0009",

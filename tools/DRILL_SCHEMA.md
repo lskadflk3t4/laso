@@ -47,6 +47,25 @@ Every human-readable string is an object with three keys: `{"fr": "...", "en": "
 - **calc** (numeric): `"prompt": {..}, "answer": number, "unit": "string or empty", "tol": relative tolerance e.g. 0.02, "steps": {..} worked solution`
 - **match**: `"prompt": {..}, "pairs": [{"left": {..}, "right": {..}}, ... 3–6]`
 
+### Calculations with fresh numbers (optional `gen` on a calc item)
+Give a calc item a `gen` block and the app draws new numbers each time it is shown, so the method is practised, not the answer:
+```json
+"prompt": {"fr": "Un tampon de pKa {pKa} contient {B} mmol/l de base et {A} mmol/l d'acide. Quel est le pH ?", "en": "…", "de": "…"},
+"steps":  {"fr": "pH = {pKa} + log({B}/{A}) = {pKa} + {=log(B/A)|2} = {=pKa+log(B/A)|2}.", "en": "…", "de": "…"},
+"answer": 7.4, "unit": "", "tol": 0.005,
+"gen": {"vars": {"pKa": {"v": 6.8, "min": 6.0, "max": 7.6, "step": 0.1, "dp": 1}, "B": {"v": 4, "min": 1, "max": 20, "step": 1}, "A": {"v": 1, "min": 1, "max": 10, "step": 1}},
+        "expr": "pKa+log(B/A)", "if": "optional expression that must be > 0 for a draw to be kept"}
+```
+- `{name}` shows a value (decimal comma in fr/de, `dp` = decimals shown); `{=expression}` or `{=expression|2}` shows a worked intermediate.
+- `v` = the numbers of the original question: `expr` with them must give `answer`. Values are drawn on the grid min, min + step, … max.
+- Expressions: numbers, variable names, `+ - * / ^ ( )`, `pi`, `ln() log() exp() sqrt() abs()` (`log` = base 10).
+- The prompt must use every variable in all three languages. `explain` may use placeholders too; keep it true for every draw (no fixed numbers that only fit the original values).
+- `tools/calcgen.py` checks all of this (and 300 random draws) during the build.
+
+## Build-time flags (don't write by hand)
+- `nos: 1` — a QCM whose options point at other options ("aucune des propositions", "A et B", "propositions A et C") keeps its option order; every other QCM is shown with shuffled options, so the position of a right answer carries no information.
+- `dup: "<id>"` — an exact copy of an earlier question keeps its id and progress but is skipped in mixed review, "never seen", subject drills and mock exams.
+
 ## Coverage rules
 - Read every file IN FULL (check you got the end of the file; if `read_file_content` looks cut off, use `download_file_content` and decode the base64).
 - Every section/heading of every file gets items. Nothing skipped.

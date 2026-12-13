@@ -4767,17 +4767,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Débit sanguin glomérulaire 300 nL/min, hématocrite 0,45. Quel est le débit plasmatique (nL/min) ?",
-    "en": "Glomerular blood flow 300 nL/min, haematocrit 0.45. What is the plasma flow (nL/min)?",
-    "de": "Glomerulärer Blutfluss 300 nL/min, Hämatokrit 0,45. Wie groß ist der Plasmafluss (nL/min)?"
+    "fr": "Débit sanguin glomérulaire {Q} nL/min, hématocrite {Ht}. Quel est le débit plasmatique (nL/min) ?",
+    "en": "Glomerular blood flow {Q} nL/min, haematocrit {Ht}. What is the plasma flow (nL/min)?",
+    "de": "Glomerulärer Blutfluss {Q} nL/min, Hämatokrit {Ht}. Wie groß ist der Plasmafluss (nL/min)?"
    },
    "answer": 165,
    "unit": "nL/min",
    "tol": 0.02,
    "steps": {
-    "fr": "q_P = (1 − 0,45) × 300 = 165 nL/min.",
-    "en": "q_P = (1 − 0.45) × 300 = 165 nL/min.",
-    "de": "q_P = (1 − 0,45) × 300 = 165 nL/min."
+    "fr": "q_P = (1 − {Ht}) × {Q} = {=(1-Ht)*Q} nL/min.",
+    "en": "q_P = (1 − {Ht}) × {Q} = {=(1-Ht)*Q} nL/min.",
+    "de": "q_P = (1 − {Ht}) × {Q} = {=(1-Ht)*Q} nL/min."
    },
    "explain": {
     "fr": "Seul le plasma est filtré ; les globules occupent la fraction hématocrite. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4786,7 +4786,25 @@
    },
    "id": "biophysique-05-0051",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 300,
+      "min": 200,
+      "max": 500,
+      "step": 10
+     },
+     "Ht": {
+      "v": 0.45,
+      "min": 0.35,
+      "max": 0.55,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "(1-Ht)*Q"
+   }
   },
   {
    "chapter": {

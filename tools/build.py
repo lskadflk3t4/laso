@@ -126,6 +126,50 @@ def mol_items(d):
     return out
 
 
+# QCM options whose meaning depends on the others ("aucune des propositions", "A et B") keep their order;
+# all other QCMs are shown with shuffled options. Letters are upper case on purpose (not "a et b" constants).
+NO_SHUFFLE = re.compile(r"(?i:aucune des (?:propositions|réponses|affirmations)|aucune (?:proposition|réponse|affirmation)\b|toutes les (?:propositions|réponses|affirmations)"
+                        r"|ci-dessus|précédentes)|(?i:propositions?|réponses?|items?)\s+[A-F]\b|\b[A-F]\s+(?i:et|ou)\s+[A-F]\b")
+STEM_REF = re.compile(r"(?i:propositions?|réponses?|items?)\s+[A-F]\b")
+
+
+def flag_qcm_order(docs):
+    n = 0
+    for d in docs:
+        for it in d["items"]:
+            if it["type"] == "qcm" and (any(NO_SHUFFLE.search(o["fr"]) for o in it["options"]) or STEM_REF.search(it["stem"]["fr"])):
+                it["nos"] = 1; n += 1
+    return n
+
+
+def _norm(s):
+    import unicodedata
+    return re.sub(r"\W+", " ", unicodedata.normalize("NFKC", s).lower()).strip()
+
+
+def _body(it):
+    t = it["type"]
+    if t == "qcm": return (_norm(it["stem"]["fr"]), tuple(sorted(_norm(o["fr"]) for o in it["options"])), tuple(sorted(_norm(it["options"][i]["fr"]) for i in it["correct"])))
+    if t == "tf": return (_norm(it["statement"]["fr"]), it["answer"])
+    if t == "card": return (_norm(it["front"]["fr"]), _norm(it["back"]["fr"]))
+    if t == "calc": return (_norm(it["prompt"]["fr"]), it["answer"])
+    if t == "order": return (_norm(it["prompt"]["fr"]), tuple(_norm(s["fr"]) for s in it["steps"]))
+    if t == "match": return (_norm(it["prompt"]["fr"]), tuple(sorted((_norm(p["left"]["fr"]), _norm(p["right"]["fr"])) for p in it["pairs"])))
+    return (it["id"],)
+
+
+def flag_duplicates(docs):
+    """Exact copies of a question (same type, wording and answers) keep their id and progress, but get
+    dup = <first id>: mixed review, "never seen", subject drills and mock exams skip them. A document's own drill still shows them."""
+    first, n = {}, 0
+    for d in docs:
+        for it in d["items"]:
+            k = (it["type"],) + _body(it)
+            if k in first: it["dup"] = first[k]; n += 1
+            else: first[k] = it["id"]
+    return n
+
+
 def main():
     docs = []
     problems = 0
@@ -155,6 +199,7 @@ def main():
         for it in d["items"]:
             if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
             seen.add(it["id"])
+    n_nos, n_dup = flag_qcm_order(docs), flag_duplicates(docs)
     # generated "label the diagram" questions (not stored in content/docs)
     n_label = 0
     for d in docs:
@@ -232,6 +277,8 @@ def main():
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
     print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules) · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ {n_see} questions show a textbook figure with their answer")
+    n_gen = sum(1 for d in docs for it in d["items"] if it.get("gen"))
+    print(f"✓ QCM options shuffled except {n_nos} QCMs with options that point at others · {n_dup} exact duplicates skipped in mixed modes · {n_gen} calculations with fresh numbers")
     print(f"✓ offline bundle: {len(files)} files, {size/1e6:.1f} MB · sw version {version}")
 
 
