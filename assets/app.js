@@ -25,7 +25,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  tfT:"Vrai",tfF:"Faux",orderPool:"Touche les étapes dans l'ordre",orderSeq:"Ta séquence",orderEmpty:"Touche une étape…",
  matchPick:"— choisir —",calcPh:"Ta réponse",selectHint:"Une ou plusieurs réponses justes.",score:"Score",redo:"Refaire les erreurs",back:"Retour",
  home:"Accueil",noErr:"Aucune erreur enregistrée. Bravo — ou commence un drill !",noRes:"Aucun résultat.",results:"résultats",drillThese:"S'entraîner sur ces résultats",
- examSet:"Matières de l'examen",examN:"Nombre de QCM",examGo:"Lancer l'examen",perQ:"1 min 30 par QCM · barème : 1 pt sans faute, 0,5 avec 1 discordance, 0,2 avec 2",
+ examSet:"Matières de l'examen",examN:"Nombre de QCM",examGo:"Lancer l'examen",perQ:"barème : 1 pt sans faute, 0,7 avec 1 discordance, 0,1 avec 2",
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
  types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma",mol:"Molécule"},molHide:"Masquer les noms",molShow:"Afficher les noms",molHint:"Noms masqués : touche une molécule pour vérifier.",molPick:"Choisis le bon nom.",labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
@@ -53,7 +53,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  tfT:"True",tfF:"False",orderPool:"Tap the steps in order",orderSeq:"Your sequence",orderEmpty:"Tap a step…",
  matchPick:"— choose —",calcPh:"Your answer",selectHint:"One or more correct answers.",score:"Score",redo:"Redo mistakes",back:"Back",
  home:"Home",noErr:"No mistakes recorded. Well done — or start a drill!",noRes:"No results.",results:"results",drillThese:"Practise these results",
- examSet:"Exam subjects",examN:"Number of MCQs",examGo:"Start exam",perQ:"1 min 30 per MCQ · marking: 1 pt if perfect, 0.5 with 1 mismatch, 0.2 with 2",
+ examSet:"Exam subjects",examN:"Number of MCQs",examGo:"Start exam",perQ:"marking: 1 pt if perfect, 0.7 with 1 mismatch, 0.1 with 2",
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
  types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram",mol:"Molecule"},molHide:"Hide names",molShow:"Show names",molHint:"Names hidden: tap a molecule to check.",molPick:"Pick the right name.",labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
@@ -81,7 +81,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  tfT:"Richtig",tfF:"Falsch",orderPool:"Tippe die Schritte der Reihe nach an",orderSeq:"Deine Reihenfolge",orderEmpty:"Tippe einen Schritt an…",
  matchPick:"— wählen —",calcPh:"Deine Antwort",selectHint:"Eine oder mehrere richtige Antworten.",score:"Ergebnis",redo:"Fehler wiederholen",back:"Zurück",
  home:"Start",noErr:"Keine Fehler gespeichert. Super — oder starte einen Drill!",noRes:"Keine Treffer.",results:"Treffer",drillThese:"Diese Treffer üben",
- examSet:"Fächer der Klausur",examN:"Anzahl MC-Fragen",examGo:"Klausur starten",perQ:"1 min 30 pro Frage · Wertung: 1 Pkt fehlerfrei, 0,5 bei 1 Abweichung, 0,2 bei 2",
+ examSet:"Fächer der Klausur",examN:"Anzahl MC-Fragen",examGo:"Klausur starten",perQ:"Wertung: 1 Pkt fehlerfrei, 0,7 bei 1 Abweichung, 0,1 bei 2",
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
  types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema",mol:"Molekül"},molHide:"Namen ausblenden",molShow:"Namen zeigen",molHint:"Namen verborgen: Tippe ein Molekül an, um nachzusehen.",molPick:"Wähle den richtigen Namen.",labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
@@ -634,6 +634,7 @@ function showExamSetup(){
   const paint = () => {
     app.innerHTML = `<div class="crumb"><button data-h="home">${u('home')}</button></div><h1>${u('exam')}</h1><p class="muted">${eu('marking')}</p>
     <div class="row" style="margin-top:14px"><button class="btn p" id="efull" title="${esc(eu('fullD'))}">⏱ ${eu('full')}</button><span class="small muted">${eu('fullD')}</span></div>
+    <div class="field" style="margin-top:16px"><span>${eu('official')}</span><div class="chips">${OFFICIAL.filter(o => o.parts.some(([ss]) => ss.some(x => S.cat.subjects.includes(x)))).map(o => `<button class="chip" data-off="${o.k}">${esc(T(o.l))} · ${o.parts.reduce((a, [, k]) => a + k, 0)} · ${o.min} min</button>`).join('')}</div><span class="small muted">${eu('officialD')}</span></div>
     <div class="field" style="margin-top:16px"><span>${u('examSet')}</span><div class="chips">${S.cat.subjects.map(s => `<button class="chip ${chosen.has(s) ? 'on' : ''}" data-s="${s}">${esc(T(SUBN[s]))}</button>`).join('')}</div></div>
     ${(S.cat.books || []).length ? `<div class="field" style="margin-top:16px"><span>${u('collection')}</span><div class="chips">${[['cours', u('courses')], ['livres', u('books')]].map(([k, l]) => `<button class="chip ${cols.has(k) ? 'on' : ''}" data-c="${k}">${esc(l)}</button>`).join('')}</div></div>` : ''}
     <div class="field" style="margin-top:16px"><span>${u('examN')}</span><div class="seg">${[15, 30, 50, 80].map(k => `<button data-n="${k}" class="${n === k ? 'on' : ''}">${k}</button>`).join('')}</div></div>
@@ -647,22 +648,20 @@ function showExamSetup(){
     $('#efull').onclick = () => { n = 80; pace = 'real'; launch(); };
     $('#ecalc').onclick = () => { withCalc = !withCalc; paint(); };
   };
-  const launch = async () => {
-    if (!chosen.size) return;
+  const launch = async off => {
+    if (!off && !chosen.size) return;
     store.set('l3.examSubs', [...chosen]); store.set('l3.examN', n); store.set('l3.examCols', [...cols]); store.set('l3.examPace', pace); store.set('l3.examCalc', withCalc);
     await withLoading(loadAll);
-    const pick = examPick(n, chosen, cols, withCalc);
+    const pick = off ? examPick(off.parts, cols, withCalc, off.calc || .1) : examPick([[[...chosen], n]], cols, withCalc, .1);
     if (!pick.length) return toast(u('noRes'));
-    startDrill(pick, {title: u('exam'), back: 'exam', exam: true, secs: Math.round(pick.length * EXAM_PACE[pace])});
+    startDrill(pick, {title: off ? `${u('exam')} · ${T(off.l)}` : u('exam'), back: 'exam', exam: true, secs: off ? off.min * 60 : Math.round(pick.length * EXAM_PACE[pace])});
   };
   paint();
-  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } if (b.dataset.p){ pace = b.dataset.p; paint(); } if (b.dataset.c){ cols.has(b.dataset.c) ? cols.delete(b.dataset.c) : cols.add(b.dataset.c); paint(); } };
+  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } if (b.dataset.p){ pace = b.dataset.p; paint(); } if (b.dataset.off){ const o = OFFICIAL.find(x => x.k === b.dataset.off); if (o) launch(o); } if (b.dataset.c){ cols.has(b.dataset.c) ? cols.delete(b.dataset.c) : cols.add(b.dataset.c); paint(); } };
 }
 // Share the questions equally between the chosen subjects (round robin, so a small subject's leftover goes to the others).
 // Within a subject, past-paper/poly questions come first. The paper is grouped by subject, like the real exam.
-function examPick(n, chosen, cols, withCalc){
-  const ok = it => !it.dup && chosen.has(S.cat.docs[it.fi].subject) && cols.has(S.cat.docs[it.fi].collection || 'cours');
-  const all = [...S.byId.values()].filter(ok);
+function examPick(parts, cols, withCalc, share){
   const draw = (pool, k) => {
     const by = {}; for (const it of pool) (by[S.cat.docs[it.fi].subject] ||= []).push(it);
     const q = Object.fromEntries(Object.entries(by).map(([s, a]) => [s, [...shuffle(a.filter(it => it.source === 'poly')), ...shuffle(a.filter(it => it.source !== 'poly'))]]));
@@ -670,11 +669,15 @@ function examPick(n, chosen, cols, withCalc){
     while (out.length < k && subs.some(s => q[s].length)) for (const s of subs){ if (out.length >= k) break; if (q[s].length) out.push(q[s].shift()); }
     return out;
   };
-  const nCalc = withCalc ? Math.round(n * 0.1) : 0;
-  const calcs = draw(all.filter(it => it.type === 'calc'), nCalc);
-  const qcms = draw(all.filter(it => it.type === 'qcm'), n - calcs.length);
+  const pick = [];
+  for (const [subs, n] of parts){   // each part: these subjects, this many questions (e.g. HEA = 18 histo/embryo + 18 anatomy)
+    const set = new Set(subs);
+    const all = [...S.byId.values()].filter(it => !it.dup && set.has(S.cat.docs[it.fi].subject) && cols.has(S.cat.docs[it.fi].collection || 'cours'));
+    const calcs = draw(all.filter(it => it.type === 'calc'), withCalc ? Math.round(n * share) : 0);
+    pick.push(...calcs, ...draw(all.filter(it => it.type === 'qcm'), n - calcs.length));
+  }
   const rank = s => S.cat.subjects.indexOf(s);
-  return shuffle([...qcms, ...calcs]).sort((a, b) => rank(S.cat.docs[a.fi].subject) - rank(S.cat.docs[b.fi].subject));
+  return shuffle(pick).sort((a, b) => rank(S.cat.docs[a.fi].subject) - rank(S.cat.docs[b.fi].subject));
 }
 
 /* ---------- calculations with fresh numbers ----------
@@ -740,21 +743,21 @@ const qText = (it, vals) => T(inst(it.stem || it.statement || it.front || it.pro
 const EU = {
   fr:{pace:"Chrono",paceReal:"Rythme concours",paceRealD:"80 QCM en 50 min (≈ 37 s par question)",paceComfort:"Confort",paceComfortD:"1 min 30 par question",paceFree:"Sans chrono",
     full:"Concours blanc complet",fullD:"80 questions · 50 min · toutes les matières cochées, regroupées par UE",withCalc:"Ajouter des calculs (≈ 10 %)",
-    marking:"Barème des QCM : 1 pt sans faute, 0,5 avec 1 discordance, 0,2 avec 2, 0 au-delà. Calcul : 1 ou 0. Une question sans réponse vaut 0.",
+    marking:"Barème de la faculté (séance méthodo) : 1 pt sans faute, 0,7 avec 1 discordance, 0,1 avec 2, 0 au-delà. Calcul : 1 ou 0. Une question sans réponse vaut 0.",official:"Épreuves officielles de la mineure",officialD:"Nombre de QCM et durée de chaque épreuve, d’après la séance méthodo (nov. 2026)",
     spread:"Les questions sont réparties à parts égales entre les matières choisies, en priorité celles des polys et annales.",
     submit:"Valider",skip:"Passer",bySub:"Par matière",subj:"Matière",qs:"Questions",note:"Note /20",weak:"Chapitres à retravailler",lost:"pts perdus",
     time:"Temps",avg:"Moyenne par question",target:"objectif",unans:"sans réponse",hist:"Tes examens blancs",histNone:"Aucun examen blanc pour l'instant.",best:"Meilleure note",mean:"Moyenne",
     review:"Revoir la correction"},
   en:{pace:"Timer",paceReal:"Exam pace",paceRealD:"80 MCQs in 50 min (≈ 37 s per question)",paceComfort:"Comfortable",paceComfortD:"1 min 30 per question",paceFree:"No timer",
     full:"Full mock exam",fullD:"80 questions · 50 min · every ticked subject, grouped by UE",withCalc:"Add calculations (≈ 10 %)",
-    marking:"MCQ marking: 1 pt if perfect, 0.5 with 1 mismatch, 0.2 with 2, 0 beyond. Calculation: 1 or 0. An unanswered question scores 0.",
+    marking:"Faculty marking (study-skills session): 1 pt if perfect, 0.7 with 1 mismatch, 0.1 with 2, 0 beyond. Calculation: 1 or 0. An unanswered question scores 0.",official:"Official minor papers",officialD:"Number of MCQs and duration of each paper, from the study-skills session (Nov 2026)",
     spread:"Questions are shared equally between the chosen subjects, past-paper and poly questions first.",
     submit:"Submit",skip:"Skip",bySub:"By subject",subj:"Subject",qs:"Questions",note:"Mark /20",weak:"Chapters to work on",lost:"pts lost",
     time:"Time",avg:"Average per question",target:"target",unans:"unanswered",hist:"Your mock exams",histNone:"No mock exam yet.",best:"Best mark",mean:"Average",
     review:"Review the answers"},
   de:{pace:"Zeit",paceReal:"Prüfungstempo",paceRealD:"80 MC-Fragen in 50 min (≈ 37 s pro Frage)",paceComfort:"Entspannt",paceComfortD:"1 min 30 pro Frage",paceFree:"Ohne Zeit",
     full:"Komplette Probeklausur",fullD:"80 Fragen · 50 min · alle gewählten Fächer, nach UE gruppiert",withCalc:"Rechenaufgaben hinzufügen (≈ 10 %)",
-    marking:"Wertung MC: 1 Pkt fehlerfrei, 0,5 bei 1 Abweichung, 0,2 bei 2, sonst 0. Rechnung: 1 oder 0. Unbeantwortet zählt 0.",
+    marking:"Wertung der Fakultät (Methodiksitzung): 1 Pkt fehlerfrei, 0,7 bei 1 Abweichung, 0,1 bei 2, sonst 0. Rechnung: 1 oder 0. Unbeantwortet zählt 0.",official:"Offizielle Nebenfachprüfungen",officialD:"Anzahl der Fragen und Dauer jeder Prüfung laut Methodiksitzung (Nov. 2026)",
     spread:"Die Fragen werden gleichmäßig auf die gewählten Fächer verteilt, Altklausur- und Poly-Fragen zuerst.",
     submit:"Abgeben",skip:"Überspringen",bySub:"Nach Fach",subj:"Fach",qs:"Fragen",note:"Note /20",weak:"Kapitel zum Nacharbeiten",lost:"Pkt verloren",
     time:"Zeit",avg:"Schnitt pro Frage",target:"Ziel",unans:"unbeantwortet",hist:"Deine Probeklausuren",histNone:"Noch keine Probeklausur.",best:"Beste Note",mean:"Schnitt",
@@ -762,7 +765,19 @@ const EU = {
 };
 const eu = k => (EU[S.lang] || EU.fr)[k] ?? EU.fr[k];
 const EXAM_PACE = {real: 50 * 60 / 80, comfort: 90, free: 0};
-const qPts = r => r ? (r.ok ? 1 : (r.type === 'qcm' && r.disc === 1) ? .5 : (r.type === 'qcm' && r.disc === 2) ? .2 : 0) : 0;
+// the minor's papers as given in the study-skills session (nov. 2026): [subjects, number of QCM] per part, duration in minutes
+const OFFICIAL = [
+  {k: 'chimie', min: 60, parts: [[['chimie'], 12]], calc: .25, l: {fr: 'Chimie', en: 'Chemistry', de: 'Chemie'}},
+  {k: 'biophys', min: 30, parts: [[['physique'], 12]], calc: .25, l: {fr: 'Biophysique', en: 'Biophysics', de: 'Biophysik'}},
+  {k: 'biochimie', min: 45, parts: [[['biochimie'], 12]], l: {fr: 'Biochimie', en: 'Biochemistry', de: 'Biochemie'}},
+  {k: 'biocell', min: 45, parts: [[['biocell'], 30]], l: {fr: 'Biologie cellulaire', en: 'Cell biology', de: 'Zellbiologie'}},
+  {k: 'hea', min: 60, parts: [[['histologie', 'embryologie'], 18], [['anatomie'], 18]], l: {fr: 'HEA / anatomie (18 + 18)', en: 'HEA / anatomy (18 + 18)', de: 'HEA / Anatomie (18 + 18)'}},
+  {k: 'icm', min: 30, parts: [[['pharma'], 20]], l: {fr: 'ICM (médicament)', en: 'ICM (drugs)', de: 'ICM (Arzneimittel)'}},
+  {k: 'sp', min: 30, parts: [[['biostat', 'shs'], 20]], l: {fr: 'Santé publique', en: 'Public health', de: 'Public Health'}},
+  {k: 'shs', min: 45, parts: [[['shs'], 30]], l: {fr: 'SHS (session 2)', en: 'SHS (session 2)', de: 'SHS (Session 2)'}}
+];
+// faculty marking (séance méthodo, nov. 2026): 0 mismatch = 1, 1 = 0.7, 2 = 0.1, 3+ = 0; calculation 1 or 0; blank = 0
+const qPts = r => r ? (r.ok ? 1 : (r.type === 'qcm' && r.disc === 1) ? .7 : (r.type === 'qcm' && r.disc === 2) ? .1 : 0) : 0;
 const fmtDur = s => Math.floor(s / 60) + ' min ' + String(Math.round(s % 60)).padStart(2, '0') + ' s';
 const twenty = (p, n) => n ? Math.round(p / n * 200) / 10 : 0;
 
