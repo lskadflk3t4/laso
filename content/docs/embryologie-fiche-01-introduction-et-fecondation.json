@@ -3192,22 +3192,33 @@
    "level": 2,
    "source": "gen",
    "prompt": {
-    "fr": "Une grossesse est à 8 semaines de développement. À combien de semaines d’aménorrhée (SA) cela correspond-il ?",
-    "en": "A pregnancy is at 8 weeks of development. How many weeks of amenorrhoea (WA) is that?",
-    "de": "Eine Schwangerschaft ist in der 8. Entwicklungswoche. Wie vielen Amenorrhoewochen entspricht das?"
+    "fr": "Une grossesse est à {w} semaines de développement. À combien de semaines d’aménorrhée (SA) cela correspond-il ?",
+    "en": "A pregnancy is at {w} weeks of development. How many weeks of amenorrhoea (WA) is that?",
+    "de": "Eine Schwangerschaft ist in der {w}. Entwicklungswoche. Wie vielen Amenorrhoewochen entspricht das?"
    },
    "answer": 10,
    "unit": "SA",
    "tol": 0,
    "steps": {
-    "fr": "SA = semaines de développement + 2 → 8 + 2 = 10 SA.",
-    "en": "WA = weeks of development + 2 → 8 + 2 = 10 WA.",
-    "de": "Amenorrhoewochen = Entwicklungswochen + 2 → 8 + 2 = 10."
+    "fr": "SA = semaines de développement + 2 → {w} + 2 = {=w+2} SA.",
+    "en": "WA = weeks of development + 2 → {w} + 2 = {=w+2} WA.",
+    "de": "Amenorrhoewochen = Entwicklungswochen + 2 → {w} + 2 = {=w+2}."
    },
    "explain": {
-    "fr": "On compte les SA depuis le début des dernières règles, environ 2 semaines avant l’ovulation et la fécondation.",
-    "en": "WA are counted from the start of the last period, about 2 weeks before ovulation and fertilisation.",
-    "de": "Amenorrhoewochen zählen ab Beginn der letzten Regel, etwa 2 Wochen vor Ovulation und Befruchtung."
+    "fr": "On compte les SA depuis le début des dernières règles, environ 2 semaines avant l’ovulation et la fécondation. Les semaines de développement partent de la fécondation : il y a donc toujours 2 semaines d’écart.",
+    "en": "WA are counted from the start of the last period, about 2 weeks before ovulation and fertilisation. Weeks of development start at fertilisation, so there is always a 2-week gap.",
+    "de": "Amenorrhoewochen zählen ab Beginn der letzten Regel, etwa 2 Wochen vor Ovulation und Befruchtung. Entwicklungswochen beginnen mit der Befruchtung, daher liegen immer 2 Wochen dazwischen."
+   },
+   "gen": {
+    "vars": {
+     "w": {
+      "v": 8,
+      "min": 2,
+      "max": 38,
+      "step": 1
+     }
+    },
+    "expr": "w+2"
    }
   },
   {
@@ -3227,9 +3238,9 @@
    },
    "answer": true,
    "explain": {
-    "fr": "Le cours retient 39 semaines de développement = 41 SA (on ajoute 2 semaines).",
-    "en": "The course states 39 weeks of development = 41 WA (add 2 weeks).",
-    "de": "Der Kurs gibt 39 Entwicklungswochen = 41 Amenorrhoewochen an (2 Wochen addieren)."
+    "fr": "Le cours retient 39 semaines de développement = 41 SA : on ajoute toujours 2 semaines, car les SA partent des dernières règles et non de la fécondation. En pratique obstétricale, on parle presque uniquement en SA.",
+    "en": "The course states 39 weeks of development = 41 WA: always add 2 weeks, because WA start from the last period, not from fertilisation. In obstetric practice almost everything is expressed in WA.",
+    "de": "Der Kurs gibt 39 Entwicklungswochen = 41 Amenorrhoewochen an: Man addiert immer 2 Wochen, weil die Amenorrhoewochen ab der letzten Regel zählen, nicht ab der Befruchtung. In der Geburtshilfe rechnet man fast nur in Amenorrhoewochen."
    }
   },
   {
@@ -3572,9 +3583,9 @@
     }
    ],
    "explain": {
-    "fr": "Moyen mnémotechnique : Leydig–LH (L–L), Sertoli–FSH.",
-    "en": "Mnemonic: Leydig–LH (L–L), Sertoli–FSH.",
-    "de": "Eselsbrücke: Leydig–LH (L–L), Sertoli–FSH."
+    "fr": "Le testicule est extra-abdominal, entouré de l’albuginée qui le découpe en lobules contenant les tubules séminifères. Les cellules de Leydig sont ENTRE les tubules et répondent à la LH ; les cellules de Sertoli forment la paroi des tubules et répondent à la FSH. Moyen mnémotechnique : Leydig–LH (L–L).",
+    "en": "The testis is extra-abdominal, surrounded by the albuginea that divides it into lobules containing the seminiferous tubules. Leydig cells lie BETWEEN the tubules and respond to LH; Sertoli cells form the tubule wall and respond to FSH. Mnemonic: Leydig–LH (L–L).",
+    "de": "Der Hoden liegt extraabdominal und ist von der Albuginea umgeben, die ihn in Läppchen mit Samenkanälchen teilt. Leydig-Zellen liegen ZWISCHEN den Kanälchen und reagieren auf LH; Sertoli-Zellen bilden die Kanälchenwand und reagieren auf FSH. Eselsbrücke: Leydig–LH (L–L)."
    }
   },
   {
@@ -3598,9 +3609,9 @@
     "de": "Virilisierung des Fetus; Entwicklung und Erhaltung der primären und sekundären Geschlechtsmerkmale beim Jungen."
    },
    "explain": {
-    "fr": "La testostérone est produite par les cellules de Leydig sous contrôle de la LH.",
-    "en": "Testosterone is produced by Leydig cells under LH control.",
-    "de": "Testosteron wird von Leydig-Zellen unter LH-Kontrolle gebildet."
+    "fr": "La testostérone est produite par les cellules de Leydig, situées entre les tubules séminifères, sous contrôle de la LH. Elle virilise le fœtus puis assure le développement et le maintien des caractères sexuels du garçon ; elle exerce aussi un rétrocontrôle négatif sur l’hypothalamus et l’hypophyse.",
+    "en": "Testosterone is produced by Leydig cells, between the seminiferous tubules, under LH control. It virilises the fetus, then develops and maintains the boy’s sexual characteristics; it also exerts negative feedback on the hypothalamus and pituitary.",
+    "de": "Testosteron wird von den Leydig-Zellen zwischen den Samenkanälchen unter LH-Kontrolle gebildet. Es virilisiert den Fetus und sorgt dann für Entwicklung und Erhalt der Geschlechtsmerkmale des Jungen; außerdem hemmt es Hypothalamus und Hypophyse (negative Rückkopplung)."
    }
   },
   {
@@ -3673,9 +3684,9 @@
    },
    "options": [
     {
-     "fr": "Elle dure 73 jours",
-     "en": "It lasts 73 days",
-     "de": "Sie dauert 73 Tage"
+     "fr": "Elle dure environ 37 jours",
+     "en": "It lasts about 37 days",
+     "de": "Sie dauert etwa 37 Tage"
     },
     {
      "fr": "Elle fonctionne par cycles, avec une onde spermatique toutes les 2 semaines",
@@ -3693,22 +3704,20 @@
      "de": "Spermatogonien Typ A sind ab dem Fetalleben vorhanden"
     },
     {
-     "fr": "La spermiation est la libération des spermatozoïdes dans la lumière des tubules",
-     "en": "Spermiation is the release of sperm into the tubule lumen",
-     "de": "Die Spermiation ist die Freisetzung der Spermien ins Kanälchenlumen"
+     "fr": "La spermiation est la transformation des spermatides en spermatozoïdes",
+     "en": "Spermiation is the transformation of spermatids into spermatozoa",
+     "de": "Die Spermiation ist die Umwandlung der Spermatiden in Spermien"
     }
    ],
    "correct": [
-    0,
     1,
-    3,
-    4
+    3
    ],
    "why": [
     {
-     "fr": "Vrai : durée donnée par le cours.",
-     "en": "True: duration given in the course.",
-     "de": "Richtig: Dauer laut Kurs."
+     "fr": "Faux : la spermatogenèse dure 73 jours.",
+     "en": "False: spermatogenesis lasts 73 days.",
+     "de": "Falsch: Die Spermatogenese dauert 73 Tage."
     },
     {
      "fr": "Vrai : onde spermatique toutes les 2 semaines.",
@@ -3726,15 +3735,15 @@
      "de": "Richtig: Sie teilen sich mitotisch, mit starker Apoptose in der Pubertät."
     },
     {
-     "fr": "Vrai : c’est la définition de la spermiation.",
-     "en": "True: this is the definition of spermiation.",
-     "de": "Richtig: Das ist die Definition der Spermiation."
+     "fr": "Faux : cette transformation est la spermiogenèse ; la spermiation est la libération des spermatozoïdes dans la lumière des tubules.",
+     "en": "False: that transformation is spermiogenesis; spermiation is the release of sperm into the tubule lumen.",
+     "de": "Falsch: Diese Umwandlung ist die Spermiogenese; die Spermiation ist die Freisetzung der Spermien ins Lumen."
     }
    ],
    "explain": {
-    "fr": "Ne pas confondre spermiogenèse (transformation spermatide → spermatozoïde) et spermiation (libération dans la lumière).",
-    "en": "Do not confuse spermiogenesis (spermatid → sperm transformation) with spermiation (release into the lumen).",
-    "de": "Spermiogenese (Umwandlung Spermatide → Spermium) nicht mit Spermiation (Freisetzung ins Lumen) verwechseln."
+    "fr": "La spermatogenèse dure 73 jours et fonctionne par ondes toutes les 2 semaines. Ne pas confondre spermiogenèse (transformation spermatide → spermatozoïde, sans division) et spermiation (libération dans la lumière du tubule) : c’est un piège classique.",
+    "en": "Spermatogenesis lasts 73 days and works in waves every 2 weeks. Do not confuse spermiogenesis (spermatid → sperm, no division) with spermiation (release into the tubule lumen): a classic trap.",
+    "de": "Die Spermatogenese dauert 73 Tage und läuft in Wellen alle 2 Wochen ab. Spermiogenese (Spermatide → Spermium, ohne Teilung) nicht mit Spermiation (Freisetzung ins Lumen) verwechseln: eine klassische Falle."
    }
   },
   {
@@ -3791,9 +3800,9 @@
     }
    ],
    "explain": {
-    "fr": "La spermatogenèse se déroule dans les anfractuosités des cellules de Sertoli.",
-    "en": "Spermatogenesis takes place in the recesses of Sertoli cells.",
-    "de": "Die Spermatogenese findet in den Nischen der Sertoli-Zellen statt."
+    "fr": "La spermatogenèse se déroule dans les anfractuosités des cellules de Sertoli. Elles ont trois rôles : soutien (paroi du tubule), nutrition des cellules germinales et fonction endocrine sous FSH — à ne pas confondre avec les cellules de Leydig, sous LH.",
+    "en": "Spermatogenesis takes place in the recesses of Sertoli cells. They have three roles: support (tubule wall), nourishing germ cells, and an endocrine function under FSH — not to be confused with Leydig cells, under LH.",
+    "de": "Die Spermatogenese findet in den Nischen der Sertoli-Zellen statt. Sie haben drei Aufgaben: Stütze (Kanälchenwand), Ernährung der Keimzellen und eine endokrine Funktion unter FSH — nicht mit den Leydig-Zellen (unter LH) verwechseln."
    }
   },
   {
@@ -3818,14 +3827,14 @@
      "de": "Sein Kopf enthält den Kern, bedeckt vom Akrosomenvesikel"
     },
     {
-     "fr": "Il mesure environ 70 µm",
-     "en": "It measures about 70 µm",
-     "de": "Es misst etwa 70 µm"
+     "fr": "Il mesure environ 7 µm",
+     "en": "It measures about 7 µm",
+     "de": "Es misst etwa 7 µm"
     },
     {
-     "fr": "Il porte un chromosome X ou Y",
-     "en": "It carries an X or a Y chromosome",
-     "de": "Es trägt ein X- oder ein Y-Chromosom"
+     "fr": "Il porte toujours un chromosome X",
+     "en": "It always carries an X chromosome",
+     "de": "Es trägt immer ein X-Chromosom"
     },
     {
      "fr": "Il est immobile",
@@ -3840,8 +3849,6 @@
    ],
    "correct": [
     0,
-    1,
-    2,
     4
    ],
    "why": [
@@ -3851,14 +3858,14 @@
      "de": "Richtig: Kopf = Kern + Akrosom."
     },
     {
-     "fr": "Vrai : taille donnée par le cours.",
-     "en": "True: size given in the course.",
-     "de": "Richtig: Größe laut Kurs."
+     "fr": "Faux : il mesure environ 70 µm selon le cours.",
+     "en": "False: it measures about 70 µm according to the course.",
+     "de": "Falsch: Laut Kurs misst es etwa 70 µm."
     },
     {
-     "fr": "Vrai : il détermine le sexe génétique.",
-     "en": "True: it determines genetic sex.",
-     "de": "Richtig: Es bestimmt das genetische Geschlecht."
+     "fr": "Faux : il porte un chromosome X ou un chromosome Y ; c’est l’ovocyte qui porte toujours un X.",
+     "en": "False: it carries an X or a Y chromosome; it is the oocyte that always carries an X.",
+     "de": "Falsch: Es trägt ein X- oder ein Y-Chromosom; die Oozyte trägt immer ein X."
     },
     {
      "fr": "Faux : le flagelle assure sa mobilité ; c’est l’ovocyte qui est immobile.",
@@ -3872,9 +3879,9 @@
     }
    ],
    "explain": {
-    "fr": "Spermatozoïde : tête (noyau + acrosome) et flagelle, environ 70 µm, vit quelques jours, porte X ou Y.",
-    "en": "Sperm: head (nucleus + acrosome) and flagellum, about 70 µm, lives a few days, carries X or Y.",
-    "de": "Spermium: Kopf (Kern + Akrosom) und Flagellum, etwa 70 µm, lebt einige Tage, trägt X oder Y."
+    "fr": "Spermatozoïde : tête (noyau + acrosome) et flagelle, environ 70 µm, mobile, vit quelques jours et porte X ou Y — c’est donc lui qui détermine le sexe génétique. L’ovocyte, lui, est immobile, vit 1 jour et porte toujours un X.",
+    "en": "Sperm: head (nucleus + acrosome) and flagellum, about 70 µm, motile, lives a few days and carries X or Y — so it determines genetic sex. The oocyte is immotile, lives 1 day and always carries an X.",
+    "de": "Spermium: Kopf (Kern + Akrosom) und Flagellum, etwa 70 µm, beweglich, lebt einige Tage und trägt X oder Y — es bestimmt also das genetische Geschlecht. Die Oozyte ist unbeweglich, lebt 1 Tag und trägt immer ein X."
    }
   },
   {
@@ -3952,9 +3959,9 @@
     }
    ],
    "explain": {
-    "fr": "Ovaire : cortex périphérique (follicules) + médulla centrale (vaisseaux, nerfs).",
-    "en": "Ovary: peripheral cortex (follicles) + central medulla (vessels, nerves).",
-    "de": "Ovar: periphere Rinde (Follikel) + zentrales Mark (Gefäße, Nerven)."
+    "fr": "L’ovaire est intra-abdominal (le testicule est extra-abdominal) et recouvert d’une albuginée. Le cortex germinatif, en périphérie, contient les follicules ; la médulla, au centre, est un conjonctif riche en vaisseaux et en nerfs. Les fonctions folliculaires s’arrêtent à la ménopause.",
+    "en": "The ovary is intra-abdominal (the testis is extra-abdominal) and covered by an albuginea. The germinal cortex, at the periphery, contains the follicles; the medulla, in the centre, is connective tissue rich in vessels and nerves. Follicular functions stop at menopause.",
+    "de": "Das Ovar liegt intraabdominal (der Hoden extraabdominal) und ist von einer Albuginea bedeckt. Die germinative Rinde in der Peripherie enthält die Follikel; das Mark im Zentrum ist gefäß- und nervenreiches Bindegewebe. Die Follikelfunktionen enden mit der Menopause."
    }
   },
   {
@@ -4110,9 +4117,9 @@
    },
    "options": [
     {
-     "fr": "Le pool de réserve est majoritaire et constitué de follicules primordiaux",
-     "en": "The reserve pool is the larger one and consists of primordial follicles",
-     "de": "Der Reservepool ist der größere und besteht aus Primordialfollikeln"
+     "fr": "Le pool de réserve est majoritaire et constitué de follicules primaires",
+     "en": "The reserve pool is the larger one and consists of primary follicles",
+     "de": "Der Reservepool ist der größere und besteht aus Primärfollikeln"
     },
     {
      "fr": "Le pool de réserve est renouvelé à chaque cycle",
@@ -4136,16 +4143,15 @@
     }
    ],
    "correct": [
-    0,
     2,
     3,
     4
    ],
    "why": [
     {
-     "fr": "Vrai : stock fini établi dès la naissance.",
-     "en": "True: a finite stock established at birth.",
-     "de": "Richtig: endlicher Vorrat ab der Geburt."
+     "fr": "Faux : il est bien majoritaire, mais constitué de follicules PRIMORDIAUX ; les follicules primaires appartiennent déjà au pool en croissance.",
+     "en": "False: it is indeed the larger pool, but made of PRIMORDIAL follicles; primary follicles already belong to the growing pool.",
+     "de": "Falsch: Er ist zwar der größere Pool, besteht aber aus PRIMORDIALfollikeln; Primärfollikel gehören schon zum wachsenden Pool."
     },
     {
      "fr": "Faux : c’est un stock fini qui ne fait que diminuer par atrésie jusqu’à la ménopause.",
@@ -4169,9 +4175,9 @@
     }
    ],
    "explain": {
-    "fr": "La plupart des follicules en croissance meurent par atrésie ; seul le follicule mûr libère un ovocyte.",
-    "en": "Most growing follicles die by atresia; only the mature follicle releases an oocyte.",
-    "de": "Die meisten wachsenden Follikel gehen durch Atresie zugrunde; nur der reife Follikel gibt eine Oozyte frei."
+    "fr": "Pool de réserve = follicules primordiaux, stock fini fixé à la naissance, qui ne fait que diminuer. Pool en croissance = follicules primaires, secondaires puis antraux (à partir de la puberté, sous FSH), dont la plupart meurent par atrésie ; seul le follicule mûr libère un ovocyte et laisse un corps jaune.",
+    "en": "Reserve pool = primordial follicles, a finite stock set at birth that only shrinks. Growing pool = primary, secondary then antral follicles (from puberty, under FSH), most of which die by atresia; only the mature follicle releases an oocyte and leaves a corpus luteum.",
+    "de": "Reservepool = Primordialfollikel, ein bei der Geburt festgelegter endlicher Vorrat, der nur abnimmt. Wachsender Pool = Primär-, Sekundär-, dann antrale Follikel (ab der Pubertät, unter FSH), die meist durch Atresie zugrunde gehen; nur der reife Follikel gibt eine Oozyte frei und hinterlässt einen Gelbkörper."
    }
   },
   {
@@ -4201,9 +4207,9 @@
      "de": "Progesteron des Gelbkörpers macht das Endometrium sekretorisch"
     },
     {
-     "fr": "L’implantation se fait vers le 20e jour du cycle",
-     "en": "Implantation occurs around day 20 of the cycle",
-     "de": "Die Implantation erfolgt um Tag 20 des Zyklus"
+     "fr": "L’implantation se fait vers le 14e jour du cycle",
+     "en": "Implantation occurs around day 14 of the cycle",
+     "de": "Die Implantation erfolgt um Tag 14 des Zyklus"
     },
     {
      "fr": "L’estradiol diminue le transit tubaire",
@@ -4211,16 +4217,14 @@
      "de": "Östradiol verringert den Tubentransport"
     },
     {
-     "fr": "L’ovocyte produit à chaque cycle vit environ 1 jour",
-     "en": "The oocyte produced each cycle lives about 1 day",
-     "de": "Die in jedem Zyklus gebildete Oozyte lebt etwa 1 Tag"
+     "fr": "L’ovocyte produit à chaque cycle vit environ une semaine",
+     "en": "The oocyte produced each cycle lives about a week",
+     "de": "Die in jedem Zyklus gebildete Oozyte lebt etwa eine Woche"
     }
    ],
    "correct": [
     0,
-    1,
-    2,
-    4
+    1
    ],
    "why": [
     {
@@ -4234,9 +4238,9 @@
      "de": "Richtig: P4 wandelt das proliferierende in ein sekretorisches Endometrium um."
     },
     {
-     "fr": "Vrai : l’endomètre sécrétoire est favorable à l’implantation vers J20.",
-     "en": "True: the secretory endometrium favours implantation around day 20.",
-     "de": "Richtig: Das sekretorische Endometrium begünstigt die Implantation um Tag 20."
+     "fr": "Faux : J14 est l’ovulation ; l’implantation se fait vers le 20e jour, sur un endomètre sécrétoire.",
+     "en": "False: day 14 is ovulation; implantation occurs around day 20, on a secretory endometrium.",
+     "de": "Falsch: Tag 14 ist die Ovulation; die Implantation erfolgt um Tag 20 in ein sekretorisches Endometrium."
     },
     {
      "fr": "Faux : l’estradiol augmente le transit tubaire.",
@@ -4244,15 +4248,15 @@
      "de": "Falsch: Östradiol steigert den Tubentransport."
     },
     {
-     "fr": "Vrai : ovocyte immobile, vit 1 jour, porte un X.",
-     "en": "True: immotile oocyte, lives 1 day, carries an X.",
-     "de": "Richtig: unbewegliche Oozyte, lebt 1 Tag, trägt ein X."
+     "fr": "Faux : l’ovocyte vit environ 1 jour (ce sont les spermatozoïdes qui vivent quelques jours).",
+     "en": "False: the oocyte lives about 1 day (it is sperm that live a few days).",
+     "de": "Falsch: Die Oozyte lebt etwa 1 Tag (Spermien leben einige Tage)."
     }
    ],
    "explain": {
-    "fr": "Cycle de 28 jours : folliculaire (E2) → ovulation J14 → lutéale (P4).",
-    "en": "28-day cycle: follicular (E2) → ovulation day 14 → luteal (P4).",
-    "de": "28-Tage-Zyklus: Follikelphase (E2) → Ovulation Tag 14 → Lutealphase (P4)."
+    "fr": "Cycle de 28 jours : phase folliculaire (E2, endomètre proliférateur) → ovulation à J14 → phase lutéale (P4 du corps jaune, endomètre sécrétoire) avec une fenêtre d’implantation vers J20. Retenir les deux dates : J14 ovulation, J20 implantation.",
+    "en": "28-day cycle: follicular phase (E2, proliferative endometrium) → ovulation on day 14 → luteal phase (P4 from the corpus luteum, secretory endometrium) with an implantation window around day 20. Remember both dates: day 14 ovulation, day 20 implantation.",
+    "de": "28-Tage-Zyklus: Follikelphase (E2, proliferierendes Endometrium) → Ovulation an Tag 14 → Lutealphase (P4 aus dem Gelbkörper, sekretorisches Endometrium) mit Implantationsfenster um Tag 20. Beide Daten merken: Tag 14 Ovulation, Tag 20 Implantation."
    }
   },
   {
@@ -4276,9 +4280,9 @@
     "de": "Follikelwachstum und -reifung; gesteigerter Tubentransport; Endometriumproliferation; verstärkte Myometriumkontraktionen; spinnbarer Zervixschleim."
    },
    "explain": {
-    "fr": "Tous ces effets de l’E2 préparent les voies génitales à la fécondation.",
-    "en": "All these E2 effects prepare the genital tract for fertilisation.",
-    "de": "Alle diese E2-Wirkungen bereiten den Genitaltrakt auf die Befruchtung vor."
+    "fr": "Tous ces effets de l’estradiol (phase folliculaire) préparent les voies génitales à la fécondation : un follicule mûr, une trompe qui transporte mieux, un endomètre reconstitué, un myomètre plus contractile et une glaire filante que les spermatozoïdes peuvent traverser.",
+    "en": "All these estradiol effects (follicular phase) prepare the genital tract for fertilisation: a mature follicle, a tube that transports better, a rebuilt endometrium, a more contractile myometrium and stringy mucus that sperm can cross.",
+    "de": "Alle diese Östradiolwirkungen (Follikelphase) bereiten den Genitaltrakt auf die Befruchtung vor: ein reifer Follikel, eine besser transportierende Tube, ein wiederaufgebautes Endometrium, ein kontraktileres Myometrium und spinnbarer Schleim, den Spermien durchdringen können."
    }
   },
   {
@@ -4378,9 +4382,9 @@
    },
    "options": [
     {
-     "fr": "Elle comprend des modifications membranaires des lipides et protéines",
-     "en": "It includes membrane changes of lipids and proteins",
-     "de": "Sie umfasst Membranveränderungen von Lipiden und Proteinen"
+     "fr": "Elle se limite à une modification de la mobilité des spermatozoïdes",
+     "en": "It is limited to a change in sperm motility",
+     "de": "Sie beschränkt sich auf eine Veränderung der Spermienmotilität"
     },
     {
      "fr": "Elle démasque des sites d’interaction et modifie fluidité et perméabilité (flux de calcium)",
@@ -4404,16 +4408,15 @@
     }
    ],
    "correct": [
-    0,
     1,
     2,
     4
    ],
    "why": [
     {
-     "fr": "Vrai : volet membranaire.",
-     "en": "True: membrane component.",
-     "de": "Richtig: Membrankomponente."
+     "fr": "Faux : elle comprend aussi des modifications membranaires (lipides, protéines) et métaboliques (enzymes).",
+     "en": "False: it also includes membrane (lipids, proteins) and metabolic (enzyme) changes.",
+     "de": "Falsch: Sie umfasst auch Membran- (Lipide, Proteine) und Stoffwechselveränderungen (Enzyme)."
     },
     {
      "fr": "Vrai : selon le cours.",
@@ -4437,9 +4440,9 @@
     }
    ],
    "explain": {
-    "fr": "Capacitation = modifications membranaires, métaboliques (enzymes) et de mobilité, dans les voies femelles.",
-    "en": "Capacitation = membrane, metabolic (enzymes) and motility changes, in the female tract.",
-    "de": "Kapazitation = Membran-, Stoffwechsel- (Enzyme) und Motilitätsveränderungen im weiblichen Trakt."
+    "fr": "Capacitation = ensemble des modifications du spermatozoïde dans les voies génitales FEMELLES : membranaires (lipides, protéines, sites démasqués, flux de calcium), métaboliques (enzymes) et de mobilité (hyperactivation). Elle rend possible la pénétration du cumulus oophorus.",
+    "en": "Capacitation = all the sperm changes in the FEMALE genital tract: membrane (lipids, proteins, unmasked sites, calcium flux), metabolic (enzymes) and motility (hyperactivation). It makes penetration of the cumulus oophorus possible.",
+    "de": "Kapazitation = alle Veränderungen des Spermiums im WEIBLICHEN Genitaltrakt: Membran (Lipide, Proteine, demaskierte Stellen, Calciumfluss), Stoffwechsel (Enzyme) und Motilität (Hyperaktivierung). Sie ermöglicht das Durchdringen des Cumulus oophorus."
    }
   },
   {
@@ -4656,6 +4659,799 @@
     "fr": "Elle suit l’assemblage du pronucleus mâle et la rencontre des deux pronuclei ; elle rétablit la diploïdie du zygote. ⚠ Le cours parle de « fusion nucléaire » ; chez l’humain les pronuclei ne fusionnent pas vraiment : leurs enveloppes disparaissent et les chromosomes se réunissent sur le fuseau de la 1re mitose.",
     "en": "It follows assembly of the male pronucleus and the meeting of both pronuclei; it restores diploidy in the zygote. ⚠ The course speaks of 'nuclear fusion'; in humans the pronuclei do not truly fuse: their envelopes break down and the chromosomes come together on the spindle of the first mitosis.",
     "de": "Sie folgt auf die Bildung des männlichen Vorkerns und die Begegnung beider Vorkerne; sie stellt die Diploidie der Zygote wieder her. ⚠ Der Kurs spricht von „Kernverschmelzung“; beim Menschen verschmelzen die Vorkerne nicht wirklich: Ihre Hüllen lösen sich auf und die Chromosomen vereinigen sich auf der Spindel der ersten Mitose."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0001",
+   "chapter": {
+    "fr": "Définition de l’embryologie humaine",
+    "en": "Definition of human embryology",
+    "de": "Definition der Humanembryologie"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Une échographie est réalisée à 12 SA. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "An ultrasound scan is done at 12 WA. Which statement(s) is (are) correct?",
+    "de": "Ein Ultraschall wird in der 12. Amenorrhoewoche gemacht. Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Cela correspond à 10 semaines de développement",
+     "en": "This corresponds to 10 weeks of development",
+     "de": "Das entspricht 10 Entwicklungswochen"
+    },
+    {
+     "fr": "Le conceptus est encore un embryon",
+     "en": "The conceptus is still an embryo",
+     "de": "Der Konzeptus ist noch ein Embryo"
+    },
+    {
+     "fr": "Le conceptus est un fœtus",
+     "en": "The conceptus is a fetus",
+     "de": "Der Konzeptus ist ein Fetus"
+    },
+    {
+     "fr": "La fécondation a eu lieu environ 12 semaines avant l’échographie",
+     "en": "Fertilisation took place about 12 weeks before the scan",
+     "de": "Die Befruchtung fand etwa 12 Wochen vor dem Ultraschall statt"
+    },
+    {
+     "fr": "Pour une naissance à 41 SA, il reste environ 29 semaines",
+     "en": "For a birth at 41 WA, about 29 weeks remain",
+     "de": "Bei einer Geburt in der 41. Amenorrhoewoche bleiben etwa 29 Wochen"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : semaines de développement = SA − 2 = 10.",
+     "en": "True: weeks of development = WA − 2 = 10.",
+     "de": "Richtig: Entwicklungswochen = Amenorrhoewochen − 2 = 10."
+    },
+    {
+     "fr": "Faux : le stade embryonnaire va de J1 à la 8e semaine de développement ; à 10 semaines, c’est un fœtus.",
+     "en": "False: the embryonic stage runs from day 1 to week 8 of development; at 10 weeks it is a fetus.",
+     "de": "Falsch: Das Embryonalstadium reicht von Tag 1 bis zur 8. Entwicklungswoche; mit 10 Wochen ist es ein Fetus."
+    },
+    {
+     "fr": "Vrai : stade fœtal à partir de la 9e semaine de développement.",
+     "en": "True: fetal stage from week 9 of development.",
+     "de": "Richtig: Fetalstadium ab der 9. Entwicklungswoche."
+    },
+    {
+     "fr": "Faux : la fécondation date de 10 semaines (12 SA − 2).",
+     "en": "False: fertilisation was 10 weeks ago (12 WA − 2).",
+     "de": "Falsch: Die Befruchtung liegt 10 Wochen zurück (12 − 2)."
+    },
+    {
+     "fr": "Vrai : 41 − 12 = 29 semaines.",
+     "en": "True: 41 − 12 = 29 weeks.",
+     "de": "Richtig: 41 − 12 = 29 Wochen."
+    }
+   ],
+   "explain": {
+    "fr": "Première étape à chaque fois : convertir les SA en semaines de développement en retirant 2. Ici 12 SA = 10 semaines de développement, donc après la 8e semaine : on parle de fœtus et non plus d’embryon. Les écarts entre deux dates restent les mêmes en SA et en semaines de développement (41 − 12 = 39 − 10 = 29).",
+    "en": "Always start by converting WA into weeks of development by subtracting 2. Here 12 WA = 10 weeks of development, so beyond week 8: it is a fetus, no longer an embryo. Gaps between two dates are the same in WA and in weeks of development (41 − 12 = 39 − 10 = 29).",
+    "de": "Immer zuerst Amenorrhoewochen in Entwicklungswochen umrechnen (minus 2). Hier 12 Amenorrhoewochen = 10 Entwicklungswochen, also nach der 8. Woche: Es ist ein Fetus, kein Embryo mehr. Abstände zwischen zwei Daten sind in beiden Zählweisen gleich (41 − 12 = 39 − 10 = 29)."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0002",
+   "chapter": {
+    "fr": "Types de cellules souches",
+    "en": "Types of stem cells",
+    "de": "Arten von Stammzellen"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Une cellule souche peut produire des cellules endodermiques, mésodermiques et ectodermiques, mais aucune cellule des annexes embryonnaires. Quelle(s) proposition(s) la décri(ven)t correctement ?",
+    "en": "A stem cell can produce endodermal, mesodermal and ectodermal cells, but no cells of the embryonic adnexa. Which statement(s) describe(s) it correctly?",
+    "de": "Eine Stammzelle kann endodermale, mesodermale und ektodermale Zellen bilden, aber keine Zellen der Embryonalanhänge. Welche Aussage(n) beschreibt (beschreiben) sie richtig?"
+   },
+   "options": [
+    {
+     "fr": "Elle est totipotente",
+     "en": "It is totipotent",
+     "de": "Sie ist totipotent"
+    },
+    {
+     "fr": "Elle est pluripotente",
+     "en": "It is pluripotent",
+     "de": "Sie ist pluripotent"
+    },
+    {
+     "fr": "Elle peut à elle seule donner un organisme entier avec son placenta",
+     "en": "On its own it can give a whole organism with its placenta",
+     "de": "Sie kann allein einen ganzen Organismus samt Plazenta bilden"
+    },
+    {
+     "fr": "Elle est déjà déterminée vers une seule lignée",
+     "en": "It is already committed to a single lineage",
+     "de": "Sie ist bereits auf eine einzige Linie festgelegt"
+    },
+    {
+     "fr": "Elle ne peut donner qu’un seul type cellulaire",
+     "en": "It can give only one cell type",
+     "de": "Sie kann nur einen Zelltyp bilden"
+    }
+   ],
+   "correct": [
+    1
+   ],
+   "why": [
+    {
+     "fr": "Faux : une cellule totipotente donnerait aussi les annexes (cellules extra-embryonnaires).",
+     "en": "False: a totipotent cell would also give the adnexa (extra-embryonic cells).",
+     "de": "Falsch: Eine totipotente Zelle würde auch die Anhänge (extraembryonale Zellen) bilden."
+    },
+    {
+     "fr": "Vrai : 3 lignées germinales, sans les annexes = pluripotente.",
+     "en": "True: 3 germ layers, without the adnexa = pluripotent.",
+     "de": "Richtig: 3 Keimblätter, ohne Anhänge = pluripotent."
+    },
+    {
+     "fr": "Faux : elle donne l’organisme mais pas son environnement (placenta, annexes).",
+     "en": "False: it gives the organism but not its environment (placenta, adnexa).",
+     "de": "Falsch: Sie bildet den Organismus, aber nicht seine Umgebung (Plazenta, Anhänge)."
+    },
+    {
+     "fr": "Faux : c’est la définition d’une cellule multipotente (une seule lignée).",
+     "en": "False: that defines a multipotent cell (a single lineage).",
+     "de": "Falsch: Das definiert eine multipotente Zelle (eine einzige Linie)."
+    },
+    {
+     "fr": "Faux : c’est la définition d’une cellule unipotente.",
+     "en": "False: that defines a unipotent cell.",
+     "de": "Falsch: Das definiert eine unipotente Zelle."
+    }
+   ],
+   "explain": {
+    "fr": "Classer une cellule souche, c’est se demander ce qu’elle peut encore donner : tout, annexes comprises = totipotente ; les 3 feuillets mais pas les annexes = pluripotente ; plusieurs types d’une seule lignée = multipotente ; un seul type = unipotente. Toutes gardent la capacité d’autorenouvellement.",
+    "en": "To classify a stem cell, ask what it can still give: everything including the adnexa = totipotent; the 3 germ layers but not the adnexa = pluripotent; several types of one lineage = multipotent; one type = unipotent. All keep the ability to self-renew.",
+    "de": "Um eine Stammzelle einzuordnen, fragt man, was sie noch bilden kann: alles samt Anhängen = totipotent; die 3 Keimblätter ohne Anhänge = pluripotent; mehrere Typen einer Linie = multipotent; ein Typ = unipotent. Alle behalten die Fähigkeit zur Selbsterneuerung."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0003",
+   "chapter": {
+    "fr": "Le testicule – histologie",
+    "en": "The testis – histology",
+    "de": "Der Hoden – Histologie"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Concernant les cellules de Leydig et de Sertoli, laquelle (lesquelles) des propositions suivantes est (sont) exacte(s) ?",
+    "en": "Regarding Leydig and Sertoli cells, which of the following statements is (are) correct?",
+    "de": "Welche der folgenden Aussagen zu Leydig- und Sertoli-Zellen ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Les cellules de Leydig forment la paroi des tubules séminifères",
+     "en": "Leydig cells form the wall of the seminiferous tubules",
+     "de": "Leydig-Zellen bilden die Wand der Samenkanälchen"
+    },
+    {
+     "fr": "La fonction endocrine des cellules de Sertoli est contrôlée par la LH",
+     "en": "The endocrine function of Sertoli cells is controlled by LH",
+     "de": "Die endokrine Funktion der Sertoli-Zellen wird durch LH gesteuert"
+    },
+    {
+     "fr": "Les cellules de Leydig produisent les spermatozoïdes",
+     "en": "Leydig cells produce the spermatozoa",
+     "de": "Leydig-Zellen bilden die Spermien"
+    },
+    {
+     "fr": "Les cellules de Sertoli sont situées dans l’épididyme",
+     "en": "Sertoli cells are located in the epididymis",
+     "de": "Sertoli-Zellen liegen im Nebenhoden"
+    },
+    {
+     "fr": "Aucune des propositions ci-dessus n’est exacte",
+     "en": "None of the statements above is correct",
+     "de": "Keine der obigen Aussagen ist richtig"
+    }
+   ],
+   "correct": [
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : la paroi est formée par les cellules de Sertoli ; les cellules de Leydig sont ENTRE les tubules.",
+     "en": "False: the wall is formed by Sertoli cells; Leydig cells lie BETWEEN the tubules.",
+     "de": "Falsch: Die Wand bilden die Sertoli-Zellen; Leydig-Zellen liegen ZWISCHEN den Kanälchen."
+    },
+    {
+     "fr": "Faux : Sertoli est sous FSH ; la LH contrôle les cellules de Leydig.",
+     "en": "False: Sertoli is under FSH; LH controls Leydig cells.",
+     "de": "Falsch: Sertoli untersteht FSH; LH steuert die Leydig-Zellen."
+    },
+    {
+     "fr": "Faux : elles produisent les androgènes (testostérone) ; les spermatozoïdes viennent de la lignée germinale.",
+     "en": "False: they produce androgens (testosterone); sperm come from the germ line.",
+     "de": "Falsch: Sie bilden Androgene (Testosteron); Spermien stammen aus der Keimbahn."
+    },
+    {
+     "fr": "Faux : elles sont dans les tubules séminifères ; l’épididyme sert au stockage et à la maturation.",
+     "en": "False: they are in the seminiferous tubules; the epididymis is for storage and maturation.",
+     "de": "Falsch: Sie liegen in den Samenkanälchen; der Nebenhoden dient Speicherung und Reifung."
+    },
+    {
+     "fr": "Vrai : les quatre propositions précédentes sont fausses.",
+     "en": "True: the four previous statements are false.",
+     "de": "Richtig: Die vier vorherigen Aussagen sind falsch."
+    }
+   ],
+   "explain": {
+    "fr": "Les deux types cellulaires sont souvent inversés au concours. Sertoli : DANS les tubules (paroi, nutrition des cellules germinales), sous FSH. Leydig : ENTRE les tubules, produisent la testostérone, sous LH. Ni l’un ni l’autre ne « produit » les spermatozoïdes, qui viennent des spermatogonies.",
+    "en": "The two cell types are often swapped in exam questions. Sertoli: INSIDE the tubules (wall, nourishing germ cells), under FSH. Leydig: BETWEEN the tubules, produce testosterone, under LH. Neither “produces” sperm, which come from spermatogonia.",
+    "de": "Die beiden Zelltypen werden in Prüfungen oft vertauscht. Sertoli: IN den Kanälchen (Wand, Ernährung der Keimzellen), unter FSH. Leydig: ZWISCHEN den Kanälchen, bilden Testosteron, unter LH. Keine von beiden „bildet“ Spermien; diese stammen von den Spermatogonien."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0004",
+   "chapter": {
+    "fr": "L’ovaire – ovogenèse",
+    "en": "The ovary – oogenesis",
+    "de": "Das Ovar – Oogenese"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Chez une femme de 25 ans, au moment d’une ovulation, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "In a 25-year-old woman, at the time of an ovulation, which statement(s) is (are) correct?",
+    "de": "Bei einer 25-jährigen Frau zum Zeitpunkt einer Ovulation: Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "La cellule expulsée est un ovocyte II",
+     "en": "The cell released is a secondary oocyte",
+     "de": "Die freigesetzte Zelle ist eine Oozyte II"
+    },
+    {
+     "fr": "Cet ovocyte vient d’achever la méiose I, avec émission du globule polaire I",
+     "en": "This oocyte has just completed meiosis I, releasing the first polar body",
+     "de": "Diese Oozyte hat gerade die Meiose I abgeschlossen und den ersten Polkörper abgegeben"
+    },
+    {
+     "fr": "Cet ovocyte a achevé la méiose II",
+     "en": "This oocyte has completed meiosis II",
+     "de": "Diese Oozyte hat die Meiose II abgeschlossen"
+    },
+    {
+     "fr": "L’ovocyte I correspondant était bloqué en méiose I depuis la vie fœtale, soit plus de 25 ans",
+     "en": "The corresponding primary oocyte had been arrested in meiosis I since fetal life, i.e. more than 25 years",
+     "de": "Die zugehörige Oozyte I war seit dem Fetalleben, also über 25 Jahre, in der Meiose I arretiert"
+    },
+    {
+     "fr": "Le follicule ovulé est un follicule secondaire",
+     "en": "The ovulated follicle is a secondary follicle",
+     "de": "Der ovulierte Follikel ist ein Sekundärfollikel"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : l’ovocyte I devient ovocyte II à l’ovulation.",
+     "en": "True: the primary oocyte becomes a secondary oocyte at ovulation.",
+     "de": "Richtig: Die Oozyte I wird bei der Ovulation zur Oozyte II."
+    },
+    {
+     "fr": "Vrai : l’achèvement de la méiose I élimine l’excès de matériel génétique dans le globule polaire I.",
+     "en": "True: completing meiosis I discards the excess genetic material in the first polar body.",
+     "de": "Richtig: Mit dem Abschluss der Meiose I wird überschüssiges Erbgut im ersten Polkörper abgegeben."
+    },
+    {
+     "fr": "Faux : la méiose II ne s’achève qu’en cas de fécondation.",
+     "en": "False: meiosis II is completed only if fertilisation occurs.",
+     "de": "Falsch: Die Meiose II wird nur bei einer Befruchtung abgeschlossen."
+    },
+    {
+     "fr": "Vrai : l’ovocyte I débute la méiose I pendant la vie embryo-fœtale et ne l’achève qu’à l’ovulation.",
+     "en": "True: the primary oocyte starts meiosis I in embryo-fetal life and completes it only at ovulation.",
+     "de": "Richtig: Die Oozyte I beginnt die Meiose I im embryofetalen Leben und beendet sie erst bei der Ovulation."
+    },
+    {
+     "fr": "Faux : seul le follicule mûr (de de Graaf) est ovulé.",
+     "en": "False: only the mature (Graafian) follicle is ovulated.",
+     "de": "Falsch: Nur der reife (Graaf-)Follikel wird ovuliert."
+    }
+   ],
+   "explain": {
+    "fr": "L’ovogenèse est faite de deux longues pauses. Pause 1 : l’ovocyte I reste bloqué en méiose I de la vie fœtale jusqu’à son ovulation (donc des années, ici plus de 25 ans). Pause 2 : l’ovocyte II reste en méiose II jusqu’à la fécondation, faute de quoi il ne l’achève jamais. Seul le follicule de de Graaf est ovulé.",
+    "en": "Oogenesis is made of two long pauses. Pause 1: the primary oocyte stays arrested in meiosis I from fetal life until its ovulation (so for years — here over 25). Pause 2: the secondary oocyte stays in meiosis II until fertilisation, otherwise it never completes it. Only the Graafian follicle is ovulated.",
+    "de": "Die Oogenese besteht aus zwei langen Pausen. Pause 1: Die Oozyte I bleibt vom Fetalleben bis zu ihrer Ovulation in der Meiose I arretiert (also jahrelang, hier über 25 Jahre). Pause 2: Die Oozyte II bleibt bis zur Befruchtung in der Meiose II, sonst wird diese nie beendet. Nur der Graaf-Follikel wird ovuliert."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0005",
+   "chapter": {
+    "fr": "Les gonades",
+    "en": "The gonads",
+    "de": "Die Gonaden"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Un homme reçoit de fortes doses de testostérone exogène. D’après le fonctionnement de l’axe hypothalamo-hypophyso-gonadique, quelle(s) conséquence(s) est (sont) attendue(s) ?",
+    "en": "A man receives high doses of exogenous testosterone. Based on how the hypothalamic–pituitary–gonadal axis works, which consequence(s) is (are) expected?",
+    "de": "Ein Mann erhält hohe Dosen exogenes Testosteron. Welche Folge(n) ist (sind) nach der Funktionsweise der Hypothalamus-Hypophysen-Gonaden-Achse zu erwarten?"
+   },
+   "options": [
+    {
+     "fr": "La sécrétion de GnRH et de LH diminue",
+     "en": "GnRH and LH secretion decreases",
+     "de": "Die GnRH- und LH-Sekretion nimmt ab"
+    },
+    {
+     "fr": "La sécrétion de FSH augmente",
+     "en": "FSH secretion increases",
+     "de": "Die FSH-Sekretion steigt"
+    },
+    {
+     "fr": "La stimulation des cellules de Leydig par la LH diminue",
+     "en": "LH stimulation of Leydig cells decreases",
+     "de": "Die Stimulation der Leydig-Zellen durch LH nimmt ab"
+    },
+    {
+     "fr": "La fonction endocrine des cellules de Sertoli est stimulée",
+     "en": "The endocrine function of Sertoli cells is stimulated",
+     "de": "Die endokrine Funktion der Sertoli-Zellen wird stimuliert"
+    },
+    {
+     "fr": "La spermatogenèse est stimulée",
+     "en": "Spermatogenesis is stimulated",
+     "de": "Die Spermatogenese wird stimuliert"
+    }
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : les hormones sexuelles exercent un rétrocontrôle négatif sur l’hypothalamus et l’hypophyse.",
+     "en": "True: sex hormones exert negative feedback on the hypothalamus and pituitary.",
+     "de": "Richtig: Sexualhormone hemmen Hypothalamus und Hypophyse (negative Rückkopplung)."
+    },
+    {
+     "fr": "Faux : le rétrocontrôle négatif freine aussi la FSH.",
+     "en": "False: negative feedback also lowers FSH.",
+     "de": "Falsch: Die negative Rückkopplung senkt auch FSH."
+    },
+    {
+     "fr": "Vrai : moins de LH, donc moins de stimulation des cellules de Leydig.",
+     "en": "True: less LH, so less stimulation of Leydig cells.",
+     "de": "Richtig: weniger LH, also weniger Stimulation der Leydig-Zellen."
+    },
+    {
+     "fr": "Faux : la fonction endocrine des cellules de Sertoli dépend de la FSH, qui baisse.",
+     "en": "False: the endocrine function of Sertoli cells depends on FSH, which falls.",
+     "de": "Falsch: Die endokrine Funktion der Sertoli-Zellen hängt von FSH ab, das sinkt."
+    },
+    {
+     "fr": "Faux : la baisse de FSH et de LH freine la spermatogenèse (c’est pourquoi les androgènes à forte dose réduisent la fertilité).",
+     "en": "False: the fall in FSH and LH slows spermatogenesis (which is why high-dose androgens reduce fertility).",
+     "de": "Falsch: Sinkendes FSH und LH bremst die Spermatogenese (deshalb senken hochdosierte Androgene die Fruchtbarkeit)."
+    }
+   ],
+   "explain": {
+    "fr": "Raisonnement en trois temps : (1) la testostérone apportée freine l’hypothalamus (GnRH) et l’hypophyse (LH, FSH) par rétrocontrôle négatif ; (2) moins de LH = cellules de Leydig moins stimulées, moins de FSH = cellules de Sertoli moins stimulées ; (3) les gonades, qui ne fonctionnent pas de façon autonome, ralentissent leur fonction exocrine : la spermatogenèse diminue.",
+    "en": "Three-step reasoning: (1) the added testosterone suppresses the hypothalamus (GnRH) and pituitary (LH, FSH) by negative feedback; (2) less LH = less stimulated Leydig cells, less FSH = less stimulated Sertoli cells; (3) the gonads, which do not work autonomously, slow their exocrine function: spermatogenesis decreases.",
+    "de": "Drei Schritte: (1) Das zugeführte Testosteron hemmt Hypothalamus (GnRH) und Hypophyse (LH, FSH) durch negative Rückkopplung; (2) weniger LH = weniger stimulierte Leydig-Zellen, weniger FSH = weniger stimulierte Sertoli-Zellen; (3) die Gonaden, die nicht autonom arbeiten, drosseln ihre exokrine Funktion: Die Spermatogenese nimmt ab."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0006",
+   "chapter": {
+    "fr": "Fécondation – contact gamétique",
+    "en": "Fertilisation – gamete contact",
+    "de": "Befruchtung – Gametenkontakt"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Concernant la chronologie de la fécondation, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Regarding the sequence of events in fertilisation, which statement(s) is (are) correct?",
+    "de": "Welche Aussage(n) zum zeitlichen Ablauf der Befruchtung ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "La capacitation précède la fixation au complexe cumulo-ovocytaire",
+     "en": "Capacitation precedes binding to the cumulus–oocyte complex",
+     "de": "Die Kapazitation geht der Bindung an den Cumulus-Oozyten-Komplex voraus"
+    },
+    {
+     "fr": "La réaction acrosomique est déclenchée après la pénétration dans le cytoplasme ovocytaire",
+     "en": "The acrosome reaction is triggered after entry into the oocyte cytoplasm",
+     "de": "Die Akrosomreaktion wird nach dem Eindringen ins Oozytenzytoplasma ausgelöst"
+    },
+    {
+     "fr": "L’acrosine libérée déstabilise la zone pellucide",
+     "en": "Released acrosin destabilises the zona pellucida",
+     "de": "Freigesetztes Akrosin destabilisiert die Zona pellucida"
+    },
+    {
+     "fr": "Les ADAMs et l’izumo interviennent dans la fixation à la zone pellucide",
+     "en": "ADAMs and izumo act in binding to the zona pellucida",
+     "de": "ADAMs und Izumo wirken bei der Bindung an die Zona pellucida"
+    },
+    {
+     "fr": "L’achèvement de la méiose II précède la pénétration du spermatozoïde",
+     "en": "Completion of meiosis II precedes sperm entry",
+     "de": "Der Abschluss der Meiose II geht dem Eindringen des Spermiums voraus"
+    }
+   ],
+   "correct": [
+    0,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Vrai : la capacitation a lieu dans les voies génitales femelles, avant tout contact gamétique.",
+     "en": "True: capacitation occurs in the female tract, before any gamete contact.",
+     "de": "Richtig: Die Kapazitation erfolgt im weiblichen Trakt, vor jedem Gametenkontakt."
+    },
+    {
+     "fr": "Faux : elle est déclenchée dès la 1re fixation, au complexe cumulo-ovocytaire, bien avant la pénétration.",
+     "en": "False: it is triggered at the 1st binding, to the cumulus–oocyte complex, well before entry.",
+     "de": "Falsch: Sie wird schon bei der 1. Bindung am Cumulus-Oozyten-Komplex ausgelöst, lange vor dem Eindringen."
+    },
+    {
+     "fr": "Vrai : 2e fixation, avec poussée mécanique des flagelles.",
+     "en": "True: 2nd binding, together with the mechanical push of the flagella.",
+     "de": "Richtig: 2. Bindung, zusammen mit dem mechanischen Schub der Geißeln."
+    },
+    {
+     "fr": "Faux : intégrines, izumo/CD9 et ADAMs agissent à la 3e fixation, sur la membrane plasmique ovocytaire.",
+     "en": "False: integrins, izumo/CD9 and ADAMs act at the 3rd binding, on the oocyte plasma membrane.",
+     "de": "Falsch: Integrine, Izumo/CD9 und ADAMs wirken bei der 3. Bindung an der Plasmamembran der Oozyte."
+    },
+    {
+     "fr": "Faux : l’achèvement de la méiose II est une conséquence de l’activation ovocytaire, donc il suit la pénétration.",
+     "en": "False: completion of meiosis II is a consequence of oocyte activation, so it follows entry.",
+     "de": "Falsch: Der Abschluss der Meiose II ist eine Folge der Oozytenaktivierung, kommt also nach dem Eindringen."
+    }
+   ],
+   "explain": {
+    "fr": "Retenir l’ordre : capacitation (voies femelles) → 1re fixation au complexe cumulo-ovocytaire avec réaction acrosomique → 2e fixation à la zone pellucide (acrosine + poussée des flagelles) → 3e fixation à la membrane plasmique (intégrines, izumo/CD9, ADAMs) → pénétration → activation ovocytaire (calcium, réaction corticale, fin de méiose II) → pronoyaux.",
+    "en": "Remember the order: capacitation (female tract) → 1st binding to the cumulus–oocyte complex with the acrosome reaction → 2nd binding to the zona pellucida (acrosin + flagellar push) → 3rd binding to the plasma membrane (integrins, izumo/CD9, ADAMs) → entry → oocyte activation (calcium, cortical reaction, end of meiosis II) → pronuclei.",
+    "de": "Reihenfolge merken: Kapazitation (weiblicher Trakt) → 1. Bindung an den Cumulus-Oozyten-Komplex mit Akrosomreaktion → 2. Bindung an die Zona pellucida (Akrosin + Geißelschub) → 3. Bindung an die Plasmamembran (Integrine, Izumo/CD9, ADAMs) → Eindringen → Oozytenaktivierung (Calcium, Kortikalreaktion, Ende der Meiose II) → Vorkerne."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0007",
+   "chapter": {
+    "fr": "L’ovaire – folliculogenèse",
+    "en": "The ovary – folliculogenesis",
+    "de": "Das Ovar – Follikulogenese"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Au microscope, un follicule montre un ovocyte I, une zone pellucide, une granulosa limitée par la membrane de Slavjanski et une thèque, sans cavité liquidienne. Quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Under the microscope, a follicle shows a primary oocyte, a zona pellucida, a granulosa bounded by the Slavjanski membrane and a theca, without a fluid-filled cavity. Which statement(s) is (are) correct?",
+    "de": "Unter dem Mikroskop zeigt ein Follikel eine Oozyte I, eine Zona pellucida, eine von der Slavjanski-Membran begrenzte Granulosa und eine Theka, ohne Flüssigkeitshöhle. Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "C’est un follicule secondaire",
+     "en": "It is a secondary follicle",
+     "de": "Es ist ein Sekundärfollikel"
+    },
+    {
+     "fr": "C’est un follicule tertiaire",
+     "en": "It is a tertiary follicle",
+     "de": "Es ist ein Tertiärfollikel"
+    },
+    {
+     "fr": "Il peut être ovulé à ce stade",
+     "en": "It can be ovulated at this stage",
+     "de": "Er kann in diesem Stadium ovuliert werden"
+    },
+    {
+     "fr": "Il appartient au pool de réserve",
+     "en": "It belongs to the reserve pool",
+     "de": "Er gehört zum Reservepool"
+    },
+    {
+     "fr": "Il mourra très probablement par atrésie",
+     "en": "It will most probably die by atresia",
+     "de": "Er wird sehr wahrscheinlich durch Atresie zugrunde gehen"
+    }
+   ],
+   "correct": [
+    0,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : zone pellucide + granulosa + thèque, sans antrum = follicule secondaire.",
+     "en": "True: zona pellucida + granulosa + theca, no antrum = secondary follicle.",
+     "de": "Richtig: Zona pellucida + Granulosa + Theka, ohne Antrum = Sekundärfollikel."
+    },
+    {
+     "fr": "Faux : le follicule tertiaire se définit par l’antrum (cavité liquidienne), absent ici.",
+     "en": "False: the tertiary follicle is defined by the antrum (fluid cavity), absent here.",
+     "de": "Falsch: Der Tertiärfollikel ist durch das Antrum (Flüssigkeitshöhle) definiert, das hier fehlt."
+    },
+    {
+     "fr": "Faux : seul le follicule mûr (de de Graaf) est ovulé.",
+     "en": "False: only the mature (Graafian) follicle is ovulated.",
+     "de": "Falsch: Nur der reife (Graaf-)Follikel wird ovuliert."
+    },
+    {
+     "fr": "Faux : le pool de réserve ne contient que des follicules primordiaux ; celui-ci est dans le pool en croissance.",
+     "en": "False: the reserve pool contains only primordial follicles; this one is in the growing pool.",
+     "de": "Falsch: Der Reservepool enthält nur Primordialfollikel; dieser gehört zum wachsenden Pool."
+    },
+    {
+     "fr": "Vrai : la majeure partie des follicules secondaires meurt par atrésie.",
+     "en": "True: most secondary follicles die by atresia.",
+     "de": "Richtig: Die meisten Sekundärfollikel gehen durch Atresie zugrunde."
+    }
+   ],
+   "explain": {
+    "fr": "Pour nommer un follicule, chercher l’élément nouveau : primaire = membrane de Slavjanski ; secondaire = zone pellucide, granulosa et thèque ; tertiaire = antrum ; mûr = antrum + cumulus oophorus. Les follicules primaires et secondaires appartiennent au pool en croissance, dont la plupart des membres meurent par atrésie.",
+    "en": "To name a follicle, look for the new element: primary = Slavjanski membrane; secondary = zona pellucida, granulosa and theca; tertiary = antrum; mature = antrum + cumulus oophorus. Primary and secondary follicles belong to the growing pool, most of whose members die by atresia.",
+    "de": "Um einen Follikel zu benennen, sucht man das neue Element: primär = Slavjanski-Membran; sekundär = Zona pellucida, Granulosa und Theka; tertiär = Antrum; reif = Antrum + Cumulus oophorus. Primär- und Sekundärfollikel gehören zum wachsenden Pool, dessen Mitglieder meist durch Atresie zugrunde gehen."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0008",
+   "chapter": {
+    "fr": "L’ovaire – cycle menstruel",
+    "en": "The ovary – menstrual cycle",
+    "de": "Das Ovar – Menstruationszyklus"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Concernant la phase lutéale d’un cycle de 28 jours, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Regarding the luteal phase of a 28-day cycle, which statement(s) is (are) correct?",
+    "de": "Welche Aussage(n) zur Lutealphase eines 28-Tage-Zyklus ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Elle est dominée par l’estradiol et un endomètre proliférateur",
+     "en": "It is dominated by estradiol and a proliferative endometrium",
+     "de": "Sie wird von Östradiol und einem proliferierenden Endometrium dominiert"
+    },
+    {
+     "fr": "Le corps jaune y produit surtout de la progestérone, qui rend l’endomètre sécrétoire",
+     "en": "The corpus luteum mainly produces progesterone, which makes the endometrium secretory",
+     "de": "Der Gelbkörper bildet vor allem Progesteron, das das Endometrium sekretorisch macht"
+    },
+    {
+     "fr": "Elle commence par les règles",
+     "en": "It begins with menstruation",
+     "de": "Sie beginnt mit der Menstruation"
+    },
+    {
+     "fr": "L’ovulation survient au milieu de la phase lutéale, vers J20",
+     "en": "Ovulation occurs in the middle of the luteal phase, around day 20",
+     "de": "Die Ovulation erfolgt in der Mitte der Lutealphase, um Tag 20"
+    },
+    {
+     "fr": "La glaire cervicale filante y est due à la progestérone",
+     "en": "The stringy cervical mucus is due to progesterone",
+     "de": "Der spinnbare Zervixschleim entsteht durch Progesteron"
+    }
+   ],
+   "correct": [
+    1
+   ],
+   "why": [
+    {
+     "fr": "Faux : c’est la phase folliculaire.",
+     "en": "False: that is the follicular phase.",
+     "de": "Falsch: Das ist die Follikelphase."
+    },
+    {
+     "fr": "Vrai : P4 du corps jaune → endomètre sécrétoire, favorable à l’implantation.",
+     "en": "True: P4 from the corpus luteum → secretory endometrium, favourable to implantation.",
+     "de": "Richtig: P4 aus dem Gelbkörper → sekretorisches Endometrium, günstig für die Implantation."
+    },
+    {
+     "fr": "Faux : le cycle commence par la phase folliculaire ; la phase lutéale suit l’ovulation.",
+     "en": "False: the cycle starts with the follicular phase; the luteal phase follows ovulation.",
+     "de": "Falsch: Der Zyklus beginnt mit der Follikelphase; die Lutealphase folgt der Ovulation."
+    },
+    {
+     "fr": "Faux : l’ovulation sépare les deux phases, à J14 ; J20 est la fenêtre d’implantation.",
+     "en": "False: ovulation separates the two phases, on day 14; day 20 is the implantation window.",
+     "de": "Falsch: Die Ovulation trennt die beiden Phasen an Tag 14; Tag 20 ist das Implantationsfenster."
+    },
+    {
+     "fr": "Faux : la glaire filante est un effet trophique de l’estradiol (phase folliculaire).",
+     "en": "False: stringy mucus is a trophic effect of estradiol (follicular phase).",
+     "de": "Falsch: Spinnbarer Schleim ist eine trophische Wirkung von Östradiol (Follikelphase)."
+    }
+   ],
+   "explain": {
+    "fr": "Deux phases, deux hormones : folliculaire = estradiol (endomètre proliférateur, glaire filante, transit tubaire accru) ; lutéale = progestérone du corps jaune (endomètre sécrétoire). L’ovulation à J14 fait la charnière, l’implantation se fait vers J20.",
+    "en": "Two phases, two hormones: follicular = estradiol (proliferative endometrium, stringy mucus, faster tubal transit); luteal = progesterone from the corpus luteum (secretory endometrium). Ovulation on day 14 is the hinge, implantation happens around day 20.",
+    "de": "Zwei Phasen, zwei Hormone: Follikelphase = Östradiol (proliferierendes Endometrium, spinnbarer Schleim, schnellerer Tubentransport); Lutealphase = Progesteron aus dem Gelbkörper (sekretorisches Endometrium). Die Ovulation an Tag 14 ist der Wendepunkt, die Implantation erfolgt um Tag 20."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0009",
+   "chapter": {
+    "fr": "La reproduction sexuée",
+    "en": "Sexual reproduction",
+    "de": "Geschlechtliche Fortpflanzung"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Concernant la ploïdie des cellules de la lignée germinale, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Regarding the ploidy of germ-line cells, which statement(s) is (are) correct?",
+    "de": "Welche Aussage(n) zur Ploidie der Keimbahnzellen ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Un spermatocyte II est diploïde (2n)",
+     "en": "A secondary spermatocyte is diploid (2n)",
+     "de": "Ein Spermatozyt II ist diploid (2n)"
+    },
+    {
+     "fr": "La méiose I, réductionnelle, fait passer de 2n à n chromosomes",
+     "en": "Meiosis I, the reductional division, goes from 2n to n chromosomes",
+     "de": "Die Meiose I (Reduktionsteilung) führt von 2n zu n Chromosomen"
+    },
+    {
+     "fr": "Une spermatide possède 46 chromosomes",
+     "en": "A spermatid has 46 chromosomes",
+     "de": "Eine Spermatide besitzt 46 Chromosomen"
+    },
+    {
+     "fr": "Le globule polaire I a le même nombre de chromosomes que l’ovocyte II",
+     "en": "The first polar body has the same number of chromosomes as the secondary oocyte",
+     "de": "Der erste Polkörper hat dieselbe Chromosomenzahl wie die Oozyte II"
+    },
+    {
+     "fr": "Le zygote possède 23 paires de chromosomes",
+     "en": "The zygote has 23 pairs of chromosomes",
+     "de": "Die Zygote besitzt 23 Chromosomenpaare"
+    }
+   ],
+   "correct": [
+    1,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : il est issu de la méiose I réductionnelle, il est donc haploïde (n chromosomes à 2 chromatides).",
+     "en": "False: it comes from the reductional meiosis I, so it is haploid (n chromosomes with 2 chromatids).",
+     "de": "Falsch: Er entsteht aus der reduktionellen Meiose I und ist daher haploid (n Chromosomen mit 2 Chromatiden)."
+    },
+    {
+     "fr": "Vrai : c’est la division réductionnelle.",
+     "en": "True: that is the reductional division.",
+     "de": "Richtig: Das ist die Reduktionsteilung."
+    },
+    {
+     "fr": "Faux : elle est haploïde, 23 chromosomes, comme le futur spermatozoïde.",
+     "en": "False: it is haploid, 23 chromosomes, like the future sperm.",
+     "de": "Falsch: Sie ist haploid, 23 Chromosomen, wie das spätere Spermium."
+    },
+    {
+     "fr": "Vrai : la méiose I répartit les chromosomes : n dans l’ovocyte II, n dans le globule polaire I.",
+     "en": "True: meiosis I shares out the chromosomes: n in the secondary oocyte, n in the first polar body.",
+     "de": "Richtig: Die Meiose I verteilt die Chromosomen: n in der Oozyte II, n im ersten Polkörper."
+    },
+    {
+     "fr": "Vrai : n + n = 2n = 46 chromosomes, soit 23 paires.",
+     "en": "True: n + n = 2n = 46 chromosomes, i.e. 23 pairs.",
+     "de": "Richtig: n + n = 2n = 46 Chromosomen, also 23 Paare."
+    }
+   ],
+   "explain": {
+    "fr": "La ploïdie change à la méiose I (réductionnelle, 2n → n) ; la méiose II (équationnelle) sépare les chromatides sans changer le nombre de chromosomes. Donc tout ce qui suit la méiose I est haploïde : spermatocyte II, spermatide, spermatozoïde, ovocyte II et globules polaires. La fécondation rétablit la diploïdie (zygote 2n).",
+    "en": "Ploidy changes at meiosis I (reductional, 2n → n); meiosis II (equational) separates chromatids without changing the chromosome number. So everything after meiosis I is haploid: secondary spermatocyte, spermatid, sperm, secondary oocyte and polar bodies. Fertilisation restores diploidy (zygote 2n).",
+    "de": "Die Ploidie ändert sich in der Meiose I (Reduktion, 2n → n); die Meiose II (Äquationsteilung) trennt die Chromatiden, ohne die Chromosomenzahl zu ändern. Alles nach der Meiose I ist also haploid: Spermatozyt II, Spermatide, Spermium, Oozyte II und Polkörper. Die Befruchtung stellt die Diploidie wieder her (Zygote 2n)."
+   }
+  },
+  {
+   "id": "embryologie-fiche-01-introduction-et-fecondation-0010",
+   "chapter": {
+    "fr": "Les gonades",
+    "en": "The gonads",
+    "de": "Die Gonaden"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Concernant les gonades et leur commande, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Regarding the gonads and their control, which statement(s) is (are) correct?",
+    "de": "Welche Aussage(n) zu den Gonaden und ihrer Steuerung ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Leur fonction exocrine produit les gamètes",
+     "en": "Their exocrine function produces the gametes",
+     "de": "Ihre exokrine Funktion bildet die Gameten"
+    },
+    {
+     "fr": "Leur fonction endocrine produit les hormones sexuelles",
+     "en": "Their endocrine function produces the sex hormones",
+     "de": "Ihre endokrine Funktion bildet die Sexualhormone"
+    },
+    {
+     "fr": "L’hypothalamus sécrète la GnRH, qui stimule l’hypophyse",
+     "en": "The hypothalamus secretes GnRH, which stimulates the pituitary",
+     "de": "Der Hypothalamus schüttet GnRH aus, das die Hypophyse stimuliert"
+    },
+    {
+     "fr": "L’hypophyse sécrète la LH et la FSH, qui activent les deux fonctions de la gonade",
+     "en": "The pituitary secretes LH and FSH, which activate both functions of the gonad",
+     "de": "Die Hypophyse schüttet LH und FSH aus, die beide Funktionen der Gonade aktivieren"
+    },
+    {
+     "fr": "Les hormones sexuelles exercent un rétrocontrôle négatif sur l’axe hypothalamo-hypophysaire",
+     "en": "Sex hormones exert negative feedback on the hypothalamic–pituitary axis",
+     "de": "Sexualhormone üben eine negative Rückkopplung auf die Hypothalamus-Hypophysen-Achse aus"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Vrai : spermatozoïdes chez l’homme, ovocytes chez la femme.",
+     "en": "True: sperm in men, oocytes in women.",
+     "de": "Richtig: Spermien beim Mann, Oozyten bei der Frau."
+    },
+    {
+     "fr": "Vrai : testostérone ; œstradiol et progestérone.",
+     "en": "True: testosterone; estradiol and progesterone.",
+     "de": "Richtig: Testosteron; Östradiol und Progesteron."
+    },
+    {
+     "fr": "Vrai : la GnRH (gonadolibérine) est un peptide hypothalamique.",
+     "en": "True: GnRH (gonadoliberin) is a hypothalamic peptide.",
+     "de": "Richtig: GnRH (Gonadoliberin) ist ein Peptid des Hypothalamus."
+    },
+    {
+     "fr": "Vrai : ces stimulines activent les fonctions exocrine et endocrine.",
+     "en": "True: these stimulins activate the exocrine and endocrine functions.",
+     "de": "Richtig: Diese Stimuline aktivieren die exokrine und die endokrine Funktion."
+    },
+    {
+     "fr": "Vrai : elles inhibent la synthèse et la libération de GnRH, LH et FSH.",
+     "en": "True: they inhibit synthesis and release of GnRH, LH and FSH.",
+     "de": "Richtig: Sie hemmen Synthese und Ausschüttung von GnRH, LH und FSH."
+    }
+   ],
+   "explain": {
+    "fr": "Toutes les propositions sont exactes : c’est possible au concours, ne pas s’interdire de tout cocher. L’axe se lit de haut en bas (hypothalamus → GnRH → hypophyse → LH, FSH → gonade) et se ferme par le rétrocontrôle négatif des hormones sexuelles.",
+    "en": "All statements are correct: this happens in exams, so don’t be afraid to tick everything. The axis reads top-down (hypothalamus → GnRH → pituitary → LH, FSH → gonad) and is closed by the negative feedback of sex hormones.",
+    "de": "Alle Aussagen sind richtig: Das kommt in Prüfungen vor, also ruhig alles ankreuzen. Die Achse liest man von oben nach unten (Hypothalamus → GnRH → Hypophyse → LH, FSH → Gonade); geschlossen wird sie durch die negative Rückkopplung der Sexualhormone."
    }
   }
  ]

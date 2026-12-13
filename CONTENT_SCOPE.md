@@ -1,0 +1,41 @@
+# Content upgrade (c1) — scope and status
+
+Goal: make the drills train for the real exam, not for the app's habits.
+For every document, compared with its source course file:
+
+1. **Audit** — official QCMs against the official correction; existing errata still true.
+2. **Answer-count balance** — course-written QCMs had 3–4 correct answers out of 5 almost every time. Some true options are rewritten into classic course traps so that 0 (« aucune »), 1, 2, 3, 4 and 5 correct answers all occur. Every key change is listed BEFORE → AFTER in `audit/c1/<doc>.md`.
+3. **Exam-hard questions** — new level-3 QCMs: application, clinical reasoning, chronology, "which structure is this?".
+4. **Explanations** — bare ones ("Réponses exactes : A et C") rewritten into 2–3 sentences that teach the rule and name the trap.
+5. **Calculations** — a calc whose numbers are free gets a `gen` block (fresh numbers each time, see `tools/DRILL_SCHEMA.md`).
+
+Rules (same as Phase 2): batches ordered by need, one commit per batch ("Content batch N: …"), report after each batch, then stop and wait for "continue". Item ids are never deleted or renumbered; new items get `<doc>-0001…`. Ambiguities go to `OPEN_QUESTIONS.md`.
+Tool: `python3 tools/apply_patch.py <patch.json>` applies one document's patch, validates it and writes its audit report.
+
+Past papers (annales): to be added when the user uploads them.
+
+Status: ☐ not started · ☑ done
+
+## Batch 1 — embryologie and histologie fiches (thinnest exam subjects)
+
+| | Document | Questions before → after | Level 3 before → after | QCMs by number of correct answers (0 = « aucune ») |
+|---|---|---|---|---|
+| ☑ | `embryologie-fiche-01-introduction-et-fecondation` | 33 → 43 | 2 → 11 | 0:1 · 1:3 · 2:10 · 3:9 · 4:1 · 5:1 |
+| ☑ | `embryologie-fiche-02-1ere-semaine-de-developpement` | 19 → 27 | 1 → 8 | 0:1 · 1:3 · 2:4 · 3:7 · 4:2 |
+| ☑ | `histologie-fiche-01-methodes-d-etudes` | 25 → 33 | 1 → 5 | 0:1 · 1:2 · 2:6 · 3:5 · 4:3 |
+| ☑ | `histologie-fiche-02-epitheliums` | 38 → 45 | 3 → 7 | 0:1 · 1:3 · 2:10 · 3:11 · 4:1 |
+
+## Batch 2 — rest of histologie, méthodologie
+
+| | Document |
+|---|---|
+| ☐ | `histologie-fiche-03-tissus-conjonctifs` |
+| ☐ | `diapo-pr-presentation-hea-intro-a-l-histo-tissu-conjonctif` |
+| ☐ | `ecue-3-1-poly-de-cours-pr` |
+| ☐ | `diapo-seance-methodo-entrer-dans-la-mineure-sante-nov-2026` |
+
+## Later batches (proposed order)
+
+- Book units on embryologie and histologie (`paces-qcm-07`, `-08`, `-09`).
+- Physiology course documents and calculations (most calc items → `gen`).
+- The other 83 course documents, subject by subject, starting with those that have the fewest official QCMs.
