@@ -5245,19 +5245,30 @@
     "de": "Die Meiose I trennt Homologe, nicht Schwesterchromatiden. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une espèce a 2n = 8. Combien de chromatides compte une cellule juste après la première division de méiose ?",
-    "en": "A species has 2n = 8. How many chromatids does a cell contain just after the first meiotic division?",
-    "de": "Eine Art hat 2n = 8. Wie viele Chromatiden enthält eine Zelle direkt nach der ersten meiotischen Teilung?"
+    "fr": "Une espèce a 2n = {N}. Combien de chromatides compte une cellule juste après la première division de méiose ?",
+    "en": "A species has 2n = {N}. How many chromatids does a cell contain just after the first meiotic division?",
+    "de": "Eine Art hat 2n = {N}. Wie viele Chromatiden enthält eine Zelle direkt nach der ersten meiotischen Teilung?"
    },
    "answer": 8,
    "unit": "",
    "tol": 0,
    "steps": {
-    "fr": "La cellule reçoit n = 4 chromosomes, chacun encore formé de 2 chromatides : 4 × 2 = 8 chromatides.",
-    "en": "The cell receives n = 4 chromosomes, each still made of 2 chromatids: 4 × 2 = 8 chromatids.",
-    "de": "Die Zelle erhält n = 4 Chromosomen, jedes noch aus 2 Chromatiden: 4 × 2 = 8 Chromatiden."
+    "fr": "La cellule reçoit n = {=N/2|0} chromosomes, chacun encore formé de 2 chromatides : {=N/2|0} × 2 = {N} chromatides.",
+    "en": "The cell receives n = {=N/2|0} chromosomes, each still made of 2 chromatids: {=N/2|0} × 2 = {N} chromatids.",
+    "de": "Die Zelle erhält n = {=N/2|0} Chromosomen, jedes noch aus 2 Chromatiden: {=N/2|0} × 2 = {N} Chromatiden."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 8,
+      "min": 4,
+      "max": 46,
+      "step": 2
+     }
+    },
+    "expr": "N"
+   }
   },
   {
    "id": "paces-qcm-09-0006",
@@ -5481,9 +5492,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Mitoses, méiose I, méiose II, puis différenciation sans division.",
-    "en": "Mitoses, meiosis I, meiosis II, then differentiation without division.",
-    "de": "Mitosen, Meiose I, Meiose II, dann Differenzierung ohne Teilung."
+    "fr": "Ordre : spermatogonie (mitoses) → spermatocyte I (méiose I) → spermatocyte II (méiose II) → spermatide → spermatozoïde (spermiogenèse, différenciation sans division). Seules les deux méioses réduisent la ploïdie ; la spermiogenèse ne fait que transformer la cellule.",
+    "en": "Order: spermatogonium (mitoses) → primary spermatocyte (meiosis I) → secondary spermatocyte (meiosis II) → spermatid → spermatozoon (spermiogenesis, differentiation without division). Only the two meioses reduce ploidy; spermiogenesis only transforms the cell.",
+    "de": "Reihenfolge: Spermatogonie (Mitosen) → Spermatozyt I (Meiose I) → Spermatozyt II (Meiose II) → Spermatide → Spermium (Spermiogenese, Differenzierung ohne Teilung). Nur die beiden Meiosen verringern die Ploidie; die Spermiogenese verwandelt nur die Zelle."
    },
    "prompt": {
     "fr": "Rangez les cellules de la lignée germinale masculine dans l’ordre de leur apparition.",
@@ -5534,19 +5545,30 @@
     "de": "Die Spermiogenese fügt keine Teilung hinzu. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Combien de spermatozoïdes peut-on théoriquement obtenir à partir de 5 spermatocytes I ?",
-    "en": "How many spermatozoa can theoretically be obtained from 5 primary spermatocytes?",
-    "de": "Wie viele Spermien können theoretisch aus 5 Spermatozyten I entstehen?"
+    "fr": "Combien de spermatozoïdes peut-on théoriquement obtenir à partir de {S} spermatocytes I ?",
+    "en": "How many spermatozoa can theoretically be obtained from {S} primary spermatocytes?",
+    "de": "Wie viele Spermien können theoretisch aus {S} Spermatozyten I entstehen?"
    },
    "answer": 20,
    "unit": "",
    "tol": 0,
    "steps": {
-    "fr": "Chaque spermatocyte I donne 2 spermatocytes II puis 4 spermatides, donc 4 spermatozoïdes : 5 × 4 = 20.",
-    "en": "Each primary spermatocyte gives 2 secondary spermatocytes then 4 spermatids, hence 4 spermatozoa: 5 × 4 = 20.",
-    "de": "Jeder Spermatozyt I ergibt 2 Spermatozyten II, dann 4 Spermatiden, also 4 Spermien: 5 × 4 = 20."
+    "fr": "Chaque spermatocyte I donne 2 spermatocytes II puis 4 spermatides, donc 4 spermatozoïdes : {S} × 4 = {=4*S} (une ovogonie, elle, ne donne qu’un ovocyte).",
+    "en": "Each primary spermatocyte gives 2 secondary spermatocytes then 4 spermatids, so 4 spermatozoa: {S} × 4 = {=4*S} (an oogonium gives only one oocyte).",
+    "de": "Jeder Spermatozyt I ergibt 2 Spermatozyten II, dann 4 Spermatiden, also 4 Spermien: {S} × 4 = {=4*S} (eine Oogonie liefert nur eine Eizelle)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "S": {
+      "v": 5,
+      "min": 2,
+      "max": 50,
+      "step": 1
+     }
+    },
+    "expr": "4*S"
+   }
   },
   {
    "id": "paces-qcm-09-0011",
@@ -5559,9 +5581,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Ces marqueurs permettent de localiser un obstacle ou une glande défaillante.",
-    "en": "These markers help to locate an obstruction or a failing gland.",
-    "de": "Diese Marker helfen, ein Hindernis oder eine gestörte Drüse zu lokalisieren."
+    "fr": "Chaque glande laisse une signature dans le sperme : fructose (vésicules séminales), citrate, zinc et phosphatases acides (prostate), carnitine et α-glucosidase (épididyme). Un marqueur absent indique quelle glande est défaillante ou où se trouve un obstacle sur les voies spermatiques.",
+    "en": "Each gland leaves a signature in semen: fructose (seminal vesicles), citrate, zinc and acid phosphatases (prostate), carnitine and α-glucosidase (epididymis). A missing marker shows which gland fails or where a blockage lies along the sperm ducts.",
+    "de": "Jede Drüse hinterlässt eine Signatur im Sperma: Fructose (Bläschendrüsen), Citrat, Zink und saure Phosphatasen (Prostata), Carnitin und α-Glucosidase (Nebenhoden). Ein fehlender Marker zeigt, welche Drüse versagt oder wo ein Hindernis in den Samenwegen liegt."
    },
    "prompt": {
     "fr": "Associez chaque constituant du sperme à son origine principale.",
@@ -5630,9 +5652,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Excrétoire = obstructive ; sécrétoire = non obstructive.",
-    "en": "Excretory = obstructive; secretory = non-obstructive.",
-    "de": "Exkretorisch = obstruktiv; sekretorisch = nicht obstruktiv."
+    "fr": "Deux familles d’azoospermie : excrétoire (= obstructive), où les spermatozoïdes sont produits mais ne sortent pas (ici absence des déférents), et sécrétoire (= non obstructive), où le testicule n’en produit pas. Dans la forme obstructive, on peut souvent prélever des spermatozoïdes chirurgicalement.",
+    "en": "Two families of azoospermia: excretory (= obstructive), where sperm are made but cannot get out (here absent vasa deferentia), and secretory (= non-obstructive), where the testis does not make them. In the obstructive form, sperm can often be retrieved surgically.",
+    "de": "Zwei Formen der Azoospermie: exkretorisch (= obstruktiv), Spermien werden gebildet, gelangen aber nicht nach außen (hier fehlende Samenleiter), und sekretorisch (= nicht obstruktiv), der Hoden bildet keine. Bei der obstruktiven Form lassen sich oft chirurgisch Spermien gewinnen."
    },
    "stem": {
     "fr": "Un homme n’a aucun spermatozoïde dans son éjaculat à cause d’une absence des deux canaux déférents. Il s’agit d’une azoospermie :",
@@ -5704,19 +5726,37 @@
     "de": "Das Spermiogramm liefert eine Konzentration; sie ist mit dem Volumen zu multiplizieren. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un éjaculat de 3 mL contient 18 millions de spermatozoïdes par mL. Combien de millions de spermatozoïdes contient-il au total ?",
-    "en": "A 3 mL ejaculate contains 18 million spermatozoa per mL. How many million spermatozoa does it contain in total?",
-    "de": "Ein Ejakulat von 3 mL enthält 18 Millionen Spermien pro mL. Wie viele Millionen Spermien enthält es insgesamt?"
+    "fr": "Un éjaculat de {V} mL contient {C} millions de spermatozoïdes par mL. Combien de millions de spermatozoïdes contient-il au total ?",
+    "en": "A {V} mL ejaculate contains {C} million spermatozoa per mL. How many million spermatozoa does it contain in total?",
+    "de": "Ein Ejakulat von {V} mL enthält {C} Millionen Spermien pro mL. Wie viele Millionen Spermien enthält es insgesamt?"
    },
    "answer": 54,
    "unit": "millions",
    "tol": 0.01,
    "steps": {
-    "fr": "Nombre total = concentration × volume = 18 × 3 = 54 millions. La concentration dépasse le seuil de 15 millions/mL.",
-    "en": "Total number = concentration × volume = 18 × 3 = 54 million. The concentration is above the 15 million/mL threshold.",
-    "de": "Gesamtzahl = Konzentration × Volumen = 18 × 3 = 54 Millionen. Die Konzentration liegt über dem Grenzwert von 15 Mio./mL."
+    "fr": "Nombre total = concentration × volume = {C} × {V} = {=C*V} millions. Repère : seuil de concentration normale ≈ 15 millions/mL.",
+    "en": "Total = concentration × volume = {C} × {V} = {=C*V} million. Benchmark: normal concentration threshold ≈ 15 million/mL.",
+    "de": "Gesamtzahl = Konzentration × Volumen = {C} × {V} = {=C*V} Millionen. Richtwert: Grenze der normalen Konzentration ≈ 15 Millionen/mL."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "V": {
+      "v": 3,
+      "min": 1.5,
+      "max": 6,
+      "step": 0.5,
+      "dp": 1
+     },
+     "C": {
+      "v": 18,
+      "min": 5,
+      "max": 120,
+      "step": 1
+     }
+    },
+    "expr": "C*V"
+   }
   },
   {
    "id": "paces-qcm-09-0014",
@@ -5729,9 +5769,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Elles fournissent l’ATP du battement flagellaire.",
-    "en": "They supply the ATP for flagellar beating.",
-    "de": "Sie liefern das ATP für den Geißelschlag."
+    "fr": "Les mitochondries, enroulées en manchon dans la pièce intermédiaire, fournissent l’ATP du battement flagellaire. La pièce principale porte la gaine fibreuse, la pièce terminale n’a plus que l’axonème. Ces mitochondries paternelles sont détruites après la fécondation.",
+    "en": "The mitochondria, coiled as a sheath in the midpiece, supply the ATP for flagellar beating. The principal piece carries the fibrous sheath, the end piece only the axoneme. These paternal mitochondria are destroyed after fertilisation.",
+    "de": "Die Mitochondrien, als Manschette im Mittelstück gewickelt, liefern das ATP für den Geißelschlag. Das Hauptstück trägt die fibröse Scheide, das Endstück nur noch das Axonem. Diese väterlichen Mitochondrien werden nach der Befruchtung abgebaut."
    },
    "front": {
     "fr": "Quelles sont les trois parties du flagelle du spermatozoïde, et laquelle contient les mitochondries ?",
@@ -5755,9 +5795,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "À l’ovulation : ovocyte II en métaphase II, avec ses enveloppes.",
-    "en": "At ovulation: secondary oocyte in metaphase II, with its coats.",
-    "de": "Bei der Ovulation: Oozyte II in der Metaphase II, mit ihren Hüllen."
+    "fr": "À l’ovulation, l’ovocyte vient d’achever la méiose I (un seul globule polaire) et reste bloqué en métaphase II : 23 chromosomes à 2 chromatides sur le fuseau. Sans spermatozoïde, il n’expulse pas de 2e globule polaire et ne forme pas de pronoyau.",
+    "en": "At ovulation, the oocyte has just completed meiosis I (a single polar body) and stays arrested in metaphase II: 23 chromosomes with 2 chromatids on the spindle. Without a sperm, it expels no second polar body and forms no pronucleus.",
+    "de": "Bei der Ovulation hat die Oozyte gerade die Meiose I beendet (ein Polkörper) und bleibt in der Metaphase II arretiert: 23 Chromosomen mit 2 Chromatiden am Spindelapparat. Ohne Spermium stößt sie keinen zweiten Polkörper aus und bildet keinen Vorkern."
    },
    "stem": {
     "fr": "On recueille dans la trompe un ovocyte ovulé depuis deux heures, qui n’a rencontré aucun spermatozoïde. On y observe :",
@@ -5974,19 +6014,30 @@
     "de": "Die Lutealphase dauert stets etwa 14 Tage. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une femme a des cycles réguliers de 35 jours. Quel jour du cycle ovule-t-elle en théorie ?",
-    "en": "A woman has regular 35-day cycles. On which day of the cycle does she theoretically ovulate?",
-    "de": "Eine Frau hat regelmäßige Zyklen von 35 Tagen. An welchem Zyklustag ovuliert sie theoretisch?"
+    "fr": "Une femme a des cycles réguliers de {L} jours. Quel jour du cycle ovule-t-elle en théorie ?",
+    "en": "A woman has regular {L}-day cycles. On which day of the cycle does she theoretically ovulate?",
+    "de": "Eine Frau hat regelmäßige Zyklen von {L} Tagen. An welchem Zyklustag ovuliert sie theoretisch?"
    },
    "answer": 21,
    "unit": "",
    "tol": 0.05,
    "steps": {
-    "fr": "Jour de l’ovulation = 35 − 14 = 21.",
-    "en": "Day of ovulation = 35 − 14 = 21.",
-    "de": "Ovulationstag = 35 − 14 = 21."
+    "fr": "La phase lutéale dure environ 14 jours quelle que soit la longueur du cycle : ovulation ≈ J{L} − 14 = J{=L-14}.",
+    "en": "The luteal phase lasts about 14 days whatever the cycle length: ovulation ≈ day {L} − 14 = day {=L-14}.",
+    "de": "Die Lutealphase dauert unabhängig von der Zykluslänge etwa 14 Tage: Ovulation ≈ Tag {L} − 14 = Tag {=L-14}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "L": {
+      "v": 35,
+      "min": 24,
+      "max": 40,
+      "step": 1
+     }
+    },
+    "expr": "L-14"
+   }
   },
   {
    "id": "paces-qcm-09-0020",
@@ -5999,9 +6050,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La progestérone du corps jaune domine la seconde moitié du cycle.",
-    "en": "Corpus luteum progesterone dominates the second half of the cycle.",
-    "de": "Das Progesteron des Gelbkörpers beherrscht die zweite Zyklushälfte."
+    "fr": "La progestérone du corps jaune domine la seconde moitié du cycle : hausse thermique d’environ 0,5 °C et endomètre sécrétoire. La glaire filante et perméable et le pic de LH sont, eux, des effets de l’estradiol en fin de phase folliculaire.",
+    "en": "Progesterone from the corpus luteum dominates the second half of the cycle: a temperature rise of about 0.5 °C and a secretory endometrium. Stringy, permeable mucus and the LH surge are effects of estradiol at the end of the follicular phase.",
+    "de": "Progesteron aus dem Gelbkörper dominiert die zweite Zyklushälfte: Temperaturanstieg um etwa 0,5 °C und sekretorisches Endometrium. Spinnbarer, durchlässiger Schleim und der LH-Gipfel sind Wirkungen des Östradiols am Ende der Follikelphase."
    },
    "stem": {
     "fr": "Parmi ces effets, lesquels sont dus à la progestérone ?",
@@ -6090,9 +6141,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Deux cellules, deux hormones : Sertoli pour l’AMH, Leydig pour la testostérone.",
-    "en": "Two cells, two hormones: Sertoli for AMH, Leydig for testosterone.",
-    "de": "Zwei Zellen, zwei Hormone: Sertoli für AMH, Leydig für Testosteron."
+    "fr": "Deux cellules, deux hormones : les cellules de Sertoli sécrètent l’AMH, qui fait régresser les canaux de Müller ; les cellules de Leydig sécrètent la testostérone, qui maintient les canaux de Wolff (et, transformée en DHT, masculinise les organes génitaux externes).",
+    "en": "Two cells, two hormones: Sertoli cells secrete AMH, which makes the Müllerian ducts regress; Leydig cells secrete testosterone, which maintains the Wolffian ducts (and, converted to DHT, masculinises the external genitalia).",
+    "de": "Zwei Zellen, zwei Hormone: Sertoli-Zellen bilden AMH, das die Müller-Gänge zurückbildet; Leydig-Zellen bilden Testosteron, das die Wolff-Gänge erhält (und als DHT die äußeren Genitalien vermännlicht)."
    },
    "prompt": {
     "fr": "Associez chaque signal à son effet chez l’embryon masculin.",
@@ -6449,9 +6500,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "C’est pourquoi l’ADN mitochondrial se transmet par la mère.",
-    "en": "This is why mitochondrial DNA is transmitted by the mother.",
-    "de": "Deshalb wird die mitochondriale DNA mütterlich vererbt."
+    "fr": "Le spermatozoïde apporte son génome haploïde et son centriole proximal (qui organise le premier fuseau) ; ses mitochondries sont détruites dans l’ovocyte. C’est pourquoi l’ADN mitochondrial se transmet par la mère.",
+    "en": "The sperm brings its haploid genome and its proximal centriole (which organises the first spindle); its mitochondria are destroyed in the oocyte. This is why mitochondrial DNA is inherited from the mother.",
+    "de": "Das Spermium bringt sein haploides Genom und sein proximales Zentriol (das die erste Spindel organisiert) mit; seine Mitochondrien werden in der Oozyte abgebaut. Deshalb wird mitochondriale DNA mütterlich vererbt."
    },
    "front": {
     "fr": "Qu’apporte le spermatozoïde au zygote, et que deviennent ses mitochondries ?",
@@ -6946,9 +6997,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "La greffe est tolérée tant que le système immunitaire est immature.",
-    "en": "The graft is tolerated as long as the immune system is immature.",
-    "de": "Das Transplantat wird toleriert, solange das Immunsystem unreif ist."
+    "fr": "Les noyaux de caille, à hétérochromatine bien visible, se distinguent de ceux du poulet : des cellules de caille greffées chez un embryon de poulet peuvent donc être suivies et leur devenir cartographié (par exemple celui des crêtes neurales). La greffe est tolérée tant que le système immunitaire est immature.",
+    "en": "Quail nuclei, with clearly visible heterochromatin, stand out from chick nuclei: quail cells grafted into a chick embryo can thus be tracked and their fate mapped (for example that of neural crest cells). The graft is tolerated while the immune system is immature.",
+    "de": "Wachtelkerne mit gut sichtbarem Heterochromatin unterscheiden sich von Hühnerkernen: In einen Hühnerembryo verpflanzte Wachtelzellen lassen sich daher verfolgen und ihr Schicksal kartieren (etwa das der Neuralleisten). Das Transplantat wird toleriert, solange das Immunsystem unreif ist."
    },
    "front": {
     "fr": "À quoi servent les chimères caille–poulet ?",
@@ -6977,19 +7028,30 @@
     "de": "Wochen nach der letzten Regel = Entwicklungswochen + 2. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une grossesse est datée à 12 semaines d’aménorrhée. Quel est l’âge de l’embryon en semaines de développement ?",
-    "en": "A pregnancy is dated at 12 weeks of amenorrhoea. What is the age of the embryo in weeks of development?",
-    "de": "Eine Schwangerschaft wird auf 12 Wochen nach der letzten Regel datiert. Wie alt ist der Embryo in Entwicklungswochen?"
+    "fr": "Une grossesse est datée à {SA} semaines d’aménorrhée. Quel est l’âge de l’embryon en semaines de développement ?",
+    "en": "A pregnancy is dated at {SA} weeks of amenorrhoea. What is the age of the embryo in weeks of development?",
+    "de": "Eine Schwangerschaft wird auf {SA} Wochen nach der letzten Regel datiert. Wie alt ist der Embryo in Entwicklungswochen?"
    },
-   "answer": 10,
+   "answer": 8,
    "unit": "semaines",
    "tol": 0.01,
    "steps": {
-    "fr": "La fécondation a lieu environ 2 semaines après les dernières règles : 12 − 2 = 10 semaines.",
-    "en": "Fertilisation occurs about 2 weeks after the last period: 12 − 2 = 10 weeks.",
-    "de": "Die Befruchtung erfolgt etwa 2 Wochen nach der letzten Regel: 12 − 2 = 10 Wochen."
+    "fr": "La fécondation a lieu environ 2 semaines après les dernières règles : {SA} − 2 = {=SA-2} semaines.",
+    "en": "Fertilisation occurs about 2 weeks after the last period: {SA} − 2 = {=SA-2} weeks.",
+    "de": "Die Befruchtung erfolgt etwa 2 Wochen nach der letzten Regel: {SA} − 2 = {=SA-2} Wochen."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "SA": {
+      "v": 10,
+      "min": 4,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "SA-2"
+   }
   },
   {
    "id": "paces-qcm-09-0040",
@@ -7376,9 +7438,9 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "La sécurine retient la séparase ; sa destruction lance l’anaphase.",
-    "en": "Securin holds separase back; its destruction launches anaphase.",
-    "de": "Securin hält die Separase zurück; sein Abbau startet die Anaphase."
+    "fr": "Quand tous les kinétochores sont attachés, l’APC/C (activé par Cdc20) marque la sécurine pour sa destruction par le protéasome ; la séparase libérée coupe la cohésine qui retenait les chromatides sœurs, et l’anaphase commence.",
+    "en": "Once all kinetochores are attached, the APC/C (activated by Cdc20) tags securin for destruction by the proteasome; freed separase cleaves the cohesin holding sister chromatids together, and anaphase begins.",
+    "de": "Sind alle Kinetochore angeheftet, markiert der APC/C (aktiviert durch Cdc20) Securin zum Abbau im Proteasom; die freigesetzte Separase schneidet das Cohesin, das die Schwesterchromatiden zusammenhielt, und die Anaphase beginnt."
    },
    "prompt": {
     "fr": "Rangez les étapes qui déclenchent la séparation des chromatides sœurs.",
@@ -7424,9 +7486,9 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Voie mitochondriale : Bax, cytochrome c, apoptosome, caspase 9, caspase 3.",
-    "en": "Mitochondrial pathway: Bax, cytochrome c, apoptosome, caspase 9, caspase 3.",
-    "de": "Mitochondrialer Weg: Bax, Cytochrom c, Apoptosom, Caspase 9, Caspase 3."
+    "fr": "Voie mitochondriale, dans l’ordre : Bax perméabilise la membrane mitochondriale externe, le cytochrome c sort et forme l’apoptosome avec Apaf-1, qui active la caspase 9 (initiatrice), puis la caspase 3 (exécutrice). Bcl-2 s’oppose à Bax et protège la cellule.",
+    "en": "Mitochondrial pathway, in order: Bax permeabilises the outer mitochondrial membrane, cytochrome c leaks out and forms the apoptosome with Apaf-1, which activates caspase 9 (initiator), then caspase 3 (executioner). Bcl-2 opposes Bax and protects the cell.",
+    "de": "Mitochondrialer Weg, der Reihe nach: Bax permeabilisiert die äußere Mitochondrienmembran, Cytochrom c tritt aus und bildet mit Apaf-1 das Apoptosom, das Caspase 9 (Initiator) und dann Caspase 3 (Effektor) aktiviert. Bcl-2 wirkt Bax entgegen und schützt die Zelle."
    },
    "prompt": {
     "fr": "Associez chaque protéine à son rôle dans l’apoptose.",
@@ -7990,9 +8052,9 @@
    "level": 1,
    "source": "gen",
    "explain": {
-    "fr": "Les ribosomes, riches en ARN, fixent les colorants basiques.",
-    "en": "Ribosomes, rich in RNA, bind basic dyes.",
-    "de": "Die RNA-reichen Ribosomen binden basische Farbstoffe."
+    "fr": "Le cytoplasme du plasmocyte est plein de RE granuleux : ses ribosomes, riches en ARN (acide), fixent les colorants basiques, d’où la basophilie. Le noyau excentré en « rayons de roue » et l’arc clair (Golgi) près du noyau complètent le portrait de cette usine à anticorps.",
+    "en": "The plasma cell’s cytoplasm is full of rough ER: its RNA-rich (acidic) ribosomes bind basic dyes, hence basophilia. The eccentric “cartwheel” nucleus and the pale arc (Golgi) next to it complete the picture of this antibody factory.",
+    "de": "Das Zytoplasma der Plasmazelle ist voller rauem ER: Seine RNA-reichen (sauren) Ribosomen binden basische Farbstoffe, daher die Basophilie. Der exzentrische „Radspeichen“-Kern und der helle Hof (Golgi) daneben vervollständigen das Bild dieser Antikörperfabrik."
    },
    "front": {
     "fr": "Sur une coupe de chorion intestinal, une cellule ovoïde a un noyau excentré à chromatine « en rayons de roue » et un cytoplasme très basophile. Quelle est cette cellule, d’où vient-elle et que fabrique-t-elle ?",
@@ -8677,6 +8739,243 @@
     "fr": "Nœud de Hensen = organisateur des amniotes : il donne la notochorde, la plaque préchordale et une partie de l’entoblaste, pas le système nerveux périphérique.",
     "en": "Hensen’s node = the amniote organiser: it gives the notochord, the prechordal plate and part of the endoderm, not the peripheral nervous system.",
     "de": "Hensen-Knoten = Organisator der Amnioten: Er liefert Chorda, Prächordalplatte und einen Teil des Entoderms, nicht das periphere Nervensystem."
+   }
+  },
+  {
+   "id": "paces-qcm-09-0069",
+   "chapter": {
+    "fr": "Testicule, spermatogenèse et sperme",
+    "en": "Testis, spermatogenesis and semen",
+    "de": "Hoden, Spermatogenese und Ejakulat"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Concernant la spermatogenèse humaine, laquelle (lesquelles) des propositions suivantes est (sont) exacte(s) ?",
+    "en": "Regarding human spermatogenesis, which of the following statements is (are) correct?",
+    "de": "Welche der folgenden Aussagen zur menschlichen Spermatogenese ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Un spermatocyte I donne un seul spermatozoïde et trois globules polaires",
+     "en": "A primary spermatocyte gives a single sperm and three polar bodies",
+     "de": "Ein Spermatozyt I ergibt ein Spermium und drei Polkörper"
+    },
+    {
+     "fr": "Les spermatides se divisent encore une fois avant de devenir des spermatozoïdes",
+     "en": "Spermatids divide once more before becoming sperm",
+     "de": "Spermatiden teilen sich noch einmal, bevor sie zu Spermien werden"
+    },
+    {
+     "fr": "Les mitochondries du spermatozoïde sont situées dans la pièce principale",
+     "en": "The sperm’s mitochondria are located in the principal piece",
+     "de": "Die Mitochondrien des Spermiums liegen im Hauptstück"
+    },
+    {
+     "fr": "Les cellules de Leydig sécrètent l’AMH",
+     "en": "Leydig cells secrete AMH",
+     "de": "Leydig-Zellen bilden AMH"
+    },
+    {
+     "fr": "Aucune des propositions ci-dessus n’est exacte",
+     "en": "None of the statements above is correct",
+     "de": "Keine der obigen Aussagen ist richtig"
+    }
+   ],
+   "correct": [
+    4
+   ],
+   "why": [
+    {
+     "fr": "Faux : c’est le schéma de l’ovogenèse ; un spermatocyte I donne quatre spermatozoïdes.",
+     "en": "False: that is the pattern of oogenesis; a primary spermatocyte gives four sperm.",
+     "de": "Falsch: Das ist das Schema der Oogenese; ein Spermatozyt I ergibt vier Spermien."
+    },
+    {
+     "fr": "Faux : la spermiogenèse est une différenciation sans division.",
+     "en": "False: spermiogenesis is differentiation without division.",
+     "de": "Falsch: Die Spermiogenese ist Differenzierung ohne Teilung."
+    },
+    {
+     "fr": "Faux : elles forment un manchon dans la pièce INTERMÉDIAIRE.",
+     "en": "False: they form a sheath in the MIDPIECE.",
+     "de": "Falsch: Sie bilden eine Manschette im MITTELSTÜCK."
+    },
+    {
+     "fr": "Faux : l’AMH vient des cellules de Sertoli ; Leydig sécrète la testostérone.",
+     "en": "False: AMH comes from Sertoli cells; Leydig secretes testosterone.",
+     "de": "Falsch: AMH stammt aus Sertoli-Zellen; Leydig bildet Testosteron."
+    },
+    {
+     "fr": "Vrai : les quatre propositions précédentes sont fausses.",
+     "en": "True: the four previous statements are false.",
+     "de": "Richtig: Die vier vorherigen Aussagen sind falsch."
+    }
+   ],
+   "explain": {
+    "fr": "Les pièges mélangent spermatogenèse et ovogenèse : un spermatocyte I → 4 spermatozoïdes, un ovocyte I → 1 ovocyte + globules polaires. Retenir aussi : spermiogenèse sans division, mitochondries dans la pièce intermédiaire, Sertoli = AMH (et soutien), Leydig = testostérone.",
+    "en": "The traps mix spermatogenesis and oogenesis: one primary spermatocyte → 4 sperm, one primary oocyte → 1 oocyte + polar bodies. Also remember: spermiogenesis without division, mitochondria in the midpiece, Sertoli = AMH (and support), Leydig = testosterone.",
+    "de": "Die Fallen vermischen Spermatogenese und Oogenese: ein Spermatozyt I → 4 Spermien, eine Oozyte I → 1 Eizelle + Polkörper. Außerdem: Spermiogenese ohne Teilung, Mitochondrien im Mittelstück, Sertoli = AMH (und Stütze), Leydig = Testosteron."
+   }
+  },
+  {
+   "id": "paces-qcm-09-0070",
+   "chapter": {
+    "fr": "Hormones, cycle féminin et différenciation sexuelle",
+    "en": "Hormones, the female cycle and sexual differentiation",
+    "de": "Hormone, weiblicher Zyklus und Geschlechtsdifferenzierung"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "stem": {
+    "fr": "Une femme a des cycles réguliers de 30 jours. Quel est le jour le plus probable de son ovulation ?",
+    "en": "A woman has regular 30-day cycles. What is the most likely day of her ovulation?",
+    "de": "Eine Frau hat regelmäßige 30-Tage-Zyklen. An welchem Tag ovuliert sie am wahrscheinlichsten?"
+   },
+   "options": [
+    {
+     "fr": "Vers J16",
+     "en": "Around day 16",
+     "de": "Um Tag 16"
+    },
+    {
+     "fr": "Vers J14, comme dans tout cycle",
+     "en": "Around day 14, as in every cycle",
+     "de": "Um Tag 14, wie in jedem Zyklus"
+    },
+    {
+     "fr": "Vers J15, au milieu exact du cycle",
+     "en": "Around day 15, the exact middle of the cycle",
+     "de": "Um Tag 15, genau in der Zyklusmitte"
+    },
+    {
+     "fr": "Vers J20, au moment de la fenêtre d’implantation",
+     "en": "Around day 20, at the implantation window",
+     "de": "Um Tag 20, zum Implantationsfenster"
+    },
+    {
+     "fr": "Vers J30, juste avant les règles",
+     "en": "Around day 30, just before menstruation",
+     "de": "Um Tag 30, kurz vor der Regel"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Vrai : 30 − 14 = 16, car la phase lutéale dure environ 14 jours.",
+     "en": "True: 30 − 14 = 16, because the luteal phase lasts about 14 days.",
+     "de": "Richtig: 30 − 14 = 16, weil die Lutealphase etwa 14 Tage dauert."
+    },
+    {
+     "fr": "Faux : J14 ne vaut que pour un cycle de 28 jours.",
+     "en": "False: day 14 applies only to a 28-day cycle.",
+     "de": "Falsch: Tag 14 gilt nur für einen 28-Tage-Zyklus."
+    },
+    {
+     "fr": "Faux : ce n’est pas le milieu qui compte mais la fin, fixe, de la phase lutéale.",
+     "en": "False: what counts is not the middle but the fixed length of the luteal phase.",
+     "de": "Falsch: Entscheidend ist nicht die Mitte, sondern die feste Dauer der Lutealphase."
+    },
+    {
+     "fr": "Faux : la fenêtre d’implantation se situe environ 6 à 7 jours après l’ovulation.",
+     "en": "False: the implantation window is about 6 to 7 days after ovulation.",
+     "de": "Falsch: Das Implantationsfenster liegt etwa 6 bis 7 Tage nach der Ovulation."
+    },
+    {
+     "fr": "Faux : la fin du cycle correspond à la chute hormonale qui précède les règles.",
+     "en": "False: the end of the cycle is the hormonal fall before menstruation.",
+     "de": "Falsch: Das Zyklusende ist der Hormonabfall vor der Regel."
+    }
+   ],
+   "explain": {
+    "fr": "La longueur du cycle varie surtout par la phase FOLLICULAIRE ; la phase lutéale, liée à la durée de vie du corps jaune, reste d’environ 14 jours. On compte donc à rebours : ovulation ≈ durée du cycle − 14.",
+    "en": "Cycle length varies mainly through the FOLLICULAR phase; the luteal phase, tied to the corpus luteum’s lifespan, stays about 14 days. So count backwards: ovulation ≈ cycle length − 14.",
+    "de": "Die Zykluslänge schwankt vor allem in der FOLLIKELphase; die Lutealphase, an die Lebensdauer des Gelbkörpers gebunden, bleibt bei etwa 14 Tagen. Man rechnet also rückwärts: Ovulation ≈ Zykluslänge − 14."
+   }
+  },
+  {
+   "id": "paces-qcm-09-0071",
+   "chapter": {
+    "fr": "La fécondation",
+    "en": "Fertilisation",
+    "de": "Die Befruchtung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "stem": {
+    "fr": "Juste après la pénétration du spermatozoïde dans l’ovocyte II, quelle(s) proposition(s) est (sont) exacte(s) ?",
+    "en": "Just after sperm entry into the secondary oocyte, which statement(s) is (are) correct?",
+    "de": "Direkt nach dem Eindringen des Spermiums in die Oozyte II: Welche Aussage(n) ist (sind) richtig?"
+   },
+   "options": [
+    {
+     "fr": "Des oscillations de calcium parcourent l’ovocyte",
+     "en": "Calcium oscillations sweep through the oocyte",
+     "de": "Calciumoszillationen durchlaufen die Oozyte"
+    },
+    {
+     "fr": "La réaction corticale modifie la zone pellucide, ce qui bloque la polyspermie",
+     "en": "The cortical reaction modifies the zona pellucida, blocking polyspermy",
+     "de": "Die Kortikalreaktion verändert die Zona pellucida und blockiert so die Polyspermie"
+    },
+    {
+     "fr": "L’ovocyte achève sa méiose II et expulse le 2e globule polaire",
+     "en": "The oocyte completes meiosis II and expels the second polar body",
+     "de": "Die Oozyte beendet die Meiose II und stößt den zweiten Polkörper aus"
+    },
+    {
+     "fr": "Le centriole proximal du spermatozoïde participe à l’organisation du premier fuseau",
+     "en": "The sperm’s proximal centriole helps organise the first spindle",
+     "de": "Das proximale Zentriol des Spermiums hilft beim Aufbau der ersten Spindel"
+    },
+    {
+     "fr": "Les mitochondries du spermatozoïde sont conservées et transmises à l’embryon",
+     "en": "The sperm’s mitochondria are kept and passed on to the embryo",
+     "de": "Die Mitochondrien des Spermiums bleiben erhalten und gehen auf den Embryo über"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Vrai : c’est le premier signal de l’activation ovocytaire.",
+     "en": "True: this is the first signal of oocyte activation.",
+     "de": "Richtig: Das ist das erste Signal der Oozytenaktivierung."
+    },
+    {
+     "fr": "Vrai : exocytose des granules corticaux.",
+     "en": "True: exocytosis of cortical granules.",
+     "de": "Richtig: Exozytose der Kortikalgranula."
+    },
+    {
+     "fr": "Vrai : la méiose II, bloquée en métaphase, reprend grâce à l’activation.",
+     "en": "True: meiosis II, arrested in metaphase, resumes thanks to activation.",
+     "de": "Richtig: Die in der Metaphase arretierte Meiose II setzt dank der Aktivierung wieder ein."
+    },
+    {
+     "fr": "Vrai : chez l’humain, le centrosome du zygote vient du spermatozoïde.",
+     "en": "True: in humans, the zygote’s centrosome comes from the sperm.",
+     "de": "Richtig: Beim Menschen stammt das Zentrosom der Zygote vom Spermium."
+    },
+    {
+     "fr": "Faux : elles sont détruites ; l’ADN mitochondrial est d’origine maternelle.",
+     "en": "False: they are destroyed; mitochondrial DNA is maternal.",
+     "de": "Falsch: Sie werden abgebaut; mitochondriale DNA ist mütterlich."
+    }
+   ],
+   "explain": {
+    "fr": "L’activation ovocytaire enchaîne : oscillations calciques → réaction corticale (blocage de la polyspermie) → fin de la méiose II (2e globule polaire) → formation des pronoyaux. Le spermatozoïde apporte son génome et son centriole, mais pas ses mitochondries.",
+    "en": "Oocyte activation runs: calcium oscillations → cortical reaction (polyspermy block) → end of meiosis II (second polar body) → pronucleus formation. The sperm brings its genome and centriole, but not its mitochondria.",
+    "de": "Die Oozytenaktivierung läuft ab: Calciumoszillationen → Kortikalreaktion (Polyspermieblock) → Ende der Meiose II (zweiter Polkörper) → Bildung der Vorkerne. Das Spermium bringt Genom und Zentriol mit, aber nicht seine Mitochondrien."
    }
   }
  ]

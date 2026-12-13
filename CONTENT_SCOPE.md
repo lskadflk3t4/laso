@@ -36,8 +36,17 @@ Status: ☐ not started · ☑ done
 
 Found in the méthodologie diapo: the faculty's marking (1 / 0,7 / 0,1 / 0) and the format of each paper. The mock exam used 1 / 0,5 / 0,2: fixed, and each official paper is now a one-tap preset.
 
+## Batch 3 — embryologie / histologie book units (Toute la PACES en QCM)
+
+The book file is not in Drive: these units were already audited against it in Phase 1, so every QCM key was re-solved independently (no disagreement).
+
+| | Document | Questions before → after | Level 3 before → after | QCMs by number of correct answers (0 = « aucune ») |
+|---|---|---|---|---|
+| ☑ | `paces-qcm-07` | 52 → 56 | 4 → 7 | 0:1 · 1:3 · 2:13 · 3:15 · 4:1 |
+| ☑ | `paces-qcm-08` | 42 → 46 | 7 → 9 | 0:1 · 1:3 · 2:8 · 3:14 · 4:1 |
+| ☑ | `paces-qcm-09` | 68 → 71 | 10 → 12 | 0:1 · 1:2 · 2:24 · 3:5 · 4:1 |
+
 ## Later batches (proposed order)
 
-- Book units on embryologie and histologie (`paces-qcm-07`, `-08`, `-09`).
-- Physiology course documents and calculations (most calc items → `gen`).
-- The other 83 course documents, subject by subject, starting with those that have the fewest official QCMs.
+- Physiology book units: convert the calculations to fresh numbers (most of the ~1,200 fixed-number calcs), ~10 units per batch.
+- The other course documents, subject by subject, starting with those that have the fewest official QCMs.
