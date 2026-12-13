@@ -27,12 +27,14 @@ Status: ☐ not started · ☑ done
 
 ## Batch 2 — rest of histologie, méthodologie
 
-| | Document |
-|---|---|
-| ☐ | `histologie-fiche-03-tissus-conjonctifs` |
-| ☐ | `diapo-pr-presentation-hea-intro-a-l-histo-tissu-conjonctif` |
-| ☐ | `ecue-3-1-poly-de-cours-pr` |
-| ☐ | `diapo-seance-methodo-entrer-dans-la-mineure-sante-nov-2026` |
+| | Document | Questions before → after | Level 3 before → after | QCMs by number of correct answers (0 = « aucune ») |
+|---|---|---|---|---|
+| ☑ | `histologie-fiche-03-tissus-conjonctifs` | 42 → 48 | 4 → 9 | 0:1 · 1:3 · 2:10 · 3:6 · 4:4 |
+| ☑ | `diapo-pr-presentation-hea-intro-a-l-histo-tissu-conjonctif` | 18 → 23 | 0 → 2 | 0:1 · 1:2 · 2:4 · 3:2 · 4:2 · 5:1 |
+| ☑ | `ecue-3-1-poly-de-cours-pr` | 24 → 29 | 0 → 2 | 0:1 · 1:2 · 2:5 · 3:4 · 4:1 · 5:1 |
+| ☑ | `diapo-seance-methodo-entrer-dans-la-mineure-sante-nov-2026` | 31 → 36 | 0 → 1 | 0:1 · 1:4 · 2:3 · 3:5 |
+
+Found in the méthodologie diapo: the faculty's marking (1 / 0,7 / 0,1 / 0) and the format of each paper. The mock exam used 1 / 0,5 / 0,2: fixed, and each official paper is now a one-tap preset.
 
 ## Later batches (proposed order)
 
