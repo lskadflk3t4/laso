@@ -3471,24 +3471,42 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Penser à convertir le volume en m³ (8 L = 0,008 m³) pour obtenir des pascals. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
-    "en": "Remember to convert the volume to m³ (8 L = 0.008 m³) to get pascals. Original numerical example; answer calculated from the course (no answer key in the book).",
-    "de": "Das Volumen in m³ umrechnen (8 L = 0,008 m³), um Pascal zu erhalten. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
+    "fr": "Penser à convertir le volume en m³ ({Vl} L = {=Vl/1000} m³) pour obtenir des pascals. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
+    "en": "Remember to convert the volume to m³ ({Vl} L = {=Vl/1000} m³) to get pascals. Original numerical example; answer calculated from the course (no answer key in the book).",
+    "de": "Das Volumen in m³ umrechnen ({Vl} L = {=Vl/1000} m³), um Pascal zu erhalten. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "0,40 mol de gaz parfait sont enfermées dans 8 L à 310 K. Quelle est la pression en kPa ? (R = 8,31 J·K⁻¹·mol⁻¹)",
-    "en": "0.40 mol of ideal gas is enclosed in 8 L at 310 K. What is the pressure in kPa? (R = 8.31 J·K⁻¹·mol⁻¹)",
-    "de": "0,40 mol ideales Gas befinden sich in 8 L bei 310 K. Wie hoch ist der Druck in kPa? (R = 8,31 J·K⁻¹·mol⁻¹)"
+    "fr": "{n} mol de gaz parfait sont enfermées dans {Vl} L à 310 K. Quelle est la pression en kPa ? (R = 8,31 J·K⁻¹·mol⁻¹)",
+    "en": "{n} mol of ideal gas is enclosed in {Vl} L at 310 K. What is the pressure in kPa? (R = 8.31 J·K⁻¹·mol⁻¹)",
+    "de": "{n} mol ideales Gas befinden sich in {Vl} L bei 310 K. Wie hoch ist der Druck in kPa? (R = 8,31 J·K⁻¹·mol⁻¹)"
    },
    "answer": 128.8,
    "unit": "kPa",
    "tol": 0.02,
    "steps": {
-    "fr": "P = nRT/V = 0,40 × 8,31 × 310 / 0,008 m³ = 128 800 Pa ≈ 129 kPa.",
-    "en": "P = nRT/V = 0.40 × 8.31 × 310 / 0.008 m³ = 128,800 Pa ≈ 129 kPa.",
-    "de": "P = nRT/V = 0,40 × 8,31 × 310 / 0,008 m³ = 128 800 Pa ≈ 129 kPa."
+    "fr": "P = nRT/V = {n} × 8,31 × 310 / {=Vl/1000} m³ = {=n*8.31*310*1000/Vl} Pa ≈ {=n*8.31*310/Vl} kPa.",
+    "en": "P = nRT/V = {n} × 8.31 × 310 / {=Vl/1000} m³ = {=n*8.31*310*1000/Vl} Pa ≈ {=n*8.31*310/Vl} kPa.",
+    "de": "P = nRT/V = {n} × 8,31 × 310 / {=Vl/1000} m³ = {=n*8.31*310*1000/Vl} Pa ≈ {=n*8.31*310/Vl} kPa."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 0.4,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05,
+      "dp": 2
+     },
+     "Vl": {
+      "v": 8,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "n*8.31*310/Vl"
+   }
   },
   {
    "id": "biophysique-01-0006",
@@ -3656,19 +3674,36 @@
     "de": "Jedes dissoziierte Molekül liefert zwei Teilchen statt einem. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On dissout 80 mmol d’un acide faible AH, dissocié à 25 %. Combien de mOsm la solution contient-elle ?",
-    "en": "80 mmol of a weak acid AH, 25% dissociated, are dissolved. How many mOsm does the solution contain?",
-    "de": "80 mmol einer schwachen Säure AH, zu 25 % dissoziiert, werden gelöst. Wie viele mOsm enthält die Lösung?"
+    "fr": "On dissout {n} mmol d’un acide faible AH, dissocié à {a} %. Combien de mOsm la solution contient-elle ?",
+    "en": "{n} mmol of a weak acid AH, {a}% dissociated, are dissolved. How many mOsm does the solution contain?",
+    "de": "{n} mmol einer schwachen Säure AH, zu {a} % dissoziiert, werden gelöst. Wie viele mOsm enthält die Lösung?"
    },
    "answer": 100,
    "unit": "mOsm",
    "tol": 0.01,
    "steps": {
-    "fr": "20 mmol se dissocient → 20 A⁻ + 20 H⁺ ; reste 60 AH. Total = 60 + 20 + 20 = 100 mOsm = 80 × (1 + 0,25).",
-    "en": "20 mmol dissociate → 20 A⁻ + 20 H⁺; 60 AH remain. Total = 60 + 20 + 20 = 100 mOsm = 80 × (1 + 0.25).",
-    "de": "20 mmol dissoziieren → 20 A⁻ + 20 H⁺; 60 AH bleiben. Summe = 60 + 20 + 20 = 100 mOsm = 80 × (1 + 0,25)."
+    "fr": "{=n*a/100} mmol se dissocient → {=n*a/100} A⁻ + {=n*a/100} H⁺ ; reste {=n*(1-a/100)} AH. Total = {=n*(1-a/100)} + {=n*a/100} + {=n*a/100} = {=n*(1+a/100)} mOsm = {n} × (1 + {=a/100}).",
+    "en": "{=n*a/100} mmol dissociate → {=n*a/100} A⁻ + {=n*a/100} H⁺; {=n*(1-a/100)} AH remain. Total = {=n*(1-a/100)} + {=n*a/100} + {=n*a/100} = {=n*(1+a/100)} mOsm = {n} × (1 + {=a/100}).",
+    "de": "{=n*a/100} mmol dissoziieren → {=n*a/100} A⁻ + {=n*a/100} H⁺; {=n*(1-a/100)} AH bleiben. Summe = {=n*(1-a/100)} + {=n*a/100} + {=n*a/100} = {=n*(1+a/100)} mOsm = {n} × (1 + {=a/100})."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 80,
+      "min": 20,
+      "max": 200,
+      "step": 10
+     },
+     "a": {
+      "v": 25,
+      "min": 5,
+      "max": 60,
+      "step": 5
+     }
+    },
+    "expr": "n*(1+a/100)"
+   }
   },
   {
    "id": "biophysique-01-0011",
@@ -3755,19 +3790,31 @@
     "de": "Selbst eine physiologische Lösung besteht zu über 99 % aus Wassermolekülen. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On dissout 0,30 mol de solutés (en osmoles) dans 1 kg d’eau (55,6 mol). Quelle est la fraction molaire de l’eau, en % ?",
-    "en": "0.30 mol of solutes (in osmoles) are dissolved in 1 kg of water (55.6 mol). What is the mole fraction of water, in %?",
-    "de": "0,30 mol gelöste Stoffe (in Osmolen) werden in 1 kg Wasser (55,6 mol) gelöst. Wie groß ist der Stoffmengenanteil des Wassers in %?"
+    "fr": "On dissout {s} mol de solutés (en osmoles) dans 1 kg d’eau (55,6 mol). Quelle est la fraction molaire de l’eau, en % ?",
+    "en": "{s} mol of solutes (in osmoles) are dissolved in 1 kg of water (55.6 mol). What is the mole fraction of water, in %?",
+    "de": "{s} mol gelöste Stoffe (in Osmolen) werden in 1 kg Wasser (55,6 mol) gelöst. Wie groß ist der Stoffmengenanteil des Wassers in %?"
    },
    "answer": 99.46,
    "unit": "%",
    "tol": 0.0003,
    "steps": {
-    "fr": "fH₂O = 55,6 / (55,6 + 0,30) = 55,6 / 55,9 ≈ 0,9946 soit 99,46 %.",
-    "en": "fH₂O = 55.6 / (55.6 + 0.30) = 55.6 / 55.9 ≈ 0.9946, i.e. 99.46%.",
-    "de": "fH₂O = 55,6 / (55,6 + 0,30) = 55,6 / 55,9 ≈ 0,9946, also 99,46 %."
+    "fr": "fH₂O = 55,6 / (55,6 + {s}) = 55,6 / {=55.6+s} ≈ {=55.6/(55.6+s)} soit {=100*55.6/(55.6+s)} %.",
+    "en": "fH₂O = 55.6 / (55.6 + {s}) = 55.6 / {=55.6+s} ≈ {=55.6/(55.6+s)}, i.e. {=100*55.6/(55.6+s)}%.",
+    "de": "fH₂O = 55,6 / (55,6 + {s}) = 55,6 / {=55.6+s} ≈ {=55.6/(55.6+s)}, also {=100*55.6/(55.6+s)} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "s": {
+      "v": 0.3,
+      "min": 0.05,
+      "max": 0.5,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "100*55.6/(55.6+s)"
+   }
   },
   {
    "id": "biophysique-01-0013",
@@ -3851,24 +3898,42 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On vise une concentration par volume de solution, donc on complète qsp 75 mL (et non pas 75 mL d’eau). Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
-    "en": "The target is a concentration per volume of solution, so you make up to 75 mL (not add 75 mL of water). Original numerical example; answer calculated from the course (no answer key in the book).",
-    "de": "Ziel ist eine Konzentration pro Lösungsvolumen, also ad 75 mL auffüllen (nicht 75 mL Wasser zugeben). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
+    "fr": "On vise une concentration par volume de solution, donc on complète qsp {=5000*g/d} mL (et non pas {=5000*g/d} mL d’eau). Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
+    "en": "The target is a concentration per volume of solution, so you make up to {=5000*g/d} mL (not add {=5000*g/d} mL of water). Original numerical example; answer calculated from the course (no answer key in the book).",
+    "de": "Ziel ist eine Konzentration pro Lösungsvolumen, also ad {=5000*g/d} mL auffüllen (nicht {=5000*g/d} mL Wasser zugeben). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un flacon contient 3 g d’antibiotique en poudre. Le sirop doit apporter 200 mg par cuillère de 5 mL. Jusqu’à quel volume de solution faut-il compléter (mL) ?",
-    "en": "A bottle contains 3 g of antibiotic powder. The syrup must deliver 200 mg per 5 mL spoon. To what volume of solution must it be made up (mL)?",
-    "de": "Eine Flasche enthält 3 g Antibiotikapulver. Der Sirup soll 200 mg pro 5-mL-Löffel liefern. Auf welches Lösungsvolumen ist aufzufüllen (mL)?"
+    "fr": "Un flacon contient {g} g d’antibiotique en poudre. Le sirop doit apporter {d} mg par cuillère de 5 mL. Jusqu’à quel volume de solution faut-il compléter (mL) ?",
+    "en": "A bottle contains {g} g of antibiotic powder. The syrup must deliver {d} mg per 5 mL spoon. To what volume of solution must it be made up (mL)?",
+    "de": "Eine Flasche enthält {g} g Antibiotikapulver. Der Sirup soll {d} mg pro 5-mL-Löffel liefern. Auf welches Lösungsvolumen ist aufzufüllen (mL)?"
    },
    "answer": 75,
    "unit": "mL",
    "tol": 0.01,
    "steps": {
-    "fr": "200 mg/5 mL = 40 mg/mL ; 3000 mg / 40 mg/mL = 75 mL de solution.",
-    "en": "200 mg/5 mL = 40 mg/mL; 3000 mg / 40 mg/mL = 75 mL of solution.",
-    "de": "200 mg/5 mL = 40 mg/mL; 3000 mg / 40 mg/mL = 75 mL Lösung."
+    "fr": "{d} mg/5 mL = {=d/5} mg/mL ; {=1000*g} mg / {=d/5} mg/mL = {=5000*g/d} mL de solution.",
+    "en": "{d} mg/5 mL = {=d/5} mg/mL; {=1000*g} mg / {=d/5} mg/mL = {=5000*g/d} mL of solution.",
+    "de": "{d} mg/5 mL = {=d/5} mg/mL; {=1000*g} mg / {=d/5} mg/mL = {=5000*g/d} mL Lösung."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 3,
+      "min": 1,
+      "max": 10,
+      "step": 0.5
+     },
+     "d": {
+      "v": 200,
+      "min": 50,
+      "max": 500,
+      "step": 25
+     }
+    },
+    "expr": "5000*g/d",
+    "if": "300-5000*g/d"
+   }
   },
   {
    "id": "biophysique-01-0015",
@@ -3950,19 +4015,36 @@
     "de": "Im Plasma ist die Molalität immer höher als die Molarität, da φ < 1. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Protidémie 75 g/L, natrémie 139 mmol/L. Estimez la concentration molale du sodium (mmol/L d’eau).",
-    "en": "Plasma protein 75 g/L, plasma sodium 139 mmol/L. Estimate the molal sodium concentration (mmol/L water).",
-    "de": "Plasmaprotein 75 g/L, Natriämie 139 mmol/L. Schätzen Sie die molale Natriumkonzentration (mmol/L Wasser)."
+    "fr": "Protidémie {p} g/L, natrémie {Na} mmol/L. Estimez la concentration molale du sodium (mmol/L d’eau).",
+    "en": "Plasma protein {p} g/L, plasma sodium {Na} mmol/L. Estimate the molal sodium concentration (mmol/L water).",
+    "de": "Plasmaprotein {p} g/L, Natriämie {Na} mmol/L. Schätzen Sie die molale Natriumkonzentration (mmol/L Wasser)."
    },
    "answer": 150.3,
    "unit": "mmol/L H₂O",
    "tol": 0.01,
    "steps": {
-    "fr": "φ = 1 − 0,001 × 75 = 0,925 ; molalité = 139 / 0,925 ≈ 150,3 mmol/L d’eau.",
-    "en": "φ = 1 − 0.001 × 75 = 0.925; molality = 139 / 0.925 ≈ 150.3 mmol/L water.",
-    "de": "φ = 1 − 0,001 × 75 = 0,925; Molalität = 139 / 0,925 ≈ 150,3 mmol/L Wasser."
+    "fr": "φ = 1 − 0,001 × {p} = {=1-0.001*p} ; molalité = {Na} / {=1-0.001*p} ≈ {=Na/(1-0.001*p)} mmol/L d’eau.",
+    "en": "φ = 1 − 0.001 × {p} = {=1-0.001*p}; molality = {Na} / {=1-0.001*p} ≈ {=Na/(1-0.001*p)} mmol/L water.",
+    "de": "φ = 1 − 0,001 × {p} = {=1-0.001*p}; Molalität = {Na} / {=1-0.001*p} ≈ {=Na/(1-0.001*p)} mmol/L Wasser."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "p": {
+      "v": 75,
+      "min": 50,
+      "max": 100,
+      "step": 1
+     },
+     "Na": {
+      "v": 139,
+      "min": 120,
+      "max": 160,
+      "step": 1
+     }
+    },
+    "expr": "Na/(1-0.001*p)"
+   }
   },
   {
    "id": "biophysique-01-0018",
@@ -4094,19 +4176,30 @@
     "de": "Bei einem reichlich vorhandenen Makromolekül trennt sein Volumen Osmolarität und Osmolalität deutlich. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On met 60 g d’une protéine (M = 60 000 g/mol, densité 1, non dissociée) et de l’eau qsp 1 L de solution. Quelle est son osmolalité en mmol/L d’eau ?",
-    "en": "60 g of a protein (M = 60,000 g/mol, density 1, undissociated) plus water to 1 L of solution. What is its osmolality in mmol/L water?",
-    "de": "60 g eines Proteins (M = 60 000 g/mol, Dichte 1, nicht dissoziiert) werden mit Wasser ad 1 L Lösung angesetzt. Wie hoch ist die Osmolalität in mmol/L Wasser?"
+    "fr": "On met {g} g d’une protéine (M = 60 000 g/mol, densité 1, non dissociée) et de l’eau qsp 1 L de solution. Quelle est son osmolalité en mmol/L d’eau ?",
+    "en": "{g} g of a protein (M = 60,000 g/mol, density 1, undissociated) plus water to 1 L of solution. What is its osmolality in mmol/L water?",
+    "de": "{g} g eines Proteins (M = 60 000 g/mol, Dichte 1, nicht dissoziiert) werden mit Wasser ad 1 L Lösung angesetzt. Wie hoch ist die Osmolalität in mmol/L Wasser?"
    },
    "answer": 1.064,
    "unit": "mmol/L H₂O",
    "tol": 0.01,
    "steps": {
-    "fr": "n = 60/60 000 = 1 mmol ; osmolarité 1 mmol/L. La protéine occupe 60 mL → 0,94 L d’eau. Osmolalité = 1/0,94 ≈ 1,064 mmol/L d’eau.",
-    "en": "n = 60/60,000 = 1 mmol; osmolarity 1 mmol/L. The protein occupies 60 mL → 0.94 L water. Osmolality = 1/0.94 ≈ 1.064 mmol/L water.",
-    "de": "n = 60/60 000 = 1 mmol; Osmolarität 1 mmol/L. Das Protein nimmt 60 mL ein → 0,94 L Wasser. Osmolalität = 1/0,94 ≈ 1,064 mmol/L Wasser."
+    "fr": "n = {g}/60 000 = {=g/60} mmol ; osmolarité {=g/60} mmol/L. La protéine occupe {g} mL → {=1-g/1000} L d’eau. Osmolalité = {=g/60}/{=1-g/1000} ≈ {=g/60/(1-g/1000)} mmol/L d’eau.",
+    "en": "n = {g}/60,000 = {=g/60} mmol; osmolarity {=g/60} mmol/L. The protein occupies {g} mL → {=1-g/1000} L water. Osmolality = {=g/60}/{=1-g/1000} ≈ {=g/60/(1-g/1000)} mmol/L water.",
+    "de": "n = {g}/60 000 = {=g/60} mmol; Osmolarität {=g/60} mmol/L. Das Protein nimmt {g} mL ein → {=1-g/1000} L Wasser. Osmolalität = {=g/60}/{=1-g/1000} ≈ {=g/60/(1-g/1000)} mmol/L Wasser."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 60,
+      "min": 10,
+      "max": 200,
+      "step": 10
+     }
+    },
+    "expr": "g/60/(1-g/1000)"
+   }
   },
   {
    "id": "biophysique-01-0022",
@@ -4119,24 +4212,35 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "L’osmolalité doit être en Osm/kg (0,320) pour être multipliée par M₀ en kg/mol. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
-    "en": "Osmolality must be in Osm/kg (0.320) to be multiplied by M₀ in kg/mol. Original numerical example; answer calculated from the course (no answer key in the book).",
-    "de": "Die Osmolalität muss in Osm/kg (0,320) stehen, um mit M₀ in kg/mol multipliziert zu werden. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
+    "fr": "L’osmolalité doit être en Osm/kg ({=o/1000}) pour être multipliée par M₀ en kg/mol. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
+    "en": "Osmolality must be in Osm/kg ({=o/1000}) to be multiplied by M₀ in kg/mol. Original numerical example; answer calculated from the course (no answer key in the book).",
+    "de": "Die Osmolalität muss in Osm/kg ({=o/1000}) stehen, um mit M₀ in kg/mol multipliziert zu werden. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un plasma a une osmolalité de 320 mOsm/kg d’eau. Quelle est la fraction molaire de l’eau, en % ? (M₀ = 0,018 kg/mol)",
-    "en": "A plasma has an osmolality of 320 mOsm/kg water. What is the water mole fraction, in %? (M₀ = 0.018 kg/mol)",
-    "de": "Ein Plasma hat eine Osmolalität von 320 mOsm/kg Wasser. Wie groß ist der Stoffmengenanteil des Wassers in %? (M₀ = 0,018 kg/mol)"
+    "fr": "Un plasma a une osmolalité de {o} mOsm/kg d’eau. Quelle est la fraction molaire de l’eau, en % ? (M₀ = 0,018 kg/mol)",
+    "en": "A plasma has an osmolality of {o} mOsm/kg water. What is the water mole fraction, in %? (M₀ = 0.018 kg/mol)",
+    "de": "Ein Plasma hat eine Osmolalität von {o} mOsm/kg Wasser. Wie groß ist der Stoffmengenanteil des Wassers in %? (M₀ = 0,018 kg/mol)"
    },
    "answer": 99.43,
    "unit": "%",
    "tol": 0.0003,
    "steps": {
-    "fr": "fH₂O = 1/(1 + 0,018 × 0,320) = 1/1,00576 ≈ 0,9943 = 99,43 %.",
-    "en": "fH₂O = 1/(1 + 0.018 × 0.320) = 1/1.00576 ≈ 0.9943 = 99.43%.",
-    "de": "fH₂O = 1/(1 + 0,018 × 0,320) = 1/1,00576 ≈ 0,9943 = 99,43 %."
+    "fr": "fH₂O = 1/(1 + 0,018 × {=o/1000}) = 1/{=1+0.000018*o} ≈ {=1/(1+0.000018*o)} = {=100/(1+0.000018*o)} %.",
+    "en": "fH₂O = 1/(1 + 0.018 × {=o/1000}) = 1/{=1+0.000018*o} ≈ {=1/(1+0.000018*o)} = {=100/(1+0.000018*o)}%.",
+    "de": "fH₂O = 1/(1 + 0,018 × {=o/1000}) = 1/{=1+0.000018*o} ≈ {=1/(1+0.000018*o)} = {=100/(1+0.000018*o)} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "o": {
+      "v": 320,
+      "min": 250,
+      "max": 400,
+      "step": 5
+     }
+    },
+    "expr": "100/(1+0.000018*o)"
+   }
   },
   {
    "id": "biophysique-01-0023",
@@ -4224,19 +4328,36 @@
     "de": "Elektroneutralität: gleich viele Kationen- wie Anionen-mEq. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une solution contient 5 mmol/L de CaCl₂ et 10 mmol/L de NaCl (totalement dissociés). Quelle est sa concentration équivalente en anions (mEq/L) ?",
-    "en": "A solution contains 5 mmol/L CaCl₂ and 10 mmol/L NaCl (fully dissociated). What is its equivalent anion concentration (mEq/L)?",
-    "de": "Eine Lösung enthält 5 mmol/L CaCl₂ und 10 mmol/L NaCl (vollständig dissoziiert). Wie hoch ist die Äquivalentkonzentration der Anionen (mEq/L)?"
+    "fr": "Une solution contient {c} mmol/L de CaCl₂ et {n} mmol/L de NaCl (totalement dissociés). Quelle est sa concentration équivalente en anions (mEq/L) ?",
+    "en": "A solution contains {c} mmol/L CaCl₂ and {n} mmol/L NaCl (fully dissociated). What is its equivalent anion concentration (mEq/L)?",
+    "de": "Eine Lösung enthält {c} mmol/L CaCl₂ und {n} mmol/L NaCl (vollständig dissoziiert). Wie hoch ist die Äquivalentkonzentration der Anionen (mEq/L)?"
    },
    "answer": 20,
    "unit": "mEq/L",
    "tol": 0.01,
    "steps": {
-    "fr": "Cl⁻ = 2 × 5 + 10 = 20 mmol/L = 20 mEq/L. Vérification : cations = Ca²⁺ 5 × 2 + Na⁺ 10 = 20 mEq/L.",
-    "en": "Cl⁻ = 2 × 5 + 10 = 20 mmol/L = 20 mEq/L. Check: cations = Ca²⁺ 5 × 2 + Na⁺ 10 = 20 mEq/L.",
-    "de": "Cl⁻ = 2 × 5 + 10 = 20 mmol/L = 20 mEq/L. Kontrolle: Kationen = Ca²⁺ 5 × 2 + Na⁺ 10 = 20 mEq/L."
+    "fr": "Cl⁻ = 2 × {c} + {n} = {=2*c+n} mmol/L = {=2*c+n} mEq/L. Vérification : cations = Ca²⁺ {c} × 2 + Na⁺ {n} = {=2*c+n} mEq/L.",
+    "en": "Cl⁻ = 2 × {c} + {n} = {=2*c+n} mmol/L = {=2*c+n} mEq/L. Check: cations = Ca²⁺ {c} × 2 + Na⁺ {n} = {=2*c+n} mEq/L.",
+    "de": "Cl⁻ = 2 × {c} + {n} = {=2*c+n} mmol/L = {=2*c+n} mEq/L. Kontrolle: Kationen = Ca²⁺ {c} × 2 + Na⁺ {n} = {=2*c+n} mEq/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 5,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     },
+     "n": {
+      "v": 10,
+      "min": 5,
+      "max": 150,
+      "step": 5
+     }
+    },
+    "expr": "2*c+n"
+   }
   },
   {
    "id": "biophysique-01-0025",
@@ -4359,19 +4480,30 @@
     "de": "Die konzentriertere Lösung hat den kleineren Stoffmengenanteil des Wassers (Minuszeichen). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Deux solutions diluées diffèrent de 20 mOsm/kg d’eau. De combien diffèrent leurs fractions molaires de l’eau (en %) ?",
-    "en": "Two dilute solutions differ by 20 mOsm/kg water. By how much do their water mole fractions differ (in %)?",
-    "de": "Zwei verdünnte Lösungen unterscheiden sich um 20 mOsm/kg Wasser. Um wie viel unterscheiden sich ihre Stoffmengenanteile des Wassers (in %)?"
+    "fr": "Deux solutions diluées diffèrent de {d} mOsm/kg d’eau. De combien diffèrent leurs fractions molaires de l’eau (en %) ?",
+    "en": "Two dilute solutions differ by {d} mOsm/kg water. By how much do their water mole fractions differ (in %)?",
+    "de": "Zwei verdünnte Lösungen unterscheiden sich um {d} mOsm/kg Wasser. Um wie viel unterscheiden sich ihre Stoffmengenanteile des Wassers (in %)?"
    },
    "answer": 0.036,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "|ΔfH₂O| ≈ M₀·Δcosmolale = 0,018 × 0,020 = 3,6 × 10⁻⁴ = 0,036 %.",
-    "en": "|ΔfH₂O| ≈ M₀·Δcosmolale = 0.018 × 0.020 = 3.6 × 10⁻⁴ = 0.036%.",
-    "de": "|ΔfH₂O| ≈ M₀·Δcosmolale = 0,018 × 0,020 = 3,6 × 10⁻⁴ = 0,036 %."
+    "fr": "|ΔfH₂O| ≈ M₀·Δcosmolale = 0,018 × {=d/1000} = {=0.000018*d} = {=0.0018*d} %.",
+    "en": "|ΔfH₂O| ≈ M₀·Δcosmolale = 0.018 × {=d/1000} = {=0.000018*d} = {=0.0018*d}%.",
+    "de": "|ΔfH₂O| ≈ M₀·Δcosmolale = 0,018 × {=d/1000} = {=0.000018*d} = {=0.0018*d} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 20,
+      "min": 2,
+      "max": 60,
+      "step": 2
+     }
+    },
+    "expr": "0.0018*d"
+   }
   },
   {
    "id": "biophysique-01-0028",
@@ -4518,24 +4650,47 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Cela fait ≈ 58 % du poids, proche de la valeur de référence de 60 %. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
-    "en": "That is ≈ 58% of weight, close to the 60% reference value. Original numerical example; answer calculated from the course (no answer key in the book).",
-    "de": "Das sind ≈ 58 % des Gewichts, nahe am Referenzwert von 60 %. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
+    "fr": "Cela fait ≈ {=100*(2.447-0.09516*a+0.1074*h+0.3362*m)/m} % du poids, proche de la valeur de référence de 60 %. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
+    "en": "That is ≈ {=100*(2.447-0.09516*a+0.1074*h+0.3362*m)/m}% of weight, close to the 60% reference value. Original numerical example; answer calculated from the course (no answer key in the book).",
+    "de": "Das sind ≈ {=100*(2.447-0.09516*a+0.1074*h+0.3362*m)/m} % des Gewichts, nahe am Referenzwert von 60 %. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Estimez l’eau totale (formule de Watson) d’un homme de 40 ans, 180 cm, 75 kg (en L).",
-    "en": "Estimate total body water (Watson formula) of a 40-year-old man, 180 cm, 75 kg (in L).",
-    "de": "Schätzen Sie das Gesamtkörperwasser (Watson-Formel) eines 40-jährigen Mannes, 180 cm, 75 kg (in L)."
+    "fr": "Estimez l’eau totale (formule de Watson) d’un homme de {a} ans, {h} cm, {m} kg (en L).",
+    "en": "Estimate total body water (Watson formula) of a {a}-year-old man, {h} cm, {m} kg (in L).",
+    "de": "Schätzen Sie das Gesamtkörperwasser (Watson-Formel) eines {a}-jährigen Mannes, {h} cm, {m} kg (in L)."
    },
    "answer": 43.19,
    "unit": "L",
    "tol": 0.01,
    "steps": {
-    "fr": "2,447 − 0,09516 × 40 + 0,1074 × 180 + 0,3362 × 75 = 2,447 − 3,806 + 19,332 + 25,215 ≈ 43,19 L.",
-    "en": "2.447 − 0.09516 × 40 + 0.1074 × 180 + 0.3362 × 75 = 2.447 − 3.806 + 19.332 + 25.215 ≈ 43.19 L.",
-    "de": "2,447 − 0,09516 × 40 + 0,1074 × 180 + 0,3362 × 75 = 2,447 − 3,806 + 19,332 + 25,215 ≈ 43,19 L."
+    "fr": "2,447 − 0,09516 × {a} + 0,1074 × {h} + 0,3362 × {m} = 2,447 − {=0.09516*a} + {=0.1074*h} + {=0.3362*m} ≈ {=2.447-0.09516*a+0.1074*h+0.3362*m} L.",
+    "en": "2.447 − 0.09516 × {a} + 0.1074 × {h} + 0.3362 × {m} = 2.447 − {=0.09516*a} + {=0.1074*h} + {=0.3362*m} ≈ {=2.447-0.09516*a+0.1074*h+0.3362*m} L.",
+    "de": "2,447 − 0,09516 × {a} + 0,1074 × {h} + 0,3362 × {m} = 2,447 − {=0.09516*a} + {=0.1074*h} + {=0.3362*m} ≈ {=2.447-0.09516*a+0.1074*h+0.3362*m} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 40,
+      "min": 20,
+      "max": 70,
+      "step": 1
+     },
+     "h": {
+      "v": 180,
+      "min": 150,
+      "max": 200,
+      "step": 1
+     },
+     "m": {
+      "v": 75,
+      "min": 45,
+      "max": 120,
+      "step": 1
+     }
+    },
+    "expr": "2.447-0.09516*a+0.1074*h+0.3362*m"
+   }
   },
   {
    "id": "biophysique-01-0032",
@@ -4634,19 +4789,30 @@
     "de": "Die Anteile 60/40 und 33/7 beziehen sich auf das Gesamtwasser, nicht auf das Gewicht. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un homme de 80 kg a une eau totale de 60 % du poids. Quel est le volume de son eau interstitielle (≈ 33 % de l’eau totale), en L ?",
-    "en": "An 80 kg man has total water of 60% of weight. What is his interstitial water volume (≈ 33% of total water), in L?",
-    "de": "Ein 80-kg-Mann hat ein Gesamtwasser von 60 % des Gewichts. Wie groß ist sein interstitielles Wasser (≈ 33 % des Gesamtwassers) in L?"
+    "fr": "Un homme de {m} kg a une eau totale de 60 % du poids. Quel est le volume de son eau interstitielle (≈ 33 % de l’eau totale), en L ?",
+    "en": "An {m} kg man has total water of 60% of weight. What is his interstitial water volume (≈ 33% of total water), in L?",
+    "de": "Ein {m}-kg-Mann hat ein Gesamtwasser von 60 % des Gewichts. Wie groß ist sein interstitielles Wasser (≈ 33 % des Gesamtwassers) in L?"
    },
    "answer": 15.84,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Eau totale = 0,60 × 80 = 48 L ; interstitiel = 0,33 × 48 ≈ 15,8 L.",
-    "en": "Total water = 0.60 × 80 = 48 L; interstitial = 0.33 × 48 ≈ 15.8 L.",
-    "de": "Gesamtwasser = 0,60 × 80 = 48 L; interstitiell = 0,33 × 48 ≈ 15,8 L."
+    "fr": "Eau totale = 0,60 × {m} = {=0.6*m} L ; interstitiel = 0,33 × {=0.6*m} ≈ {=0.198*m} L.",
+    "en": "Total water = 0.60 × {m} = {=0.6*m} L; interstitial = 0.33 × {=0.6*m} ≈ {=0.198*m} L.",
+    "de": "Gesamtwasser = 0,60 × {m} = {=0.6*m} L; interstitiell = 0,33 × {=0.6*m} ≈ {=0.198*m} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 80,
+      "min": 50,
+      "max": 110,
+      "step": 1
+     }
+    },
+    "expr": "0.198*m"
+   }
   },
   {
    "id": "biophysique-01-0034",
@@ -4766,19 +4932,39 @@
     "de": "Hämoglobin fehlt im Plasma: Blutgehalt durch Hämatokrit teilen. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Taux d’hémoglobine 13,5 g/dL de sang, hématocrite 0,42. Quelle est la concentration de l’hémoglobine dans les hématies (g/L de globules) ?",
-    "en": "Haemoglobin 13.5 g/dL of blood, haematocrit 0.42. What is the haemoglobin concentration inside red cells (g/L of cells)?",
-    "de": "Hämoglobin 13,5 g/dL Blut, Hämatokrit 0,42. Wie hoch ist die Hämoglobinkonzentration in den Erythrozyten (g/L Zellen)?"
+    "fr": "Taux d’hémoglobine {Hb} g/dL de sang, hématocrite {Ht}. Quelle est la concentration de l’hémoglobine dans les hématies (g/L de globules) ?",
+    "en": "Haemoglobin {Hb} g/dL of blood, haematocrit {Ht}. What is the haemoglobin concentration inside red cells (g/L of cells)?",
+    "de": "Hämoglobin {Hb} g/dL Blut, Hämatokrit {Ht}. Wie hoch ist die Hämoglobinkonzentration in den Erythrozyten (g/L Zellen)?"
    },
    "answer": 321.4,
    "unit": "g/L",
    "tol": 0.01,
    "steps": {
-    "fr": "1 L de sang contient 135 g d’Hb, toute dans 0,42 L de globules : 135 / 0,42 ≈ 321 g/L.",
-    "en": "1 L of blood contains 135 g of Hb, all inside 0.42 L of cells: 135 / 0.42 ≈ 321 g/L.",
-    "de": "1 L Blut enthält 135 g Hb, alles in 0,42 L Zellen: 135 / 0,42 ≈ 321 g/L."
+    "fr": "1 L de sang contient {=10*Hb} g d’Hb, toute dans {Ht} L de globules : {=10*Hb} / {Ht} ≈ {=10*Hb/Ht} g/L.",
+    "en": "1 L of blood contains {=10*Hb} g of Hb, all inside {Ht} L of cells: {=10*Hb} / {Ht} ≈ {=10*Hb/Ht} g/L.",
+    "de": "1 L Blut enthält {=10*Hb} g Hb, alles in {Ht} L Zellen: {=10*Hb} / {Ht} ≈ {=10*Hb/Ht} g/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Hb": {
+      "v": 13.5,
+      "min": 10,
+      "max": 18,
+      "step": 0.5,
+      "dp": 1
+     },
+     "Ht": {
+      "v": 0.42,
+      "min": 0.3,
+      "max": 0.55,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "10*Hb/Ht",
+    "if": "(10*Hb/Ht-280)*(380-10*Hb/Ht)"
+   }
   },
   {
    "id": "biophysique-01-0037",
@@ -4796,19 +4982,30 @@
     "de": "Erythrozyten sind deutlich wasserärmer als Plasma (0,93). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Les hématies contiennent 300 g/L d’hémoglobine (densité 1, seul volume non négligeable). Quelle est leur fraction aqueuse ?",
-    "en": "Red cells contain 300 g/L of haemoglobin (density 1, the only non-negligible volume). What is their aqueous fraction?",
-    "de": "Erythrozyten enthalten 300 g/L Hämoglobin (Dichte 1, einziges nennenswertes Volumen). Wie groß ist ihr Wasseranteil?"
+    "fr": "Les hématies contiennent {h} g/L d’hémoglobine (densité 1, seul volume non négligeable). Quelle est leur fraction aqueuse ?",
+    "en": "Red cells contain {h} g/L of haemoglobin (density 1, the only non-negligible volume). What is their aqueous fraction?",
+    "de": "Erythrozyten enthalten {h} g/L Hämoglobin (Dichte 1, einziges nennenswertes Volumen). Wie groß ist ihr Wasseranteil?"
    },
    "answer": 0.7,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "300 g d’Hb occupent 300 mL par litre de globules → eau = 1 − 0,30 = 0,70 L/L.",
-    "en": "300 g of Hb occupy 300 mL per litre of cells → water = 1 − 0.30 = 0.70 L/L.",
-    "de": "300 g Hb nehmen 300 mL pro Liter Zellen ein → Wasser = 1 − 0,30 = 0,70 L/L."
+    "fr": "{h} g d’Hb occupent {h} mL par litre de globules → eau = 1 − {=h/1000} = {=1-h/1000} L/L.",
+    "en": "{h} g of Hb occupy {h} mL per litre of cells → water = 1 − {=h/1000} = {=1-h/1000} L/L.",
+    "de": "{h} g Hb nehmen {h} mL pro Liter Zellen ein → Wasser = 1 − {=h/1000} = {=1-h/1000} L/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "h": {
+      "v": 300,
+      "min": 250,
+      "max": 380,
+      "step": 5
+     }
+    },
+    "expr": "1-h/1000"
+   }
   },
   {
    "id": "biophysique-01-0038",
@@ -4954,19 +5151,44 @@
     "de": "Die Molalität, nicht die Molarität, gleicht sich zwischen Kompartimenten an. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Urée plasmatique 6 mmol/L de plasma, φ plasma = 0,94, fraction aqueuse des hématies = 0,70. Quelle est la concentration molaire de l’urée dans les hématies (mmol/L de globules) ?",
-    "en": "Plasma urea 6 mmol/L of plasma, plasma φ = 0.94, red-cell aqueous fraction = 0.70. What is the molar urea concentration in red cells (mmol/L of cells)?",
-    "de": "Plasmaharnstoff 6 mmol/L Plasma, Plasma-φ = 0,94, Wasseranteil der Erythrozyten = 0,70. Wie hoch ist die molare Harnstoffkonzentration in den Erythrozyten (mmol/L Zellen)?"
+    "fr": "Urée plasmatique {u} mmol/L de plasma, φ plasma = {phi}, fraction aqueuse des hématies = {f}. Quelle est la concentration molaire de l’urée dans les hématies (mmol/L de globules) ?",
+    "en": "Plasma urea {u} mmol/L of plasma, plasma φ = {phi}, red-cell aqueous fraction = {f}. What is the molar urea concentration in red cells (mmol/L of cells)?",
+    "de": "Plasmaharnstoff {u} mmol/L Plasma, Plasma-φ = {phi}, Wasseranteil der Erythrozyten = {f}. Wie hoch ist die molare Harnstoffkonzentration in den Erythrozyten (mmol/L Zellen)?"
    },
    "answer": 4.47,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "Molalité = 6 / 0,94 ≈ 6,38 mmol/L d’eau, identique dans les hématies ; 1 L de globules contient 0,70 L d’eau → 6,38 × 0,70 ≈ 4,47 mmol/L.",
-    "en": "Molality = 6 / 0.94 ≈ 6.38 mmol/L water, identical in red cells; 1 L of cells holds 0.70 L water → 6.38 × 0.70 ≈ 4.47 mmol/L.",
-    "de": "Molalität = 6 / 0,94 ≈ 6,38 mmol/L Wasser, gleich in den Erythrozyten; 1 L Zellen enthält 0,70 L Wasser → 6,38 × 0,70 ≈ 4,47 mmol/L."
+    "fr": "Molalité = {u} / {phi} ≈ {=u/phi} mmol/L d’eau, identique dans les hématies ; 1 L de globules contient {f} L d’eau → {=u/phi} × {f} ≈ {=u/phi*f} mmol/L.",
+    "en": "Molality = {u} / {phi} ≈ {=u/phi} mmol/L water, identical in red cells; 1 L of cells holds {f} L water → {=u/phi} × {f} ≈ {=u/phi*f} mmol/L.",
+    "de": "Molalität = {u} / {phi} ≈ {=u/phi} mmol/L Wasser, gleich in den Erythrozyten; 1 L Zellen enthält {f} L Wasser → {=u/phi} × {f} ≈ {=u/phi*f} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "u": {
+      "v": 6,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     },
+     "phi": {
+      "v": 0.94,
+      "min": 0.92,
+      "max": 0.95,
+      "step": 0.01,
+      "dp": 2
+     },
+     "f": {
+      "v": 0.7,
+      "min": 0.65,
+      "max": 0.75,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "u/phi*f"
+   }
   },
   {
    "id": "biophysique-01-0042",
@@ -5108,19 +5330,44 @@
     "de": "Evans-Blau bleibt, an Albumin gebunden, im Plasma. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 15 mg de bleu Evans. À l’équilibre, la concentration plasmatique est de 5 mg/L ; hématocrite 0,45. Quel est le volume sanguin total (L) ?",
-    "en": "15 mg of Evans blue is injected. At equilibrium plasma concentration is 5 mg/L; haematocrit 0.45. What is total blood volume (L)?",
-    "de": "15 mg Evans-Blau werden injiziert. Im Gleichgewicht beträgt die Plasmakonzentration 5 mg/L; Hämatokrit 0,45. Wie groß ist das gesamte Blutvolumen (L)?"
+    "fr": "On injecte {D} mg de bleu Evans. À l’équilibre, la concentration plasmatique est de {c} mg/L ; hématocrite {H}. Quel est le volume sanguin total (L) ?",
+    "en": "{D} mg of Evans blue is injected. At equilibrium plasma concentration is {c} mg/L; haematocrit {H}. What is total blood volume (L)?",
+    "de": "{D} mg Evans-Blau werden injiziert. Im Gleichgewicht beträgt die Plasmakonzentration {c} mg/L; Hämatokrit {H}. Wie groß ist das gesamte Blutvolumen (L)?"
    },
    "answer": 5.45,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Volume plasmatique = 15 / 5 = 3 L ; le plasma fait 1 − 0,45 = 55 % du sang → 3 / 0,55 ≈ 5,45 L.",
-    "en": "Plasma volume = 15 / 5 = 3 L; plasma is 1 − 0.45 = 55% of blood → 3 / 0.55 ≈ 5.45 L.",
-    "de": "Plasmavolumen = 15 / 5 = 3 L; Plasma macht 1 − 0,45 = 55 % des Blutes aus → 3 / 0,55 ≈ 5,45 L."
+    "fr": "Volume plasmatique = {D} / {c} = {=D/c} L ; le plasma fait 1 − {H} = {=100-100*H} % du sang → {=D/c} / {=1-H} ≈ {=D/c/(1-H)} L.",
+    "en": "Plasma volume = {D} / {c} = {=D/c} L; plasma is 1 − {H} = {=100-100*H}% of blood → {=D/c} / {=1-H} ≈ {=D/c/(1-H)} L.",
+    "de": "Plasmavolumen = {D} / {c} = {=D/c} L; Plasma macht 1 − {H} = {=100-100*H} % des Blutes aus → {=D/c} / {=1-H} ≈ {=D/c/(1-H)} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 15,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     },
+     "c": {
+      "v": 5,
+      "min": 2,
+      "max": 10,
+      "step": 0.5
+     },
+     "H": {
+      "v": 0.45,
+      "min": 0.35,
+      "max": 0.55,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "D/c/(1-H)",
+    "if": "(D/c-2)*(4.5-D/c)"
+   }
   },
   {
    "id": "biophysique-01-0046",
@@ -5323,19 +5570,44 @@
     "de": "Urinverlust abziehen und die Konzentration pro mL Wasser verwenden, um ein Wasservolumen zu erhalten. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 3 000 unités d’urée marquée. Les urines en contiennent 300 au moment du prélèvement. Le plasma contient 0,060 unité/mL de plasma, φ = 0,93. Quelle est l’eau totale (L) ?",
-    "en": "3,000 units of labelled urea are injected. Urine contains 300 at sampling time. Plasma contains 0.060 unit/mL of plasma, φ = 0.93. What is total body water (L)?",
-    "de": "3 000 Einheiten markierter Harnstoff werden injiziert. Der Urin enthält bei der Probenahme 300. Das Plasma enthält 0,060 Einheiten/mL Plasma, φ = 0,93. Wie groß ist das Gesamtwasser (L)?"
+    "fr": "On injecte {I} unités d’urée marquée. Les urines en contiennent {u} au moment du prélèvement. Le plasma contient {c} unité/mL de plasma, φ = 0,93. Quelle est l’eau totale (L) ?",
+    "en": "{I} units of labelled urea are injected. Urine contains {u} at sampling time. Plasma contains {c} unit/mL of plasma, φ = 0.93. What is total body water (L)?",
+    "de": "{I} Einheiten markierter Harnstoff werden injiziert. Der Urin enthält bei der Probenahme {u}. Das Plasma enthält {c} Einheiten/mL Plasma, φ = 0,93. Wie groß ist das Gesamtwasser (L)?"
    },
    "answer": 41.85,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Reste dans le corps : 2 700 unités. Molalité plasmatique = 0,060 / 0,93 ≈ 0,0645 unité/mL d’eau, identique partout. Eau totale = 2 700 / 0,0645 ≈ 41 850 mL ≈ 41,9 L.",
-    "en": "Remaining in the body: 2,700 units. Plasma molality = 0.060 / 0.93 ≈ 0.0645 unit/mL water, the same everywhere. Total water = 2,700 / 0.0645 ≈ 41,850 mL ≈ 41.9 L.",
-    "de": "Im Körper verbleiben 2 700 Einheiten. Plasmamolalität = 0,060 / 0,93 ≈ 0,0645 Einheiten/mL Wasser, überall gleich. Gesamtwasser = 2 700 / 0,0645 ≈ 41 850 mL ≈ 41,9 L."
+    "fr": "Reste dans le corps : {=I-u} unités. Molalité plasmatique = {c} / 0,93 ≈ {=c/0.93} unité/mL d’eau, identique partout. Eau totale = {=I-u} / {=c/0.93} ≈ {=(I-u)*0.93/c} mL ≈ {=(I-u)*0.93/c/1000} L.",
+    "en": "Remaining in the body: {=I-u} units. Plasma molality = {c} / 0.93 ≈ {=c/0.93} unit/mL water, the same everywhere. Total water = {=I-u} / {=c/0.93} ≈ {=(I-u)*0.93/c} mL ≈ {=(I-u)*0.93/c/1000} L.",
+    "de": "Im Körper verbleiben {=I-u} Einheiten. Plasmamolalität = {c} / 0,93 ≈ {=c/0.93} Einheiten/mL Wasser, überall gleich. Gesamtwasser = {=I-u} / {=c/0.93} ≈ {=(I-u)*0.93/c} mL ≈ {=(I-u)*0.93/c/1000} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 3000,
+      "min": 2000,
+      "max": 6000,
+      "step": 500
+     },
+     "u": {
+      "v": 300,
+      "min": 100,
+      "max": 600,
+      "step": 50
+     },
+     "c": {
+      "v": 0.06,
+      "min": 0.04,
+      "max": 0.1,
+      "step": 0.005,
+      "dp": 3
+     }
+    },
+    "expr": "(I-u)*0.93/c/1000",
+    "if": "((I-u)*0.93/c/1000-25)*(60-(I-u)*0.93/c/1000)"
+   }
   },
   {
    "id": "biophysique-01-0050",
@@ -5481,24 +5753,55 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Un VD de 950 L n’a aucun sens anatomique : il sert seulement à calculer le stock. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
-    "en": "A VD of 950 L has no anatomical meaning: it only serves to calculate the store. Original numerical example; answer calculated from the course (no answer key in the book).",
-    "de": "Ein VD von 950 L hat keine anatomische Bedeutung: Es dient nur zur Berechnung des Bestands. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
+    "fr": "Un VD de {=(I-u)/c} L n’a aucun sens anatomique : il sert seulement à calculer le stock. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
+    "en": "A VD of {=(I-u)/c} L has no anatomical meaning: it only serves to calculate the store. Original numerical example; answer calculated from the course (no answer key in the book).",
+    "de": "Ein VD von {=(I-u)/c} L hat keine anatomische Bedeutung: Es dient nur zur Berechnung des Bestands. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 8 000 unités de ⁴²K ; 400 sont retrouvées dans les urines. Le plasma contient 8 unités/L de ⁴²K ; kaliémie 4,2 mmol/L. Quel est le stock de potassium échangeable (mmol) ?",
-    "en": "8,000 units of ⁴²K are injected; 400 are found in urine. Plasma contains 8 units/L of ⁴²K; plasma K 4.2 mmol/L. What is the exchangeable potassium store (mmol)?",
-    "de": "8 000 Einheiten ⁴²K werden injiziert; 400 finden sich im Urin. Das Plasma enthält 8 Einheiten/L ⁴²K; Kaliämie 4,2 mmol/L. Wie groß ist der austauschbare Kaliumbestand (mmol)?"
+    "fr": "On injecte {I} unités de ⁴²K ; {u} sont retrouvées dans les urines. Le plasma contient {c} unités/L de ⁴²K ; kaliémie {K} mmol/L. Quel est le stock de potassium échangeable (mmol) ?",
+    "en": "{I} units of ⁴²K are injected; {u} are found in urine. Plasma contains {c} units/L of ⁴²K; plasma K {K} mmol/L. What is the exchangeable potassium store (mmol)?",
+    "de": "{I} Einheiten ⁴²K werden injiziert; {u} finden sich im Urin. Das Plasma enthält {c} Einheiten/L ⁴²K; Kaliämie {K} mmol/L. Wie groß ist der austauschbare Kaliumbestand (mmol)?"
    },
    "answer": 3990,
    "unit": "mmol",
    "tol": 0.02,
    "steps": {
-    "fr": "VD = (8 000 − 400) / 8 = 950 L ; stock = 4,2 × 950 = 3 990 mmol.",
-    "en": "VD = (8,000 − 400) / 8 = 950 L; store = 4.2 × 950 = 3,990 mmol.",
-    "de": "VD = (8 000 − 400) / 8 = 950 L; Bestand = 4,2 × 950 = 3 990 mmol."
+    "fr": "VD = ({I} − {u}) / {c} = {=(I-u)/c} L ; stock = {K} × {=(I-u)/c} = {=K*(I-u)/c} mmol.",
+    "en": "VD = ({I} − {u}) / {c} = {=(I-u)/c} L; store = {K} × {=(I-u)/c} = {=K*(I-u)/c} mmol.",
+    "de": "VD = ({I} − {u}) / {c} = {=(I-u)/c} L; Bestand = {K} × {=(I-u)/c} = {=K*(I-u)/c} mmol."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 8000,
+      "min": 4000,
+      "max": 12000,
+      "step": 500
+     },
+     "u": {
+      "v": 400,
+      "min": 100,
+      "max": 1000,
+      "step": 50
+     },
+     "c": {
+      "v": 8,
+      "min": 4,
+      "max": 16,
+      "step": 1
+     },
+     "K": {
+      "v": 4.2,
+      "min": 3,
+      "max": 5.5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "K*(I-u)/c",
+    "if": "(I-u)/c-500"
+   }
   },
   {
    "id": "biophysique-01-0053",
@@ -5516,19 +5819,48 @@
     "de": "M = m*·c/c*: Natürliches Natrium hat dasselbe Verteilungsvolumen wie sein Isotop. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 5 000 unités de ²⁴Na ; 1 000 passent dans les urines. Le plasma contient 200 unités/L ; natrémie 140 mmol/L. Quel est le stock de sodium échangeable (mmol) ?",
-    "en": "5,000 units of ²⁴Na are injected; 1,000 pass into urine. Plasma contains 200 units/L; plasma Na 140 mmol/L. What is the exchangeable sodium store (mmol)?",
-    "de": "5 000 Einheiten ²⁴Na werden injiziert; 1 000 gehen in den Urin. Das Plasma enthält 200 Einheiten/L; Natriämie 140 mmol/L. Wie groß ist der austauschbare Natriumbestand (mmol)?"
+    "fr": "On injecte {I} unités de ²⁴Na ; {u} passent dans les urines. Le plasma contient {c} unités/L ; natrémie {Na} mmol/L. Quel est le stock de sodium échangeable (mmol) ?",
+    "en": "{I} units of ²⁴Na are injected; {u} pass into urine. Plasma contains {c} units/L; plasma Na {Na} mmol/L. What is the exchangeable sodium store (mmol)?",
+    "de": "{I} Einheiten ²⁴Na werden injiziert; {u} gehen in den Urin. Das Plasma enthält {c} Einheiten/L; Natriämie {Na} mmol/L. Wie groß ist der austauschbare Natriumbestand (mmol)?"
    },
    "answer": 2800,
    "unit": "mmol",
    "tol": 0.01,
    "steps": {
-    "fr": "VD = 4 000 / 200 = 20 L ; M = 140 × 20 = 2 800 mmol (soit 40 mmol/kg pour 70 kg).",
-    "en": "VD = 4,000 / 200 = 20 L; M = 140 × 20 = 2,800 mmol (i.e. 40 mmol/kg for 70 kg).",
-    "de": "VD = 4 000 / 200 = 20 L; M = 140 × 20 = 2 800 mmol (also 40 mmol/kg bei 70 kg)."
+    "fr": "VD = {=I-u} / {c} = {=(I-u)/c} L ; M = {Na} × {=(I-u)/c} = {=Na*(I-u)/c} mmol (soit {=Na*(I-u)/c/70} mmol/kg pour 70 kg).",
+    "en": "VD = {=I-u} / {c} = {=(I-u)/c} L; M = {Na} × {=(I-u)/c} = {=Na*(I-u)/c} mmol (i.e. {=Na*(I-u)/c/70} mmol/kg for 70 kg).",
+    "de": "VD = {=I-u} / {c} = {=(I-u)/c} L; M = {Na} × {=(I-u)/c} = {=Na*(I-u)/c} mmol (also {=Na*(I-u)/c/70} mmol/kg bei 70 kg)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 5000,
+      "min": 3000,
+      "max": 8000,
+      "step": 500
+     },
+     "u": {
+      "v": 1000,
+      "min": 200,
+      "max": 1500,
+      "step": 100
+     },
+     "c": {
+      "v": 200,
+      "min": 150,
+      "max": 300,
+      "step": 10
+     },
+     "Na": {
+      "v": 140,
+      "min": 130,
+      "max": 150,
+      "step": 1
+     }
+    },
+    "expr": "Na*(I-u)/c"
+   }
   },
   {
    "id": "biophysique-01-0054",
@@ -5568,19 +5900,48 @@
     "de": "Fast das gesamte Kalium ist intrazellulär. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Stock de K⁺ échangeable 3 600 mmol ; eau extracellulaire 15 L à 4 mmol/L ; eau cellulaire 22 L. Estimez la concentration moyenne de K⁺ dans l’eau cellulaire (mmol/L).",
-    "en": "Exchangeable K⁺ store 3,600 mmol; extracellular water 15 L at 4 mmol/L; cellular water 22 L. Estimate the mean K⁺ concentration in cellular water (mmol/L).",
-    "de": "Austauschbarer K⁺-Bestand 3 600 mmol; Extrazellulärwasser 15 L mit 4 mmol/L; Zellwasser 22 L. Schätzen Sie die mittlere K⁺-Konzentration im Zellwasser (mmol/L)."
+    "fr": "Stock de K⁺ échangeable {S_} mmol ; eau extracellulaire {Ve} L à {c} mmol/L ; eau cellulaire {Vi} L. Estimez la concentration moyenne de K⁺ dans l’eau cellulaire (mmol/L).",
+    "en": "Exchangeable K⁺ store {S_} mmol; extracellular water {Ve} L at {c} mmol/L; cellular water {Vi} L. Estimate the mean K⁺ concentration in cellular water (mmol/L).",
+    "de": "Austauschbarer K⁺-Bestand {S_} mmol; Extrazellulärwasser {Ve} L mit {c} mmol/L; Zellwasser {Vi} L. Schätzen Sie die mittlere K⁺-Konzentration im Zellwasser (mmol/L)."
    },
    "answer": 160.9,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "K extracellulaire = 15 × 4 = 60 mmol ; reste 3 540 mmol dans 22 L → ≈ 160,9 mmol/L.",
-    "en": "Extracellular K = 15 × 4 = 60 mmol; 3,540 mmol remain in 22 L → ≈ 160.9 mmol/L.",
-    "de": "Extrazelluläres K = 15 × 4 = 60 mmol; 3 540 mmol verbleiben in 22 L → ≈ 160,9 mmol/L."
+    "fr": "K extracellulaire = {Ve} × {c} = {=Ve*c} mmol ; reste {=S_-Ve*c} mmol dans {Vi} L → ≈ {=(S_-Ve*c)/Vi} mmol/L.",
+    "en": "Extracellular K = {Ve} × {c} = {=Ve*c} mmol; {=S_-Ve*c} mmol remain in {Vi} L → ≈ {=(S_-Ve*c)/Vi} mmol/L.",
+    "de": "Extrazelluläres K = {Ve} × {c} = {=Ve*c} mmol; {=S_-Ve*c} mmol verbleiben in {Vi} L → ≈ {=(S_-Ve*c)/Vi} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "S_": {
+      "v": 3600,
+      "min": 3000,
+      "max": 4200,
+      "step": 100
+     },
+     "Ve": {
+      "v": 15,
+      "min": 12,
+      "max": 18,
+      "step": 1
+     },
+     "c": {
+      "v": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1
+     },
+     "Vi": {
+      "v": 22,
+      "min": 18,
+      "max": 28,
+      "step": 1
+     }
+    },
+    "expr": "(S_-Ve*c)/Vi"
+   }
   },
   {
    "id": "biophysique-01-0056",
@@ -5679,19 +6040,37 @@
     "de": "Nach starker Verdünnung φ ≈ 1: gemessene Molalität × Verdünnungsfaktor ≈ Natriämie (Molarität). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Plasma normal : natrémie 140 mmol/L, φ = 0,93. On dilue 1 volume de plasma dans 19 volumes d’eau, l’électrode mesure la molalité, et l’appareil multiplie par 20. Quel résultat s’affiche (mmol/L) ?",
-    "en": "Normal plasma: Na 140 mmol/L, φ = 0.93. 1 volume of plasma is diluted with 19 volumes of water, the electrode measures molality, and the device multiplies by 20. What result is displayed (mmol/L)?",
-    "de": "Normales Plasma: Natriämie 140 mmol/L, φ = 0,93. 1 Volumen Plasma wird mit 19 Volumen Wasser verdünnt, die Elektrode misst die Molalität, das Gerät multipliziert mit 20. Welches Ergebnis wird angezeigt (mmol/L)?"
+    "fr": "Plasma normal : natrémie {Na} mmol/L, φ = {phi}. On dilue 1 volume de plasma dans 19 volumes d’eau, l’électrode mesure la molalité, et l’appareil multiplie par 20. Quel résultat s’affiche (mmol/L) ?",
+    "en": "Normal plasma: Na {Na} mmol/L, φ = {phi}. 1 volume of plasma is diluted with 19 volumes of water, the electrode measures molality, and the device multiplies by 20. What result is displayed (mmol/L)?",
+    "de": "Normales Plasma: Natriämie {Na} mmol/L, φ = {phi}. 1 Volumen Plasma wird mit 19 Volumen Wasser verdünnt, die Elektrode misst die Molalität, das Gerät multipliziert mit 20. Welches Ergebnis wird angezeigt (mmol/L)?"
    },
    "answer": 140.5,
    "unit": "mmol/L",
    "tol": 0.005,
    "steps": {
-    "fr": "1 mL de plasma (140 μmol Na, 0,93 mL d’eau) + 19 mL d’eau → 140 μmol dans 19,93 mL d’eau → 7,02 mmol/L ; × 20 ≈ 140,5 mmol/L.",
-    "en": "1 mL plasma (140 μmol Na, 0.93 mL water) + 19 mL water → 140 μmol in 19.93 mL water → 7.02 mmol/L; × 20 ≈ 140.5 mmol/L.",
-    "de": "1 mL Plasma (140 μmol Na, 0,93 mL Wasser) + 19 mL Wasser → 140 μmol in 19,93 mL Wasser → 7,02 mmol/L; × 20 ≈ 140,5 mmol/L."
+    "fr": "1 mL de plasma ({Na} μmol Na, {phi} mL d’eau) + 19 mL d’eau → {Na} μmol dans {=19+phi} mL d’eau → {=Na/(19+phi)} mmol/L ; × 20 ≈ {=20*Na/(19+phi)} mmol/L.",
+    "en": "1 mL plasma ({Na} μmol Na, {phi} mL water) + 19 mL water → {Na} μmol in {=19+phi} mL water → {=Na/(19+phi)} mmol/L; × 20 ≈ {=20*Na/(19+phi)} mmol/L.",
+    "de": "1 mL Plasma ({Na} μmol Na, {phi} mL Wasser) + 19 mL Wasser → {Na} μmol in {=19+phi} mL Wasser → {=Na/(19+phi)} mmol/L; × 20 ≈ {=20*Na/(19+phi)} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Na": {
+      "v": 140,
+      "min": 120,
+      "max": 160,
+      "step": 1
+     },
+     "phi": {
+      "v": 0.93,
+      "min": 0.9,
+      "max": 0.95,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "20*Na/(19+phi)"
+   }
   },
   {
    "id": "biophysique-01-0058",
@@ -5839,17 +6218,34 @@
     "de": "Die Molalität eines gelösten Stoffes hängt mit seinem Stoffmengenanteil über fi = M₀·ci-molal·fH₂O zusammen (≈ M₀·ci-molal in verdünnter Lösung). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une solution aqueuse contient du glucose à 10 mmol/kg d’eau ; son osmolalité totale est de 300 mOsm/kg. Quelle est la fraction molaire du glucose, en % ? (M₀ = 0,018 kg/mol)",
-    "en": "An aqueous solution contains glucose at 10 mmol/kg of water; its total osmolality is 300 mOsm/kg. What is the mole fraction of glucose, in %? (M₀ = 0.018 kg/mol)",
-    "de": "Eine wässrige Lösung enthält Glukose mit 10 mmol/kg Wasser; ihre Gesamtosmolalität beträgt 300 mOsm/kg. Wie groß ist der Stoffmengenanteil der Glukose in %? (M₀ = 0,018 kg/mol)"
+    "fr": "Une solution aqueuse contient du glucose à {g} mmol/kg d’eau ; son osmolalité totale est de {o} mOsm/kg. Quelle est la fraction molaire du glucose, en % ? (M₀ = 0,018 kg/mol)",
+    "en": "An aqueous solution contains glucose at {g} mmol/kg of water; its total osmolality is {o} mOsm/kg. What is the mole fraction of glucose, in %? (M₀ = 0.018 kg/mol)",
+    "de": "Eine wässrige Lösung enthält Glukose mit {g} mmol/kg Wasser; ihre Gesamtosmolalität beträgt {o} mOsm/kg. Wie groß ist der Stoffmengenanteil der Glukose in %? (M₀ = 0,018 kg/mol)"
    },
    "answer": 0.0179,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "fH₂O = 1/(1 + 0,018 × 0,300) ≈ 0,9946. fglucose = M₀ · c-molale · fH₂O = 0,018 × 0,010 × 0,9946 ≈ 1,79 × 10⁻⁴, soit ≈ 0,0179 %.",
-    "en": "fH₂O = 1/(1 + 0.018 × 0.300) ≈ 0.9946. fglucose = M₀ · c-molal · fH₂O = 0.018 × 0.010 × 0.9946 ≈ 1.79 × 10⁻⁴, i.e. ≈ 0.0179%.",
-    "de": "fH₂O = 1/(1 + 0,018 × 0,300) ≈ 0,9946. fGlukose = M₀ · c-molal · fH₂O = 0,018 × 0,010 × 0,9946 ≈ 1,79 × 10⁻⁴, also ≈ 0,0179 %."
+    "fr": "fH₂O = 1/(1 + 0,018 × {=o/1000}) ≈ {=1/(1+0.000018*o)}. fglucose = M₀ · c-molale · fH₂O = 0,018 × {=g/1000} × {=1/(1+0.000018*o)} ≈ {=0.000018*g/(1+0.000018*o)}, soit ≈ {=0.0018*g/(1+0.000018*o)} %.",
+    "en": "fH₂O = 1/(1 + 0.018 × {=o/1000}) ≈ {=1/(1+0.000018*o)}. fglucose = M₀ · c-molal · fH₂O = 0.018 × {=g/1000} × {=1/(1+0.000018*o)} ≈ {=0.000018*g/(1+0.000018*o)}, i.e. ≈ {=0.0018*g/(1+0.000018*o)}%.",
+    "de": "fH₂O = 1/(1 + 0,018 × {=o/1000}) ≈ {=1/(1+0.000018*o)}. fGlukose = M₀ · c-molal · fH₂O = 0,018 × {=g/1000} × {=1/(1+0.000018*o)} ≈ {=0.000018*g/(1+0.000018*o)}, also ≈ {=0.0018*g/(1+0.000018*o)} %."
+   },
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 10,
+      "min": 2,
+      "max": 30,
+      "step": 1
+     },
+     "o": {
+      "v": 300,
+      "min": 250,
+      "max": 350,
+      "step": 5
+     }
+    },
+    "expr": "0.0018*g/(1+0.000018*o)"
    }
   },
   {
@@ -5869,17 +6265,35 @@
     "de": "Da Harnstoff überall dieselbe Molalität hat, genügt die Wassermenge in einem Liter Blut (sein Wasseranteil). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Urée : 6 mmol/L d’eau dans tous les compartiments. Hématocrite 0,40 ; fraction aqueuse du plasma 0,93 ; fraction aqueuse des hématies 0,70. Quel est le taux sanguin d’urée (mmol par litre de sang) ?",
-    "en": "Urea: 6 mmol/L of water in every compartment. Haematocrit 0.40; plasma aqueous fraction 0.93; red-cell aqueous fraction 0.70. What is the blood urea level (mmol per litre of blood)?",
-    "de": "Harnstoff: 6 mmol/L Wasser in allen Kompartimenten. Hämatokrit 0,40; Wasseranteil des Plasmas 0,93; Wasseranteil der Erythrozyten 0,70. Wie hoch ist der Blutharnstoffgehalt (mmol pro Liter Blut)?"
+    "fr": "Urée : {u} mmol/L d’eau dans tous les compartiments. Hématocrite {H} ; fraction aqueuse du plasma 0,93 ; fraction aqueuse des hématies 0,70. Quel est le taux sanguin d’urée (mmol par litre de sang) ?",
+    "en": "Urea: {u} mmol/L of water in every compartment. Haematocrit {H}; plasma aqueous fraction 0.93; red-cell aqueous fraction 0.70. What is the blood urea level (mmol per litre of blood)?",
+    "de": "Harnstoff: {u} mmol/L Wasser in allen Kompartimenten. Hämatokrit {H}; Wasseranteil des Plasmas 0,93; Wasseranteil der Erythrozyten 0,70. Wie hoch ist der Blutharnstoffgehalt (mmol pro Liter Blut)?"
    },
    "answer": 5.03,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "Eau dans 1 L de sang : 0,40 × 0,70 + 0,60 × 0,93 = 0,28 + 0,558 = 0,838 L. Taux d’urée = 6 × 0,838 ≈ 5,03 mmol/L de sang.",
-    "en": "Water in 1 L of blood: 0.40 × 0.70 + 0.60 × 0.93 = 0.28 + 0.558 = 0.838 L. Urea level = 6 × 0.838 ≈ 5.03 mmol/L of blood.",
-    "de": "Wasser in 1 L Blut: 0,40 × 0,70 + 0,60 × 0,93 = 0,28 + 0,558 = 0,838 L. Harnstoffgehalt = 6 × 0,838 ≈ 5,03 mmol/L Blut."
+    "fr": "Eau dans 1 L de sang : {H} × 0,70 + {=1-H} × 0,93 = {=0.7*H} + {=0.93*(1-H)} = {=(0.7*H+0.93*(1-H))} L. Taux d’urée = {u} × {=(0.7*H+0.93*(1-H))} ≈ {=u*(0.7*H+0.93*(1-H))} mmol/L de sang.",
+    "en": "Water in 1 L of blood: {H} × 0.70 + {=1-H} × 0.93 = {=0.7*H} + {=0.93*(1-H)} = {=(0.7*H+0.93*(1-H))} L. Urea level = {u} × {=(0.7*H+0.93*(1-H))} ≈ {=u*(0.7*H+0.93*(1-H))} mmol/L of blood.",
+    "de": "Wasser in 1 L Blut: {H} × 0,70 + {=1-H} × 0,93 = {=0.7*H} + {=0.93*(1-H)} = {=(0.7*H+0.93*(1-H))} L. Harnstoffgehalt = {u} × {=(0.7*H+0.93*(1-H))} ≈ {=u*(0.7*H+0.93*(1-H))} mmol/L Blut."
+   },
+   "gen": {
+    "vars": {
+     "u": {
+      "v": 6,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     },
+     "H": {
+      "v": 0.4,
+      "min": 0.3,
+      "max": 0.55,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "u*(0.7*H+0.93*(1-H))"
    }
   },
   {

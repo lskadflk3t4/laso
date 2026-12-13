@@ -63,10 +63,23 @@ The 10 physiology units with the most fixed-number calculations. 105 calcs now d
 | ☑ | `physio-28` | Le cœur | 9 | 9 |
 | ☑ | `physio-25` | Les propriétés du sang | 9 | 9 |
 
+## Batch 5 — physics: calculations with fresh numbers
+
+PACES UE3 solutions and mock exams, and the biophysics book units on fluid compartments, water–sodium balance, acid–base and diffusion. 126 calcs now draw new numbers each attempt; 5 stay fixed on purpose (constants, a fraction given in words, a prism problem that needs sine, steps tied to one exact ratio, an answer of 0 whose explanation is about exact compensation). No answer key changed. Details per item in `audit/c1/batch-5-physics-calcs.md`.
+
+| | Document | | Calcs | With fresh numbers |
+|---|---|---|---|---|
+| ☑ | `paces-qcm-20` | UE3 — Solutions | 25 | 24 |
+| ☑ | `paces-qcm-21` | UE3 — Concours blancs | 26 | 25 |
+| ☑ | `biophysique-01` | Compartiments liquidiens de l’organisme | 24 | 23 |
+| ☑ | `biophysique-02` | Équilibre hydrosodé | 19 | 19 |
+| ☑ | `biophysique-03` | Équilibre acidobasique | 19 | 18 |
+| ☑ | `biophysique-05` | Diffusion et convection simultanées du solvant à travers une membrane | 20 | 19 |
+
 ## Later batches (proposed order)
 
-Fixed-number calculations left: 1,083 of 1,225. Most are in the physics book units (476), then physiology (170), biochemistry (139), chemistry (90) and biostatistics (68).
+Fixed-number calculations left: 957 of 1,225. Physics 377, physiology 170, biochemistry 139, chemistry 90, biostatistics 68, cell biology 48.
 
-- Physics: `paces-qcm-20/21` (UE3 solutions and mock exams, 51 calcs), then `biophysique-01/02/03/05/06` (fluid compartments, water–sodium balance, acid–base, diffusion: 98 calcs), ~6 units per batch.
+- Physics, next: `biophysique-06/11/12/22/24` and `paces-qcm-13` (electro-diffusion, hearing, vision, radiology, ultrasound, X/gamma rays: 97 calcs), ~6 units per batch.
 - Remaining physiology units (8 or fewer calcs each).
 - The other course documents, subject by subject, starting with those that have the fewest official QCMs.

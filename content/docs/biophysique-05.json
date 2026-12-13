@@ -2600,17 +2600,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Quelle pression osmotique (en cm d’eau) correspond à une différence d’osmolalité de 2 mOsm/L à 37 °C ? (R = 8,31 J·K⁻¹·mol⁻¹, g = 9,81 m/s², ρ = 1 000 kg/m³)",
-    "en": "What osmotic pressure (in cm of water) corresponds to an osmolality difference of 2 mOsm/L at 37 °C? (R = 8.31 J·K⁻¹·mol⁻¹, g = 9.81 m/s², ρ = 1,000 kg/m³)",
-    "de": "Welcher osmotische Druck (in cm Wasser) entspricht einer Osmolalitätsdifferenz von 2 mOsm/L bei 37 °C? (R = 8,31 J·K⁻¹·mol⁻¹, g = 9,81 m/s², ρ = 1 000 kg/m³)"
+    "fr": "Quelle pression osmotique (en cm d’eau) correspond à une différence d’osmolalité de {d} mOsm/L à 37 °C ? (R = 8,31 J·K⁻¹·mol⁻¹, g = 9,81 m/s², ρ = 1 000 kg/m³)",
+    "en": "What osmotic pressure (in cm of water) corresponds to an osmolality difference of {d} mOsm/L at 37 °C? (R = 8.31 J·K⁻¹·mol⁻¹, g = 9.81 m/s², ρ = 1,000 kg/m³)",
+    "de": "Welcher osmotische Druck (in cm Wasser) entspricht einer Osmolalitätsdifferenz von {d} mOsm/L bei 37 °C? (R = 8,31 J·K⁻¹·mol⁻¹, g = 9,81 m/s², ρ = 1 000 kg/m³)"
    },
    "answer": 52.5,
    "unit": "cmH₂O",
    "tol": 0.03,
    "steps": {
-    "fr": "Π = 8,31 × 310 × 2 ≈ 5 152 Pa ; h = Π/(ρg) = 5 152/9 810 ≈ 0,525 m ≈ 52,5 cm.",
-    "en": "Π = 8.31 × 310 × 2 ≈ 5,152 Pa; h = Π/(ρg) = 5,152/9,810 ≈ 0.525 m ≈ 52.5 cm.",
-    "de": "Π = 8,31 × 310 × 2 ≈ 5 152 Pa; h = Π/(ρg) = 5 152/9 810 ≈ 0,525 m ≈ 52,5 cm."
+    "fr": "Π = 8,31 × 310 × {d} ≈ {=8.31*310*d} Pa ; h = Π/(ρg) = {=8.31*310*d}/9 810 ≈ {=8.31*310*d/9810} m ≈ {=8.31*310*d/98.1} cm.",
+    "en": "Π = 8.31 × 310 × {d} ≈ {=8.31*310*d} Pa; h = Π/(ρg) = {=8.31*310*d}/9,810 ≈ {=8.31*310*d/9810} m ≈ {=8.31*310*d/98.1} cm.",
+    "de": "Π = 8,31 × 310 × {d} ≈ {=8.31*310*d} Pa; h = Π/(ρg) = {=8.31*310*d}/9 810 ≈ {=8.31*310*d/9810} m ≈ {=8.31*310*d/98.1} cm."
    },
    "explain": {
     "fr": "Environ 26 cm d’eau par mOsm/L à 37 °C : doubler l’écart double la colonne. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -2619,7 +2619,18 @@
    },
    "id": "biophysique-05-0002",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 2,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "8.31*310*d/98.1"
+   }
   },
   {
    "chapter": {
@@ -3097,17 +3108,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Combien de grammes de NaCl (M = 58,5 g/mol) faut-il par litre pour obtenir une solution à 300 mOsm/L (NaCl totalement dissocié) ?",
-    "en": "How many grams of NaCl (M = 58.5 g/mol) per litre are needed for a 300 mOsm/L solution (NaCl fully dissociated)?",
-    "de": "Wie viel Gramm NaCl (M = 58,5 g/mol) pro Liter braucht man für eine 300 mOsm/L-Lösung (NaCl vollständig dissoziiert)?"
+    "fr": "Combien de grammes de NaCl (M = 58,5 g/mol) faut-il par litre pour obtenir une solution à {o} mOsm/L (NaCl totalement dissocié) ?",
+    "en": "How many grams of NaCl (M = 58.5 g/mol) per litre are needed for a {o} mOsm/L solution (NaCl fully dissociated)?",
+    "de": "Wie viel Gramm NaCl (M = 58,5 g/mol) pro Liter braucht man für eine {o} mOsm/L-Lösung (NaCl vollständig dissoziiert)?"
    },
    "answer": 8.78,
    "unit": "g/L",
    "tol": 0.03,
    "steps": {
-    "fr": "300 mOsm/L ÷ 2 = 150 mmol/L ; 0,150 × 58,5 ≈ 8,8 g/L (≈ 9 g/L, le « sérum physiologique »).",
-    "en": "300 mOsm/L ÷ 2 = 150 mmol/L; 0.150 × 58.5 ≈ 8.8 g/L (≈ 9 g/L, ‘normal saline’).",
-    "de": "300 mOsm/L ÷ 2 = 150 mmol/L; 0,150 × 58,5 ≈ 8,8 g/L (≈ 9 g/L, „physiologische Kochsalzlösung“)."
+    "fr": "{o} mOsm/L ÷ 2 = {=o/2} mmol/L ; {=o/2000} × 58,5 ≈ {=o/2000*58.5} g/L.",
+    "en": "{o} mOsm/L ÷ 2 = {=o/2} mmol/L; {=o/2000} × 58.5 ≈ {=o/2000*58.5} g/L.",
+    "de": "{o} mOsm/L ÷ 2 = {=o/2} mmol/L; {=o/2000} × 58,5 ≈ {=o/2000*58.5} g/L."
    },
    "explain": {
     "fr": "Chaque NaCl donne deux particules (Na⁺ et Cl⁻). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -3116,7 +3127,18 @@
    },
    "id": "biophysique-05-0012",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "o": {
+      "v": 300,
+      "min": 100,
+      "max": 600,
+      "step": 10
+     }
+    },
+    "expr": "o/2000*58.5"
+   }
   },
   {
    "chapter": {
@@ -3197,17 +3219,17 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Un liquide biologique gèle à −0,60 °C. Quelle est son activité osmotique (mOsm/kg) ? (K_c = 1,86 °C par osmol)",
-    "en": "A biological fluid freezes at −0.60 °C. What is its osmotic activity (mOsm/kg)? (K_c = 1.86 °C per osmol)",
-    "de": "Eine Körperflüssigkeit gefriert bei −0,60 °C. Wie groß ist ihre osmotische Aktivität (mOsm/kg)? (K_c = 1,86 °C pro osmol)"
+    "fr": "Un liquide biologique gèle à −{d} °C. Quelle est son activité osmotique (mOsm/kg) ? (K_c = 1,86 °C par osmol)",
+    "en": "A biological fluid freezes at −{d} °C. What is its osmotic activity (mOsm/kg)? (K_c = 1.86 °C per osmol)",
+    "de": "Eine Körperflüssigkeit gefriert bei −{d} °C. Wie groß ist ihre osmotische Aktivität (mOsm/kg)? (K_c = 1,86 °C pro osmol)"
    },
    "answer": 323,
    "unit": "mOsm/kg",
    "tol": 0.02,
    "steps": {
-    "fr": "A_osm = 0,60/1,86 ≈ 0,323 osmol/kg = 323 mOsm/kg.",
-    "en": "A_osm = 0.60/1.86 ≈ 0.323 osmol/kg = 323 mOsm/kg.",
-    "de": "A_osm = 0,60/1,86 ≈ 0,323 osmol/kg = 323 mOsm/kg."
+    "fr": "A_osm = {d}/1,86 ≈ {=d/1.86} osmol/kg = {=1000*d/1.86} mOsm/kg.",
+    "en": "A_osm = {d}/1.86 ≈ {=d/1.86} osmol/kg = {=1000*d/1.86} mOsm/kg.",
+    "de": "A_osm = {d}/1,86 ≈ {=d/1.86} osmol/kg = {=1000*d/1.86} mOsm/kg."
    },
    "explain": {
     "fr": "La cryoscopie donne l’activité osmotique, pas directement l’osmolalité. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -3216,7 +3238,19 @@
    },
    "id": "biophysique-05-0016",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 0.6,
+      "min": 0.2,
+      "max": 1.2,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "1000*d/1.86"
+   }
   },
   {
    "chapter": {
@@ -3307,17 +3341,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Une solution a une osmolalité calculée de 320 mOsm/L et une activité osmotique mesurée de 300 mOsm/kg. Coefficient d’activité osmotique γ ?",
-    "en": "A solution has a calculated osmolality of 320 mOsm/L and a measured osmotic activity of 300 mOsm/kg. Osmotic activity coefficient γ?",
-    "de": "Eine Lösung hat eine berechnete Osmolalität von 320 mOsm/L und eine gemessene osmotische Aktivität von 300 mOsm/kg. Osmotischer Aktivitätskoeffizient γ?"
+    "fr": "Une solution a une osmolalité calculée de {c} mOsm/L et une activité osmotique mesurée de {m} mOsm/kg. Coefficient d’activité osmotique γ ?",
+    "en": "A solution has a calculated osmolality of {c} mOsm/L and a measured osmotic activity of {m} mOsm/kg. Osmotic activity coefficient γ?",
+    "de": "Eine Lösung hat eine berechnete Osmolalität von {c} mOsm/L und eine gemessene osmotische Aktivität von {m} mOsm/kg. Osmotischer Aktivitätskoeffizient γ?"
    },
    "answer": 0.9375,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "γ = A_osm/[osM] = 300/320 ≈ 0,94.",
-    "en": "γ = A_osm/[osM] = 300/320 ≈ 0.94.",
-    "de": "γ = A_osm/[osM] = 300/320 ≈ 0,94."
+    "fr": "γ = A_osm/[osM] = {m}/{c} ≈ {=m/c}.",
+    "en": "γ = A_osm/[osM] = {m}/{c} ≈ {=m/c}.",
+    "de": "γ = A_osm/[osM] = {m}/{c} ≈ {=m/c}."
    },
    "explain": {
     "fr": "Le rapport mesuré/calculé traduit l’écart à l’idéalité. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -3326,7 +3360,25 @@
    },
    "id": "biophysique-05-0018",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 320,
+      "min": 290,
+      "max": 340,
+      "step": 1
+     },
+     "m": {
+      "v": 300,
+      "min": 270,
+      "max": 320,
+      "step": 1
+     }
+    },
+    "expr": "m/c",
+    "if": "c-m"
+   }
   },
   {
    "chapter": {
@@ -3337,17 +3389,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Un patient insuffisant rénal a un delta cryoscopique de −0,58 °C et une urée plasmatique de 30 mmol/L. Osmolalité efficace estimée (mOsm/L), en suivant la méthode simple du livre (Δϑ/1,86 puis soustraction de l’urée) ?",
-    "en": "A renal failure patient has a cryoscopic delta of −0.58 °C and plasma urea of 30 mmol/L. Estimated effective osmolality (mOsm/L), following the book’s simple method (Δϑ/1.86 then subtract urea)?",
-    "de": "Ein Patient mit Niereninsuffizienz hat ein kryoskopisches Delta von −0,58 °C und Plasmaharnstoff 30 mmol/L. Geschätzte effektive Osmolalität (mOsm/L) nach der einfachen Methode des Buches (Δϑ/1,86, dann Harnstoff abziehen)?"
+    "fr": "Un patient insuffisant rénal a un delta cryoscopique de −{d} °C et une urée plasmatique de {u} mmol/L. Osmolalité efficace estimée (mOsm/L), en suivant la méthode simple du livre (Δϑ/1,86 puis soustraction de l’urée) ?",
+    "en": "A renal failure patient has a cryoscopic delta of −{d} °C and plasma urea of {u} mmol/L. Estimated effective osmolality (mOsm/L), following the book’s simple method (Δϑ/1.86 then subtract urea)?",
+    "de": "Ein Patient mit Niereninsuffizienz hat ein kryoskopisches Delta von −{d} °C und Plasmaharnstoff {u} mmol/L. Geschätzte effektive Osmolalität (mOsm/L) nach der einfachen Methode des Buches (Δϑ/1,86, dann Harnstoff abziehen)?"
    },
    "answer": 282,
    "unit": "mOsm/L",
    "tol": 0.02,
    "steps": {
-    "fr": "0,58/1,86 ≈ 0,312 osmol → 312 mOsm/L ; 312 − 30 = 282 mOsm/L.",
-    "en": "0.58/1.86 ≈ 0.312 osmol → 312 mOsm/L; 312 − 30 = 282 mOsm/L.",
-    "de": "0,58/1,86 ≈ 0,312 osmol → 312 mOsm/L; 312 − 30 = 282 mOsm/L."
+    "fr": "{d}/1,86 ≈ {=d/1.86} osmol → {=1000*d/1.86} mOsm/L ; {=1000*d/1.86} − {u} = {=(1000*d/1.86-u)} mOsm/L.",
+    "en": "{d}/1.86 ≈ {=d/1.86} osmol → {=1000*d/1.86} mOsm/L; {=1000*d/1.86} − {u} = {=(1000*d/1.86-u)} mOsm/L.",
+    "de": "{d}/1,86 ≈ {=d/1.86} osmol → {=1000*d/1.86} mOsm/L; {=1000*d/1.86} − {u} = {=(1000*d/1.86-u)} mOsm/L."
    },
    "explain": {
     "fr": "L’urée n’est pas une osmole efficace ; ici l’osmolalité efficace est basse malgré une osmolalité totale élevée, ce qui signe une surcharge hydrique (hyponatrémie). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -3356,7 +3408,26 @@
    },
    "id": "biophysique-05-0019",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 0.58,
+      "min": 0.5,
+      "max": 0.7,
+      "step": 0.01,
+      "dp": 2
+     },
+     "u": {
+      "v": 30,
+      "min": 10,
+      "max": 60,
+      "step": 1
+     }
+    },
+    "expr": "(1000*d/1.86-u)",
+    "if": "285-(1000*d/1.86-u)"
+   }
   },
   {
    "chapter": {
@@ -3507,17 +3578,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Une protéine de masse molaire 50 000 g/mol est dissoute à 100 g/L. Quelle est son osmolalité (mOsm/L) ?",
-    "en": "A protein of molar mass 50,000 g/mol is dissolved at 100 g/L. What is its osmolality (mOsm/L)?",
-    "de": "Ein Protein der Molmasse 50 000 g/mol ist mit 100 g/L gelöst. Wie groß ist seine Osmolalität (mOsm/L)?"
+    "fr": "Une protéine de masse molaire {M} g/mol est dissoute à {c} g/L. Quelle est son osmolalité (mOsm/L) ?",
+    "en": "A protein of molar mass {M} g/mol is dissolved at {c} g/L. What is its osmolality (mOsm/L)?",
+    "de": "Ein Protein der Molmasse {M} g/mol ist mit {c} g/L gelöst. Wie groß ist seine Osmolalität (mOsm/L)?"
    },
    "answer": 2,
    "unit": "mOsm/L",
    "tol": 0.01,
    "steps": {
-    "fr": "100/50 000 = 0,002 mol/L = 2 mOsm/L (non dissociée).",
-    "en": "100/50,000 = 0.002 mol/L = 2 mOsm/L (non-dissociated).",
-    "de": "100/50 000 = 0,002 mol/L = 2 mOsm/L (nicht dissoziiert)."
+    "fr": "{c}/{M} = {=c/M} mol/L = {=1000*c/M} mOsm/L (non dissociée).",
+    "en": "{c}/{M} = {=c/M} mol/L = {=1000*c/M} mOsm/L (non-dissociated).",
+    "de": "{c}/{M} = {=c/M} mol/L = {=1000*c/M} mOsm/L (nicht dissoziiert)."
    },
    "explain": {
     "fr": "Même à forte concentration pondérale, une macromolécule ne fait que quelques mOsm/L. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -3526,7 +3597,24 @@
    },
    "id": "biophysique-05-0022",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "M": {
+      "v": 50000,
+      "min": 20000,
+      "max": 200000,
+      "step": 10000
+     },
+     "c": {
+      "v": 100,
+      "min": 20,
+      "max": 200,
+      "step": 10
+     }
+    },
+    "expr": "1000*c/M"
+   }
   },
   {
    "chapter": {
@@ -3739,17 +3827,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Même capillaire (ΔP de 36 à 14 mmHg), mais la pression oncotique tombe à 19 mmHg (hypoalbuminémie). Nouvelle pression efficace moyenne (mmHg) ?",
-    "en": "Same capillary (ΔP from 36 to 14 mmHg), but oncotic pressure falls to 19 mmHg (hypoalbuminaemia). New mean effective pressure (mmHg)?",
-    "de": "Gleiche Kapillare (ΔP von 36 auf 14 mmHg), aber der onkotische Druck fällt auf 19 mmHg (Hypalbuminämie). Neuer mittlerer effektiver Druck (mmHg)?"
+    "fr": "Même capillaire (ΔP de 36 à 14 mmHg), mais la pression oncotique tombe à {o} mmHg (hypoalbuminémie). Nouvelle pression efficace moyenne (mmHg) ?",
+    "en": "Same capillary (ΔP from 36 to 14 mmHg), but oncotic pressure falls to {o} mmHg (hypoalbuminaemia). New mean effective pressure (mmHg)?",
+    "de": "Gleiche Kapillare (ΔP von 36 auf 14 mmHg), aber der onkotische Druck fällt auf {o} mmHg (Hypalbuminämie). Neuer mittlerer effektiver Druck (mmHg)?"
    },
    "answer": 6,
    "unit": "mmHg",
    "tol": 0.03,
    "steps": {
-    "fr": "25 − 19 = +6 mmHg : filtration nette vers l’interstitium.",
-    "en": "25 − 19 = +6 mmHg: net filtration towards the interstitium.",
-    "de": "25 − 19 = +6 mmHg: Nettofiltration ins Interstitium."
+    "fr": "25 − {o} = +{=25-o} mmHg : filtration nette vers l’interstitium.",
+    "en": "25 − {o} = +{=25-o} mmHg: net filtration towards the interstitium.",
+    "de": "25 − {o} = +{=25-o} mmHg: Nettofiltration ins Interstitium."
    },
    "explain": {
     "fr": "Une baisse de la pression oncotique rend la moyenne positive : c’est le mécanisme des œdèmes hypoprotidémiques. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -3758,7 +3846,18 @@
    },
    "id": "biophysique-05-0027",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "o": {
+      "v": 19,
+      "min": 15,
+      "max": 24,
+      "step": 1
+     }
+    },
+    "expr": "25-o"
+   }
   },
   {
    "chapter": {
@@ -4024,17 +4123,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Le glomérule filtre environ 0,3 g/L de protéines et le DFG est de 160 L/jour. Quelle masse de protéines (g/jour) le tubule doit-il réabsorber ?",
-    "en": "The glomerulus filters about 0.3 g/L of protein and GFR is 160 L/day. What mass of protein (g/day) must the tubule reabsorb?",
-    "de": "Der Glomerulus filtriert etwa 0,3 g/L Protein bei einer GFR von 160 L/Tag. Welche Proteinmasse (g/Tag) muss der Tubulus rückresorbieren?"
+    "fr": "Le glomérule filtre environ {c} g/L de protéines et le DFG est de {D} L/jour. Quelle masse de protéines (g/jour) le tubule doit-il réabsorber ?",
+    "en": "The glomerulus filters about {c} g/L of protein and GFR is {D} L/day. What mass of protein (g/day) must the tubule reabsorb?",
+    "de": "Der Glomerulus filtriert etwa {c} g/L Protein bei einer GFR von {D} L/Tag. Welche Proteinmasse (g/Tag) muss der Tubulus rückresorbieren?"
    },
    "answer": 48,
    "unit": "g/jour",
    "tol": 0.02,
    "steps": {
-    "fr": "0,3 g/L × 160 L/jour = 48 g/jour.",
-    "en": "0.3 g/L × 160 L/day = 48 g/day.",
-    "de": "0,3 g/L × 160 L/Tag = 48 g/Tag."
+    "fr": "{c} g/L × {D} L/jour = {=c*D} g/jour.",
+    "en": "{c} g/L × {D} L/day = {=c*D} g/day.",
+    "de": "{c} g/L × {D} L/Tag = {=c*D} g/Tag."
    },
    "explain": {
     "fr": "Presque tout est réabsorbé : l’urine normale contient moins de 0,2 g/jour de protéines. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4043,7 +4142,25 @@
    },
    "id": "biophysique-05-0032",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 0.3,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.05,
+      "dp": 2
+     },
+     "D": {
+      "v": 160,
+      "min": 100,
+      "max": 200,
+      "step": 10
+     }
+    },
+    "expr": "c*D"
+   }
   },
   {
    "chapter": {
@@ -4054,17 +4171,17 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Convertir un DFG de 120 mL/min en litres par jour.",
-    "en": "Convert a GFR of 120 mL/min into litres per day.",
-    "de": "Rechne eine GFR von 120 mL/min in Liter pro Tag um."
+    "fr": "Convertir un DFG de {D} mL/min en litres par jour.",
+    "en": "Convert a GFR of {D} mL/min into litres per day.",
+    "de": "Rechne eine GFR von {D} mL/min in Liter pro Tag um."
    },
    "answer": 172.8,
    "unit": "L/jour",
    "tol": 0.01,
    "steps": {
-    "fr": "120 mL/min × 1 440 min/jour = 172 800 mL ≈ 173 L/jour.",
-    "en": "120 mL/min × 1,440 min/day = 172,800 mL ≈ 173 L/day.",
-    "de": "120 mL/min × 1 440 min/Tag = 172 800 mL ≈ 173 L/Tag."
+    "fr": "{D} mL/min × 1 440 min/jour = {=1440*D} mL ≈ {=1.44*D} L/jour.",
+    "en": "{D} mL/min × 1,440 min/day = {=1440*D} mL ≈ {=1.44*D} L/day.",
+    "de": "{D} mL/min × 1 440 min/Tag = {=1440*D} mL ≈ {=1.44*D} L/Tag."
    },
    "explain": {
     "fr": "Ordre de grandeur à retenir : ≈ 170 L d’ultrafiltrat par jour. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4073,7 +4190,18 @@
    },
    "id": "biophysique-05-0033",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 120,
+      "min": 60,
+      "max": 150,
+      "step": 5
+     }
+    },
+    "expr": "1.44*D"
+   }
   },
   {
    "chapter": {
@@ -4153,17 +4281,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Glomérule : P_CG = 50 mmHg, P_T = 15 mmHg, pression oncotique moyenne 27 mmHg, K_f = 5 nL/min/mmHg. Débit de filtration (nL/min) ?",
-    "en": "Glomerulus: P_CG = 50 mmHg, P_T = 15 mmHg, mean oncotic pressure 27 mmHg, K_f = 5 nL/min/mmHg. Filtration rate (nL/min)?",
-    "de": "Glomerulus: P_CG = 50 mmHg, P_T = 15 mmHg, mittlerer onkotischer Druck 27 mmHg, K_f = 5 nL/min/mmHg. Filtrationsrate (nL/min)?"
+    "fr": "Glomérule : P_CG = {a} mmHg, P_T = {b} mmHg, pression oncotique moyenne {c} mmHg, K_f = {k} nL/min/mmHg. Débit de filtration (nL/min) ?",
+    "en": "Glomerulus: P_CG = {a} mmHg, P_T = {b} mmHg, mean oncotic pressure {c} mmHg, K_f = {k} nL/min/mmHg. Filtration rate (nL/min)?",
+    "de": "Glomerulus: P_CG = {a} mmHg, P_T = {b} mmHg, mittlerer onkotischer Druck {c} mmHg, K_f = {k} nL/min/mmHg. Filtrationsrate (nL/min)?"
    },
    "answer": 40,
    "unit": "nL/min",
    "tol": 0.02,
    "steps": {
-    "fr": "P_eff = (50 − 15) − 27 = 8 mmHg ; q_UF = 5 × 8 = 40 nL/min.",
-    "en": "P_eff = (50 − 15) − 27 = 8 mmHg; q_UF = 5 × 8 = 40 nL/min.",
-    "de": "P_eff = (50 − 15) − 27 = 8 mmHg; q_UF = 5 × 8 = 40 nL/min."
+    "fr": "P_eff = ({a} − {b}) − {c} = {=a-b-c} mmHg ; q_UF = {k} × {=a-b-c} = {=k*(a-b-c)} nL/min.",
+    "en": "P_eff = ({a} − {b}) − {c} = {=a-b-c} mmHg; q_UF = {k} × {=a-b-c} = {=k*(a-b-c)} nL/min.",
+    "de": "P_eff = ({a} − {b}) − {c} = {=a-b-c} mmHg; q_UF = {k} × {=a-b-c} = {=k*(a-b-c)} nL/min."
    },
    "explain": {
     "fr": "Seule la pression efficace moyenne compte, multipliée par K_f = L_H·S. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4172,7 +4300,37 @@
    },
    "id": "biophysique-05-0035",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 50,
+      "min": 40,
+      "max": 60,
+      "step": 1
+     },
+     "b": {
+      "v": 15,
+      "min": 10,
+      "max": 20,
+      "step": 1
+     },
+     "c": {
+      "v": 27,
+      "min": 22,
+      "max": 32,
+      "step": 1
+     },
+     "k": {
+      "v": 5,
+      "min": 2,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "k*(a-b-c)",
+    "if": "a-b-c"
+   }
   },
   {
    "chapter": {
@@ -4406,17 +4564,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Créatininémie 100 µmol/L ; créatinine urinaire 8 mmol/L ; diurèse 1,8 L/24 h. Clairance de la créatinine (mL/min) ?",
-    "en": "Plasma creatinine 100 µmol/L; urine creatinine 8 mmol/L; urine output 1.8 L/24 h. Creatinine clearance (mL/min)?",
-    "de": "Plasmakreatinin 100 µmol/L; Urinkreatinin 8 mmol/L; Diurese 1,8 L/24 h. Kreatinin-Clearance (mL/min)?"
+    "fr": "Créatininémie {P} µmol/L ; créatinine urinaire {U} mmol/L ; diurèse {Vu} L/24 h. Clairance de la créatinine (mL/min) ?",
+    "en": "Plasma creatinine {P} µmol/L; urine creatinine {U} mmol/L; urine output {Vu} L/24 h. Creatinine clearance (mL/min)?",
+    "de": "Plasmakreatinin {P} µmol/L; Urinkreatinin {U} mmol/L; Diurese {Vu} L/24 h. Kreatinin-Clearance (mL/min)?"
    },
    "answer": 100,
    "unit": "mL/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Cl = U·V/P = (8 000 µmol/L × 1,8 L/j)/100 µmol/L = 144 L/j ; 144 000 mL/1 440 min = 100 mL/min.",
-    "en": "Cl = U·V/P = (8,000 µmol/L × 1.8 L/d)/100 µmol/L = 144 L/d; 144,000 mL/1,440 min = 100 mL/min.",
-    "de": "Cl = U·V/P = (8 000 µmol/L × 1,8 L/d)/100 µmol/L = 144 L/d; 144 000 mL/1 440 min = 100 mL/min."
+    "fr": "Cl = U·V/P = ({=1000*U} µmol/L × {Vu} L/j)/{P} µmol/L = {=1000*U*Vu/P} L/j ; {=1000000*U*Vu/P} mL/1 440 min = {=1000*U*Vu/P/1.44} mL/min.",
+    "en": "Cl = U·V/P = ({=1000*U} µmol/L × {Vu} L/d)/{P} µmol/L = {=1000*U*Vu/P} L/d; {=1000000*U*Vu/P} mL/1,440 min = {=1000*U*Vu/P/1.44} mL/min.",
+    "de": "Cl = U·V/P = ({=1000*U} µmol/L × {Vu} L/d)/{P} µmol/L = {=1000*U*Vu/P} L/d; {=1000000*U*Vu/P} mL/1 440 min = {=1000*U*Vu/P/1.44} mL/min."
    },
    "explain": {
     "fr": "Mettre U et P dans la même unité, puis convertir L/jour en mL/min. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4425,7 +4583,31 @@
    },
    "id": "biophysique-05-0042",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 100,
+      "min": 50,
+      "max": 300,
+      "step": 5
+     },
+     "U": {
+      "v": 8,
+      "min": 3,
+      "max": 20,
+      "step": 1
+     },
+     "Vu": {
+      "v": 1.8,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "1000*U*Vu/P/1.44"
+   }
   },
   {
    "chapter": {
@@ -4608,17 +4790,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Glomérule : protidémie 60 g/L à l’entrée et 80 g/L à la sortie. Fraction de filtration τ ?",
-    "en": "Glomerulus: plasma protein 60 g/L at entry and 80 g/L at exit. Filtration fraction τ?",
-    "de": "Glomerulus: Proteinkonzentration 60 g/L am Eingang, 80 g/L am Ausgang. Filtrationsfraktion τ?"
+    "fr": "Glomérule : protidémie {a} g/L à l’entrée et {b} g/L à la sortie. Fraction de filtration τ ?",
+    "en": "Glomerulus: plasma protein {a} g/L at entry and {b} g/L at exit. Filtration fraction τ?",
+    "de": "Glomerulus: Proteinkonzentration {a} g/L am Eingang, {b} g/L am Ausgang. Filtrationsfraktion τ?"
    },
    "answer": 0.25,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "τ = 1 − c_e/c_s = 1 − 60/80 = 0,25.",
-    "en": "τ = 1 − c_e/c_s = 1 − 60/80 = 0.25.",
-    "de": "τ = 1 − c_e/c_s = 1 − 60/80 = 0,25."
+    "fr": "τ = 1 − c_e/c_s = 1 − {a}/{b} = {=1-a/b}.",
+    "en": "τ = 1 − c_e/c_s = 1 − {a}/{b} = {=1-a/b}.",
+    "de": "τ = 1 − c_e/c_s = 1 − {a}/{b} = {=1-a/b}."
    },
    "explain": {
     "fr": "Conservation des protéines : q_P·c_e = (q_P − q_UF)·c_s. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4627,7 +4809,25 @@
    },
    "id": "biophysique-05-0047",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 60,
+      "min": 50,
+      "max": 80,
+      "step": 1
+     },
+     "b": {
+      "v": 80,
+      "min": 60,
+      "max": 110,
+      "step": 1
+     }
+    },
+    "expr": "1-a/b",
+    "if": "b-a"
+   }
   },
   {
    "chapter": {
@@ -4638,17 +4838,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Un globule rouge de 92 µm³ en milieu isotonique (300 mOsm/L) peut atteindre au maximum 138 µm³ (sphère). Concentration de NaCl (mmol/L) à laquelle il devient sphérique ?",
-    "en": "A 92 µm³ red cell in isotonic medium (300 mOsm/L) can reach at most 138 µm³ (sphere). NaCl concentration (mmol/L) at which it becomes spherical?",
-    "de": "Ein Erythrozyt von 92 µm³ in isotonem Milieu (300 mOsm/L) kann maximal 138 µm³ (Kugel) erreichen. Bei welcher NaCl-Konzentration (mmol/L) wird er kugelförmig?"
+    "fr": "Un globule rouge de {Vg} µm³ en milieu isotonique (300 mOsm/L) peut atteindre au maximum {M} µm³ (sphère). Concentration de NaCl (mmol/L) à laquelle il devient sphérique ?",
+    "en": "A {Vg} µm³ red cell in isotonic medium (300 mOsm/L) can reach at most {M} µm³ (sphere). NaCl concentration (mmol/L) at which it becomes spherical?",
+    "de": "Ein Erythrozyt von {Vg} µm³ in isotonem Milieu (300 mOsm/L) kann maximal {M} µm³ (Kugel) erreichen. Bei welcher NaCl-Konzentration (mmol/L) wird er kugelförmig?"
    },
    "answer": 100,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "300 × 92 = c × 138 → c = 200 mOsm/L ; NaCl = 200/2 = 100 mmol/L.",
-    "en": "300 × 92 = c × 138 → c = 200 mOsm/L; NaCl = 200/2 = 100 mmol/L.",
-    "de": "300 × 92 = c × 138 → c = 200 mOsm/L; NaCl = 200/2 = 100 mmol/L."
+    "fr": "300 × {Vg} = c × {M} → c = {=300*Vg/M} mOsm/L ; NaCl = {=300*Vg/M}/2 = {=150*Vg/M} mmol/L.",
+    "en": "300 × {Vg} = c × {M} → c = {=300*Vg/M} mOsm/L; NaCl = {=300*Vg/M}/2 = {=150*Vg/M} mmol/L.",
+    "de": "300 × {Vg} = c × {M} → c = {=300*Vg/M} mOsm/L; NaCl = {=300*Vg/M}/2 = {=150*Vg/M} mmol/L."
    },
    "explain": {
     "fr": "Les osmoles internes sont constantes ; l’équilibre osmotique impose l’égalité avec l’osmolalité externe. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4657,7 +4857,25 @@
    },
    "id": "biophysique-05-0048",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vg": {
+      "v": 92,
+      "min": 80,
+      "max": 100,
+      "step": 1
+     },
+     "M": {
+      "v": 138,
+      "min": 120,
+      "max": 160,
+      "step": 1
+     }
+    },
+    "expr": "150*Vg/M",
+    "if": "M-Vg"
+   }
   },
   {
    "chapter": {
@@ -4668,17 +4886,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Ce même globule (200 mOsm/L à l’état sphérique) est placé dans du NaCl à 70 mmol/L. Différence de pression transmembranaire en atmosphères à 37 °C ? (R = 8,31 ; 1 atm ≈ 1,013 × 10⁵ Pa)",
-    "en": "This same cell (200 mOsm/L when spherical) is placed in 70 mmol/L NaCl. Transmembrane pressure difference in atmospheres at 37 °C? (R = 8.31; 1 atm ≈ 1.013 × 10⁵ Pa)",
-    "de": "Derselbe Erythrozyt (200 mOsm/L als Kugel) kommt in 70 mmol/L NaCl. Transmembrane Druckdifferenz in Atmosphären bei 37 °C? (R = 8,31; 1 atm ≈ 1,013 × 10⁵ Pa)"
+    "fr": "Ce même globule (200 mOsm/L à l’état sphérique) est placé dans du NaCl à {n} mmol/L. Différence de pression transmembranaire en atmosphères à 37 °C ? (R = 8,31 ; 1 atm ≈ 1,013 × 10⁵ Pa)",
+    "en": "This same cell (200 mOsm/L when spherical) is placed in {n} mmol/L NaCl. Transmembrane pressure difference in atmospheres at 37 °C? (R = 8.31; 1 atm ≈ 1.013 × 10⁵ Pa)",
+    "de": "Derselbe Erythrozyt (200 mOsm/L als Kugel) kommt in {n} mmol/L NaCl. Transmembrane Druckdifferenz in Atmosphären bei 37 °C? (R = 8,31; 1 atm ≈ 1,013 × 10⁵ Pa)"
    },
    "answer": 1.53,
    "unit": "atm",
    "tol": 0.03,
    "steps": {
-    "fr": "Externe : 140 mOsm/L ; Δc = 200 − 140 = 60 osmol/m³ ; ΔP = 8,31 × 310 × 60 ≈ 1,55 × 10⁵ Pa ≈ 1,53 atm.",
-    "en": "External: 140 mOsm/L; Δc = 200 − 140 = 60 osmol/m³; ΔP = 8.31 × 310 × 60 ≈ 1.55 × 10⁵ Pa ≈ 1.53 atm.",
-    "de": "Außen: 140 mOsm/L; Δc = 200 − 140 = 60 osmol/m³; ΔP = 8,31 × 310 × 60 ≈ 1,55 × 10⁵ Pa ≈ 1,53 atm."
+    "fr": "Externe : {=2*n} mOsm/L ; Δc = 200 − {=2*n} = {=200-2*n} osmol/m³ ; ΔP = 8,31 × 310 × {=200-2*n} ≈ {=8.31*310*(200-2*n)} Pa ≈ {=8.31*310*(200-2*n)/101300} atm.",
+    "en": "External: {=2*n} mOsm/L; Δc = 200 − {=2*n} = {=200-2*n} osmol/m³; ΔP = 8.31 × 310 × {=200-2*n} ≈ {=8.31*310*(200-2*n)} Pa ≈ {=8.31*310*(200-2*n)/101300} atm.",
+    "de": "Außen: {=2*n} mOsm/L; Δc = 200 − {=2*n} = {=200-2*n} osmol/m³; ΔP = 8,31 × 310 × {=200-2*n} ≈ {=8.31*310*(200-2*n)} Pa ≈ {=8.31*310*(200-2*n)/101300} atm."
    },
    "explain": {
     "fr": "Une fois la sphère atteinte, le volume est bloqué et l’écart d’osmolalité se traduit en surpression. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4687,7 +4905,18 @@
    },
    "id": "biophysique-05-0049",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 70,
+      "min": 30,
+      "max": 95,
+      "step": 5
+     }
+    },
+    "expr": "8.31*310*(200-2*n)/101300"
+   }
   },
   {
    "chapter": {
@@ -4815,26 +5044,43 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Osmomètre cylindrique plongé dans un grand volume d’eau pure, niveaux initialement égaux. La solution protéique occupe 6 cm de tube sous la surface de l’eau, et sa pression osmotique initiale vaut 40 cm d’eau. Hauteur d’ascension h à l’équilibre (densité 1) ?",
-    "en": "Cylindrical osmometer dipped in a large volume of pure water, levels initially equal. The protein solution fills 6 cm of tube below the water surface, and its initial osmotic pressure is 40 cm of water. Equilibrium rise h (density 1)?",
-    "de": "Zylindrisches Osmometer in einem großen Volumen reinen Wassers, Pegel anfangs gleich. Die Proteinlösung füllt 6 cm Rohr unter der Wasseroberfläche, ihr anfänglicher osmotischer Druck beträgt 40 cm Wasser. Steighöhe h im Gleichgewicht (Dichte 1)?"
+    "fr": "Osmomètre cylindrique plongé dans un grand volume d’eau pure, niveaux initialement égaux. La solution protéique occupe {a} cm de tube sous la surface de l’eau, et sa pression osmotique initiale vaut {P} cm d’eau. Hauteur d’ascension h à l’équilibre (densité 1) ?",
+    "en": "Cylindrical osmometer dipped in a large volume of pure water, levels initially equal. The protein solution fills {a} cm of tube below the water surface, and its initial osmotic pressure is {P} cm of water. Equilibrium rise h (density 1)?",
+    "de": "Zylindrisches Osmometer in einem großen Volumen reinen Wassers, Pegel anfangs gleich. Die Proteinlösung füllt {a} cm Rohr unter der Wasseroberfläche, ihr anfänglicher osmotischer Druck beträgt {P} cm Wasser. Steighöhe h im Gleichgewicht (Dichte 1)?"
    },
    "answer": 12.8,
    "unit": "cm",
    "tol": 0.02,
    "steps": {
-    "fr": "La protéine se dilue dans (h + 6) cm : Π = 40 × 6/(h + 6). Équilibre : h = 240/(h + 6), soit h² + 6h − 240 = 0 → h = (−6 + √996)/2 ≈ 12,8 cm.",
-    "en": "The protein is diluted into (h + 6) cm: Π = 40 × 6/(h + 6). Equilibrium: h = 240/(h + 6), i.e. h² + 6h − 240 = 0 → h = (−6 + √996)/2 ≈ 12.8 cm.",
-    "de": "Das Protein verdünnt sich auf (h + 6) cm: Π = 40 × 6/(h + 6). Gleichgewicht: h = 240/(h + 6), also h² + 6h − 240 = 0 → h = (−6 + √996)/2 ≈ 12,8 cm."
+    "fr": "La protéine se dilue dans (h + {a}) cm : Π = {P} × {a}/(h + {a}). Équilibre : h = {=P*a}/(h + {a}), soit h² + {a}h − {=P*a} = 0 → h = (−{a} + √{=a*a+4*P*a})/2 ≈ {=(-a+sqrt(a*a+4*P*a))/2} cm.",
+    "en": "The protein is diluted into (h + {a}) cm: Π = {P} × {a}/(h + {a}). Equilibrium: h = {=P*a}/(h + {a}), i.e. h² + {a}h − {=P*a} = 0 → h = (−{a} + √{=a*a+4*P*a})/2 ≈ {=(-a+sqrt(a*a+4*P*a))/2} cm.",
+    "de": "Das Protein verdünnt sich auf (h + {a}) cm: Π = {P} × {a}/(h + {a}). Gleichgewicht: h = {=P*a}/(h + {a}), also h² + {a}h − {=P*a} = 0 → h = (−{a} + √{=a*a+4*P*a})/2 ≈ {=(-a+sqrt(a*a+4*P*a))/2} cm."
    },
    "explain": {
-    "fr": "L’eau qui monte dilue la solution : la hauteur atteinte est bien inférieure aux 40 cm attendus sans dilution. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
-    "en": "The rising water dilutes the solution: the height reached is far below the 40 cm expected without dilution. Answer computed from this exercise’s own values (no worked answer in the book).",
-    "de": "Das aufsteigende Wasser verdünnt die Lösung: Die erreichte Höhe liegt weit unter den ohne Verdünnung erwarteten 40 cm. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+    "fr": "L’eau qui monte dilue la solution : la hauteur atteinte est bien inférieure aux {P} cm attendus sans dilution. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The rising water dilutes the solution: the height reached is far below the {P} cm expected without dilution. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das aufsteigende Wasser verdünnt die Lösung: Die erreichte Höhe liegt weit unter den ohne Verdünnung erwarteten {P} cm. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-05-0052",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 6,
+      "min": 3,
+      "max": 10,
+      "step": 1
+     },
+     "P": {
+      "v": 40,
+      "min": 20,
+      "max": 60,
+      "step": 5
+     }
+    },
+    "expr": "(-a+sqrt(a*a+4*P*a))/2"
+   }
   },
   {
    "chapter": {
@@ -4867,17 +5113,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Hématocrite 42 % et 4,5 millions de globules rouges par mm³ de sang. Volume globulaire moyen (µm³) ?",
-    "en": "Haematocrit 42% and 4.5 million red cells per mm³ of blood. Mean corpuscular volume (µm³)?",
-    "de": "Hämatokrit 42 % und 4,5 Millionen Erythrozyten pro mm³ Blut. Mittleres Erythrozytenvolumen (µm³)?"
+    "fr": "Hématocrite {H} % et {N} millions de globules rouges par mm³ de sang. Volume globulaire moyen (µm³) ?",
+    "en": "Haematocrit {H}% and {N} million red cells per mm³ of blood. Mean corpuscular volume (µm³)?",
+    "de": "Hämatokrit {H} % und {N} Millionen Erythrozyten pro mm³ Blut. Mittleres Erythrozytenvolumen (µm³)?"
    },
    "answer": 93.3,
    "unit": "µm³",
    "tol": 0.02,
    "steps": {
-    "fr": "Les globules occupent 0,42 mm³ par mm³ de sang ; VGM = 0,42 mm³/(4,5 × 10⁶) ≈ 9,33 × 10⁻⁸ mm³ = 93,3 µm³ (1 mm³ = 10⁹ µm³).",
-    "en": "The cells occupy 0.42 mm³ per mm³ of blood; MCV = 0.42 mm³/(4.5 × 10⁶) ≈ 9.33 × 10⁻⁸ mm³ = 93.3 µm³ (1 mm³ = 10⁹ µm³).",
-    "de": "Die Zellen nehmen 0,42 mm³ pro mm³ Blut ein; MCV = 0,42 mm³/(4,5 × 10⁶) ≈ 9,33 × 10⁻⁸ mm³ = 93,3 µm³ (1 mm³ = 10⁹ µm³)."
+    "fr": "Les globules occupent {=H/100} mm³ par mm³ de sang ; VGM = {=H/100} mm³/({N} × 10⁶) ≈ {=H/100/(N*10^6)} mm³ = {=10*H/N} µm³ (1 mm³ = 10⁹ µm³).",
+    "en": "The cells occupy {=H/100} mm³ per mm³ of blood; MCV = {=H/100} mm³/({N} × 10⁶) ≈ {=H/100/(N*10^6)} mm³ = {=10*H/N} µm³ (1 mm³ = 10⁹ µm³).",
+    "de": "Die Zellen nehmen {=H/100} mm³ pro mm³ Blut ein; MCV = {=H/100} mm³/({N} × 10⁶) ≈ {=H/100/(N*10^6)} mm³ = {=10*H/N} µm³ (1 mm³ = 10⁹ µm³)."
    },
    "explain": {
     "fr": "Le VGM est le point de départ du calcul du volume maximal (sphère) et donc de la tonicité qui fait éclater le globule. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4886,7 +5132,26 @@
    },
    "id": "biophysique-05-0054",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "H": {
+      "v": 42,
+      "min": 35,
+      "max": 50,
+      "step": 1
+     },
+     "N": {
+      "v": 4.5,
+      "min": 3.5,
+      "max": 6,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "10*H/N",
+    "if": "(10*H/N-75)*(105-10*H/N)"
+   }
   },
   {
    "chapter": {
@@ -4897,17 +5162,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Dans un capillaire systémique, le débit sanguin vaut 30 × 10⁻⁶ mm³/s et l’hématocrite 40 %. Pendant la première moitié du trajet, 0,6 × 10⁻⁶ mm³/s de plasma passent dans l’interstitium. Quelle fraction (%) du débit plasmatique fait ce détour ?",
-    "en": "In a systemic capillary, blood flow is 30 × 10⁻⁶ mm³/s and haematocrit 40%. During the first half of the path, 0.6 × 10⁻⁶ mm³/s of plasma passes into the interstitium. What fraction (%) of plasma flow takes this detour?",
-    "de": "In einer systemischen Kapillare beträgt der Blutfluss 30 × 10⁻⁶ mm³/s und der Hämatokrit 40 %. In der ersten Hälfte der Strecke treten 0,6 × 10⁻⁶ mm³/s Plasma ins Interstitium über. Welcher Anteil (%) des Plasmaflusses nimmt diesen Umweg?"
+    "fr": "Dans un capillaire systémique, le débit sanguin vaut {Q} × 10⁻⁶ mm³/s et l’hématocrite {H} %. Pendant la première moitié du trajet, {f} × 10⁻⁶ mm³/s de plasma passent dans l’interstitium. Quelle fraction (%) du débit plasmatique fait ce détour ?",
+    "en": "In a systemic capillary, blood flow is {Q} × 10⁻⁶ mm³/s and haematocrit {H}%. During the first half of the path, {f} × 10⁻⁶ mm³/s of plasma passes into the interstitium. What fraction (%) of plasma flow takes this detour?",
+    "de": "In einer systemischen Kapillare beträgt der Blutfluss {Q} × 10⁻⁶ mm³/s und der Hämatokrit {H} %. In der ersten Hälfte der Strecke treten {f} × 10⁻⁶ mm³/s Plasma ins Interstitium über. Welcher Anteil (%) des Plasmaflusses nimmt diesen Umweg?"
    },
    "answer": 3.33,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "Débit plasmatique = 0,6 × 30 × 10⁻⁶ = 18 × 10⁻⁶ mm³/s ; fraction = 0,6/18 ≈ 3,3 %.",
-    "en": "Plasma flow = 0.6 × 30 × 10⁻⁶ = 18 × 10⁻⁶ mm³/s; fraction = 0.6/18 ≈ 3.3%.",
-    "de": "Plasmafluss = 0,6 × 30 × 10⁻⁶ = 18 × 10⁻⁶ mm³/s; Anteil = 0,6/18 ≈ 3,3 %."
+    "fr": "Débit plasmatique = {=1-H/100} × {Q} × 10⁻⁶ = {=Q*(1-H/100)} × 10⁻⁶ mm³/s ; fraction = {f}/{=Q*(1-H/100)} ≈ {=100*f/(Q*(1-H/100))} %.",
+    "en": "Plasma flow = {=1-H/100} × {Q} × 10⁻⁶ = {=Q*(1-H/100)} × 10⁻⁶ mm³/s; fraction = {f}/{=Q*(1-H/100)} ≈ {=100*f/(Q*(1-H/100))}%.",
+    "de": "Plasmafluss = {=1-H/100} × {Q} × 10⁻⁶ = {=Q*(1-H/100)} × 10⁻⁶ mm³/s; Anteil = {f}/{=Q*(1-H/100)} ≈ {=100*f/(Q*(1-H/100))} %."
    },
    "explain": {
     "fr": "Moins de 5 % du plasma sort puis rentre : la protidémie, donc la pression oncotique, peut être considérée comme constante le long d’un capillaire systémique. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4916,7 +5181,32 @@
    },
    "id": "biophysique-05-0055",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 30,
+      "min": 10,
+      "max": 60,
+      "step": 1
+     },
+     "H": {
+      "v": 40,
+      "min": 30,
+      "max": 50,
+      "step": 1
+     },
+     "f": {
+      "v": 0.6,
+      "min": 0.2,
+      "max": 1.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "100*f/(Q*(1-H/100))",
+    "if": "5-100*f/(Q*(1-H/100))"
+   }
   },
   {
    "chapter": {
@@ -4927,17 +5217,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Le plasma n’étant pas idéal, on prend pour la pression oncotique Π (mmHg) = 0,163·c + 0,003·c², avec c la protidémie en g/L. Que vaut Π pour c = 70 g/L ?",
-    "en": "Since plasma is not ideal, oncotic pressure is taken as Π (mmHg) = 0.163·c + 0.003·c², with c the protein concentration in g/L. What is Π for c = 70 g/L?",
-    "de": "Da Plasma nicht ideal ist, gilt für den onkotischen Druck Π (mmHg) = 0,163·c + 0,003·c², mit c als Proteinkonzentration in g/L. Wie groß ist Π bei c = 70 g/L?"
+    "fr": "Le plasma n’étant pas idéal, on prend pour la pression oncotique Π (mmHg) = 0,163·c + 0,003·c², avec c la protidémie en g/L. Que vaut Π pour c = {c} g/L ?",
+    "en": "Since plasma is not ideal, oncotic pressure is taken as Π (mmHg) = 0.163·c + 0.003·c², with c the protein concentration in g/L. What is Π for c = {c} g/L?",
+    "de": "Da Plasma nicht ideal ist, gilt für den onkotischen Druck Π (mmHg) = 0,163·c + 0,003·c², mit c als Proteinkonzentration in g/L. Wie groß ist Π bei c = {c} g/L?"
    },
    "answer": 26.1,
    "unit": "mmHg",
    "tol": 0.02,
    "steps": {
-    "fr": "Π = 0,163 × 70 + 0,003 × 4 900 = 11,41 + 14,70 ≈ 26,1 mmHg.",
-    "en": "Π = 0.163 × 70 + 0.003 × 4,900 = 11.41 + 14.70 ≈ 26.1 mmHg.",
-    "de": "Π = 0,163 × 70 + 0,003 × 4 900 = 11,41 + 14,70 ≈ 26,1 mmHg."
+    "fr": "Π = 0,163 × {c} + 0,003 × {=c*c} = {=0.163*c} + {=0.003*c*c} ≈ {=0.163*c+0.003*c*c} mmHg.",
+    "en": "Π = 0.163 × {c} + 0.003 × {=c*c} = {=0.163*c} + {=0.003*c*c} ≈ {=0.163*c+0.003*c*c} mmHg.",
+    "de": "Π = 0,163 × {c} + 0,003 × {=c*c} = {=0.163*c} + {=0.003*c*c} ≈ {=0.163*c+0.003*c*c} mmHg."
    },
    "explain": {
     "fr": "Le terme en c² traduit la non-idéalité et la charge des protéines : quand la protidémie monte le long du glomérule, Π augmente plus vite que c. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4946,7 +5236,18 @@
    },
    "id": "biophysique-05-0056",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 70,
+      "min": 40,
+      "max": 100,
+      "step": 1
+     }
+    },
+    "expr": "0.163*c+0.003*c*c"
+   }
   }
  ]
 }

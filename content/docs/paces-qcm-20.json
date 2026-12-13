@@ -2386,19 +2386,37 @@
     "de": "Jedes NaCl setzt zwei Teilchen frei; Glukose nur eines. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Une solution contient par litre 36 g de glucose (M = 180 g·mol⁻¹) et 2,925 g de NaCl (M = 58,5 g·mol⁻¹, totalement dissocié). Quelle est son osmolarité ?",
-    "en": "A solution contains per litre 36 g of glucose (M = 180 g·mol⁻¹) and 2.925 g of NaCl (M = 58.5 g·mol⁻¹, fully dissociated). What is its osmolarity?",
-    "de": "Eine Lösung enthält pro Liter 36 g Glukose (M = 180 g·mol⁻¹) und 2,925 g NaCl (M = 58,5 g·mol⁻¹, vollständig dissoziiert). Wie groß ist ihre Osmolarität?"
+    "fr": "Une solution contient par litre {g} g de glucose (M = 180 g·mol⁻¹) et {s} g de NaCl (M = 58,5 g·mol⁻¹, totalement dissocié). Quelle est son osmolarité ?",
+    "en": "A solution contains per litre {g} g of glucose (M = 180 g·mol⁻¹) and {s} g of NaCl (M = 58.5 g·mol⁻¹, fully dissociated). What is its osmolarity?",
+    "de": "Eine Lösung enthält pro Liter {g} g Glukose (M = 180 g·mol⁻¹) und {s} g NaCl (M = 58,5 g·mol⁻¹, vollständig dissoziiert). Wie groß ist ihre Osmolarität?"
    },
    "answer": 300,
    "unit": "mosmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "Glucose : 36/180 = 0,2 mol·L⁻¹. NaCl : 2,925/58,5 = 0,05 mol·L⁻¹, soit 0,1 osmol·L⁻¹. Total : 0,3 osmol·L⁻¹ = 300 mosmol·L⁻¹.",
-    "en": "Glucose: 36/180 = 0.2 mol·L⁻¹. NaCl: 2.925/58.5 = 0.05 mol·L⁻¹, i.e. 0.1 osmol·L⁻¹. Total: 0.3 osmol·L⁻¹ = 300 mosmol·L⁻¹.",
-    "de": "Glukose: 36/180 = 0,2 mol·L⁻¹. NaCl: 2,925/58,5 = 0,05 mol·L⁻¹, also 0,1 osmol·L⁻¹. Summe: 0,3 osmol·L⁻¹ = 300 mosmol·L⁻¹."
+    "fr": "Glucose : {g}/180 = {=g/180} mol·L⁻¹. NaCl : {s}/58,5 = {=s/58.5} mol·L⁻¹, soit {=2*s/58.5} osmol·L⁻¹. Total : {=g/180+2*s/58.5} osmol·L⁻¹ = {=1000*(g/180+2*s/58.5)} mosmol·L⁻¹.",
+    "en": "Glucose: {g}/180 = {=g/180} mol·L⁻¹. NaCl: {s}/58.5 = {=s/58.5} mol·L⁻¹, i.e. {=2*s/58.5} osmol·L⁻¹. Total: {=g/180+2*s/58.5} osmol·L⁻¹ = {=1000*(g/180+2*s/58.5)} mosmol·L⁻¹.",
+    "de": "Glukose: {g}/180 = {=g/180} mol·L⁻¹. NaCl: {s}/58,5 = {=s/58.5} mol·L⁻¹, also {=2*s/58.5} osmol·L⁻¹. Summe: {=g/180+2*s/58.5} osmol·L⁻¹ = {=1000*(g/180+2*s/58.5)} mosmol·L⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 36,
+      "min": 9,
+      "max": 90,
+      "step": 9
+     },
+     "s": {
+      "v": 2.925,
+      "min": 1.17,
+      "max": 5.85,
+      "step": 0.585,
+      "dp": 3
+     }
+    },
+    "expr": "1000*(g/180+2*s/58.5)"
+   }
   },
   {
    "id": "paces-qcm-20-0006",
@@ -2416,19 +2434,31 @@
     "de": "Die Elektroneutralität verlangt gleich viele Äquivalente an Kationen wie an Anionen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "On dissout 9,5 g de MgCl₂ (M = 95 g·mol⁻¹, totalement dissocié) dans un litre de solution. Quelle est la concentration équivalente en ions chlorure ?",
-    "en": "9.5 g of MgCl₂ (M = 95 g·mol⁻¹, fully dissociated) are dissolved in one litre of solution. What is the equivalent concentration of chloride ions?",
-    "de": "9,5 g MgCl₂ (M = 95 g·mol⁻¹, vollständig dissoziiert) werden in einem Liter Lösung gelöst. Wie groß ist die Äquivalentkonzentration der Chloridionen?"
+    "fr": "On dissout {g} g de MgCl₂ (M = 95 g·mol⁻¹, totalement dissocié) dans un litre de solution. Quelle est la concentration équivalente en ions chlorure ?",
+    "en": "{g} g of MgCl₂ (M = 95 g·mol⁻¹, fully dissociated) are dissolved in one litre of solution. What is the equivalent concentration of chloride ions?",
+    "de": "{g} g MgCl₂ (M = 95 g·mol⁻¹, vollständig dissoziiert) werden in einem Liter Lösung gelöst. Wie groß ist die Äquivalentkonzentration der Chloridionen?"
    },
    "answer": 0.2,
    "unit": "Eq/L",
    "tol": 0.02,
    "steps": {
-    "fr": "MgCl₂ : 0,1 mol·L⁻¹. Chaque mole libère 2 Cl⁻ : 0,2 mol·L⁻¹, de valence 1, donc 0,2 Eq·L⁻¹ (comme Mg²⁺ : 2 × 0,1).",
-    "en": "MgCl₂: 0.1 mol·L⁻¹. Each mole releases 2 Cl⁻: 0.2 mol·L⁻¹, of valence 1, hence 0.2 Eq·L⁻¹ (like Mg²⁺: 2 × 0.1).",
-    "de": "MgCl₂: 0,1 mol·L⁻¹. Jedes Mol setzt 2 Cl⁻ frei: 0,2 mol·L⁻¹, einwertig, also 0,2 Eq·L⁻¹ (wie Mg²⁺: 2 × 0,1)."
+    "fr": "MgCl₂ : {=g/95} mol·L⁻¹. Chaque mole libère 2 Cl⁻ : {=2*g/95} mol·L⁻¹, de valence 1, donc {=2*g/95} Eq·L⁻¹ (comme Mg²⁺ : 2 × {=g/95}).",
+    "en": "MgCl₂: {=g/95} mol·L⁻¹. Each mole releases 2 Cl⁻: {=2*g/95} mol·L⁻¹, of valence 1, hence {=2*g/95} Eq·L⁻¹ (like Mg²⁺: 2 × {=g/95}).",
+    "de": "MgCl₂: {=g/95} mol·L⁻¹. Jedes Mol setzt 2 Cl⁻ frei: {=2*g/95} mol·L⁻¹, einwertig, also {=2*g/95} Eq·L⁻¹ (wie Mg²⁺: 2 × {=g/95})."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 9.5,
+      "min": 1.9,
+      "max": 19,
+      "step": 0.95,
+      "dp": 2
+     }
+    },
+    "expr": "2*g/95"
+   }
   },
   {
    "id": "paces-qcm-20-0007",
@@ -2446,19 +2476,48 @@
     "de": "Man addiert Massen und Volumina, nicht Konzentrationen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "On mélange 40 mL d'une solution de glucose à 30 % (m/V) et 60 mL d'une solution à 5 %. Quelle est la concentration pondérale du mélange ?",
-    "en": "40 mL of a 30 % (m/V) glucose solution are mixed with 60 mL of a 5 % solution. What is the mass concentration of the mixture?",
-    "de": "40 mL einer 30%igen (m/V) Glukoselösung werden mit 60 mL einer 5%igen gemischt. Wie groß ist die Massenkonzentration des Gemisches?"
+    "fr": "On mélange {V1} mL d'une solution de glucose à {c1} % (m/V) et {V2} mL d'une solution à {c2} %. Quelle est la concentration pondérale du mélange ?",
+    "en": "{V1} mL of a {c1} % (m/V) glucose solution are mixed with {V2} mL of a {c2} % solution. What is the mass concentration of the mixture?",
+    "de": "{V1} mL einer {c1}%igen (m/V) Glukoselösung werden mit {V2} mL einer {c2}%igen gemischt. Wie groß ist die Massenkonzentration des Gemisches?"
    },
    "answer": 150,
    "unit": "g/L",
    "tol": 0.02,
    "steps": {
-    "fr": "30 % = 300 g·L⁻¹ : 12 g dans 40 mL. 5 % = 50 g·L⁻¹ : 3 g dans 60 mL. 15 g dans 0,1 L = 150 g·L⁻¹.",
-    "en": "30 % = 300 g·L⁻¹: 12 g in 40 mL. 5 % = 50 g·L⁻¹: 3 g in 60 mL. 15 g in 0.1 L = 150 g·L⁻¹.",
-    "de": "30 % = 300 g·L⁻¹: 12 g in 40 mL. 5 % = 50 g·L⁻¹: 3 g in 60 mL. 15 g in 0,1 L = 150 g·L⁻¹."
+    "fr": "{c1} % = {=10*c1} g·L⁻¹ : {=V1*c1/100} g dans {V1} mL. {c2} % = {=10*c2} g·L⁻¹ : {=V2*c2/100} g dans {V2} mL. {=(V1*c1+V2*c2)/100} g dans {=(V1+V2)/1000} L = {=10*(V1*c1+V2*c2)/(V1+V2)} g·L⁻¹.",
+    "en": "{c1} % = {=10*c1} g·L⁻¹: {=V1*c1/100} g in {V1} mL. {c2} % = {=10*c2} g·L⁻¹: {=V2*c2/100} g in {V2} mL. {=(V1*c1+V2*c2)/100} g in {=(V1+V2)/1000} L = {=10*(V1*c1+V2*c2)/(V1+V2)} g·L⁻¹.",
+    "de": "{c1} % = {=10*c1} g·L⁻¹: {=V1*c1/100} g in {V1} mL. {c2} % = {=10*c2} g·L⁻¹: {=V2*c2/100} g in {V2} mL. {=(V1*c1+V2*c2)/100} g in {=(V1+V2)/1000} L = {=10*(V1*c1+V2*c2)/(V1+V2)} g·L⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "V1": {
+      "v": 40,
+      "min": 20,
+      "max": 80,
+      "step": 10
+     },
+     "c1": {
+      "v": 30,
+      "min": 10,
+      "max": 40,
+      "step": 5
+     },
+     "V2": {
+      "v": 60,
+      "min": 20,
+      "max": 100,
+      "step": 10
+     },
+     "c2": {
+      "v": 5,
+      "min": 2,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "10*(V1*c1+V2*c2)/(V1+V2)"
+   }
   },
   {
    "id": "paces-qcm-20-0008",
@@ -2476,19 +2535,30 @@
     "de": "Der Stoffmengenanteil bezieht die Stoffmenge des gelösten Stoffes auf die gesamte Stoffmenge, Wasser eingeschlossen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Une solution aqueuse de densité 1 contient 1 mol·L⁻¹ d'urée (M = 60 g·mol⁻¹). Quelle est la fraction molaire de l'urée, en pourcentage ? (M de l'eau = 18 g·mol⁻¹)",
-    "en": "An aqueous solution of density 1 contains 1 mol·L⁻¹ of urea (M = 60 g·mol⁻¹). What is the mole fraction of urea, in per cent? (M of water = 18 g·mol⁻¹)",
-    "de": "Eine wässrige Lösung der Dichte 1 enthält 1 mol·L⁻¹ Harnstoff (M = 60 g·mol⁻¹). Wie groß ist der Stoffmengenanteil des Harnstoffs in Prozent? (M von Wasser = 18 g·mol⁻¹)"
+    "fr": "Une solution aqueuse de densité 1 contient {c} mol·L⁻¹ d'urée (M = 60 g·mol⁻¹). Quelle est la fraction molaire de l'urée, en pourcentage ? (M de l'eau = 18 g·mol⁻¹)",
+    "en": "An aqueous solution of density 1 contains {c} mol·L⁻¹ of urea (M = 60 g·mol⁻¹). What is the mole fraction of urea, in per cent? (M of water = 18 g·mol⁻¹)",
+    "de": "Eine wässrige Lösung der Dichte 1 enthält {c} mol·L⁻¹ Harnstoff (M = 60 g·mol⁻¹). Wie groß ist der Stoffmengenanteil des Harnstoffs in Prozent? (M von Wasser = 18 g·mol⁻¹)"
    },
    "answer": 1.88,
    "unit": "%",
    "tol": 0.03,
    "steps": {
-    "fr": "Un litre pèse 1000 g, dont 60 g d'urée : 940 g d'eau, soit 52,2 mol. Fraction molaire = 1 / (1 + 52,2) = 0,0188 = 1,88 %.",
-    "en": "One litre weighs 1000 g, 60 g of it urea: 940 g of water, i.e. 52.2 mol. Mole fraction = 1 / (1 + 52.2) = 0.0188 = 1.88 %.",
-    "de": "Ein Liter wiegt 1000 g, davon 60 g Harnstoff: 940 g Wasser, also 52,2 mol. Stoffmengenanteil = 1 / (1 + 52,2) = 0,0188 = 1,88 %."
+    "fr": "Un litre pèse 1000 g, dont {=60*c} g d'urée : {=1000-60*c} g d'eau, soit {=(1000-60*c)/18} mol. Fraction molaire = {c} / ({c} + {=(1000-60*c)/18}) = {=c/(c+(1000-60*c)/18)} = {=100*c/(c+(1000-60*c)/18)} %.",
+    "en": "One litre weighs 1000 g, {=60*c} g of it urea: {=1000-60*c} g of water, i.e. {=(1000-60*c)/18} mol. Mole fraction = {c} / ({c} + {=(1000-60*c)/18}) = {=c/(c+(1000-60*c)/18)} = {=100*c/(c+(1000-60*c)/18)} %.",
+    "de": "Ein Liter wiegt 1000 g, davon {=60*c} g Harnstoff: {=1000-60*c} g Wasser, also {=(1000-60*c)/18} mol. Stoffmengenanteil = {c} / ({c} + {=(1000-60*c)/18}) = {=c/(c+(1000-60*c)/18)} = {=100*c/(c+(1000-60*c)/18)} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 1,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.5
+     }
+    },
+    "expr": "100*c/(c+(1000-60*c)/18)"
+   }
   },
   {
    "id": "paces-qcm-20-0009",
@@ -2748,19 +2818,44 @@
     "de": "Die Kryoskopie arbeitet mit der Osmolalität, also pro Kilogramm Lösungsmittel. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "On dissout 9 g d'un soluté non dissociable dans 500 g d'eau. Le point de congélation s'abaisse de 0,186 °C (K = 1,86 °C·kg·osmol⁻¹). Quelle est la masse molaire du soluté ?",
-    "en": "9 g of a non-dissociating solute are dissolved in 500 g of water. The freezing point falls by 0.186 °C (K = 1.86 °C·kg·osmol⁻¹). What is the molar mass of the solute?",
-    "de": "9 g eines nicht dissoziierenden Stoffes werden in 500 g Wasser gelöst. Der Gefrierpunkt sinkt um 0,186 °C (K = 1,86 °C·kg·osmol⁻¹). Wie groß ist die molare Masse des Stoffes?"
+    "fr": "On dissout {m} g d'un soluté non dissociable dans {w} g d'eau. Le point de congélation s'abaisse de {d} °C (K = 1,86 °C·kg·osmol⁻¹). Quelle est la masse molaire du soluté ?",
+    "en": "{m} g of a non-dissociating solute are dissolved in {w} g of water. The freezing point falls by {d} °C (K = 1.86 °C·kg·osmol⁻¹). What is the molar mass of the solute?",
+    "de": "{m} g eines nicht dissoziierenden Stoffes werden in {w} g Wasser gelöst. Der Gefrierpunkt sinkt um {d} °C (K = 1,86 °C·kg·osmol⁻¹). Wie groß ist die molare Masse des Stoffes?"
    },
    "answer": 180,
    "unit": "g/mol",
    "tol": 0.03,
    "steps": {
-    "fr": "Molalité = 0,186 / 1,86 = 0,1 mol·kg⁻¹. Masse par kg d'eau : 9 / 0,5 = 18 g. M = 18 / 0,1 = 180 g·mol⁻¹.",
-    "en": "Molality = 0.186 / 1.86 = 0.1 mol·kg⁻¹. Mass per kg of water: 9 / 0.5 = 18 g. M = 18 / 0.1 = 180 g·mol⁻¹.",
-    "de": "Molalität = 0,186 / 1,86 = 0,1 mol·kg⁻¹. Masse pro kg Wasser: 9 / 0,5 = 18 g. M = 18 / 0,1 = 180 g·mol⁻¹."
+    "fr": "Molalité = {d} / 1,86 = {=d/1.86} mol·kg⁻¹. Masse par kg d'eau : {m} / {=w/1000} = {=m*1000/w} g. M = {=m*1000/w} / {=d/1.86} = {=m*1000/w/(d/1.86)} g·mol⁻¹.",
+    "en": "Molality = {d} / 1.86 = {=d/1.86} mol·kg⁻¹. Mass per kg of water: {m} / {=w/1000} = {=m*1000/w} g. M = {=m*1000/w} / {=d/1.86} = {=m*1000/w/(d/1.86)} g·mol⁻¹.",
+    "de": "Molalität = {d} / 1,86 = {=d/1.86} mol·kg⁻¹. Masse pro kg Wasser: {m} / {=w/1000} = {=m*1000/w} g. M = {=m*1000/w} / {=d/1.86} = {=m*1000/w/(d/1.86)} g·mol⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 9,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     },
+     "w": {
+      "v": 500,
+      "min": 200,
+      "max": 1000,
+      "step": 100
+     },
+     "d": {
+      "v": 0.186,
+      "min": 0.05,
+      "max": 0.5,
+      "step": 0.001,
+      "dp": 3
+     }
+    },
+    "expr": "m*1000/w/(d/1.86)",
+    "if": "(m*1000/w/(d/1.86)-50)*(500-m*1000/w/(d/1.86))"
+   }
   },
   {
    "id": "paces-qcm-20-0013",
@@ -2859,19 +2954,48 @@
     "de": "Dalton-Gesetz: Partialdruck = Stoffmengenanteil × Gesamtdruck. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Un mélange gazeux sous 2 atm contient 3 mol de N₂, 1 mol de O₂ et 1 mol de CO₂. Quelle est la pression partielle de l'oxygène ?",
-    "en": "A gas mixture under 2 atm contains 3 mol of N₂, 1 mol of O₂ and 1 mol of CO₂. What is the partial pressure of oxygen?",
-    "de": "Ein Gasgemisch unter 2 atm enthält 3 mol N₂, 1 mol O₂ und 1 mol CO₂. Wie groß ist der Sauerstoffpartialdruck?"
+    "fr": "Un mélange gazeux sous {P} atm contient {a} mol de N₂, {b} mol de O₂ et {c} mol de CO₂. Quelle est la pression partielle de l'oxygène ?",
+    "en": "A gas mixture under {P} atm contains {a} mol of N₂, {b} mol of O₂ and {c} mol of CO₂. What is the partial pressure of oxygen?",
+    "de": "Ein Gasgemisch unter {P} atm enthält {a} mol N₂, {b} mol O₂ und {c} mol CO₂. Wie groß ist der Sauerstoffpartialdruck?"
    },
    "answer": 0.4,
    "unit": "atm",
    "tol": 0.02,
    "steps": {
-    "fr": "Fraction molaire de O₂ : 1/5 = 0,2. Pression partielle : 0,2 × 2 = 0,4 atm.",
-    "en": "Mole fraction of O₂: 1/5 = 0.2. Partial pressure: 0.2 × 2 = 0.4 atm.",
-    "de": "Stoffmengenanteil von O₂: 1/5 = 0,2. Partialdruck: 0,2 × 2 = 0,4 atm."
+    "fr": "Fraction molaire de O₂ : {b}/{=a+b+c} = {=b/(a+b+c)}. Pression partielle : {=b/(a+b+c)} × {P} = {=P*b/(a+b+c)} atm.",
+    "en": "Mole fraction of O₂: {b}/{=a+b+c} = {=b/(a+b+c)}. Partial pressure: {=b/(a+b+c)} × {P} = {=P*b/(a+b+c)} atm.",
+    "de": "Stoffmengenanteil von O₂: {b}/{=a+b+c} = {=b/(a+b+c)}. Partialdruck: {=b/(a+b+c)} × {P} = {=P*b/(a+b+c)} atm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 2,
+      "min": 1,
+      "max": 5,
+      "step": 0.5
+     },
+     "a": {
+      "v": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+     },
+     "b": {
+      "v": 1,
+      "min": 1,
+      "max": 4,
+      "step": 1
+     },
+     "c": {
+      "v": 1,
+      "min": 1,
+      "max": 3,
+      "step": 1
+     }
+    },
+    "expr": "P*b/(a+b+c)"
+   }
   },
   {
    "id": "paces-qcm-20-0015",
@@ -2889,19 +3013,37 @@
     "de": "Der Auftrieb muss das Gewicht der Last ausgleichen; die Dichte eines Gases ist umgekehrt proportional zu seiner absoluten Temperatur. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Une montgolfière de 800 m³ doit soulever 80 kg (enveloppe, nacelle, brûleur). L'air extérieur, à 27 °C, a une masse volumique de 1,2 kg·m⁻³. À quelle température, en °C, faut-il porter l'air intérieur (gaz parfait, pression constante) ?",
-    "en": "An 800 m³ hot-air balloon must lift 80 kg (envelope, basket, burner). Outside air, at 27 °C, has a density of 1.2 kg·m⁻³. To what temperature, in °C, must the inside air be heated (ideal gas, constant pressure)?",
-    "de": "Ein Heißluftballon von 800 m³ soll 80 kg heben (Hülle, Korb, Brenner). Die Außenluft hat bei 27 °C eine Dichte von 1,2 kg·m⁻³. Auf welche Temperatur in °C muss die Innenluft erwärmt werden (ideales Gas, konstanter Druck)?"
+    "fr": "Une montgolfière de {Vb} m³ doit soulever {m} kg (enveloppe, nacelle, brûleur). L'air extérieur, à 27 °C, a une masse volumique de 1,2 kg·m⁻³. À quelle température, en °C, faut-il porter l'air intérieur (gaz parfait, pression constante) ?",
+    "en": "An {Vb} m³ hot-air balloon must lift {m} kg (envelope, basket, burner). Outside air, at 27 °C, has a density of 1.2 kg·m⁻³. To what temperature, in °C, must the inside air be heated (ideal gas, constant pressure)?",
+    "de": "Ein Heißluftballon von {Vb} m³ soll {m} kg heben (Hülle, Korb, Brenner). Die Außenluft hat bei 27 °C eine Dichte von 1,2 kg·m⁻³. Auf welche Temperatur in °C muss die Innenluft erwärmt werden (ideales Gas, konstanter Druck)?"
    },
    "answer": 54.3,
    "unit": "°C",
    "tol": 0.03,
    "steps": {
-    "fr": "800 × (1,2 − ρ) = 80, donc ρ = 1,1 kg·m⁻³. À pression constante ρT = constante : T = 300 × 1,2 / 1,1 = 327,3 K = 54,3 °C.",
-    "en": "800 × (1.2 − ρ) = 80, so ρ = 1.1 kg·m⁻³. At constant pressure ρT = constant: T = 300 × 1.2 / 1.1 = 327.3 K = 54.3 °C.",
-    "de": "800 × (1,2 − ρ) = 80, also ρ = 1,1 kg·m⁻³. Bei konstantem Druck ist ρT konstant: T = 300 × 1,2 / 1,1 = 327,3 K = 54,3 °C."
+    "fr": "{Vb} × (1,2 − ρ) = {m}, donc ρ = {=1.2-m/Vb} kg·m⁻³. À pression constante ρT = constante : T = 300 × 1,2 / {=1.2-m/Vb} = {=360/(1.2-m/Vb)} K = {=360/(1.2-m/Vb)-273} °C.",
+    "en": "{Vb} × (1.2 − ρ) = {m}, so ρ = {=1.2-m/Vb} kg·m⁻³. At constant pressure ρT = constant: T = 300 × 1.2 / {=1.2-m/Vb} = {=360/(1.2-m/Vb)} K = {=360/(1.2-m/Vb)-273} °C.",
+    "de": "{Vb} × (1,2 − ρ) = {m}, also ρ = {=1.2-m/Vb} kg·m⁻³. Bei konstantem Druck ist ρT konstant: T = 300 × 1,2 / {=1.2-m/Vb} = {=360/(1.2-m/Vb)} K = {=360/(1.2-m/Vb)-273} °C."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vb": {
+      "v": 800,
+      "min": 400,
+      "max": 2000,
+      "step": 100
+     },
+     "m": {
+      "v": 80,
+      "min": 40,
+      "max": 300,
+      "step": 10
+     }
+    },
+    "expr": "360/(1.2-m/Vb)-273",
+    "if": "1.2-m/Vb-0.95"
+   }
   },
   {
    "id": "paces-qcm-20-0016",
@@ -3084,19 +3226,38 @@
     "de": "Die Akkommodationsbreite ist der Brechkraftunterschied zwischen dem nächsten und dem fernsten scharf gesehenen Punkt. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Un sujet ne voit plus net au-delà de 2,5 m. Son amplitude maximale d'accommodation est de 3,6 dioptries. À quelle distance se trouve son punctum proximum ?",
-    "en": "A subject no longer sees clearly beyond 2.5 m. The maximal amplitude of accommodation is 3.6 dioptres. At what distance is the near point?",
-    "de": "Eine Person sieht jenseits von 2,5 m nicht mehr scharf. Ihre maximale Akkommodationsbreite beträgt 3,6 Dioptrien. In welcher Entfernung liegt ihr Nahpunkt?"
+    "fr": "Un sujet ne voit plus net au-delà de {R} m. Son amplitude maximale d'accommodation est de {A} dioptries. À quelle distance se trouve son punctum proximum ?",
+    "en": "A subject no longer sees clearly beyond {R} m. The maximal amplitude of accommodation is {A} dioptres. At what distance is the near point?",
+    "de": "Eine Person sieht jenseits von {R} m nicht mehr scharf. Ihre maximale Akkommodationsbreite beträgt {A} Dioptrien. In welcher Entfernung liegt ihr Nahpunkt?"
    },
    "answer": 0.25,
    "unit": "m",
    "tol": 0.03,
    "steps": {
-    "fr": "1/d_PP = A + 1/d_PR = 3,6 + 0,4 = 4,0 m⁻¹, donc d_PP = 0,25 m.",
-    "en": "1/d_PP = A + 1/d_PR = 3.6 + 0.4 = 4.0 m⁻¹, so d_PP = 0.25 m.",
-    "de": "1/d_PP = A + 1/d_PR = 3,6 + 0,4 = 4,0 m⁻¹, also d_PP = 0,25 m."
+    "fr": "1/d_PP = A + 1/d_PR = {A} + {=1/R} = {=A+1/R} m⁻¹, donc d_PP = {=1/(A+1/R)} m.",
+    "en": "1/d_PP = A + 1/d_PR = {A} + {=1/R} = {=A+1/R} m⁻¹, so d_PP = {=1/(A+1/R)} m.",
+    "de": "1/d_PP = A + 1/d_PR = {A} + {=1/R} = {=A+1/R} m⁻¹, also d_PP = {=1/(A+1/R)} m."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "R": {
+      "v": 2.5,
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "dp": 1
+     },
+     "A": {
+      "v": 3.6,
+      "min": 1,
+      "max": 10,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "1/(A+1/R)"
+   }
   },
   {
    "id": "paces-qcm-20-0019",
@@ -3114,19 +3275,36 @@
     "de": "Für kleine Winkel gilt sin θ ≈ θ im Bogenmaß; danach umrechnen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Une fente de 20 µm de large est éclairée perpendiculairement par une lumière de 600 nm. Sous quel angle, en degrés, observe-t-on la première frange sombre ?",
-    "en": "A slit 20 µm wide is lit perpendicularly by 600 nm light. At what angle, in degrees, is the first dark fringe observed?",
-    "de": "Ein 20 µm breiter Spalt wird senkrecht mit Licht von 600 nm beleuchtet. Unter welchem Winkel in Grad erscheint der erste dunkle Streifen?"
+    "fr": "Une fente de {a} µm de large est éclairée perpendiculairement par une lumière de {L} nm. Sous quel angle, en degrés, observe-t-on la première frange sombre ?",
+    "en": "A slit {a} µm wide is lit perpendicularly by {L} nm light. At what angle, in degrees, is the first dark fringe observed?",
+    "de": "Ein {a} µm breiter Spalt wird senkrecht mit Licht von {L} nm beleuchtet. Unter welchem Winkel in Grad erscheint der erste dunkle Streifen?"
    },
    "answer": 1.72,
    "unit": "°",
    "tol": 0.03,
    "steps": {
-    "fr": "sin θ = λ/a = 600 × 10⁻⁹ / 20 × 10⁻⁶ = 0,03, donc θ ≈ 0,03 rad. En degrés : 0,03 × 180/π = 1,72°.",
-    "en": "sin θ = λ/a = 600 × 10⁻⁹ / 20 × 10⁻⁶ = 0.03, so θ ≈ 0.03 rad. In degrees: 0.03 × 180/π = 1.72°.",
-    "de": "sin θ = λ/a = 600 × 10⁻⁹ / 20 × 10⁻⁶ = 0,03, also θ ≈ 0,03 rad. In Grad: 0,03 × 180/π = 1,72°."
+    "fr": "sin θ = λ/a = {L} × 10⁻⁹ / {a} × 10⁻⁶ = {=L/(1000*a)}, donc θ ≈ {=L/(1000*a)} rad. En degrés : {=L/(1000*a)} × 180/π = {=L/(1000*a)*180/pi}°.",
+    "en": "sin θ = λ/a = {L} × 10⁻⁹ / {a} × 10⁻⁶ = {=L/(1000*a)}, so θ ≈ {=L/(1000*a)} rad. In degrees: {=L/(1000*a)} × 180/π = {=L/(1000*a)*180/pi}°.",
+    "de": "sin θ = λ/a = {L} × 10⁻⁹ / {a} × 10⁻⁶ = {=L/(1000*a)}, also θ ≈ {=L/(1000*a)} rad. In Grad: {=L/(1000*a)} × 180/π = {=L/(1000*a)*180/pi}°."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 20,
+      "min": 5,
+      "max": 50,
+      "step": 1
+     },
+     "L": {
+      "v": 600,
+      "min": 400,
+      "max": 750,
+      "step": 10
+     }
+    },
+    "expr": "L/(1000*a)*180/pi"
+   }
   },
   {
    "id": "paces-qcm-20-0020",
@@ -3144,19 +3322,31 @@
     "de": "Lambert-Beer: A = ε c ℓ, dann T = 10^(−A). Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Une solution à 0,02 mol·L⁻¹ placée dans une cuve de 1 cm a une absorbance de 0,6. On la dilue au dixième. Quelle fraction de la lumière incidente est alors transmise ?",
-    "en": "A 0.02 mol·L⁻¹ solution in a 1 cm cell has an absorbance of 0.6. It is diluted tenfold. What fraction of the incident light is then transmitted?",
-    "de": "Eine Lösung mit 0,02 mol·L⁻¹ hat in einer 1-cm-Küvette eine Extinktion von 0,6. Sie wird auf ein Zehntel verdünnt. Welcher Anteil des einfallenden Lichts wird dann durchgelassen?"
+    "fr": "Une solution à 0,02 mol·L⁻¹ placée dans une cuve de 1 cm a une absorbance de {A}. On la dilue au dixième. Quelle fraction de la lumière incidente est alors transmise ?",
+    "en": "A 0.02 mol·L⁻¹ solution in a 1 cm cell has an absorbance of {A}. It is diluted tenfold. What fraction of the incident light is then transmitted?",
+    "de": "Eine Lösung mit 0,02 mol·L⁻¹ hat in einer 1-cm-Küvette eine Extinktion von {A}. Sie wird auf ein Zehntel verdünnt. Welcher Anteil des einfallenden Lichts wird dann durchgelassen?"
    },
    "answer": 0.871,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "L'absorbance est proportionnelle à la concentration : A = 0,06. T = 10^(−0,06) = 0,871.",
-    "en": "Absorbance is proportional to concentration: A = 0.06. T = 10^(−0.06) = 0.871.",
-    "de": "Die Extinktion ist proportional zur Konzentration: A = 0,06. T = 10^(−0,06) = 0,871."
+    "fr": "L'absorbance est proportionnelle à la concentration : A = {=A/10}. T = 10^(−{=A/10}) = {=10^(-A/10)}.",
+    "en": "Absorbance is proportional to concentration: A = {=A/10}. T = 10^(−{=A/10}) = {=10^(-A/10)}.",
+    "de": "Die Extinktion ist proportional zur Konzentration: A = {=A/10}. T = 10^(−{=A/10}) = {=10^(-A/10)}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "A": {
+      "v": 0.6,
+      "min": 0.2,
+      "max": 1.5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "10^(-A/10)"
+   }
   },
   {
    "id": "paces-qcm-20-0021",
@@ -3315,19 +3505,30 @@
     "de": "Die Aktivität halbiert sich mit jeder Halbwertszeit. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Un radioélément a une période de 6 heures. Une seringue contient 800 MBq à 8 h. Quelle activité contient-elle à 2 h le lendemain matin ?",
-    "en": "A radionuclide has a half-life of 6 hours. A syringe contains 800 MBq at 8 a.m. What activity does it contain at 2 a.m. the next morning?",
-    "de": "Ein Radionuklid hat eine Halbwertszeit von 6 Stunden. Eine Spritze enthält um 8 Uhr 800 MBq. Welche Aktivität enthält sie um 2 Uhr am nächsten Morgen?"
+    "fr": "Un radioélément a une période de 6 heures. Une seringue contient {A} MBq à 8 h. Quelle activité contient-elle à 2 h le lendemain matin ?",
+    "en": "A radionuclide has a half-life of 6 hours. A syringe contains {A} MBq at 8 a.m. What activity does it contain at 2 a.m. the next morning?",
+    "de": "Ein Radionuklid hat eine Halbwertszeit von 6 Stunden. Eine Spritze enthält um 8 Uhr {A} MBq. Welche Aktivität enthält sie um 2 Uhr am nächsten Morgen?"
    },
    "answer": 100,
    "unit": "MBq",
    "tol": 0.02,
    "steps": {
-    "fr": "De 8 h à 2 h : 18 h, soit 3 périodes. 800 / 2³ = 100 MBq.",
-    "en": "From 8 a.m. to 2 a.m.: 18 h, i.e. 3 half-lives. 800 / 2³ = 100 MBq.",
-    "de": "Von 8 Uhr bis 2 Uhr: 18 h, also 3 Halbwertszeiten. 800 / 2³ = 100 MBq."
+    "fr": "De 8 h à 2 h : 18 h, soit 3 périodes. {A} / 2³ = {=A/8} MBq.",
+    "en": "From 8 a.m. to 2 a.m.: 18 h, i.e. 3 half-lives. {A} / 2³ = {=A/8} MBq.",
+    "de": "Von 8 Uhr bis 2 Uhr: 18 h, also 3 Halbwertszeiten. {A} / 2³ = {=A/8} MBq."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "A": {
+      "v": 800,
+      "min": 100,
+      "max": 2000,
+      "step": 100
+     }
+    },
+    "expr": "A/8"
+   }
   },
   {
    "id": "paces-qcm-20-0024",
@@ -3456,19 +3657,36 @@
     "de": "Das Teilchen verliert seine Energie gleichmäßig entlang seiner Bahn. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Une particule α de 4 MeV traverse un tissu où son transfert d'énergie linéique est de 125 keV·µm⁻¹. Quelle est la longueur moyenne de sa trajectoire ?",
-    "en": "A 4 MeV α particle crosses a tissue where its linear energy transfer is 125 keV·µm⁻¹. What is the mean length of its track?",
-    "de": "Ein α-Teilchen von 4 MeV durchquert ein Gewebe, in dem sein linearer Energietransfer 125 keV·µm⁻¹ beträgt. Wie lang ist seine Bahn im Mittel?"
+    "fr": "Une particule α de {E} MeV traverse un tissu où son transfert d'énergie linéique est de {L} keV·µm⁻¹. Quelle est la longueur moyenne de sa trajectoire ?",
+    "en": "A {E} MeV α particle crosses a tissue where its linear energy transfer is {L} keV·µm⁻¹. What is the mean length of its track?",
+    "de": "Ein α-Teilchen von {E} MeV durchquert ein Gewebe, in dem sein linearer Energietransfer {L} keV·µm⁻¹ beträgt. Wie lang ist seine Bahn im Mittel?"
    },
    "answer": 32,
    "unit": "µm",
    "tol": 0.02,
    "steps": {
-    "fr": "Parcours = énergie / TEL = 4000 keV / 125 keV·µm⁻¹ = 32 µm.",
-    "en": "Range = energy / LET = 4000 keV / 125 keV·µm⁻¹ = 32 µm.",
-    "de": "Reichweite = Energie / LET = 4000 keV / 125 keV·µm⁻¹ = 32 µm."
+    "fr": "Parcours = énergie / TEL = {=1000*E} keV / {L} keV·µm⁻¹ = {=1000*E/L} µm.",
+    "en": "Range = energy / LET = {=1000*E} keV / {L} keV·µm⁻¹ = {=1000*E/L} µm.",
+    "de": "Reichweite = Energie / LET = {=1000*E} keV / {L} keV·µm⁻¹ = {=1000*E/L} µm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "E": {
+      "v": 4,
+      "min": 2,
+      "max": 9,
+      "step": 0.5
+     },
+     "L": {
+      "v": 125,
+      "min": 50,
+      "max": 250,
+      "step": 5
+     }
+    },
+    "expr": "1000*E/L"
+   }
   },
   {
    "id": "paces-qcm-20-0028",
@@ -3486,19 +3704,36 @@
     "de": "Man gewinnt µ aus dem exponentiellen Schwächungsgesetz, dann Halbwertsschicht = ln 2 / µ. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Un écran de 3 mm d'épaisseur transmet 70 % d'un faisceau de photons. Quelle est sa couche de demi-atténuation ?",
-    "en": "A shield 3 mm thick transmits 70 % of a photon beam. What is its half-value layer?",
-    "de": "Eine 3 mm dicke Abschirmung lässt 70 % eines Photonenstrahls durch. Wie groß ist ihre Halbwertsschichtdicke?"
+    "fr": "Un écran de {e} mm d'épaisseur transmet {t} % d'un faisceau de photons. Quelle est sa couche de demi-atténuation ?",
+    "en": "A shield {e} mm thick transmits {t} % of a photon beam. What is its half-value layer?",
+    "de": "Eine {e} mm dicke Abschirmung lässt {t} % eines Photonenstrahls durch. Wie groß ist ihre Halbwertsschichtdicke?"
    },
    "answer": 5.83,
    "unit": "mm",
    "tol": 0.03,
    "steps": {
-    "fr": "µ = −ln(0,70) / 3 = 0,1189 mm⁻¹. CDA = ln 2 / µ = 0,693 / 0,1189 = 5,83 mm.",
-    "en": "µ = −ln(0.70) / 3 = 0.1189 mm⁻¹. HVL = ln 2 / µ = 0.693 / 0.1189 = 5.83 mm.",
-    "de": "µ = −ln(0,70) / 3 = 0,1189 mm⁻¹. Halbwertsschicht = ln 2 / µ = 0,693 / 0,1189 = 5,83 mm."
+    "fr": "µ = −ln({=t/100}) / {e} = {=-ln(t/100)/e} mm⁻¹. CDA = ln 2 / µ = 0,693 / {=-ln(t/100)/e} = {=ln(2)*e/(-ln(t/100))} mm.",
+    "en": "µ = −ln({=t/100}) / {e} = {=-ln(t/100)/e} mm⁻¹. HVL = ln 2 / µ = 0.693 / {=-ln(t/100)/e} = {=ln(2)*e/(-ln(t/100))} mm.",
+    "de": "µ = −ln({=t/100}) / {e} = {=-ln(t/100)/e} mm⁻¹. Halbwertsschicht = ln 2 / µ = 0,693 / {=-ln(t/100)/e} = {=ln(2)*e/(-ln(t/100))} mm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "e": {
+      "v": 3,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     },
+     "t": {
+      "v": 70,
+      "min": 40,
+      "max": 95,
+      "step": 5
+     }
+    },
+    "expr": "ln(2)*e/(-ln(t/100))"
+   }
   },
   {
    "id": "paces-qcm-20-0029",
@@ -3619,19 +3854,31 @@
     "de": "Die Hochfrequenzwelle muss genau diese Frequenz haben, um die Magnetisierung zu kippen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Quelle est la fréquence de Larmor des protons dans un champ magnétique de 1,5 T ? (γ/2π = 42,6 MHz·T⁻¹)",
-    "en": "What is the Larmor frequency of protons in a magnetic field of 1.5 T? (γ/2π = 42.6 MHz·T⁻¹)",
-    "de": "Wie groß ist die Larmor-Frequenz der Protonen in einem Magnetfeld von 1,5 T? (γ/2π = 42,6 MHz·T⁻¹)"
+    "fr": "Quelle est la fréquence de Larmor des protons dans un champ magnétique de {B} T ? (γ/2π = 42,6 MHz·T⁻¹)",
+    "en": "What is the Larmor frequency of protons in a magnetic field of {B} T? (γ/2π = 42.6 MHz·T⁻¹)",
+    "de": "Wie groß ist die Larmor-Frequenz der Protonen in einem Magnetfeld von {B} T? (γ/2π = 42,6 MHz·T⁻¹)"
    },
    "answer": 63.9,
    "unit": "MHz",
    "tol": 0.01,
    "steps": {
-    "fr": "ν₀ = 42,6 × 1,5 = 63,9 MHz.",
-    "en": "ν₀ = 42.6 × 1.5 = 63.9 MHz.",
-    "de": "ν₀ = 42,6 × 1,5 = 63,9 MHz."
+    "fr": "ν₀ = 42,6 × {B} = {=42.6*B} MHz.",
+    "en": "ν₀ = 42.6 × {B} = {=42.6*B} MHz.",
+    "de": "ν₀ = 42,6 × {B} = {=42.6*B} MHz."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "B": {
+      "v": 1.5,
+      "min": 0.2,
+      "max": 7,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "42.6*B"
+   }
   },
   {
    "id": "paces-qcm-20-0032",
@@ -3862,19 +4109,37 @@
     "de": "Leistung = Druckdifferenz × Fluss, alles in SI-Einheiten. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Un circuit vasculaire est parcouru par 4,8 L·min⁻¹ sous une différence de pression de 90 mmHg (1 mmHg = 133,3 Pa). Quelle puissance le cœur doit-il fournir pour ce circuit ?",
-    "en": "A vascular circuit carries 4.8 L·min⁻¹ under a pressure difference of 90 mmHg (1 mmHg = 133.3 Pa). What power must the heart supply for this circuit?",
-    "de": "Ein Gefäßkreislauf führt 4,8 L·min⁻¹ bei einer Druckdifferenz von 90 mmHg (1 mmHg = 133,3 Pa). Welche Leistung muss das Herz für diesen Kreislauf aufbringen?"
+    "fr": "Un circuit vasculaire est parcouru par {Q} L·min⁻¹ sous une différence de pression de {P} mmHg (1 mmHg = 133,3 Pa). Quelle puissance le cœur doit-il fournir pour ce circuit ?",
+    "en": "A vascular circuit carries {Q} L·min⁻¹ under a pressure difference of {P} mmHg (1 mmHg = 133.3 Pa). What power must the heart supply for this circuit?",
+    "de": "Ein Gefäßkreislauf führt {Q} L·min⁻¹ bei einer Druckdifferenz von {P} mmHg (1 mmHg = 133,3 Pa). Welche Leistung muss das Herz für diesen Kreislauf aufbringen?"
    },
    "answer": 0.96,
    "unit": "W",
    "tol": 0.03,
    "steps": {
-    "fr": "Q = 4,8 × 10⁻³ / 60 = 8 × 10⁻⁵ m³·s⁻¹. ΔP = 90 × 133,3 = 11 997 Pa. P = ΔP × Q = 0,96 W.",
-    "en": "Q = 4.8 × 10⁻³ / 60 = 8 × 10⁻⁵ m³·s⁻¹. ΔP = 90 × 133.3 = 11 997 Pa. P = ΔP × Q = 0.96 W.",
-    "de": "Q = 4,8 × 10⁻³ / 60 = 8 × 10⁻⁵ m³·s⁻¹. ΔP = 90 × 133,3 = 11 997 Pa. P = ΔP × Q = 0,96 W."
+    "fr": "Q = {Q} × 10⁻³ / 60 = {=Q/60000} m³·s⁻¹. ΔP = {P} × 133,3 = {=P*133.3} Pa. P = ΔP × Q = {=P*133.3*Q/60000} W.",
+    "en": "Q = {Q} × 10⁻³ / 60 = {=Q/60000} m³·s⁻¹. ΔP = {P} × 133.3 = {=P*133.3} Pa. P = ΔP × Q = {=P*133.3*Q/60000} W.",
+    "de": "Q = {Q} × 10⁻³ / 60 = {=Q/60000} m³·s⁻¹. ΔP = {P} × 133,3 = {=P*133.3} Pa. P = ΔP × Q = {=P*133.3*Q/60000} W."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 4.8,
+      "min": 3,
+      "max": 8,
+      "step": 0.1,
+      "dp": 1
+     },
+     "P": {
+      "v": 90,
+      "min": 60,
+      "max": 120,
+      "step": 5
+     }
+    },
+    "expr": "P*133.3*Q/60000"
+   }
   },
   {
    "id": "paces-qcm-20-0036",
@@ -4138,19 +4403,49 @@
     "de": "Anionenlücke = gemessene Kationen − gemessene Anionen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
    },
    "prompt": {
-    "fr": "Un ionogramme donne : Na⁺ 138, K⁺ 5, Cl⁻ 100, HCO₃⁻ 15 mmol·L⁻¹. Calculez le trou anionique.",
-    "en": "A blood test gives: Na⁺ 138, K⁺ 5, Cl⁻ 100, HCO₃⁻ 15 mmol·L⁻¹. Compute the anion gap.",
-    "de": "Ein Ionogramm ergibt: Na⁺ 138, K⁺ 5, Cl⁻ 100, HCO₃⁻ 15 mmol·L⁻¹. Berechnen Sie die Anionenlücke."
+    "fr": "Un ionogramme donne : Na⁺ {Na}, K⁺ {K}, Cl⁻ {Cl}, HCO₃⁻ {H} mmol·L⁻¹. Calculez le trou anionique.",
+    "en": "A blood test gives: Na⁺ {Na}, K⁺ {K}, Cl⁻ {Cl}, HCO₃⁻ {H} mmol·L⁻¹. Compute the anion gap.",
+    "de": "Ein Ionogramm ergibt: Na⁺ {Na}, K⁺ {K}, Cl⁻ {Cl}, HCO₃⁻ {H} mmol·L⁻¹. Berechnen Sie die Anionenlücke."
    },
    "answer": 28,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "138 + 5 − 100 − 15 = 28 mmol·L⁻¹, au-dessus de la normale (10 à 20).",
-    "en": "138 + 5 − 100 − 15 = 28 mmol·L⁻¹, above normal (10 to 20).",
-    "de": "138 + 5 − 100 − 15 = 28 mmol·L⁻¹, über der Norm (10 bis 20)."
+    "fr": "{Na} + {K} − {Cl} − {H} = {=Na+K-Cl-H} mmol·L⁻¹, au-dessus de la normale (10 à 20).",
+    "en": "{Na} + {K} − {Cl} − {H} = {=Na+K-Cl-H} mmol·L⁻¹, above normal (10 to 20).",
+    "de": "{Na} + {K} − {Cl} − {H} = {=Na+K-Cl-H} mmol·L⁻¹, über der Norm (10 bis 20)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Na": {
+      "v": 138,
+      "min": 130,
+      "max": 145,
+      "step": 1
+     },
+     "K": {
+      "v": 5,
+      "min": 3,
+      "max": 6,
+      "step": 1
+     },
+     "Cl": {
+      "v": 100,
+      "min": 95,
+      "max": 110,
+      "step": 1
+     },
+     "H": {
+      "v": 15,
+      "min": 8,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "Na+K-Cl-H",
+    "if": "Na+K-Cl-H-20"
+   }
   },
   {
    "id": "paces-qcm-20-0040",
@@ -4245,22 +4540,40 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Un litre de solution (densité 1, soit 1000 g) contient 27 g de glucose (M = 180) et 4,5 g d'urée (M = 60). Quelle est son osmolalité, en osmol·kg⁻¹ d'eau ?",
-    "en": "One litre of solution (density 1, i.e. 1000 g) contains 27 g of glucose (M = 180) and 4.5 g of urea (M = 60). What is its osmolality, in osmol·kg⁻¹ of water?",
-    "de": "Ein Liter Lösung (Dichte 1, also 1000 g) enthält 27 g Glukose (M = 180) und 4,5 g Harnstoff (M = 60). Wie hoch ist ihre Osmolalität in osmol·kg⁻¹ Wasser?"
+    "fr": "Un litre de solution (densité 1, soit 1000 g) contient {g} g de glucose (M = 180) et {u} g d'urée (M = 60). Quelle est son osmolalité, en osmol·kg⁻¹ d'eau ?",
+    "en": "One litre of solution (density 1, i.e. 1000 g) contains {g} g of glucose (M = 180) and {u} g of urea (M = 60). What is its osmolality, in osmol·kg⁻¹ of water?",
+    "de": "Ein Liter Lösung (Dichte 1, also 1000 g) enthält {g} g Glukose (M = 180) und {u} g Harnstoff (M = 60). Wie hoch ist ihre Osmolalität in osmol·kg⁻¹ Wasser?"
    },
    "answer": 0.232,
    "unit": "osmol/kg",
    "tol": 0.02,
    "steps": {
-    "fr": "Glucose : 0,15 mol ; urée : 0,075 mol ; total 0,225 osmol. Eau : 1000 − 27 − 4,5 = 968,5 g. Osmolalité = 0,225 / 0,9685 ≈ 0,232 osmol·kg⁻¹.",
-    "en": "Glucose: 0.15 mol; urea: 0.075 mol; total 0.225 osmol. Water: 1000 − 27 − 4.5 = 968.5 g. Osmolality = 0.225 / 0.9685 ≈ 0.232 osmol·kg⁻¹.",
-    "de": "Glukose: 0,15 mol; Harnstoff: 0,075 mol; gesamt 0,225 osmol. Wasser: 1000 − 27 − 4,5 = 968,5 g. Osmolalität = 0,225 / 0,9685 ≈ 0,232 osmol·kg⁻¹."
+    "fr": "Glucose : {=g/180} mol ; urée : {=u/60} mol ; total {=g/180+u/60} osmol. Eau : 1000 − {g} − {u} = {=1000-g-u} g. Osmolalité = {=g/180+u/60} / {=(1000-g-u)/1000} ≈ {=(g/180+u/60)/((1000-g-u)/1000)} osmol·kg⁻¹.",
+    "en": "Glucose: {=g/180} mol; urea: {=u/60} mol; total {=g/180+u/60} osmol. Water: 1000 − {g} − {u} = {=1000-g-u} g. Osmolality = {=g/180+u/60} / {=(1000-g-u)/1000} ≈ {=(g/180+u/60)/((1000-g-u)/1000)} osmol·kg⁻¹.",
+    "de": "Glukose: {=g/180} mol; Harnstoff: {=u/60} mol; gesamt {=g/180+u/60} osmol. Wasser: 1000 − {g} − {u} = {=1000-g-u} g. Osmolalität = {=g/180+u/60} / {=(1000-g-u)/1000} ≈ {=(g/180+u/60)/((1000-g-u)/1000)} osmol·kg⁻¹."
    },
    "explain": {
     "fr": "L'osmolalité se rapporte à la masse d'eau, pas au volume de solution. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "Osmolality refers to the mass of water, not the volume of solution. Original numerical example: answer computed, no correction in the book.",
     "de": "Die Osmolalität bezieht sich auf die Wassermasse, nicht auf das Lösungsvolumen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 27,
+      "min": 9,
+      "max": 90,
+      "step": 9
+     },
+     "u": {
+      "v": 4.5,
+      "min": 1.5,
+      "max": 15,
+      "step": 1.5,
+      "dp": 1
+     }
+    },
+    "expr": "(g/180+u/60)/((1000-g-u)/1000)"
    }
   },
   {
@@ -4275,22 +4588,34 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Le coefficient de solubilité de l'oxygène dans le plasma vaut 0,024 L de gaz par litre de plasma et par atmosphère. Quel volume d'O₂ est dissous dans un litre de plasma sous une pression partielle de 0,13 atm ?",
-    "en": "The solubility coefficient of oxygen in plasma is 0.024 L of gas per litre of plasma per atmosphere. What volume of O₂ is dissolved in one litre of plasma at a partial pressure of 0.13 atm?",
-    "de": "Der Löslichkeitskoeffizient von Sauerstoff im Plasma beträgt 0,024 L Gas pro Liter Plasma und Atmosphäre. Welches O₂-Volumen ist bei einem Partialdruck von 0,13 atm in einem Liter Plasma gelöst?"
+    "fr": "Le coefficient de solubilité de l'oxygène dans le plasma vaut 0,024 L de gaz par litre de plasma et par atmosphère. Quel volume d'O₂ est dissous dans un litre de plasma sous une pression partielle de {P} atm ?",
+    "en": "The solubility coefficient of oxygen in plasma is 0.024 L of gas per litre of plasma per atmosphere. What volume of O₂ is dissolved in one litre of plasma at a partial pressure of {P} atm?",
+    "de": "Der Löslichkeitskoeffizient von Sauerstoff im Plasma beträgt 0,024 L Gas pro Liter Plasma und Atmosphäre. Welches O₂-Volumen ist bei einem Partialdruck von {P} atm in einem Liter Plasma gelöst?"
    },
    "answer": 3.12,
    "unit": "mL",
    "tol": 0.02,
    "steps": {
-    "fr": "V = s × P × V_plasma = 0,024 × 0,13 × 1 = 3,12 × 10⁻³ L = 3,12 mL.",
-    "en": "V = s × P × V_plasma = 0.024 × 0.13 × 1 = 3.12 × 10⁻³ L = 3.12 mL.",
-    "de": "V = s × P × V_Plasma = 0,024 × 0,13 × 1 = 3,12 × 10⁻³ L = 3,12 mL."
+    "fr": "V = s × P × V_plasma = 0,024 × {P} × 1 = {=0.024*P/1000} L = {=24*P} mL.",
+    "en": "V = s × P × V_plasma = 0.024 × {P} × 1 = {=0.024*P/1000} L = {=24*P} mL.",
+    "de": "V = s × P × V_Plasma = 0,024 × {P} × 1 = {=0.024*P/1000} L = {=24*P} mL."
    },
    "explain": {
     "fr": "Loi de Henry : le volume dissous est proportionnel à la pression partielle du gaz. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "Henry's law: the dissolved volume is proportional to the gas partial pressure. Original numerical example: answer computed, no correction in the book.",
     "de": "Henry-Gesetz: Das gelöste Volumen ist proportional zum Partialdruck des Gases. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 0.13,
+      "min": 0.05,
+      "max": 1,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "24*P"
    }
   },
   {
@@ -4327,22 +4652,40 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Un sujet a une pression systolique de 16 kPa et une diastolique de 10 kPa. Estimez sa pression artérielle moyenne.",
-    "en": "A subject has a systolic pressure of 16 kPa and a diastolic pressure of 10 kPa. Estimate the mean arterial pressure.",
-    "de": "Eine Person hat einen systolischen Druck von 16 kPa und einen diastolischen von 10 kPa. Schätzen Sie den mittleren arteriellen Druck."
+    "fr": "Un sujet a une pression systolique de {S_} kPa et une diastolique de {D} kPa. Estimez sa pression artérielle moyenne.",
+    "en": "A subject has a systolic pressure of {S_} kPa and a diastolic pressure of {D} kPa. Estimate the mean arterial pressure.",
+    "de": "Eine Person hat einen systolischen Druck von {S_} kPa und einen diastolischen von {D} kPa. Schätzen Sie den mittleren arteriellen Druck."
    },
    "answer": 12,
    "unit": "kPa",
    "tol": 0.02,
    "steps": {
-    "fr": "PAM ≈ (2 × 10 + 16) / 3 = 36 / 3 = 12 kPa.",
-    "en": "MAP ≈ (2 × 10 + 16) / 3 = 36 / 3 = 12 kPa.",
-    "de": "MAD ≈ (2 × 10 + 16) / 3 = 36 / 3 = 12 kPa."
+    "fr": "PAM ≈ (2 × {D} + {S_}) / 3 = {=2*D+S_} / 3 = {=(2*D+S_)/3} kPa.",
+    "en": "MAP ≈ (2 × {D} + {S_}) / 3 = {=2*D+S_} / 3 = {=(2*D+S_)/3} kPa.",
+    "de": "MAD ≈ (2 × {D} + {S_}) / 3 = {=2*D+S_} / 3 = {=(2*D+S_)/3} kPa."
    },
    "explain": {
     "fr": "La diastole dure plus longtemps que la systole : la diastolique compte double. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "Diastole lasts longer than systole: the diastolic value counts twice. Original numerical example: answer computed, no correction in the book.",
     "de": "Die Diastole dauert länger als die Systole: Der diastolische Wert zählt doppelt. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "S_": {
+      "v": 16,
+      "min": 13,
+      "max": 22,
+      "step": 1
+     },
+     "D": {
+      "v": 10,
+      "min": 6,
+      "max": 14,
+      "step": 1
+     }
+    },
+    "expr": "(2*D+S_)/3",
+    "if": "S_-D-2"
    }
   },
   {
@@ -4357,22 +4700,34 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Un plongeur lit une pression absolue de 2,8 bar. À quelle profondeur se trouve-t-il (pression en surface 1 bar, 1 bar par 10 m d'eau) ?",
-    "en": "A diver reads an absolute pressure of 2.8 bar. At what depth is he (surface pressure 1 bar, 1 bar per 10 m of water)?",
-    "de": "Ein Taucher liest einen absoluten Druck von 2,8 bar ab. In welcher Tiefe befindet er sich (Oberflächendruck 1 bar, 1 bar je 10 m Wasser)?"
+    "fr": "Un plongeur lit une pression absolue de {P} bar. À quelle profondeur se trouve-t-il (pression en surface 1 bar, 1 bar par 10 m d'eau) ?",
+    "en": "A diver reads an absolute pressure of {P} bar. At what depth is he (surface pressure 1 bar, 1 bar per 10 m of water)?",
+    "de": "Ein Taucher liest einen absoluten Druck von {P} bar ab. In welcher Tiefe befindet er sich (Oberflächendruck 1 bar, 1 bar je 10 m Wasser)?"
    },
    "answer": 18,
    "unit": "m",
    "tol": 0.02,
    "steps": {
-    "fr": "Surpression due à l'eau : 2,8 − 1 = 1,8 bar, soit 1,8 × 10 = 18 m.",
-    "en": "Excess pressure due to water: 2.8 − 1 = 1.8 bar, i.e. 1.8 × 10 = 18 m.",
-    "de": "Überdruck durch das Wasser: 2,8 − 1 = 1,8 bar, also 1,8 × 10 = 18 m."
+    "fr": "Surpression due à l'eau : {P} − 1 = {=P-1} bar, soit {=P-1} × 10 = {=10*(P-1)} m.",
+    "en": "Excess pressure due to water: {P} − 1 = {=P-1} bar, i.e. {=P-1} × 10 = {=10*(P-1)} m.",
+    "de": "Überdruck durch das Wasser: {P} − 1 = {=P-1} bar, also {=P-1} × 10 = {=10*(P-1)} m."
    },
    "explain": {
     "fr": "P = P₀ + ρ g h : on retire d'abord la pression atmosphérique. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "P = P₀ + ρ g h: first subtract atmospheric pressure. Original numerical example: answer computed, no correction in the book.",
     "de": "P = P₀ + ρ g h: Zuerst den Luftdruck abziehen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 2.8,
+      "min": 1.2,
+      "max": 6,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "10*(P-1)"
    }
   },
   {
@@ -4887,22 +5242,33 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "La fréquence seuil photoélectrique d'un métal est 6 × 10¹⁴ Hz (h = 6,6 × 10⁻³⁴ J·s ; 1 eV = 1,6 × 10⁻¹⁹ J). Quel est son travail d'extraction, en eV ?",
-    "en": "A metal's photoelectric threshold frequency is 6 × 10¹⁴ Hz (h = 6.6 × 10⁻³⁴ J·s; 1 eV = 1.6 × 10⁻¹⁹ J). What is its work function, in eV?",
-    "de": "Die photoelektrische Grenzfrequenz eines Metalls beträgt 6 × 10¹⁴ Hz (h = 6,6 × 10⁻³⁴ J·s; 1 eV = 1,6 × 10⁻¹⁹ J). Wie groß ist seine Austrittsarbeit in eV?"
+    "fr": "La fréquence seuil photoélectrique d'un métal est {n} × 10¹⁴ Hz (h = 6,6 × 10⁻³⁴ J·s ; 1 eV = 1,6 × 10⁻¹⁹ J). Quel est son travail d'extraction, en eV ?",
+    "en": "A metal's photoelectric threshold frequency is {n} × 10¹⁴ Hz (h = 6.6 × 10⁻³⁴ J·s; 1 eV = 1.6 × 10⁻¹⁹ J). What is its work function, in eV?",
+    "de": "Die photoelektrische Grenzfrequenz eines Metalls beträgt {n} × 10¹⁴ Hz (h = 6,6 × 10⁻³⁴ J·s; 1 eV = 1,6 × 10⁻¹⁹ J). Wie groß ist seine Austrittsarbeit in eV?"
    },
    "answer": 2.48,
    "unit": "eV",
    "tol": 0.02,
    "steps": {
-    "fr": "W = h ν_s = 6,6 × 10⁻³⁴ × 6 × 10¹⁴ = 3,96 × 10⁻¹⁹ J ; 3,96 / 1,6 ≈ 2,48 eV.",
-    "en": "W = h ν_s = 6.6 × 10⁻³⁴ × 6 × 10¹⁴ = 3.96 × 10⁻¹⁹ J; 3.96 / 1.6 ≈ 2.48 eV.",
-    "de": "W = h ν_s = 6,6 × 10⁻³⁴ × 6 × 10¹⁴ = 3,96 × 10⁻¹⁹ J; 3,96 / 1,6 ≈ 2,48 eV."
+    "fr": "W = h ν_s = 6,6 × 10⁻³⁴ × {n} × 10¹⁴ = {=0.66*n} × 10⁻¹⁹ J ; {=0.66*n} / 1,6 ≈ {=0.4125*n} eV.",
+    "en": "W = h ν_s = 6.6 × 10⁻³⁴ × {n} × 10¹⁴ = {=0.66*n} × 10⁻¹⁹ J; {=0.66*n} / 1.6 ≈ {=0.4125*n} eV.",
+    "de": "W = h ν_s = 6,6 × 10⁻³⁴ × {n} × 10¹⁴ = {=0.66*n} × 10⁻¹⁹ J; {=0.66*n} / 1,6 ≈ {=0.4125*n} eV."
    },
    "explain": {
     "fr": "Le travail d'extraction est l'énergie du photon au seuil ; au-delà, le surplus devient énergie cinétique. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "The work function is the photon energy at threshold; beyond it, the surplus becomes kinetic energy. Original numerical example: answer computed, no correction in the book.",
     "de": "Die Austrittsarbeit ist die Photonenenergie an der Schwelle; darüber wird der Überschuss zu kinetischer Energie. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 6,
+      "min": 4,
+      "max": 12,
+      "step": 0.5
+     }
+    },
+    "expr": "0.4125*n"
    }
   },
   {
@@ -4917,22 +5283,33 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Une impulsion de radiofréquence d'amplitude B₁ = 10 µT doit basculer l'aimantation des protons de 90° (γ/2π = 42,6 MHz·T⁻¹). Quelle doit être sa durée, en ms ?",
-    "en": "A radiofrequency pulse of amplitude B₁ = 10 µT must tip the proton magnetisation by 90° (γ/2π = 42.6 MHz·T⁻¹). How long must it last, in ms?",
-    "de": "Ein Hochfrequenzimpuls der Amplitude B₁ = 10 µT soll die Protonenmagnetisierung um 90° kippen (γ/2π = 42,6 MHz·T⁻¹). Wie lange muss er dauern, in ms?"
+    "fr": "Une impulsion de radiofréquence d'amplitude B₁ = {B} µT doit basculer l'aimantation des protons de 90° (γ/2π = 42,6 MHz·T⁻¹). Quelle doit être sa durée, en ms ?",
+    "en": "A radiofrequency pulse of amplitude B₁ = {B} µT must tip the proton magnetisation by 90° (γ/2π = 42.6 MHz·T⁻¹). How long must it last, in ms?",
+    "de": "Ein Hochfrequenzimpuls der Amplitude B₁ = {B} µT soll die Protonenmagnetisierung um 90° kippen (γ/2π = 42,6 MHz·T⁻¹). Wie lange muss er dauern, in ms?"
    },
    "answer": 0.587,
    "unit": "ms",
    "tol": 0.02,
    "steps": {
-    "fr": "θ = γ B₁ t, donc t = (π/2) / (2π × 42,6 × 10⁶ × 10 × 10⁻⁶) = 1 / (4 × 426) ≈ 5,87 × 10⁻⁴ s ≈ 0,587 ms.",
-    "en": "θ = γ B₁ t, so t = (π/2) / (2π × 42.6 × 10⁶ × 10 × 10⁻⁶) = 1 / (4 × 426) ≈ 5.87 × 10⁻⁴ s ≈ 0.587 ms.",
-    "de": "θ = γ B₁ t, also t = (π/2) / (2π × 42,6 × 10⁶ × 10 × 10⁻⁶) = 1 / (4 × 426) ≈ 5,87 × 10⁻⁴ s ≈ 0,587 ms."
+    "fr": "θ = γ B₁ t, donc t = (π/2) / (2π × 42,6 × 10⁶ × {B} × 10⁻⁶) = 1 / (4 × {=42.6*B}) ≈ {=1/(4*42.6*B)} s ≈ {=1000/(4*42.6*B)} ms.",
+    "en": "θ = γ B₁ t, so t = (π/2) / (2π × 42.6 × 10⁶ × {B} × 10⁻⁶) = 1 / (4 × {=42.6*B}) ≈ {=1/(4*42.6*B)} s ≈ {=1000/(4*42.6*B)} ms.",
+    "de": "θ = γ B₁ t, also t = (π/2) / (2π × 42,6 × 10⁶ × {B} × 10⁻⁶) = 1 / (4 × {=42.6*B}) ≈ {=1/(4*42.6*B)} s ≈ {=1000/(4*42.6*B)} ms."
    },
    "explain": {
     "fr": "γ en rad·s⁻¹·T⁻¹ vaut 2π × 42,6 × 10⁶ ; l'angle doit être en radians. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "γ in rad·s⁻¹·T⁻¹ is 2π × 42.6 × 10⁶; the angle must be in radians. Original numerical example: answer computed, no correction in the book.",
     "de": "γ in rad·s⁻¹·T⁻¹ beträgt 2π × 42,6 × 10⁶; der Winkel muss im Bogenmaß stehen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "B": {
+      "v": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "1000/(4*42.6*B)"
    }
   },
   {
@@ -5154,22 +5531,33 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "On chauffe 28 g d'azote (1 mol, gaz parfait) de 20 à 70 °C à pression constante (c_p = 1,04 kJ·kg⁻¹·K⁻¹ ; c_v = 0,743 kJ·kg⁻¹·K⁻¹). Quelle est la variation d'enthalpie ΔH, en kJ ?",
-    "en": "28 g of nitrogen (1 mol, ideal gas) are heated from 20 to 70 °C at constant pressure (c_p = 1.04 kJ·kg⁻¹·K⁻¹; c_v = 0.743 kJ·kg⁻¹·K⁻¹). What is the enthalpy change ΔH, in kJ?",
-    "de": "28 g Stickstoff (1 mol, ideales Gas) werden bei konstantem Druck von 20 auf 70 °C erwärmt (c_p = 1,04 kJ·kg⁻¹·K⁻¹; c_v = 0,743 kJ·kg⁻¹·K⁻¹). Wie groß ist die Enthalpieänderung ΔH in kJ?"
+    "fr": "On chauffe 28 g d'azote (1 mol, gaz parfait) de 20 à {T2} °C à pression constante (c_p = 1,04 kJ·kg⁻¹·K⁻¹ ; c_v = 0,743 kJ·kg⁻¹·K⁻¹). Quelle est la variation d'enthalpie ΔH, en kJ ?",
+    "en": "28 g of nitrogen (1 mol, ideal gas) are heated from 20 to {T2} °C at constant pressure (c_p = 1.04 kJ·kg⁻¹·K⁻¹; c_v = 0.743 kJ·kg⁻¹·K⁻¹). What is the enthalpy change ΔH, in kJ?",
+    "de": "28 g Stickstoff (1 mol, ideales Gas) werden bei konstantem Druck von 20 auf {T2} °C erwärmt (c_p = 1,04 kJ·kg⁻¹·K⁻¹; c_v = 0,743 kJ·kg⁻¹·K⁻¹). Wie groß ist die Enthalpieänderung ΔH in kJ?"
    },
    "answer": 1.456,
    "unit": "kJ",
    "tol": 0.02,
    "steps": {
-    "fr": "ΔH = m c_p ΔT = 0,028 × 1,04 × 50 = 1,456 kJ. Pour comparaison ΔU = 0,028 × 0,743 × 50 ≈ 1,040 kJ ; la différence ≈ 0,416 kJ = n R ΔT (1 × 8,31 × 50).",
-    "en": "ΔH = m c_p ΔT = 0.028 × 1.04 × 50 = 1.456 kJ. For comparison ΔU = 0.028 × 0.743 × 50 ≈ 1.040 kJ; the difference ≈ 0.416 kJ = n R ΔT (1 × 8.31 × 50).",
-    "de": "ΔH = m c_p ΔT = 0,028 × 1,04 × 50 = 1,456 kJ. Zum Vergleich ΔU = 0,028 × 0,743 × 50 ≈ 1,040 kJ; die Differenz ≈ 0,416 kJ = n R ΔT (1 × 8,31 × 50)."
+    "fr": "ΔH = m c_p ΔT = 0,028 × 1,04 × {=T2-20} = {=0.028*1.04*(T2-20)} kJ. Pour comparaison ΔU = 0,028 × 0,743 × {=T2-20} ≈ {=0.028*0.743*(T2-20)} kJ ; la différence ≈ {=0.028*(1.04-0.743)*(T2-20)} kJ = n R ΔT (1 × 8,31 × {=T2-20}).",
+    "en": "ΔH = m c_p ΔT = 0.028 × 1.04 × {=T2-20} = {=0.028*1.04*(T2-20)} kJ. For comparison ΔU = 0.028 × 0.743 × {=T2-20} ≈ {=0.028*0.743*(T2-20)} kJ; the difference ≈ {=0.028*(1.04-0.743)*(T2-20)} kJ = n R ΔT (1 × 8.31 × {=T2-20}).",
+    "de": "ΔH = m c_p ΔT = 0,028 × 1,04 × {=T2-20} = {=0.028*1.04*(T2-20)} kJ. Zum Vergleich ΔU = 0,028 × 0,743 × {=T2-20} ≈ {=0.028*0.743*(T2-20)} kJ; die Differenz ≈ {=0.028*(1.04-0.743)*(T2-20)} kJ = n R ΔT (1 × 8,31 × {=T2-20})."
    },
    "explain": {
     "fr": "À pression constante on utilise c_p ; ΔH dépasse ΔU du travail n R ΔT. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "At constant pressure use c_p; ΔH exceeds ΔU by the work n R ΔT. Original numerical example: answer computed, no correction in the book.",
     "de": "Bei konstantem Druck nimmt man c_p; ΔH übersteigt ΔU um die Arbeit n R ΔT. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "T2": {
+      "v": 70,
+      "min": 40,
+      "max": 120,
+      "step": 5
+     }
+    },
+    "expr": "0.028*1.04*(T2-20)"
    }
   },
   {
@@ -5184,22 +5572,40 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Le débit cardiaque de 5 L·min⁻¹ traverse une aorte de 1,25 cm de rayon. Quelle est la vitesse moyenne du sang ?",
-    "en": "A cardiac output of 5 L·min⁻¹ passes through an aorta of radius 1.25 cm. What is the mean blood velocity?",
-    "de": "Ein Herzzeitvolumen von 5 L·min⁻¹ fließt durch eine Aorta mit 1,25 cm Radius. Wie groß ist die mittlere Blutgeschwindigkeit?"
+    "fr": "Le débit cardiaque de {Q} L·min⁻¹ traverse une aorte de {r} cm de rayon. Quelle est la vitesse moyenne du sang ?",
+    "en": "A cardiac output of {Q} L·min⁻¹ passes through an aorta of radius {r} cm. What is the mean blood velocity?",
+    "de": "Ein Herzzeitvolumen von {Q} L·min⁻¹ fließt durch eine Aorta mit {r} cm Radius. Wie groß ist die mittlere Blutgeschwindigkeit?"
    },
    "answer": 0.17,
    "unit": "m/s",
    "tol": 0.02,
    "steps": {
-    "fr": "Q = 5 × 10⁻³ / 60 = 8,33 × 10⁻⁵ m³·s⁻¹ ; S = π × (0,0125)² = 4,91 × 10⁻⁴ m² ; v = Q / S ≈ 0,17 m·s⁻¹.",
-    "en": "Q = 5 × 10⁻³ / 60 = 8.33 × 10⁻⁵ m³·s⁻¹; S = π × (0.0125)² = 4.91 × 10⁻⁴ m²; v = Q / S ≈ 0.17 m·s⁻¹.",
-    "de": "Q = 5 × 10⁻³ / 60 = 8,33 × 10⁻⁵ m³·s⁻¹; S = π × (0,0125)² = 4,91 × 10⁻⁴ m²; v = Q / S ≈ 0,17 m·s⁻¹."
+    "fr": "Q = {Q} × 10⁻³ / 60 = {=Q/60000} m³·s⁻¹ ; S = π × ({=r/100})² = {=pi*(r/100)^2} m² ; v = Q / S ≈ {=Q/60000/(pi*(r/100)^2)} m·s⁻¹.",
+    "en": "Q = {Q} × 10⁻³ / 60 = {=Q/60000} m³·s⁻¹; S = π × ({=r/100})² = {=pi*(r/100)^2} m²; v = Q / S ≈ {=Q/60000/(pi*(r/100)^2)} m·s⁻¹.",
+    "de": "Q = {Q} × 10⁻³ / 60 = {=Q/60000} m³·s⁻¹; S = π × ({=r/100})² = {=pi*(r/100)^2} m²; v = Q / S ≈ {=Q/60000/(pi*(r/100)^2)} m·s⁻¹."
    },
    "explain": {
     "fr": "Débit = section × vitesse moyenne ; tout convertir en unités SI. Exemple chiffré original : réponse calculée, pas de corrigé dans le livre.",
     "en": "Flow = cross-section × mean velocity; convert everything to SI units. Original numerical example: answer computed, no correction in the book.",
     "de": "Fluss = Querschnitt × mittlere Geschwindigkeit; alles in SI-Einheiten umrechnen. Eigenes Zahlenbeispiel: Antwort berechnet, keine Lösung im Buch."
+   },
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 5,
+      "min": 3,
+      "max": 8,
+      "step": 0.5
+     },
+     "r": {
+      "v": 1.25,
+      "min": 1.0,
+      "max": 1.5,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "Q/60000/(pi*(r/100)^2)"
    }
   },
   {

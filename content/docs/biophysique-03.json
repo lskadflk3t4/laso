@@ -4147,19 +4147,31 @@
     "de": "pKA + pKB = 14 bei 25 °C. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Le couple NH₄⁺/NH₃ a un pKA de 9,2. Quel est le pKB de l’ammoniac à 25 °C ?",
-    "en": "The NH₄⁺/NH₃ pair has a pKA of 9.2. What is the pKB of ammonia at 25 °C?",
-    "de": "Das Paar NH₄⁺/NH₃ hat einen pKA von 9,2. Wie groß ist der pKB von Ammoniak bei 25 °C?"
+    "fr": "Le couple NH₄⁺/NH₃ a un pKA de {p}. Quel est le pKB de l’ammoniac à 25 °C ?",
+    "en": "The NH₄⁺/NH₃ pair has a pKA of {p}. What is the pKB of ammonia at 25 °C?",
+    "de": "Das Paar NH₄⁺/NH₃ hat einen pKA von {p}. Wie groß ist der pKB von Ammoniak bei 25 °C?"
    },
    "answer": 4.8,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "pKB = pKH2O − pKA = 14 − 9,2 = 4,8.",
-    "en": "pKB = pKH2O − pKA = 14 − 9.2 = 4.8.",
-    "de": "pKB = pKH2O − pKA = 14 − 9,2 = 4,8."
+    "fr": "pKB = pKH2O − pKA = 14 − {p} = {=14-p}.",
+    "en": "pKB = pKH2O − pKA = 14 − {p} = {=14-p}.",
+    "de": "pKB = pKH2O − pKA = 14 − {p} = {=14-p}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "p": {
+      "v": 9.2,
+      "min": 3,
+      "max": 11,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "14-p"
+   }
   },
   {
    "id": "biophysique-03-0003",
@@ -4279,19 +4291,43 @@
     "de": "Solange die zugesetzte Säure unter [A⁻] bleibt, wandelt jedes H⁺ ein A⁻ in AH um. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un tampon contient 36 mmol/L de A⁻ et 9 mmol/L de AH (pKA 6,8). On ajoute 6 mmol/L d’acide fort. Quel est le nouveau pH ?",
-    "en": "A buffer contains 36 mmol/L A⁻ and 9 mmol/L AH (pKA 6.8). 6 mmol/L of strong acid is added. What is the new pH?",
-    "de": "Ein Puffer enthält 36 mmol/L A⁻ und 9 mmol/L AH (pKA 6,8). Man gibt 6 mmol/L starke Säure zu. Wie hoch ist der neue pH?"
+    "fr": "Un tampon contient {A} mmol/L de A⁻ et {H} mmol/L de AH (pKA 6,8). On ajoute {x} mmol/L d’acide fort. Quel est le nouveau pH ?",
+    "en": "A buffer contains {A} mmol/L A⁻ and {H} mmol/L AH (pKA 6.8). {x} mmol/L of strong acid is added. What is the new pH?",
+    "de": "Ein Puffer enthält {A} mmol/L A⁻ und {H} mmol/L AH (pKA 6,8). Man gibt {x} mmol/L starke Säure zu. Wie hoch ist der neue pH?"
    },
    "answer": 7.1,
    "unit": "",
    "tol": 0.005,
    "steps": {
-    "fr": "A⁻ : 36 − 6 = 30 ; AH : 9 + 6 = 15 ; pH = 6,8 + log(30/15) = 6,8 + 0,30 = 7,10.",
-    "en": "A⁻: 36 − 6 = 30; AH: 9 + 6 = 15; pH = 6.8 + log(30/15) = 6.8 + 0.30 = 7.10.",
-    "de": "A⁻: 36 − 6 = 30; AH: 9 + 6 = 15; pH = 6,8 + log(30/15) = 6,8 + 0,30 = 7,10."
+    "fr": "A⁻ : {A} − {x} = {=A-x} ; AH : {H} + {x} = {=H+x} ; pH = 6,8 + log({=A-x}/{=H+x}) = 6,8 + {=log((A-x)/(H+x))} = {=6.8+log((A-x)/(H+x))}.",
+    "en": "A⁻: {A} − {x} = {=A-x}; AH: {H} + {x} = {=H+x}; pH = 6.8 + log({=A-x}/{=H+x}) = 6.8 + {=log((A-x)/(H+x))} = {=6.8+log((A-x)/(H+x))}.",
+    "de": "A⁻: {A} − {x} = {=A-x}; AH: {H} + {x} = {=H+x}; pH = 6,8 + log({=A-x}/{=H+x}) = 6,8 + {=log((A-x)/(H+x))} = {=6.8+log((A-x)/(H+x))}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "A": {
+      "v": 36,
+      "min": 20,
+      "max": 50,
+      "step": 1
+     },
+     "H": {
+      "v": 9,
+      "min": 5,
+      "max": 20,
+      "step": 1
+     },
+     "x": {
+      "v": 6,
+      "min": 1,
+      "max": 15,
+      "step": 1
+     }
+    },
+    "expr": "6.8+log((A-x)/(H+x))",
+    "if": "(A-x)-(H+x)"
+   }
   },
   {
    "id": "biophysique-03-0006",
@@ -4309,19 +4345,36 @@
     "de": "Die Formel stammt aus der Ableitung von Henderson-Hasselbalch; β wächst mit beiden Konzentrationen. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Estimer le pouvoir tampon (mEq/L par unité pH) d’une solution contenant 36 mmol/L de A⁻ et 9 mmol/L de AH, avec β = 2,3·[A⁻][AH]/([A⁻] + [AH]).",
-    "en": "Estimate the buffer value (mEq/L per pH unit) of a solution with 36 mmol/L A⁻ and 9 mmol/L AH, using β = 2.3·[A⁻][AH]/([A⁻] + [AH]).",
-    "de": "Schätze den Pufferwert (mEq/L pro pH-Einheit) einer Lösung mit 36 mmol/L A⁻ und 9 mmol/L AH mit β = 2,3·[A⁻][AH]/([A⁻] + [AH])."
+    "fr": "Estimer le pouvoir tampon (mEq/L par unité pH) d’une solution contenant {A} mmol/L de A⁻ et {H} mmol/L de AH, avec β = 2,3·[A⁻][AH]/([A⁻] + [AH]).",
+    "en": "Estimate the buffer value (mEq/L per pH unit) of a solution with {A} mmol/L A⁻ and {H} mmol/L AH, using β = 2.3·[A⁻][AH]/([A⁻] + [AH]).",
+    "de": "Schätze den Pufferwert (mEq/L pro pH-Einheit) einer Lösung mit {A} mmol/L A⁻ und {H} mmol/L AH mit β = 2,3·[A⁻][AH]/([A⁻] + [AH])."
    },
    "answer": 16.6,
    "unit": "mEq/L/pH",
    "tol": 0.03,
    "steps": {
-    "fr": "β = 2,3 × 36 × 9 / 45 = 2,3 × 7,2 ≈ 16,6.",
-    "en": "β = 2.3 × 36 × 9 / 45 = 2.3 × 7.2 ≈ 16.6.",
-    "de": "β = 2,3 × 36 × 9 / 45 = 2,3 × 7,2 ≈ 16,6."
+    "fr": "β = 2,3 × {A} × {H} / {=A+H} = 2,3 × {=A*H/(A+H)} ≈ {=2.3*A*H/(A+H)}.",
+    "en": "β = 2.3 × {A} × {H} / {=A+H} = 2.3 × {=A*H/(A+H)} ≈ {=2.3*A*H/(A+H)}.",
+    "de": "β = 2,3 × {A} × {H} / {=A+H} = 2,3 × {=A*H/(A+H)} ≈ {=2.3*A*H/(A+H)}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "A": {
+      "v": 36,
+      "min": 10,
+      "max": 50,
+      "step": 1
+     },
+     "H": {
+      "v": 9,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "2.3*A*H/(A+H)"
+   }
   },
   {
    "id": "biophysique-03-0007",
@@ -4456,19 +4509,31 @@
     "de": "Zwischen pH − 1 (> 90 %) und pH − 2 (> 99 %) ist die Dissoziation fast vollständig. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Dans un milieu tamponné, quel est le pourcentage de dissociation d’un acide dont le pKA est 1,5 unité au-dessous du pH ?",
-    "en": "In a buffered medium, what percentage of an acid is dissociated if its pKA is 1.5 units below the pH?",
-    "de": "Wie viel Prozent einer Säure sind im gepufferten Milieu dissoziiert, wenn ihr pKA 1,5 Einheiten unter dem pH liegt?"
+    "fr": "Dans un milieu tamponné, quel est le pourcentage de dissociation d’un acide dont le pKA est {d} unité au-dessous du pH ?",
+    "en": "In a buffered medium, what percentage of an acid is dissociated if its pKA is {d} units below the pH?",
+    "de": "Wie viel Prozent einer Säure sind im gepufferten Milieu dissoziiert, wenn ihr pKA {d} Einheiten unter dem pH liegt?"
    },
    "answer": 96.9,
    "unit": "%",
    "tol": 0.01,
    "steps": {
-    "fr": "α = 1/(1 + 10^(−1,5)) = 1/(1 + 0,0316) ≈ 0,969, soit ≈ 96,9 %.",
-    "en": "α = 1/(1 + 10^(−1.5)) = 1/(1 + 0.0316) ≈ 0.969, i.e. ≈ 96.9%.",
-    "de": "α = 1/(1 + 10^(−1,5)) = 1/(1 + 0,0316) ≈ 0,969, also ≈ 96,9 %."
+    "fr": "α = 1/(1 + 10^(−{d})) = 1/(1 + {=10^(-d)}) ≈ {=1/(1+10^(-d))}, soit ≈ {=100/(1+10^(-d))} %.",
+    "en": "α = 1/(1 + 10^(−{d})) = 1/(1 + {=10^(-d)}) ≈ {=1/(1+10^(-d))}, i.e. ≈ {=100/(1+10^(-d))}%.",
+    "de": "α = 1/(1 + 10^(−{d})) = 1/(1 + {=10^(-d)}) ≈ {=1/(1+10^(-d))}, also ≈ {=100/(1+10^(-d))} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 1.5,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "100/(1+10^(-d))"
+   }
   },
   {
    "id": "biophysique-03-0011",
@@ -4618,19 +4683,30 @@
     "de": "Henry-Gesetz: [CO₂d] = a·PCO2 mit a = 0,03 mmol/L pro mmHg. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Quelle est la concentration de CO₂ dissous (mmol/L) pour une PCO2 de 55 mmHg à 37 °C ?",
-    "en": "What is the dissolved CO₂ concentration (mmol/L) at a PCO2 of 55 mmHg at 37 °C?",
-    "de": "Wie hoch ist die Konzentration an gelöstem CO₂ (mmol/L) bei einem PCO2 von 55 mmHg und 37 °C?"
+    "fr": "Quelle est la concentration de CO₂ dissous (mmol/L) pour une PCO2 de {P} mmHg à 37 °C ?",
+    "en": "What is the dissolved CO₂ concentration (mmol/L) at a PCO2 of {P} mmHg at 37 °C?",
+    "de": "Wie hoch ist die Konzentration an gelöstem CO₂ (mmol/L) bei einem PCO2 von {P} mmHg und 37 °C?"
    },
    "answer": 1.65,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "[CO₂d] = 0,03 × 55 = 1,65 mmol/L.",
-    "en": "[CO₂d] = 0.03 × 55 = 1.65 mmol/L.",
-    "de": "[CO₂d] = 0,03 × 55 = 1,65 mmol/L."
+    "fr": "[CO₂d] = 0,03 × {P} = {=0.03*P} mmol/L.",
+    "en": "[CO₂d] = 0.03 × {P} = {=0.03*P} mmol/L.",
+    "de": "[CO₂d] = 0,03 × {P} = {=0.03*P} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 55,
+      "min": 20,
+      "max": 80,
+      "step": 1
+     }
+    },
+    "expr": "0.03*P"
+   }
   },
   {
    "id": "biophysique-03-0015",
@@ -5013,19 +5089,30 @@
     "de": "Alle Puffer derselben Flüssigkeit teilen denselben pH. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Dans un plasma où [HCO₃⁻]/[CO₂d] = 15, quel est le rapport [A⁻]/[AH] des tampons fermés (pK 6,8) ?",
-    "en": "In a plasma where [HCO₃⁻]/[CO₂d] = 15, what is the ratio [A⁻]/[AH] of the closed buffers (pK 6.8)?",
-    "de": "Wie groß ist in einem Plasma mit [HCO₃⁻]/[CO₂d] = 15 das Verhältnis [A⁻]/[AH] der geschlossenen Puffer (pK 6,8)?"
+    "fr": "Dans un plasma où [HCO₃⁻]/[CO₂d] = {r}, quel est le rapport [A⁻]/[AH] des tampons fermés (pK 6,8) ?",
+    "en": "In a plasma where [HCO₃⁻]/[CO₂d] = {r}, what is the ratio [A⁻]/[AH] of the closed buffers (pK 6.8)?",
+    "de": "Wie groß ist in einem Plasma mit [HCO₃⁻]/[CO₂d] = {r} das Verhältnis [A⁻]/[AH] der geschlossenen Puffer (pK 6,8)?"
    },
    "answer": 3,
    "unit": "",
    "tol": 0.03,
    "steps": {
-    "fr": "[A⁻]/[AH] = (1/5) × [HCO₃⁻]/[CO₂d] = 15/5 = 3 (car 10^(6,8 − 6,1) ≈ 5).",
-    "en": "[A⁻]/[AH] = (1/5) × [HCO₃⁻]/[CO₂d] = 15/5 = 3 (since 10^(6.8 − 6.1) ≈ 5).",
-    "de": "[A⁻]/[AH] = (1/5) × [HCO₃⁻]/[CO₂d] = 15/5 = 3 (da 10^(6,8 − 6,1) ≈ 5)."
+    "fr": "[A⁻]/[AH] = (1/5) × [HCO₃⁻]/[CO₂d] = {r}/5 = {=r/5} (car 10^(6,8 − 6,1) ≈ 5).",
+    "en": "[A⁻]/[AH] = (1/5) × [HCO₃⁻]/[CO₂d] = {r}/5 = {=r/5} (since 10^(6.8 − 6.1) ≈ 5).",
+    "de": "[A⁻]/[AH] = (1/5) × [HCO₃⁻]/[CO₂d] = {r}/5 = {=r/5} (da 10^(6,8 − 6,1) ≈ 5)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "r": {
+      "v": 15,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "r/5"
+   }
   },
   {
    "id": "biophysique-03-0023",
@@ -5217,19 +5304,30 @@
     "de": "Hämoglobin ist der wichtigste geschlossene Blutpuffer: weniger Hb, kleinerer Pufferwert (flachere Äquilibrierungsgeraden). Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Quel est le pouvoir tampon du sang in vitro (mEq/L par unité pH) pour une hémoglobine de 12 g/dL ?",
-    "en": "What is the in vitro blood buffer value (mEq/L per pH unit) for a haemoglobin of 12 g/dL?",
-    "de": "Wie groß ist der Pufferwert des Blutes in vitro (mEq/L pro pH-Einheit) bei einem Hämoglobin von 12 g/dL?"
+    "fr": "Quel est le pouvoir tampon du sang in vitro (mEq/L par unité pH) pour une hémoglobine de {Hb} g/dL ?",
+    "en": "What is the in vitro blood buffer value (mEq/L per pH unit) for a haemoglobin of {Hb} g/dL?",
+    "de": "Wie groß ist der Pufferwert des Blutes in vitro (mEq/L pro pH-Einheit) bei einem Hämoglobin von {Hb} g/dL?"
    },
    "answer": 26.9,
    "unit": "mEq/L/pH",
    "tol": 0.02,
    "steps": {
-    "fr": "8,2 + 1,56 × 12 = 8,2 + 18,7 ≈ 26,9.",
-    "en": "8.2 + 1.56 × 12 = 8.2 + 18.7 ≈ 26.9.",
-    "de": "8,2 + 1,56 × 12 = 8,2 + 18,7 ≈ 26,9."
+    "fr": "8,2 + 1,56 × {Hb} = 8,2 + {=1.56*Hb} ≈ {=8.2+1.56*Hb}.",
+    "en": "8.2 + 1.56 × {Hb} = 8.2 + {=1.56*Hb} ≈ {=8.2+1.56*Hb}.",
+    "de": "8,2 + 1,56 × {Hb} = 8,2 + {=1.56*Hb} ≈ {=8.2+1.56*Hb}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Hb": {
+      "v": 12,
+      "min": 6,
+      "max": 18,
+      "step": 0.5
+     }
+    },
+    "expr": "8.2+1.56*Hb"
+   }
   },
   {
    "id": "biophysique-03-0027",
@@ -5339,19 +5437,30 @@
     "de": "Die Niere entfernt nur die H⁺ nicht verstoffwechselter fixer Säuren; CO₂ geht zur Lunge, oxidierte organische Säuren heben sich auf. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Quelle quantité d’H⁺ (mmol/j) le rein d’un adulte de 80 kg doit-il excréter, si acides minéraux et acides organiques non métabolisés représentent chacun 0,5 mmol/kg/j ?",
-    "en": "How much H⁺ (mmol/day) must the kidneys of an 80 kg adult excrete, if mineral acids and non-metabolised organic acids each amount to 0.5 mmol/kg/day?",
-    "de": "Wie viel H⁺ (mmol/Tag) muss die Niere eines 80-kg-Erwachsenen ausscheiden, wenn Mineralsäuren und nicht verstoffwechselte organische Säuren je 0,5 mmol/kg/Tag betragen?"
+    "fr": "Quelle quantité d’H⁺ (mmol/j) le rein d’un adulte de {m} kg doit-il excréter, si acides minéraux et acides organiques non métabolisés représentent chacun 0,5 mmol/kg/j ?",
+    "en": "How much H⁺ (mmol/day) must the kidneys of an {m} kg adult excrete, if mineral acids and non-metabolised organic acids each amount to 0.5 mmol/kg/day?",
+    "de": "Wie viel H⁺ (mmol/Tag) muss die Niere eines {m}-kg-Erwachsenen ausscheiden, wenn Mineralsäuren und nicht verstoffwechselte organische Säuren je 0,5 mmol/kg/Tag betragen?"
    },
    "answer": 80,
    "unit": "mmol/j",
    "tol": 0.02,
    "steps": {
-    "fr": "(0,5 + 0,5) × 80 = 80 mmol/j.",
-    "en": "(0.5 + 0.5) × 80 = 80 mmol/day.",
-    "de": "(0,5 + 0,5) × 80 = 80 mmol/Tag."
+    "fr": "(0,5 + 0,5) × {m} = {m} mmol/j.",
+    "en": "(0.5 + 0.5) × {m} = {m} mmol/day.",
+    "de": "(0,5 + 0,5) × {m} = {m} mmol/Tag."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 80,
+      "min": 40,
+      "max": 120,
+      "step": 1
+     }
+    },
+    "expr": "m"
+   }
   },
   {
    "id": "biophysique-03-0030",
@@ -5789,19 +5898,38 @@
     "de": "Normaler PCO2 bei niedrigem pH und Bikarbonat: rein metabolische Azidose (Punkt auf der normalen Isobare), unkompensiert. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un patient a pH 7,10 et [HCO₃⁻] = 12 mmol/L. Calculer sa PCO2 (mmHg).",
-    "en": "A patient has pH 7.10 and [HCO₃⁻] = 12 mmol/L. Calculate his PCO2 (mmHg).",
-    "de": "Ein Patient hat pH 7,10 und [HCO₃⁻] = 12 mmol/L. Berechne seinen PCO2 (mmHg)."
+    "fr": "Un patient a pH {pH} et [HCO₃⁻] = {H} mmol/L. Calculer sa PCO2 (mmHg).",
+    "en": "A patient has pH {pH} and [HCO₃⁻] = {H} mmol/L. Calculate his PCO2 (mmHg).",
+    "de": "Ein Patient hat pH {pH} und [HCO₃⁻] = {H} mmol/L. Berechne seinen PCO2 (mmHg)."
    },
    "answer": 40,
    "unit": "mmHg",
    "tol": 0.02,
    "steps": {
-    "fr": "7,10 = 6,1 + log(12/[CO₂d]) → [CO₂d] = 12/10 = 1,2 mmol/L → PCO2 = 1,2/0,03 = 40 mmHg.",
-    "en": "7.10 = 6.1 + log(12/[CO₂d]) → [CO₂d] = 12/10 = 1.2 mmol/L → PCO2 = 1.2/0.03 = 40 mmHg.",
-    "de": "7,10 = 6,1 + log(12/[CO₂d]) → [CO₂d] = 12/10 = 1,2 mmol/L → PCO2 = 1,2/0,03 = 40 mmHg."
+    "fr": "{pH} = 6,1 + log({H}/[CO₂d]) → [CO₂d] = {H}/{=10^(pH-6.1)} = {=H/10^(pH-6.1)} mmol/L → PCO2 = {=H/10^(pH-6.1)}/0,03 = {=H/10^(pH-6.1)/0.03} mmHg.",
+    "en": "{pH} = 6.1 + log({H}/[CO₂d]) → [CO₂d] = {H}/{=10^(pH-6.1)} = {=H/10^(pH-6.1)} mmol/L → PCO2 = {=H/10^(pH-6.1)}/0.03 = {=H/10^(pH-6.1)/0.03} mmHg.",
+    "de": "{pH} = 6,1 + log({H}/[CO₂d]) → [CO₂d] = {H}/{=10^(pH-6.1)} = {=H/10^(pH-6.1)} mmol/L → PCO2 = {=H/10^(pH-6.1)}/0,03 = {=H/10^(pH-6.1)/0.03} mmHg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.1,
+      "min": 7.0,
+      "max": 7.3,
+      "step": 0.01,
+      "dp": 2
+     },
+     "H": {
+      "v": 12,
+      "min": 9,
+      "max": 19,
+      "step": 1
+     }
+    },
+    "expr": "H/10^(pH-6.1)/0.03",
+    "if": "(45.5-H/10^(pH-6.1)/0.03)*(H/10^(pH-6.1)/0.03-34.5)"
+   }
   },
   {
    "id": "biophysique-03-0038",
@@ -5836,24 +5964,36 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "C’est le point d’une acidose métabolique pure à pH 7,30. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "This is the point of a pure metabolic acidosis at pH 7.30. Answer derived from the course (no worked correction in the book).",
-    "de": "Das ist der Punkt einer rein metabolischen Azidose bei pH 7,30. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
+    "fr": "C’est le point d’une acidose métabolique pure à pH {pH}. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "This is the point of a pure metabolic acidosis at pH {pH}. Answer derived from the course (no worked correction in the book).",
+    "de": "Das ist der Punkt einer rein metabolischen Azidose bei pH {pH}. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Sur l’isobare 40 mmHg, quelle est la concentration de bicarbonate (mmol/L) à pH 7,30 ?",
-    "en": "On the 40 mmHg isobar, what is the bicarbonate concentration (mmol/L) at pH 7.30?",
-    "de": "Wie hoch ist die Bikarbonatkonzentration (mmol/L) auf der 40-mmHg-Isobare bei pH 7,30?"
+    "fr": "Sur l’isobare 40 mmHg, quelle est la concentration de bicarbonate (mmol/L) à pH {pH} ?",
+    "en": "On the 40 mmHg isobar, what is the bicarbonate concentration (mmol/L) at pH {pH}?",
+    "de": "Wie hoch ist die Bikarbonatkonzentration (mmol/L) auf der 40-mmHg-Isobare bei pH {pH}?"
    },
    "answer": 19.0,
    "unit": "mmol/L",
    "tol": 0.03,
    "steps": {
-    "fr": "[HCO₃⁻] = 0,03 × 40 × 10^(7,30 − 6,1) = 1,2 × 10^1,2 = 1,2 × 15,85 ≈ 19,0.",
-    "en": "[HCO₃⁻] = 0.03 × 40 × 10^(7.30 − 6.1) = 1.2 × 10^1.2 = 1.2 × 15.85 ≈ 19.0.",
-    "de": "[HCO₃⁻] = 0,03 × 40 × 10^(7,30 − 6,1) = 1,2 × 10^1,2 = 1,2 × 15,85 ≈ 19,0."
+    "fr": "[HCO₃⁻] = 0,03 × 40 × 10^({pH} − 6,1) = 1,2 × 10^{=pH-6.1} = 1,2 × {=10^(pH-6.1)} ≈ {=1.2*10^(pH-6.1)}.",
+    "en": "[HCO₃⁻] = 0.03 × 40 × 10^({pH} − 6.1) = 1.2 × 10^{=pH-6.1} = 1.2 × {=10^(pH-6.1)} ≈ {=1.2*10^(pH-6.1)}.",
+    "de": "[HCO₃⁻] = 0,03 × 40 × 10^({pH} − 6,1) = 1,2 × 10^{=pH-6.1} = 1,2 × {=10^(pH-6.1)} ≈ {=1.2*10^(pH-6.1)}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.3,
+      "min": 7.0,
+      "max": 7.38,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "1.2*10^(pH-6.1)"
+   }
   },
   {
    "id": "biophysique-03-0040",
@@ -6116,19 +6256,31 @@
     "de": "Ein deutlich abweichender PCO2 spricht für eine begleitende respiratorische Störung. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Acidose métabolique simple avec pH 7,33. Quelle PCO2 (mmHg) attend-on si la compensation respiratoire est normale ?",
-    "en": "Simple metabolic acidosis with pH 7.33. What PCO2 (mmHg) is expected if respiratory compensation is normal?",
-    "de": "Einfache metabolische Azidose mit pH 7,33. Welcher PCO2 (mmHg) wird bei normaler respiratorischer Kompensation erwartet?"
+    "fr": "Acidose métabolique simple avec pH {pH}. Quelle PCO2 (mmHg) attend-on si la compensation respiratoire est normale ?",
+    "en": "Simple metabolic acidosis with pH {pH}. What PCO2 (mmHg) is expected if respiratory compensation is normal?",
+    "de": "Einfache metabolische Azidose mit pH {pH}. Welcher PCO2 (mmHg) wird bei normaler respiratorischer Kompensation erwartet?"
    },
    "answer": 33,
    "unit": "mmHg",
    "tol": 0.05,
    "steps": {
-    "fr": "Règle pratique : PCO2 ≈ les deux décimales du pH → ≈ 33 mmHg.",
-    "en": "Rule of thumb: PCO2 ≈ the two decimals of the pH → ≈ 33 mmHg.",
-    "de": "Faustregel: PCO2 ≈ die zwei Nachkommastellen des pH → ≈ 33 mmHg."
+    "fr": "Règle pratique : PCO2 ≈ les deux décimales du pH → ≈ {=100*(pH-7)} mmHg.",
+    "en": "Rule of thumb: PCO2 ≈ the two decimals of the pH → ≈ {=100*(pH-7)} mmHg.",
+    "de": "Faustregel: PCO2 ≈ die zwei Nachkommastellen des pH → ≈ {=100*(pH-7)} mmHg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.33,
+      "min": 7.2,
+      "max": 7.38,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "100*(pH-7)"
+   }
   },
   {
    "id": "biophysique-03-0046",
@@ -6340,24 +6492,48 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "12 mmol/L ont été tamponnés par le bicarbonate, 5 par les tampons fermés. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "12 mmol/L were buffered by bicarbonate, 5 by closed buffers. Answer derived from the course (no worked correction in the book).",
-    "de": "12 mmol/L wurden von Bikarbonat, 5 von geschlossenen Puffern gepuffert. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
+    "fr": "{=24-H} mmol/L ont été tamponnés par le bicarbonate, {=p*(7.4-pH)} par les tampons fermés. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "{=24-H} mmol/L were buffered by bicarbonate, {=p*(7.4-pH)} by closed buffers. Answer derived from the course (no worked correction in the book).",
+    "de": "{=24-H} mmol/L wurden von Bikarbonat, {=p*(7.4-pH)} von geschlossenen Puffern gepuffert. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Patient : pH 7,20, [HCO₃⁻] = 12 mmol/L, pouvoir tampon des tampons fermés p* = 25 mEq/L par unité pH. Calculer l’excès d’acides fixes (mmol/L).",
-    "en": "Patient: pH 7.20, [HCO₃⁻] = 12 mmol/L, closed-buffer value p* = 25 mEq/L per pH unit. Calculate the fixed-acid excess (mmol/L).",
-    "de": "Patient: pH 7,20, [HCO₃⁻] = 12 mmol/L, Pufferwert der geschlossenen Puffer p* = 25 mEq/L pro pH-Einheit. Berechne den Überschuss fixer Säuren (mmol/L)."
+    "fr": "Patient : pH {pH}, [HCO₃⁻] = {H} mmol/L, pouvoir tampon des tampons fermés p* = {p} mEq/L par unité pH. Calculer l’excès d’acides fixes (mmol/L).",
+    "en": "Patient: pH {pH}, [HCO₃⁻] = {H} mmol/L, closed-buffer value p* = {p} mEq/L per pH unit. Calculate the fixed-acid excess (mmol/L).",
+    "de": "Patient: pH {pH}, [HCO₃⁻] = {H} mmol/L, Pufferwert der geschlossenen Puffer p* = {p} mEq/L pro pH-Einheit. Berechne den Überschuss fixer Säuren (mmol/L)."
    },
    "answer": 17,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "(24 − 12) + 25 × (7,40 − 7,20) = 12 + 5 = 17 mmol/L.",
-    "en": "(24 − 12) + 25 × (7.40 − 7.20) = 12 + 5 = 17 mmol/L.",
-    "de": "(24 − 12) + 25 × (7,40 − 7,20) = 12 + 5 = 17 mmol/L."
+    "fr": "(24 − {H}) + {p} × (7,40 − {pH}) = {=24-H} + {=p*(7.4-pH)} = {=24-H+p*(7.4-pH)} mmol/L.",
+    "en": "(24 − {H}) + {p} × (7.40 − {pH}) = {=24-H} + {=p*(7.4-pH)} = {=24-H+p*(7.4-pH)} mmol/L.",
+    "de": "(24 − {H}) + {p} × (7,40 − {pH}) = {=24-H} + {=p*(7.4-pH)} = {=24-H+p*(7.4-pH)} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.2,
+      "min": 7.0,
+      "max": 7.35,
+      "step": 0.01,
+      "dp": 2
+     },
+     "H": {
+      "v": 12,
+      "min": 6,
+      "max": 22,
+      "step": 1
+     },
+     "p": {
+      "v": 25,
+      "min": 15,
+      "max": 35,
+      "step": 1
+     }
+    },
+    "expr": "24-H+p*(7.4-pH)"
+   }
   },
   {
    "id": "biophysique-03-0051",
@@ -6375,19 +6551,36 @@
     "de": "Hier ist das scheinbare Verteilungsvolumen gleich dem Extrazellulärvolumen; bei niedrigem pH wäre es größer. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Acidose métabolique totalement compensée (pH 7,40) avec [HCO₃⁻] = 14 mmol/L chez un patient dont le volume extracellulaire est de 16 L. Combien de mmol de bicarbonate faut-il apporter (bicarbonate supposé extracellulaire) ?",
-    "en": "Fully compensated metabolic acidosis (pH 7.40) with [HCO₃⁻] = 14 mmol/L in a patient with an extracellular volume of 16 L. How many mmol of bicarbonate must be given (bicarbonate assumed extracellular)?",
-    "de": "Vollständig kompensierte metabolische Azidose (pH 7,40) mit [HCO₃⁻] = 14 mmol/L bei einem Extrazellulärvolumen von 16 L. Wie viele mmol Bikarbonat sind zu geben (Bikarbonat als extrazellulär angenommen)?"
+    "fr": "Acidose métabolique totalement compensée (pH 7,40) avec [HCO₃⁻] = {H} mmol/L chez un patient dont le volume extracellulaire est de {Ve} L. Combien de mmol de bicarbonate faut-il apporter (bicarbonate supposé extracellulaire) ?",
+    "en": "Fully compensated metabolic acidosis (pH 7.40) with [HCO₃⁻] = {H} mmol/L in a patient with an extracellular volume of {Ve} L. How many mmol of bicarbonate must be given (bicarbonate assumed extracellular)?",
+    "de": "Vollständig kompensierte metabolische Azidose (pH 7,40) mit [HCO₃⁻] = {H} mmol/L bei einem Extrazellulärvolumen von {Ve} L. Wie viele mmol Bikarbonat sind zu geben (Bikarbonat als extrazellulär angenommen)?"
    },
    "answer": 160,
    "unit": "mmol",
    "tol": 0.02,
    "steps": {
-    "fr": "À pH 7,40 les tampons fermés sont régénérés : excès = 24 − 14 = 10 mmol/L ; 10 × 16 = 160 mmol.",
-    "en": "At pH 7.40 closed buffers are regenerated: excess = 24 − 14 = 10 mmol/L; 10 × 16 = 160 mmol.",
-    "de": "Bei pH 7,40 sind die geschlossenen Puffer regeneriert: Überschuss = 24 − 14 = 10 mmol/L; 10 × 16 = 160 mmol."
+    "fr": "À pH 7,40 les tampons fermés sont régénérés : excès = 24 − {H} = {=24-H} mmol/L ; {=24-H} × {Ve} = {=(24-H)*Ve} mmol.",
+    "en": "At pH 7.40 closed buffers are regenerated: excess = 24 − {H} = {=24-H} mmol/L; {=24-H} × {Ve} = {=(24-H)*Ve} mmol.",
+    "de": "Bei pH 7,40 sind die geschlossenen Puffer regeneriert: Überschuss = 24 − {H} = {=24-H} mmol/L; {=24-H} × {Ve} = {=(24-H)*Ve} mmol."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "H": {
+      "v": 14,
+      "min": 5,
+      "max": 22,
+      "step": 1
+     },
+     "Ve": {
+      "v": 16,
+      "min": 12,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "(24-H)*Ve"
+   }
   },
   {
    "id": "biophysique-03-0052",
@@ -6705,19 +6898,36 @@
     "de": "Gesamt-CO₂ übersteigt Bikarbonat nur um etwa 1 mmol/L: ein guter Näherungswert. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Sur sang veineux, CO₂ total = 22 mmol/L et PCO2 = 30 mmHg. Quelle est la concentration de bicarbonate (mmol/L) ?",
-    "en": "On venous blood, total CO₂ = 22 mmol/L and PCO2 = 30 mmHg. What is the bicarbonate concentration (mmol/L)?",
-    "de": "Im venösen Blut: Gesamt-CO₂ = 22 mmol/L, PCO2 = 30 mmHg. Wie hoch ist die Bikarbonatkonzentration (mmol/L)?"
+    "fr": "Sur sang veineux, CO₂ total = {T} mmol/L et PCO2 = {P} mmHg. Quelle est la concentration de bicarbonate (mmol/L) ?",
+    "en": "On venous blood, total CO₂ = {T} mmol/L and PCO2 = {P} mmHg. What is the bicarbonate concentration (mmol/L)?",
+    "de": "Im venösen Blut: Gesamt-CO₂ = {T} mmol/L, PCO2 = {P} mmHg. Wie hoch ist die Bikarbonatkonzentration (mmol/L)?"
    },
    "answer": 21.1,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "[CO₂d] = 0,03 × 30 = 0,9 ; [HCO₃⁻] = 22 − 0,9 = 21,1 mmol/L.",
-    "en": "[CO₂d] = 0.03 × 30 = 0.9; [HCO₃⁻] = 22 − 0.9 = 21.1 mmol/L.",
-    "de": "[CO₂d] = 0,03 × 30 = 0,9; [HCO₃⁻] = 22 − 0,9 = 21,1 mmol/L."
+    "fr": "[CO₂d] = 0,03 × {P} = {=0.03*P} ; [HCO₃⁻] = {T} − {=0.03*P} = {=T-0.03*P} mmol/L.",
+    "en": "[CO₂d] = 0.03 × {P} = {=0.03*P}; [HCO₃⁻] = {T} − {=0.03*P} = {=T-0.03*P} mmol/L.",
+    "de": "[CO₂d] = 0,03 × {P} = {=0.03*P}; [HCO₃⁻] = {T} − {=0.03*P} = {=T-0.03*P} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "T": {
+      "v": 22,
+      "min": 15,
+      "max": 35,
+      "step": 1
+     },
+     "P": {
+      "v": 30,
+      "min": 20,
+      "max": 60,
+      "step": 1
+     }
+    },
+    "expr": "T-0.03*P"
+   }
   },
   {
    "id": "biophysique-03-0058",
@@ -6803,19 +7013,30 @@
     "de": "Ohne geschlossenen Puffer ändert eine PCO2-Senkung das Bikarbonat nicht: Die Äquilibrierungsgerade ist waagerecht. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une solution ne contient que du bicarbonate (tampon ouvert, PCO2 40 mmHg, HCO₃⁻ 24 mmol/L). Après ajout de 5 mmol/L de HCl, quelle PCO2 (mmHg) ramène le pH à 7,40 ?",
-    "en": "A solution contains only bicarbonate (open buffer, PCO2 40 mmHg, HCO₃⁻ 24 mmol/L). After adding 5 mmol/L HCl, what PCO2 (mmHg) brings the pH back to 7.40?",
-    "de": "Eine Lösung enthält nur Bikarbonat (offener Puffer, PCO2 40 mmHg, HCO₃⁻ 24 mmol/L). Welcher PCO2 (mmHg) bringt den pH nach Zugabe von 5 mmol/L HCl wieder auf 7,40?"
+    "fr": "Une solution ne contient que du bicarbonate (tampon ouvert, PCO2 40 mmHg, HCO₃⁻ 24 mmol/L). Après ajout de {x} mmol/L de HCl, quelle PCO2 (mmHg) ramène le pH à 7,40 ?",
+    "en": "A solution contains only bicarbonate (open buffer, PCO2 40 mmHg, HCO₃⁻ 24 mmol/L). After adding {x} mmol/L HCl, what PCO2 (mmHg) brings the pH back to 7.40?",
+    "de": "Eine Lösung enthält nur Bikarbonat (offener Puffer, PCO2 40 mmHg, HCO₃⁻ 24 mmol/L). Welcher PCO2 (mmHg) bringt den pH nach Zugabe von {x} mmol/L HCl wieder auf 7,40?"
    },
    "answer": 31.7,
    "unit": "mmHg",
    "tol": 0.02,
    "steps": {
-    "fr": "HCO₃⁻ = 24 − 5 = 19 mmol/L, inchangé ensuite (pas de tampon fermé). À pH 7,40, [HCO₃⁻]/[CO₂d] = 20 → [CO₂d] = 0,95 mmol/L → PCO2 = 0,95/0,03 ≈ 31,7 mmHg.",
-    "en": "HCO₃⁻ = 24 − 5 = 19 mmol/L, then unchanged (no closed buffer). At pH 7.40, [HCO₃⁻]/[CO₂d] = 20 → [CO₂d] = 0.95 mmol/L → PCO2 = 0.95/0.03 ≈ 31.7 mmHg.",
-    "de": "HCO₃⁻ = 24 − 5 = 19 mmol/L, danach unverändert (kein geschlossener Puffer). Bei pH 7,40 gilt [HCO₃⁻]/[CO₂d] = 20 → [CO₂d] = 0,95 mmol/L → PCO2 = 0,95/0,03 ≈ 31,7 mmHg."
+    "fr": "HCO₃⁻ = 24 − {x} = {=24-x} mmol/L, inchangé ensuite (pas de tampon fermé). À pH 7,40, [HCO₃⁻]/[CO₂d] = 20 → [CO₂d] = {=(24-x)/20} mmol/L → PCO2 = {=(24-x)/20}/0,03 ≈ {=(24-x)/20/0.03} mmHg.",
+    "en": "HCO₃⁻ = 24 − {x} = {=24-x} mmol/L, then unchanged (no closed buffer). At pH 7.40, [HCO₃⁻]/[CO₂d] = 20 → [CO₂d] = {=(24-x)/20} mmol/L → PCO2 = {=(24-x)/20}/0.03 ≈ {=(24-x)/20/0.03} mmHg.",
+    "de": "HCO₃⁻ = 24 − {x} = {=24-x} mmol/L, danach unverändert (kein geschlossener Puffer). Bei pH 7,40 gilt [HCO₃⁻]/[CO₂d] = 20 → [CO₂d] = {=(24-x)/20} mmol/L → PCO2 = {=(24-x)/20}/0,03 ≈ {=(24-x)/20/0.03} mmHg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "x": {
+      "v": 5,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "(24-x)/20/0.03"
+   }
   },
   {
    "id": "biophysique-03-0060",
@@ -6919,24 +7140,36 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "[OH⁻] est environ 16 fois plus grande que [H⁺] (40 nmol/L) : le plasma est basique. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "[OH⁻] is about 16 times [H⁺] (40 nmol/L): plasma is basic. Answer derived from the course (no worked correction in the book).",
-    "de": "[OH⁻] ist etwa 16-mal größer als [H⁺] (40 nmol/L): Plasma ist basisch. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
+    "fr": "[OH⁻] est environ {=10^(2*pH-13.6)} fois plus grande que [H⁺] ({=10^(9-pH)} nmol/L) : le plasma est basique. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "[OH⁻] is about {=10^(2*pH-13.6)} times [H⁺] ({=10^(9-pH)} nmol/L): plasma is basic. Answer derived from the course (no worked correction in the book).",
+    "de": "[OH⁻] ist etwa {=10^(2*pH-13.6)}-mal größer als [H⁺] ({=10^(9-pH)} nmol/L): Plasma ist basisch. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "À 37 °C (KH2O = 10⁻¹³·⁶), quelle est [OH⁻] (en µmol/L) dans un plasma de pH 7,40 ?",
-    "en": "At 37 °C (KH2O = 10⁻¹³·⁶), what is [OH⁻] (in µmol/L) in plasma at pH 7.40?",
-    "de": "Wie groß ist [OH⁻] (in µmol/L) bei 37 °C (KH2O = 10⁻¹³·⁶) in Plasma mit pH 7,40?"
+    "fr": "À 37 °C (KH2O = 10⁻¹³·⁶), quelle est [OH⁻] (en µmol/L) dans un plasma de pH {pH} ?",
+    "en": "At 37 °C (KH2O = 10⁻¹³·⁶), what is [OH⁻] (in µmol/L) in plasma at pH {pH}?",
+    "de": "Wie groß ist [OH⁻] (in µmol/L) bei 37 °C (KH2O = 10⁻¹³·⁶) in Plasma mit pH {pH}?"
    },
    "answer": 0.63,
    "unit": "µmol/L",
    "tol": 0.03,
    "steps": {
-    "fr": "[OH⁻] = 10⁻¹³·⁶ / 10⁻⁷·⁴ = 10⁻⁶·² mol/L ≈ 0,63 µmol/L.",
-    "en": "[OH⁻] = 10⁻¹³·⁶ / 10⁻⁷·⁴ = 10⁻⁶·² mol/L ≈ 0.63 µmol/L.",
-    "de": "[OH⁻] = 10⁻¹³·⁶ / 10⁻⁷·⁴ = 10⁻⁶·² mol/L ≈ 0,63 µmol/L."
+    "fr": "[OH⁻] = 10⁻¹³·⁶ / 10^(−{pH}) = 10^({=pH-13.6}) mol/L ≈ {=10^(pH-7.6)} µmol/L.",
+    "en": "[OH⁻] = 10⁻¹³·⁶ / 10^(−{pH}) = 10^({=pH-13.6}) mol/L ≈ {=10^(pH-7.6)} µmol/L.",
+    "de": "[OH⁻] = 10⁻¹³·⁶ / 10^(−{pH}) = 10^({=pH-13.6}) mol/L ≈ {=10^(pH-7.6)} µmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.4,
+      "min": 7.0,
+      "max": 7.8,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "10^(pH-7.6)"
+   }
   },
   {
    "id": "biophysique-03-0063",
@@ -7067,24 +7300,44 @@
    "level": 3,
    "source": "gen",
    "prompt": {
-    "fr": "Méthode d’Astrup : sous PCO2 = 60 mmHg, le pH de l’échantillon est 7,25 ; sous PCO2 = 25 mmHg, il est 7,52. Calculer la pente de la droite d’équilibration in vitro (mmol/L par unité pH). Donner la valeur avec son signe.",
-    "en": "Astrup method: at PCO2 = 60 mmHg the sample pH is 7.25; at PCO2 = 25 mmHg it is 7.52. Calculate the slope of the in vitro equilibration line (mmol/L per pH unit). Give the value with its sign.",
-    "de": "Astrup-Methode: Bei PCO2 = 60 mmHg beträgt der pH der Probe 7,25, bei PCO2 = 25 mmHg 7,52. Berechnen Sie die Steigung der In-vitro-Äquilibrierungsgeraden (mmol/L pro pH-Einheit). Den Wert mit Vorzeichen angeben."
+    "fr": "Méthode d’Astrup : sous PCO2 = 60 mmHg, le pH de l’échantillon est {a} ; sous PCO2 = 25 mmHg, il est {b}. Calculer la pente de la droite d’équilibration in vitro (mmol/L par unité pH). Donner la valeur avec son signe.",
+    "en": "Astrup method: at PCO2 = 60 mmHg the sample pH is {a}; at PCO2 = 25 mmHg it is {b}. Calculate the slope of the in vitro equilibration line (mmol/L per pH unit). Give the value with its sign.",
+    "de": "Astrup-Methode: Bei PCO2 = 60 mmHg beträgt der pH der Probe {a}, bei PCO2 = 25 mmHg {b}. Berechnen Sie die Steigung der In-vitro-Äquilibrierungsgeraden (mmol/L pro pH-Einheit). Den Wert mit Vorzeichen angeben."
    },
    "answer": -21.1,
    "unit": "mmol/L/pH",
    "tol": 0.04,
    "steps": {
-    "fr": "HCO₃⁻ = 0,03 × PCO2 × 10^(pH − 6,1). Sous 60 mmHg : 1,8 × 10^1,15 ≈ 25,4 mmol/L. Sous 25 mmHg : 0,75 × 10^1,42 ≈ 19,7 mmol/L. Pente = (19,7 − 25,4)/(7,52 − 7,25) ≈ − 21,1.",
-    "en": "HCO₃⁻ = 0.03 × PCO2 × 10^(pH − 6.1). At 60 mmHg: 1.8 × 10^1.15 ≈ 25.4 mmol/L. At 25 mmHg: 0.75 × 10^1.42 ≈ 19.7 mmol/L. Slope = (19.7 − 25.4)/(7.52 − 7.25) ≈ − 21.1.",
-    "de": "HCO₃⁻ = 0,03 × PCO2 × 10^(pH − 6,1). Bei 60 mmHg: 1,8 × 10^1,15 ≈ 25,4 mmol/L. Bei 25 mmHg: 0,75 × 10^1,42 ≈ 19,7 mmol/L. Steigung = (19,7 − 25,4)/(7,52 − 7,25) ≈ − 21,1."
+    "fr": "HCO₃⁻ = 0,03 × PCO2 × 10^(pH − 6,1). Sous 60 mmHg : 1,8 × 10^{=a-6.1} ≈ {=1.8*10^(a-6.1)} mmol/L. Sous 25 mmHg : 0,75 × 10^{=b-6.1} ≈ {=0.75*10^(b-6.1)} mmol/L. Pente = ({=0.75*10^(b-6.1)} − {=1.8*10^(a-6.1)})/({b} − {a}) ≈ − {=(1.8*10^(a-6.1)-0.75*10^(b-6.1))/(b-a)}.",
+    "en": "HCO₃⁻ = 0.03 × PCO2 × 10^(pH − 6.1). At 60 mmHg: 1.8 × 10^{=a-6.1} ≈ {=1.8*10^(a-6.1)} mmol/L. At 25 mmHg: 0.75 × 10^{=b-6.1} ≈ {=0.75*10^(b-6.1)} mmol/L. Slope = ({=0.75*10^(b-6.1)} − {=1.8*10^(a-6.1)})/({b} − {a}) ≈ − {=(1.8*10^(a-6.1)-0.75*10^(b-6.1))/(b-a)}.",
+    "de": "HCO₃⁻ = 0,03 × PCO2 × 10^(pH − 6,1). Bei 60 mmHg: 1,8 × 10^{=a-6.1} ≈ {=1.8*10^(a-6.1)} mmol/L. Bei 25 mmHg: 0,75 × 10^{=b-6.1} ≈ {=0.75*10^(b-6.1)} mmol/L. Steigung = ({=0.75*10^(b-6.1)} − {=1.8*10^(a-6.1)})/({b} − {a}) ≈ − {=(1.8*10^(a-6.1)-0.75*10^(b-6.1))/(b-a)}."
    },
    "explain": {
     "fr": "Les deux équilibrations ne changent pas les acides fixes : les deux points sont sur la même droite d’équilibration, dont la pente vaut − p*. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Neither equilibration changes fixed acids: both points lie on the same equilibration line, whose slope is − p*. Answer derived from the course (no worked correction in the book).",
     "de": "Keine der beiden Äquilibrierungen ändert die fixen Säuren: Beide Punkte liegen auf derselben Äquilibrierungsgeraden mit der Steigung − p*. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 7.25,
+      "min": 7.15,
+      "max": 7.35,
+      "step": 0.01,
+      "dp": 2
+     },
+     "b": {
+      "v": 7.52,
+      "min": 7.45,
+      "max": 7.65,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "-(1.8*10^(a-6.1)-0.75*10^(b-6.1))/(b-a)",
+    "if": "((1.8*10^(a-6.1)-0.75*10^(b-6.1))/(b-a)-8)*(45-(1.8*10^(a-6.1)-0.75*10^(b-6.1))/(b-a))"
+   }
   },
   {
    "id": "biophysique-03-0067",
@@ -7178,24 +7431,35 @@
    "level": 2,
    "source": "gen",
    "prompt": {
-    "fr": "On doit apporter 30 mmol de bicarbonate. Quel volume (mL) de bicarbonate de sodium à 4,2 % (42 g/L ; M = 84 g/mol) faut-il perfuser ?",
-    "en": "30 mmol of bicarbonate must be given. What volume (mL) of 4.2% sodium bicarbonate (42 g/L; M = 84 g/mol) must be infused?",
-    "de": "Es müssen 30 mmol Bikarbonat zugeführt werden. Welches Volumen (mL) 4,2%iges Natriumbikarbonat (42 g/L; M = 84 g/mol) ist zu infundieren?"
+    "fr": "On doit apporter {n} mmol de bicarbonate. Quel volume (mL) de bicarbonate de sodium à 4,2 % (42 g/L ; M = 84 g/mol) faut-il perfuser ?",
+    "en": "{n} mmol of bicarbonate must be given. What volume (mL) of 4.2% sodium bicarbonate (42 g/L; M = 84 g/mol) must be infused?",
+    "de": "Es müssen {n} mmol Bikarbonat zugeführt werden. Welches Volumen (mL) 4,2%iges Natriumbikarbonat (42 g/L; M = 84 g/mol) ist zu infundieren?"
    },
    "answer": 60,
    "unit": "mL",
    "tol": 0.02,
    "steps": {
-    "fr": "42/84 = 0,5 mol/L, soit 0,5 mmol par mL ; 30/0,5 = 60 mL.",
-    "en": "42/84 = 0.5 mol/L, i.e. 0.5 mmol per mL; 30/0.5 = 60 mL.",
-    "de": "42/84 = 0,5 mol/L, also 0,5 mmol pro mL; 30/0,5 = 60 mL."
+    "fr": "42/84 = 0,5 mol/L, soit 0,5 mmol par mL ; {n}/0,5 = {=n/0.5} mL.",
+    "en": "42/84 = 0.5 mol/L, i.e. 0.5 mmol per mL; {n}/0.5 = {=n/0.5} mL.",
+    "de": "42/84 = 0,5 mol/L, also 0,5 mmol pro mL; {n}/0,5 = {=n/0.5} mL."
    },
    "explain": {
     "fr": "Convertir g/L en mol/L avec la masse molaire (en g/mol), puis diviser la quantité voulue par la concentration. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Convert g/L to mol/L with the molar mass (in g/mol), then divide the required amount by the concentration. Answer derived from the course (no worked correction in the book).",
     "de": "g/L mit der Molmasse (in g/mol) in mol/L umrechnen, dann die benötigte Menge durch die Konzentration teilen. Antwort aus dem Kursinhalt abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 30,
+      "min": 10,
+      "max": 100,
+      "step": 5
+     }
+    },
+    "expr": "n/0.5"
+   }
   },
   {
    "id": "biophysique-03-0069",

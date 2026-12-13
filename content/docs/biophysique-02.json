@@ -3208,24 +3208,41 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Osmolalité plasmatique mesurée par cryoscopie : 300 mOsm/kg ; urée : 18 mmol/kg. Osmolalité efficace ?",
-    "en": "Plasma osmolality by cryoscopy: 300 mOsm/kg; urea: 18 mmol/kg. Effective osmolality?",
-    "de": "Plasmaosmolalität per Kryoskopie: 300 mOsm/kg; Harnstoff: 18 mmol/kg. Effektive Osmolalität?"
+    "fr": "Osmolalité plasmatique mesurée par cryoscopie : {o} mOsm/kg ; urée : {u} mmol/kg. Osmolalité efficace ?",
+    "en": "Plasma osmolality by cryoscopy: {o} mOsm/kg; urea: {u} mmol/kg. Effective osmolality?",
+    "de": "Plasmaosmolalität per Kryoskopie: {o} mOsm/kg; Harnstoff: {u} mmol/kg. Effektive Osmolalität?"
    },
    "answer": 282,
    "unit": "mOsm/kg",
    "tol": 0.01,
    "steps": {
-    "fr": "[osMeff] = [osM] − [urée] = 300 − 18 = 282 mOsm/kg.",
-    "en": "[osMeff] = [osM] − [urea] = 300 − 18 = 282 mOsm/kg.",
-    "de": "[osMeff] = [osM] − [Harnstoff] = 300 − 18 = 282 mOsm/kg."
+    "fr": "[osMeff] = [osM] − [urée] = {o} − {u} = {=o-u} mOsm/kg.",
+    "en": "[osMeff] = [osM] − [urea] = {o} − {u} = {=o-u} mOsm/kg.",
+    "de": "[osMeff] = [osM] − [Harnstoff] = {o} − {u} = {=o-u} mOsm/kg."
    },
    "explain": {
     "fr": "On retire l'urée, seul soluté abondant non efficace. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Urea, the only abundant non-effective solute, is subtracted. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Man zieht Harnstoff ab, den einzigen reichlich vorhandenen unwirksamen Stoff. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "o": {
+      "v": 300,
+      "min": 270,
+      "max": 330,
+      "step": 1
+     },
+     "u": {
+      "v": 18,
+      "min": 3,
+      "max": 40,
+      "step": 1
+     }
+    },
+    "expr": "o-u"
+   }
   },
   {
    "id": "biophysique-02-0005",
@@ -3445,24 +3462,35 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "La concentration molale du sodium plasmatique augmente de 6 mmol/kg (rien d'autre ne change). Variation approximative de l'osmolalité ?",
-    "en": "Plasma molal sodium rises by 6 mmol/kg (nothing else changes). Approximate change in osmolality?",
-    "de": "Das molale Plasmanatrium steigt um 6 mmol/kg (sonst nichts). Ungefähre Änderung der Osmolalität?"
+    "fr": "La concentration molale du sodium plasmatique augmente de {d} mmol/kg (rien d'autre ne change). Variation approximative de l'osmolalité ?",
+    "en": "Plasma molal sodium rises by {d} mmol/kg (nothing else changes). Approximate change in osmolality?",
+    "de": "Das molale Plasmanatrium steigt um {d} mmol/kg (sonst nichts). Ungefähre Änderung der Osmolalität?"
    },
    "answer": 12,
    "unit": "mOsm/kg",
    "tol": 0.05,
    "steps": {
-    "fr": "Le chlorure suit le cation : Δosm ≈ 2 × 6 = 12 mOsm/kg.",
-    "en": "Chloride follows the cation: Δosm ≈ 2 × 6 = 12 mOsm/kg.",
-    "de": "Chlorid folgt dem Kation: ΔOsm ≈ 2 × 6 = 12 mOsm/kg."
+    "fr": "Le chlorure suit le cation : Δosm ≈ 2 × {d} = {=2*d} mOsm/kg.",
+    "en": "Chloride follows the cation: Δosm ≈ 2 × {d} = {=2*d} mOsm/kg.",
+    "de": "Chlorid folgt dem Kation: ΔOsm ≈ 2 × {d} = {=2*d} mOsm/kg."
    },
    "explain": {
     "fr": "Pour un cation, la variation d'osmolalité vaut le double de la sienne. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "For a cation, the change in osmolality is twice its own change. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Bei einem Kation ist die Osmolalitätsänderung doppelt so groß wie seine eigene. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 6,
+      "min": 1,
+      "max": 15,
+      "step": 1
+     }
+    },
+    "expr": "2*d"
+   }
   },
   {
    "id": "biophysique-02-0010",
@@ -3906,24 +3934,47 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Eau totale 42 L, natrémie 140 mmol/L. On apporte 210 mmol de sodium sans eau. Natrémie à l'équilibre ?",
-    "en": "Total water 42 L, plasma Na⁺ 140 mmol/L. 210 mmol of sodium are given without water. Plasma Na⁺ at equilibrium?",
-    "de": "Gesamtwasser 42 L, Natriämie 140 mmol/L. 210 mmol Natrium ohne Wasser. Natriämie im Gleichgewicht?"
+    "fr": "Eau totale {Vt} L, natrémie {Na} mmol/L. On apporte {m} mmol de sodium sans eau. Natrémie à l'équilibre ?",
+    "en": "Total water {Vt} L, plasma Na⁺ {Na} mmol/L. {m} mmol of sodium are given without water. Plasma Na⁺ at equilibrium?",
+    "de": "Gesamtwasser {Vt} L, Natriämie {Na} mmol/L. {m} mmol Natrium ohne Wasser. Natriämie im Gleichgewicht?"
    },
    "answer": 145,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "Δc = Δm/V = 210/42 = 5 ; c = 140 + 5 = 145 mmol/L.",
-    "en": "Δc = Δm/V = 210/42 = 5; c = 140 + 5 = 145 mmol/L.",
-    "de": "Δc = Δm/V = 210/42 = 5; c = 140 + 5 = 145 mmol/L."
+    "fr": "Δc = Δm/V = {m}/{Vt} = {=m/Vt} ; c = {Na} + {=m/Vt} = {=Na+m/Vt} mmol/L.",
+    "en": "Δc = Δm/V = {m}/{Vt} = {=m/Vt}; c = {Na} + {=m/Vt} = {=Na+m/Vt} mmol/L.",
+    "de": "Δc = Δm/V = {m}/{Vt} = {=m/Vt}; c = {Na} + {=m/Vt} = {=Na+m/Vt} mmol/L."
    },
    "explain": {
     "fr": "L'apport sodé se dilue comme dans l'eau totale, à cause de l'eau sortie des cellules. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "The sodium load dilutes as if in total water, because of the water drawn out of cells. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Die Natriumzufuhr verdünnt sich wie im Gesamtwasser, wegen des aus den Zellen gezogenen Wassers. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vt": {
+      "v": 42,
+      "min": 30,
+      "max": 50,
+      "step": 1
+     },
+     "Na": {
+      "v": 140,
+      "min": 130,
+      "max": 150,
+      "step": 1
+     },
+     "m": {
+      "v": 210,
+      "min": 50,
+      "max": 500,
+      "step": 10
+     }
+    },
+    "expr": "Na+m/Vt"
+   }
   },
   {
    "id": "biophysique-02-0018",
@@ -4075,24 +4126,41 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Volume d'eau cellulaire normal 26 L, natrémie normale 140. Le patient a une natrémie de 130 mmol/L (potassium et glycémie normaux). Volume d'eau cellulaire actuel ?",
-    "en": "Normal cell water 26 L, normal plasma Na⁺ 140. The patient's plasma Na⁺ is 130 mmol/L (normal potassium and glucose). Current cell water?",
-    "de": "Normales Zellwasser 26 L, normale Natriämie 140. Der Patient hat 130 mmol/L (Kalium und Glukose normal). Aktuelles Zellwasser?"
+    "fr": "Volume d'eau cellulaire normal {Vi} L, natrémie normale 140. Le patient a une natrémie de {c} mmol/L (potassium et glycémie normaux). Volume d'eau cellulaire actuel ?",
+    "en": "Normal cell water {Vi} L, normal plasma Na⁺ 140. The patient's plasma Na⁺ is {c} mmol/L (normal potassium and glucose). Current cell water?",
+    "de": "Normales Zellwasser {Vi} L, normale Natriämie 140. Der Patient hat {c} mmol/L (Kalium und Glukose normal). Aktuelles Zellwasser?"
    },
    "answer": 28,
    "unit": "L",
    "tol": 0.01,
    "steps": {
-    "fr": "c·Vi constant : Vi = 140 × 26/130 = 28 L (+ 2 L, + 7,7 %).",
-    "en": "c·Vi constant: Vi = 140 × 26/130 = 28 L (+ 2 L, + 7.7%).",
-    "de": "c·Vi konstant: Vi = 140 × 26/130 = 28 L (+ 2 L, + 7,7 %)."
+    "fr": "c·Vi constant : Vi = 140 × {Vi}/{c} = {=140*Vi/c} L (+ {=140*Vi/c-Vi} L, + {=100*(140/c-1)} %).",
+    "en": "c·Vi constant: Vi = 140 × {Vi}/{c} = {=140*Vi/c} L (+ {=140*Vi/c-Vi} L, + {=100*(140/c-1)}%).",
+    "de": "c·Vi konstant: Vi = 140 × {Vi}/{c} = {=140*Vi/c} L (+ {=140*Vi/c-Vi} L, + {=100*(140/c-1)} %)."
    },
    "explain": {
     "fr": "Hyponatrémie hypotonique = hyperhydratation cellulaire, chiffrable par c·Vi = constante. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Hypotonic hyponatraemia = cellular overhydration, quantifiable with c·Vi = constant. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Hypotone Hyponatriämie = zelluläre Überwässerung, quantifizierbar mit c·Vi = konstant. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vi": {
+      "v": 26,
+      "min": 20,
+      "max": 30,
+      "step": 1
+     },
+     "c": {
+      "v": 130,
+      "min": 110,
+      "max": 137,
+      "step": 1
+     }
+    },
+    "expr": "140*Vi/c"
+   }
   },
   {
    "id": "biophysique-02-0022",
@@ -4105,24 +4173,41 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "V = 40 L ; sodium échangeable 2 800 mmol ; potassium échangeable 2 800 mmol. Le patient perd 400 mmol de K⁺ (eau et sodium inchangés). Natrémie selon Edelman ?",
-    "en": "V = 40 L; exchangeable sodium 2,800 mmol; exchangeable potassium 2,800 mmol. The patient loses 400 mmol K⁺ (water and sodium unchanged). Plasma Na⁺ according to Edelman?",
-    "de": "V = 40 L; austauschbares Natrium 2 800 mmol; austauschbares Kalium 2 800 mmol. Der Patient verliert 400 mmol K⁺ (Wasser und Natrium gleich). Natriämie nach Edelman?"
+    "fr": "V = {Vt} L ; sodium échangeable 2 800 mmol ; potassium échangeable 2 800 mmol. Le patient perd {L} mmol de K⁺ (eau et sodium inchangés). Natrémie selon Edelman ?",
+    "en": "V = {Vt} L; exchangeable sodium 2,800 mmol; exchangeable potassium 2,800 mmol. The patient loses {L} mmol K⁺ (water and sodium unchanged). Plasma Na⁺ according to Edelman?",
+    "de": "V = {Vt} L; austauschbares Natrium 2 800 mmol; austauschbares Kalium 2 800 mmol. Der Patient verliert {L} mmol K⁺ (Wasser und Natrium gleich). Natriämie nach Edelman?"
    },
    "answer": 130,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "Avant : (2 800 + 2 800)/40 = 140. Après : (2 800 + 2 400)/40 = 130 mmol/L.",
-    "en": "Before: (2,800 + 2,800)/40 = 140. After: (2,800 + 2,400)/40 = 130 mmol/L.",
-    "de": "Vorher: (2 800 + 2 800)/40 = 140. Nachher: (2 800 + 2 400)/40 = 130 mmol/L."
+    "fr": "Avant : (2 800 + 2 800)/{Vt} = {=5600/Vt}. Après : (2 800 + {=2800-L})/{Vt} = {=(5600-L)/Vt} mmol/L.",
+    "en": "Before: (2,800 + 2,800)/{Vt} = {=5600/Vt}. After: (2,800 + {=2800-L})/{Vt} = {=(5600-L)/Vt} mmol/L.",
+    "de": "Vorher: (2 800 + 2 800)/{Vt} = {=5600/Vt}. Nachher: (2 800 + {=2800-L})/{Vt} = {=(5600-L)/Vt} mmol/L."
    },
    "explain": {
     "fr": "Le stock de potassium est un déterminant de la natrémie. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "The potassium store is a determinant of plasma Na⁺. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Der Kaliumvorrat ist eine Determinante der Natriämie. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vt": {
+      "v": 40,
+      "min": 36,
+      "max": 44,
+      "step": 1
+     },
+     "L": {
+      "v": 400,
+      "min": 100,
+      "max": 800,
+      "step": 50
+     }
+    },
+    "expr": "(5600-L)/Vt"
+   }
   },
   {
    "id": "biophysique-02-0023",
@@ -4939,24 +5024,47 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Vi = 25 L, Ve = 15 L, natrémie 140. On ajoute 4 L d'eau pure (sodium et potassium inchangés). Natrémie à l'équilibre ?",
-    "en": "Vi = 25 L, Ve = 15 L, plasma Na⁺ 140. 4 L of pure water are added (sodium and potassium unchanged). Plasma Na⁺ at equilibrium?",
-    "de": "Vi = 25 L, Ve = 15 L, Natriämie 140. 4 L reines Wasser werden zugeführt (Natrium und Kalium gleich). Natriämie im Gleichgewicht?"
+    "fr": "Vi = {Vi} L, Ve = {Ve} L, natrémie 140. On ajoute {w} L d'eau pure (sodium et potassium inchangés). Natrémie à l'équilibre ?",
+    "en": "Vi = {Vi} L, Ve = {Ve} L, plasma Na⁺ 140. {w} L of pure water are added (sodium and potassium unchanged). Plasma Na⁺ at equilibrium?",
+    "de": "Vi = {Vi} L, Ve = {Ve} L, Natriämie 140. {w} L reines Wasser werden zugeführt (Natrium und Kalium gleich). Natriämie im Gleichgewicht?"
    },
    "answer": 127.3,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "Δm = 0 donc c·V constant : c = 140 × 40/44 ≈ 127,3 mmol/L.",
-    "en": "Δm = 0 so c·V constant: c = 140 × 40/44 ≈ 127.3 mmol/L.",
-    "de": "Δm = 0, also c·V konstant: c = 140 × 40/44 ≈ 127,3 mmol/L."
+    "fr": "Δm = 0 donc c·V constant : c = 140 × {=Vi+Ve}/{=Vi+Ve+w} ≈ {=140*(Vi+Ve)/(Vi+Ve+w)} mmol/L.",
+    "en": "Δm = 0 so c·V constant: c = 140 × {=Vi+Ve}/{=Vi+Ve+w} ≈ {=140*(Vi+Ve)/(Vi+Ve+w)} mmol/L.",
+    "de": "Δm = 0, also c·V konstant: c = 140 × {=Vi+Ve}/{=Vi+Ve+w} ≈ {=140*(Vi+Ve)/(Vi+Ve+w)} mmol/L."
    },
    "explain": {
     "fr": "L'eau se répartit dans toute l'eau du corps et dilue le sodium. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "The water spreads through all body water and dilutes sodium. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Das Wasser verteilt sich im gesamten Körperwasser und verdünnt Natrium. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vi": {
+      "v": 25,
+      "min": 20,
+      "max": 30,
+      "step": 1
+     },
+     "Ve": {
+      "v": 15,
+      "min": 12,
+      "max": 18,
+      "step": 1
+     },
+     "w": {
+      "v": 4,
+      "min": 1,
+      "max": 6,
+      "step": 1
+     }
+    },
+    "expr": "140*(Vi+Ve)/(Vi+Ve+w)"
+   }
   },
   {
    "id": "biophysique-02-0038",
@@ -4969,24 +5077,47 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Même situation (Vi = 25 L, Ve = 15 L, + 4 L d'eau). Volume d'eau cellulaire à l'équilibre ?",
-    "en": "Same case (Vi = 25 L, Ve = 15 L, + 4 L of water). Cell water volume at equilibrium?",
-    "de": "Gleicher Fall (Vi = 25 L, Ve = 15 L, + 4 L Wasser). Zellwasser im Gleichgewicht?"
+    "fr": "Même situation (Vi = {Vi} L, Ve = {Ve} L, + {w} L d'eau). Volume d'eau cellulaire à l'équilibre ?",
+    "en": "Same case (Vi = {Vi} L, Ve = {Ve} L, + {w} L of water). Cell water volume at equilibrium?",
+    "de": "Gleicher Fall (Vi = {Vi} L, Ve = {Ve} L, + {w} L Wasser). Zellwasser im Gleichgewicht?"
    },
    "answer": 27.5,
    "unit": "L",
    "tol": 0.01,
    "steps": {
-    "fr": "Partage au prorata : 4 × 25/40 = 2,5 L entrent ; Vi = 27,5 L. Ou c·Vi constant : 140 × 25/127,3 = 27,5 L.",
-    "en": "Proportional sharing: 4 × 25/40 = 2.5 L enter; Vi = 27.5 L. Or c·Vi constant: 140 × 25/127.3 = 27.5 L.",
-    "de": "Anteilige Verteilung: 4 × 25/40 = 2,5 L strömen ein; Vi = 27,5 L. Oder c·Vi konstant: 140 × 25/127,3 = 27,5 L."
+    "fr": "Partage au prorata : {w} × {Vi}/{=Vi+Ve} = {=w*Vi/(Vi+Ve)} L entrent ; Vi = {=Vi+w*Vi/(Vi+Ve)} L. Ou c·Vi constant : 140 × {Vi}/{=140*(Vi+Ve)/(Vi+Ve+w)} = {=Vi+w*Vi/(Vi+Ve)} L.",
+    "en": "Proportional sharing: {w} × {Vi}/{=Vi+Ve} = {=w*Vi/(Vi+Ve)} L enter; Vi = {=Vi+w*Vi/(Vi+Ve)} L. Or c·Vi constant: 140 × {Vi}/{=140*(Vi+Ve)/(Vi+Ve+w)} = {=Vi+w*Vi/(Vi+Ve)} L.",
+    "de": "Anteilige Verteilung: {w} × {Vi}/{=Vi+Ve} = {=w*Vi/(Vi+Ve)} L strömen ein; Vi = {=Vi+w*Vi/(Vi+Ve)} L. Oder c·Vi konstant: 140 × {Vi}/{=140*(Vi+Ve)/(Vi+Ve+w)} = {=Vi+w*Vi/(Vi+Ve)} L."
    },
    "explain": {
     "fr": "Un apport d'eau pure se répartit au prorata des volumes des deux secteurs. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Pure water is shared in proportion to the volumes of the two compartments. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Reines Wasser verteilt sich anteilig nach den Volumina beider Räume. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vi": {
+      "v": 25,
+      "min": 20,
+      "max": 30,
+      "step": 1
+     },
+     "Ve": {
+      "v": 15,
+      "min": 12,
+      "max": 18,
+      "step": 1
+     },
+     "w": {
+      "v": 4,
+      "min": 1,
+      "max": 6,
+      "step": 1
+     }
+    },
+    "expr": "Vi+w*Vi/(Vi+Ve)"
+   }
   },
   {
    "id": "biophysique-02-0039",
@@ -4999,24 +5130,47 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Vi = 25 L, Ve = 15 L, natrémie 140. On ajoute 300 mmol de NaCl sans eau. Volume d'eau qui sort des cellules ?",
-    "en": "Vi = 25 L, Ve = 15 L, plasma Na⁺ 140. 300 mmol NaCl are added without water. Volume of water leaving the cells?",
-    "de": "Vi = 25 L, Ve = 15 L, Natriämie 140. 300 mmol NaCl ohne Wasser. Welches Wasservolumen verlässt die Zellen?"
+    "fr": "Vi = {Vi} L, Ve = {Ve} L, natrémie 140. On ajoute {m} mmol de NaCl sans eau. Volume d'eau qui sort des cellules ?",
+    "en": "Vi = {Vi} L, Ve = {Ve} L, plasma Na⁺ 140. {m} mmol NaCl are added without water. Volume of water leaving the cells?",
+    "de": "Vi = {Vi} L, Ve = {Ve} L, Natriämie 140. {m} mmol NaCl ohne Wasser. Welches Wasservolumen verlässt die Zellen?"
    },
    "answer": 1.27,
    "unit": "L",
    "tol": 0.03,
    "steps": {
-    "fr": "c = 140 + 300/40 = 147,5 ; c·Vi constant : Vi = 140 × 25/147,5 ≈ 23,73 L ; flux ≈ 25 − 23,73 = 1,27 L.",
-    "en": "c = 140 + 300/40 = 147.5; c·Vi constant: Vi = 140 × 25/147.5 ≈ 23.73 L; shift ≈ 25 − 23.73 = 1.27 L.",
-    "de": "c = 140 + 300/40 = 147,5; c·Vi konstant: Vi = 140 × 25/147,5 ≈ 23,73 L; Fluss ≈ 25 − 23,73 = 1,27 L."
+    "fr": "c = 140 + {m}/{=Vi+Ve} = {=(140+m/(Vi+Ve))} ; c·Vi constant : Vi = 140 × {Vi}/{=(140+m/(Vi+Ve))} ≈ {=140*Vi/(140+m/(Vi+Ve))} L ; flux ≈ {Vi} − {=140*Vi/(140+m/(Vi+Ve))} = {=Vi-140*Vi/(140+m/(Vi+Ve))} L.",
+    "en": "c = 140 + {m}/{=Vi+Ve} = {=(140+m/(Vi+Ve))}; c·Vi constant: Vi = 140 × {Vi}/{=(140+m/(Vi+Ve))} ≈ {=140*Vi/(140+m/(Vi+Ve))} L; shift ≈ {Vi} − {=140*Vi/(140+m/(Vi+Ve))} = {=Vi-140*Vi/(140+m/(Vi+Ve))} L.",
+    "de": "c = 140 + {m}/{=Vi+Ve} = {=(140+m/(Vi+Ve))}; c·Vi konstant: Vi = 140 × {Vi}/{=(140+m/(Vi+Ve))} ≈ {=140*Vi/(140+m/(Vi+Ve))} L; Fluss ≈ {Vi} − {=140*Vi/(140+m/(Vi+Ve))} = {=Vi-140*Vi/(140+m/(Vi+Ve))} L."
    },
    "explain": {
     "fr": "La surcharge sodée déshydrate les cellules et gonfle le secteur extracellulaire. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Sodium overload dehydrates cells and expands the extracellular space. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Natriumüberschuss dehydriert die Zellen und vergrößert den Extrazellulärraum. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vi": {
+      "v": 25,
+      "min": 20,
+      "max": 30,
+      "step": 1
+     },
+     "Ve": {
+      "v": 15,
+      "min": 12,
+      "max": 18,
+      "step": 1
+     },
+     "m": {
+      "v": 300,
+      "min": 100,
+      "max": 600,
+      "step": 50
+     }
+    },
+    "expr": "Vi-140*Vi/(140+m/(Vi+Ve))"
+   }
   },
   {
    "id": "biophysique-02-0040",
@@ -5190,24 +5344,41 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Hyperhydratation cellulaire pure : Vi normal 27 L, natrémie 126 mmol/L, volume extracellulaire inchangé. Prise de poids ?",
-    "en": "Pure cellular overhydration: normal Vi 27 L, plasma Na⁺ 126 mmol/L, extracellular volume unchanged. Weight gain?",
-    "de": "Reine zelluläre Überwässerung: normales Vi 27 L, Natriämie 126 mmol/L, Extrazellulärvolumen unverändert. Gewichtszunahme?"
+    "fr": "Hyperhydratation cellulaire pure : Vi normal {Vi} L, natrémie {c} mmol/L, volume extracellulaire inchangé. Prise de poids ?",
+    "en": "Pure cellular overhydration: normal Vi {Vi} L, plasma Na⁺ {c} mmol/L, extracellular volume unchanged. Weight gain?",
+    "de": "Reine zelluläre Überwässerung: normales Vi {Vi} L, Natriämie {c} mmol/L, Extrazellulärvolumen unverändert. Gewichtszunahme?"
    },
    "answer": 3,
    "unit": "kg",
    "tol": 0.02,
    "steps": {
-    "fr": "Vi = 140 × 27/126 = 30 L ; +3 L d'eau, seul secteur modifié, donc +3 kg.",
-    "en": "Vi = 140 × 27/126 = 30 L; +3 L of water, the only compartment changed, so +3 kg.",
-    "de": "Vi = 140 × 27/126 = 30 L; +3 L Wasser, einziger veränderter Raum, also +3 kg."
+    "fr": "Vi = 140 × {Vi}/{c} = {=140*Vi/c} L ; +{=140*Vi/c-Vi} L d'eau, seul secteur modifié, donc +{=140*Vi/c-Vi} kg.",
+    "en": "Vi = 140 × {Vi}/{c} = {=140*Vi/c} L; +{=140*Vi/c-Vi} L of water, the only compartment changed, so +{=140*Vi/c-Vi} kg.",
+    "de": "Vi = 140 × {Vi}/{c} = {=140*Vi/c} L; +{=140*Vi/c-Vi} L Wasser, einziger veränderter Raum, also +{=140*Vi/c-Vi} kg."
    },
    "explain": {
     "fr": "1 L d'eau = 1 kg ; ici tout l'excès est intracellulaire. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "1 L of water = 1 kg; here all the excess is intracellular. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "1 L Wasser = 1 kg; hier liegt der gesamte Überschuss intrazellulär. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vi": {
+      "v": 27,
+      "min": 22,
+      "max": 30,
+      "step": 1
+     },
+     "c": {
+      "v": 126,
+      "min": 115,
+      "max": 136,
+      "step": 1
+     }
+    },
+    "expr": "140*Vi/c-Vi"
+   }
   },
   {
    "id": "biophysique-02-0043",
@@ -5242,24 +5413,35 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Patient œdémateux, natrémie normale (140), prise de poids rapide de 3 kg. Excès de sodium estimé ?",
-    "en": "Oedematous patient, normal plasma Na⁺ (140), rapid weight gain of 3 kg. Estimated sodium excess?",
-    "de": "Ödematöser Patient, normale Natriämie (140), rasche Gewichtszunahme um 3 kg. Geschätzter Natriumüberschuss?"
+    "fr": "Patient œdémateux, natrémie normale (140), prise de poids rapide de {w} kg. Excès de sodium estimé ?",
+    "en": "Oedematous patient, normal plasma Na⁺ (140), rapid weight gain of {w} kg. Estimated sodium excess?",
+    "de": "Ödematöser Patient, normale Natriämie (140), rasche Gewichtszunahme um {w} kg. Geschätzter Natriumüberschuss?"
    },
    "answer": 420,
    "unit": "mmol",
    "tol": 0.02,
    "steps": {
-    "fr": "c constant : Δm = c·ΔV = 140 × 3 = 420 mmol.",
-    "en": "c constant: Δm = c·ΔV = 140 × 3 = 420 mmol.",
-    "de": "c konstant: Δm = c·ΔV = 140 × 3 = 420 mmol."
+    "fr": "c constant : Δm = c·ΔV = 140 × {w} = {=140*w} mmol.",
+    "en": "c constant: Δm = c·ΔV = 140 × {w} = {=140*w} mmol.",
+    "de": "c konstant: Δm = c·ΔV = 140 × {w} = {=140*w} mmol."
    },
    "explain": {
     "fr": "Surcharge sodée rendue isotonique : environ 140 mmol de sodium par kilo. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Sodium overload made isotonic: about 140 mmol of sodium per kilogram. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Isoton gemachter Natriumüberschuss: etwa 140 mmol Natrium pro Kilogramm. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "w": {
+      "v": 3,
+      "min": 1,
+      "max": 8,
+      "step": 0.5
+     }
+    },
+    "expr": "140*w"
+   }
   },
   {
    "id": "biophysique-02-0045",
@@ -5272,24 +5454,36 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Déficit sodé modéré : pli cutané, natrémie normale, perte de poids de 2,5 kg. Volume de NaCl isotonique à perfuser ?",
-    "en": "Moderate sodium deficit: skin tenting, normal plasma Na⁺, weight loss 2.5 kg. Volume of isotonic NaCl to infuse?",
-    "de": "Mäßiges Natriumdefizit: stehende Hautfalte, normale Natriämie, Gewichtsverlust 2,5 kg. Zu infundierendes Volumen isotoner NaCl?"
+    "fr": "Déficit sodé modéré : pli cutané, natrémie normale, perte de poids de {w} kg. Volume de NaCl isotonique à perfuser ?",
+    "en": "Moderate sodium deficit: skin tenting, normal plasma Na⁺, weight loss {w} kg. Volume of isotonic NaCl to infuse?",
+    "de": "Mäßiges Natriumdefizit: stehende Hautfalte, normale Natriämie, Gewichtsverlust {w} kg. Zu infundierendes Volumen isotoner NaCl?"
    },
    "answer": 2.5,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Volume (L) = perte de poids (kg) = 2,5 L.",
-    "en": "Volume (L) = weight loss (kg) = 2.5 L.",
-    "de": "Volumen (L) = Gewichtsverlust (kg) = 2,5 L."
+    "fr": "Volume (L) = perte de poids (kg) = {w} L.",
+    "en": "Volume (L) = weight loss (kg) = {w} L.",
+    "de": "Volumen (L) = Gewichtsverlust (kg) = {w} L."
    },
    "explain": {
     "fr": "La perte est isotonique : on remplace litre pour kilo. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "The loss is isotonic: replace litre for kilogram. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Der Verlust ist isoton: Liter für Kilogramm ersetzen. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "w": {
+      "v": 2.5,
+      "min": 0.5,
+      "max": 5,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "w"
+   }
   },
   {
    "id": "biophysique-02-0046",
@@ -5453,24 +5647,41 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Poids stable (V = 40 L), potassium normal, natrémie passée de 140 à 130 mmol/L. Variation du stock sodé ?",
-    "en": "Stable weight (V = 40 L), normal potassium, plasma Na⁺ fallen from 140 to 130 mmol/L. Change in sodium store?",
-    "de": "Stabiles Gewicht (V = 40 L), normales Kalium, Natriämie von 140 auf 130 mmol/L gefallen. Änderung des Natriumvorrats?"
+    "fr": "Poids stable (V = {Vt} L), potassium normal, natrémie passée de 140 à {c} mmol/L. Variation du stock sodé ?",
+    "en": "Stable weight (V = {Vt} L), normal potassium, plasma Na⁺ fallen from 140 to {c} mmol/L. Change in sodium store?",
+    "de": "Stabiles Gewicht (V = {Vt} L), normales Kalium, Natriämie von 140 auf {c} mmol/L gefallen. Änderung des Natriumvorrats?"
    },
    "answer": -400,
    "unit": "mmol",
    "tol": 0.02,
    "steps": {
-    "fr": "Δm = Δ(c·V) = (130 − 140) × 40 = −400 mmol.",
-    "en": "Δm = Δ(c·V) = (130 − 140) × 40 = −400 mmol.",
-    "de": "Δm = Δ(c·V) = (130 − 140) × 40 = −400 mmol."
+    "fr": "Δm = Δ(c·V) = ({c} − 140) × {Vt} = −{=(140-c)*Vt} mmol.",
+    "en": "Δm = Δ(c·V) = ({c} − 140) × {Vt} = −{=(140-c)*Vt} mmol.",
+    "de": "Δm = Δ(c·V) = ({c} − 140) × {Vt} = −{=(140-c)*Vt} mmol."
    },
    "explain": {
     "fr": "À poids constant, la baisse de natrémie traduit un déficit sodé avec rétention d'eau secondaire. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "With constant weight, the fall in plasma Na⁺ reflects a sodium deficit with secondary water retention. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Bei konstantem Gewicht spiegelt der Natriämieabfall ein Natriumdefizit mit sekundärer Wasserretention. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vt": {
+      "v": 40,
+      "min": 30,
+      "max": 50,
+      "step": 1
+     },
+     "c": {
+      "v": 130,
+      "min": 115,
+      "max": 139,
+      "step": 1
+     }
+    },
+    "expr": "(c-140)*Vt"
+   }
   },
   {
    "id": "biophysique-02-0049",
@@ -5793,24 +6004,36 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "1 L de plasma : natrémie 140 mmol/L, fraction aqueuse 0,91. On ajoute 0,4 L de NaCl à 154 mmol/L. Nouvelle natrémie (par litre de plasma dilué) ?",
-    "en": "1 L of plasma: Na⁺ 140 mmol/L, water fraction 0.91. 0.4 L of NaCl at 154 mmol/L is added. New plasma Na⁺ (per litre of diluted plasma)?",
-    "de": "1 L Plasma: Natriämie 140 mmol/L, Wasseranteil 0,91. Man gibt 0,4 L NaCl 154 mmol/L hinzu. Neue Natriämie (pro Liter verdünntes Plasma)?"
+    "fr": "1 L de plasma : natrémie 140 mmol/L, fraction aqueuse 0,91. On ajoute {v} L de NaCl à 154 mmol/L. Nouvelle natrémie (par litre de plasma dilué) ?",
+    "en": "1 L of plasma: Na⁺ 140 mmol/L, water fraction 0.91. {v} L of NaCl at 154 mmol/L is added. New plasma Na⁺ (per litre of diluted plasma)?",
+    "de": "1 L Plasma: Natriämie 140 mmol/L, Wasseranteil 0,91. Man gibt {v} L NaCl 154 mmol/L hinzu. Neue Natriämie (pro Liter verdünntes Plasma)?"
    },
    "answer": 144,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "Sodium : 140 + 0,4 × 154 = 201,6 mmol dans 1,4 L → 144 mmol/L. Molal : 201,6/1,31 ≈ 154, inchangé.",
-    "en": "Sodium: 140 + 0.4 × 154 = 201.6 mmol in 1.4 L → 144 mmol/L. Molal: 201.6/1.31 ≈ 154, unchanged.",
-    "de": "Natrium: 140 + 0,4 × 154 = 201,6 mmol in 1,4 L → 144 mmol/L. Molal: 201,6/1,31 ≈ 154, unverändert."
+    "fr": "Sodium : 140 + {v} × 154 = {=140+154*v} mmol dans {=1+v} L → {=(140+154*v)/(1+v)} mmol/L. Molal : {=140+154*v}/{=0.91+v} ≈ 154, inchangé.",
+    "en": "Sodium: 140 + {v} × 154 = {=140+154*v} mmol in {=1+v} L → {=(140+154*v)/(1+v)} mmol/L. Molal: {=140+154*v}/{=0.91+v} ≈ 154, unchanged.",
+    "de": "Natrium: 140 + {v} × 154 = {=140+154*v} mmol in {=1+v} L → {=(140+154*v)/(1+v)} mmol/L. Molal: {=140+154*v}/{=0.91+v} ≈ 154, unverändert."
    },
    "explain": {
     "fr": "La natrémie monte un peu alors que la concentration molale (celle qui compte pour l'eau) ne change pas. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Plasma Na⁺ rises slightly while molal concentration (the one that matters for water) does not change. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Die Natriämie steigt leicht, die molale Konzentration (die für Wasser zählt) bleibt gleich. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "v": {
+      "v": 0.4,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "(140+154*v)/(1+v)"
+   }
   },
   {
    "id": "biophysique-02-0055",
@@ -5904,24 +6127,35 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Modèle fermé, natrémie initiale 140. On injecte 450 mmol de NaCl portant 680 unités de traceur. À l'équilibre : natrémie 150, traceur 40 unités/L. Volume d'eau sorti des cellules ?",
-    "en": "Closed model, initial Na⁺ 140. 450 mmol of NaCl carrying 680 tracer units are injected. At equilibrium: Na⁺ 150, tracer 40 units/L. Volume of water that left the cells?",
-    "de": "Geschlossenes Modell, Natriämie anfangs 140. Man injiziert 450 mmol NaCl mit 680 Tracereinheiten. Im Gleichgewicht: Natriämie 150, Tracer 40 Einheiten/L. Aus den Zellen ausgetretenes Wasser?"
+    "fr": "Modèle fermé, natrémie initiale 140. On injecte {m} mmol de NaCl portant 680 unités de traceur. À l'équilibre : natrémie 150, traceur 40 unités/L. Volume d'eau sorti des cellules ?",
+    "en": "Closed model, initial Na⁺ 140. {m} mmol of NaCl carrying 680 tracer units are injected. At equilibrium: Na⁺ 150, tracer 40 units/L. Volume of water that left the cells?",
+    "de": "Geschlossenes Modell, Natriämie anfangs 140. Man injiziert {m} mmol NaCl mit 680 Tracereinheiten. Im Gleichgewicht: Natriämie 150, Tracer 40 Einheiten/L. Aus den Zellen ausgetretenes Wasser?"
    },
    "answer": 2,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Ve après = 680/40 = 17 L. Sodium : 150 × 17 = 450 + 140 × Ve avant → Ve avant = 2 100/140 = 15 L. Flux = 17 − 15 = 2 L.",
-    "en": "Ve after = 680/40 = 17 L. Sodium: 150 × 17 = 450 + 140 × Ve before → Ve before = 2,100/140 = 15 L. Shift = 17 − 15 = 2 L.",
-    "de": "Ve danach = 680/40 = 17 L. Natrium: 150 × 17 = 450 + 140 × Ve vorher → Ve vorher = 2 100/140 = 15 L. Fluss = 17 − 15 = 2 L."
+    "fr": "Ve après = 680/40 = 17 L. Sodium : 150 × 17 = {m} + 140 × Ve avant → Ve avant = {=2550-m}/140 = {=(2550-m)/140} L. Flux = 17 − {=(2550-m)/140} = {=17-(2550-m)/140} L.",
+    "en": "Ve after = 680/40 = 17 L. Sodium: 150 × 17 = {m} + 140 × Ve before → Ve before = {=2550-m}/140 = {=(2550-m)/140} L. Shift = 17 − {=(2550-m)/140} = {=17-(2550-m)/140} L.",
+    "de": "Ve danach = 680/40 = 17 L. Natrium: 150 × 17 = {m} + 140 × Ve vorher → Ve vorher = {=2550-m}/140 = {=(2550-m)/140} L. Fluss = 17 − {=(2550-m)/140} = {=17-(2550-m)/140} L."
    },
    "explain": {
     "fr": "Le traceur mesure le volume extracellulaire après le flux ; la conservation du sodium donne le volume avant. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "The tracer measures the extracellular volume after the shift; sodium conservation gives the volume before. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Der Tracer misst das Extrazellulärvolumen nach der Verschiebung; die Natriumerhaltung liefert das Volumen davor. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 450,
+      "min": 300,
+      "max": 600,
+      "step": 10
+     }
+    },
+    "expr": "17-(2550-m)/140"
+   }
   },
   {
    "id": "biophysique-02-0057",
@@ -5934,24 +6168,44 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "On injecte 3,0 g d'urée (60 g/mol). L'urée passe de 5,00 à 6,25 mmol/L à l'équilibre. Eau totale ?",
-    "en": "3.0 g of urea (60 g/mol) are injected. Urea rises from 5.00 to 6.25 mmol/L at equilibrium. Total body water?",
-    "de": "Man injiziert 3,0 g Harnstoff (60 g/mol). Harnstoff steigt im Gleichgewicht von 5,00 auf 6,25 mmol/L. Gesamtkörperwasser?"
+    "fr": "On injecte {g} g d'urée (60 g/mol). L'urée passe de 5,00 à {c} mmol/L à l'équilibre. Eau totale ?",
+    "en": "{g} g of urea (60 g/mol) are injected. Urea rises from 5.00 to {c} mmol/L at equilibrium. Total body water?",
+    "de": "Man injiziert {g} g Harnstoff (60 g/mol). Harnstoff steigt im Gleichgewicht von 5,00 auf {c} mmol/L. Gesamtkörperwasser?"
    },
    "answer": 40,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "3,0/60 = 0,05 mol = 50 mmol ; V = 50/(6,25 − 5,00) = 40 L.",
-    "en": "3.0/60 = 0.05 mol = 50 mmol; V = 50/(6.25 − 5.00) = 40 L.",
-    "de": "3,0/60 = 0,05 mol = 50 mmol; V = 50/(6,25 − 5,00) = 40 L."
+    "fr": "{g}/60 = {=g/60} mol = {=1000*g/60} mmol ; V = {=1000*g/60}/({c} − 5,00) = {=1000*g/60/(c-5)} L.",
+    "en": "{g}/60 = {=g/60} mol = {=1000*g/60} mmol; V = {=1000*g/60}/({c} − 5.00) = {=1000*g/60/(c-5)} L.",
+    "de": "{g}/60 = {=g/60} mol = {=1000*g/60} mmol; V = {=1000*g/60}/({c} − 5,00) = {=1000*g/60/(c-5)} L."
    },
    "explain": {
     "fr": "L'urée diffuse partout sans déplacer d'eau : son volume de distribution est l'eau totale. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Urea spreads everywhere without moving water: its distribution volume is total body water. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Harnstoff verteilt sich überall ohne Wasserverschiebung: sein Verteilungsvolumen ist das Gesamtwasser. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 3.0,
+      "min": 1,
+      "max": 6,
+      "step": 0.5,
+      "dp": 1
+     },
+     "c": {
+      "v": 6.25,
+      "min": 5.5,
+      "max": 7,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "1000*g/60/(c-5)",
+    "if": "(1000*g/60/(c-5)-30)*(55-1000*g/60/(c-5))"
+   }
   },
   {
    "id": "biophysique-02-0058",
@@ -5964,24 +6218,35 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Vi = 24 L, Ve = 16 L, natrémie 140 (tonicité 280). 800 mmol de glucose restent dans le secteur extracellulaire (pas d'insuline). Les deux boucles rétablissent Vi = 24 L et Ve = 16 L. Natrémie finale ?",
-    "en": "Vi = 24 L, Ve = 16 L, Na⁺ 140 (tonicity 280). 800 mmol of glucose stay in the extracellular space (no insulin). Both loops restore Vi = 24 L and Ve = 16 L. Final plasma Na⁺?",
-    "de": "Vi = 24 L, Ve = 16 L, Natriämie 140 (Tonizität 280). 800 mmol Glukose bleiben extrazellulär (kein Insulin). Beide Regelkreise stellen Vi = 24 L und Ve = 16 L wieder her. End-Natriämie?"
+    "fr": "Vi = 24 L, Ve = 16 L, natrémie 140 (tonicité 280). {G} mmol de glucose restent dans le secteur extracellulaire (pas d'insuline). Les deux boucles rétablissent Vi = 24 L et Ve = 16 L. Natrémie finale ?",
+    "en": "Vi = 24 L, Ve = 16 L, Na⁺ 140 (tonicity 280). {G} mmol of glucose stay in the extracellular space (no insulin). Both loops restore Vi = 24 L and Ve = 16 L. Final plasma Na⁺?",
+    "de": "Vi = 24 L, Ve = 16 L, Natriämie 140 (Tonizität 280). {G} mmol Glukose bleiben extrazellulär (kein Insulin). Beide Regelkreise stellen Vi = 24 L und Ve = 16 L wieder her. End-Natriämie?"
    },
    "answer": 115,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "Tonicité redevenue 280 ; glucose = 800/16 = 50 ; 2c + 50 = 280 → c = 115 mmol/L (stock sodé −400 mmol).",
-    "en": "Tonicity back to 280; glucose = 800/16 = 50; 2c + 50 = 280 → c = 115 mmol/L (sodium store −400 mmol).",
-    "de": "Tonizität wieder 280; Glukose = 800/16 = 50; 2c + 50 = 280 → c = 115 mmol/L (Natriumvorrat −400 mmol)."
+    "fr": "Tonicité redevenue 280 ; glucose = {G}/16 = {=G/16} ; 2c + {=G/16} = 280 → c = {=(280-G/16)/2} mmol/L (stock sodé −{=G/2} mmol).",
+    "en": "Tonicity back to 280; glucose = {G}/16 = {=G/16}; 2c + {=G/16} = 280 → c = {=(280-G/16)/2} mmol/L (sodium store −{=G/2} mmol).",
+    "de": "Tonizität wieder 280; Glukose = {G}/16 = {=G/16}; 2c + {=G/16} = 280 → c = {=(280-G/16)/2} mmol/L (Natriumvorrat −{=G/2} mmol)."
    },
    "explain": {
     "fr": "Le glucose prend la place d'une partie du sodium : natrémie basse avec cellules normales. Utiliser Δ(c·Ve), pas Δ(c·V). Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "Glucose takes the place of part of the sodium: low plasma Na⁺ with normal cells. Use Δ(c·Ve), not Δ(c·V). Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Glukose ersetzt einen Teil des Natriums: niedrige Natriämie bei normalen Zellen. Δ(c·Ve) verwenden, nicht Δ(c·V). Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "G": {
+      "v": 800,
+      "min": 200,
+      "max": 1000,
+      "step": 50
+     }
+    },
+    "expr": "(280-G/16)/2"
+   }
   },
   {
    "id": "biophysique-02-0059",
@@ -5994,24 +6259,35 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Déplétion potassique compensée : V = 50 L, Ve normal 20 L, volumes revenus normaux, natrémie passée de 140 à 128. Combien de mmol de K⁺ manque-t-il (valeur positive) ?",
-    "en": "Compensated potassium depletion: V = 50 L, normal Ve 20 L, volumes back to normal, plasma Na⁺ fallen from 140 to 128. How many mmol of K⁺ are missing (positive value)?",
-    "de": "Kompensierte Kaliumdepletion: V = 50 L, normales Ve 20 L, Volumina wieder normal, Natriämie von 140 auf 128 gefallen. Wie viele mmol K⁺ fehlen (positiver Wert)?"
+    "fr": "Déplétion potassique compensée : V = 50 L, Ve normal 20 L, volumes revenus normaux, natrémie passée de 140 à {c}. Combien de mmol de K⁺ manque-t-il (valeur positive) ?",
+    "en": "Compensated potassium depletion: V = 50 L, normal Ve 20 L, volumes back to normal, plasma Na⁺ fallen from 140 to {c}. How many mmol of K⁺ are missing (positive value)?",
+    "de": "Kompensierte Kaliumdepletion: V = 50 L, normales Ve 20 L, Volumina wieder normal, Natriämie von 140 auf {c} gefallen. Wie viele mmol K⁺ fehlen (positiver Wert)?"
    },
    "answer": 360,
    "unit": "mmol",
    "tol": 0.02,
    "steps": {
-    "fr": "Δm = Δ(c·Ve) = (128 − 140) × 20 = −240. Edelman : Δ(c·V) = ΔK + Δm → (128 − 140) × 50 = −600 = ΔK − 240 → ΔK = −360 mmol.",
-    "en": "Δm = Δ(c·Ve) = (128 − 140) × 20 = −240. Edelman: Δ(c·V) = ΔK + Δm → (128 − 140) × 50 = −600 = ΔK − 240 → ΔK = −360 mmol.",
-    "de": "Δm = Δ(c·Ve) = (128 − 140) × 20 = −240. Edelman: Δ(c·V) = ΔK + Δm → (128 − 140) × 50 = −600 = ΔK − 240 → ΔK = −360 mmol."
+    "fr": "Δm = Δ(c·Ve) = ({c} − 140) × 20 = −{=(140-c)*20}. Edelman : Δ(c·V) = ΔK + Δm → ({c} − 140) × 50 = −{=(140-c)*50} = ΔK − {=(140-c)*20} → ΔK = −{=(140-c)*30} mmol.",
+    "en": "Δm = Δ(c·Ve) = ({c} − 140) × 20 = −{=(140-c)*20}. Edelman: Δ(c·V) = ΔK + Δm → ({c} − 140) × 50 = −{=(140-c)*50} = ΔK − {=(140-c)*20} → ΔK = −{=(140-c)*30} mmol.",
+    "de": "Δm = Δ(c·Ve) = ({c} − 140) × 20 = −{=(140-c)*20}. Edelman: Δ(c·V) = ΔK + Δm → ({c} − 140) × 50 = −{=(140-c)*50} = ΔK − {=(140-c)*20} → ΔK = −{=(140-c)*30} mmol."
    },
    "explain": {
     "fr": "Quand K varie, seule Δm = Δ(c·Ve) reste vraie ; Edelman donne ensuite ΔK. Exemple chiffré original ; réponse calculée d’après le cours (pas de corrigé dans le livre).",
     "en": "When K changes, only Δm = Δ(c·Ve) remains true; Edelman then gives ΔK. Original numerical example; answer calculated from the course (no answer key in the book).",
     "de": "Ändert sich K, gilt nur noch Δm = Δ(c·Ve); Edelman liefert dann ΔK. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 128,
+      "min": 115,
+      "max": 138,
+      "step": 1
+     }
+    },
+    "expr": "(140-c)*30"
+   }
   },
   {
    "id": "biophysique-02-0060",
@@ -6137,17 +6413,28 @@
     "de": "Bei Hyponatriämie erfordert ein erhöhter Natriumbestand einen umso größeren Wassergewinn. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un insuffisant cardiaque œdémateux (stock sodé donc augmenté) a une natrémie de 128 mmol/L ; son eau totale normale est de 40 L (natrémie normale 140). Quelle est sa prise de poids minimale (kg) ?",
-    "en": "An oedematous heart-failure patient (so with an increased sodium store) has a plasma Na⁺ of 128 mmol/L; his normal total water is 40 L (normal plasma Na⁺ 140). What is his minimum weight gain (kg)?",
-    "de": "Ein ödematöser Herzinsuffizienz-Patient (Natriumbestand also erhöht) hat eine Natriämie von 128 mmol/L; sein normales Gesamtwasser beträgt 40 L (normale Natriämie 140). Wie groß ist seine minimale Gewichtszunahme (kg)?"
+    "fr": "Un insuffisant cardiaque œdémateux (stock sodé donc augmenté) a une natrémie de {c} mmol/L ; son eau totale normale est de 40 L (natrémie normale 140). Quelle est sa prise de poids minimale (kg) ?",
+    "en": "An oedematous heart-failure patient (so with an increased sodium store) has a plasma Na⁺ of {c} mmol/L; his normal total water is 40 L (normal plasma Na⁺ 140). What is his minimum weight gain (kg)?",
+    "de": "Ein ödematöser Herzinsuffizienz-Patient (Natriumbestand also erhöht) hat eine Natriämie von {c} mmol/L; sein normales Gesamtwasser beträgt 40 L (normale Natriämie 140). Wie groß ist seine minimale Gewichtszunahme (kg)?"
    },
    "answer": 3.75,
    "unit": "kg",
    "tol": 0.02,
    "steps": {
-    "fr": "Δm = Δ(c·V) > 0 : 128 × (40 + ΔV) − 140 × 40 > 0, soit ΔV > (5 600 − 5 120)/128 = 3,75 L, donc au moins 3,75 kg.",
-    "en": "Δm = Δ(c·V) > 0: 128 × (40 + ΔV) − 140 × 40 > 0, so ΔV > (5,600 − 5,120)/128 = 3.75 L, i.e. at least 3.75 kg.",
-    "de": "Δm = Δ(c·V) > 0: 128 × (40 + ΔV) − 140 × 40 > 0, also ΔV > (5600 − 5120)/128 = 3,75 L, d. h. mindestens 3,75 kg."
+    "fr": "Δm = Δ(c·V) > 0 : {c} × (40 + ΔV) − 140 × 40 > 0, soit ΔV > (5 600 − {=40*c})/{c} = {=40*(140-c)/c} L, donc au moins {=40*(140-c)/c} kg.",
+    "en": "Δm = Δ(c·V) > 0: {c} × (40 + ΔV) − 140 × 40 > 0, so ΔV > (5,600 − {=40*c})/{c} = {=40*(140-c)/c} L, i.e. at least {=40*(140-c)/c} kg.",
+    "de": "Δm = Δ(c·V) > 0: {c} × (40 + ΔV) − 140 × 40 > 0, also ΔV > (5600 − {=40*c})/{c} = {=40*(140-c)/c} L, d. h. mindestens {=40*(140-c)/c} kg."
+   },
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 128,
+      "min": 115,
+      "max": 138,
+      "step": 1
+     }
+    },
+    "expr": "40*(140-c)/c"
    }
   },
   {
@@ -6167,17 +6454,34 @@
     "de": "Bei reinem Wasserdefizit fehlt das gesamte Wasser in den Zellen. Eigenes Zahlenbeispiel; Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Déficit hydrique primitif : natrémie 155 mmol/L, volume extracellulaire cliniquement normal, eau cellulaire normale 24 L. Combien de litres d'eau faut-il apporter ?",
-    "en": "Primary water deficit: plasma Na⁺ 155 mmol/L, clinically normal extracellular volume, normal cell water 24 L. How many litres of water must be given?",
-    "de": "Primäres Wasserdefizit: Natriämie 155 mmol/L, klinisch normales Extrazellulärvolumen, normales Zellwasser 24 L. Wie viele Liter Wasser müssen zugeführt werden?"
+    "fr": "Déficit hydrique primitif : natrémie {c} mmol/L, volume extracellulaire cliniquement normal, eau cellulaire normale {Vi} L. Combien de litres d'eau faut-il apporter ?",
+    "en": "Primary water deficit: plasma Na⁺ {c} mmol/L, clinically normal extracellular volume, normal cell water {Vi} L. How many litres of water must be given?",
+    "de": "Primäres Wasserdefizit: Natriämie {c} mmol/L, klinisch normales Extrazellulärvolumen, normales Zellwasser {Vi} L. Wie viele Liter Wasser müssen zugeführt werden?"
    },
    "answer": 2.32,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "c·Vi constant : Vi = 140 × 24/155 ≈ 21,68 L. Le secteur extracellulaire n'a pas changé : déficit = 24 − 21,68 ≈ 2,32 L.",
-    "en": "c·Vi constant: Vi = 140 × 24/155 ≈ 21.68 L. The extracellular space has not changed: deficit = 24 − 21.68 ≈ 2.32 L.",
-    "de": "c·Vi konstant: Vi = 140 × 24/155 ≈ 21,68 L. Der Extrazellulärraum ist unverändert: Defizit = 24 − 21,68 ≈ 2,32 L."
+    "fr": "c·Vi constant : Vi = 140 × {Vi}/{c} ≈ {=140*Vi/c} L. Le secteur extracellulaire n'a pas changé : déficit = {Vi} − {=140*Vi/c} ≈ {=Vi-140*Vi/c} L.",
+    "en": "c·Vi constant: Vi = 140 × {Vi}/{c} ≈ {=140*Vi/c} L. The extracellular space has not changed: deficit = {Vi} − {=140*Vi/c} ≈ {=Vi-140*Vi/c} L.",
+    "de": "c·Vi konstant: Vi = 140 × {Vi}/{c} ≈ {=140*Vi/c} L. Der Extrazellulärraum ist unverändert: Defizit = {Vi} − {=140*Vi/c} ≈ {=Vi-140*Vi/c} L."
+   },
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 155,
+      "min": 145,
+      "max": 170,
+      "step": 1
+     },
+     "Vi": {
+      "v": 24,
+      "min": 20,
+      "max": 28,
+      "step": 1
+     }
+    },
+    "expr": "Vi-140*Vi/c"
    }
   }
  ]
