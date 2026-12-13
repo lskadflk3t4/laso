@@ -1756,19 +1756,44 @@
     "de": "Vor dem Multiplizieren mit der Frequenz wird von jedem Atemzug der Totraum abgezogen. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "VT = 0,55 L, f = 14/min, espace mort = 0,15 L. Quelle est la ventilation alvéolaire (L·min⁻¹) ?",
-    "en": "VT = 0.55 L, f = 14/min, dead space = 0.15 L. What is alveolar ventilation (L·min⁻¹)?",
-    "de": "VT = 0,55 L, f = 14/min, Totraum = 0,15 L. Wie groß ist die alveoläre Ventilation (L·min⁻¹)?"
+    "fr": "VT = {VT} L, f = {f}/min, espace mort = {VD} L. Quelle est la ventilation alvéolaire (L·min⁻¹) ?",
+    "en": "VT = {VT} L, f = {f}/min, dead space = {VD} L. What is alveolar ventilation (L·min⁻¹)?",
+    "de": "VT = {VT} L, f = {f}/min, Totraum = {VD} L. Wie groß ist die alveoläre Ventilation (L·min⁻¹)?"
    },
    "answer": 5.6,
    "unit": "L/min",
    "tol": 0.01,
    "steps": {
-    "fr": "V̇A = 14 × (0,55 − 0,15) = 14 × 0,40 = 5,6 L·min⁻¹.",
-    "en": "V̇A = 14 × (0.55 − 0.15) = 14 × 0.40 = 5.6 L·min⁻¹.",
-    "de": "V̇A = 14 × (0,55 − 0,15) = 14 × 0,40 = 5,6 L·min⁻¹."
+    "fr": "V̇A = {f} × ({VT} − {VD}) = {f} × {=VT-VD} = {=f*(VT-VD)} L·min⁻¹.",
+    "en": "V̇A = {f} × ({VT} − {VD}) = {f} × {=VT-VD} = {=f*(VT-VD)} L·min⁻¹.",
+    "de": "V̇A = {f} × ({VT} − {VD}) = {f} × {=VT-VD} = {=f*(VT-VD)} L·min⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "VT": {
+      "v": 0.55,
+      "min": 0.4,
+      "max": 0.8,
+      "step": 0.05,
+      "dp": 2
+     },
+     "f": {
+      "v": 14,
+      "min": 10,
+      "max": 20,
+      "step": 1
+     },
+     "VD": {
+      "v": 0.15,
+      "min": 0.12,
+      "max": 0.2,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "f*(VT-VD)"
+   }
   },
   {
    "id": "physio-34-0002",
@@ -1786,19 +1811,45 @@
     "de": "Exspirationsgas ist eine Mischung aus Alveolargas (CO₂-reich) und Totraumgas (CO₂-frei). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Équation de Bohr : VT = 600 mL, CO₂ expiré = 4,0 %, CO₂ alvéolaire = 5,5 %. Quel est l'espace mort physiologique (mL) ?",
-    "en": "Bohr equation: VT = 600 mL, expired CO₂ = 4.0 %, alveolar CO₂ = 5.5 %. What is the physiological dead space (mL)?",
-    "de": "Bohr-Gleichung: VT = 600 mL, exspiratorisches CO₂ = 4,0 %, alveoläres CO₂ = 5,5 %. Wie groß ist der physiologische Totraum (mL)?"
+    "fr": "Équation de Bohr : VT = {VT} mL, CO₂ expiré = {E} %, CO₂ alvéolaire = {A} %. Quel est l'espace mort physiologique (mL) ?",
+    "en": "Bohr equation: VT = {VT} mL, expired CO₂ = {E} %, alveolar CO₂ = {A} %. What is the physiological dead space (mL)?",
+    "de": "Bohr-Gleichung: VT = {VT} mL, exspiratorisches CO₂ = {E} %, alveoläres CO₂ = {A} %. Wie groß ist der physiologische Totraum (mL)?"
    },
    "answer": 164,
    "unit": "mL",
    "tol": 0.02,
    "steps": {
-    "fr": "VD = 600 × (1 − 4,0/5,5) = 600 × (1 − 0,727) = 600 × 0,273 ≈ 164 mL.",
-    "en": "VD = 600 × (1 − 4.0/5.5) = 600 × (1 − 0.727) = 600 × 0.273 ≈ 164 mL.",
-    "de": "VD = 600 × (1 − 4,0/5,5) = 600 × (1 − 0,727) = 600 × 0,273 ≈ 164 mL."
+    "fr": "VD = {VT} × (1 − {E}/{A}) = {VT} × (1 − {=E/A}) = {VT} × {=1-E/A} ≈ {=VT*(1-E/A)} mL.",
+    "en": "VD = {VT} × (1 − {E}/{A}) = {VT} × (1 − {=E/A}) = {VT} × {=1-E/A} ≈ {=VT*(1-E/A)} mL.",
+    "de": "VD = {VT} × (1 − {E}/{A}) = {VT} × (1 − {=E/A}) = {VT} × {=1-E/A} ≈ {=VT*(1-E/A)} mL."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "VT": {
+      "v": 600,
+      "min": 400,
+      "max": 800,
+      "step": 50
+     },
+     "E": {
+      "v": 4.0,
+      "min": 3.0,
+      "max": 4.8,
+      "step": 0.1,
+      "dp": 1
+     },
+     "A": {
+      "v": 5.5,
+      "min": 5.0,
+      "max": 6.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "VT*(1-E/A)",
+    "if": "A-E"
+   }
   },
   {
    "id": "physio-34-0003",
@@ -2160,19 +2211,31 @@
     "de": "Eine ~15 cm über der A. pulmonalis liegende Spitze wird daher in der Diastole nicht durchblutet. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Avec 0,1 kPa par cm de sang, quelle hauteur de colonne (cm) supporte une pression artérielle pulmonaire diastolique de 1,2 kPa ?",
-    "en": "With 0.1 kPa per cm of blood, what column height (cm) can a diastolic pulmonary arterial pressure of 1.2 kPa support?",
-    "de": "Bei 0,1 kPa pro cm Blut: Welche Säulenhöhe (cm) trägt ein diastolischer Pulmonalarteriendruck von 1,2 kPa?"
+    "fr": "Avec 0,1 kPa par cm de sang, quelle hauteur de colonne (cm) supporte une pression artérielle pulmonaire diastolique de {P} kPa ?",
+    "en": "With 0.1 kPa per cm of blood, what column height (cm) can a diastolic pulmonary arterial pressure of {P} kPa support?",
+    "de": "Bei 0,1 kPa pro cm Blut: Welche Säulenhöhe (cm) trägt ein diastolischer Pulmonalarteriendruck von {P} kPa?"
    },
    "answer": 12,
    "unit": "cm",
    "tol": 0.01,
    "steps": {
-    "fr": "1,2 / 0,1 = 12 cm.",
-    "en": "1.2 / 0.1 = 12 cm.",
-    "de": "1,2 / 0,1 = 12 cm."
+    "fr": "{P} / 0,1 = {=P*10} cm.",
+    "en": "{P} / 0.1 = {=P*10} cm.",
+    "de": "{P} / 0,1 = {=P*10} cm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 1.2,
+      "min": 0.8,
+      "max": 1.4,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "P/0.1"
+   }
   },
   {
    "id": "physio-34-0009",
@@ -2185,24 +2248,51 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Un quart du débit se comporte comme du sang veineux non oxygéné : shunt important (normal ≈ 1–2 %). Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "A quarter of the flow behaves like unoxygenated venous blood: a large shunt (normal ≈ 1–2 %). Answer derived from the course (no worked answer in the book).",
-    "de": "Ein Viertel des Flusses verhält sich wie nicht oxygeniertes venöses Blut: großer Shunt (normal ≈ 1–2 %). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+    "fr": "Environ {=100*(Cc-Ca)/(Cc-Cv)|0} % du débit se comporte comme du sang veineux non oxygéné (normal ≈ 1–2 %). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "About {=100*(Cc-Ca)/(Cc-Cv)|0}% of the flow behaves like unoxygenated venous blood (normal ≈ 1–2 %). Answer derived from the course (no worked answer in the book).",
+    "de": "Etwa {=100*(Cc-Ca)/(Cc-Cv)|0} % des Flusses verhalten sich wie nicht oxygeniertes venöses Blut (normal ≈ 1–2 %). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Calcul de shunt : Cc′O₂ = 19,0, CaO₂ = 17,5 et Cv̄O₂ = 13,0 mL O₂·dL⁻¹. Quelle est la fraction de shunt Q̇S/Q̇T ?",
-    "en": "Shunt calculation: Cc′O₂ = 19.0, CaO₂ = 17.5 and Cv̄O₂ = 13.0 mL O₂·dL⁻¹. What is the shunt fraction Q̇S/Q̇T?",
-    "de": "Shuntberechnung: Cc′O₂ = 19,0, CaO₂ = 17,5 und Cv̄O₂ = 13,0 mL O₂·dL⁻¹. Wie groß ist der Shuntanteil Q̇S/Q̇T?"
+    "fr": "Calcul de shunt : Cc′O₂ = {Cc}, CaO₂ = {Ca} et Cv̄O₂ = {Cv} mL O₂·dL⁻¹. Quelle est la fraction de shunt Q̇S/Q̇T ?",
+    "en": "Shunt calculation: Cc′O₂ = {Cc}, CaO₂ = {Ca} and Cv̄O₂ = {Cv} mL O₂·dL⁻¹. What is the shunt fraction Q̇S/Q̇T?",
+    "de": "Shuntberechnung: Cc′O₂ = {Cc}, CaO₂ = {Ca} und Cv̄O₂ = {Cv} mL O₂·dL⁻¹. Wie groß ist der Shuntanteil Q̇S/Q̇T?"
    },
    "answer": 0.25,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "(19,0 − 17,5)/(19,0 − 13,0) = 1,5/6,0 = 0,25.",
-    "en": "(19.0 − 17.5)/(19.0 − 13.0) = 1.5/6.0 = 0.25.",
-    "de": "(19,0 − 17,5)/(19,0 − 13,0) = 1,5/6,0 = 0,25."
+    "fr": "({Cc} − {Ca})/({Cc} − {Cv}) = {=Cc-Ca}/{=Cc-Cv} = {=(Cc-Ca)/(Cc-Cv)}.",
+    "en": "({Cc} − {Ca})/({Cc} − {Cv}) = {=Cc-Ca}/{=Cc-Cv} = {=(Cc-Ca)/(Cc-Cv)}.",
+    "de": "({Cc} − {Ca})/({Cc} − {Cv}) = {=Cc-Ca}/{=Cc-Cv} = {=(Cc-Ca)/(Cc-Cv)}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Cc": {
+      "v": 19.0,
+      "min": 18.5,
+      "max": 20.5,
+      "step": 0.1,
+      "dp": 1
+     },
+     "Ca": {
+      "v": 17.5,
+      "min": 15.0,
+      "max": 19.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "Cv": {
+      "v": 13.0,
+      "min": 11.0,
+      "max": 15.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "(Cc-Ca)/(Cc-Cv)",
+    "if": "((Cc-Ca)/(Cc-Cv)-0.05)*(0.4-(Cc-Ca)/(Cc-Cv))"
+   }
   },
   {
    "id": "physio-34-0010",
@@ -2220,19 +2310,36 @@
     "de": "Gehalt = Hb-gebundenes O₂ + gelöstes O₂; diese Größe verwendet die Shuntgleichung. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Contenu en O₂ : Hb = 15 g·dL⁻¹, saturation 96 %, 1,34 mL O₂/g Hb, dissous 0,3 mL·dL⁻¹. Quel est le contenu (mL O₂·dL⁻¹) ?",
-    "en": "O₂ content: Hb = 15 g·dL⁻¹, saturation 96 %, 1.34 mL O₂/g Hb, dissolved 0.3 mL·dL⁻¹. What is the content (mL O₂·dL⁻¹)?",
-    "de": "O₂-Gehalt: Hb = 15 g·dL⁻¹, Sättigung 96 %, 1,34 mL O₂/g Hb, gelöst 0,3 mL·dL⁻¹. Wie hoch ist der Gehalt (mL O₂·dL⁻¹)?"
+    "fr": "Contenu en O₂ : Hb = {Hb} g·dL⁻¹, saturation {Sa} %, 1,34 mL O₂/g Hb, dissous 0,3 mL·dL⁻¹. Quel est le contenu (mL O₂·dL⁻¹) ?",
+    "en": "O₂ content: Hb = {Hb} g·dL⁻¹, saturation {Sa} %, 1.34 mL O₂/g Hb, dissolved 0.3 mL·dL⁻¹. What is the content (mL O₂·dL⁻¹)?",
+    "de": "O₂-Gehalt: Hb = {Hb} g·dL⁻¹, Sättigung {Sa} %, 1,34 mL O₂/g Hb, gelöst 0,3 mL·dL⁻¹. Wie hoch ist der Gehalt (mL O₂·dL⁻¹)?"
    },
    "answer": 19.6,
    "unit": "mL/dL",
    "tol": 0.01,
    "steps": {
-    "fr": "15 × 1,34 × 0,96 = 19,3 ; + 0,3 = 19,6 mL·dL⁻¹.",
-    "en": "15 × 1.34 × 0.96 = 19.3; + 0.3 = 19.6 mL·dL⁻¹.",
-    "de": "15 × 1,34 × 0,96 = 19,3; + 0,3 = 19,6 mL·dL⁻¹."
+    "fr": "{Hb} × 1,34 × {=Sa/100} = {=Hb*1.34*Sa/100} ; + 0,3 = {=Hb*1.34*Sa/100+0.3} mL·dL⁻¹.",
+    "en": "{Hb} × 1.34 × {=Sa/100} = {=Hb*1.34*Sa/100}; + 0.3 = {=Hb*1.34*Sa/100+0.3} mL·dL⁻¹.",
+    "de": "{Hb} × 1,34 × {=Sa/100} = {=Hb*1.34*Sa/100}; + 0,3 = {=Hb*1.34*Sa/100+0.3} mL·dL⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Hb": {
+      "v": 15,
+      "min": 10,
+      "max": 18,
+      "step": 1
+     },
+     "Sa": {
+      "v": 96,
+      "min": 85,
+      "max": 99,
+      "step": 1
+     }
+    },
+    "expr": "Hb*1.34*Sa/100+0.3"
+   }
   },
   {
    "id": "physio-34-0011",
@@ -2402,19 +2509,38 @@
     "de": "Ein Normalwert (≈ 225): Der kapilläre CO-Druck ist dank hoher Hb-Affinität vernachlässigbar. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sujet absorbe 20 mL·min⁻¹ de CO avec une PACO de 0,08 kPa (PcCO ≈ 0). Quelle est sa DLCO (mL·min⁻¹·kPa⁻¹) ?",
-    "en": "A subject takes up 20 mL·min⁻¹ of CO with PACO 0.08 kPa (PcCO ≈ 0). What is the DLCO (mL·min⁻¹·kPa⁻¹)?",
-    "de": "Eine Person nimmt 20 mL·min⁻¹ CO bei PACO 0,08 kPa auf (PcCO ≈ 0). Wie groß ist die DLCO (mL·min⁻¹·kPa⁻¹)?"
+    "fr": "Un sujet absorbe {CO} mL·min⁻¹ de CO avec une PACO de {P} kPa (PcCO ≈ 0). Quelle est sa DLCO (mL·min⁻¹·kPa⁻¹) ?",
+    "en": "A subject takes up {CO} mL·min⁻¹ of CO with PACO {P} kPa (PcCO ≈ 0). What is the DLCO (mL·min⁻¹·kPa⁻¹)?",
+    "de": "Eine Person nimmt {CO} mL·min⁻¹ CO bei PACO {P} kPa auf (PcCO ≈ 0). Wie groß ist die DLCO (mL·min⁻¹·kPa⁻¹)?"
    },
    "answer": 250,
    "unit": "mL/min/kPa",
    "tol": 0.01,
    "steps": {
-    "fr": "DLCO = 20/0,08 = 250 mL·min⁻¹·kPa⁻¹.",
-    "en": "DLCO = 20/0.08 = 250 mL·min⁻¹·kPa⁻¹.",
-    "de": "DLCO = 20/0,08 = 250 mL·min⁻¹·kPa⁻¹."
+    "fr": "DLCO = {CO}/{P} = {=CO/P} mL·min⁻¹·kPa⁻¹.",
+    "en": "DLCO = {CO}/{P} = {=CO/P} mL·min⁻¹·kPa⁻¹.",
+    "de": "DLCO = {CO}/{P} = {=CO/P} mL·min⁻¹·kPa⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "CO": {
+      "v": 20,
+      "min": 10,
+      "max": 30,
+      "step": 1
+     },
+     "P": {
+      "v": 0.08,
+      "min": 0.05,
+      "max": 0.12,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "CO/P",
+    "if": "(CO/P-180)*(300-CO/P)"
+   }
   },
   {
    "id": "physio-34-0014",
@@ -2817,19 +2943,39 @@
     "de": "Nahe am normalen Mittelwert (≈ 0,84). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "V̇A = 4,0 L·min⁻¹ et débit cardiaque = 5,0 L·min⁻¹. Quel est le rapport V̇A/Q̇ moyen ?",
-    "en": "V̇A = 4.0 L·min⁻¹ and cardiac output = 5.0 L·min⁻¹. What is the mean V̇A/Q̇?",
-    "de": "V̇A = 4,0 L·min⁻¹ und HZV = 5,0 L·min⁻¹. Wie groß ist das mittlere V̇A/Q̇?"
+    "fr": "V̇A = {VA} L·min⁻¹ et débit cardiaque = {Q} L·min⁻¹. Quel est le rapport V̇A/Q̇ moyen ?",
+    "en": "V̇A = {VA} L·min⁻¹ and cardiac output = {Q} L·min⁻¹. What is the mean V̇A/Q̇?",
+    "de": "V̇A = {VA} L·min⁻¹ und HZV = {Q} L·min⁻¹. Wie groß ist das mittlere V̇A/Q̇?"
    },
    "answer": 0.8,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "4,0/5,0 = 0,8.",
-    "en": "4.0/5.0 = 0.8.",
-    "de": "4,0/5,0 = 0,8."
+    "fr": "{VA}/{Q} = {=VA/Q}.",
+    "en": "{VA}/{Q} = {=VA/Q}.",
+    "de": "{VA}/{Q} = {=VA/Q}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "VA": {
+      "v": 4.0,
+      "min": 3.0,
+      "max": 6.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "Q": {
+      "v": 5.0,
+      "min": 4.0,
+      "max": 7.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "VA/Q",
+    "if": "(VA/Q-0.7)*(1.0-VA/Q)"
+   }
   },
   {
    "id": "physio-34-0024",
@@ -3062,24 +3208,36 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Au repos : débit cardiaque 5 L·min⁻¹, différence de pression à travers la circulation pulmonaire 1,3 kPa. À l'effort : 15 L·min⁻¹ et 2,1 kPa. Avec R = ΔP / débit, par quel facteur la résistance vasculaire pulmonaire est-elle multipliée (R effort / R repos) ?",
-    "en": "At rest: cardiac output 5 L·min⁻¹, pressure difference across the pulmonary circulation 1.3 kPa. In exercise: 15 L·min⁻¹ and 2.1 kPa. With R = ΔP / flow, by what factor is pulmonary vascular resistance multiplied (R exercise / R rest)?",
-    "de": "In Ruhe: HZV 5 L·min⁻¹, Druckdifferenz über dem Lungenkreislauf 1,3 kPa. Bei Belastung: 15 L·min⁻¹ und 2,1 kPa. Mit R = ΔP / Fluss: Mit welchem Faktor wird der Lungengefäßwiderstand multipliziert (R Belastung / R Ruhe)?"
+    "fr": "Au repos : débit cardiaque 5 L·min⁻¹, différence de pression à travers la circulation pulmonaire 1,3 kPa. À l'effort : 15 L·min⁻¹ et {P2} kPa. Avec R = ΔP / débit, par quel facteur la résistance vasculaire pulmonaire est-elle multipliée (R effort / R repos) ?",
+    "en": "At rest: cardiac output 5 L·min⁻¹, pressure difference across the pulmonary circulation 1.3 kPa. In exercise: 15 L·min⁻¹ and {P2} kPa. With R = ΔP / flow, by what factor is pulmonary vascular resistance multiplied (R exercise / R rest)?",
+    "de": "In Ruhe: HZV 5 L·min⁻¹, Druckdifferenz über dem Lungenkreislauf 1,3 kPa. Bei Belastung: 15 L·min⁻¹ und {P2} kPa. Mit R = ΔP / Fluss: Mit welchem Faktor wird der Lungengefäßwiderstand multipliziert (R Belastung / R Ruhe)?"
    },
    "answer": 0.54,
    "unit": "",
    "tol": 0.03,
    "steps": {
-    "fr": "R repos = 1,3 / 5 = 0,26 kPa·min·L⁻¹ ; R effort = 2,1 / 15 = 0,14 kPa·min·L⁻¹ ; rapport = 0,14 / 0,26 ≈ 0,54.",
-    "en": "R rest = 1.3 / 5 = 0.26 kPa·min·L⁻¹; R exercise = 2.1 / 15 = 0.14 kPa·min·L⁻¹; ratio = 0.14 / 0.26 ≈ 0.54.",
-    "de": "R Ruhe = 1,3 / 5 = 0,26 kPa·min·L⁻¹; R Belastung = 2,1 / 15 = 0,14 kPa·min·L⁻¹; Verhältnis = 0,14 / 0,26 ≈ 0,54."
+    "fr": "R repos = 1,3 / 5 = 0,26 kPa·min·L⁻¹ ; R effort = {P2} / 15 = {=P2/15} kPa·min·L⁻¹ ; rapport = {=P2/15} / 0,26 ≈ {=P2/15/0.26}.",
+    "en": "R rest = 1.3 / 5 = 0.26 kPa·min·L⁻¹; R exercise = {P2} / 15 = {=P2/15} kPa·min·L⁻¹; ratio = {=P2/15} / 0.26 ≈ {=P2/15/0.26}.",
+    "de": "R Ruhe = 1,3 / 5 = 0,26 kPa·min·L⁻¹; R Belastung = {P2} / 15 = {=P2/15} kPa·min·L⁻¹; Verhältnis = {=P2/15} / 0,26 ≈ {=P2/15/0.26}."
    },
    "explain": {
     "fr": "Le débit triple alors que la pression monte de moins de 1 kPa : la résistance est presque divisée par deux, par recrutement et distension passifs des capillaires. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Flow triples while pressure rises by less than 1 kPa: resistance is almost halved, through passive recruitment and distension of capillaries. Answer derived from the course (no worked answer in the book).",
     "de": "Der Fluss verdreifacht sich, während der Druck um weniger als 1 kPa steigt: Der Widerstand halbiert sich fast, durch passive Rekrutierung und Dehnung der Kapillaren. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P2": {
+      "v": 2.1,
+      "min": 1.8,
+      "max": 2.3,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "P2/15/0.26"
+   }
   },
   {
    "source": "gen",
@@ -3092,24 +3250,58 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Forces de Starling à mi-hauteur du poumon : pression capillaire 1,6 kPa, pression interstitielle −0,5 kPa, pression oncotique plasmatique 3,6 kPa, pression oncotique interstitielle 2,2 kPa. Quelle est la pression nette de filtration (kPa) ?",
-    "en": "Starling forces at mid-lung height: capillary pressure 1.6 kPa, interstitial pressure −0.5 kPa, plasma oncotic pressure 3.6 kPa, interstitial oncotic pressure 2.2 kPa. What is the net filtration pressure (kPa)?",
-    "de": "Starling-Kräfte auf mittlerer Lungenhöhe: Kapillardruck 1,6 kPa, interstitieller Druck −0,5 kPa, plasmaonkotischer Druck 3,6 kPa, interstitieller onkotischer Druck 2,2 kPa. Wie groß ist der Nettofiltrationsdruck (kPa)?"
+    "fr": "Forces de Starling à mi-hauteur du poumon : pression capillaire {Pc} kPa, pression interstitielle −{Pi} kPa, pression oncotique plasmatique {pp} kPa, pression oncotique interstitielle {pi_} kPa. Quelle est la pression nette de filtration (kPa) ?",
+    "en": "Starling forces at mid-lung height: capillary pressure {Pc} kPa, interstitial pressure −{Pi} kPa, plasma oncotic pressure {pp} kPa, interstitial oncotic pressure {pi_} kPa. What is the net filtration pressure (kPa)?",
+    "de": "Starling-Kräfte auf mittlerer Lungenhöhe: Kapillardruck {Pc} kPa, interstitieller Druck −{Pi} kPa, plasmaonkotischer Druck {pp} kPa, interstitieller onkotischer Druck {pi_} kPa. Wie groß ist der Nettofiltrationsdruck (kPa)?"
    },
    "answer": 0.7,
    "unit": "kPa",
    "tol": 0.03,
    "steps": {
-    "fr": "(Pc − Pi) − (πp − πi) = (1,6 + 0,5) − (3,6 − 2,2) = 2,1 − 1,4 = 0,7 kPa.",
-    "en": "(Pc − Pi) − (πp − πi) = (1.6 + 0.5) − (3.6 − 2.2) = 2.1 − 1.4 = 0.7 kPa.",
-    "de": "(Pc − Pi) − (πp − πi) = (1,6 + 0,5) − (3,6 − 2,2) = 2,1 − 1,4 = 0,7 kPa."
+    "fr": "(Pc − Pi) − (πp − πi) = ({Pc} + {Pi}) − ({pp} − {pi_}) = {=Pc+Pi} − {=pp-pi_} = {=Pc+Pi-pp+pi_} kPa.",
+    "en": "(Pc − Pi) − (πp − πi) = ({Pc} + {Pi}) − ({pp} − {pi_}) = {=Pc+Pi} − {=pp-pi_} = {=Pc+Pi-pp+pi_} kPa.",
+    "de": "(Pc − Pi) − (πp − πi) = ({Pc} + {Pi}) − ({pp} − {pi_}) = {=Pc+Pi} − {=pp-pi_} = {=Pc+Pi-pp+pi_} kPa."
    },
    "explain": {
     "fr": "Le résultat est positif : le bilan pousse un peu de liquide hors des capillaires, que les lymphatiques ramènent. Attention au signe de la pression interstitielle, négative. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "The result is positive: the balance pushes a little fluid out of the capillaries, which the lymphatics return. Mind the sign of the interstitial pressure, which is negative. Answer derived from the course (no worked answer in the book).",
     "de": "Das Ergebnis ist positiv: Die Bilanz drückt etwas Flüssigkeit aus den Kapillaren, die die Lymphgefäße zurückführen. Achte auf das Vorzeichen des interstitiellen Drucks (negativ). Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Pc": {
+      "v": 1.6,
+      "min": 1.2,
+      "max": 2.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "Pi": {
+      "v": 0.5,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.1,
+      "dp": 1
+     },
+     "pp": {
+      "v": 3.6,
+      "min": 3.2,
+      "max": 4.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "pi_": {
+      "v": 2.2,
+      "min": 1.6,
+      "max": 2.6,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "Pc+Pi-(pp-pi_)",
+    "if": "Pc+Pi-(pp-pi_)"
+   }
   },
   {
    "source": "gen",
@@ -3122,24 +3314,35 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Une DLCO de 200 mL·min⁻¹·kPa⁻¹ est mesurée. En appliquant le facteur 1,23, quelle est la capacité de diffusion de l'O₂ (mL·min⁻¹·kPa⁻¹) ?",
-    "en": "A DLCO of 200 mL·min⁻¹·kPa⁻¹ is measured. Applying the factor 1.23, what is the diffusing capacity for O₂ (mL·min⁻¹·kPa⁻¹)?",
-    "de": "Gemessen wird eine DLCO von 200 mL·min⁻¹·kPa⁻¹. Wie groß ist mit dem Faktor 1,23 die Diffusionskapazität für O₂ (mL·min⁻¹·kPa⁻¹)?"
+    "fr": "Une DLCO de {D} mL·min⁻¹·kPa⁻¹ est mesurée. En appliquant le facteur 1,23, quelle est la capacité de diffusion de l'O₂ (mL·min⁻¹·kPa⁻¹) ?",
+    "en": "A DLCO of {D} mL·min⁻¹·kPa⁻¹ is measured. Applying the factor 1.23, what is the diffusing capacity for O₂ (mL·min⁻¹·kPa⁻¹)?",
+    "de": "Gemessen wird eine DLCO von {D} mL·min⁻¹·kPa⁻¹. Wie groß ist mit dem Faktor 1,23 die Diffusionskapazität für O₂ (mL·min⁻¹·kPa⁻¹)?"
    },
    "answer": 246,
    "unit": "mL/min/kPa",
    "tol": 0.01,
    "steps": {
-    "fr": "DLO₂ = 1,23 × DLCO = 1,23 × 200 = 246 mL·min⁻¹·kPa⁻¹.",
-    "en": "DLO₂ = 1.23 × DLCO = 1.23 × 200 = 246 mL·min⁻¹·kPa⁻¹.",
-    "de": "DLO₂ = 1,23 × DLCO = 1,23 × 200 = 246 mL·min⁻¹·kPa⁻¹."
+    "fr": "DLO₂ = 1,23 × DLCO = 1,23 × {D} = {=1.23*D} mL·min⁻¹·kPa⁻¹.",
+    "en": "DLO₂ = 1.23 × DLCO = 1.23 × {D} = {=1.23*D} mL·min⁻¹·kPa⁻¹.",
+    "de": "DLO₂ = 1,23 × DLCO = 1,23 × {D} = {=1.23*D} mL·min⁻¹·kPa⁻¹."
    },
    "explain": {
     "fr": "On mesure avec le CO, puis on convertit : l'O₂ diffuse un peu mieux que le CO. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Measurement is done with CO, then converted: O₂ diffuses slightly better than CO. Answer derived from the course (no worked answer in the book).",
     "de": "Gemessen wird mit CO, dann umgerechnet: O₂ diffundiert etwas besser als CO. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 200,
+      "min": 150,
+      "max": 300,
+      "step": 10
+     }
+    },
+    "expr": "1.23*D"
+   }
   },
   {
    "source": "gen",

@@ -46,7 +46,27 @@ The book file is not in Drive: these units were already audited against it in Ph
 | ☑ | `paces-qcm-08` | 42 → 46 | 7 → 9 | 0:1 · 1:3 · 2:8 · 3:14 · 4:1 |
 | ☑ | `paces-qcm-09` | 68 → 71 | 10 → 12 | 0:1 · 1:2 · 2:24 · 3:5 · 4:1 |
 
+## Batch 4 — physiology book: calculations with fresh numbers
+
+The 10 physiology units with the most fixed-number calculations. 105 calcs now draw new numbers each attempt; 7 were left fixed on purpose (constants, or numbers given in words). No answer key changed. Details per item (variables, ranges, conditions) in `audit/c1/batch-4-physiology-calcs.md`.
+
+| | Document | | Calcs | With fresh numbers |
+|---|---|---|---|---|
+| ☑ | `physio-47` | Bilan énergétique et contrôle du métabolisme | 14 | 13 |
+| ☑ | `physio-05` | Les fonctions de transport de la membrane plasmique | 14 | 14 |
+| ☑ | `physio-02` | Concepts clés en chimie | 14 | 13 |
+| ☑ | `physio-39` | Le système rénal | 13 | 13 |
+| ☑ | `physio-41` | Équilibre acidobasique | 12 | 12 |
+| ☑ | `physio-33` | La mécanique ventilatoire | 11 | 10 |
+| ☑ | `physio-34` | Ventilation alvéolaire et échanges gazeux entre les alvéoles et le sang | 10 | 10 |
+| ☑ | `physio-03` | La composition chimique du corps | 10 | 6 |
+| ☑ | `physio-28` | Le cœur | 9 | 9 |
+| ☑ | `physio-25` | Les propriétés du sang | 9 | 9 |
+
 ## Later batches (proposed order)
 
-- Physiology book units: convert the calculations to fresh numbers (most of the ~1,200 fixed-number calcs), ~10 units per batch.
+Fixed-number calculations left: 1,083 of 1,225. Most are in the physics book units (476), then physiology (170), biochemistry (139), chemistry (90) and biostatistics (68).
+
+- Physics: `paces-qcm-20/21` (UE3 solutions and mock exams, 51 calcs), then `biophysique-01/02/03/05/06` (fluid compartments, water–sodium balance, acid–base, diffusion: 98 calcs), ~6 units per batch.
+- Remaining physiology units (8 or fewer calcs each).
 - The other course documents, subject by subject, starting with those that have the fewest official QCMs.

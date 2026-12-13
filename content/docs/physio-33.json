@@ -2077,19 +2077,37 @@
     "de": "Das Atemminutenvolumen ist Atemzugvolumen mal Frequenz. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un adulte respire 14 fois par minute avec un volume courant de 0,45 L. Quelle est sa ventilation minute (L·min⁻¹) ?",
-    "en": "An adult breathes 14 times a minute with a tidal volume of 0.45 L. What is the minute ventilation (L·min⁻¹)?",
-    "de": "Ein Erwachsener atmet 14-mal pro Minute mit einem Atemzugvolumen von 0,45 L. Wie groß ist das Atemminutenvolumen (L·min⁻¹)?"
+    "fr": "Un adulte respire {f} fois par minute avec un volume courant de {VT} L. Quelle est sa ventilation minute (L·min⁻¹) ?",
+    "en": "An adult breathes {f} times a minute with a tidal volume of {VT} L. What is the minute ventilation (L·min⁻¹)?",
+    "de": "Ein Erwachsener atmet {f}-mal pro Minute mit einem Atemzugvolumen von {VT} L. Wie groß ist das Atemminutenvolumen (L·min⁻¹)?"
    },
    "answer": 6.3,
    "unit": "L/min",
    "tol": 0.01,
    "steps": {
-    "fr": "V̇E = 0,45 × 14 = 6,3 L·min⁻¹.",
-    "en": "V̇E = 0.45 × 14 = 6.3 L·min⁻¹.",
-    "de": "V̇E = 0,45 × 14 = 6,3 L·min⁻¹."
+    "fr": "V̇E = {VT} × {f} = {=VT*f} L·min⁻¹.",
+    "en": "V̇E = {VT} × {f} = {=VT*f} L·min⁻¹.",
+    "de": "V̇E = {VT} × {f} = {=VT*f} L·min⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 14,
+      "min": 10,
+      "max": 20,
+      "step": 1
+     },
+     "VT": {
+      "v": 0.45,
+      "min": 0.35,
+      "max": 0.7,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "VT*f"
+   }
   },
   {
    "id": "physio-33-0002",
@@ -2236,19 +2254,38 @@
     "de": "Die VC ist der mobilisierbare Teil der TLC. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "CPT = 6,2 L et VR = 1,4 L. Quelle est la capacité vitale (L) ?",
-    "en": "TLC = 6.2 L and RV = 1.4 L. What is the vital capacity (L)?",
-    "de": "TLC = 6,2 L und RV = 1,4 L. Wie groß ist die Vitalkapazität (L)?"
+    "fr": "CPT = {C} L et VR = {R} L. Quelle est la capacité vitale (L) ?",
+    "en": "TLC = {C} L and RV = {R} L. What is the vital capacity (L)?",
+    "de": "TLC = {C} L und RV = {R} L. Wie groß ist die Vitalkapazität (L)?"
    },
    "answer": 4.8,
    "unit": "L",
    "tol": 0.01,
    "steps": {
-    "fr": "CV = CPT − VR = 6,2 − 1,4 = 4,8 L.",
-    "en": "VC = TLC − RV = 6.2 − 1.4 = 4.8 L.",
-    "de": "VC = TLC − RV = 6,2 − 1,4 = 4,8 L."
+    "fr": "CV = CPT − VR = {C} − {R} = {=C-R} L.",
+    "en": "VC = TLC − RV = {C} − {R} = {=C-R} L.",
+    "de": "VC = TLC − RV = {C} − {R} = {=C-R} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 6.2,
+      "min": 4.5,
+      "max": 7.5,
+      "step": 0.1,
+      "dp": 1
+     },
+     "R": {
+      "v": 1.4,
+      "min": 1.0,
+      "max": 2.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "C-R"
+   }
   },
   {
    "id": "physio-33-0005",
@@ -2590,19 +2627,31 @@
     "de": "PL ist stets positiv; am größten bei stärkster Dehnung der Lunge. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "En fin d'inspiration, PA = 0 et Ppl = −0,9 kPa. Quelle est la pression transpulmonaire (kPa) ?",
-    "en": "At end-inspiration PA = 0 and Ppl = −0.9 kPa. What is the transpulmonary pressure (kPa)?",
-    "de": "Am Ende der Inspiration ist PA = 0 und Ppl = −0,9 kPa. Wie hoch ist der transpulmonale Druck (kPa)?"
+    "fr": "En fin d'inspiration, PA = 0 et Ppl = −{p} kPa. Quelle est la pression transpulmonaire (kPa) ?",
+    "en": "At end-inspiration PA = 0 and Ppl = −{p} kPa. What is the transpulmonary pressure (kPa)?",
+    "de": "Am Ende der Inspiration ist PA = 0 und Ppl = −{p} kPa. Wie hoch ist der transpulmonale Druck (kPa)?"
    },
    "answer": 0.9,
    "unit": "kPa",
    "tol": 0.01,
    "steps": {
-    "fr": "PL = PA − Ppl = 0 − (−0,9) = +0,9 kPa.",
-    "en": "PL = PA − Ppl = 0 − (−0.9) = +0.9 kPa.",
-    "de": "PL = PA − Ppl = 0 − (−0,9) = +0,9 kPa."
+    "fr": "PL = PA − Ppl = 0 − (−{p}) = +{p} kPa.",
+    "en": "PL = PA − Ppl = 0 − (−{p}) = +{p} kPa.",
+    "de": "PL = PA − Ppl = 0 − (−{p}) = +{p} kPa."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "p": {
+      "v": 0.9,
+      "min": 0.3,
+      "max": 1.2,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "p"
+   }
   },
   {
    "id": "physio-33-0012",
@@ -2620,19 +2669,39 @@
     "de": "Nahe am Normalwert (~1 L·kPa⁻¹). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une baisse de Ppl de 0,4 kPa fait entrer 0,5 L. Quelle est la compliance (L·kPa⁻¹) ?",
-    "en": "A 0.4 kPa fall in Ppl brings in 0.5 L. What is the compliance (L·kPa⁻¹)?",
-    "de": "Ein Abfall von Ppl um 0,4 kPa lässt 0,5 L einströmen. Wie groß ist die Compliance (L·kPa⁻¹)?"
+    "fr": "Une baisse de Ppl de {dP} kPa fait entrer {dV} L. Quelle est la compliance (L·kPa⁻¹) ?",
+    "en": "A {dP} kPa fall in Ppl brings in {dV} L. What is the compliance (L·kPa⁻¹)?",
+    "de": "Ein Abfall von Ppl um {dP} kPa lässt {dV} L einströmen. Wie groß ist die Compliance (L·kPa⁻¹)?"
    },
    "answer": 1.25,
    "unit": "L/kPa",
    "tol": 0.01,
    "steps": {
-    "fr": "C = ΔV/ΔP = 0,5/0,4 = 1,25 L·kPa⁻¹.",
-    "en": "C = ΔV/ΔP = 0.5/0.4 = 1.25 L·kPa⁻¹.",
-    "de": "C = ΔV/ΔP = 0,5/0,4 = 1,25 L·kPa⁻¹."
+    "fr": "C = ΔV/ΔP = {dV}/{dP} = {=dV/dP} L·kPa⁻¹.",
+    "en": "C = ΔV/ΔP = {dV}/{dP} = {=dV/dP} L·kPa⁻¹.",
+    "de": "C = ΔV/ΔP = {dV}/{dP} = {=dV/dP} L·kPa⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "dP": {
+      "v": 0.4,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.05,
+      "dp": 2
+     },
+     "dV": {
+      "v": 0.5,
+      "min": 0.3,
+      "max": 1.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "dV/dP",
+    "if": "(dV/dP-0.7)*(1.6-dV/dP)"
+   }
   },
   {
    "id": "physio-33-0013",
@@ -2891,19 +2960,38 @@
     "de": "Atemarbeit ist Druck × Volumen (Fläche des Diagramms). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Le thorax se gonfle de 0,6 L pendant que la pression baisse en moyenne de 0,5 kPa. Quel travail (J) a été fourni ? (1 kPa × 1 L = 1 J)",
-    "en": "The chest inflates by 0.6 L while pressure falls by 0.5 kPa on average. How much work (J) was done? (1 kPa × 1 L = 1 J)",
-    "de": "Der Thorax füllt sich um 0,6 L, während der Druck im Mittel um 0,5 kPa sinkt. Welche Arbeit (J) wurde geleistet? (1 kPa × 1 L = 1 J)"
+    "fr": "Le thorax se gonfle de {dV} L pendant que la pression baisse en moyenne de {dP} kPa. Quel travail (J) a été fourni ? (1 kPa × 1 L = 1 J)",
+    "en": "The chest inflates by {dV} L while pressure falls by {dP} kPa on average. How much work (J) was done? (1 kPa × 1 L = 1 J)",
+    "de": "Der Thorax füllt sich um {dV} L, während der Druck im Mittel um {dP} kPa sinkt. Welche Arbeit (J) wurde geleistet? (1 kPa × 1 L = 1 J)"
    },
    "answer": 0.3,
    "unit": "J",
    "tol": 0.02,
    "steps": {
-    "fr": "W = ΔP × ΔV = 0,5 kPa × 0,6 L = 0,3 J.",
-    "en": "W = ΔP × ΔV = 0.5 kPa × 0.6 L = 0.3 J.",
-    "de": "W = ΔP × ΔV = 0,5 kPa × 0,6 L = 0,3 J."
+    "fr": "W = ΔP × ΔV = {dP} kPa × {dV} L = {=dV*dP} J.",
+    "en": "W = ΔP × ΔV = {dP} kPa × {dV} L = {=dV*dP} J.",
+    "de": "W = ΔP × ΔV = {dP} kPa × {dV} L = {=dV*dP} J."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "dV": {
+      "v": 0.6,
+      "min": 0.3,
+      "max": 1.2,
+      "step": 0.1,
+      "dp": 1
+     },
+     "dP": {
+      "v": 0.5,
+      "min": 0.2,
+      "max": 1.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "dV*dP"
+   }
   },
   {
    "id": "physio-33-0018",
@@ -2943,19 +3031,36 @@
     "de": "Ohne Surfactant wären diese Drücke weit höher als die tatsächlich beobachteten (< 1 kPa). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Loi de Laplace : alvéole de rayon 40 μm tapissée d'un liquide de tension 50 mN·m⁻¹. Quelle pression (kPa) faut-il pour la garder ouverte ?",
-    "en": "Laplace's law: alveolus of radius 40 μm lined by fluid with tension 50 mN·m⁻¹. What pressure (kPa) keeps it open?",
-    "de": "Laplace-Gesetz: Alveole mit Radius 40 μm, ausgekleidet mit Flüssigkeit der Spannung 50 mN·m⁻¹. Welcher Druck (kPa) hält sie offen?"
+    "fr": "Loi de Laplace : alvéole de rayon {r} μm tapissée d'un liquide de tension {Tn} mN·m⁻¹. Quelle pression (kPa) faut-il pour la garder ouverte ?",
+    "en": "Laplace's law: alveolus of radius {r} μm lined by fluid with tension {Tn} mN·m⁻¹. What pressure (kPa) keeps it open?",
+    "de": "Laplace-Gesetz: Alveole mit Radius {r} μm, ausgekleidet mit Flüssigkeit der Spannung {Tn} mN·m⁻¹. Welcher Druck (kPa) hält sie offen?"
    },
    "answer": 2.5,
    "unit": "kPa",
    "tol": 0.02,
    "steps": {
-    "fr": "P = 2T/r = 2 × 0,050/(40 × 10⁻⁶) = 2 500 Pa = 2,5 kPa.",
-    "en": "P = 2T/r = 2 × 0.050/(40 × 10⁻⁶) = 2500 Pa = 2.5 kPa.",
-    "de": "P = 2T/r = 2 × 0,050/(40 × 10⁻⁶) = 2500 Pa = 2,5 kPa."
+    "fr": "P = 2T/r = 2 × {=Tn/1000}/({r} × 10⁻⁶) = {=2000*Tn/r} Pa = {=2*Tn/r} kPa.",
+    "en": "P = 2T/r = 2 × {=Tn/1000}/({r} × 10⁻⁶) = {=2000*Tn/r} Pa = {=2*Tn/r} kPa.",
+    "de": "P = 2T/r = 2 × {=Tn/1000}/({r} × 10⁻⁶) = {=2000*Tn/r} Pa = {=2*Tn/r} kPa."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "r": {
+      "v": 40,
+      "min": 30,
+      "max": 80,
+      "step": 5
+     },
+     "Tn": {
+      "v": 50,
+      "min": 40,
+      "max": 70,
+      "step": 5
+     }
+    },
+    "expr": "2*Tn/r"
+   }
   },
   {
    "id": "physio-33-0020",
@@ -3075,19 +3180,39 @@
     "de": "Weit unter den bei Jungen erwarteten ~85 %: obstruktives Muster. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une patiente a une CVF de 3,2 L et expire 1,6 L en une seconde. Quel est son rapport VEMS/CVF (%) ?",
-    "en": "A patient has an FVC of 3.2 L and exhales 1.6 L in one second. What is her FEV₁/FVC ratio (%)?",
-    "de": "Eine Patientin hat eine FVC von 3,2 L und atmet in einer Sekunde 1,6 L aus. Wie hoch ist ihr FEV₁/FVC-Verhältnis (%)?"
+    "fr": "Une patiente a une CVF de {C} L et expire {Vs} L en une seconde. Quel est son rapport VEMS/CVF (%) ?",
+    "en": "A patient has an FVC of {C} L and exhales {Vs} L in one second. What is her FEV₁/FVC ratio (%)?",
+    "de": "Eine Patientin hat eine FVC von {C} L und atmet in einer Sekunde {Vs} L aus. Wie hoch ist ihr FEV₁/FVC-Verhältnis (%)?"
    },
    "answer": 50,
    "unit": "%",
    "tol": 0.01,
    "steps": {
-    "fr": "1,6/3,2 = 0,50 = 50 %.",
-    "en": "1.6/3.2 = 0.50 = 50 %.",
-    "de": "1,6/3,2 = 0,50 = 50 %."
+    "fr": "{Vs}/{C} = {=Vs/C} = {=100*Vs/C} %.",
+    "en": "{Vs}/{C} = {=Vs/C} = {=100*Vs/C} %.",
+    "de": "{Vs}/{C} = {=Vs/C} = {=100*Vs/C} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 3.2,
+      "min": 2.5,
+      "max": 5.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "Vs": {
+      "v": 1.6,
+      "min": 1.0,
+      "max": 4.5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "100*Vs/C",
+    "if": "(0.65-Vs/C)*(Vs/C-0.3)"
+   }
   },
   {
    "id": "physio-33-0023",
@@ -3255,19 +3380,39 @@
     "de": "Verschlussvolumen = Verschlusskapazität − RV. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Capacité de fermeture = 2,6 L, VR = 1,8 L. Quel est le volume de fermeture (L) ?",
-    "en": "Closing capacity = 2.6 L, RV = 1.8 L. What is the closing volume (L)?",
-    "de": "Verschlusskapazität = 2,6 L, RV = 1,8 L. Wie groß ist das Verschlussvolumen (L)?"
+    "fr": "Capacité de fermeture = {CF} L, VR = {R} L. Quel est le volume de fermeture (L) ?",
+    "en": "Closing capacity = {CF} L, RV = {R} L. What is the closing volume (L)?",
+    "de": "Verschlusskapazität = {CF} L, RV = {R} L. Wie groß ist das Verschlussvolumen (L)?"
    },
    "answer": 0.8,
    "unit": "L",
    "tol": 0.01,
    "steps": {
-    "fr": "Volume de fermeture = 2,6 − 1,8 = 0,8 L.",
-    "en": "Closing volume = 2.6 − 1.8 = 0.8 L.",
-    "de": "Verschlussvolumen = 2,6 − 1,8 = 0,8 L."
+    "fr": "Volume de fermeture = {CF} − {R} = {=CF-R} L.",
+    "en": "Closing volume = {CF} − {R} = {=CF-R} L.",
+    "de": "Verschlussvolumen = {CF} − {R} = {=CF-R} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "CF": {
+      "v": 2.6,
+      "min": 2.0,
+      "max": 3.5,
+      "step": 0.1,
+      "dp": 1
+     },
+     "R": {
+      "v": 1.8,
+      "min": 1.2,
+      "max": 2.4,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "CF-R",
+    "if": "CF-R"
+   }
   },
   {
    "id": "physio-33-0026",
@@ -3586,17 +3731,43 @@
    },
    "derived": true,
    "prompt": {
-    "fr": "Chez un sujet : VT = 0,6 L, VRI = 2,7 L, et la dilution de l'hélium donne CRF = 2,5 L. Quelle est sa capacité pulmonaire totale (L) ?",
-    "en": "In a subject: VT = 0.6 L, IRV = 2.7 L, and helium dilution gives FRC = 2.5 L. What is the total lung capacity (L)?",
-    "de": "Bei einer Person: VT = 0,6 L, IRV = 2,7 L, die Heliumverdünnung ergibt FRC = 2,5 L. Wie groß ist die totale Lungenkapazität (L)?"
+    "fr": "Chez un sujet : VT = {VT} L, VRI = {VRI} L, et la dilution de l'hélium donne CRF = {CRF} L. Quelle est sa capacité pulmonaire totale (L) ?",
+    "en": "In a subject: VT = {VT} L, IRV = {VRI} L, and helium dilution gives FRC = {CRF} L. What is the total lung capacity (L)?",
+    "de": "Bei einer Person: VT = {VT} L, IRV = {VRI} L, die Heliumverdünnung ergibt FRC = {CRF} L. Wie groß ist die totale Lungenkapazität (L)?"
    },
    "answer": 5.8,
    "unit": "L",
    "tol": 0.01,
    "steps": {
-    "fr": "CI = VT + VRI = 0,6 + 2,7 = 3,3 L ; CPT = CRF + CI = 2,5 + 3,3 = 5,8 L.",
-    "en": "IC = VT + IRV = 0.6 + 2.7 = 3.3 L; TLC = FRC + IC = 2.5 + 3.3 = 5.8 L.",
-    "de": "IC = VT + IRV = 0,6 + 2,7 = 3,3 L; TLC = FRC + IC = 2,5 + 3,3 = 5,8 L."
+    "fr": "CI = VT + VRI = {VT} + {VRI} = {=VT+VRI} L ; CPT = CRF + CI = {CRF} + {=VT+VRI} = {=VT+VRI+CRF} L.",
+    "en": "IC = VT + IRV = {VT} + {VRI} = {=VT+VRI} L; TLC = FRC + IC = {CRF} + {=VT+VRI} = {=VT+VRI+CRF} L.",
+    "de": "IC = VT + IRV = {VT} + {VRI} = {=VT+VRI} L; TLC = FRC + IC = {CRF} + {=VT+VRI} = {=VT+VRI+CRF} L."
+   },
+   "gen": {
+    "vars": {
+     "VT": {
+      "v": 0.6,
+      "min": 0.4,
+      "max": 0.8,
+      "step": 0.1,
+      "dp": 1
+     },
+     "VRI": {
+      "v": 2.7,
+      "min": 1.8,
+      "max": 3.2,
+      "step": 0.1,
+      "dp": 1
+     },
+     "CRF": {
+      "v": 2.5,
+      "min": 1.8,
+      "max": 3.5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "VT+VRI+CRF"
    }
   },
   {

@@ -3060,24 +3060,35 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Une mole de glucose pèse 180 g ; 36 g en sont le cinquième. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "One mole of glucose weighs 180 g; 36 g is one fifth of it. Answer derived from the course (no worked answer in the book).",
-    "de": "Ein Mol Glukose wiegt 180 g; 36 g sind ein Fünftel davon. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
+    "fr": "Une mole de glucose pèse 180 g ; il suffit de diviser la masse par 180. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "One mole of glucose weighs 180 g; just divide the mass by 180. Answer derived from the course (no worked answer in the book).",
+    "de": "Ein Mol Glukose wiegt 180 g; man teilt also die Masse durch 180. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Combien de moles représentent 36 g de glucose (Mr = 180) ?",
-    "en": "How many moles are 36 g of glucose (Mr = 180)?",
-    "de": "Wie viele Mol sind 36 g Glukose (Mr = 180)?"
+    "fr": "Combien de moles représentent {m} g de glucose (Mr = 180) ?",
+    "en": "How many moles are {m} g of glucose (Mr = 180)?",
+    "de": "Wie viele Mol sind {m} g Glukose (Mr = 180)?"
    },
    "answer": 0.2,
    "unit": "mol",
    "tol": 0.02,
    "steps": {
-    "fr": "n = 36 ÷ 180 = 0,2 mol.",
-    "en": "n = 36 ÷ 180 = 0.2 mol.",
-    "de": "n = 36 ÷ 180 = 0,2 mol."
+    "fr": "n = {m} ÷ 180 = {=m/180} mol.",
+    "en": "n = {m} ÷ 180 = {=m/180} mol.",
+    "de": "n = {m} ÷ 180 = {=m/180} mol."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 36,
+      "min": 9,
+      "max": 90,
+      "step": 9
+     }
+    },
+    "expr": "m/180"
+   }
   },
   {
    "id": "physio-02-0016",
@@ -3176,19 +3187,30 @@
     "de": "Zuerst auf den Liter umrechnen, dann durch Mr teilen. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une glycémie mesurée vaut 99 mg/dL. Exprimez-la en mmol/L (Mr glucose = 180).",
-    "en": "A measured blood glucose is 99 mg/dL. Express it in mmol/L (Mr glucose = 180).",
-    "de": "Ein gemessener Blutzucker beträgt 99 mg/dL. Geben Sie ihn in mmol/L an (Mr Glukose = 180)."
+    "fr": "Une glycémie mesurée vaut {g} mg/dL. Exprimez-la en mmol/L (Mr glucose = 180).",
+    "en": "A measured blood glucose is {g} mg/dL. Express it in mmol/L (Mr glucose = 180).",
+    "de": "Ein gemessener Blutzucker beträgt {g} mg/dL. Geben Sie ihn in mmol/L an (Mr Glukose = 180)."
    },
    "answer": 5.5,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "99 mg/dL = 990 mg/L = 0,99 g/L ; 0,99 ÷ 180 = 0,0055 mol/L = 5,5 mmol/L.",
-    "en": "99 mg/dL = 990 mg/L = 0.99 g/L; 0.99 ÷ 180 = 0.0055 mol/L = 5.5 mmol/L.",
-    "de": "99 mg/dL = 990 mg/L = 0,99 g/L; 0,99 ÷ 180 = 0,0055 mol/L = 5,5 mmol/L."
+    "fr": "{g} mg/dL = {=g*10} mg/L = {=g/100} g/L ; {=g/100} ÷ 180 = {=g/18000} mol/L = {=g/18} mmol/L.",
+    "en": "{g} mg/dL = {=g*10} mg/L = {=g/100} g/L; {=g/100} ÷ 180 = {=g/18000} mol/L = {=g/18} mmol/L.",
+    "de": "{g} mg/dL = {=g*10} mg/L = {=g/100} g/L; {=g/100} ÷ 180 = {=g/18000} mol/L = {=g/18} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 99,
+      "min": 70,
+      "max": 200,
+      "step": 1
+     }
+    },
+    "expr": "g/18"
+   }
   },
   {
    "id": "physio-02-0018",
@@ -3206,19 +3228,36 @@
     "de": "Masse für 1 L = Konzentration × Mr; dann mit dem Literbruchteil multiplizieren. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Quelle masse de KCl (Mr = 74,6) faut-il pour préparer 200 mL d’une solution à 40 mmol/L ? (réponse en g)",
-    "en": "What mass of KCl (Mr = 74.6) is needed to make 200 mL of a 40 mmol/L solution? (answer in g)",
-    "de": "Welche Masse KCl (Mr = 74,6) braucht man für 200 mL einer 40 mmol/L-Lösung? (Antwort in g)"
+    "fr": "Quelle masse de KCl (Mr = 74,6) faut-il pour préparer {Vm} mL d’une solution à {c} mmol/L ? (réponse en g)",
+    "en": "What mass of KCl (Mr = 74.6) is needed to make {Vm} mL of a {c} mmol/L solution? (answer in g)",
+    "de": "Welche Masse KCl (Mr = 74,6) braucht man für {Vm} mL einer {c} mmol/L-Lösung? (Antwort in g)"
    },
    "answer": 0.597,
    "unit": "g",
    "tol": 0.02,
    "steps": {
-    "fr": "Pour 1 L : 0,040 mol × 74,6 g/mol = 2,984 g. Pour 0,2 L : 2,984 × 0,2 = 0,597 g.",
-    "en": "For 1 L: 0.040 mol × 74.6 g/mol = 2.984 g. For 0.2 L: 2.984 × 0.2 = 0.597 g.",
-    "de": "Für 1 L: 0,040 mol × 74,6 g/mol = 2,984 g. Für 0,2 L: 2,984 × 0,2 = 0,597 g."
+    "fr": "Pour 1 L : {=c/1000} mol × 74,6 g/mol = {=c*0.0746} g. Pour {=Vm/1000} L : {=c*0.0746} × {=Vm/1000} = {=c*0.0746*Vm/1000} g.",
+    "en": "For 1 L: {=c/1000} mol × 74.6 g/mol = {=c*0.0746} g. For {=Vm/1000} L: {=c*0.0746} × {=Vm/1000} = {=c*0.0746*Vm/1000} g.",
+    "de": "Für 1 L: {=c/1000} mol × 74,6 g/mol = {=c*0.0746} g. Für {=Vm/1000} L: {=c*0.0746} × {=Vm/1000} = {=c*0.0746*Vm/1000} g."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vm": {
+      "v": 200,
+      "min": 50,
+      "max": 500,
+      "step": 50
+     },
+     "c": {
+      "v": 40,
+      "min": 10,
+      "max": 100,
+      "step": 5
+     }
+    },
+    "expr": "c*0.0746*Vm/1000"
+   }
   },
   {
    "id": "physio-02-0019",
@@ -3231,24 +3270,36 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "C’est la moitié du sérum salé isotonique à 0,9 % (154 mmol/L). Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "This is half of isotonic 0.9% saline (154 mmol/L). Answer derived from the course (no worked answer in the book).",
-    "de": "Das ist die Hälfte der isotonen 0,9 %-Lösung (154 mmol/L). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
+    "fr": "Repère : le sérum salé isotonique à 0,9 % fait 154 mmol/L. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Benchmark: isotonic 0.9% saline is 154 mmol/L. Answer derived from the course (no worked answer in the book).",
+    "de": "Zum Vergleich: Die isotone 0,9 %-Lösung hat 154 mmol/L. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Quelle est la concentration molaire (en mmol/L) d’une solution de NaCl à 0,45 % (Mr = 58,4) ?",
-    "en": "What is the molar concentration (in mmol/L) of a 0.45% NaCl solution (Mr = 58.4)?",
-    "de": "Wie hoch ist die molare Konzentration (in mmol/L) einer 0,45 %igen NaCl-Lösung (Mr = 58,4)?"
+    "fr": "Quelle est la concentration molaire (en mmol/L) d’une solution de NaCl à {p} % (Mr = 58,4) ?",
+    "en": "What is the molar concentration (in mmol/L) of a {p}% NaCl solution (Mr = 58.4)?",
+    "de": "Wie hoch ist die molare Konzentration (in mmol/L) einer {p} %igen NaCl-Lösung (Mr = 58,4)?"
    },
    "answer": 77,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "0,45 % = 0,45 g/100 mL = 4,5 g/L ; 4,5 ÷ 58,4 = 0,077 mol/L = 77 mmol/L.",
-    "en": "0.45% = 0.45 g/100 mL = 4.5 g/L; 4.5 ÷ 58.4 = 0.077 mol/L = 77 mmol/L.",
-    "de": "0,45 % = 0,45 g/100 mL = 4,5 g/L; 4,5 ÷ 58,4 = 0,077 mol/L = 77 mmol/L."
+    "fr": "{p} % = {p} g/100 mL = {=p*10} g/L ; {=p*10} ÷ 58,4 = {=p*10/58.4} mol/L = {=p*10000/58.4} mmol/L.",
+    "en": "{p}% = {p} g/100 mL = {=p*10} g/L; {=p*10} ÷ 58.4 = {=p*10/58.4} mol/L = {=p*10000/58.4} mmol/L.",
+    "de": "{p} % = {p} g/100 mL = {=p*10} g/L; {=p*10} ÷ 58,4 = {=p*10/58.4} mol/L = {=p*10000/58.4} mmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "p": {
+      "v": 0.45,
+      "min": 0.2,
+      "max": 1.0,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "p*10000/58.4"
+   }
   },
   {
    "id": "physio-02-0020",
@@ -3562,24 +3613,36 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Soit environ deux fois plus qu’à pH 7,4 (≈ 40 nmol/L) : une acidose marquée. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "That is about twice the value at pH 7.4 (≈ 40 nmol/L): a marked acidosis. Answer derived from the course (no worked answer in the book).",
-    "de": "Das ist etwa doppelt so viel wie bei pH 7,4 (≈ 40 nmol/L): eine deutliche Azidose. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
+    "fr": "Soit {=10^(7.4-pH)|2} fois la valeur à pH 7,4 (≈ 40 nmol/L). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "That is {=10^(7.4-pH)|2} times the value at pH 7.4 (≈ 40 nmol/L). Answer derived from the course (no worked answer in the book).",
+    "de": "Das ist das {=10^(7.4-pH)|2}-Fache des Werts bei pH 7,4 (≈ 40 nmol/L). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Le pH d’un sang est de 7,1. Quelle est sa concentration en H⁺, en nmol/L ?",
-    "en": "A blood pH is 7.1. What is its H⁺ concentration, in nmol/L?",
-    "de": "Der pH eines Blutes beträgt 7,1. Wie hoch ist seine H⁺-Konzentration in nmol/L?"
+    "fr": "Le pH d’un sang est de {pH}. Quelle est sa concentration en H⁺, en nmol/L ?",
+    "en": "A blood pH is {pH}. What is its H⁺ concentration, in nmol/L?",
+    "de": "Der pH eines Blutes beträgt {pH}. Wie hoch ist seine H⁺-Konzentration in nmol/L?"
    },
    "answer": 79.4,
    "unit": "nmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "[H⁺] = 10⁻⁷·¹ = 7,94 × 10⁻⁸ mol/L = 79,4 nmol/L.",
-    "en": "[H⁺] = 10⁻⁷·¹ = 7.94 × 10⁻⁸ mol/L = 79.4 nmol/L.",
-    "de": "[H⁺] = 10⁻⁷·¹ = 7,94 × 10⁻⁸ mol/L = 79,4 nmol/L."
+    "fr": "[H⁺] = 10^(−{pH}) = {=10^(8-pH)} × 10⁻⁸ mol/L = {=10^(9-pH)} nmol/L.",
+    "en": "[H⁺] = 10^(−{pH}) = {=10^(8-pH)} × 10⁻⁸ mol/L = {=10^(9-pH)} nmol/L.",
+    "de": "[H⁺] = 10^(−{pH}) = {=10^(8-pH)} × 10⁻⁸ mol/L = {=10^(9-pH)} nmol/L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.1,
+      "min": 6.8,
+      "max": 7.6,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "10^(9-pH)"
+   }
   },
   {
    "id": "physio-02-0027",
@@ -3597,19 +3660,30 @@
     "de": "Dekadischen Logarithmus nehmen und das Vorzeichen umkehren. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une solution contient 4 × 10⁻⁴ mol/L d’ions H⁺. Quel est son pH ?",
-    "en": "A solution contains 4 × 10⁻⁴ mol/L of H⁺ ions. What is its pH?",
-    "de": "Eine Lösung enthält 4 × 10⁻⁴ mol/L H⁺-Ionen. Welchen pH hat sie?"
+    "fr": "Une solution contient {H} × 10⁻⁴ mol/L d’ions H⁺. Quel est son pH ?",
+    "en": "A solution contains {H} × 10⁻⁴ mol/L of H⁺ ions. What is its pH?",
+    "de": "Eine Lösung enthält {H} × 10⁻⁴ mol/L H⁺-Ionen. Welchen pH hat sie?"
    },
    "answer": 3.4,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "pH = −log(4 × 10⁻⁴) = −(0,602 − 4) = 3,40.",
-    "en": "pH = −log(4 × 10⁻⁴) = −(0.602 − 4) = 3.40.",
-    "de": "pH = −log(4 × 10⁻⁴) = −(0,602 − 4) = 3,40."
+    "fr": "pH = −log({H} × 10⁻⁴) = −({=log(H)} − 4) = {=4-log(H)}.",
+    "en": "pH = −log({H} × 10⁻⁴) = −({=log(H)} − 4) = {=4-log(H)}.",
+    "de": "pH = −log({H} × 10⁻⁴) = −({=log(H)} − 4) = {=4-log(H)}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "H": {
+      "v": 4,
+      "min": 1,
+      "max": 9,
+      "step": 0.5
+     }
+    },
+    "expr": "4-log(H)"
+   }
   },
   {
    "id": "physio-02-0028",
@@ -3627,19 +3701,39 @@
     "de": "Jede pH-Einheit multipliziert oder teilt [H⁺] durch 10. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Deux urines ont des pH de 5,0 et 7,0. Par quel facteur leurs concentrations en H⁺ diffèrent-elles ?",
-    "en": "Two urine samples have pH 5.0 and 7.0. By what factor do their H⁺ concentrations differ?",
-    "de": "Zwei Urinproben haben pH 5,0 und 7,0. Um welchen Faktor unterscheiden sich ihre H⁺-Konzentrationen?"
+    "fr": "Deux urines ont des pH de {a} et {b}. Par quel facteur leurs concentrations en H⁺ diffèrent-elles ?",
+    "en": "Two urine samples have pH {a} and {b}. By what factor do their H⁺ concentrations differ?",
+    "de": "Zwei Urinproben haben pH {a} und {b}. Um welchen Faktor unterscheiden sich ihre H⁺-Konzentrationen?"
    },
    "answer": 100,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "Différence de 2 unités de pH → facteur 10² = 100.",
-    "en": "A difference of 2 pH units → factor 10² = 100.",
-    "de": "Unterschied von 2 pH-Einheiten → Faktor 10² = 100."
+    "fr": "Différence de {=b-a} unités de pH → facteur 10^{=b-a} = {=10^(b-a)}.",
+    "en": "A difference of {=b-a} pH units → factor 10^{=b-a} = {=10^(b-a)}.",
+    "de": "Unterschied von {=b-a} pH-Einheiten → Faktor 10^{=b-a} = {=10^(b-a)}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 5.0,
+      "min": 4.5,
+      "max": 6.5,
+      "step": 0.5,
+      "dp": 1
+     },
+     "b": {
+      "v": 7.0,
+      "min": 6.5,
+      "max": 8.0,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "10^(b-a)",
+    "if": "b-a"
+   }
   },
   {
    "id": "physio-02-0029",
@@ -3865,19 +3959,30 @@
     "de": "Konzentration mit der Zahl freigesetzter Ionen multiplizieren. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Quelle est l’osmolalité théorique d’une solution de CaCl₂ à 50 mmol/kg d’eau (dissociation complète) ?",
-    "en": "What is the theoretical osmolality of a 50 mmol/kg CaCl₂ solution (complete dissociation)?",
-    "de": "Wie hoch ist die theoretische Osmolalität einer CaCl₂-Lösung mit 50 mmol/kg Wasser (vollständige Dissoziation)?"
+    "fr": "Quelle est l’osmolalité théorique d’une solution de CaCl₂ à {c} mmol/kg d’eau (dissociation complète) ?",
+    "en": "What is the theoretical osmolality of a {c} mmol/kg CaCl₂ solution (complete dissociation)?",
+    "de": "Wie hoch ist die theoretische Osmolalität einer CaCl₂-Lösung mit {c} mmol/kg Wasser (vollständige Dissoziation)?"
    },
    "answer": 150,
    "unit": "mOsmol/kg",
    "tol": 0.01,
    "steps": {
-    "fr": "CaCl₂ → Ca²⁺ + 2 Cl⁻ : 3 particules ; 50 × 3 = 150 mOsmol/kg.",
-    "en": "CaCl₂ → Ca²⁺ + 2 Cl⁻: 3 particles; 50 × 3 = 150 mOsmol/kg.",
-    "de": "CaCl₂ → Ca²⁺ + 2 Cl⁻: 3 Teilchen; 50 × 3 = 150 mOsmol/kg."
+    "fr": "CaCl₂ → Ca²⁺ + 2 Cl⁻ : 3 particules ; {c} × 3 = {=3*c} mOsmol/kg.",
+    "en": "CaCl₂ → Ca²⁺ + 2 Cl⁻: 3 particles; {c} × 3 = {=3*c} mOsmol/kg.",
+    "de": "CaCl₂ → Ca²⁺ + 2 Cl⁻: 3 Teilchen; {c} × 3 = {=3*c} mOsmol/kg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 50,
+      "min": 10,
+      "max": 100,
+      "step": 5
+     }
+    },
+    "expr": "3*c"
+   }
   },
   {
    "id": "physio-02-0034",
@@ -3895,19 +4000,30 @@
     "de": "Glukose dissoziiert nicht: ein Teilchen pro Molekül. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Calculez la pression osmotique (en kPa) d’une solution de glucose à 100 mmol/L à 310 K (R = 8,31 J·K⁻¹·mol⁻¹).",
-    "en": "Calculate the osmotic pressure (in kPa) of a 100 mmol/L glucose solution at 310 K (R = 8.31 J·K⁻¹·mol⁻¹).",
-    "de": "Berechnen Sie den osmotischen Druck (in kPa) einer Glukoselösung mit 100 mmol/L bei 310 K (R = 8,31 J·K⁻¹·mol⁻¹)."
+    "fr": "Calculez la pression osmotique (en kPa) d’une solution de glucose à {c} mmol/L à 310 K (R = 8,31 J·K⁻¹·mol⁻¹).",
+    "en": "Calculate the osmotic pressure (in kPa) of a {c} mmol/L glucose solution at 310 K (R = 8.31 J·K⁻¹·mol⁻¹).",
+    "de": "Berechnen Sie den osmotischen Druck (in kPa) einer Glukoselösung mit {c} mmol/L bei 310 K (R = 8,31 J·K⁻¹·mol⁻¹)."
    },
    "answer": 257.6,
    "unit": "kPa",
    "tol": 0.02,
    "steps": {
-    "fr": "100 mmol/L = 100 mol/m³ ; π = 100 × 8,31 × 310 = 257 610 Pa ≈ 258 kPa.",
-    "en": "100 mmol/L = 100 mol/m³; π = 100 × 8.31 × 310 = 257,610 Pa ≈ 258 kPa.",
-    "de": "100 mmol/L = 100 mol/m³; π = 100 × 8,31 × 310 = 257 610 Pa ≈ 258 kPa."
+    "fr": "{c} mmol/L = {c} mol/m³ ; π = {c} × 8,31 × 310 = {=c*8.31*310} Pa ≈ {=c*8.31*310/1000} kPa.",
+    "en": "{c} mmol/L = {c} mol/m³; π = {c} × 8.31 × 310 = {=c*8.31*310} Pa ≈ {=c*8.31*310/1000} kPa.",
+    "de": "{c} mmol/L = {c} mol/m³; π = {c} × 8,31 × 310 = {=c*8.31*310} Pa ≈ {=c*8.31*310/1000} kPa."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 100,
+      "min": 50,
+      "max": 300,
+      "step": 10
+     }
+    },
+    "expr": "c*8.31*310/1000"
+   }
   },
   {
    "id": "physio-02-0035",
@@ -4350,17 +4466,40 @@
    },
    "derived": true,
    "prompt": {
-    "fr": "Une solution contient, par kg d’eau, 140 mmol de NaCl, 5 mmol de glucose et 5 mmol d’urée. Quelle est son osmolalité théorique (dissociation complète du NaCl) ?",
-    "en": "A solution contains, per kg of water, 140 mmol NaCl, 5 mmol glucose and 5 mmol urea. What is its theoretical osmolality (complete dissociation of NaCl)?",
-    "de": "Eine Lösung enthält pro kg Wasser 140 mmol NaCl, 5 mmol Glukose und 5 mmol Harnstoff. Wie groß ist ihre theoretische Osmolalität (vollständige Dissoziation von NaCl)?"
+    "fr": "Une solution contient, par kg d’eau, {n} mmol de NaCl, {g} mmol de glucose et {u} mmol d’urée. Quelle est son osmolalité théorique (dissociation complète du NaCl) ?",
+    "en": "A solution contains, per kg of water, {n} mmol NaCl, {g} mmol glucose and {u} mmol urea. What is its theoretical osmolality (complete dissociation of NaCl)?",
+    "de": "Eine Lösung enthält pro kg Wasser {n} mmol NaCl, {g} mmol Glukose und {u} mmol Harnstoff. Wie groß ist ihre theoretische Osmolalität (vollständige Dissoziation von NaCl)?"
    },
    "answer": 290,
    "unit": "mOsmol/kg",
    "tol": 0.01,
    "steps": {
-    "fr": "NaCl : 140 × 2 = 280 ; glucose : 5 ; urée : 5 ; total = 280 + 5 + 5 = 290 mOsmol/kg.",
-    "en": "NaCl: 140 × 2 = 280; glucose: 5; urea: 5; total = 280 + 5 + 5 = 290 mOsmol/kg.",
-    "de": "NaCl: 140 × 2 = 280; Glukose: 5; Harnstoff: 5; Summe = 280 + 5 + 5 = 290 mOsmol/kg."
+    "fr": "NaCl : {n} × 2 = {=2*n} ; glucose : {g} ; urée : {u} ; total = {=2*n} + {g} + {u} = {=2*n+g+u} mOsmol/kg.",
+    "en": "NaCl: {n} × 2 = {=2*n}; glucose: {g}; urea: {u}; total = {=2*n} + {g} + {u} = {=2*n+g+u} mOsmol/kg.",
+    "de": "NaCl: {n} × 2 = {=2*n}; Glukose: {g}; Harnstoff: {u}; Summe = {=2*n} + {g} + {u} = {=2*n+g+u} mOsmol/kg."
+   },
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 140,
+      "min": 130,
+      "max": 150,
+      "step": 1
+     },
+     "g": {
+      "v": 5,
+      "min": 3,
+      "max": 20,
+      "step": 1
+     },
+     "u": {
+      "v": 5,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "2*n+g+u"
    }
   },
   {
@@ -4543,17 +4682,29 @@
    },
    "derived": true,
    "prompt": {
-    "fr": "Combien de molécules contient 0,5 mmol de glucose ? (constante d’Avogadro : 6,022 × 10²³ mol⁻¹)",
-    "en": "How many molecules are there in 0.5 mmol of glucose? (Avogadro constant: 6.022 × 10²³ mol⁻¹)",
-    "de": "Wie viele Moleküle enthalten 0,5 mmol Glukose? (Avogadro-Konstante: 6,022 × 10²³ mol⁻¹)"
+    "fr": "Combien de molécules contient {n} mmol de glucose ? (constante d’Avogadro : 6,022 × 10²³ mol⁻¹)",
+    "en": "How many molecules are there in {n} mmol of glucose? (Avogadro constant: 6.022 × 10²³ mol⁻¹)",
+    "de": "Wie viele Moleküle enthalten {n} mmol Glukose? (Avogadro-Konstante: 6,022 × 10²³ mol⁻¹)"
    },
    "answer": 3.011e+20,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "0,5 mmol = 5 × 10⁻⁴ mol ; 5 × 10⁻⁴ × 6,022 × 10²³ = 3,011 × 10²⁰ molécules.",
-    "en": "0.5 mmol = 5 × 10⁻⁴ mol; 5 × 10⁻⁴ × 6.022 × 10²³ = 3.011 × 10²⁰ molecules.",
-    "de": "0,5 mmol = 5 × 10⁻⁴ mol; 5 × 10⁻⁴ × 6,022 × 10²³ = 3,011 × 10²⁰ Moleküle."
+    "fr": "{n} mmol = {=n/1000} mol ; {=n/1000} × 6,022 × 10²³ = {=n*6.022*10^20} molécules.",
+    "en": "{n} mmol = {=n/1000} mol; {=n/1000} × 6.022 × 10²³ = {=n*6.022*10^20} molecules.",
+    "de": "{n} mmol = {=n/1000} mol; {=n/1000} × 6,022 × 10²³ = {=n*6.022*10^20} Moleküle."
+   },
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 0.5,
+      "min": 0.1,
+      "max": 2.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "n*6.022*10^20"
    }
   },
   {
@@ -4678,17 +4829,29 @@
    },
    "derived": true,
    "prompt": {
-    "fr": "Un liquide contient 34,5 g d’albumine (Mr = 69 000) par kg d’eau. Quelle osmolalité cette protéine apporte-t-elle, en mOsmol/kg ?",
-    "en": "A fluid contains 34.5 g of albumin (Mr = 69,000) per kg of water. What osmolality does this protein contribute, in mOsmol/kg?",
-    "de": "Eine Flüssigkeit enthält 34,5 g Albumin (Mr = 69 000) pro kg Wasser. Welche Osmolalität steuert dieses Protein bei, in mOsmol/kg?"
+    "fr": "Un liquide contient {g} g d’albumine (Mr = 69 000) par kg d’eau. Quelle osmolalité cette protéine apporte-t-elle, en mOsmol/kg ?",
+    "en": "A fluid contains {g} g of albumin (Mr = 69,000) per kg of water. What osmolality does this protein contribute, in mOsmol/kg?",
+    "de": "Eine Flüssigkeit enthält {g} g Albumin (Mr = 69 000) pro kg Wasser. Welche Osmolalität steuert dieses Protein bei, in mOsmol/kg?"
    },
    "answer": 0.5,
    "unit": "mOsmol/kg",
    "tol": 0.02,
    "steps": {
-    "fr": "34,5 ÷ 69 000 = 5 × 10⁻⁴ mol/kg = 0,5 mmol/kg, soit 0,5 mOsmol/kg.",
-    "en": "34.5 ÷ 69,000 = 5 × 10⁻⁴ mol/kg = 0.5 mmol/kg, i.e. 0.5 mOsmol/kg.",
-    "de": "34,5 ÷ 69 000 = 5 × 10⁻⁴ mol/kg = 0,5 mmol/kg, also 0,5 mOsmol/kg."
+    "fr": "{g} ÷ 69 000 = {=g/69000} mol/kg = {=g/69} mmol/kg, soit {=g/69} mOsmol/kg.",
+    "en": "{g} ÷ 69,000 = {=g/69000} mol/kg = {=g/69} mmol/kg, i.e. {=g/69} mOsmol/kg.",
+    "de": "{g} ÷ 69 000 = {=g/69000} mol/kg = {=g/69} mmol/kg, also {=g/69} mOsmol/kg."
+   },
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 34.5,
+      "min": 20,
+      "max": 50,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "g/69"
    }
   }
  ]

@@ -3482,19 +3482,30 @@
     "de": "1 kg Wasser nimmt etwa 1 L ein. Eigenes Zahlenbeispiel, Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un homme adulte pèse 80 kg. En prenant 60 % d’eau totale, quel est son volume d’eau corporelle (en L) ?",
-    "en": "An adult man weighs 80 kg. Taking total water as 60%, what is his body water volume (in L)?",
-    "de": "Ein erwachsener Mann wiegt 80 kg. Bei 60 % Gesamtwasser: wie groß ist sein Körperwasservolumen (in L)?"
+    "fr": "Un homme adulte pèse {m} kg. En prenant 60 % d’eau totale, quel est son volume d’eau corporelle (en L) ?",
+    "en": "An adult man weighs {m} kg. Taking total water as 60%, what is his body water volume (in L)?",
+    "de": "Ein erwachsener Mann wiegt {m} kg. Bei 60 % Gesamtwasser: wie groß ist sein Körperwasservolumen (in L)?"
    },
    "answer": 48,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "0,60 × 80 kg = 48 kg d’eau ≈ 48 L.",
-    "en": "0.60 × 80 kg = 48 kg of water ≈ 48 L.",
-    "de": "0,60 × 80 kg = 48 kg Wasser ≈ 48 L."
+    "fr": "0,60 × {m} kg = {=0.6*m} kg d’eau ≈ {=0.6*m} L.",
+    "en": "0.60 × {m} kg = {=0.6*m} kg of water ≈ {=0.6*m} L.",
+    "de": "0,60 × {m} kg = {=0.6*m} kg Wasser ≈ {=0.6*m} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 80,
+      "min": 50,
+      "max": 110,
+      "step": 1
+     }
+    },
+    "expr": "0.6*m"
+   }
   },
   {
    "id": "physio-03-0005",
@@ -3606,19 +3617,37 @@
     "de": "Volumen = injizierte Menge ÷ Endkonzentration (ohne Verluste). Eigenes Zahlenbeispiel, Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 15 mL d’une solution de bleu Evans à 0,5 % (p/v). Après répartition, le plasma contient 0,025 mg/mL de colorant. Quel est le volume plasmatique (en mL) ?",
-    "en": "15 mL of a 0.5% (w/v) Evans blue solution is injected. After distribution, plasma contains 0.025 mg/mL of dye. What is the plasma volume (in mL)?",
-    "de": "Man injiziert 15 mL einer 0,5 %igen (m/V) Evans-Blau-Lösung. Nach der Verteilung enthält das Plasma 0,025 mg/mL Farbstoff. Wie groß ist das Plasmavolumen (in mL)?"
+    "fr": "On injecte {Vi} mL d’une solution de bleu Evans à 0,5 % (p/v). Après répartition, le plasma contient {C} mg/mL de colorant. Quel est le volume plasmatique (en mL) ?",
+    "en": "{Vi} mL of a 0.5% (w/v) Evans blue solution is injected. After distribution, plasma contains {C} mg/mL of dye. What is the plasma volume (in mL)?",
+    "de": "Man injiziert {Vi} mL einer 0,5 %igen (m/V) Evans-Blau-Lösung. Nach der Verteilung enthält das Plasma {C} mg/mL Farbstoff. Wie groß ist das Plasmavolumen (in mL)?"
    },
    "answer": 3000,
    "unit": "mL",
    "tol": 0.02,
    "steps": {
-    "fr": "0,5 % = 5 mg/mL ; 15 mL × 5 mg/mL = 75 mg injectés. Volume = 75 ÷ 0,025 = 3 000 mL.",
-    "en": "0.5% = 5 mg/mL; 15 mL × 5 mg/mL = 75 mg injected. Volume = 75 ÷ 0.025 = 3,000 mL.",
-    "de": "0,5 % = 5 mg/mL; 15 mL × 5 mg/mL = 75 mg injiziert. Volumen = 75 ÷ 0,025 = 3000 mL."
+    "fr": "0,5 % = 5 mg/mL ; {Vi} mL × 5 mg/mL = {=Vi*5} mg injectés. Volume = {=Vi*5} ÷ {C} = {=Vi*5/C} mL.",
+    "en": "0.5% = 5 mg/mL; {Vi} mL × 5 mg/mL = {=Vi*5} mg injected. Volume = {=Vi*5} ÷ {C} = {=Vi*5/C} mL.",
+    "de": "0,5 % = 5 mg/mL; {Vi} mL × 5 mg/mL = {=Vi*5} mg injiziert. Volumen = {=Vi*5} ÷ {C} = {=Vi*5/C} mL."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vi": {
+      "v": 15,
+      "min": 5,
+      "max": 20,
+      "step": 1
+     },
+     "C": {
+      "v": 0.025,
+      "min": 0.015,
+      "max": 0.04,
+      "step": 0.001,
+      "dp": 3
+     }
+    },
+    "expr": "Vi*5/C"
+   }
   },
   {
    "id": "physio-03-0008",
@@ -3636,19 +3665,45 @@
     "de": "Die ausgeschiedene Menge muss vor dem Teilen abgezogen werden. Eigenes Zahlenbeispiel, Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 2 g d’inuline ; 0,2 g sont excrétés dans l’urine pendant l’équilibration ; la concentration plasmatique finale est de 0,12 mg/mL. Quel est le volume extracellulaire (en L) ?",
-    "en": "2 g of inulin is injected; 0.2 g is excreted in urine during equilibration; the final plasma concentration is 0.12 mg/mL. What is the extracellular volume (in L)?",
-    "de": "Man injiziert 2 g Inulin; 0,2 g werden während der Verteilung mit dem Urin ausgeschieden; die Plasmaendkonzentration beträgt 0,12 mg/mL. Wie groß ist das Extrazellulärvolumen (in L)?"
+    "fr": "On injecte {d} g d’inuline ; {e} g sont excrétés dans l’urine pendant l’équilibration ; la concentration plasmatique finale est de {C} mg/mL. Quel est le volume extracellulaire (en L) ?",
+    "en": "{d} g of inulin is injected; {e} g is excreted in urine during equilibration; the final plasma concentration is {C} mg/mL. What is the extracellular volume (in L)?",
+    "de": "Man injiziert {d} g Inulin; {e} g werden während der Verteilung mit dem Urin ausgeschieden; die Plasmaendkonzentration beträgt {C} mg/mL. Wie groß ist das Extrazellulärvolumen (in L)?"
    },
    "answer": 15,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Quantité restante = 2 000 − 200 = 1 800 mg. Volume = 1 800 ÷ 0,12 = 15 000 mL = 15 L.",
-    "en": "Amount remaining = 2,000 − 200 = 1,800 mg. Volume = 1,800 ÷ 0.12 = 15,000 mL = 15 L.",
-    "de": "Verbleibende Menge = 2000 − 200 = 1800 mg. Volumen = 1800 ÷ 0,12 = 15 000 mL = 15 L."
+    "fr": "Quantité restante = {=d*1000} − {=e*1000} = {=(d-e)*1000} mg. Volume = {=(d-e)*1000} ÷ {C} = {=(d-e)*1000/C} mL = {=(d-e)/C} L.",
+    "en": "Amount remaining = {=d*1000} − {=e*1000} = {=(d-e)*1000} mg. Volume = {=(d-e)*1000} ÷ {C} = {=(d-e)*1000/C} mL = {=(d-e)/C} L.",
+    "de": "Verbleibende Menge = {=d*1000} − {=e*1000} = {=(d-e)*1000} mg. Volumen = {=(d-e)*1000} ÷ {C} = {=(d-e)*1000/C} mL = {=(d-e)/C} L."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 2,
+      "min": 1,
+      "max": 5,
+      "step": 0.5
+     },
+     "e": {
+      "v": 0.2,
+      "min": 0.1,
+      "max": 0.5,
+      "step": 0.05,
+      "dp": 2
+     },
+     "C": {
+      "v": 0.12,
+      "min": 0.08,
+      "max": 0.2,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "(d-e)/C",
+    "if": "d-e"
+   }
   },
   {
    "id": "physio-03-0009",
@@ -3666,19 +3721,43 @@
     "de": "Kompartimente ohne eigenen Marker werden durch Differenz berechnet. Eigenes Zahlenbeispiel, Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "L’eau totale d’un patient, mesurée à l’eau deutérée, est de 40 L ; son volume extracellulaire (inuline) est de 15 L et son volume plasmatique de 3 L. Quel est son volume interstitiel (en L) ?",
-    "en": "A patient’s total water, measured with deuterated water, is 40 L; extracellular volume (inulin) is 15 L and plasma volume 3 L. What is the interstitial volume (in L)?",
-    "de": "Das Gesamtwasser eines Patienten (Deuteriumwasser) beträgt 40 L; das Extrazellulärvolumen (Inulin) 15 L und das Plasmavolumen 3 L. Wie groß ist das interstitielle Volumen (in L)?"
+    "fr": "L’eau totale d’un patient, mesurée à l’eau deutérée, est de {T} L ; son volume extracellulaire (inuline) est de {E} L et son volume plasmatique de {P} L. Quel est son volume interstitiel (en L) ?",
+    "en": "A patient’s total water, measured with deuterated water, is {T} L; extracellular volume (inulin) is {E} L and plasma volume {P} L. What is the interstitial volume (in L)?",
+    "de": "Das Gesamtwasser eines Patienten (Deuteriumwasser) beträgt {T} L; das Extrazellulärvolumen (Inulin) {E} L und das Plasmavolumen {P} L. Wie groß ist das interstitielle Volumen (in L)?"
    },
    "answer": 12,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "Interstitiel = extracellulaire − plasma = 15 − 3 = 12 L (l’intracellulaire vaut 40 − 15 = 25 L).",
-    "en": "Interstitial = extracellular − plasma = 15 − 3 = 12 L (intracellular is 40 − 15 = 25 L).",
-    "de": "Interstitiell = extrazellulär − Plasma = 15 − 3 = 12 L (intrazellulär = 40 − 15 = 25 L)."
+    "fr": "Interstitiel = extracellulaire − plasma = {E} − {P} = {=E-P} L (l’intracellulaire vaut {T} − {E} = {=T-E} L).",
+    "en": "Interstitial = extracellular − plasma = {E} − {P} = {=E-P} L (intracellular is {T} − {E} = {=T-E} L).",
+    "de": "Interstitiell = extrazellulär − Plasma = {E} − {P} = {=E-P} L (intrazellulär = {T} − {E} = {=T-E} L)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "E": {
+      "v": 15,
+      "min": 12,
+      "max": 20,
+      "step": 1
+     },
+     "P": {
+      "v": 3,
+      "min": 2,
+      "max": 4,
+      "step": 0.5
+     },
+     "T": {
+      "v": 40,
+      "min": 30,
+      "max": 50,
+      "step": 1
+     }
+    },
+    "expr": "E-P",
+    "if": "T-E"
+   }
   },
   {
    "id": "physio-03-0010",
@@ -5462,19 +5541,30 @@
     "de": "Jeder Zyklus verdoppelt die Kopienzahl des Ziels. Eigenes Zahlenbeispiel, Antwort aus dem Kurs berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Partant d’une seule molécule d’ADN cible, combien de copies obtient-on idéalement après 12 cycles de PCR ?",
-    "en": "Starting from a single target DNA molecule, how many copies are ideally obtained after 12 PCR cycles?",
-    "de": "Ausgehend von einem einzigen Ziel-DNA-Molekül: wie viele Kopien erhält man idealerweise nach 12 PCR-Zyklen?"
+    "fr": "Partant d’une seule molécule d’ADN cible, combien de copies obtient-on idéalement après {c} cycles de PCR ?",
+    "en": "Starting from a single target DNA molecule, how many copies are ideally obtained after {c} PCR cycles?",
+    "de": "Ausgehend von einem einzigen Ziel-DNA-Molekül: wie viele Kopien erhält man idealerweise nach {c} PCR-Zyklen?"
    },
    "answer": 4096,
    "unit": "copies",
    "tol": 0.01,
    "steps": {
-    "fr": "N = 1 × 2¹² = 4 096.",
-    "en": "N = 1 × 2¹² = 4,096.",
-    "de": "N = 1 × 2¹² = 4096."
+    "fr": "N = 1 × 2^{c} = {=2^c}.",
+    "en": "N = 1 × 2^{c} = {=2^c}.",
+    "de": "N = 1 × 2^{c} = {=2^c}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 12,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "2^c"
+   }
   },
   {
    "id": "physio-03-0042",
@@ -6160,17 +6250,28 @@
    },
    "derived": true,
    "prompt": {
-    "fr": "Une femme adulte pèse 65 kg. En prenant un volume plasmatique égal à 4 % du poids du corps, quel est son volume plasmatique (en L) ?",
-    "en": "An adult woman weighs 65 kg. Taking plasma volume as 4% of body weight, what is her plasma volume (in L)?",
-    "de": "Eine erwachsene Frau wiegt 65 kg. Bei einem Plasmavolumen von 4 % des Körpergewichts: wie groß ist ihr Plasmavolumen (in L)?"
+    "fr": "Une femme adulte pèse {m} kg. En prenant un volume plasmatique égal à 4 % du poids du corps, quel est son volume plasmatique (en L) ?",
+    "en": "An adult woman weighs {m} kg. Taking plasma volume as 4% of body weight, what is her plasma volume (in L)?",
+    "de": "Eine erwachsene Frau wiegt {m} kg. Bei einem Plasmavolumen von 4 % des Körpergewichts: wie groß ist ihr Plasmavolumen (in L)?"
    },
    "answer": 2.6,
    "unit": "L",
    "tol": 0.02,
    "steps": {
-    "fr": "0,04 × 65 kg = 2,6 kg de plasma ≈ 2,6 L.",
-    "en": "0.04 × 65 kg = 2.6 kg of plasma ≈ 2.6 L.",
-    "de": "0,04 × 65 kg = 2,6 kg Plasma ≈ 2,6 L."
+    "fr": "0,04 × {m} kg = {=0.04*m} kg de plasma ≈ {=0.04*m} L.",
+    "en": "0.04 × {m} kg = {=0.04*m} kg of plasma ≈ {=0.04*m} L.",
+    "de": "0,04 × {m} kg = {=0.04*m} kg Plasma ≈ {=0.04*m} L."
+   },
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 65,
+      "min": 45,
+      "max": 90,
+      "step": 1
+     }
+    },
+    "expr": "0.04*m"
    }
   },
   {

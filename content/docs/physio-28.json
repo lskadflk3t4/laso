@@ -4477,19 +4477,37 @@
     "de": "Die Ejektionsfraktion bezieht das ausgeworfene Volumen auf das Ausgangsvolumen (EDV), nicht auf den Rest. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un ventricule a un VTD de 150 ml et un VTS de 60 ml. Calculez sa fraction d'éjection (en %).",
-    "en": "A ventricle has an EDV of 150 ml and an ESV of 60 ml. Calculate its ejection fraction (%).",
-    "de": "Eine Kammer hat ein EDV von 150 ml und ein ESV von 60 ml. Berechne die Ejektionsfraktion (%)."
+    "fr": "Un ventricule a un VTD de {a} ml et un VTS de {b} ml. Calculez sa fraction d'éjection (en %).",
+    "en": "A ventricle has an EDV of {a} ml and an ESV of {b} ml. Calculate its ejection fraction (%).",
+    "de": "Eine Kammer hat ein EDV von {a} ml und ein ESV von {b} ml. Berechne die Ejektionsfraktion (%)."
    },
    "answer": 60,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "VES = 150 − 60 = 90 ml ; FE = 90 / 150 = 0,60 → 60 %.",
-    "en": "SV = 150 − 60 = 90 ml; EF = 90 / 150 = 0.60 → 60%.",
-    "de": "SV = 150 − 60 = 90 ml; EF = 90 / 150 = 0,60 → 60 %."
+    "fr": "VES = {a} − {b} = {=a-b} ml ; FE = {=a-b} / {a} = {=(a-b)/a} → {=100*(a-b)/a} %.",
+    "en": "SV = {a} − {b} = {=a-b} ml; EF = {=a-b} / {a} = {=(a-b)/a} → {=100*(a-b)/a}%.",
+    "de": "SV = {a} − {b} = {=a-b} ml; EF = {=a-b} / {a} = {=(a-b)/a} → {=100*(a-b)/a} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 150,
+      "min": 110,
+      "max": 180,
+      "step": 5
+     },
+     "b": {
+      "v": 60,
+      "min": 30,
+      "max": 90,
+      "step": 5
+     }
+    },
+    "expr": "100*(a-b)/a",
+    "if": "a-b-20"
+   }
   },
   {
    "id": "physio-28-0008",
@@ -4945,19 +4963,36 @@
     "de": "Arbeit ist Druck (Pa) mal Volumen (m³), das ergibt Joule. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Estimez le travail d'éjection (en joules) d'un ventricule qui éjecte 80 ml en élevant sa pression moyenne de 100 mmHg (1 mmHg = 133 Pa ; 1 ml = 10⁻⁶ m³).",
-    "en": "Estimate the stroke work (J) of a ventricle that ejects 80 ml while raising its mean pressure by 100 mmHg (1 mmHg = 133 Pa; 1 ml = 10⁻⁶ m³).",
-    "de": "Schätze die Schlagarbeit (J) einer Kammer, die 80 ml auswirft und ihren mittleren Druck um 100 mmHg erhöht (1 mmHg = 133 Pa; 1 ml = 10⁻⁶ m³)."
+    "fr": "Estimez le travail d'éjection (en joules) d'un ventricule qui éjecte {Vm} ml en élevant sa pression moyenne de {P} mmHg (1 mmHg = 133 Pa ; 1 ml = 10⁻⁶ m³).",
+    "en": "Estimate the stroke work (J) of a ventricle that ejects {Vm} ml while raising its mean pressure by {P} mmHg (1 mmHg = 133 Pa; 1 ml = 10⁻⁶ m³).",
+    "de": "Schätze die Schlagarbeit (J) einer Kammer, die {Vm} ml auswirft und ihren mittleren Druck um {P} mmHg erhöht (1 mmHg = 133 Pa; 1 ml = 10⁻⁶ m³)."
    },
    "answer": 1.064,
    "unit": "J",
    "tol": 0.03,
    "steps": {
-    "fr": "ΔP = 100 × 133 = 13 300 Pa ; V = 80 × 10⁻⁶ m³ ; W = 13 300 × 80 × 10⁻⁶ ≈ 1,06 J.",
-    "en": "ΔP = 100 × 133 = 13,300 Pa; V = 80 × 10⁻⁶ m³; W = 13,300 × 80 × 10⁻⁶ ≈ 1.06 J.",
-    "de": "ΔP = 100 × 133 = 13 300 Pa; V = 80 × 10⁻⁶ m³; W = 13 300 × 80 × 10⁻⁶ ≈ 1,06 J."
+    "fr": "ΔP = {P} × 133 = {=P*133} Pa ; V = {Vm} × 10⁻⁶ m³ ; W = {=P*133} × {Vm} × 10⁻⁶ ≈ {=P*133*Vm/10^6} J.",
+    "en": "ΔP = {P} × 133 = {=P*133} Pa; V = {Vm} × 10⁻⁶ m³; W = {=P*133} × {Vm} × 10⁻⁶ ≈ {=P*133*Vm/10^6} J.",
+    "de": "ΔP = {P} × 133 = {=P*133} Pa; V = {Vm} × 10⁻⁶ m³; W = {=P*133} × {Vm} × 10⁻⁶ ≈ {=P*133*Vm/10^6} J."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vm": {
+      "v": 80,
+      "min": 50,
+      "max": 100,
+      "step": 5
+     },
+     "P": {
+      "v": 100,
+      "min": 80,
+      "max": 140,
+      "step": 5
+     }
+    },
+    "expr": "P*133*Vm/10^6"
+   }
   },
   {
    "id": "physio-28-0017",
@@ -5364,24 +5399,48 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Chaque litre de sang prend 60 ml d'O₂ dans les poumons ; il en faut 5 l par minute pour capter 300 ml. Exemple chiffré original, résolu avec la formule du cours (pas de corrigé dans le livre).",
-    "en": "Each litre of blood picks up 60 ml O₂ in the lungs; 5 l per minute are needed to take up 300 ml. Original numerical example solved with the course formula (no worked answer in the book).",
-    "de": "Jeder Liter Blut nimmt in der Lunge 60 ml O₂ auf; für 300 ml braucht man 5 l pro Minute. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
+    "fr": "Chaque litre de sang prend {=a-v} ml d'O₂ dans les poumons ; il en faut {=O/(a-v)} l par minute pour capter {O} ml. Exemple chiffré original, résolu avec la formule du cours (pas de corrigé dans le livre).",
+    "en": "Each litre of blood picks up {=a-v} ml O₂ in the lungs; {=O/(a-v)} l per minute are needed to take up {O} ml. Original numerical example solved with the course formula (no worked answer in the book).",
+    "de": "Jeder Liter Blut nimmt in der Lunge {=a-v} ml O₂ auf; für {O} ml braucht man {=O/(a-v)} l pro Minute. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sujet consomme 300 ml d'O₂ par minute. Son sang artériel contient 200 ml d'O₂ par litre et son sang veineux mêlé 140 ml par litre. Quel est son débit cardiaque (l·min⁻¹) ?",
-    "en": "A subject consumes 300 ml O₂ per minute. Arterial blood contains 200 ml O₂ per litre and mixed venous blood 140 ml per litre. What is the cardiac output (l·min⁻¹)?",
-    "de": "Eine Person verbraucht 300 ml O₂ pro Minute. Arterielles Blut enthält 200 ml O₂ pro Liter, gemischtvenöses 140 ml pro Liter. Wie hoch ist das HZV (l·min⁻¹)?"
+    "fr": "Un sujet consomme {O} ml d'O₂ par minute. Son sang artériel contient {a} ml d'O₂ par litre et son sang veineux mêlé {v} ml par litre. Quel est son débit cardiaque (l·min⁻¹) ?",
+    "en": "A subject consumes {O} ml O₂ per minute. Arterial blood contains {a} ml O₂ per litre and mixed venous blood {v} ml per litre. What is the cardiac output (l·min⁻¹)?",
+    "de": "Eine Person verbraucht {O} ml O₂ pro Minute. Arterielles Blut enthält {a} ml O₂ pro Liter, gemischtvenöses {v} ml pro Liter. Wie hoch ist das HZV (l·min⁻¹)?"
    },
    "answer": 5,
    "unit": "l/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Différence a–v̄ = 200 − 140 = 60 ml O₂ par litre. DC = 300 / 60 = 5 l·min⁻¹.",
-    "en": "a–v̄ difference = 200 − 140 = 60 ml O₂ per litre. CO = 300 / 60 = 5 l·min⁻¹.",
-    "de": "a–v̄-Differenz = 200 − 140 = 60 ml O₂ pro Liter. HZV = 300 / 60 = 5 l·min⁻¹."
+    "fr": "Différence a–v̄ = {a} − {v} = {=a-v} ml O₂ par litre. DC = {O} / {=a-v} = {=O/(a-v)} l·min⁻¹.",
+    "en": "a–v̄ difference = {a} − {v} = {=a-v} ml O₂ per litre. CO = {O} / {=a-v} = {=O/(a-v)} l·min⁻¹.",
+    "de": "a–v̄-Differenz = {a} − {v} = {=a-v} ml O₂ pro Liter. HZV = {O} / {=a-v} = {=O/(a-v)} l·min⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "O": {
+      "v": 300,
+      "min": 200,
+      "max": 400,
+      "step": 10
+     },
+     "a": {
+      "v": 200,
+      "min": 180,
+      "max": 210,
+      "step": 1
+     },
+     "v": {
+      "v": 140,
+      "min": 120,
+      "max": 160,
+      "step": 2
+     }
+    },
+    "expr": "O/(a-v)",
+    "if": "a-v-20"
+   }
   },
   {
    "id": "physio-28-0025",
@@ -5399,19 +5458,42 @@
     "de": "Der Faktor 60 rechnet in Liter pro Minute um, wenn t in Sekunden angegeben ist. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 10 mg de vert d'indocyanine. La concentration artérielle moyenne pendant le passage est de 4 mg·l⁻¹ et le temps de passage extrapolé de 25 s. Calculez le débit cardiaque (l·min⁻¹).",
-    "en": "10 mg of indocyanine green is injected. Mean arterial concentration during transit is 4 mg·l⁻¹ and the extrapolated transit time is 25 s. Calculate cardiac output (l·min⁻¹).",
-    "de": "Es werden 10 mg Indocyaningrün injiziert. Die mittlere arterielle Konzentration beim Durchgang beträgt 4 mg·l⁻¹, die extrapolierte Durchgangszeit 25 s. Berechne das HZV (l·min⁻¹)."
+    "fr": "On injecte {I} mg de vert d'indocyanine. La concentration artérielle moyenne pendant le passage est de {C} mg·l⁻¹ et le temps de passage extrapolé de {t} s. Calculez le débit cardiaque (l·min⁻¹).",
+    "en": "{I} mg of indocyanine green is injected. Mean arterial concentration during transit is {C} mg·l⁻¹ and the extrapolated transit time is {t} s. Calculate cardiac output (l·min⁻¹).",
+    "de": "Es werden {I} mg Indocyaningrün injiziert. Die mittlere arterielle Konzentration beim Durchgang beträgt {C} mg·l⁻¹, die extrapolierte Durchgangszeit {t} s. Berechne das HZV (l·min⁻¹)."
    },
    "answer": 6,
    "unit": "l/min",
    "tol": 0.02,
    "steps": {
-    "fr": "DC = (10 × 60) / (4 × 25) = 600 / 100 = 6 l·min⁻¹.",
-    "en": "CO = (10 × 60) / (4 × 25) = 600 / 100 = 6 l·min⁻¹.",
-    "de": "HZV = (10 × 60) / (4 × 25) = 600 / 100 = 6 l·min⁻¹."
+    "fr": "DC = ({I} × 60) / ({C} × {t}) = {=I*60} / {=C*t} = {=I*60/(C*t)} l·min⁻¹.",
+    "en": "CO = ({I} × 60) / ({C} × {t}) = {=I*60} / {=C*t} = {=I*60/(C*t)} l·min⁻¹.",
+    "de": "HZV = ({I} × 60) / ({C} × {t}) = {=I*60} / {=C*t} = {=I*60/(C*t)} l·min⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 10,
+      "min": 5,
+      "max": 20,
+      "step": 1
+     },
+     "C": {
+      "v": 4,
+      "min": 2,
+      "max": 8,
+      "step": 1
+     },
+     "t": {
+      "v": 25,
+      "min": 15,
+      "max": 40,
+      "step": 1
+     }
+    },
+    "expr": "I*60/(C*t)"
+   }
   },
   {
    "id": "physio-28-0026",
@@ -5912,19 +5994,42 @@
     "de": "Eine winzige Differenz summiert sich rasch: daher die Bedeutung von Frank-Starling. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Le ventricule droit éjecte 2 % de plus que le gauche, dont le débit est 5 l·min⁻¹. De combien de litres le volume sanguin pulmonaire augmenterait-il en 10 minutes si rien ne compensait ?",
-    "en": "The right ventricle ejects 2% more than the left, whose output is 5 l·min⁻¹. By how many litres would pulmonary blood volume rise in 10 minutes without compensation?",
-    "de": "Der rechte Ventrikel wirft 2 % mehr aus als der linke (5 l·min⁻¹). Um wie viele Liter stiege das Lungenblutvolumen in 10 Minuten ohne Kompensation?"
+    "fr": "Le ventricule droit éjecte {p} % de plus que le gauche, dont le débit est {Q} l·min⁻¹. De combien de litres le volume sanguin pulmonaire augmenterait-il en {t} minutes si rien ne compensait ?",
+    "en": "The right ventricle ejects {p}% more than the left, whose output is {Q} l·min⁻¹. By how many litres would pulmonary blood volume rise in {t} minutes without compensation?",
+    "de": "Der rechte Ventrikel wirft {p} % mehr aus als der linke ({Q} l·min⁻¹). Um wie viele Liter stiege das Lungenblutvolumen in {t} Minuten ohne Kompensation?"
    },
    "answer": 1.0,
    "unit": "l",
    "tol": 0.02,
    "steps": {
-    "fr": "Excès = 2 % × 5 = 0,1 l·min⁻¹ ; en 10 min : 0,1 × 10 = 1 l.",
-    "en": "Excess = 2% × 5 = 0.1 l·min⁻¹; in 10 min: 0.1 × 10 = 1 l.",
-    "de": "Überschuss = 2 % × 5 = 0,1 l·min⁻¹; in 10 min: 0,1 × 10 = 1 l."
+    "fr": "Excès = {p} % × {Q} = {=p*Q/100} l·min⁻¹ ; en {t} min : {=p*Q/100} × {t} = {=p*Q*t/100} l.",
+    "en": "Excess = {p}% × {Q} = {=p*Q/100} l·min⁻¹; in {t} min: {=p*Q/100} × {t} = {=p*Q*t/100} l.",
+    "de": "Überschuss = {p} % × {Q} = {=p*Q/100} l·min⁻¹; in {t} min: {=p*Q/100} × {t} = {=p*Q*t/100} l."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "p": {
+      "v": 2,
+      "min": 1,
+      "max": 5,
+      "step": 1
+     },
+     "Q": {
+      "v": 5,
+      "min": 4,
+      "max": 7,
+      "step": 1
+     },
+     "t": {
+      "v": 10,
+      "min": 5,
+      "max": 30,
+      "step": 5
+     }
+    },
+    "expr": "p*Q*t/100"
+   }
   },
   {
    "id": "physio-28-0035",
@@ -6195,19 +6300,36 @@
     "de": "Gleiches Ruhe-HZV wie bei Durchschnittspersonen, aber mit niedriger Frequenz und großem SV. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sportif au repos a une fréquence de 45 bpm et un VES de 120 ml. Quel est son débit cardiaque (l·min⁻¹) ?",
-    "en": "A resting athlete has a heart rate of 45 bpm and a stroke volume of 120 ml. What is his cardiac output (l·min⁻¹)?",
-    "de": "Ein Sportler hat in Ruhe eine Frequenz von 45/min und ein Schlagvolumen von 120 ml. Wie hoch ist sein HZV (l·min⁻¹)?"
+    "fr": "Un sportif au repos a une fréquence de {f} bpm et un VES de {VS} ml. Quel est son débit cardiaque (l·min⁻¹) ?",
+    "en": "A resting athlete has a heart rate of {f} bpm and a stroke volume of {VS} ml. What is his cardiac output (l·min⁻¹)?",
+    "de": "Ein Sportler hat in Ruhe eine Frequenz von {f}/min und ein Schlagvolumen von {VS} ml. Wie hoch ist sein HZV (l·min⁻¹)?"
    },
    "answer": 5.4,
    "unit": "l/min",
    "tol": 0.02,
    "steps": {
-    "fr": "DC = 45 × 0,120 l = 5,4 l·min⁻¹.",
-    "en": "CO = 45 × 0.120 l = 5.4 l·min⁻¹.",
-    "de": "HZV = 45 × 0,120 l = 5,4 l·min⁻¹."
+    "fr": "DC = {f} × {=VS/1000} l = {=f*VS/1000} l·min⁻¹.",
+    "en": "CO = {f} × {=VS/1000} l = {=f*VS/1000} l·min⁻¹.",
+    "de": "HZV = {f} × {=VS/1000} l = {=f*VS/1000} l·min⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 45,
+      "min": 40,
+      "max": 60,
+      "step": 1
+     },
+     "VS": {
+      "v": 120,
+      "min": 90,
+      "max": 140,
+      "step": 5
+     }
+    },
+    "expr": "f*VS/1000"
+   }
   },
   {
    "id": "physio-28-0040",
@@ -6680,19 +6802,30 @@
     "de": "Zyklusdauer = 60 s geteilt durch Schläge pro Minute. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une fréquence cardiaque est de 75 bpm. Quelle est la durée d'un cycle cardiaque (en s) ?",
-    "en": "Heart rate is 75 bpm. What is the duration of one cardiac cycle (s)?",
-    "de": "Die Herzfrequenz beträgt 75/min. Wie lange dauert ein Herzzyklus (s)?"
+    "fr": "Une fréquence cardiaque est de {f} bpm. Quelle est la durée d'un cycle cardiaque (en s) ?",
+    "en": "Heart rate is {f} bpm. What is the duration of one cardiac cycle (s)?",
+    "de": "Die Herzfrequenz beträgt {f}/min. Wie lange dauert ein Herzzyklus (s)?"
    },
    "answer": 0.8,
    "unit": "s",
    "tol": 0.02,
    "steps": {
-    "fr": "60 / 75 = 0,8 s.",
-    "en": "60 / 75 = 0.8 s.",
-    "de": "60 / 75 = 0,8 s."
+    "fr": "60 / {f} = {=60/f} s.",
+    "en": "60 / {f} = {=60/f} s.",
+    "de": "60 / {f} = {=60/f} s."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 75,
+      "min": 40,
+      "max": 180,
+      "step": 1
+     }
+    },
+    "expr": "60/f"
+   }
   },
   {
    "id": "physio-28-0052",
@@ -6921,19 +7054,39 @@
     "de": "Der Herzindex erlaubt den Vergleich verschieden großer Personen. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un patient a un débit de 5,1 l·min⁻¹ et une surface corporelle de 1,7 m². Calculez son index cardiaque (l·min⁻¹·m⁻²).",
-    "en": "A patient has an output of 5.1 l·min⁻¹ and a body surface area of 1.7 m². Calculate the cardiac index (l·min⁻¹·m⁻²).",
-    "de": "Ein Patient hat ein HZV von 5,1 l·min⁻¹ und eine Körperoberfläche von 1,7 m². Berechne den Herzindex (l·min⁻¹·m⁻²)."
+    "fr": "Un patient a un débit de {Q} l·min⁻¹ et une surface corporelle de {Sc} m². Calculez son index cardiaque (l·min⁻¹·m⁻²).",
+    "en": "A patient has an output of {Q} l·min⁻¹ and a body surface area of {Sc} m². Calculate the cardiac index (l·min⁻¹·m⁻²).",
+    "de": "Ein Patient hat ein HZV von {Q} l·min⁻¹ und eine Körperoberfläche von {Sc} m². Berechne den Herzindex (l·min⁻¹·m⁻²)."
    },
    "answer": 3.0,
    "unit": "l/min/m²",
    "tol": 0.02,
    "steps": {
-    "fr": "IC = 5,1 / 1,7 = 3,0 l·min⁻¹·m⁻² (dans la norme 2,6–4,2).",
-    "en": "CI = 5.1 / 1.7 = 3.0 l·min⁻¹·m⁻² (within the 2.6–4.2 norm).",
-    "de": "HI = 5,1 / 1,7 = 3,0 l·min⁻¹·m⁻² (im Normbereich 2,6–4,2)."
+    "fr": "IC = {Q} / {Sc} = {=Q/Sc} l·min⁻¹·m⁻² (dans la norme 2,6–4,2).",
+    "en": "CI = {Q} / {Sc} = {=Q/Sc} l·min⁻¹·m⁻² (within the 2.6–4.2 norm).",
+    "de": "HI = {Q} / {Sc} = {=Q/Sc} l·min⁻¹·m⁻² (im Normbereich 2,6–4,2)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 5.1,
+      "min": 3.5,
+      "max": 7.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "Sc": {
+      "v": 1.7,
+      "min": 1.4,
+      "max": 2.2,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "Q/Sc",
+    "if": "(Q/Sc-2.6)*(4.2-Q/Sc)"
+   }
   },
   {
    "id": "physio-28-0058",
@@ -7435,17 +7588,34 @@
     "de": "Die Fläche unter der Konzentrations-Zeit-Kurve (mg·s·l⁻¹) entspricht mittlere C × t, daher kann die Dosis direkt durch die Fläche geteilt werden. Eigenes Zahlenbeispiel, mit der Formel aus dem Kurs gelöst (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On injecte 6 mg d'un indicateur. L'aire sous la courbe concentration–temps (après extrapolation, sans recirculation) vaut 48 mg·s·l⁻¹. Calculez le débit cardiaque (l·min⁻¹).",
-    "en": "6 mg of an indicator is injected. The area under the concentration–time curve (after extrapolation, without recirculation) is 48 mg·s·l⁻¹. Calculate cardiac output (l·min⁻¹).",
-    "de": "Es werden 6 mg eines Indikators injiziert. Die Fläche unter der Konzentrations-Zeit-Kurve (nach Extrapolation, ohne Rezirkulation) beträgt 48 mg·s·l⁻¹. Berechne das Herzzeitvolumen (l·min⁻¹)."
+    "fr": "On injecte {I} mg d'un indicateur. L'aire sous la courbe concentration–temps (après extrapolation, sans recirculation) vaut {A} mg·s·l⁻¹. Calculez le débit cardiaque (l·min⁻¹).",
+    "en": "{I} mg of an indicator is injected. The area under the concentration–time curve (after extrapolation, without recirculation) is {A} mg·s·l⁻¹. Calculate cardiac output (l·min⁻¹).",
+    "de": "Es werden {I} mg eines Indikators injiziert. Die Fläche unter der Konzentrations-Zeit-Kurve (nach Extrapolation, ohne Rezirkulation) beträgt {A} mg·s·l⁻¹. Berechne das Herzzeitvolumen (l·min⁻¹)."
    },
    "answer": 7.5,
    "unit": "l/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Aire = C moyenne × t = 48 mg·s·l⁻¹. DC = (I × 60) / aire = (6 × 60) / 48 = 360 / 48 = 7,5 l·min⁻¹.",
-    "en": "Area = mean C × t = 48 mg·s·l⁻¹. CO = (I × 60) / area = (6 × 60) / 48 = 360 / 48 = 7.5 l·min⁻¹.",
-    "de": "Fläche = mittlere C × t = 48 mg·s·l⁻¹. HZV = (I × 60) / Fläche = (6 × 60) / 48 = 360 / 48 = 7,5 l·min⁻¹."
+    "fr": "Aire = C moyenne × t = {A} mg·s·l⁻¹. DC = (I × 60) / aire = ({I} × 60) / {A} = {=I*60} / {A} = {=I*60/A} l·min⁻¹.",
+    "en": "Area = mean C × t = {A} mg·s·l⁻¹. CO = (I × 60) / area = ({I} × 60) / {A} = {=I*60} / {A} = {=I*60/A} l·min⁻¹.",
+    "de": "Fläche = mittlere C × t = {A} mg·s·l⁻¹. HZV = (I × 60) / Fläche = ({I} × 60) / {A} = {=I*60} / {A} = {=I*60/A} l·min⁻¹."
+   },
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 6,
+      "min": 2,
+      "max": 10,
+      "step": 1
+     },
+     "A": {
+      "v": 48,
+      "min": 30,
+      "max": 80,
+      "step": 2
+     }
+    },
+    "expr": "I*60/A"
    }
   },
   {

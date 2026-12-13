@@ -4954,17 +4954,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Un enfant pèse 12 kg. En prenant un volume sanguin de 7,5 % de la masse corporelle (1 kg ≈ 1 L), quel est son volume sanguin en mL ?",
-    "en": "A child weighs 12 kg. Taking blood volume as 7.5 % of body mass (1 kg ≈ 1 L), what is the blood volume in mL?",
-    "de": "Ein Kind wiegt 12 kg. Bei einem Blutvolumen von 7,5 % der Körpermasse (1 kg ≈ 1 L): Wie groß ist das Blutvolumen in mL?"
+    "fr": "Un enfant pèse {m} kg. En prenant un volume sanguin de 7,5 % de la masse corporelle (1 kg ≈ 1 L), quel est son volume sanguin en mL ?",
+    "en": "A child weighs {m} kg. Taking blood volume as 7.5 % of body mass (1 kg ≈ 1 L), what is the blood volume in mL?",
+    "de": "Ein Kind wiegt {m} kg. Bei einem Blutvolumen von 7,5 % der Körpermasse (1 kg ≈ 1 L): Wie groß ist das Blutvolumen in mL?"
    },
    "answer": 900,
    "unit": "mL",
    "tol": 0.02,
    "steps": {
-    "fr": "12 kg × 0,075 = 0,9 kg ≈ 0,9 L = 900 mL.",
-    "en": "12 kg × 0.075 = 0.9 kg ≈ 0.9 L = 900 mL.",
-    "de": "12 kg × 0,075 = 0,9 kg ≈ 0,9 L = 900 mL."
+    "fr": "{m} kg × 0,075 = {=0.075*m} kg ≈ {=0.075*m} L = {=75*m} mL.",
+    "en": "{m} kg × 0.075 = {=0.075*m} kg ≈ {=0.075*m} L = {=75*m} mL.",
+    "de": "{m} kg × 0,075 = {=0.075*m} kg ≈ {=0.075*m} L = {=75*m} mL."
    },
    "explain": {
     "fr": "Volume sanguin ≈ 7–8 % du poids : chez un petit enfant il est faible, d'où la gravité d'une perte modeste. Exemple chiffré original (pas de corrigé dans le livre).",
@@ -4973,7 +4973,18 @@
    },
    "derived": true,
    "id": "physio-25-0002",
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 12,
+      "min": 5,
+      "max": 40,
+      "step": 1
+     }
+    },
+    "expr": "75*m"
+   }
   },
   {
    "chapter": {
@@ -5167,17 +5178,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Après centrifugation, la colonne d'hématies mesure 21 mm pour une colonne totale de 50 mm (on néglige le plasma piégé). Quel est l'hématocrite en % ?",
-    "en": "After spinning, the red-cell column is 21 mm out of a 50 mm total column (ignore trapped plasma). What is the haematocrit in %?",
-    "de": "Nach dem Zentrifugieren ist die Erythrozytensäule 21 mm von 50 mm Gesamthöhe (eingeschlossenes Plasma vernachlässigt). Wie hoch ist der Hämatokrit in %?"
+    "fr": "Après centrifugation, la colonne d'hématies mesure {h} mm pour une colonne totale de {T} mm (on néglige le plasma piégé). Quel est l'hématocrite en % ?",
+    "en": "After spinning, the red-cell column is {h} mm out of a {T} mm total column (ignore trapped plasma). What is the haematocrit in %?",
+    "de": "Nach dem Zentrifugieren ist die Erythrozytensäule {h} mm von {T} mm Gesamthöhe (eingeschlossenes Plasma vernachlässigt). Wie hoch ist der Hämatokrit in %?"
    },
    "answer": 42,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "Ht = 21 / 50 = 0,42 = 42 %.",
-    "en": "Ht = 21 / 50 = 0.42 = 42 %.",
-    "de": "Hkt = 21 / 50 = 0,42 = 42 %."
+    "fr": "Ht = {h} / {T} = {=h/T} = {=100*h/T} %.",
+    "en": "Ht = {h} / {T} = {=h/T} = {=100*h/T} %.",
+    "de": "Hkt = {h} / {T} = {=h/T} = {=100*h/T} %."
    },
    "explain": {
     "fr": "Valeur typique d'une femme (0,37–0,47). Exemple chiffré original (pas de corrigé dans le livre).",
@@ -5186,7 +5197,25 @@
    },
    "derived": true,
    "id": "physio-25-0006",
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "h": {
+      "v": 21,
+      "min": 15,
+      "max": 27,
+      "step": 1
+     },
+     "T": {
+      "v": 50,
+      "min": 40,
+      "max": 60,
+      "step": 1
+     }
+    },
+    "expr": "100*h/T",
+    "if": "(h/T-0.37)*(0.47-h/T)"
+   }
   },
   {
    "chapter": {
@@ -5989,17 +6018,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Sur 3 000 hématies comptées après coloration au bleu de crésyl brillant, 36 sont des réticulocytes. Quel est le taux de réticulocytes en % ?",
-    "en": "Out of 3000 red cells counted after brilliant cresyl blue staining, 36 are reticulocytes. What is the reticulocyte percentage?",
-    "de": "Von 3000 nach Brillantkresylblau-Färbung gezählten Erythrozyten sind 36 Retikulozyten. Wie hoch ist der Retikulozytenanteil in %?"
+    "fr": "Sur {N} hématies comptées après coloration au bleu de crésyl brillant, {r} sont des réticulocytes. Quel est le taux de réticulocytes en % ?",
+    "en": "Out of {N} red cells counted after brilliant cresyl blue staining, {r} are reticulocytes. What is the reticulocyte percentage?",
+    "de": "Von {N} nach Brillantkresylblau-Färbung gezählten Erythrozyten sind {r} Retikulozyten. Wie hoch ist der Retikulozytenanteil in %?"
    },
    "answer": 1.2,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "36 / 3 000 × 100 = 1,2 %.",
-    "en": "36 / 3000 × 100 = 1.2 %.",
-    "de": "36 / 3000 × 100 = 1,2 %."
+    "fr": "{r} / {N} × 100 = {=100*r/N} %.",
+    "en": "{r} / {N} × 100 = {=100*r/N} %.",
+    "de": "{r} / {N} × 100 = {=100*r/N} %."
    },
    "explain": {
     "fr": "Valeur normale (0,5–2,5 %) : production médullaire normale. Exemple chiffré original (pas de corrigé dans le livre).",
@@ -6008,7 +6037,25 @@
    },
    "derived": true,
    "id": "physio-25-0020",
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 3000,
+      "min": 1000,
+      "max": 5000,
+      "step": 500
+     },
+     "r": {
+      "v": 36,
+      "min": 10,
+      "max": 80,
+      "step": 1
+     }
+    },
+    "expr": "100*r/N",
+    "if": "(100*r/N-0.5)*(2.5-100*r/N)"
+   }
   },
   {
    "chapter": {
@@ -6255,17 +6302,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Un patient a [Hb] = 12 g/dL, SaO₂ = 98 % et PaO₂ = 13 kPa. Calcule son contenu artériel en O₂ (mL/dL) avec 1,34 mL/g et une solubilité de 0,0225 mL/dL/kPa.",
-    "en": "A patient has [Hb] = 12 g/dL, SaO₂ = 98 % and PaO₂ = 13 kPa. Compute arterial O₂ content (mL/dL) using 1.34 mL/g and solubility 0.0225 mL/dL/kPa.",
-    "de": "Ein Patient hat [Hb] = 12 g/dL, SaO₂ = 98 % und PaO₂ = 13 kPa. Berechne den arteriellen O₂-Gehalt (mL/dL) mit 1,34 mL/g und der Löslichkeit 0,0225 mL/dL/kPa."
+    "fr": "Un patient a [Hb] = {Hb} g/dL, SaO₂ = {Sa} % et PaO₂ = {P} kPa. Calcule son contenu artériel en O₂ (mL/dL) avec 1,34 mL/g et une solubilité de 0,0225 mL/dL/kPa.",
+    "en": "A patient has [Hb] = {Hb} g/dL, SaO₂ = {Sa} % and PaO₂ = {P} kPa. Compute arterial O₂ content (mL/dL) using 1.34 mL/g and solubility 0.0225 mL/dL/kPa.",
+    "de": "Ein Patient hat [Hb] = {Hb} g/dL, SaO₂ = {Sa} % und PaO₂ = {P} kPa. Berechne den arteriellen O₂-Gehalt (mL/dL) mit 1,34 mL/g und der Löslichkeit 0,0225 mL/dL/kPa."
    },
    "answer": 16.05,
    "unit": "mL/dL",
    "tol": 0.02,
    "steps": {
-    "fr": "Lié : 12 × 1,34 × 0,98 = 15,76 ; dissous : 13 × 0,0225 = 0,29 ; total ≈ 16,05 mL/dL.",
-    "en": "Bound: 12 × 1.34 × 0.98 = 15.76; dissolved: 13 × 0.0225 = 0.29; total ≈ 16.05 mL/dL.",
-    "de": "Gebunden: 12 × 1,34 × 0,98 = 15,76; gelöst: 13 × 0,0225 = 0,29; gesamt ≈ 16,05 mL/dL."
+    "fr": "Lié : {Hb} × 1,34 × {=Sa/100} = {=Hb*1.34*Sa/100} ; dissous : {P} × 0,0225 = {=P*0.0225} ; total ≈ {=Hb*1.34*Sa/100+P*0.0225} mL/dL.",
+    "en": "Bound: {Hb} × 1.34 × {=Sa/100} = {=Hb*1.34*Sa/100}; dissolved: {P} × 0.0225 = {=P*0.0225}; total ≈ {=Hb*1.34*Sa/100+P*0.0225} mL/dL.",
+    "de": "Gebunden: {Hb} × 1,34 × {=Sa/100} = {=Hb*1.34*Sa/100}; gelöst: {P} × 0,0225 = {=P*0.0225}; gesamt ≈ {=Hb*1.34*Sa/100+P*0.0225} mL/dL."
    },
    "explain": {
     "fr": "Le contenu dépend surtout de [Hb] ; le dissous est minime. Exemple chiffré original (pas de corrigé dans le livre).",
@@ -6274,7 +6321,30 @@
    },
    "derived": true,
    "id": "physio-25-0026",
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "Hb": {
+      "v": 12,
+      "min": 8,
+      "max": 17,
+      "step": 1
+     },
+     "Sa": {
+      "v": 98,
+      "min": 85,
+      "max": 99,
+      "step": 1
+     },
+     "P": {
+      "v": 13,
+      "min": 8,
+      "max": 14,
+      "step": 1
+     }
+    },
+    "expr": "Hb*1.34*Sa/100+P*0.0225"
+   }
   },
   {
    "chapter": {
@@ -6285,17 +6355,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Quelle est la capacité en O₂ (mL/dL) d'un sang à 14 g/dL d'hémoglobine ?",
-    "en": "What is the O₂ capacity (mL/dL) of blood with 14 g/dL haemoglobin?",
-    "de": "Wie hoch ist die O₂-Kapazität (mL/dL) von Blut mit 14 g/dL Hämoglobin?"
+    "fr": "Quelle est la capacité en O₂ (mL/dL) d'un sang à {Hb} g/dL d'hémoglobine ?",
+    "en": "What is the O₂ capacity (mL/dL) of blood with {Hb} g/dL haemoglobin?",
+    "de": "Wie hoch ist die O₂-Kapazität (mL/dL) von Blut mit {Hb} g/dL Hämoglobin?"
    },
    "answer": 18.76,
    "unit": "mL/dL",
    "tol": 0.02,
    "steps": {
-    "fr": "14 × 1,34 = 18,76 mL/dL.",
-    "en": "14 × 1.34 = 18.76 mL/dL.",
-    "de": "14 × 1,34 = 18,76 mL/dL."
+    "fr": "{Hb} × 1,34 = {=1.34*Hb} mL/dL.",
+    "en": "{Hb} × 1.34 = {=1.34*Hb} mL/dL.",
+    "de": "{Hb} × 1,34 = {=1.34*Hb} mL/dL."
    },
    "explain": {
     "fr": "La capacité ne dépend que de [Hb], pas de la PO₂. Exemple chiffré original (pas de corrigé dans le livre).",
@@ -6304,7 +6374,18 @@
    },
    "derived": true,
    "id": "physio-25-0027",
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "Hb": {
+      "v": 14,
+      "min": 8,
+      "max": 18,
+      "step": 1
+     }
+    },
+    "expr": "1.34*Hb"
+   }
   },
   {
    "chapter": {
@@ -6648,17 +6729,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Sans hémoglobine, le sang ne transporterait que 3 mL d'O₂ dissous par litre. Quel débit (L/min) faudrait-il pour livrer 300 mL d'O₂/min si les tissus pouvaient tout extraire ?",
-    "en": "Without haemoglobin, blood would carry only 3 mL dissolved O₂ per litre. What flow (L/min) would be needed to deliver 300 mL O₂/min if tissues could extract all of it?",
-    "de": "Ohne Hämoglobin trüge Blut nur 3 mL gelösten O₂ pro Liter. Welcher Fluss (L/min) wäre nötig, um 300 mL O₂/min zu liefern, wenn das Gewebe alles entnehmen könnte?"
+    "fr": "Sans hémoglobine, le sang ne transporterait que {d} mL d'O₂ dissous par litre. Quel débit (L/min) faudrait-il pour livrer {O} mL d'O₂/min si les tissus pouvaient tout extraire ?",
+    "en": "Without haemoglobin, blood would carry only {d} mL dissolved O₂ per litre. What flow (L/min) would be needed to deliver {O} mL O₂/min if tissues could extract all of it?",
+    "de": "Ohne Hämoglobin trüge Blut nur {d} mL gelösten O₂ pro Liter. Welcher Fluss (L/min) wäre nötig, um {O} mL O₂/min zu liefern, wenn das Gewebe alles entnehmen könnte?"
    },
    "answer": 100,
    "unit": "L/min",
    "tol": 0.02,
    "steps": {
-    "fr": "300 / 3 = 100 L/min.",
-    "en": "300 / 3 = 100 L/min.",
-    "de": "300 / 3 = 100 L/min."
+    "fr": "{O} / {d} = {=O/d} L/min.",
+    "en": "{O} / {d} = {=O/d} L/min.",
+    "de": "{O} / {d} = {=O/d} L/min."
    },
    "explain": {
     "fr": "Le dissous est très insuffisant : l'hémoglobine multiplie par ≈ 65 la quantité transportée. Exemple chiffré original (pas de corrigé dans le livre).",
@@ -6667,7 +6748,24 @@
    },
    "derived": true,
    "id": "physio-25-0033",
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+     },
+     "O": {
+      "v": 300,
+      "min": 200,
+      "max": 1000,
+      "step": 50
+     }
+    },
+    "expr": "O/d"
+   }
   },
   {
    "chapter": {
@@ -6828,17 +6926,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Avec une solubilité du CO₂ de 0,526 mL/dL/kPa, quel volume de CO₂ dissous (mL/dL) contient un sang à PCO₂ = 7 kPa ?",
-    "en": "With CO₂ solubility 0.526 mL/dL/kPa, how much dissolved CO₂ (mL/dL) is in blood at PCO₂ = 7 kPa?",
-    "de": "Bei einer CO₂-Löslichkeit von 0,526 mL/dL/kPa: Wie viel gelöstes CO₂ (mL/dL) enthält Blut mit PCO₂ = 7 kPa?"
+    "fr": "Avec une solubilité du CO₂ de 0,526 mL/dL/kPa, quel volume de CO₂ dissous (mL/dL) contient un sang à PCO₂ = {P} kPa ?",
+    "en": "With CO₂ solubility 0.526 mL/dL/kPa, how much dissolved CO₂ (mL/dL) is in blood at PCO₂ = {P} kPa?",
+    "de": "Bei einer CO₂-Löslichkeit von 0,526 mL/dL/kPa: Wie viel gelöstes CO₂ (mL/dL) enthält Blut mit PCO₂ = {P} kPa?"
    },
    "answer": 3.68,
    "unit": "mL/dL",
    "tol": 0.02,
    "steps": {
-    "fr": "7 × 0,526 = 3,68 mL/dL.",
-    "en": "7 × 0.526 = 3.68 mL/dL.",
-    "de": "7 × 0,526 = 3,68 mL/dL."
+    "fr": "{P} × 0,526 = {=0.526*P} mL/dL.",
+    "en": "{P} × 0.526 = {=0.526*P} mL/dL.",
+    "de": "{P} × 0,526 = {=0.526*P} mL/dL."
    },
    "explain": {
     "fr": "Loi de Henry : quantité dissoute = solubilité × pression partielle. Exemple chiffré original (pas de corrigé dans le livre).",
@@ -6847,7 +6945,18 @@
    },
    "derived": true,
    "id": "physio-25-0037",
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 7,
+      "min": 4,
+      "max": 10,
+      "step": 0.5
+     }
+    },
+    "expr": "0.526*P"
+   }
   },
   {
    "chapter": {
@@ -8415,19 +8524,38 @@
     "de": "Carbaminoverbindungen machen nur ≈ 5 % des arteriellen CO₂-Bestands aus, aber etwa ein Drittel der Austauschmenge. Aus den Kurswerten berechnet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Entre sang artériel et sang veineux mêlé, le CO₂ total passe de 49 à 54 mL/dL et les composés carbaminés de 2,3 à 3,8 mL/dL. Quel pourcentage du CO₂ capté dans les tissus voyage sous forme carbaminée ?",
-    "en": "Between arterial and mixed venous blood, total CO₂ rises from 49 to 54 mL/dL and carbamino compounds from 2.3 to 3.8 mL/dL. What percentage of the CO₂ picked up in the tissues travels as carbamino compounds?",
-    "de": "Zwischen arteriellem und gemischt-venösem Blut steigt das Gesamt-CO₂ von 49 auf 54 mL/dL und die Carbaminoverbindungen von 2,3 auf 3,8 mL/dL. Welcher Prozentsatz des im Gewebe aufgenommenen CO₂ wird als Carbaminoverbindung transportiert?"
+    "fr": "Entre sang artériel et sang veineux mêlé, le CO₂ total passe de 49 à {b} mL/dL et les composés carbaminés de 2,3 à {c} mL/dL. Quel pourcentage du CO₂ capté dans les tissus voyage sous forme carbaminée ?",
+    "en": "Between arterial and mixed venous blood, total CO₂ rises from 49 to {b} mL/dL and carbamino compounds from 2.3 to {c} mL/dL. What percentage of the CO₂ picked up in the tissues travels as carbamino compounds?",
+    "de": "Zwischen arteriellem und gemischt-venösem Blut steigt das Gesamt-CO₂ von 49 auf {b} mL/dL und die Carbaminoverbindungen von 2,3 auf {c} mL/dL. Welcher Prozentsatz des im Gewebe aufgenommenen CO₂ wird als Carbaminoverbindung transportiert?"
    },
    "answer": 30,
    "unit": "%",
    "tol": 0.03,
    "steps": {
-    "fr": "CO₂ capté : 54 − 49 = 5 mL/dL. Part carbaminée : 3,8 − 2,3 = 1,5 mL/dL. 1,5 / 5 = 0,30 → 30 %.",
-    "en": "CO₂ picked up: 54 − 49 = 5 mL/dL. Carbamino share: 3.8 − 2.3 = 1.5 mL/dL. 1.5 / 5 = 0.30 → 30 %.",
-    "de": "Aufgenommenes CO₂: 54 − 49 = 5 mL/dL. Carbamino-Anteil: 3,8 − 2,3 = 1,5 mL/dL. 1,5 / 5 = 0,30 → 30 %."
+    "fr": "CO₂ capté : {b} − 49 = {=b-49} mL/dL. Part carbaminée : {c} − 2,3 = {=c-2.3} mL/dL. {=c-2.3} / {=b-49} = {=(c-2.3)/(b-49)} → {=100*(c-2.3)/(b-49)} %.",
+    "en": "CO₂ picked up: {b} − 49 = {=b-49} mL/dL. Carbamino share: {c} − 2.3 = {=c-2.3} mL/dL. {=c-2.3} / {=b-49} = {=(c-2.3)/(b-49)} → {=100*(c-2.3)/(b-49)} %.",
+    "de": "Aufgenommenes CO₂: {b} − 49 = {=b-49} mL/dL. Carbamino-Anteil: {c} − 2,3 = {=c-2.3} mL/dL. {=c-2.3} / {=b-49} = {=(c-2.3)/(b-49)} → {=100*(c-2.3)/(b-49)} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "b": {
+      "v": 54,
+      "min": 53,
+      "max": 56,
+      "step": 1
+     },
+     "c": {
+      "v": 3.8,
+      "min": 3.3,
+      "max": 4.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "100*(c-2.3)/(b-49)",
+    "if": "((c-2.3)/(b-49)-0.25)*(0.42-(c-2.3)/(b-49))"
+   }
   },
   {
    "id": "physio-25-0066",
@@ -8445,19 +8573,36 @@
     "de": "O₂-Angebot = arterieller Gehalt × Herzzeitvolumen; mL/dL in mL/L umrechnen (× 10). Eigenes Zahlenbeispiel (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sujet a un contenu artériel en O₂ de 18 mL/dL et un débit cardiaque de 6 L/min. Quel est l'apport d'O₂ aux tissus, en mL/min ?",
-    "en": "A subject has an arterial O₂ content of 18 mL/dL and a cardiac output of 6 L/min. What is the O₂ delivery to the tissues, in mL/min?",
-    "de": "Eine Person hat einen arteriellen O₂-Gehalt von 18 mL/dL und ein Herzzeitvolumen von 6 L/min. Wie groß ist das O₂-Angebot an die Gewebe in mL/min?"
+    "fr": "Un sujet a un contenu artériel en O₂ de {C} mL/dL et un débit cardiaque de {Q} L/min. Quel est l'apport d'O₂ aux tissus, en mL/min ?",
+    "en": "A subject has an arterial O₂ content of {C} mL/dL and a cardiac output of {Q} L/min. What is the O₂ delivery to the tissues, in mL/min?",
+    "de": "Eine Person hat einen arteriellen O₂-Gehalt von {C} mL/dL und ein Herzzeitvolumen von {Q} L/min. Wie groß ist das O₂-Angebot an die Gewebe in mL/min?"
    },
    "answer": 1080,
    "unit": "mL/min",
    "tol": 0.02,
    "steps": {
-    "fr": "18 mL/dL = 180 mL/L ; 180 × 6 = 1 080 mL/min.",
-    "en": "18 mL/dL = 180 mL/L; 180 × 6 = 1,080 mL/min.",
-    "de": "18 mL/dL = 180 mL/L; 180 × 6 = 1 080 mL/min."
+    "fr": "{C} mL/dL = {=10*C} mL/L ; {=10*C} × {Q} = {=10*C*Q} mL/min.",
+    "en": "{C} mL/dL = {=10*C} mL/L; {=10*C} × {Q} = {=10*C*Q} mL/min.",
+    "de": "{C} mL/dL = {=10*C} mL/L; {=10*C} × {Q} = {=10*C*Q} mL/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 18,
+      "min": 14,
+      "max": 21,
+      "step": 1
+     },
+     "Q": {
+      "v": 6,
+      "min": 4,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "10*C*Q"
+   }
   },
   {
    "id": "physio-25-0067",

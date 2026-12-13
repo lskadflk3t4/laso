@@ -3132,19 +3132,30 @@
     "de": "Leistung = Energie / Zeit; ein Tag hat 86 400 s. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sujet dégage 8 640 kJ de chaleur en 24 h. Quelle est sa puissance thermique moyenne (en W) ?",
-    "en": "A subject gives off 8,640 kJ of heat in 24 h. What is the mean heat output (in W)?",
-    "de": "Eine Person gibt in 24 h 8 640 kJ Wärme ab. Wie groß ist die mittlere Wärmeleistung (in W)?"
+    "fr": "Un sujet dégage {E} kJ de chaleur en 24 h. Quelle est sa puissance thermique moyenne (en W) ?",
+    "en": "A subject gives off {E} kJ of heat in 24 h. What is the mean heat output (in W)?",
+    "de": "Eine Person gibt in 24 h {E} kJ Wärme ab. Wie groß ist die mittlere Wärmeleistung (in W)?"
    },
    "answer": 100,
    "unit": "W",
    "tol": 0.02,
    "steps": {
-    "fr": "8 640 000 J ÷ 86 400 s = 100 J·s⁻¹ = 100 W.",
-    "en": "8,640,000 J ÷ 86,400 s = 100 J·s⁻¹ = 100 W.",
-    "de": "8 640 000 J ÷ 86 400 s = 100 J·s⁻¹ = 100 W."
+    "fr": "{=E*1000} J ÷ 86 400 s = {=E/86.4} J·s⁻¹ = {=E/86.4} W.",
+    "en": "{=E*1000} J ÷ 86,400 s = {=E/86.4} J·s⁻¹ = {=E/86.4} W.",
+    "de": "{=E*1000} J ÷ 86 400 s = {=E/86.4} J·s⁻¹ = {=E/86.4} W."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "E": {
+      "v": 8640,
+      "min": 5040,
+      "max": 14040,
+      "step": 120
+     }
+    },
+    "expr": "E/86.4"
+   }
   },
   {
    "id": "physio-47-0005",
@@ -3210,19 +3221,30 @@
     "de": "1 kcal = 4,187 kJ. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Convertissez 2 500 kcal en kJ.",
-    "en": "Convert 2,500 kcal into kJ.",
-    "de": "Rechnen Sie 2 500 kcal in kJ um."
+    "fr": "Convertissez {K} kcal en kJ.",
+    "en": "Convert {K} kcal into kJ.",
+    "de": "Rechnen Sie {K} kcal in kJ um."
    },
    "answer": 10467.5,
    "unit": "kJ",
    "tol": 0.01,
    "steps": {
-    "fr": "2 500 × 4,187 = 10 467,5 kJ (≈ 10,5 MJ).",
-    "en": "2,500 × 4.187 = 10,467.5 kJ (≈ 10.5 MJ).",
-    "de": "2 500 × 4,187 = 10 467,5 kJ (≈ 10,5 MJ)."
+    "fr": "{K} × 4,187 = {=K*4.187} kJ (≈ {=K*4.187/1000} MJ).",
+    "en": "{K} × 4.187 = {=K*4.187} kJ (≈ {=K*4.187/1000} MJ).",
+    "de": "{K} × 4,187 = {=K*4.187} kJ (≈ {=K*4.187/1000} MJ)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "K": {
+      "v": 2500,
+      "min": 1200,
+      "max": 4000,
+      "step": 100
+     }
+    },
+    "expr": "K*4.187"
+   }
   },
   {
    "id": "physio-47-0007",
@@ -3493,19 +3515,38 @@
     "de": "V̇O₂ × EqO₂ ergibt kJ/min; × 60 für kJ/h. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sujet consomme 0,30 L d'O₂ par minute ; l'équivalent énergétique de l'O₂ correspondant à son QR est 20,2 kJ/L. Quel est son métabolisme en kJ/h ?",
-    "en": "A subject consumes 0.30 L of O₂ per minute; the energy equivalent of O₂ for his RQ is 20.2 kJ/L. What is his metabolic rate in kJ/h?",
-    "de": "Eine Person verbraucht 0,30 L O₂ pro Minute; das energetische Äquivalent des O₂ für ihren RQ beträgt 20,2 kJ/L. Wie hoch ist die Stoffwechselrate in kJ/h?"
+    "fr": "Un sujet consomme {Q} L d'O₂ par minute ; l'équivalent énergétique de l'O₂ correspondant à son QR est {Eq} kJ/L. Quel est son métabolisme en kJ/h ?",
+    "en": "A subject consumes {Q} L of O₂ per minute; the energy equivalent of O₂ for his RQ is {Eq} kJ/L. What is his metabolic rate in kJ/h?",
+    "de": "Eine Person verbraucht {Q} L O₂ pro Minute; das energetische Äquivalent des O₂ für ihren RQ beträgt {Eq} kJ/L. Wie hoch ist die Stoffwechselrate in kJ/h?"
    },
    "answer": 363.6,
    "unit": "kJ/h",
    "tol": 0.02,
    "steps": {
-    "fr": "0,30 × 20,2 = 6,06 kJ/min ; × 60 = 363,6 kJ/h.",
-    "en": "0.30 × 20.2 = 6.06 kJ/min; × 60 = 363.6 kJ/h.",
-    "de": "0,30 × 20,2 = 6,06 kJ/min; × 60 = 363,6 kJ/h."
+    "fr": "{Q} × {Eq} = {=Q*Eq} kJ/min ; × 60 = {=Q*Eq*60} kJ/h.",
+    "en": "{Q} × {Eq} = {=Q*Eq} kJ/min; × 60 = {=Q*Eq*60} kJ/h.",
+    "de": "{Q} × {Eq} = {=Q*Eq} kJ/min; × 60 = {=Q*Eq*60} kJ/h."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 0.3,
+      "min": 0.2,
+      "max": 0.6,
+      "step": 0.02,
+      "dp": 2
+     },
+     "Eq": {
+      "v": 20.2,
+      "min": 19.6,
+      "max": 21.1,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "Q*Eq*60"
+   }
   },
   {
    "id": "physio-47-0012",
@@ -3523,19 +3564,38 @@
     "de": "kJ/min ÷ 60 = kJ/s = kW. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Même sujet (0,30 L O₂/min, 20,2 kJ/L) : exprimez sa dépense en watts.",
-    "en": "Same subject (0.30 L O₂/min, 20.2 kJ/L): express his expenditure in watts.",
-    "de": "Dieselbe Person (0,30 L O₂/min, 20,2 kJ/L): Geben Sie den Verbrauch in Watt an."
+    "fr": "Même sujet ({Q} L O₂/min, {Eq} kJ/L) : exprimez sa dépense en watts.",
+    "en": "Same subject ({Q} L O₂/min, {Eq} kJ/L): express his expenditure in watts.",
+    "de": "Dieselbe Person ({Q} L O₂/min, {Eq} kJ/L): Geben Sie den Verbrauch in Watt an."
    },
    "answer": 101,
    "unit": "W",
    "tol": 0.02,
    "steps": {
-    "fr": "6,06 kJ/min ÷ 60 = 0,101 kJ/s = 0,101 kW = 101 W.",
-    "en": "6.06 kJ/min ÷ 60 = 0.101 kJ/s = 0.101 kW = 101 W.",
-    "de": "6,06 kJ/min ÷ 60 = 0,101 kJ/s = 0,101 kW = 101 W."
+    "fr": "{=Q*Eq} kJ/min ÷ 60 = {=Q*Eq/60} kJ/s = {=Q*Eq/60} kW = {=Q*Eq*1000/60} W.",
+    "en": "{=Q*Eq} kJ/min ÷ 60 = {=Q*Eq/60} kJ/s = {=Q*Eq/60} kW = {=Q*Eq*1000/60} W.",
+    "de": "{=Q*Eq} kJ/min ÷ 60 = {=Q*Eq/60} kJ/s = {=Q*Eq/60} kW = {=Q*Eq*1000/60} W."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 0.3,
+      "min": 0.2,
+      "max": 0.6,
+      "step": 0.02,
+      "dp": 2
+     },
+     "Eq": {
+      "v": 20.2,
+      "min": 19.6,
+      "max": 21.1,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "Q*Eq*1000/60"
+   }
   },
   {
    "id": "physio-47-0013",
@@ -3553,19 +3613,39 @@
     "de": "RQ = V̇CO₂ / V̇O₂. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sujet rejette 0,21 L de CO₂ et consomme 0,25 L d'O₂ par minute. Calculez son QR.",
-    "en": "A subject gives off 0.21 L of CO₂ and consumes 0.25 L of O₂ per minute. Calculate his RQ.",
-    "de": "Eine Person gibt 0,21 L CO₂ ab und verbraucht 0,25 L O₂ pro Minute. Berechnen Sie den RQ."
+    "fr": "Un sujet rejette {C} L de CO₂ et consomme {O} L d'O₂ par minute. Calculez son QR.",
+    "en": "A subject gives off {C} L of CO₂ and consumes {O} L of O₂ per minute. Calculate his RQ.",
+    "de": "Eine Person gibt {C} L CO₂ ab und verbraucht {O} L O₂ pro Minute. Berechnen Sie den RQ."
    },
    "answer": 0.84,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "0,21 / 0,25 = 0,84 : valeur proche d'un régime mixte.",
-    "en": "0.21 / 0.25 = 0.84: a value close to a mixed diet.",
-    "de": "0,21 / 0,25 = 0,84: Wert nahe einer Mischkost."
+    "fr": "{C} / {O} = {=C/O} : valeur proche d'un régime mixte.",
+    "en": "{C} / {O} = {=C/O}: a value close to a mixed diet.",
+    "de": "{C} / {O} = {=C/O}: Wert nahe einer Mischkost."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 0.21,
+      "min": 0.15,
+      "max": 0.3,
+      "step": 0.01,
+      "dp": 2
+     },
+     "O": {
+      "v": 0.25,
+      "min": 0.2,
+      "max": 0.35,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "C/O",
+    "if": "(C/O-0.78)*(0.9-C/O)"
+   }
   },
   {
    "id": "physio-47-0014",
@@ -3884,19 +3964,36 @@
     "de": "Formel mit Gewicht in kg und Größe in cm anwenden, dann 10^Ergebnis. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Avec log₁₀ S (cm²) = 0,425 log₁₀ P + 0,725 log₁₀ T + 1,8564, calculez la surface (en m²) d'une femme de 60 kg mesurant 165 cm.",
-    "en": "With log₁₀ S (cm²) = 0.425 log₁₀ W + 0.725 log₁₀ H + 1.8564, calculate the surface area (in m²) of a woman weighing 60 kg and 165 cm tall.",
-    "de": "Berechnen Sie mit log₁₀ S (cm²) = 0,425 log₁₀ G + 0,725 log₁₀ L + 1,8564 die Oberfläche (in m²) einer Frau mit 60 kg und 165 cm."
+    "fr": "Avec log₁₀ S (cm²) = 0,425 log₁₀ P + 0,725 log₁₀ T + 1,8564, calculez la surface (en m²) d'une femme de {P} kg mesurant {T} cm.",
+    "en": "With log₁₀ S (cm²) = 0.425 log₁₀ W + 0.725 log₁₀ H + 1.8564, calculate the surface area (in m²) of a woman weighing {P} kg and {T} cm tall.",
+    "de": "Berechnen Sie mit log₁₀ S (cm²) = 0,425 log₁₀ G + 0,725 log₁₀ L + 1,8564 die Oberfläche (in m²) einer Frau mit {P} kg und {T} cm."
    },
    "answer": 1.66,
    "unit": "m²",
    "tol": 0.02,
    "steps": {
-    "fr": "log 60 = 1,778 → × 0,425 = 0,756 ; log 165 = 2,217 → × 0,725 = 1,608 ; somme + 1,8564 = 4,220 ; 10^4,220 ≈ 16 590 cm² ≈ 1,66 m².",
-    "en": "log 60 = 1.778 → × 0.425 = 0.756; log 165 = 2.217 → × 0.725 = 1.608; sum + 1.8564 = 4.220; 10^4.220 ≈ 16,590 cm² ≈ 1.66 m².",
-    "de": "log 60 = 1,778 → × 0,425 = 0,756; log 165 = 2,217 → × 0,725 = 1,608; Summe + 1,8564 = 4,220; 10^4,220 ≈ 16 590 cm² ≈ 1,66 m²."
+    "fr": "log {P} = {=log(P)} → × 0,425 = {=0.425*log(P)} ; log {T} = {=log(T)} → × 0,725 = {=0.725*log(T)} ; somme + 1,8564 = {=0.425*log(P)+0.725*log(T)+1.8564} ; 10^{=0.425*log(P)+0.725*log(T)+1.8564} ≈ {=10^(0.425*log(P)+0.725*log(T)+1.8564)} cm² ≈ {=10^(0.425*log(P)+0.725*log(T)+1.8564)/10000} m².",
+    "en": "log {P} = {=log(P)} → × 0.425 = {=0.425*log(P)}; log {T} = {=log(T)} → × 0.725 = {=0.725*log(T)}; sum + 1.8564 = {=0.425*log(P)+0.725*log(T)+1.8564}; 10^{=0.425*log(P)+0.725*log(T)+1.8564} ≈ {=10^(0.425*log(P)+0.725*log(T)+1.8564)} cm² ≈ {=10^(0.425*log(P)+0.725*log(T)+1.8564)/10000} m².",
+    "de": "log {P} = {=log(P)} → × 0,425 = {=0.425*log(P)}; log {T} = {=log(T)} → × 0,725 = {=0.725*log(T)}; Summe + 1,8564 = {=0.425*log(P)+0.725*log(T)+1.8564}; 10^{=0.425*log(P)+0.725*log(T)+1.8564} ≈ {=10^(0.425*log(P)+0.725*log(T)+1.8564)} cm² ≈ {=10^(0.425*log(P)+0.725*log(T)+1.8564)/10000} m²."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 60,
+      "min": 45,
+      "max": 100,
+      "step": 1
+     },
+     "T": {
+      "v": 165,
+      "min": 150,
+      "max": 195,
+      "step": 1
+     }
+    },
+    "expr": "10^(0.425*log(P)+0.725*log(T)+1.8564)/10000"
+   }
   },
   {
    "id": "physio-47-0020",
@@ -4123,19 +4220,38 @@
     "de": "Etwa +7 % pro halbem Grad (lineare Näherung). Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un patient a un MB de 6,8 MJ/j à 37 °C. En appliquant +7 % par 0,5 °C (de façon additive), estimez son MB à 38,5 °C (en MJ/j).",
-    "en": "A patient has a BMR of 6.8 MJ/day at 37 °C. Applying +7% per 0.5 °C (additively), estimate the BMR at 38.5 °C (in MJ/day).",
-    "de": "Ein Patient hat bei 37 °C einen GU von 6,8 MJ/Tag. Schätzen Sie mit +7 % pro 0,5 °C (additiv) den GU bei 38,5 °C (in MJ/Tag)."
+    "fr": "Un patient a un MB de {M} MJ/j à 37 °C. En appliquant +7 % par 0,5 °C (de façon additive), estimez son MB à {T} °C (en MJ/j).",
+    "en": "A patient has a BMR of {M} MJ/day at 37 °C. Applying +7% per 0.5 °C (additively), estimate the BMR at {T} °C (in MJ/day).",
+    "de": "Ein Patient hat bei 37 °C einen GU von {M} MJ/Tag. Schätzen Sie mit +7 % pro 0,5 °C (additiv) den GU bei {T} °C (in MJ/Tag)."
    },
    "answer": 8.23,
    "unit": "MJ/j",
    "tol": 0.02,
    "steps": {
-    "fr": "+1,5 °C = 3 × 0,5 °C → +21 % ; 6,8 × 1,21 ≈ 8,23 MJ/j.",
-    "en": "+1.5 °C = 3 × 0.5 °C → +21%; 6.8 × 1.21 ≈ 8.23 MJ/day.",
-    "de": "+1,5 °C = 3 × 0,5 °C → +21 %; 6,8 × 1,21 ≈ 8,23 MJ/Tag."
+    "fr": "+{=T-37} °C = {=2*(T-37)} × 0,5 °C → +{=14*(T-37)} % ; {M} × {=1+0.14*(T-37)} ≈ {=M*(1+0.14*(T-37))} MJ/j.",
+    "en": "+{=T-37} °C = {=2*(T-37)} × 0.5 °C → +{=14*(T-37)}%; {M} × {=1+0.14*(T-37)} ≈ {=M*(1+0.14*(T-37))} MJ/day.",
+    "de": "+{=T-37} °C = {=2*(T-37)} × 0,5 °C → +{=14*(T-37)} %; {M} × {=1+0.14*(T-37)} ≈ {=M*(1+0.14*(T-37))} MJ/Tag."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "M": {
+      "v": 6.8,
+      "min": 5.5,
+      "max": 8.5,
+      "step": 0.1,
+      "dp": 1
+     },
+     "T": {
+      "v": 38.5,
+      "min": 37.5,
+      "max": 40,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "M*(1+0.14*(T-37))"
+   }
   },
   {
    "id": "physio-47-0025",
@@ -4153,19 +4269,48 @@
     "de": "Summe aus (Dauer × Stundenverbrauch). Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Journée : 8 h de sommeil à 280 kJ/h, 9 h de bureau à 400 kJ/h, 6 h assis à 380 kJ/h, 1 h de vélo à 1 500 kJ/h. Dépense totale (kJ) ?",
-    "en": "Day: 8 h sleep at 280 kJ/h, 9 h office at 400 kJ/h, 6 h sitting at 380 kJ/h, 1 h cycling at 1,500 kJ/h. Total expenditure (kJ)?",
-    "de": "Tag: 8 h Schlaf mit 280 kJ/h, 9 h Büro mit 400 kJ/h, 6 h Sitzen mit 380 kJ/h, 1 h Radfahren mit 1 500 kJ/h. Gesamtverbrauch (kJ)?"
+    "fr": "Journée : 8 h de sommeil à {a} kJ/h, 9 h de bureau à {b} kJ/h, 6 h assis à {c} kJ/h, 1 h de vélo à {d} kJ/h. Dépense totale (kJ) ?",
+    "en": "Day: 8 h sleep at {a} kJ/h, 9 h office at {b} kJ/h, 6 h sitting at {c} kJ/h, 1 h cycling at {d} kJ/h. Total expenditure (kJ)?",
+    "de": "Tag: 8 h Schlaf mit {a} kJ/h, 9 h Büro mit {b} kJ/h, 6 h Sitzen mit {c} kJ/h, 1 h Radfahren mit {d} kJ/h. Gesamtverbrauch (kJ)?"
    },
    "answer": 9620,
    "unit": "kJ",
    "tol": 0.01,
    "steps": {
-    "fr": "2 240 + 3 600 + 2 280 + 1 500 = 9 620 kJ.",
-    "en": "2,240 + 3,600 + 2,280 + 1,500 = 9,620 kJ.",
-    "de": "2 240 + 3 600 + 2 280 + 1 500 = 9 620 kJ."
+    "fr": "{=8*a} + {=9*b} + {=6*c} + {d} = {=8*a+9*b+6*c+d} kJ.",
+    "en": "{=8*a} + {=9*b} + {=6*c} + {d} = {=8*a+9*b+6*c+d} kJ.",
+    "de": "{=8*a} + {=9*b} + {=6*c} + {d} = {=8*a+9*b+6*c+d} kJ."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 280,
+      "min": 240,
+      "max": 320,
+      "step": 10
+     },
+     "b": {
+      "v": 400,
+      "min": 300,
+      "max": 500,
+      "step": 20
+     },
+     "c": {
+      "v": 380,
+      "min": 300,
+      "max": 460,
+      "step": 10
+     },
+     "d": {
+      "v": 1500,
+      "min": 1000,
+      "max": 2500,
+      "step": 100
+     }
+    },
+    "expr": "8*a+9*b+6*c+d"
+   }
   },
   {
    "id": "physio-47-0026",
@@ -4178,24 +4323,41 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Énergie lipidique = 30 % du total, à diviser par ≈ 39 kJ/g (et non 9,3 qui est en kcal/g). Réponse déduite du cours (exemple chiffré personnel, pas de corrigé dans le livre).",
-    "en": "Fat energy = 30% of total, divided by ≈ 39 kJ/g (not 9.3, which is kcal/g). Answer derived from the course (own numerical example, no worked answer in the book).",
-    "de": "Fettenergie = 30 % der Summe, geteilt durch ≈ 39 kJ/g (nicht 9,3, das ist kcal/g). Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+    "fr": "Énergie lipidique = {p} % du total, à diviser par ≈ 39 kJ/g (et non 9,3 qui est en kcal/g). Réponse déduite du cours (exemple chiffré personnel, pas de corrigé dans le livre).",
+    "en": "Fat energy = {p}% of total, divided by ≈ 39 kJ/g (not 9.3, which is kcal/g). Answer derived from the course (own numerical example, no worked answer in the book).",
+    "de": "Fettenergie = {p} % der Summe, geteilt durch ≈ 39 kJ/g (nicht 9,3, das ist kcal/g). Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un régime de 10 000 kJ/j doit apporter 30 % de son énergie sous forme de lipides. Combien de grammes de lipides (≈ 39 kJ/g) ?",
-    "en": "A 10,000 kJ/day diet must supply 30% of its energy as fat. How many grams of fat (≈ 39 kJ/g)?",
-    "de": "Eine Kost von 10 000 kJ/Tag soll 30 % der Energie als Fett liefern. Wie viel Gramm Fett (≈ 39 kJ/g)?"
+    "fr": "Un régime de {E} kJ/j doit apporter {p} % de son énergie sous forme de lipides. Combien de grammes de lipides (≈ 39 kJ/g) ?",
+    "en": "A {E} kJ/day diet must supply {p}% of its energy as fat. How many grams of fat (≈ 39 kJ/g)?",
+    "de": "Eine Kost von {E} kJ/Tag soll {p} % der Energie als Fett liefern. Wie viel Gramm Fett (≈ 39 kJ/g)?"
    },
    "answer": 76.9,
    "unit": "g",
    "tol": 0.02,
    "steps": {
-    "fr": "10 000 × 0,30 = 3 000 kJ ; 3 000 ÷ 39 ≈ 76,9 g.",
-    "en": "10,000 × 0.30 = 3,000 kJ; 3,000 ÷ 39 ≈ 76.9 g.",
-    "de": "10 000 × 0,30 = 3 000 kJ; 3 000 ÷ 39 ≈ 76,9 g."
+    "fr": "{E} × {=p/100} = {=E*p/100} kJ ; {=E*p/100} ÷ 39 ≈ {=E*p/100/39} g.",
+    "en": "{E} × {=p/100} = {=E*p/100} kJ; {=E*p/100} ÷ 39 ≈ {=E*p/100/39} g.",
+    "de": "{E} × {=p/100} = {=E*p/100} kJ; {=E*p/100} ÷ 39 ≈ {=E*p/100/39} g."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "E": {
+      "v": 10000,
+      "min": 7000,
+      "max": 14000,
+      "step": 500
+     },
+     "p": {
+      "v": 30,
+      "min": 20,
+      "max": 40,
+      "step": 5
+     }
+    },
+    "expr": "E*p/100/39"
+   }
   },
   {
    "id": "physio-47-0027",
@@ -5313,18 +5475,41 @@
     "de": "Volumen = Absinken × Eichfaktor; Rate = Volumen ÷ Zeit. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Au spiromètre à cloche (CO₂ absorbé par la chaux sodée), la cloche descend de 60 mm en 5 min. L'étalonnage est de 25 mL d'O₂ par mm. Quelle est la consommation d'oxygène en L/min ?",
-    "en": "With a bell spirometer (CO₂ absorbed by soda lime), the bell sinks 60 mm in 5 min. The calibration is 25 mL of O₂ per mm. What is the oxygen consumption in L/min?",
-    "de": "Am Glockenspirometer (CO₂ durch Natronkalk gebunden) sinkt die Glocke in 5 min um 60 mm. Die Eichung beträgt 25 mL O₂ pro mm. Wie groß ist der Sauerstoffverbrauch in L/min?"
+    "fr": "Au spiromètre à cloche (CO₂ absorbé par la chaux sodée), la cloche descend de {mm} mm en {t} min. L'étalonnage est de {cal} mL d'O₂ par mm. Quelle est la consommation d'oxygène en L/min ?",
+    "en": "With a bell spirometer (CO₂ absorbed by soda lime), the bell sinks {mm} mm in {t} min. The calibration is {cal} mL of O₂ per mm. What is the oxygen consumption in L/min?",
+    "de": "Am Glockenspirometer (CO₂ durch Natronkalk gebunden) sinkt die Glocke in {t} min um {mm} mm. Die Eichung beträgt {cal} mL O₂ pro mm. Wie groß ist der Sauerstoffverbrauch in L/min?"
    },
    "answer": 0.3,
    "unit": "L/min",
    "tol": 0.02,
    "derived": true,
    "steps": {
-    "fr": "60 mm × 25 mL/mm = 1 500 mL = 1,5 L en 5 min ; 1,5 ÷ 5 = 0,30 L/min.",
-    "en": "60 mm × 25 mL/mm = 1,500 mL = 1.5 L in 5 min; 1.5 ÷ 5 = 0.30 L/min.",
-    "de": "60 mm × 25 mL/mm = 1 500 mL = 1,5 L in 5 min; 1,5 ÷ 5 = 0,30 L/min."
+    "fr": "{mm} mm × {cal} mL/mm = {=mm*cal} mL = {=mm*cal/1000} L en {t} min ; {=mm*cal/1000} ÷ {t} = {=mm*cal/1000/t} L/min.",
+    "en": "{mm} mm × {cal} mL/mm = {=mm*cal} mL = {=mm*cal/1000} L in {t} min; {=mm*cal/1000} ÷ {t} = {=mm*cal/1000/t} L/min.",
+    "de": "{mm} mm × {cal} mL/mm = {=mm*cal} mL = {=mm*cal/1000} L in {t} min; {=mm*cal/1000} ÷ {t} = {=mm*cal/1000/t} L/min."
+   },
+   "gen": {
+    "vars": {
+     "mm": {
+      "v": 60,
+      "min": 30,
+      "max": 100,
+      "step": 2
+     },
+     "cal": {
+      "v": 25,
+      "min": 20,
+      "max": 30,
+      "step": 1
+     },
+     "t": {
+      "v": 5,
+      "min": 3,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "mm*cal/1000/t"
    }
   },
   {
@@ -5343,18 +5528,36 @@
     "de": "Tages-GU = GU pro m² und Stunde × Oberfläche × 24 h. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une femme de 1,60 m² de surface corporelle a un MB de 140 kJ·m⁻²·h⁻¹. Quelle est sa dépense de base sur 24 h, en kJ ?",
-    "en": "A woman with a body surface area of 1.60 m² has a BMR of 140 kJ·m⁻²·h⁻¹. What is her basal expenditure over 24 h, in kJ?",
-    "de": "Eine Frau mit 1,60 m² Körperoberfläche hat einen GU von 140 kJ·m⁻²·h⁻¹. Wie groß ist ihr Grundverbrauch in 24 h, in kJ?"
+    "fr": "Une femme de {S} m² de surface corporelle a un MB de {M} kJ·m⁻²·h⁻¹. Quelle est sa dépense de base sur 24 h, en kJ ?",
+    "en": "A woman with a body surface area of {S} m² has a BMR of {M} kJ·m⁻²·h⁻¹. What is her basal expenditure over 24 h, in kJ?",
+    "de": "Eine Frau mit {S} m² Körperoberfläche hat einen GU von {M} kJ·m⁻²·h⁻¹. Wie groß ist ihr Grundverbrauch in 24 h, in kJ?"
    },
    "answer": 5376,
    "unit": "kJ",
    "tol": 0.01,
    "derived": true,
    "steps": {
-    "fr": "140 × 1,60 = 224 kJ/h ; × 24 = 5 376 kJ (≈ 5,4 MJ, soit ≈ 1 280 kcal).",
-    "en": "140 × 1.60 = 224 kJ/h; × 24 = 5,376 kJ (≈ 5.4 MJ, i.e. ≈ 1,280 kcal).",
-    "de": "140 × 1,60 = 224 kJ/h; × 24 = 5 376 kJ (≈ 5,4 MJ, also ≈ 1 280 kcal)."
+    "fr": "{M} × {S} = {=M*S} kJ/h ; × 24 = {=M*S*24} kJ (≈ {=M*S*24/1000} MJ, soit ≈ {=M*S*24/4.187} kcal).",
+    "en": "{M} × {S} = {=M*S} kJ/h; × 24 = {=M*S*24} kJ (≈ {=M*S*24/1000} MJ, i.e. ≈ {=M*S*24/4.187} kcal).",
+    "de": "{M} × {S} = {=M*S} kJ/h; × 24 = {=M*S*24} kJ (≈ {=M*S*24/1000} MJ, also ≈ {=M*S*24/4.187} kcal)."
+   },
+   "gen": {
+    "vars": {
+     "S": {
+      "v": 1.6,
+      "min": 1.4,
+      "max": 2.2,
+      "step": 0.05,
+      "dp": 2
+     },
+     "M": {
+      "v": 140,
+      "min": 130,
+      "max": 170,
+      "step": 5
+     }
+    },
+    "expr": "M*S*24"
    }
   },
   {
@@ -5373,18 +5576,35 @@
     "de": "Die Energie steht hier in kcal, also durch 4,1 kcal/g teilen (nicht durch 17, das ist kJ/g). Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une ration de 2 200 kcal/j doit fournir 15 % de son énergie sous forme de protéines (≈ 4,1 kcal/g). Combien de grammes de protéines ?",
-    "en": "A diet of 2,200 kcal/day must supply 15% of its energy as protein (≈ 4.1 kcal/g). How many grams of protein?",
-    "de": "Eine Kost von 2 200 kcal/Tag soll 15 % der Energie als Protein liefern (≈ 4,1 kcal/g). Wie viel Gramm Protein?"
+    "fr": "Une ration de {K} kcal/j doit fournir {p} % de son énergie sous forme de protéines (≈ 4,1 kcal/g). Combien de grammes de protéines ?",
+    "en": "A diet of {K} kcal/day must supply {p}% of its energy as protein (≈ 4.1 kcal/g). How many grams of protein?",
+    "de": "Eine Kost von {K} kcal/Tag soll {p} % der Energie als Protein liefern (≈ 4,1 kcal/g). Wie viel Gramm Protein?"
    },
    "answer": 80.5,
    "unit": "g",
    "tol": 0.02,
    "derived": true,
    "steps": {
-    "fr": "2 200 × 0,15 = 330 kcal ; 330 ÷ 4,1 ≈ 80,5 g.",
-    "en": "2,200 × 0.15 = 330 kcal; 330 ÷ 4.1 ≈ 80.5 g.",
-    "de": "2 200 × 0,15 = 330 kcal; 330 ÷ 4,1 ≈ 80,5 g."
+    "fr": "{K} × {=p/100} = {=K*p/100} kcal ; {=K*p/100} ÷ 4,1 ≈ {=K*p/100/4.1} g.",
+    "en": "{K} × {=p/100} = {=K*p/100} kcal; {=K*p/100} ÷ 4.1 ≈ {=K*p/100/4.1} g.",
+    "de": "{K} × {=p/100} = {=K*p/100} kcal; {=K*p/100} ÷ 4,1 ≈ {=K*p/100/4.1} g."
+   },
+   "gen": {
+    "vars": {
+     "K": {
+      "v": 2200,
+      "min": 1600,
+      "max": 3200,
+      "step": 100
+     },
+     "p": {
+      "v": 15,
+      "min": 10,
+      "max": 25,
+      "step": 1
+     }
+    },
+    "expr": "K*p/100/4.1"
    }
   },
   {
@@ -5403,18 +5623,29 @@
     "de": "1 W = 1 J·s⁻¹: in Joule umrechnen, dann durch 60 s teilen. Antwort aus dem Lehrstoff abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une activité coûte 21 kJ par minute. Exprimez cette dépense en watts.",
-    "en": "An activity costs 21 kJ per minute. Express this expenditure in watts.",
-    "de": "Eine Tätigkeit kostet 21 kJ pro Minute. Geben Sie diesen Verbrauch in Watt an."
+    "fr": "Une activité coûte {k} kJ par minute. Exprimez cette dépense en watts.",
+    "en": "An activity costs {k} kJ per minute. Express this expenditure in watts.",
+    "de": "Eine Tätigkeit kostet {k} kJ pro Minute. Geben Sie diesen Verbrauch in Watt an."
    },
    "answer": 350,
    "unit": "W",
    "tol": 0.01,
    "derived": true,
    "steps": {
-    "fr": "21 kJ = 21 000 J ; 21 000 ÷ 60 s = 350 J·s⁻¹ = 350 W.",
-    "en": "21 kJ = 21,000 J; 21,000 ÷ 60 s = 350 J·s⁻¹ = 350 W.",
-    "de": "21 kJ = 21 000 J; 21 000 ÷ 60 s = 350 J·s⁻¹ = 350 W."
+    "fr": "{k} kJ = {=k*1000} J ; {=k*1000} ÷ 60 s = {=k*1000/60} J·s⁻¹ = {=k*1000/60} W.",
+    "en": "{k} kJ = {=k*1000} J; {=k*1000} ÷ 60 s = {=k*1000/60} J·s⁻¹ = {=k*1000/60} W.",
+    "de": "{k} kJ = {=k*1000} J; {=k*1000} ÷ 60 s = {=k*1000/60} J·s⁻¹ = {=k*1000/60} W."
+   },
+   "gen": {
+    "vars": {
+     "k": {
+      "v": 21,
+      "min": 5,
+      "max": 40,
+      "step": 1
+     }
+    },
+    "expr": "k*1000/60"
    }
   },
   {

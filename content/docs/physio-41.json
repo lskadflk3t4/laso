@@ -2495,19 +2495,31 @@
     "de": "Ein Abfall um 0,3 pH-Einheiten verdoppelt etwa [H⁺] (40 → 80 nmol/l). Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Quelle est la concentration en H⁺ (en nmol/l) d'un plasma à pH 7,10 ?",
-    "en": "What is the H⁺ concentration (nmol/l) of plasma at pH 7.10?",
-    "de": "Wie hoch ist die H⁺-Konzentration (nmol/l) eines Plasmas mit pH 7,10?"
+    "fr": "Quelle est la concentration en H⁺ (en nmol/l) d'un plasma à pH {pH} ?",
+    "en": "What is the H⁺ concentration (nmol/l) of plasma at pH {pH}?",
+    "de": "Wie hoch ist die H⁺-Konzentration (nmol/l) eines Plasmas mit pH {pH}?"
    },
    "answer": 79.4,
    "unit": "nmol/l",
    "tol": 0.02,
    "steps": {
-    "fr": "[H⁺] = 10⁻⁷'¹ mol/l = 7,94 × 10⁻⁸ mol/l ≈ 79 nmol/l.",
-    "en": "[H⁺] = 10⁻⁷·¹ mol/l = 7.94 × 10⁻⁸ mol/l ≈ 79 nmol/l.",
-    "de": "[H⁺] = 10⁻⁷·¹ mol/l = 7,94 × 10⁻⁸ mol/l ≈ 79 nmol/l."
+    "fr": "[H⁺] = 10^(−{pH}) mol/l = {=10^(8-pH)} × 10⁻⁸ mol/l ≈ {=10^(9-pH)} nmol/l.",
+    "en": "[H⁺] = 10^(−{pH}) mol/l = {=10^(8-pH)} × 10⁻⁸ mol/l ≈ {=10^(9-pH)} nmol/l.",
+    "de": "[H⁺] = 10^(−{pH}) mol/l = {=10^(8-pH)} × 10⁻⁸ mol/l ≈ {=10^(9-pH)} nmol/l."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.1,
+      "min": 6.9,
+      "max": 7.6,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "10^(9-pH)"
+   }
   },
   {
    "id": "physio-41-0004",
@@ -2525,19 +2537,31 @@
     "de": "Jede pH-Einheit entspricht einem Faktor 10. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Combien de fois l'urine à pH 5,4 contient-elle plus de H⁺ libres que le sang à pH 7,4 ?",
-    "en": "How many times more free H⁺ does urine at pH 5.4 contain than blood at pH 7.4?",
-    "de": "Wie viel Mal mehr freie H⁺ enthält Harn mit pH 5,4 als Blut mit pH 7,4?"
+    "fr": "Combien de fois l'urine à pH {u} contient-elle plus de H⁺ libres que le sang à pH 7,4 ?",
+    "en": "How many times more free H⁺ does urine at pH {u} contain than blood at pH 7.4?",
+    "de": "Wie viel Mal mehr freie H⁺ enthält Harn mit pH {u} als Blut mit pH 7,4?"
    },
    "answer": 100,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "Écart de 2 unités → 10² = 100 fois.",
-    "en": "Difference of 2 units → 10² = 100 times.",
-    "de": "Differenz von 2 Einheiten → 10² = 100-mal."
+    "fr": "Écart de {=7.4-u} unités → 10^{=7.4-u} = {=10^(7.4-u)} fois.",
+    "en": "Difference of {=7.4-u} units → 10^{=7.4-u} = {=10^(7.4-u)} times.",
+    "de": "Differenz von {=7.4-u} Einheiten → 10^{=7.4-u} = {=10^(7.4-u)}-mal."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "u": {
+      "v": 5.4,
+      "min": 4.5,
+      "max": 6.5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "10^(7.4-u)"
+   }
   },
   {
    "id": "physio-41-0005",
@@ -3020,24 +3044,41 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Le rapport HCO₃⁻/CO₂ dissous tombe de 20 (normal, pH 7,40) à 10 : bicarbonate bas avec PCO₂ normale = acidose métabolique non compensée. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "The HCO₃⁻/dissolved CO₂ ratio falls from 20 (normal, pH 7.40) to 10: low bicarbonate with normal PCO₂ = uncompensated metabolic acidosis. Answer derived from the course (no worked answer in the book).",
-    "de": "Das Verhältnis HCO₃⁻/gelöstes CO₂ fällt von 20 (normal, pH 7,40) auf 10: niedriges Bicarbonat bei normalem PCO₂ = unkompensierte metabolische Azidose. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
+    "fr": "Le rapport HCO₃⁻/CO₂ dissous tombe de 20 (normal, pH 7,40) à {=H/(0.03*P)} : bicarbonate bas avec PCO₂ normale = acidose métabolique non compensée. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The HCO₃⁻/dissolved CO₂ ratio falls from 20 (normal, pH 7.40) to {=H/(0.03*P)}: low bicarbonate with normal PCO₂ = uncompensated metabolic acidosis. Answer derived from the course (no worked answer in the book).",
+    "de": "Das Verhältnis HCO₃⁻/gelöstes CO₂ fällt von 20 (normal, pH 7,40) auf {=H/(0.03*P)}: niedriges Bicarbonat bei normalem PCO₂ = unkompensierte metabolische Azidose. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Plasma : HCO₃⁻ = 12 mmol/l, PCO₂ = 40 mmHg (α = 0,03 mmol/l/mmHg ; pKa 6,1). Calculez le pH.",
-    "en": "Plasma: HCO₃⁻ = 12 mmol/l, PCO₂ = 40 mmHg (α = 0.03 mmol/l/mmHg; pKa 6.1). Calculate the pH.",
-    "de": "Plasma: HCO₃⁻ = 12 mmol/l, PCO₂ = 40 mmHg (α = 0,03 mmol/l/mmHg; pKa 6,1). Berechnen Sie den pH."
+    "fr": "Plasma : HCO₃⁻ = {H} mmol/l, PCO₂ = {P} mmHg (α = 0,03 mmol/l/mmHg ; pKa 6,1). Calculez le pH.",
+    "en": "Plasma: HCO₃⁻ = {H} mmol/l, PCO₂ = {P} mmHg (α = 0.03 mmol/l/mmHg; pKa 6.1). Calculate the pH.",
+    "de": "Plasma: HCO₃⁻ = {H} mmol/l, PCO₂ = {P} mmHg (α = 0,03 mmol/l/mmHg; pKa 6,1). Berechnen Sie den pH."
    },
    "answer": 7.1,
    "unit": "",
    "tol": 0.005,
    "steps": {
-    "fr": "CO₂ dissous = 0,03 × 40 = 1,2 mmol/l ; pH = 6,1 + log(12/1,2) = 6,1 + log 10 = 6,1 + 1,00 = 7,10.",
-    "en": "Dissolved CO₂ = 0.03 × 40 = 1.2 mmol/l; pH = 6.1 + log(12/1.2) = 6.1 + log 10 = 6.1 + 1.00 = 7.10.",
-    "de": "Gelöstes CO₂ = 0,03 × 40 = 1,2 mmol/l; pH = 6,1 + log(12/1,2) = 6,1 + log 10 = 6,1 + 1,00 = 7,10."
+    "fr": "CO₂ dissous = 0,03 × {P} = {=0.03*P} mmol/l ; pH = 6,1 + log({H}/{=0.03*P}) = 6,1 + log {=H/(0.03*P)} = 6,1 + {=log(H/(0.03*P))} = {=6.1+log(H/(0.03*P))}.",
+    "en": "Dissolved CO₂ = 0.03 × {P} = {=0.03*P} mmol/l; pH = 6.1 + log({H}/{=0.03*P}) = 6.1 + log {=H/(0.03*P)} = 6.1 + {=log(H/(0.03*P))} = {=6.1+log(H/(0.03*P))}.",
+    "de": "Gelöstes CO₂ = 0,03 × {P} = {=0.03*P} mmol/l; pH = 6,1 + log({H}/{=0.03*P}) = 6,1 + log {=H/(0.03*P)} = 6,1 + {=log(H/(0.03*P))} = {=6.1+log(H/(0.03*P))}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "H": {
+      "v": 12,
+      "min": 8,
+      "max": 16,
+      "step": 1
+     },
+     "P": {
+      "v": 40,
+      "min": 36,
+      "max": 44,
+      "step": 1
+     }
+    },
+    "expr": "6.1+log(H/(0.03*P))"
+   }
   },
   {
    "id": "physio-41-0014",
@@ -3055,19 +3096,30 @@
     "de": "Abnorme Werte, aber normales Verhältnis: normaler pH (vollständige Kompensation). Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Plasma : HCO₃⁻ = 30 mmol/l, PCO₂ = 50 mmHg. Calculez le pH (α = 0,03).",
-    "en": "Plasma: HCO₃⁻ = 30 mmol/l, PCO₂ = 50 mmHg. Calculate pH (α = 0.03).",
-    "de": "Plasma: HCO₃⁻ = 30 mmol/l, PCO₂ = 50 mmHg. Berechnen Sie den pH (α = 0,03)."
+    "fr": "Plasma : HCO₃⁻ = {=0.6*P|0} mmol/l, PCO₂ = {P} mmHg. Calculez le pH (α = 0,03).",
+    "en": "Plasma: HCO₃⁻ = {=0.6*P|0} mmol/l, PCO₂ = {P} mmHg. Calculate pH (α = 0.03).",
+    "de": "Plasma: HCO₃⁻ = {=0.6*P|0} mmol/l, PCO₂ = {P} mmHg. Berechnen Sie den pH (α = 0,03)."
    },
    "answer": 7.4,
    "unit": "",
    "tol": 0.005,
    "steps": {
-    "fr": "CO₂ dissous = 1,5 ; 30/1,5 = 20 ; pH = 6,1 + 1,30 = 7,40.",
-    "en": "Dissolved CO₂ = 1.5; 30/1.5 = 20; pH = 6.1 + 1.30 = 7.40.",
-    "de": "Gelöstes CO₂ = 1,5; 30/1,5 = 20; pH = 6,1 + 1,30 = 7,40."
+    "fr": "CO₂ dissous = {=0.03*P} ; {=0.6*P}/{=0.03*P} = 20 ; pH = 6,1 + 1,30 = 7,40.",
+    "en": "Dissolved CO₂ = {=0.03*P}; {=0.6*P}/{=0.03*P} = 20; pH = 6.1 + 1.30 = 7.40.",
+    "de": "Gelöstes CO₂ = {=0.03*P}; {=0.6*P}/{=0.03*P} = 20; pH = 6,1 + 1,30 = 7,40."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 50,
+      "min": 40,
+      "max": 70,
+      "step": 5
+     }
+    },
+    "expr": "6.1+log(0.6*P/(0.03*P))"
+   }
   },
   {
    "id": "physio-41-0015",
@@ -3085,19 +3137,31 @@
     "de": "Geschlossenes System: Gesamtphosphat unverändert, nur das Basen/Säure-Verhältnis ändert sich. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Un litre de tampon phosphate contient 1,0 mmol HPO₄²⁻ et 1,0 mmol H₂PO₄⁻ (pKa 6,8). On ajoute 0,2 mmol de HCl. Quel est le nouveau pH ?",
-    "en": "One litre of phosphate buffer contains 1.0 mmol HPO₄²⁻ and 1.0 mmol H₂PO₄⁻ (pKa 6.8). 0.2 mmol HCl is added. What is the new pH?",
-    "de": "Ein Liter Phosphatpuffer enthält 1,0 mmol HPO₄²⁻ und 1,0 mmol H₂PO₄⁻ (pKa 6,8). Man gibt 0,2 mmol HCl zu. Wie hoch ist der neue pH?"
+    "fr": "Un litre de tampon phosphate contient 1,0 mmol HPO₄²⁻ et 1,0 mmol H₂PO₄⁻ (pKa 6,8). On ajoute {a} mmol de HCl. Quel est le nouveau pH ?",
+    "en": "One litre of phosphate buffer contains 1.0 mmol HPO₄²⁻ and 1.0 mmol H₂PO₄⁻ (pKa 6.8). {a} mmol HCl is added. What is the new pH?",
+    "de": "Ein Liter Phosphatpuffer enthält 1,0 mmol HPO₄²⁻ und 1,0 mmol H₂PO₄⁻ (pKa 6,8). Man gibt {a} mmol HCl zu. Wie hoch ist der neue pH?"
    },
    "answer": 6.62,
    "unit": "",
    "tol": 0.005,
    "steps": {
-    "fr": "HPO₄²⁻ 0,8 ; H₂PO₄⁻ 1,2 ; pH = 6,8 + log(0,8/1,2) = 6,8 − 0,18 = 6,62.",
-    "en": "HPO₄²⁻ 0.8; H₂PO₄⁻ 1.2; pH = 6.8 + log(0.8/1.2) = 6.8 − 0.18 = 6.62.",
-    "de": "HPO₄²⁻ 0,8; H₂PO₄⁻ 1,2; pH = 6,8 + log(0,8/1,2) = 6,8 − 0,18 = 6,62."
+    "fr": "HPO₄²⁻ {=1-a} ; H₂PO₄⁻ {=1+a} ; pH = 6,8 + log({=1-a}/{=1+a}) = 6,8 − {=-log((1-a)/(1+a))} = {=6.8+log((1-a)/(1+a))}.",
+    "en": "HPO₄²⁻ {=1-a}; H₂PO₄⁻ {=1+a}; pH = 6.8 + log({=1-a}/{=1+a}) = 6.8 − {=-log((1-a)/(1+a))} = {=6.8+log((1-a)/(1+a))}.",
+    "de": "HPO₄²⁻ {=1-a}; H₂PO₄⁻ {=1+a}; pH = 6,8 + log({=1-a}/{=1+a}) = 6,8 − {=-log((1-a)/(1+a))} = {=6.8+log((1-a)/(1+a))}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 0.2,
+      "min": 0.1,
+      "max": 0.6,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "6.8+log((1-a)/(1+a))"
+   }
   },
   {
    "id": "physio-41-0016",
@@ -3318,24 +3382,36 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Si la ventilation maintient le CO₂ à 1,2, le pH ne descend qu'à ≈ 7,39 : avantage du système ouvert. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "If ventilation holds CO₂ at 1.2, pH falls only to ≈ 7.39: the advantage of an open system. Answer derived from the course (no worked answer in the book).",
-    "de": "Hält die Ventilation das CO₂ bei 1,2, sinkt der pH nur auf ≈ 7,39: Vorteil des offenen Systems. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
+    "fr": "Si la ventilation maintient le CO₂ à 1,2, le pH ne descend qu'à ≈ {=6.1+log((24-a)/1.2)} : avantage du système ouvert. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "If ventilation holds CO₂ at 1.2, pH falls only to ≈ {=6.1+log((24-a)/1.2)}: the advantage of an open system. Answer derived from the course (no worked answer in the book).",
+    "de": "Hält die Ventilation das CO₂ bei 1,2, sinkt der pH nur auf ≈ {=6.1+log((24-a)/1.2)}: Vorteil des offenen Systems. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "0,5 mmol de H⁺ sont ajoutés à 1 l de plasma (HCO₃⁻ 24, CO₂ dissous 1,2 mmol/l). Si le CO₂ formé n'est PAS éliminé, quel est le pH ?",
-    "en": "0.5 mmol H⁺ is added to 1 l of plasma (HCO₃⁻ 24, dissolved CO₂ 1.2 mmol/l). If the CO₂ formed is NOT removed, what is the pH?",
-    "de": "0,5 mmol H⁺ werden 1 l Plasma zugesetzt (HCO₃⁻ 24, gelöstes CO₂ 1,2 mmol/l). Wird das gebildete CO₂ NICHT entfernt, wie hoch ist der pH?"
+    "fr": "{a} mmol de H⁺ sont ajoutés à 1 l de plasma (HCO₃⁻ 24, CO₂ dissous 1,2 mmol/l). Si le CO₂ formé n'est PAS éliminé, quel est le pH ?",
+    "en": "{a} mmol H⁺ is added to 1 l of plasma (HCO₃⁻ 24, dissolved CO₂ 1.2 mmol/l). If the CO₂ formed is NOT removed, what is the pH?",
+    "de": "{a} mmol H⁺ werden 1 l Plasma zugesetzt (HCO₃⁻ 24, gelöstes CO₂ 1,2 mmol/l). Wird das gebildete CO₂ NICHT entfernt, wie hoch ist der pH?"
    },
    "answer": 7.24,
    "unit": "",
    "tol": 0.005,
    "steps": {
-    "fr": "HCO₃⁻ = 23,5 ; CO₂ = 1,7 ; pH = 6,1 + log(23,5/1,7) = 6,1 + 1,14 = 7,24.",
-    "en": "HCO₃⁻ = 23.5; CO₂ = 1.7; pH = 6.1 + log(23.5/1.7) = 6.1 + 1.14 = 7.24.",
-    "de": "HCO₃⁻ = 23,5; CO₂ = 1,7; pH = 6,1 + log(23,5/1,7) = 6,1 + 1,14 = 7,24."
+    "fr": "HCO₃⁻ = {=24-a} ; CO₂ = {=1.2+a} ; pH = 6,1 + log({=24-a}/{=1.2+a}) = 6,1 + {=log((24-a)/(1.2+a))} = {=6.1+log((24-a)/(1.2+a))}.",
+    "en": "HCO₃⁻ = {=24-a}; CO₂ = {=1.2+a}; pH = 6.1 + log({=24-a}/{=1.2+a}) = 6.1 + {=log((24-a)/(1.2+a))} = {=6.1+log((24-a)/(1.2+a))}.",
+    "de": "HCO₃⁻ = {=24-a}; CO₂ = {=1.2+a}; pH = 6,1 + log({=24-a}/{=1.2+a}) = 6,1 + {=log((24-a)/(1.2+a))} = {=6.1+log((24-a)/(1.2+a))}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 0.5,
+      "min": 0.2,
+      "max": 1.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "6.1+log((24-a)/(1.2+a))"
+   }
   },
   {
    "id": "physio-41-0021",
@@ -3433,19 +3509,36 @@
     "de": "Der alveoläre PCO₂ ist umgekehrt proportional zur alveolären Ventilation. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "À production de CO₂ constante, la ventilation alvéolaire passe durablement de 4 à 6 l/min. Partant d'une PaCO₂ de 40 mmHg, quelle sera la nouvelle PaCO₂ (mmHg) ?",
-    "en": "At constant CO₂ production, alveolar ventilation rises steadily from 4 to 6 l/min. Starting from PaCO₂ 40 mmHg, what is the new PaCO₂ (mmHg)?",
-    "de": "Bei konstanter CO₂-Produktion steigt die alveoläre Ventilation dauerhaft von 4 auf 6 l/min. Ausgehend von PaCO₂ 40 mmHg: Wie hoch ist der neue PaCO₂ (mmHg)?"
+    "fr": "À production de CO₂ constante, la ventilation alvéolaire passe durablement de {v1} à {v2} l/min. Partant d'une PaCO₂ de 40 mmHg, quelle sera la nouvelle PaCO₂ (mmHg) ?",
+    "en": "At constant CO₂ production, alveolar ventilation rises steadily from {v1} to {v2} l/min. Starting from PaCO₂ 40 mmHg, what is the new PaCO₂ (mmHg)?",
+    "de": "Bei konstanter CO₂-Produktion steigt die alveoläre Ventilation dauerhaft von {v1} auf {v2} l/min. Ausgehend von PaCO₂ 40 mmHg: Wie hoch ist der neue PaCO₂ (mmHg)?"
    },
    "answer": 26.7,
    "unit": "mmHg",
    "tol": 0.02,
    "steps": {
-    "fr": "PCO₂ ∝ 1/V̇A : 40 × 4/6 ≈ 26,7 mmHg.",
-    "en": "PCO₂ ∝ 1/V̇A: 40 × 4/6 ≈ 26.7 mmHg.",
-    "de": "PCO₂ ∝ 1/V̇A: 40 × 4/6 ≈ 26,7 mmHg."
+    "fr": "PCO₂ ∝ 1/V̇A : 40 × {v1}/{v2} ≈ {=40*v1/v2} mmHg.",
+    "en": "PCO₂ ∝ 1/V̇A: 40 × {v1}/{v2} ≈ {=40*v1/v2} mmHg.",
+    "de": "PCO₂ ∝ 1/V̇A: 40 × {v1}/{v2} ≈ {=40*v1/v2} mmHg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "v1": {
+      "v": 4,
+      "min": 3,
+      "max": 5,
+      "step": 0.5
+     },
+     "v2": {
+      "v": 6,
+      "min": 2,
+      "max": 9,
+      "step": 0.5
+     }
+    },
+    "expr": "40*v1/v2"
+   }
   },
   {
    "id": "physio-41-0023",
@@ -3636,19 +3729,30 @@
     "de": "Plasmaphosphat liegt zu ≈ 20 % als H₂PO₄⁻ vor; bei Harn-pH 5 fast vollständig, also haben ≈ 80 % im Tubulus ein H⁺ gebunden. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Un sujet excrète 35 mmol/j de phosphate dans une urine très acide ; 80 % a capté un H⁺. Combien de mmol d'acide sont excrétés sous forme d'acidité titrable phosphatée ?",
-    "en": "A subject excretes 35 mmol/day phosphate in very acid urine; 80% has taken up an H⁺. How many mmol of acid are excreted as phosphate titratable acid?",
-    "de": "Eine Person scheidet 35 mmol/Tag Phosphat in sehr saurem Harn aus; 80 % haben ein H⁺ aufgenommen. Wie viele mmol Säure werden als titrierbare Phosphatsäure ausgeschieden?"
+    "fr": "Un sujet excrète {P} mmol/j de phosphate dans une urine très acide ; 80 % a capté un H⁺. Combien de mmol d'acide sont excrétés sous forme d'acidité titrable phosphatée ?",
+    "en": "A subject excretes {P} mmol/day phosphate in very acid urine; 80% has taken up an H⁺. How many mmol of acid are excreted as phosphate titratable acid?",
+    "de": "Eine Person scheidet {P} mmol/Tag Phosphat in sehr saurem Harn aus; 80 % haben ein H⁺ aufgenommen. Wie viele mmol Säure werden als titrierbare Phosphatsäure ausgeschieden?"
    },
    "answer": 28,
    "unit": "mmol",
    "tol": 0.02,
    "steps": {
-    "fr": "0,80 × 35 = 28 mmol/j.",
-    "en": "0.80 × 35 = 28 mmol/day.",
-    "de": "0,80 × 35 = 28 mmol/Tag."
+    "fr": "0,80 × {P} = {=0.8*P} mmol/j.",
+    "en": "0.80 × {P} = {=0.8*P} mmol/day.",
+    "de": "0,80 × {P} = {=0.8*P} mmol/Tag."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 35,
+      "min": 20,
+      "max": 60,
+      "step": 1
+     }
+    },
+    "expr": "0.8*P"
+   }
   },
   {
    "id": "physio-41-0027",
@@ -4619,19 +4723,37 @@
     "de": "Hoher PCO₂ + erhöhtes HCO₃⁻ + niedriger pH: teilkompensierte respiratorische Azidose. Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "pH 7,32 et HCO₃⁻ 32 mmol/l. Calculez la PaCO₂ (mmHg) avec α = 0,03 et pKa = 6,1.",
-    "en": "pH 7.32 and HCO₃⁻ 32 mmol/l. Calculate PaCO₂ (mmHg) with α = 0.03 and pKa = 6.1.",
-    "de": "pH 7,32 und HCO₃⁻ 32 mmol/l. Berechnen Sie den PaCO₂ (mmHg) mit α = 0,03 und pKa = 6,1."
+    "fr": "pH {pH} et HCO₃⁻ {H} mmol/l. Calculez la PaCO₂ (mmHg) avec α = 0,03 et pKa = 6,1.",
+    "en": "pH {pH} and HCO₃⁻ {H} mmol/l. Calculate PaCO₂ (mmHg) with α = 0.03 and pKa = 6.1.",
+    "de": "pH {pH} und HCO₃⁻ {H} mmol/l. Berechnen Sie den PaCO₂ (mmHg) mit α = 0,03 und pKa = 6,1."
    },
    "answer": 64.3,
    "unit": "mmHg",
    "tol": 0.02,
    "steps": {
-    "fr": "10^(7,32 − 6,1) = 10^1,22 ≈ 16,6 ; PCO₂ = 32 / (0,03 × 16,6) ≈ 64 mmHg.",
-    "en": "10^(7.32 − 6.1) = 10^1.22 ≈ 16.6; PCO₂ = 32 / (0.03 × 16.6) ≈ 64 mmHg.",
-    "de": "10^(7,32 − 6,1) = 10^1,22 ≈ 16,6; PCO₂ = 32 / (0,03 × 16,6) ≈ 64 mmHg."
+    "fr": "10^({pH} − 6,1) = 10^{=pH-6.1} ≈ {=10^(pH-6.1)} ; PCO₂ = {H} / (0,03 × {=10^(pH-6.1)}) ≈ {=H/(0.03*10^(pH-6.1))} mmHg.",
+    "en": "10^({pH} − 6.1) = 10^{=pH-6.1} ≈ {=10^(pH-6.1)}; PCO₂ = {H} / (0.03 × {=10^(pH-6.1)}) ≈ {=H/(0.03*10^(pH-6.1))} mmHg.",
+    "de": "10^({pH} − 6,1) = 10^{=pH-6.1} ≈ {=10^(pH-6.1)}; PCO₂ = {H} / (0,03 × {=10^(pH-6.1)}) ≈ {=H/(0.03*10^(pH-6.1))} mmHg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.32,
+      "min": 7.15,
+      "max": 7.38,
+      "step": 0.01,
+      "dp": 2
+     },
+     "H": {
+      "v": 32,
+      "min": 28,
+      "max": 36,
+      "step": 1
+     }
+    },
+    "expr": "H/(0.03*10^(pH-6.1))"
+   }
   },
   {
    "id": "physio-41-0044",
@@ -4649,19 +4771,42 @@
     "de": "Eine Lücke > 15 mmol/l zeigt überschüssige nicht gemessene Anionen, typisch für metabolische Azidose (z. B. Ketoazidose). Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
    },
    "prompt": {
-    "fr": "Na⁺ 138, Cl⁻ 102, HCO₃⁻ 12 mmol/l. Calculez le trou anionique (mmol/l).",
-    "en": "Na⁺ 138, Cl⁻ 102, HCO₃⁻ 12 mmol/l. Calculate the anion gap (mmol/l).",
-    "de": "Na⁺ 138, Cl⁻ 102, HCO₃⁻ 12 mmol/l. Berechnen Sie die Anionenlücke (mmol/l)."
+    "fr": "Na⁺ {Na}, Cl⁻ {Cl}, HCO₃⁻ {H} mmol/l. Calculez le trou anionique (mmol/l).",
+    "en": "Na⁺ {Na}, Cl⁻ {Cl}, HCO₃⁻ {H} mmol/l. Calculate the anion gap (mmol/l).",
+    "de": "Na⁺ {Na}, Cl⁻ {Cl}, HCO₃⁻ {H} mmol/l. Berechnen Sie die Anionenlücke (mmol/l)."
    },
    "answer": 24,
    "unit": "mmol/l",
    "tol": 0.02,
    "steps": {
-    "fr": "138 − (102 + 12) = 24 mmol/l.",
-    "en": "138 − (102 + 12) = 24 mmol/l.",
-    "de": "138 − (102 + 12) = 24 mmol/l."
+    "fr": "{Na} − ({Cl} + {H}) = {=Na-Cl-H} mmol/l.",
+    "en": "{Na} − ({Cl} + {H}) = {=Na-Cl-H} mmol/l.",
+    "de": "{Na} − ({Cl} + {H}) = {=Na-Cl-H} mmol/l."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Na": {
+      "v": 138,
+      "min": 130,
+      "max": 145,
+      "step": 1
+     },
+     "Cl": {
+      "v": 102,
+      "min": 95,
+      "max": 110,
+      "step": 1
+     },
+     "H": {
+      "v": 12,
+      "min": 8,
+      "max": 26,
+      "step": 1
+     }
+    },
+    "expr": "Na-Cl-H"
+   }
   },
   {
    "id": "physio-41-0045",
@@ -5032,22 +5177,34 @@
    "source": "gen",
    "derived": true,
    "prompt": {
-    "fr": "Un patient hypoventilé a une PaCO₂ de 8,0 kPa. Avec α = 0,225 mmol/l/kPa, quelle est la concentration de CO₂ dissous (mmol/l) ?",
-    "en": "A hypoventilating patient has a PaCO₂ of 8.0 kPa. With α = 0.225 mmol/l/kPa, what is the dissolved CO₂ concentration (mmol/l)?",
-    "de": "Ein hypoventilierender Patient hat einen PaCO₂ von 8,0 kPa. Wie hoch ist mit α = 0,225 mmol/l/kPa die Konzentration des gelösten CO₂ (mmol/l)?"
+    "fr": "Un patient hypoventilé a une PaCO₂ de {P} kPa. Avec α = 0,225 mmol/l/kPa, quelle est la concentration de CO₂ dissous (mmol/l) ?",
+    "en": "A hypoventilating patient has a PaCO₂ of {P} kPa. With α = 0.225 mmol/l/kPa, what is the dissolved CO₂ concentration (mmol/l)?",
+    "de": "Ein hypoventilierender Patient hat einen PaCO₂ von {P} kPa. Wie hoch ist mit α = 0,225 mmol/l/kPa die Konzentration des gelösten CO₂ (mmol/l)?"
    },
    "answer": 1.8,
    "unit": "mmol/l",
    "tol": 0.02,
    "steps": {
-    "fr": "CO₂ dissous = α × PCO₂ = 0,225 × 8,0 = 1,8 mmol/l.",
-    "en": "Dissolved CO₂ = α × PCO₂ = 0.225 × 8.0 = 1.8 mmol/l.",
-    "de": "Gelöstes CO₂ = α × PCO₂ = 0,225 × 8,0 = 1,8 mmol/l."
+    "fr": "CO₂ dissous = α × PCO₂ = 0,225 × {P} = {=0.225*P} mmol/l.",
+    "en": "Dissolved CO₂ = α × PCO₂ = 0.225 × {P} = {=0.225*P} mmol/l.",
+    "de": "Gelöstes CO₂ = α × PCO₂ = 0,225 × {P} = {=0.225*P} mmol/l."
    },
    "explain": {
     "fr": "Loi de Henry : le CO₂ dissous est proportionnel à la PCO₂ (valeur normale 1,2 mmol/l pour 5,3 kPa). Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Henry's law: dissolved CO₂ is proportional to PCO₂ (normal value 1.2 mmol/l at 5.3 kPa). Answer derived from the course (no worked answer in the book).",
     "de": "Henry-Gesetz: Gelöstes CO₂ ist proportional zum PCO₂ (Normalwert 1,2 mmol/l bei 5,3 kPa). Antwort aus dem Lehrstoff abgeleitet (keine Musterlösung im Buch)."
+   },
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 8.0,
+      "min": 5.0,
+      "max": 10.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "0.225*P"
    }
   },
   {

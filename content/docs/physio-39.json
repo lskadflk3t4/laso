@@ -5669,19 +5669,43 @@
     "de": "Nach außen treibende Kräfte minus Gegenkräfte. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Pression capillaire glomérulaire 55 mmHg, pression capsulaire 18 mmHg, pression oncotique plasmatique 28 mmHg, pression oncotique capsulaire négligeable. Calculez la pression nette de filtration (mmHg).",
-    "en": "Glomerular capillary pressure 55 mmHg, capsular pressure 18 mmHg, plasma oncotic pressure 28 mmHg, capsular oncotic pressure negligible. Calculate net filtration pressure (mmHg).",
-    "de": "Glomerulärer Kapillardruck 55 mmHg, Kapseldruck 18 mmHg, onkotischer Plasmadruck 28 mmHg, onkotischer Kapseldruck vernachlässigbar. Berechnen Sie den effektiven Filtrationsdruck (mmHg)."
+    "fr": "Pression capillaire glomérulaire {Pg} mmHg, pression capsulaire {Pc} mmHg, pression oncotique plasmatique {On} mmHg, pression oncotique capsulaire négligeable. Calculez la pression nette de filtration (mmHg).",
+    "en": "Glomerular capillary pressure {Pg} mmHg, capsular pressure {Pc} mmHg, plasma oncotic pressure {On} mmHg, capsular oncotic pressure negligible. Calculate net filtration pressure (mmHg).",
+    "de": "Glomerulärer Kapillardruck {Pg} mmHg, Kapseldruck {Pc} mmHg, onkotischer Plasmadruck {On} mmHg, onkotischer Kapseldruck vernachlässigbar. Berechnen Sie den effektiven Filtrationsdruck (mmHg)."
    },
    "answer": 9,
    "unit": "mmHg",
    "tol": 0.02,
    "steps": {
-    "fr": "Pf = (P + Π_CB) − (P_CB + Π_onc) = (55 + 0) − (18 + 28) = 9 mmHg.",
-    "en": "Pf = (P + Π_CB) − (P_CB + Π_onc) = (55 + 0) − (18 + 28) = 9 mmHg.",
-    "de": "Pf = (P + Π_CB) − (P_CB + Π_onc) = (55 + 0) − (18 + 28) = 9 mmHg."
+    "fr": "Pf = (P + Π_CB) − (P_CB + Π_onc) = ({Pg} + 0) − ({Pc} + {On}) = {=Pg-Pc-On} mmHg.",
+    "en": "Pf = (P + Π_CB) − (P_CB + Π_onc) = ({Pg} + 0) − ({Pc} + {On}) = {=Pg-Pc-On} mmHg.",
+    "de": "Pf = (P + Π_CB) − (P_CB + Π_onc) = ({Pg} + 0) − ({Pc} + {On}) = {=Pg-Pc-On} mmHg."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Pg": {
+      "v": 55,
+      "min": 45,
+      "max": 65,
+      "step": 1
+     },
+     "Pc": {
+      "v": 18,
+      "min": 10,
+      "max": 25,
+      "step": 1
+     },
+     "On": {
+      "v": 28,
+      "min": 22,
+      "max": 34,
+      "step": 1
+     }
+    },
+    "expr": "Pg-Pc-On",
+    "if": "Pg-Pc-On"
+   }
   },
   {
    "id": "physio-39-0015",
@@ -5721,19 +5745,45 @@
     "de": "Da Inulin nur filtriert wird, entspricht seine Clearance der GFR. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Inuline : plasma 0,4 mg/mL, urine 30 mg/mL, débit urinaire 1,6 mL/min. Calculez le DFG (mL/min).",
-    "en": "Inulin: plasma 0.4 mg/mL, urine 30 mg/mL, urine flow 1.6 mL/min. Calculate GFR (mL/min).",
-    "de": "Inulin: Plasma 0,4 mg/mL, Harn 30 mg/mL, Harnfluss 1,6 mL/min. Berechnen Sie die GFR (mL/min)."
+    "fr": "Inuline : plasma {P} mg/mL, urine {U} mg/mL, débit urinaire {Vu} mL/min. Calculez le DFG (mL/min).",
+    "en": "Inulin: plasma {P} mg/mL, urine {U} mg/mL, urine flow {Vu} mL/min. Calculate GFR (mL/min).",
+    "de": "Inulin: Plasma {P} mg/mL, Harn {U} mg/mL, Harnfluss {Vu} mL/min. Berechnen Sie die GFR (mL/min)."
    },
    "answer": 120,
    "unit": "mL/min",
    "tol": 0.02,
    "steps": {
-    "fr": "DFG = U × V̇ / P = 30 × 1,6 / 0,4 = 120 mL/min.",
-    "en": "GFR = U × V̇ / P = 30 × 1.6 / 0.4 = 120 mL/min.",
-    "de": "GFR = U × V̇ / P = 30 × 1,6 / 0,4 = 120 mL/min."
+    "fr": "DFG = U × V̇ / P = {U} × {Vu} / {P} = {=U*Vu/P} mL/min.",
+    "en": "GFR = U × V̇ / P = {U} × {Vu} / {P} = {=U*Vu/P} mL/min.",
+    "de": "GFR = U × V̇ / P = {U} × {Vu} / {P} = {=U*Vu/P} mL/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 0.4,
+      "min": 0.2,
+      "max": 1.0,
+      "step": 0.05,
+      "dp": 2
+     },
+     "U": {
+      "v": 30,
+      "min": 10,
+      "max": 80,
+      "step": 2
+     },
+     "Vu": {
+      "v": 1.6,
+      "min": 0.5,
+      "max": 3.0,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "U*Vu/P",
+    "if": "(U*Vu/P-60)*(180-U*Vu/P)"
+   }
   },
   {
    "id": "physio-39-0017",
@@ -5912,19 +5962,49 @@
     "de": "Bei Sättigung entspricht die resorbierte Menge dem Tm: filtrierte Last minus Ausscheidung. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "DFG 125 mL/min, glycémie 22 mmol/L (transporteurs saturés), débit urinaire 2 mL/min, glucose urinaire 250 mmol/L. Calculez le TmG (mmol/min).",
-    "en": "GFR 125 mL/min, blood glucose 22 mmol/L (carriers saturated), urine flow 2 mL/min, urinary glucose 250 mmol/L. Calculate TmG (mmol/min).",
-    "de": "GFR 125 mL/min, Blutzucker 22 mmol/L (Carrier gesättigt), Harnfluss 2 mL/min, Harnglukose 250 mmol/L. Berechnen Sie TmG (mmol/min)."
+    "fr": "DFG {D} mL/min, glycémie {G} mmol/L (transporteurs saturés), débit urinaire {Vu} mL/min, glucose urinaire {Ug} mmol/L. Calculez le TmG (mmol/min).",
+    "en": "GFR {D} mL/min, blood glucose {G} mmol/L (carriers saturated), urine flow {Vu} mL/min, urinary glucose {Ug} mmol/L. Calculate TmG (mmol/min).",
+    "de": "GFR {D} mL/min, Blutzucker {G} mmol/L (Carrier gesättigt), Harnfluss {Vu} mL/min, Harnglukose {Ug} mmol/L. Berechnen Sie TmG (mmol/min)."
    },
    "answer": 2.25,
    "unit": "mmol/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Charge filtrée = 22 × 0,125 L/min = 2,75 mmol/min ; excrété = 250 × 0,002 = 0,5 mmol/min ; TmG = 2,75 − 0,5 = 2,25 mmol/min.",
-    "en": "Filtered load = 22 × 0.125 L/min = 2.75 mmol/min; excreted = 250 × 0.002 = 0.5 mmol/min; TmG = 2.75 − 0.5 = 2.25 mmol/min.",
-    "de": "Filtrierte Last = 22 × 0,125 L/min = 2,75 mmol/min; ausgeschieden = 250 × 0,002 = 0,5 mmol/min; TmG = 2,75 − 0,5 = 2,25 mmol/min."
+    "fr": "Charge filtrée = {G} × {=D/1000} L/min = {=G*D/1000} mmol/min ; excrété = {Ug} × {=Vu/1000} = {=Ug*Vu/1000} mmol/min ; TmG = {=G*D/1000} − {=Ug*Vu/1000} = {=G*D/1000-Ug*Vu/1000} mmol/min.",
+    "en": "Filtered load = {G} × {=D/1000} L/min = {=G*D/1000} mmol/min; excreted = {Ug} × {=Vu/1000} = {=Ug*Vu/1000} mmol/min; TmG = {=G*D/1000} − {=Ug*Vu/1000} = {=G*D/1000-Ug*Vu/1000} mmol/min.",
+    "de": "Filtrierte Last = {G} × {=D/1000} L/min = {=G*D/1000} mmol/min; ausgeschieden = {Ug} × {=Vu/1000} = {=Ug*Vu/1000} mmol/min; TmG = {=G*D/1000} − {=Ug*Vu/1000} = {=G*D/1000-Ug*Vu/1000} mmol/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 125,
+      "min": 100,
+      "max": 140,
+      "step": 5
+     },
+     "G": {
+      "v": 22,
+      "min": 18,
+      "max": 30,
+      "step": 1
+     },
+     "Vu": {
+      "v": 2,
+      "min": 1,
+      "max": 4,
+      "step": 0.5
+     },
+     "Ug": {
+      "v": 250,
+      "min": 100,
+      "max": 400,
+      "step": 10
+     }
+    },
+    "expr": "G*D/1000-Ug*Vu/1000",
+    "if": "G*D/1000-Ug*Vu/1000"
+   }
   },
   {
    "id": "physio-39-0021",
@@ -6146,24 +6226,56 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Ts négatif : 24 mg/min de Y (40 % de la charge filtrée) sont réabsorbés ; sa clairance, 72 mL/min, est inférieure au DFG. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
-    "en": "Negative Ts: 24 mg/min of Y (40 % of the filtered load) are reabsorbed; its clearance, 72 mL/min, is below GFR. Answer derived from the course formulas (original numerical example, no answer key in the book).",
-    "de": "Negatives Ts: 24 mg/min von Y (40 % der filtrierten Last) werden resorbiert; die Clearance, 72 mL/min, liegt unter der GFR. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+    "fr": "Ts négatif : {=D*P-U*Vu} mg/min de Y ({=100*(D*P-U*Vu)/(D*P)} % de la charge filtrée) sont réabsorbés ; sa clairance, {=U*Vu/P} mL/min, est inférieure au DFG. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "Negative Ts: {=D*P-U*Vu} mg/min of Y ({=100*(D*P-U*Vu)/(D*P)} % of the filtered load) are reabsorbed; its clearance, {=U*Vu/P} mL/min, is below GFR. Answer derived from the course formulas (original numerical example, no answer key in the book).",
+    "de": "Negatives Ts: {=D*P-U*Vu} mg/min von Y ({=100*(D*P-U*Vu)/(D*P)} % der filtrierten Last) werden resorbiert; die Clearance, {=U*Vu/P} mL/min, liegt unter der GFR. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Substance Y : plasma 0,5 mg/mL, urine 24 mg/mL, débit urinaire 1,5 mL/min, DFG 120 mL/min. Calculez Ts = U × V̇ − DFG × P (mg/min ; négatif = réabsorption).",
-    "en": "Substance Y: plasma 0.5 mg/mL, urine 24 mg/mL, urine flow 1.5 mL/min, GFR 120 mL/min. Calculate Ts = U × V̇ − GFR × P (mg/min; negative = reabsorption).",
-    "de": "Substanz Y: Plasma 0,5 mg/mL, Harn 24 mg/mL, Harnfluss 1,5 mL/min, GFR 120 mL/min. Berechnen Sie Ts = U × V̇ − GFR × P (mg/min; negativ = Resorption)."
+    "fr": "Substance Y : plasma {P} mg/mL, urine {U} mg/mL, débit urinaire {Vu} mL/min, DFG {D} mL/min. Calculez Ts = U × V̇ − DFG × P (mg/min ; négatif = réabsorption).",
+    "en": "Substance Y: plasma {P} mg/mL, urine {U} mg/mL, urine flow {Vu} mL/min, GFR {D} mL/min. Calculate Ts = U × V̇ − GFR × P (mg/min; negative = reabsorption).",
+    "de": "Substanz Y: Plasma {P} mg/mL, Harn {U} mg/mL, Harnfluss {Vu} mL/min, GFR {D} mL/min. Berechnen Sie Ts = U × V̇ − GFR × P (mg/min; negativ = Resorption)."
    },
    "answer": -24,
    "unit": "mg/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Excrété = 24 × 1,5 = 36 mg/min ; filtré = 120 × 0,5 = 60 mg/min ; Ts = 36 − 60 = −24 mg/min.",
-    "en": "Excreted = 24 × 1.5 = 36 mg/min; filtered = 120 × 0.5 = 60 mg/min; Ts = 36 − 60 = −24 mg/min.",
-    "de": "Ausgeschieden = 24 × 1,5 = 36 mg/min; filtriert = 120 × 0,5 = 60 mg/min; Ts = 36 − 60 = −24 mg/min."
+    "fr": "Excrété = {U} × {Vu} = {=U*Vu} mg/min ; filtré = {D} × {P} = {=D*P} mg/min ; Ts = {=U*Vu} − {=D*P} = −{=D*P-U*Vu} mg/min.",
+    "en": "Excreted = {U} × {Vu} = {=U*Vu} mg/min; filtered = {D} × {P} = {=D*P} mg/min; Ts = {=U*Vu} − {=D*P} = −{=D*P-U*Vu} mg/min.",
+    "de": "Ausgeschieden = {U} × {Vu} = {=U*Vu} mg/min; filtriert = {D} × {P} = {=D*P} mg/min; Ts = {=U*Vu} − {=D*P} = −{=D*P-U*Vu} mg/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 0.5,
+      "min": 0.3,
+      "max": 0.8,
+      "step": 0.1,
+      "dp": 1
+     },
+     "U": {
+      "v": 24,
+      "min": 10,
+      "max": 40,
+      "step": 1
+     },
+     "Vu": {
+      "v": 1.5,
+      "min": 1.0,
+      "max": 2.5,
+      "step": 0.5,
+      "dp": 1
+     },
+     "D": {
+      "v": 120,
+      "min": 100,
+      "max": 130,
+      "step": 5
+     }
+    },
+    "expr": "U*Vu-D*P",
+    "if": "D*P-U*Vu"
+   }
   },
   {
    "id": "physio-39-0025",
@@ -6203,19 +6315,36 @@
     "de": "Filtrierte Last = filtriertes Volumen × Plasmakonzentration; normalerweise wird weniger als 1 % ausgeschieden. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Plasma filtré : 170 L/jour ; natrémie 140 mmol/L. Calculez la charge filtrée de Na⁺ (mol/jour).",
-    "en": "Plasma filtered: 170 L/day; plasma Na⁺ 140 mmol/L. Calculate the filtered Na⁺ load (mol/day).",
-    "de": "Filtriertes Plasma: 170 L/Tag; Plasma-Na⁺ 140 mmol/L. Berechnen Sie die filtrierte Na⁺-Last (mol/Tag)."
+    "fr": "Plasma filtré : {Lf} L/jour ; natrémie {Na} mmol/L. Calculez la charge filtrée de Na⁺ (mol/jour).",
+    "en": "Plasma filtered: {Lf} L/day; plasma Na⁺ {Na} mmol/L. Calculate the filtered Na⁺ load (mol/day).",
+    "de": "Filtriertes Plasma: {Lf} L/Tag; Plasma-Na⁺ {Na} mmol/L. Berechnen Sie die filtrierte Na⁺-Last (mol/Tag)."
    },
    "answer": 23.8,
    "unit": "mol/jour",
    "tol": 0.02,
    "steps": {
-    "fr": "170 L × 140 mmol/L = 23 800 mmol = 23,8 mol/jour.",
-    "en": "170 L × 140 mmol/L = 23,800 mmol = 23.8 mol/day.",
-    "de": "170 L × 140 mmol/L = 23 800 mmol = 23,8 mol/Tag."
+    "fr": "{Lf} L × {Na} mmol/L = {=Lf*Na} mmol = {=Lf*Na/1000} mol/jour.",
+    "en": "{Lf} L × {Na} mmol/L = {=Lf*Na} mmol = {=Lf*Na/1000} mol/day.",
+    "de": "{Lf} L × {Na} mmol/L = {=Lf*Na} mmol = {=Lf*Na/1000} mol/Tag."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Lf": {
+      "v": 170,
+      "min": 150,
+      "max": 190,
+      "step": 5
+     },
+     "Na": {
+      "v": 140,
+      "min": 130,
+      "max": 150,
+      "step": 1
+     }
+    },
+    "expr": "Lf*Na/1000"
+   }
   },
   {
    "id": "physio-39-0027",
@@ -6690,19 +6819,39 @@
     "de": "Alles oberhalb des Tm geht in den Harn. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "DFG 0,12 L/min, phosphate plasmatique 1,2 mmol/L, Tm phosphate 0,1 mmol/min. Quelle quantité de phosphate est excrétée par minute (mmol/min) ?",
-    "en": "GFR 0.12 L/min, plasma phosphate 1.2 mmol/L, phosphate Tm 0.1 mmol/min. How much phosphate is excreted per minute (mmol/min)?",
-    "de": "GFR 0,12 L/min, Plasmaphosphat 1,2 mmol/L, Phosphat-Tm 0,1 mmol/min. Wie viel Phosphat wird pro Minute ausgeschieden (mmol/min)?"
+    "fr": "DFG {D} L/min, phosphate plasmatique {P} mmol/L, Tm phosphate 0,1 mmol/min. Quelle quantité de phosphate est excrétée par minute (mmol/min) ?",
+    "en": "GFR {D} L/min, plasma phosphate {P} mmol/L, phosphate Tm 0.1 mmol/min. How much phosphate is excreted per minute (mmol/min)?",
+    "de": "GFR {D} L/min, Plasmaphosphat {P} mmol/L, Phosphat-Tm 0,1 mmol/min. Wie viel Phosphat wird pro Minute ausgeschieden (mmol/min)?"
    },
    "answer": 0.044,
    "unit": "mmol/min",
    "tol": 0.03,
    "steps": {
-    "fr": "Charge filtrée = 1,2 × 0,12 = 0,144 mmol/min ; réabsorption plafonnée à 0,1 ; excrétion = 0,144 − 0,1 = 0,044 mmol/min.",
-    "en": "Filtered load = 1.2 × 0.12 = 0.144 mmol/min; reabsorption capped at 0.1; excretion = 0.144 − 0.1 = 0.044 mmol/min.",
-    "de": "Filtrierte Last = 1,2 × 0,12 = 0,144 mmol/min; Resorption auf 0,1 begrenzt; Ausscheidung = 0,144 − 0,1 = 0,044 mmol/min."
+    "fr": "Charge filtrée = {P} × {D} = {=P*D} mmol/min ; réabsorption plafonnée à 0,1 ; excrétion = {=P*D} − 0,1 = {=P*D-0.1} mmol/min.",
+    "en": "Filtered load = {P} × {D} = {=P*D} mmol/min; reabsorption capped at 0.1; excretion = {=P*D} − 0.1 = {=P*D-0.1} mmol/min.",
+    "de": "Filtrierte Last = {P} × {D} = {=P*D} mmol/min; Resorption auf 0,1 begrenzt; Ausscheidung = {=P*D} − 0,1 = {=P*D-0.1} mmol/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 0.12,
+      "min": 0.1,
+      "max": 0.14,
+      "step": 0.01,
+      "dp": 2
+     },
+     "P": {
+      "v": 1.2,
+      "min": 0.9,
+      "max": 1.6,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "P*D-0.1",
+    "if": "P*D-0.1"
+   }
   },
   {
    "id": "physio-39-0034",
@@ -7348,19 +7497,36 @@
     "de": "Das ist vernachlässigbar gegenüber ≈ 50 mmol/Tag fixer Säure: daher die Rolle von Puffern und NH₄⁺. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une urine a un pH de 5 et le débit urinaire est de 2 L/jour. Quelle quantité de H⁺ libres est excrétée (mmol/jour) ?",
-    "en": "Urine has pH 5 and daily output is 2 L. How much free H⁺ is excreted (mmol/day)?",
-    "de": "Der Harn hat pH 5, die Tagesmenge beträgt 2 L. Wie viel freie H⁺ werden ausgeschieden (mmol/Tag)?"
+    "fr": "Une urine a un pH de {pH} et le débit urinaire est de {Vu} L/jour. Quelle quantité de H⁺ libres est excrétée (mmol/jour) ?",
+    "en": "Urine has pH {pH} and daily output is {Vu} L. How much free H⁺ is excreted (mmol/day)?",
+    "de": "Der Harn hat pH {pH}, die Tagesmenge beträgt {Vu} L. Wie viel freie H⁺ werden ausgeschieden (mmol/Tag)?"
    },
    "answer": 0.02,
    "unit": "mmol/jour",
    "tol": 0.02,
    "steps": {
-    "fr": "pH 5 → [H⁺] = 10⁻⁵ mol/L = 0,01 mmol/L ; × 2 L = 0,02 mmol/jour.",
-    "en": "pH 5 → [H⁺] = 10⁻⁵ mol/L = 0.01 mmol/L; × 2 L = 0.02 mmol/day.",
-    "de": "pH 5 → [H⁺] = 10⁻⁵ mol/L = 0,01 mmol/L; × 2 L = 0,02 mmol/Tag."
+    "fr": "pH {pH} → [H⁺] = 10^(−{pH}) mol/L = {=10^(3-pH)} mmol/L ; × {Vu} L = {=10^(3-pH)*Vu} mmol/jour.",
+    "en": "pH {pH} → [H⁺] = 10^(−{pH}) mol/L = {=10^(3-pH)} mmol/L; × {Vu} L = {=10^(3-pH)*Vu} mmol/day.",
+    "de": "pH {pH} → [H⁺] = 10^(−{pH}) mol/L = {=10^(3-pH)} mmol/L; × {Vu} L = {=10^(3-pH)*Vu} mmol/Tag."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 5,
+      "min": 4.5,
+      "max": 7,
+      "step": 0.5
+     },
+     "Vu": {
+      "v": 2,
+      "min": 1,
+      "max": 3,
+      "step": 0.5
+     }
+    },
+    "expr": "10^(3-pH)*Vu"
+   }
   },
   {
    "id": "physio-39-0045",
@@ -7637,19 +7803,43 @@
     "de": "Negative Clearance = hypertoner Harn: Die Niere hält Wasser zurück (hohes ADH). Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Débit urinaire 2 mL/min, osmolalité urinaire 570 mOsmol/kg, osmolalité plasmatique 285 mOsmol/kg. Calculez la clairance de l'eau libre (mL/min).",
-    "en": "Urine flow 2 mL/min, urine osmolality 570 mOsmol/kg, plasma osmolality 285 mOsmol/kg. Calculate free water clearance (mL/min).",
-    "de": "Harnfluss 2 mL/min, Harnosmolalität 570 mOsmol/kg, Plasmaosmolalität 285 mOsmol/kg. Berechnen Sie die Freiwasser-Clearance (mL/min)."
+    "fr": "Débit urinaire {Vu} mL/min, osmolalité urinaire {U} mOsmol/kg, osmolalité plasmatique {P} mOsmol/kg. Calculez la clairance de l'eau libre (mL/min).",
+    "en": "Urine flow {Vu} mL/min, urine osmolality {U} mOsmol/kg, plasma osmolality {P} mOsmol/kg. Calculate free water clearance (mL/min).",
+    "de": "Harnfluss {Vu} mL/min, Harnosmolalität {U} mOsmol/kg, Plasmaosmolalität {P} mOsmol/kg. Berechnen Sie die Freiwasser-Clearance (mL/min)."
    },
    "answer": -2,
    "unit": "mL/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Cosm = 570 × 2 / 285 = 4 mL/min ; C_H₂O = 2 − 4 = −2 mL/min.",
-    "en": "Cosm = 570 × 2 / 285 = 4 mL/min; C_H₂O = 2 − 4 = −2 mL/min.",
-    "de": "Cosm = 570 × 2 / 285 = 4 mL/min; C_H₂O = 2 − 4 = −2 mL/min."
+    "fr": "Cosm = {U} × {Vu} / {P} = {=U*Vu/P} mL/min ; C_H₂O = {Vu} − {=U*Vu/P} = −{=U*Vu/P-Vu} mL/min.",
+    "en": "Cosm = {U} × {Vu} / {P} = {=U*Vu/P} mL/min; C_H₂O = {Vu} − {=U*Vu/P} = −{=U*Vu/P-Vu} mL/min.",
+    "de": "Cosm = {U} × {Vu} / {P} = {=U*Vu/P} mL/min; C_H₂O = {Vu} − {=U*Vu/P} = −{=U*Vu/P-Vu} mL/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vu": {
+      "v": 2,
+      "min": 1,
+      "max": 4,
+      "step": 0.5
+     },
+     "U": {
+      "v": 570,
+      "min": 300,
+      "max": 1200,
+      "step": 10
+     },
+     "P": {
+      "v": 285,
+      "min": 280,
+      "max": 295,
+      "step": 1
+     }
+    },
+    "expr": "Vu-U*Vu/P",
+    "if": "U-P"
+   }
   },
   {
    "id": "physio-39-0051",
@@ -8331,24 +8521,42 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Si le rein retire en un passage bien plus que ces 8 %, le reste a forcément été sécrété par les tubules. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
-    "en": "If the kidney removes far more than these 8 % in one pass, the rest must have been secreted by the tubules. Answer derived from the course formulas (original numerical example, no answer key in the book).",
-    "de": "Entfernt die Niere in einer Passage weit mehr als diese 8 %, muss der Rest tubulär sezerniert worden sein. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+    "fr": "Si le rein retire en un passage bien plus que ces {=(1-b/100)*f*100} %, le reste a forcément été sécrété par les tubules. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "If the kidney removes far more than these {=(1-b/100)*f*100} % in one pass, the rest must have been secreted by the tubules. Answer derived from the course formulas (original numerical example, no answer key in the book).",
+    "de": "Entfernt die Niere in einer Passage weit mehr als diese {=(1-b/100)*f*100} %, muss der Rest tubulär sezerniert worden sein. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un colorant est lié à 60 % aux protéines plasmatiques ; la fraction de filtration est de 0,20. Quel pourcentage du colorant arrivant au rein peut, au maximum, passer dans l'urine par simple filtration ?",
-    "en": "A dye is 60 % bound to plasma proteins; the filtration fraction is 0.20. What percentage of the dye reaching the kidney can, at most, enter the urine by filtration alone?",
-    "de": "Ein Farbstoff ist zu 60 % an Plasmaproteine gebunden; die Filtrationsfraktion beträgt 0,20. Wie viel Prozent des die Niere erreichenden Farbstoffs können höchstens allein durch Filtration in den Harn gelangen?"
+    "fr": "Un colorant est lié à {b} % aux protéines plasmatiques ; la fraction de filtration est de {f}. Quel pourcentage du colorant arrivant au rein peut, au maximum, passer dans l'urine par simple filtration ?",
+    "en": "A dye is {b} % bound to plasma proteins; the filtration fraction is {f}. What percentage of the dye reaching the kidney can, at most, enter the urine by filtration alone?",
+    "de": "Ein Farbstoff ist zu {b} % an Plasmaproteine gebunden; die Filtrationsfraktion beträgt {f}. Wie viel Prozent des die Niere erreichenden Farbstoffs können höchstens allein durch Filtration in den Harn gelangen?"
    },
    "answer": 8,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "Seule la fraction libre est filtrable : 1 − 0,60 = 0,40. Part filtrée = 0,40 × 0,20 = 0,08, soit 8 %.",
-    "en": "Only the free fraction is filterable: 1 − 0.60 = 0.40. Filtered share = 0.40 × 0.20 = 0.08, i.e. 8 %.",
-    "de": "Nur der freie Anteil ist filtrierbar: 1 − 0,60 = 0,40. Filtrierter Anteil = 0,40 × 0,20 = 0,08, also 8 %."
+    "fr": "Seule la fraction libre est filtrable : 1 − {=b/100} = {=1-b/100}. Part filtrée = {=1-b/100} × {f} = {=(1-b/100)*f}, soit {=(1-b/100)*f*100} %.",
+    "en": "Only the free fraction is filterable: 1 − {=b/100} = {=1-b/100}. Filtered share = {=1-b/100} × {f} = {=(1-b/100)*f}, i.e. {=(1-b/100)*f*100} %.",
+    "de": "Nur der freie Anteil ist filtrierbar: 1 − {=b/100} = {=1-b/100}. Filtrierter Anteil = {=1-b/100} × {f} = {=(1-b/100)*f}, also {=(1-b/100)*f*100} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "b": {
+      "v": 60,
+      "min": 20,
+      "max": 90,
+      "step": 5
+     },
+     "f": {
+      "v": 0.2,
+      "min": 0.15,
+      "max": 0.25,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "(1-b/100)*f*100"
+   }
   },
   {
    "id": "physio-39-0062",
@@ -8366,19 +8574,36 @@
     "de": "Kf ist das pro Minute und Druckeinheit filtrierte Volumen; im Glomerulus ist es wegen des gefensterten Endothels sehr hoch. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "DFG = 108 mL/min ; pression nette de filtration moyenne le long des capillaires glomérulaires = 9 mmHg. Calculez le coefficient de filtration Kf (mL·min⁻¹·mmHg⁻¹).",
-    "en": "GFR = 108 mL/min; mean net filtration pressure along the glomerular capillaries = 9 mmHg. Calculate the filtration coefficient Kf (mL·min⁻¹·mmHg⁻¹).",
-    "de": "GFR = 108 mL/min; mittlerer effektiver Filtrationsdruck entlang der Glomeruluskapillaren = 9 mmHg. Berechnen Sie den Filtrationskoeffizienten Kf (mL·min⁻¹·mmHg⁻¹)."
+    "fr": "DFG = {D} mL/min ; pression nette de filtration moyenne le long des capillaires glomérulaires = {Pf} mmHg. Calculez le coefficient de filtration Kf (mL·min⁻¹·mmHg⁻¹).",
+    "en": "GFR = {D} mL/min; mean net filtration pressure along the glomerular capillaries = {Pf} mmHg. Calculate the filtration coefficient Kf (mL·min⁻¹·mmHg⁻¹).",
+    "de": "GFR = {D} mL/min; mittlerer effektiver Filtrationsdruck entlang der Glomeruluskapillaren = {Pf} mmHg. Berechnen Sie den Filtrationskoeffizienten Kf (mL·min⁻¹·mmHg⁻¹)."
    },
    "answer": 12,
    "unit": "mL·min⁻¹·mmHg⁻¹",
    "tol": 0.02,
    "steps": {
-    "fr": "DFG = Kf × Pf, donc Kf = DFG / Pf = 108 / 9 = 12 mL·min⁻¹·mmHg⁻¹.",
-    "en": "GFR = Kf × Pf, so Kf = GFR / Pf = 108 / 9 = 12 mL·min⁻¹·mmHg⁻¹.",
-    "de": "GFR = Kf × Pf, also Kf = GFR / Pf = 108 / 9 = 12 mL·min⁻¹·mmHg⁻¹."
+    "fr": "DFG = Kf × Pf, donc Kf = DFG / Pf = {D} / {Pf} = {=D/Pf} mL·min⁻¹·mmHg⁻¹.",
+    "en": "GFR = Kf × Pf, so Kf = GFR / Pf = {D} / {Pf} = {=D/Pf} mL·min⁻¹·mmHg⁻¹.",
+    "de": "GFR = Kf × Pf, also Kf = GFR / Pf = {D} / {Pf} = {=D/Pf} mL·min⁻¹·mmHg⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 108,
+      "min": 90,
+      "max": 140,
+      "step": 1
+     },
+     "Pf": {
+      "v": 9,
+      "min": 6,
+      "max": 12,
+      "step": 1
+     }
+    },
+    "expr": "D/Pf"
+   }
   },
   {
    "id": "physio-39-0063",
@@ -8391,24 +8616,55 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "80 mg/min correspond au TmPAH : le transport est saturé. La clairance du PAH (135 / 0,5 = 270 mL/min) sous-estime alors nettement le débit plasmatique rénal. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
-    "en": "80 mg/min corresponds to TmPAH: transport is saturated. PAH clearance (135 / 0.5 = 270 mL/min) then clearly underestimates renal plasma flow. Answer derived from the course formulas (original numerical example, no answer key in the book).",
-    "de": "80 mg/min entsprechen dem TmPAH: Der Transport ist gesättigt. Die PAH-Clearance (135 / 0,5 = 270 mL/min) unterschätzt dann den renalen Plasmafluss deutlich. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
+    "fr": "{=U*Vu-D*P} mg/min correspond au TmPAH : le transport est saturé. La clairance du PAH ({=U*Vu} / {P} = {=U*Vu/P} mL/min) sous-estime alors nettement le débit plasmatique rénal. Réponse déduite des formules du cours (exemple chiffré original, pas de corrigé dans le livre).",
+    "en": "{=U*Vu-D*P} mg/min corresponds to TmPAH: transport is saturated. PAH clearance ({=U*Vu} / {P} = {=U*Vu/P} mL/min) then clearly underestimates renal plasma flow. Answer derived from the course formulas (original numerical example, no answer key in the book).",
+    "de": "{=U*Vu-D*P} mg/min entsprechen dem TmPAH: Der Transport ist gesättigt. Die PAH-Clearance ({=U*Vu} / {P} = {=U*Vu/P} mL/min) unterschätzt dann den renalen Plasmafluss deutlich. Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "PAH plasmatique élevé : 0,5 mg/mL. DFG 110 mL/min ; PAH urinaire 27 mg/mL ; débit urinaire 5 mL/min. Quelle quantité de PAH est sécrétée par les tubules (mg/min) ?",
-    "en": "High plasma PAH: 0.5 mg/mL. GFR 110 mL/min; urinary PAH 27 mg/mL; urine flow 5 mL/min. How much PAH is secreted by the tubules (mg/min)?",
-    "de": "Hohes Plasma-PAH: 0,5 mg/mL. GFR 110 mL/min; Harn-PAH 27 mg/mL; Harnfluss 5 mL/min. Wie viel PAH wird tubulär sezerniert (mg/min)?"
+    "fr": "PAH plasmatique élevé : {P} mg/mL. DFG {D} mL/min ; PAH urinaire {U} mg/mL ; débit urinaire {Vu} mL/min. Quelle quantité de PAH est sécrétée par les tubules (mg/min) ?",
+    "en": "High plasma PAH: {P} mg/mL. GFR {D} mL/min; urinary PAH {U} mg/mL; urine flow {Vu} mL/min. How much PAH is secreted by the tubules (mg/min)?",
+    "de": "Hohes Plasma-PAH: {P} mg/mL. GFR {D} mL/min; Harn-PAH {U} mg/mL; Harnfluss {Vu} mL/min. Wie viel PAH wird tubulär sezerniert (mg/min)?"
    },
    "answer": 80,
    "unit": "mg/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Excrété = 27 × 5 = 135 mg/min ; filtré = 110 × 0,5 = 55 mg/min ; sécrété = 135 − 55 = 80 mg/min.",
-    "en": "Excreted = 27 × 5 = 135 mg/min; filtered = 110 × 0.5 = 55 mg/min; secreted = 135 − 55 = 80 mg/min.",
-    "de": "Ausgeschieden = 27 × 5 = 135 mg/min; filtriert = 110 × 0,5 = 55 mg/min; sezerniert = 135 − 55 = 80 mg/min."
+    "fr": "Excrété = {U} × {Vu} = {=U*Vu} mg/min ; filtré = {D} × {P} = {=D*P} mg/min ; sécrété = {=U*Vu} − {=D*P} = {=U*Vu-D*P} mg/min.",
+    "en": "Excreted = {U} × {Vu} = {=U*Vu} mg/min; filtered = {D} × {P} = {=D*P} mg/min; secreted = {=U*Vu} − {=D*P} = {=U*Vu-D*P} mg/min.",
+    "de": "Ausgeschieden = {U} × {Vu} = {=U*Vu} mg/min; filtriert = {D} × {P} = {=D*P} mg/min; sezerniert = {=U*Vu} − {=D*P} = {=U*Vu-D*P} mg/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 0.5,
+      "min": 0.4,
+      "max": 1.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "D": {
+      "v": 110,
+      "min": 100,
+      "max": 130,
+      "step": 5
+     },
+     "U": {
+      "v": 27,
+      "min": 15,
+      "max": 40,
+      "step": 1
+     },
+     "Vu": {
+      "v": 5,
+      "min": 3,
+      "max": 8,
+      "step": 1
+     }
+    },
+    "expr": "U*Vu-D*P",
+    "if": "U*Vu-D*P"
+   }
   },
   {
    "id": "physio-39-0064",
@@ -8426,19 +8682,43 @@
     "de": "Positive Clearance = hypotoner Harn: Die Niere scheidet „überschüssiges“ Wasser aus (ADH niedrig). Antwort aus den Formeln des Kurses abgeleitet (eigenes Zahlenbeispiel, keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Après une charge en eau : débit urinaire 8 mL/min, osmolalité urinaire 57 mOsmol/kg, osmolalité plasmatique 285 mOsmol/kg. Calculez la clairance de l'eau libre (mL/min).",
-    "en": "After a water load: urine flow 8 mL/min, urine osmolality 57 mOsmol/kg, plasma osmolality 285 mOsmol/kg. Calculate free water clearance (mL/min).",
-    "de": "Nach Wasserbelastung: Harnfluss 8 mL/min, Harnosmolalität 57 mOsmol/kg, Plasmaosmolalität 285 mOsmol/kg. Berechnen Sie die Freiwasser-Clearance (mL/min)."
+    "fr": "Après une charge en eau : débit urinaire {Vu} mL/min, osmolalité urinaire {U} mOsmol/kg, osmolalité plasmatique {P} mOsmol/kg. Calculez la clairance de l'eau libre (mL/min).",
+    "en": "After a water load: urine flow {Vu} mL/min, urine osmolality {U} mOsmol/kg, plasma osmolality {P} mOsmol/kg. Calculate free water clearance (mL/min).",
+    "de": "Nach Wasserbelastung: Harnfluss {Vu} mL/min, Harnosmolalität {U} mOsmol/kg, Plasmaosmolalität {P} mOsmol/kg. Berechnen Sie die Freiwasser-Clearance (mL/min)."
    },
    "answer": 6.4,
    "unit": "mL/min",
    "tol": 0.02,
    "steps": {
-    "fr": "Cosm = 57 × 8 / 285 = 1,6 mL/min ; C_H₂O = 8 − 1,6 = +6,4 mL/min.",
-    "en": "Cosm = 57 × 8 / 285 = 1.6 mL/min; C_H₂O = 8 − 1.6 = +6.4 mL/min.",
-    "de": "Cosm = 57 × 8 / 285 = 1,6 mL/min; C_H₂O = 8 − 1,6 = +6,4 mL/min."
+    "fr": "Cosm = {U} × {Vu} / {P} = {=U*Vu/P} mL/min ; C_H₂O = {Vu} − {=U*Vu/P} = +{=Vu-U*Vu/P} mL/min.",
+    "en": "Cosm = {U} × {Vu} / {P} = {=U*Vu/P} mL/min; C_H₂O = {Vu} − {=U*Vu/P} = +{=Vu-U*Vu/P} mL/min.",
+    "de": "Cosm = {U} × {Vu} / {P} = {=U*Vu/P} mL/min; C_H₂O = {Vu} − {=U*Vu/P} = +{=Vu-U*Vu/P} mL/min."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vu": {
+      "v": 8,
+      "min": 4,
+      "max": 12,
+      "step": 1
+     },
+     "U": {
+      "v": 57,
+      "min": 40,
+      "max": 150,
+      "step": 1
+     },
+     "P": {
+      "v": 285,
+      "min": 280,
+      "max": 295,
+      "step": 1
+     }
+    },
+    "expr": "Vu-U*Vu/P",
+    "if": "P-U"
+   }
   },
   {
    "id": "physio-39-0065",

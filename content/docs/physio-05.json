@@ -2480,24 +2480,41 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "À 37 °C (RT/F = 26,7 mV), calculez EK pour [K⁺] extérieur = 5 mM et [K⁺] intérieur = 140 mM.",
-    "en": "At 37 °C (RT/F = 26.7 mV), calculate EK for outside [K⁺] = 5 mM and inside [K⁺] = 140 mM.",
-    "de": "Berechnen Sie bei 37 °C (RT/F = 26,7 mV) EK für [K⁺] außen = 5 mM und [K⁺] innen = 140 mM."
+    "fr": "À 37 °C (RT/F = 26,7 mV), calculez EK pour [K⁺] extérieur = {Ko} mM et [K⁺] intérieur = {Ki} mM.",
+    "en": "At 37 °C (RT/F = 26.7 mV), calculate EK for outside [K⁺] = {Ko} mM and inside [K⁺] = {Ki} mM.",
+    "de": "Berechnen Sie bei 37 °C (RT/F = 26,7 mV) EK für [K⁺] außen = {Ko} mM und [K⁺] innen = {Ki} mM."
    },
    "answer": -89.0,
    "unit": "mV",
    "tol": 0.02,
    "steps": {
-    "fr": "EK = 26,7 × ln(5/140) = 26,7 × (−3,33) ≈ −89 mV.",
-    "en": "EK = 26.7 × ln(5/140) = 26.7 × (−3.33) ≈ −89 mV.",
-    "de": "EK = 26,7 × ln(5/140) = 26,7 × (−3,33) ≈ −89 mV."
+    "fr": "EK = 26,7 × ln({Ko}/{Ki}) = 26,7 × (−{=-ln(Ko/Ki)}) ≈ −{=-26.7*ln(Ko/Ki)} mV.",
+    "en": "EK = 26.7 × ln({Ko}/{Ki}) = 26.7 × (−{=-ln(Ko/Ki)}) ≈ −{=-26.7*ln(Ko/Ki)} mV.",
+    "de": "EK = 26,7 × ln({Ko}/{Ki}) = 26,7 × (−{=-ln(Ko/Ki)}) ≈ −{=-26.7*ln(Ko/Ki)} mV."
    },
    "explain": {
     "fr": "K⁺ plus concentré dedans → EK négatif, proche du potentiel de repos. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "K⁺ more concentrated inside → negative EK, close to the resting potential. Answer derived from the course (no worked answer in the book).",
     "de": "K⁺ innen höher konzentriert → negatives EK, nahe am Ruhepotenzial. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Ko": {
+      "v": 5,
+      "min": 3,
+      "max": 8,
+      "step": 1
+     },
+     "Ki": {
+      "v": 140,
+      "min": 120,
+      "max": 160,
+      "step": 5
+     }
+    },
+    "expr": "26.7*ln(Ko/Ki)"
+   }
   },
   {
    "id": "physio-05-0005",
@@ -2510,24 +2527,41 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Calculez ENa (37 °C, RT/F = 26,7 mV) avec [Na⁺] extérieur = 140 mM et [Na⁺] intérieur = 14 mM.",
-    "en": "Calculate ENa (37 °C, RT/F = 26.7 mV) with outside [Na⁺] = 140 mM and inside [Na⁺] = 14 mM.",
-    "de": "Berechnen Sie ENa (37 °C, RT/F = 26,7 mV) mit [Na⁺] außen = 140 mM und [Na⁺] innen = 14 mM."
+    "fr": "Calculez ENa (37 °C, RT/F = 26,7 mV) avec [Na⁺] extérieur = {No} mM et [Na⁺] intérieur = {Ni} mM.",
+    "en": "Calculate ENa (37 °C, RT/F = 26.7 mV) with outside [Na⁺] = {No} mM and inside [Na⁺] = {Ni} mM.",
+    "de": "Berechnen Sie ENa (37 °C, RT/F = 26,7 mV) mit [Na⁺] außen = {No} mM und [Na⁺] innen = {Ni} mM."
    },
    "answer": 61.5,
    "unit": "mV",
    "tol": 0.02,
    "steps": {
-    "fr": "ENa = 26,7 × ln(140/14) = 26,7 × ln 10 = 26,7 × 2,303 ≈ +61,5 mV.",
-    "en": "ENa = 26.7 × ln(140/14) = 26.7 × ln 10 = 26.7 × 2.303 ≈ +61.5 mV.",
-    "de": "ENa = 26,7 × ln(140/14) = 26,7 × ln 10 = 26,7 × 2,303 ≈ +61,5 mV."
+    "fr": "ENa = 26,7 × ln({No}/{Ni}) = 26,7 × ln {=No/Ni} = 26,7 × {=ln(No/Ni)} ≈ +{=26.7*ln(No/Ni)} mV.",
+    "en": "ENa = 26.7 × ln({No}/{Ni}) = 26.7 × ln {=No/Ni} = 26.7 × {=ln(No/Ni)} ≈ +{=26.7*ln(No/Ni)} mV.",
+    "de": "ENa = 26,7 × ln({No}/{Ni}) = 26,7 × ln {=No/Ni} = 26,7 × {=ln(No/Ni)} ≈ +{=26.7*ln(No/Ni)} mV."
    },
    "explain": {
     "fr": "Un rapport de 10 correspond à environ 61 mV pour un ion monovalent à 37 °C. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "A ratio of 10 corresponds to about 61 mV for a monovalent ion at 37 °C. Answer derived from the course (no worked answer in the book).",
     "de": "Ein Verhältnis von 10 entspricht bei 37 °C etwa 61 mV für ein einwertiges Ion. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "No": {
+      "v": 140,
+      "min": 130,
+      "max": 150,
+      "step": 2
+     },
+     "Ni": {
+      "v": 14,
+      "min": 8,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "26.7*ln(No/Ni)"
+   }
   },
   {
    "id": "physio-05-0006",
@@ -2540,24 +2574,35 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Calculez ECa (37 °C, RT/F = 26,7 mV) pour [Ca²⁺] extérieur = 2 mM et [Ca²⁺] intérieur = 10⁻⁴ mM.",
-    "en": "Calculate ECa (37 °C, RT/F = 26.7 mV) for outside [Ca²⁺] = 2 mM and inside [Ca²⁺] = 10⁻⁴ mM.",
-    "de": "Berechnen Sie ECa (37 °C, RT/F = 26,7 mV) für [Ca²⁺] außen = 2 mM und [Ca²⁺] innen = 10⁻⁴ mM."
+    "fr": "Calculez ECa (37 °C, RT/F = 26,7 mV) pour [Ca²⁺] extérieur = {Ca} mM et [Ca²⁺] intérieur = 10⁻⁴ mM.",
+    "en": "Calculate ECa (37 °C, RT/F = 26.7 mV) for outside [Ca²⁺] = {Ca} mM and inside [Ca²⁺] = 10⁻⁴ mM.",
+    "de": "Berechnen Sie ECa (37 °C, RT/F = 26,7 mV) für [Ca²⁺] außen = {Ca} mM und [Ca²⁺] innen = 10⁻⁴ mM."
    },
    "answer": 132.2,
    "unit": "mV",
    "tol": 0.02,
    "steps": {
-    "fr": "z = 2 → RT/zF = 13,35 mV ; rapport = 2 / 10⁻⁴ = 20 000 ; ln 20 000 ≈ 9,90 ; ECa ≈ 13,35 × 9,90 ≈ +132 mV.",
-    "en": "z = 2 → RT/zF = 13.35 mV; ratio = 2 / 10⁻⁴ = 20,000; ln 20,000 ≈ 9.90; ECa ≈ 13.35 × 9.90 ≈ +132 mV.",
-    "de": "z = 2 → RT/zF = 13,35 mV; Verhältnis = 2 / 10⁻⁴ = 20 000; ln 20 000 ≈ 9,90; ECa ≈ 13,35 × 9,90 ≈ +132 mV."
+    "fr": "z = 2 → RT/zF = 13,35 mV ; rapport = {Ca} / 10⁻⁴ = {=Ca*10000} ; ln {=Ca*10000} ≈ {=ln(Ca*10000)} ; ECa ≈ 13,35 × {=ln(Ca*10000)} ≈ +{=13.35*ln(Ca*10000)} mV.",
+    "en": "z = 2 → RT/zF = 13.35 mV; ratio = {Ca} / 10⁻⁴ = {=Ca*10000}; ln {=Ca*10000} ≈ {=ln(Ca*10000)}; ECa ≈ 13.35 × {=ln(Ca*10000)} ≈ +{=13.35*ln(Ca*10000)} mV.",
+    "de": "z = 2 → RT/zF = 13,35 mV; Verhältnis = {Ca} / 10⁻⁴ = {=Ca*10000}; ln {=Ca*10000} ≈ {=ln(Ca*10000)}; ECa ≈ 13,35 × {=ln(Ca*10000)} ≈ +{=13.35*ln(Ca*10000)} mV."
    },
    "explain": {
     "fr": "Pour un ion divalent, il faut diviser RT/F par 2 ; le gradient énorme donne pourtant un ECa très positif. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "For a divalent ion, RT/F must be divided by 2; the huge gradient still gives a very positive ECa. Answer derived from the course (no worked answer in the book).",
     "de": "Bei einem zweiwertigen Ion wird RT/F durch 2 geteilt; der riesige Gradient ergibt dennoch ein stark positives ECa. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Ca": {
+      "v": 2,
+      "min": 1,
+      "max": 3,
+      "step": 0.25
+     }
+    },
+    "expr": "13.35*ln(Ca*10000)"
+   }
   },
   {
    "id": "physio-05-0007",
@@ -2570,24 +2615,41 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Calculez ECl (37 °C, RT/F = 26,7 mV) pour [Cl⁻] extérieur = 110 mM et [Cl⁻] intérieur = 10 mM.",
-    "en": "Calculate ECl (37 °C, RT/F = 26.7 mV) for outside [Cl⁻] = 110 mM and inside [Cl⁻] = 10 mM.",
-    "de": "Berechnen Sie ECl (37 °C, RT/F = 26,7 mV) für [Cl⁻] außen = 110 mM und [Cl⁻] innen = 10 mM."
+    "fr": "Calculez ECl (37 °C, RT/F = 26,7 mV) pour [Cl⁻] extérieur = {Co} mM et [Cl⁻] intérieur = {Ci} mM.",
+    "en": "Calculate ECl (37 °C, RT/F = 26.7 mV) for outside [Cl⁻] = {Co} mM and inside [Cl⁻] = {Ci} mM.",
+    "de": "Berechnen Sie ECl (37 °C, RT/F = 26,7 mV) für [Cl⁻] außen = {Co} mM und [Cl⁻] innen = {Ci} mM."
    },
    "answer": -64.0,
    "unit": "mV",
    "tol": 0.02,
    "steps": {
-    "fr": "z = −1 : ECl = −26,7 × ln(110/10) = −26,7 × 2,398 ≈ −64 mV.",
-    "en": "z = −1: ECl = −26.7 × ln(110/10) = −26.7 × 2.398 ≈ −64 mV.",
-    "de": "z = −1: ECl = −26,7 × ln(110/10) = −26,7 × 2,398 ≈ −64 mV."
+    "fr": "z = −1 : ECl = −26,7 × ln({Co}/{Ci}) = −26,7 × {=ln(Co/Ci)} ≈ −{=26.7*ln(Co/Ci)} mV.",
+    "en": "z = −1: ECl = −26.7 × ln({Co}/{Ci}) = −26.7 × {=ln(Co/Ci)} ≈ −{=26.7*ln(Co/Ci)} mV.",
+    "de": "z = −1: ECl = −26,7 × ln({Co}/{Ci}) = −26,7 × {=ln(Co/Ci)} ≈ −{=26.7*ln(Co/Ci)} mV."
    },
    "explain": {
     "fr": "Pour un anion plus concentré dehors, le potentiel d'équilibre est négatif. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "For an anion more concentrated outside, the equilibrium potential is negative. Answer derived from the course (no worked answer in the book).",
     "de": "Für ein außen höher konzentriertes Anion ist das Gleichgewichtspotenzial negativ. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Co": {
+      "v": 110,
+      "min": 95,
+      "max": 125,
+      "step": 5
+     },
+     "Ci": {
+      "v": 10,
+      "min": 5,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "-26.7*ln(Co/Ci)"
+   }
   },
   {
    "id": "physio-05-0008",
@@ -2981,24 +3043,35 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Un canal K⁺ laisse passer 10⁸ ions/s et un transporteur typique 500 molécules/s. Combien de transporteurs faudrait-il pour égaler le débit d'un seul canal ?",
-    "en": "A K⁺ channel passes 10⁸ ions/s and a typical carrier 500 molecules/s. How many carriers would be needed to match the throughput of a single channel?",
-    "de": "Ein K⁺-Kanal lässt 10⁸ Ionen/s durch, ein typischer Carrier 500 Moleküle/s. Wie viele Carrier bräuchte man, um den Durchsatz eines einzigen Kanals zu erreichen?"
+    "fr": "Un canal K⁺ laisse passer 10⁸ ions/s et un transporteur typique {t} molécules/s. Combien de transporteurs faudrait-il pour égaler le débit d'un seul canal ?",
+    "en": "A K⁺ channel passes 10⁸ ions/s and a typical carrier {t} molecules/s. How many carriers would be needed to match the throughput of a single channel?",
+    "de": "Ein K⁺-Kanal lässt 10⁸ Ionen/s durch, ein typischer Carrier {t} Moleküle/s. Wie viele Carrier bräuchte man, um den Durchsatz eines einzigen Kanals zu erreichen?"
    },
    "answer": 200000,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "10⁸ / 500 = 2 × 10⁵ transporteurs.",
-    "en": "10⁸ / 500 = 2 × 10⁵ carriers.",
-    "de": "10⁸ / 500 = 2 × 10⁵ Carrier."
+    "fr": "10⁸ / {t} = {=10^8/t} transporteurs.",
+    "en": "10⁸ / {t} = {=10^8/t} carriers.",
+    "de": "10⁸ / {t} = {=10^8/t} Carrier."
    },
    "explain": {
     "fr": "Un canal est environ dix mille à un million de fois plus rapide qu'un transporteur. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "A channel is about ten thousand to a million times faster than a carrier. Answer derived from the course (no worked answer in the book).",
     "de": "Ein Kanal ist etwa zehntausend- bis millionenfach schneller als ein Carrier. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "t": {
+      "v": 500,
+      "min": 100,
+      "max": 2000,
+      "step": 100
+     }
+    },
+    "expr": "10^8/t"
+   }
   },
   {
    "id": "physio-05-0014",
@@ -3242,24 +3315,35 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Une cellule doit expulser 6 × 10⁶ ions Na⁺ par seconde avec sa Na⁺,K⁺-ATPase. Combien de molécules d'ATP consomme-t-elle par seconde pour cela ?",
-    "en": "A cell must expel 6 × 10⁶ Na⁺ ions per second with its Na⁺,K⁺-ATPase. How many ATP molecules does it consume per second for this?",
-    "de": "Eine Zelle muss mit ihrer Na⁺,K⁺-ATPase 6 × 10⁶ Na⁺-Ionen pro Sekunde ausschleusen. Wie viele ATP-Moleküle verbraucht sie dafür pro Sekunde?"
+    "fr": "Une cellule doit expulser {N} × 10⁶ ions Na⁺ par seconde avec sa Na⁺,K⁺-ATPase. Combien de molécules d'ATP consomme-t-elle par seconde pour cela ?",
+    "en": "A cell must expel {N} × 10⁶ Na⁺ ions per second with its Na⁺,K⁺-ATPase. How many ATP molecules does it consume per second for this?",
+    "de": "Eine Zelle muss mit ihrer Na⁺,K⁺-ATPase {N} × 10⁶ Na⁺-Ionen pro Sekunde ausschleusen. Wie viele ATP-Moleküle verbraucht sie dafür pro Sekunde?"
    },
    "answer": 2000000,
    "unit": "ATP/s",
    "tol": 0.01,
    "steps": {
-    "fr": "3 Na⁺ par ATP : 6 × 10⁶ / 3 = 2 × 10⁶ ATP/s.",
-    "en": "3 Na⁺ per ATP: 6 × 10⁶ / 3 = 2 × 10⁶ ATP/s.",
-    "de": "3 Na⁺ pro ATP: 6 × 10⁶ / 3 = 2 × 10⁶ ATP/s."
+    "fr": "3 Na⁺ par ATP : {N} × 10⁶ / 3 = {=N*10^6/3} ATP/s.",
+    "en": "3 Na⁺ per ATP: {N} × 10⁶ / 3 = {=N*10^6/3} ATP/s.",
+    "de": "3 Na⁺ pro ATP: {N} × 10⁶ / 3 = {=N*10^6/3} ATP/s."
    },
    "explain": {
     "fr": "La stœchiométrie 3 Na⁺ : 2 K⁺ : 1 ATP permet ce type de calcul. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "The 3 Na⁺ : 2 K⁺ : 1 ATP stoichiometry allows this kind of calculation. Answer derived from the course (no worked answer in the book).",
     "de": "Die Stöchiometrie 3 Na⁺ : 2 K⁺ : 1 ATP erlaubt diese Rechnung. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 6,
+      "min": 3,
+      "max": 15,
+      "step": 3
+     }
+    },
+    "expr": "N*10^6/3"
+   }
   },
   {
    "id": "physio-05-0018",
@@ -3272,24 +3356,35 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Dans la même cellule (6 × 10⁶ Na⁺ expulsés par seconde), combien d'ions K⁺ la pompe fait-elle entrer par seconde ?",
-    "en": "In the same cell (6 × 10⁶ Na⁺ expelled per second), how many K⁺ ions does the pump bring in per second?",
-    "de": "In derselben Zelle (6 × 10⁶ Na⁺ pro Sekunde ausgeschleust): Wie viele K⁺-Ionen befördert die Pumpe pro Sekunde hinein?"
+    "fr": "Dans la même cellule ({N} × 10⁶ Na⁺ expulsés par seconde), combien d'ions K⁺ la pompe fait-elle entrer par seconde ?",
+    "en": "In the same cell ({N} × 10⁶ Na⁺ expelled per second), how many K⁺ ions does the pump bring in per second?",
+    "de": "In derselben Zelle ({N} × 10⁶ Na⁺ pro Sekunde ausgeschleust): Wie viele K⁺-Ionen befördert die Pumpe pro Sekunde hinein?"
    },
    "answer": 4000000,
    "unit": "ions/s",
    "tol": 0.01,
    "steps": {
-    "fr": "2 K⁺ pour 3 Na⁺ : 6 × 10⁶ × 2/3 = 4 × 10⁶ K⁺/s.",
-    "en": "2 K⁺ per 3 Na⁺: 6 × 10⁶ × 2/3 = 4 × 10⁶ K⁺/s.",
-    "de": "2 K⁺ pro 3 Na⁺: 6 × 10⁶ × 2/3 = 4 × 10⁶ K⁺/s."
+    "fr": "2 K⁺ pour 3 Na⁺ : {N} × 10⁶ × 2/3 = {=N*10^6*2/3} K⁺/s.",
+    "en": "2 K⁺ per 3 Na⁺: {N} × 10⁶ × 2/3 = {=N*10^6*2/3} K⁺/s.",
+    "de": "2 K⁺ pro 3 Na⁺: {N} × 10⁶ × 2/3 = {=N*10^6*2/3} K⁺/s."
    },
    "explain": {
     "fr": "Comme il sort plus de charges + qu'il n'en entre, la pompe crée un courant sortant net : elle est électrogène. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Because more + charges leave than enter, the pump creates a net outward current: it is electrogenic. Answer derived from the course (no worked answer in the book).",
     "de": "Da mehr positive Ladungen hinaus- als hineinwandern, erzeugt die Pumpe einen Netto-Auswärtsstrom: Sie ist elektrogen. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 6,
+      "min": 3,
+      "max": 15,
+      "step": 3
+     }
+    },
+    "expr": "N*10^6*2/3"
+   }
   },
   {
    "id": "physio-05-0019",
@@ -3517,24 +3612,35 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Le liquide extracellulaire a une [H⁺] de 4 × 10⁻⁸ mol/L. Quel est son pH ?",
-    "en": "Extracellular fluid has [H⁺] = 4 × 10⁻⁸ mol/L. What is its pH?",
-    "de": "Die Extrazellulärflüssigkeit hat [H⁺] = 4 × 10⁻⁸ mol/L. Wie hoch ist ihr pH?"
+    "fr": "Le liquide extracellulaire a une [H⁺] de {H} × 10⁻⁸ mol/L. Quel est son pH ?",
+    "en": "Extracellular fluid has [H⁺] = {H} × 10⁻⁸ mol/L. What is its pH?",
+    "de": "Die Extrazellulärflüssigkeit hat [H⁺] = {H} × 10⁻⁸ mol/L. Wie hoch ist ihr pH?"
    },
    "answer": 7.4,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "pH = −log(4 × 10⁻⁸) = 8 − log 4 = 8 − 0,60 = 7,40.",
-    "en": "pH = −log(4 × 10⁻⁸) = 8 − log 4 = 8 − 0.60 = 7.40.",
-    "de": "pH = −log(4 × 10⁻⁸) = 8 − log 4 = 8 − 0,60 = 7,40."
+    "fr": "pH = −log({H} × 10⁻⁸) = 8 − log {H} = 8 − {=log(H)} = {=8-log(H)}.",
+    "en": "pH = −log({H} × 10⁻⁸) = 8 − log {H} = 8 − {=log(H)} = {=8-log(H)}.",
+    "de": "pH = −log({H} × 10⁻⁸) = 8 − log {H} = 8 − {=log(H)} = {=8-log(H)}."
    },
    "explain": {
     "fr": "Le cytoplasme (10⁻⁷ mol/L, pH 7) est donc un peu plus acide que l'extérieur. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "The cytoplasm (10⁻⁷ mol/L, pH 7) is thus slightly more acidic than outside. Answer derived from the course (no worked answer in the book).",
     "de": "Das Zytoplasma (10⁻⁷ mol/L, pH 7) ist also etwas saurer als außen. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "H": {
+      "v": 4,
+      "min": 2,
+      "max": 9,
+      "step": 0.5
+     }
+    },
+    "expr": "8-log(H)"
+   }
   },
   {
    "id": "physio-05-0024",
@@ -3769,24 +3875,36 @@
    "type": "calc",
    "level": 1,
    "prompt": {
-    "fr": "Ca²⁺ libre : 10⁻⁷ mol/L dans le cytosol, 1,5 × 10⁻³ mol/L dehors. Quel est le rapport extérieur/intérieur ?",
-    "en": "Free Ca²⁺: 10⁻⁷ mol/L in the cytosol, 1.5 × 10⁻³ mol/L outside. What is the outside/inside ratio?",
-    "de": "Freies Ca²⁺: 10⁻⁷ mol/L im Zytosol, 1,5 × 10⁻³ mol/L außen. Wie groß ist das Verhältnis außen/innen?"
+    "fr": "Ca²⁺ libre : 10⁻⁷ mol/L dans le cytosol, {C} × 10⁻³ mol/L dehors. Quel est le rapport extérieur/intérieur ?",
+    "en": "Free Ca²⁺: 10⁻⁷ mol/L in the cytosol, {C} × 10⁻³ mol/L outside. What is the outside/inside ratio?",
+    "de": "Freies Ca²⁺: 10⁻⁷ mol/L im Zytosol, {C} × 10⁻³ mol/L außen. Wie groß ist das Verhältnis außen/innen?"
    },
    "answer": 15000,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "1,5 × 10⁻³ / 10⁻⁷ = 1,5 × 10⁴ = 15 000.",
-    "en": "1.5 × 10⁻³ / 10⁻⁷ = 1.5 × 10⁴ = 15,000.",
-    "de": "1,5 × 10⁻³ / 10⁻⁷ = 1,5 × 10⁴ = 15 000."
+    "fr": "{C} × 10⁻³ / 10⁻⁷ = {C} × 10⁴ = {=C*10^4}.",
+    "en": "{C} × 10⁻³ / 10⁻⁷ = {C} × 10⁴ = {=C*10^4}.",
+    "de": "{C} × 10⁻³ / 10⁻⁷ = {C} × 10⁴ = {=C*10^4}."
    },
    "explain": {
     "fr": "Ce gradient énorme fait du Ca²⁺ un excellent signal : l'ouverture de quelques canaux suffit à le faire monter. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "This huge gradient makes Ca²⁺ an excellent signal: opening a few channels is enough to raise it. Answer derived from the course (no worked answer in the book).",
     "de": "Dieser riesige Gradient macht Ca²⁺ zu einem hervorragenden Signal: Wenige offene Kanäle genügen für einen Anstieg. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 1.5,
+      "min": 1.0,
+      "max": 2.5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "C*10^4"
+   }
   },
   {
    "id": "physio-05-0028",
@@ -4502,24 +4620,48 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Avec l'équation de Goldman (RT/F = 26,7 mV, Cl⁻ négligé), calculez le potentiel de repos pour PNa/PK = 0,01, [K⁺]o = 5, [K⁺]i = 140, [Na⁺]o = 140, [Na⁺]i = 15 mM.",
-    "en": "Using the Goldman equation (RT/F = 26.7 mV, Cl⁻ neglected), calculate the resting potential for PNa/PK = 0.01, [K⁺]o = 5, [K⁺]i = 140, [Na⁺]o = 140, [Na⁺]i = 15 mM.",
-    "de": "Berechnen Sie mit der Goldman-Gleichung (RT/F = 26,7 mV, Cl⁻ vernachlässigt) das Ruhepotenzial für PNa/PK = 0,01, [K⁺]o = 5, [K⁺]i = 140, [Na⁺]o = 140, [Na⁺]i = 15 mM."
+    "fr": "Avec l'équation de Goldman (RT/F = 26,7 mV, Cl⁻ négligé), calculez le potentiel de repos pour PNa/PK = {r}, [K⁺]o = {Ko}, [K⁺]i = 140, [Na⁺]o = 140, [Na⁺]i = {Nai} mM.",
+    "en": "Using the Goldman equation (RT/F = 26.7 mV, Cl⁻ neglected), calculate the resting potential for PNa/PK = {r}, [K⁺]o = {Ko}, [K⁺]i = 140, [Na⁺]o = 140, [Na⁺]i = {Nai} mM.",
+    "de": "Berechnen Sie mit der Goldman-Gleichung (RT/F = 26,7 mV, Cl⁻ vernachlässigt) das Ruhepotenzial für PNa/PK = {r}, [K⁺]o = {Ko}, [K⁺]i = 140, [Na⁺]o = 140, [Na⁺]i = {Nai} mM."
    },
    "answer": -82.4,
    "unit": "mV",
    "tol": 0.02,
    "steps": {
-    "fr": "E = 26,7 × ln[(5 + 0,01 × 140) / (140 + 0,01 × 15)] = 26,7 × ln(6,4 / 140,15) = 26,7 × (−3,09) ≈ −82 mV.",
-    "en": "E = 26.7 × ln[(5 + 0.01 × 140) / (140 + 0.01 × 15)] = 26.7 × ln(6.4 / 140.15) = 26.7 × (−3.09) ≈ −82 mV.",
-    "de": "E = 26,7 × ln[(5 + 0,01 × 140) / (140 + 0,01 × 15)] = 26,7 × ln(6,4 / 140,15) = 26,7 × (−3,09) ≈ −82 mV."
+    "fr": "E = 26,7 × ln[({Ko} + {r} × 140) / (140 + {r} × {Nai})] = 26,7 × ln({=Ko+r*140} / {=140+r*Nai}) = 26,7 × (−{=-ln((Ko+r*140)/(140+r*Nai))}) ≈ −{=-26.7*ln((Ko+r*140)/(140+r*Nai))} mV.",
+    "en": "E = 26.7 × ln[({Ko} + {r} × 140) / (140 + {r} × {Nai})] = 26.7 × ln({=Ko+r*140} / {=140+r*Nai}) = 26.7 × (−{=-ln((Ko+r*140)/(140+r*Nai))}) ≈ −{=-26.7*ln((Ko+r*140)/(140+r*Nai))} mV.",
+    "de": "E = 26,7 × ln[({Ko} + {r} × 140) / (140 + {r} × {Nai})] = 26,7 × ln({=Ko+r*140} / {=140+r*Nai}) = 26,7 × (−{=-ln((Ko+r*140)/(140+r*Nai))}) ≈ −{=-26.7*ln((Ko+r*140)/(140+r*Nai))} mV."
    },
    "explain": {
-    "fr": "La petite perméabilité au Na⁺ rend le potentiel un peu moins négatif que EK (≈ −89 mV avec ces concentrations). Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "The small Na⁺ permeability makes the potential slightly less negative than EK (≈ −89 mV with these concentrations). Answer derived from the course (no worked answer in the book).",
-    "de": "Die geringe Na⁺-Permeabilität macht das Potenzial etwas weniger negativ als EK (≈ −89 mV bei diesen Konzentrationen). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
+    "fr": "La petite perméabilité au Na⁺ rend le potentiel un peu moins négatif que EK (≈ −{=-26.7*ln(Ko/140)} mV avec ces concentrations). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "The small Na⁺ permeability makes the potential slightly less negative than EK (≈ −{=-26.7*ln(Ko/140)} mV with these concentrations). Answer derived from the course (no worked answer in the book).",
+    "de": "Die geringe Na⁺-Permeabilität macht das Potenzial etwas weniger negativ als EK (≈ −{=-26.7*ln(Ko/140)} mV bei diesen Konzentrationen). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "r": {
+      "v": 0.01,
+      "min": 0.01,
+      "max": 0.05,
+      "step": 0.01,
+      "dp": 2
+     },
+     "Ko": {
+      "v": 5,
+      "min": 3,
+      "max": 8,
+      "step": 0.5
+     },
+     "Nai": {
+      "v": 15,
+      "min": 10,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "26.7*ln((Ko+r*140)/(140+r*Nai))"
+   }
   },
   {
    "id": "physio-05-0042",
@@ -4532,24 +4674,35 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Mêmes concentrations, mais au pic d'un potentiel d'action PNa/PK = 20. Calculez le potentiel de membrane (Goldman, RT/F = 26,7 mV, Cl⁻ négligé).",
-    "en": "Same concentrations, but at the peak of an action potential PNa/PK = 20. Calculate the membrane potential (Goldman, RT/F = 26.7 mV, Cl⁻ neglected).",
-    "de": "Gleiche Konzentrationen, aber am Gipfel eines Aktionspotenzials PNa/PK = 20. Berechnen Sie das Membranpotenzial (Goldman, RT/F = 26,7 mV, Cl⁻ vernachlässigt)."
+    "fr": "Mêmes concentrations, mais au pic d'un potentiel d'action PNa/PK = {r}. Calculez le potentiel de membrane (Goldman, RT/F = 26,7 mV, Cl⁻ négligé).",
+    "en": "Same concentrations, but at the peak of an action potential PNa/PK = {r}. Calculate the membrane potential (Goldman, RT/F = 26.7 mV, Cl⁻ neglected).",
+    "de": "Gleiche Konzentrationen, aber am Gipfel eines Aktionspotenzials PNa/PK = {r}. Berechnen Sie das Membranpotenzial (Goldman, RT/F = 26,7 mV, Cl⁻ vernachlässigt)."
    },
    "answer": 49.5,
    "unit": "mV",
    "tol": 0.03,
    "steps": {
-    "fr": "E = 26,7 × ln[(5 + 20 × 140) / (140 + 20 × 15)] = 26,7 × ln(2805 / 440) = 26,7 × 1,852 ≈ +49,5 mV.",
-    "en": "E = 26.7 × ln[(5 + 20 × 140) / (140 + 20 × 15)] = 26.7 × ln(2805 / 440) = 26.7 × 1.852 ≈ +49.5 mV.",
-    "de": "E = 26,7 × ln[(5 + 20 × 140) / (140 + 20 × 15)] = 26,7 × ln(2805 / 440) = 26,7 × 1,852 ≈ +49,5 mV."
+    "fr": "E = 26,7 × ln[(5 + {r} × 140) / (140 + {r} × 15)] = 26,7 × ln({=5+140*r} / {=140+15*r}) = 26,7 × {=ln((5+140*r)/(140+15*r))} ≈ +{=26.7*ln((5+140*r)/(140+15*r))} mV.",
+    "en": "E = 26.7 × ln[(5 + {r} × 140) / (140 + {r} × 15)] = 26.7 × ln({=5+140*r} / {=140+15*r}) = 26.7 × {=ln((5+140*r)/(140+15*r))} ≈ +{=26.7*ln((5+140*r)/(140+15*r))} mV.",
+    "de": "E = 26,7 × ln[(5 + {r} × 140) / (140 + {r} × 15)] = 26,7 × ln({=5+140*r} / {=140+15*r}) = 26,7 × {=ln((5+140*r)/(140+15*r))} ≈ +{=26.7*ln((5+140*r)/(140+15*r))} mV."
    },
    "explain": {
     "fr": "Sans changer les gradients, l'inversion du rapport des perméabilités rapproche le potentiel de ENa (≈ +61 mV ici). Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Without changing gradients, reversing the permeability ratio moves the potential towards ENa (≈ +61 mV here). Answer derived from the course (no worked answer in the book).",
     "de": "Ohne Änderung der Gradienten verschiebt die Umkehr des Permeabilitätsverhältnisses das Potenzial in Richtung ENa (hier ≈ +61 mV). Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "r": {
+      "v": 20,
+      "min": 10,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "26.7*ln((5+140*r)/(140+15*r))"
+   }
   },
   {
    "id": "physio-05-0043",
@@ -5312,24 +5465,42 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Un adulte possède environ 2,5 × 10¹³ globules rouges et en renouvelle 1 % par jour. Combien d'hématies les macrophages doivent-ils éliminer chaque jour ?",
-    "en": "An adult has about 2.5 × 10¹³ red cells and renews 1% per day. How many red cells must macrophages remove each day?",
-    "de": "Ein Erwachsener hat etwa 2,5 × 10¹³ Erythrozyten und erneuert täglich 1 %. Wie viele Erythrozyten müssen Makrophagen täglich beseitigen?"
+    "fr": "Un adulte possède environ {N} × 10¹³ globules rouges et en renouvelle {p} % par jour. Combien d'hématies les macrophages doivent-ils éliminer chaque jour ?",
+    "en": "An adult has about {N} × 10¹³ red cells and renews {p}% per day. How many red cells must macrophages remove each day?",
+    "de": "Ein Erwachsener hat etwa {N} × 10¹³ Erythrozyten und erneuert täglich {p} %. Wie viele Erythrozyten müssen Makrophagen täglich beseitigen?"
    },
    "answer": 250000000000.0,
    "unit": "cellules/jour",
    "tol": 0.02,
    "steps": {
-    "fr": "2,5 × 10¹³ × 0,01 = 2,5 × 10¹¹ hématies par jour (le cours donne l'ordre de grandeur 10¹¹).",
-    "en": "2.5 × 10¹³ × 0.01 = 2.5 × 10¹¹ red cells per day (the course gives the order of magnitude 10¹¹).",
-    "de": "2,5 × 10¹³ × 0,01 = 2,5 × 10¹¹ Erythrozyten pro Tag (der Kurs nennt die Größenordnung 10¹¹)."
+    "fr": "{N} × 10¹³ × {=p/100} = {=N*10^13*p/100} hématies par jour (le cours donne l'ordre de grandeur 10¹¹).",
+    "en": "{N} × 10¹³ × {=p/100} = {=N*10^13*p/100} red cells per day (the course gives the order of magnitude 10¹¹).",
+    "de": "{N} × 10¹³ × {=p/100} = {=N*10^13*p/100} Erythrozyten pro Tag (der Kurs nennt die Größenordnung 10¹¹)."
    },
    "explain": {
     "fr": "Le nettoyage des cellules sénescentes est quantitativement la tâche principale des phagocytes. Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "Clearing senescent cells is quantitatively the phagocytes' main task. Answer derived from the course (no worked answer in the book).",
     "de": "Die Beseitigung gealterter Zellen ist mengenmäßig die Hauptaufgabe der Phagozyten. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 2.5,
+      "min": 2.0,
+      "max": 3.0,
+      "step": 0.1,
+      "dp": 1
+     },
+     "p": {
+      "v": 1,
+      "min": 0.5,
+      "max": 1.5,
+      "step": 0.1
+     }
+    },
+    "expr": "N*10^13*p/100"
+   }
   },
   {
    "id": "physio-05-0055",
@@ -5470,23 +5641,34 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "C'est une dizaine de fois plus que la valeur réelle (≈ 10⁻⁷ mol/L) : la cellule expulse donc activement des H⁺. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "This is roughly ten times the real value (≈ 10⁻⁷ mol/L): the cell therefore actively expels H⁺. Answer derived from the course (no worked answer in the book).",
-    "de": "Das ist rund das Zehnfache des tatsächlichen Werts (≈ 10⁻⁷ mol/L): Die Zelle schleust H⁺ also aktiv aus. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
+    "fr": "C'est environ {=0.4*exp(E/26.7)|0} fois plus que la valeur réelle (≈ 10⁻⁷ mol/L) : la cellule expulse donc activement des H⁺. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "This is about {=0.4*exp(E/26.7)|0} times the real value (≈ 10⁻⁷ mol/L): the cell therefore actively expels H⁺. Answer derived from the course (no worked answer in the book).",
+    "de": "Das ist etwa das {=0.4*exp(E/26.7)|0}-Fache des tatsächlichen Werts (≈ 10⁻⁷ mol/L): Die Zelle schleust H⁺ also aktiv aus. Antwort aus dem Stoff abgeleitet (keine Lösung im Buch)."
    },
    "derived": true,
    "prompt": {
-    "fr": "Si H⁺ était en équilibre électrochimique à travers une membrane à −90 mV (RT/F = 26,7 mV), avec [H⁺] extérieur = 4 × 10⁻⁸ mol/L, quelle serait la [H⁺] intracellulaire ? Réponse en µmol/L.",
-    "en": "If H⁺ were at electrochemical equilibrium across a membrane at −90 mV (RT/F = 26.7 mV), with outside [H⁺] = 4 × 10⁻⁸ mol/L, what would intracellular [H⁺] be? Answer in µmol/L.",
-    "de": "Wäre H⁺ über eine Membran mit −90 mV im elektrochemischen Gleichgewicht (RT/F = 26,7 mV), bei [H⁺] außen = 4 × 10⁻⁸ mol/L: Wie hoch wäre die intrazelluläre [H⁺]? Antwort in µmol/L."
+    "fr": "Si H⁺ était en équilibre électrochimique à travers une membrane à −{E} mV (RT/F = 26,7 mV), avec [H⁺] extérieur = 4 × 10⁻⁸ mol/L, quelle serait la [H⁺] intracellulaire ? Réponse en µmol/L.",
+    "en": "If H⁺ were at electrochemical equilibrium across a membrane at −{E} mV (RT/F = 26.7 mV), with outside [H⁺] = 4 × 10⁻⁸ mol/L, what would intracellular [H⁺] be? Answer in µmol/L.",
+    "de": "Wäre H⁺ über eine Membran mit −{E} mV im elektrochemischen Gleichgewicht (RT/F = 26,7 mV), bei [H⁺] außen = 4 × 10⁻⁸ mol/L: Wie hoch wäre die intrazelluläre [H⁺]? Antwort in µmol/L."
    },
    "answer": 1.16,
    "unit": "µmol/L",
    "tol": 0.04,
    "steps": {
-    "fr": "Nernst inversé : [H⁺]i = [H⁺]o × e^(−E / 26,7) = 4 × 10⁻⁸ × e^(90/26,7) = 4 × 10⁻⁸ × e^3,37 ≈ 4 × 10⁻⁸ × 29,1 ≈ 1,16 × 10⁻⁶ mol/L = 1,16 µmol/L.",
-    "en": "Nernst rearranged: [H⁺]i = [H⁺]o × e^(−E / 26.7) = 4 × 10⁻⁸ × e^(90/26.7) = 4 × 10⁻⁸ × e^3.37 ≈ 4 × 10⁻⁸ × 29.1 ≈ 1.16 × 10⁻⁶ mol/L = 1.16 µmol/L.",
-    "de": "Nernst umgestellt: [H⁺]i = [H⁺]o × e^(−E / 26,7) = 4 × 10⁻⁸ × e^(90/26,7) = 4 × 10⁻⁸ × e^3,37 ≈ 4 × 10⁻⁸ × 29,1 ≈ 1,16 × 10⁻⁶ mol/L = 1,16 µmol/L."
+    "fr": "Nernst inversé : [H⁺]i = [H⁺]o × e^(−E / 26,7) = 4 × 10⁻⁸ × e^({E}/26,7) = 4 × 10⁻⁸ × e^{=E/26.7} ≈ 4 × 10⁻⁸ × {=exp(E/26.7)} ≈ {=0.04*exp(E/26.7)} × 10⁻⁶ mol/L = {=0.04*exp(E/26.7)} µmol/L.",
+    "en": "Nernst rearranged: [H⁺]i = [H⁺]o × e^(−E / 26.7) = 4 × 10⁻⁸ × e^({E}/26.7) = 4 × 10⁻⁸ × e^{=E/26.7} ≈ 4 × 10⁻⁸ × {=exp(E/26.7)} ≈ {=0.04*exp(E/26.7)} × 10⁻⁶ mol/L = {=0.04*exp(E/26.7)} µmol/L.",
+    "de": "Nernst umgestellt: [H⁺]i = [H⁺]o × e^(−E / 26,7) = 4 × 10⁻⁸ × e^({E}/26,7) = 4 × 10⁻⁸ × e^{=E/26.7} ≈ 4 × 10⁻⁸ × {=exp(E/26.7)} ≈ {=0.04*exp(E/26.7)} × 10⁻⁶ mol/L = {=0.04*exp(E/26.7)} µmol/L."
+   },
+   "gen": {
+    "vars": {
+     "E": {
+      "v": 90,
+      "min": 80,
+      "max": 100,
+      "step": 2
+     }
+    },
+    "expr": "0.04*exp(E/26.7)"
    }
   },
   {
@@ -5506,17 +5688,34 @@
    },
    "derived": true,
    "prompt": {
-    "fr": "Une cellule a un potentiel de membrane de −75 mV et un ENa de +55 mV. Quelle est la valeur absolue de l'écart entre les deux (force motrice sur Na⁺) ?",
-    "en": "A cell has a membrane potential of −75 mV and an ENa of +55 mV. What is the absolute value of the gap between them (driving force on Na⁺)?",
-    "de": "Eine Zelle hat ein Membranpotenzial von −75 mV und ein ENa von +55 mV. Wie groß ist der Betrag der Differenz (Triebkraft auf Na⁺)?"
+    "fr": "Une cellule a un potentiel de membrane de −{Em} mV et un ENa de +{ENa} mV. Quelle est la valeur absolue de l'écart entre les deux (force motrice sur Na⁺) ?",
+    "en": "A cell has a membrane potential of −{Em} mV and an ENa of +{ENa} mV. What is the absolute value of the gap between them (driving force on Na⁺)?",
+    "de": "Eine Zelle hat ein Membranpotenzial von −{Em} mV und ein ENa von +{ENa} mV. Wie groß ist der Betrag der Differenz (Triebkraft auf Na⁺)?"
    },
    "answer": 130,
    "unit": "mV",
    "tol": 0.01,
    "steps": {
-    "fr": "Écart = Em − ENa = −75 − (+55) = −130 mV, soit 130 mV en valeur absolue ; le signe négatif indique une entrée de cation.",
-    "en": "Gap = Em − ENa = −75 − (+55) = −130 mV, i.e. 130 mV in absolute value; the negative sign means cation entry.",
-    "de": "Differenz = Em − ENa = −75 − (+55) = −130 mV, betragsmäßig 130 mV; das negative Vorzeichen bedeutet Kationeneinstrom."
+    "fr": "Écart = Em − ENa = −{Em} − (+{ENa}) = −{=Em+ENa} mV, soit {=Em+ENa} mV en valeur absolue ; le signe négatif indique une entrée de cation.",
+    "en": "Gap = Em − ENa = −{Em} − (+{ENa}) = −{=Em+ENa} mV, i.e. {=Em+ENa} mV in absolute value; the negative sign means cation entry.",
+    "de": "Differenz = Em − ENa = −{Em} − (+{ENa}) = −{=Em+ENa} mV, betragsmäßig {=Em+ENa} mV; das negative Vorzeichen bedeutet Kationeneinstrom."
+   },
+   "gen": {
+    "vars": {
+     "Em": {
+      "v": 75,
+      "min": 60,
+      "max": 90,
+      "step": 1
+     },
+     "ENa": {
+      "v": 55,
+      "min": 45,
+      "max": 65,
+      "step": 1
+     }
+    },
+    "expr": "Em+ENa"
    }
   },
   {
