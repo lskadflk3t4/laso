@@ -4254,17 +4254,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Énergie (en eV) d’un photon de longueur d’onde 600 nm ? (hc ≈ 1,24 × 10⁻⁶ eV·m)",
-    "en": "Energy (in eV) of a 600 nm photon? (hc ≈ 1.24 × 10⁻⁶ eV·m)",
-    "de": "Energie (in eV) eines Photons von 600 nm? (hc ≈ 1,24 × 10⁻⁶ eV·m)"
+    "fr": "Énergie (en eV) d’un photon de longueur d’onde {L} nm ? (hc ≈ 1,24 × 10⁻⁶ eV·m)",
+    "en": "Energy (in eV) of a {L} nm photon? (hc ≈ 1.24 × 10⁻⁶ eV·m)",
+    "de": "Energie (in eV) eines Photons von {L} nm? (hc ≈ 1,24 × 10⁻⁶ eV·m)"
    },
    "answer": 2.07,
    "unit": "eV",
    "tol": 0.03,
    "steps": {
-    "fr": "W = hc/λ = 1,24 × 10⁻⁶ / 600 × 10⁻⁹ ≈ 2,07 eV.",
-    "en": "W = hc/λ = 1.24 × 10⁻⁶ / 600 × 10⁻⁹ ≈ 2.07 eV.",
-    "de": "W = hc/λ = 1,24 × 10⁻⁶ / 600 × 10⁻⁹ ≈ 2,07 eV."
+    "fr": "W = hc/λ = 1,24 × 10⁻⁶ / {L} × 10⁻⁹ ≈ {=1240/L} eV.",
+    "en": "W = hc/λ = 1.24 × 10⁻⁶ / {L} × 10⁻⁹ ≈ {=1240/L} eV.",
+    "de": "W = hc/λ = 1,24 × 10⁻⁶ / {L} × 10⁻⁹ ≈ {=1240/L} eV."
    },
    "id": "biophysique-12-0001",
    "chapter": {
@@ -4279,22 +4279,33 @@
     "en": "Photon energy is inversely proportional to wavelength; visible light corresponds to ~1.7–3 eV. Original numerical example, computed result (no correction in the book).",
     "de": "Die Photonenenergie ist umgekehrt proportional zur Wellenlänge; sichtbares Licht entspricht ~1,7–3 eV. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "L": {
+      "v": 600,
+      "min": 380,
+      "max": 780,
+      "step": 10
+     }
+    },
+    "expr": "1240/L"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Une source ponctuelle isotrope a une intensité énergétique de 2 W·sr⁻¹. Éclairement énergétique d’un petit écran perpendiculaire placé à 4 m ?",
-    "en": "An isotropic point source has a radiant intensity of 2 W·sr⁻¹. Irradiance of a small perpendicular screen at 4 m?",
-    "de": "Eine isotrope Punktquelle hat eine Strahlstärke von 2 W·sr⁻¹. Bestrahlungsstärke eines kleinen senkrechten Schirms in 4 m?"
+    "fr": "Une source ponctuelle isotrope a une intensité énergétique de {I} W·sr⁻¹. Éclairement énergétique d’un petit écran perpendiculaire placé à {d} m ?",
+    "en": "An isotropic point source has a radiant intensity of {I} W·sr⁻¹. Irradiance of a small perpendicular screen at {d} m?",
+    "de": "Eine isotrope Punktquelle hat eine Strahlstärke von {I} W·sr⁻¹. Bestrahlungsstärke eines kleinen senkrechten Schirms in {d} m?"
    },
    "answer": 0.125,
    "unit": "W·m⁻²",
    "tol": 0.02,
    "steps": {
-    "fr": "E = I/d² = 2/16 = 0,125 W·m⁻².",
-    "en": "E = I/d² = 2/16 = 0.125 W·m⁻².",
-    "de": "E = I/d² = 2/16 = 0,125 W·m⁻²."
+    "fr": "E = I/d² = {I}/{=d*d} = {=I/(d*d)} W·m⁻².",
+    "en": "E = I/d² = {I}/{=d*d} = {=I/(d*d)} W·m⁻².",
+    "de": "E = I/d² = {I}/{=d*d} = {=I/(d*d)} W·m⁻²."
    },
    "id": "biophysique-12-0002",
    "chapter": {
@@ -4309,7 +4320,24 @@
     "en": "The intercepted solid angle is dS/d², hence the inverse-square law. Original numerical example, computed result (no correction in the book).",
     "de": "Der erfasste Raumwinkel ist dS/d², daher das Abstandsquadratgesetz. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 2,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     },
+     "d": {
+      "v": 4,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "I/(d*d)"
+   }
   },
   {
    "type": "qcm",
@@ -4565,17 +4593,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Une lumière est la superposition de 30 cd·m⁻² de lumière monochromatique et de 70 cd·m⁻² de blanc. Facteur de pureté p ?",
-    "en": "A light is the superposition of 30 cd·m⁻² monochromatic light and 70 cd·m⁻² white. Purity factor p?",
-    "de": "Ein Licht besteht aus 30 cd·m⁻² monochromatischem Licht und 70 cd·m⁻² Weiß. Reinheitsfaktor p?"
+    "fr": "Une lumière est la superposition de {a} cd·m⁻² de lumière monochromatique et de {w} cd·m⁻² de blanc. Facteur de pureté p ?",
+    "en": "A light is the superposition of {a} cd·m⁻² monochromatic light and {w} cd·m⁻² white. Purity factor p?",
+    "de": "Ein Licht besteht aus {a} cd·m⁻² monochromatischem Licht und {w} cd·m⁻² Weiß. Reinheitsfaktor p?"
    },
    "answer": 0.3,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "p = Lλ/(Lλ + Lw) = 30/100 = 0,3.",
-    "en": "p = Lλ/(Lλ + Lw) = 30/100 = 0.3.",
-    "de": "p = Lλ/(Lλ + Lw) = 30/100 = 0,3."
+    "fr": "p = Lλ/(Lλ + Lw) = {a}/{=a+w} = {=a/(a+w)}.",
+    "en": "p = Lλ/(Lλ + Lw) = {a}/{=a+w} = {=a/(a+w)}.",
+    "de": "p = Lλ/(Lλ + Lw) = {a}/{=a+w} = {=a/(a+w)}."
    },
    "id": "biophysique-12-0007",
    "chapter": {
@@ -4590,7 +4618,24 @@
     "en": "p is 0 for white and 1 for pure monochromatic light. Original numerical example, computed result (no correction in the book).",
     "de": "p ist 0 für Weiß und 1 für reines monochromatisches Licht. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 30,
+      "min": 5,
+      "max": 95,
+      "step": 5
+     },
+     "w": {
+      "v": 70,
+      "min": 5,
+      "max": 95,
+      "step": 5
+     }
+    },
+    "expr": "a/(a+w)"
+   }
   },
   {
    "type": "tf",
@@ -4756,17 +4801,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Une lumière à 555 nm (Vλ = 1) produit un éclairement énergétique de 0,5 W·m⁻². Éclairement lumineux en lux (vision photopique) ?",
-    "en": "Light at 555 nm (Vλ = 1) produces an irradiance of 0.5 W·m⁻². Illuminance in lux (photopic vision)?",
-    "de": "Licht von 555 nm (Vλ = 1) erzeugt 0,5 W·m⁻². Beleuchtungsstärke in Lux (photopisch)?"
+    "fr": "Une lumière à 555 nm (Vλ = 1) produit un éclairement énergétique de {E} W·m⁻². Éclairement lumineux en lux (vision photopique) ?",
+    "en": "Light at 555 nm (Vλ = 1) produces an irradiance of {E} W·m⁻². Illuminance in lux (photopic vision)?",
+    "de": "Licht von 555 nm (Vλ = 1) erzeugt {E} W·m⁻². Beleuchtungsstärke in Lux (photopisch)?"
    },
    "answer": 341.5,
    "unit": "lux",
    "tol": 0.02,
    "steps": {
-    "fr": "E_L = 683 × Vλ × E_E = 683 × 1 × 0,5 = 341,5 lux.",
-    "en": "E_L = 683 × Vλ × E_E = 683 × 1 × 0.5 = 341.5 lux.",
-    "de": "E_L = 683 × Vλ × E_E = 683 × 1 × 0,5 = 341,5 Lux."
+    "fr": "E_L = 683 × Vλ × E_E = 683 × 1 × {E} = {=683*E} lux.",
+    "en": "E_L = 683 × Vλ × E_E = 683 × 1 × {E} = {=683*E} lux.",
+    "de": "E_L = 683 × Vλ × E_E = 683 × 1 × {E} = {=683*E} Lux."
    },
    "id": "biophysique-12-0011",
    "chapter": {
@@ -4781,7 +4826,19 @@
     "en": "The factor 683 lm/W links energy and luminous units at peak sensitivity. Original numerical example, computed result (no correction in the book).",
     "de": "Der Faktor 683 lm/W verknüpft energetische und lichttechnische Einheiten beim Empfindlichkeitsmaximum. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "E": {
+      "v": 0.5,
+      "min": 0.1,
+      "max": 5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "683*E"
+   }
   },
   {
    "type": "match",
@@ -5307,17 +5364,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Dans le triangle des couleurs, le point M d’une lumière est à 2 cm de W et la demi-droite WM coupe le lieu spectral en Λ, à 5 cm de W. Facteur de pureté ?",
-    "en": "In the colour triangle, a light’s point M is 2 cm from W and the half-line WM meets the spectrum locus at Λ, 5 cm from W. Purity factor?",
-    "de": "Im Farbdreieck liegt der Punkt M eines Lichts 2 cm von W; die Halbgerade WM schneidet die Spektralkurve in Λ, 5 cm von W. Reinheitsfaktor?"
+    "fr": "Dans le triangle des couleurs, le point M d’une lumière est à {a} cm de W et la demi-droite WM coupe le lieu spectral en Λ, à {b} cm de W. Facteur de pureté ?",
+    "en": "In the colour triangle, a light’s point M is {a} cm from W and the half-line WM meets the spectrum locus at Λ, {b} cm from W. Purity factor?",
+    "de": "Im Farbdreieck liegt der Punkt M eines Lichts {a} cm von W; die Halbgerade WM schneidet die Spektralkurve in Λ, {b} cm von W. Reinheitsfaktor?"
    },
    "answer": 0.4,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "p = WM/WΛ = 2/5 = 0,4.",
-    "en": "p = WM/WΛ = 2/5 = 0.4.",
-    "de": "p = WM/WΛ = 2/5 = 0,4."
+    "fr": "p = WM/WΛ = {a}/{b} = {=a/b}.",
+    "en": "p = WM/WΛ = {a}/{b} = {=a/b}.",
+    "de": "p = WM/WΛ = {a}/{b} = {=a/b}."
    },
    "id": "biophysique-12-0021",
    "chapter": {
@@ -5332,7 +5389,25 @@
     "en": "M is the barycentre of Λ (weight p) and W (weight 1 − p). Original numerical example, computed result (no correction in the book).",
     "de": "M ist Schwerpunkt von Λ (Gewicht p) und W (Gewicht 1 − p). Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 2,
+      "min": 0.5,
+      "max": 4.5,
+      "step": 0.5
+     },
+     "b": {
+      "v": 5,
+      "min": 3,
+      "max": 8,
+      "step": 0.5
+     }
+    },
+    "expr": "a/b",
+    "if": "b-a"
+   }
   },
   {
    "type": "qcm",
@@ -5921,17 +5996,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Puissance d’un œil réduit (n = 1,337 derrière, air devant) de rayon de courbure 5,5 mm ?",
-    "en": "Power of a reduced eye (n = 1.337 behind, air in front) with a 5.5 mm radius of curvature?",
-    "de": "Brechkraft eines reduzierten Auges (n = 1,337 hinten, Luft vorn) mit 5,5 mm Krümmungsradius?"
+    "fr": "Puissance d’un œil réduit (n = 1,337 derrière, air devant) de rayon de courbure {R} mm ?",
+    "en": "Power of a reduced eye (n = 1.337 behind, air in front) with a {R} mm radius of curvature?",
+    "de": "Brechkraft eines reduzierten Auges (n = 1,337 hinten, Luft vorn) mit {R} mm Krümmungsradius?"
    },
    "answer": 61.3,
    "unit": "δ",
    "tol": 0.02,
    "steps": {
-    "fr": "D = (n2 − n1)/R = 0,337/0,0055 ≈ 61,3 δ.",
-    "en": "D = (n2 − n1)/R = 0.337/0.0055 ≈ 61.3 D.",
-    "de": "D = (n2 − n1)/R = 0,337/0,0055 ≈ 61,3 dpt."
+    "fr": "D = (n2 − n1)/R = 0,337/{=R/1000} ≈ {=0.337/(R/1000)} δ.",
+    "en": "D = (n2 − n1)/R = 0.337/{=R/1000} ≈ {=0.337/(R/1000)} D.",
+    "de": "D = (n2 − n1)/R = 0,337/{=R/1000} ≈ {=0.337/(R/1000)} dpt."
    },
    "id": "biophysique-12-0032",
    "chapter": {
@@ -5946,7 +6021,19 @@
     "en": "Mind the units: R in metres to get dioptres. Original numerical example, computed result (no correction in the book).",
     "de": "Einheiten beachten: R in Metern ergibt Dioptrien. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "R": {
+      "v": 5.5,
+      "min": 5,
+      "max": 8,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "0.337/(R/1000)"
+   }
   },
   {
    "type": "qcm",
@@ -6021,17 +6108,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Œil emmétrope (D_Rétine = 60 δ). Quelle puissance D doit-il atteindre pour voir net un objet à 25 cm ?",
-    "en": "Emmetropic eye (D_Retina = 60 D). What power D must it reach to see sharply an object at 25 cm?",
-    "de": "Emmetropes Auge (D_Netzhaut = 60 dpt). Welche Brechkraft D braucht es für ein Objekt in 25 cm?"
+    "fr": "Œil emmétrope (D_Rétine = 60 δ). Quelle puissance D doit-il atteindre pour voir net un objet à {d} cm ?",
+    "en": "Emmetropic eye (D_Retina = 60 D). What power D must it reach to see sharply an object at {d} cm?",
+    "de": "Emmetropes Auge (D_Netzhaut = 60 dpt). Welche Brechkraft D braucht es für ein Objekt in {d} cm?"
    },
    "answer": 64,
    "unit": "δ",
    "tol": 0.01,
    "steps": {
-    "fr": "P_O = 1/(−0,25) = −4 δ ; D = −P_O + D_Rétine = 4 + 60 = 64 δ.",
-    "en": "P_O = 1/(−0.25) = −4 D; D = −P_O + D_Retina = 4 + 60 = 64 D.",
-    "de": "P_O = 1/(−0,25) = −4 dpt; D = −P_O + D_Netzhaut = 4 + 60 = 64 dpt."
+    "fr": "P_O = 1/(−{=d/100}) = −{=100/d} δ ; D = −P_O + D_Rétine = {=100/d} + 60 = {=60+100/d} δ.",
+    "en": "P_O = 1/(−{=d/100}) = −{=100/d} D; D = −P_O + D_Retina = {=100/d} + 60 = {=60+100/d} D.",
+    "de": "P_O = 1/(−{=d/100}) = −{=100/d} dpt; D = −P_O + D_Netzhaut = {=100/d} + 60 = {=60+100/d} dpt."
    },
    "id": "biophysique-12-0034",
    "chapter": {
@@ -6042,11 +6129,22 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "Il doit accommoder de 4 δ. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
-    "en": "It must accommodate by 4 D. Original numerical example, computed result (no correction in the book).",
-    "de": "Es muss um 4 dpt akkommodieren. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
+    "fr": "Il doit accommoder de {=100/d} δ. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "It must accommodate by {=100/d} D. Original numerical example, computed result (no correction in the book).",
+    "de": "Es muss um {=100/d} dpt akkommodieren. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 25,
+      "min": 10,
+      "max": 100,
+      "step": 5
+     }
+    },
+    "expr": "60+100/d"
+   }
   },
   {
    "type": "qcm",
@@ -6131,17 +6229,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Un sujet emmétrope a une AMA de 4 δ. À quelle distance (en cm) se trouve son punctum proximum ?",
-    "en": "An emmetropic subject has an AMA of 4 D. At what distance (in cm) is his near point?",
-    "de": "Ein Emmetroper hat eine AMA von 4 dpt. In welcher Entfernung (cm) liegt sein Nahpunkt?"
+    "fr": "Un sujet emmétrope a une AMA de {A} δ. À quelle distance (en cm) se trouve son punctum proximum ?",
+    "en": "An emmetropic subject has an AMA of {A} D. At what distance (in cm) is his near point?",
+    "de": "Ein Emmetroper hat eine AMA von {A} dpt. In welcher Entfernung (cm) liegt sein Nahpunkt?"
    },
    "answer": 25,
    "unit": "cm",
    "tol": 0.02,
    "steps": {
-    "fr": "P_P = D_Rétine − D_max = −4 δ → distance = 1/4 m = 25 cm devant l’œil.",
-    "en": "P_P = D_Retina − D_max = −4 D → distance = 1/4 m = 25 cm in front of the eye.",
-    "de": "P_P = D_Netzhaut − D_max = −4 dpt → Abstand = 1/4 m = 25 cm vor dem Auge."
+    "fr": "P_P = D_Rétine − D_max = −{A} δ → distance = 1/{A} m = {=100/A} cm devant l’œil.",
+    "en": "P_P = D_Retina − D_max = −{A} D → distance = 1/{A} m = {=100/A} cm in front of the eye.",
+    "de": "P_P = D_Netzhaut − D_max = −{A} dpt → Abstand = 1/{A} m = {=100/A} cm vor dem Auge."
    },
    "id": "biophysique-12-0036",
    "chapter": {
@@ -6156,22 +6254,33 @@
     "en": "In the emmetrope, the near point is at 1/AMA. Original numerical example, computed result (no correction in the book).",
     "de": "Beim Emmetropen liegt der Nahpunkt bei 1/AMA. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "A": {
+      "v": 4,
+      "min": 1,
+      "max": 12,
+      "step": 1
+     }
+    },
+    "expr": "100/A"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Un jeune myope de 2 δ a une AMA de 6 δ. Distance (cm) de son punctum proximum ?",
-    "en": "A young 2 D myope has an AMA of 6 D. Distance (cm) of his near point?",
-    "de": "Ein junger Myoper mit 2 dpt hat eine AMA von 6 dpt. Abstand (cm) seines Nahpunkts?"
+    "fr": "Un jeune myope de {m} δ a une AMA de {a} δ. Distance (cm) de son punctum proximum ?",
+    "en": "A young {m} D myope has an AMA of {a} D. Distance (cm) of his near point?",
+    "de": "Ein junger Myoper mit {m} dpt hat eine AMA von {a} dpt. Abstand (cm) seines Nahpunkts?"
    },
    "answer": 12.5,
    "unit": "cm",
    "tol": 0.02,
    "steps": {
-    "fr": "D_min = D_Rétine + 2, D_max = D_Rétine + 8 → P_P = −8 δ → 1/8 m = 12,5 cm.",
-    "en": "D_min = D_Retina + 2, D_max = D_Retina + 8 → P_P = −8 D → 1/8 m = 12.5 cm.",
-    "de": "D_min = D_Netzhaut + 2, D_max = D_Netzhaut + 8 → P_P = −8 dpt → 1/8 m = 12,5 cm."
+    "fr": "D_min = D_Rétine + {m}, D_max = D_Rétine + {=m+a} → P_P = −{=m+a} δ → 1/{=m+a} m = {=100/(m+a)} cm.",
+    "en": "D_min = D_Retina + {m}, D_max = D_Retina + {=m+a} → P_P = −{=m+a} D → 1/{=m+a} m = {=100/(m+a)} cm.",
+    "de": "D_min = D_Netzhaut + {m}, D_max = D_Netzhaut + {=m+a} → P_P = −{=m+a} dpt → 1/{=m+a} m = {=100/(m+a)} cm."
    },
    "id": "biophysique-12-0037",
    "chapter": {
@@ -6186,7 +6295,24 @@
     "en": "The myope sees very well up close: his near point is closer. Original numerical example, computed result (no correction in the book).",
     "de": "Der Myope sieht in der Nähe sehr gut: Sein Nahpunkt ist näher. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 2,
+      "min": 1,
+      "max": 6,
+      "step": 1
+     },
+     "a": {
+      "v": 6,
+      "min": 2,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "100/(m+a)"
+   }
   },
   {
    "type": "qcm",
@@ -6271,17 +6397,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Le punctum remotum d’un œil se trouve à 50 cm devant lui. Puissance (en δ, avec son signe) de la lentille de contact qui le corrige ?",
-    "en": "An eye’s far point is 50 cm in front of it. Power (in D, with sign) of the contact lens correcting it?",
-    "de": "Der Fernpunkt eines Auges liegt 50 cm davor. Brechkraft (dpt, mit Vorzeichen) der korrigierenden Kontaktlinse?"
+    "fr": "Le punctum remotum d’un œil se trouve à {d} cm devant lui. Puissance (en δ, avec son signe) de la lentille de contact qui le corrige ?",
+    "en": "An eye’s far point is {d} cm in front of it. Power (in D, with sign) of the contact lens correcting it?",
+    "de": "Der Fernpunkt eines Auges liegt {d} cm davor. Brechkraft (dpt, mit Vorzeichen) der korrigierenden Kontaktlinse?"
    },
    "answer": -2,
    "unit": "δ",
    "tol": 0.02,
    "steps": {
-    "fr": "Myopie de 2 δ (P_R = −2 δ) ; lentille divergente dont le foyer est au PR : −2 δ (distance verre-œil négligée).",
-    "en": "2 D myopia (P_R = −2 D); diverging lens with focus at the far point: −2 D (lens–eye distance neglected).",
-    "de": "2 dpt Myopie (P_R = −2 dpt); Zerstreuungslinse mit Brennpunkt im Fernpunkt: −2 dpt (Abstand vernachlässigt)."
+    "fr": "Myopie de {=100/d} δ (P_R = −{=100/d} δ) ; lentille divergente dont le foyer est au PR : −{=100/d} δ (distance verre-œil négligée).",
+    "en": "{=100/d} D myopia (P_R = −{=100/d} D); diverging lens with focus at the far point: −{=100/d} D (lens–eye distance neglected).",
+    "de": "{=100/d} dpt Myopie (P_R = −{=100/d} dpt); Zerstreuungslinse mit Brennpunkt im Fernpunkt: −{=100/d} dpt (Abstand vernachlässigt)."
    },
    "id": "biophysique-12-0039",
    "chapter": {
@@ -6296,22 +6422,33 @@
     "en": "For a contact lens, power = degree of ametropia; for spectacles it depends on lens–eye distance. Original numerical example, computed result (no correction in the book).",
     "de": "Bei Kontaktlinsen Brechkraft = Fehlsichtigkeitsgrad; bei Brillen hängt sie vom Abstand ab. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 50,
+      "min": 20,
+      "max": 200,
+      "step": 10
+     }
+    },
+    "expr": "-100/d"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Un sujet ne sépare deux points que s’ils sont vus sous au moins 2,5′. Acuité visuelle, sous forme décimale (par exemple 0,5 pour 5/10) ?",
-    "en": "A subject separates two points only if seen at 2.5′ or more. Visual acuity, as a decimal (e.g. 0.5 for 5/10)?",
-    "de": "Ein Patient trennt zwei Punkte erst ab 2,5′. Visus als Dezimalzahl (z. B. 0,5 für 5/10)?"
+    "fr": "Un sujet ne sépare deux points que s’ils sont vus sous au moins {t}′. Acuité visuelle, sous forme décimale (par exemple 0,5 pour 5/10) ?",
+    "en": "A subject separates two points only if seen at {t}′ or more. Visual acuity, as a decimal (e.g. 0.5 for 5/10)?",
+    "de": "Ein Patient trennt zwei Punkte erst ab {t}′. Visus als Dezimalzahl (z. B. 0,5 für 5/10)?"
    },
    "answer": 0.4,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "AV = 1/θm = 1/2,5 = 0,4, soit 4/10.",
-    "en": "VA = 1/θm = 1/2.5 = 0.4, i.e. 4/10.",
-    "de": "Visus = 1/θm = 1/2,5 = 0,4, also 4/10."
+    "fr": "AV = 1/θm = 1/{t} = {=1/t}, soit {=10/t}/10.",
+    "en": "VA = 1/θm = 1/{t} = {=1/t}, i.e. {=10/t}/10.",
+    "de": "Visus = 1/θm = 1/{t} = {=1/t}, also {=10/t}/10."
    },
    "id": "biophysique-12-0040",
    "chapter": {
@@ -6326,7 +6463,19 @@
     "en": "1′ → 10/10; acuity is the inverse of the minimum separable angle in minutes. Original numerical example, computed result (no correction in the book).",
     "de": "1′ → 10/10; der Visus ist der Kehrwert des Trennwinkels in Minuten. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "t": {
+      "v": 2.5,
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "1/t"
+   }
   },
   {
    "type": "match",
@@ -6402,17 +6551,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Différence de puissance de l’œil réduit (R = 5,6 mm) entre le bleu (n = 1,343) et le rouge (n = 1,331) ?",
-    "en": "Power difference of the reduced eye (R = 5.6 mm) between blue (n = 1.343) and red (n = 1.331)?",
-    "de": "Brechkraftdifferenz des reduzierten Auges (R = 5,6 mm) zwischen Blau (n = 1,343) und Rot (n = 1,331)?"
+    "fr": "Différence de puissance de l’œil réduit (R = {R} mm) entre le bleu (n = 1,343) et le rouge (n = 1,331) ?",
+    "en": "Power difference of the reduced eye (R = {R} mm) between blue (n = 1.343) and red (n = 1.331)?",
+    "de": "Brechkraftdifferenz des reduzierten Auges (R = {R} mm) zwischen Blau (n = 1,343) und Rot (n = 1,331)?"
    },
    "answer": 2.14,
    "unit": "δ",
    "tol": 0.03,
    "steps": {
-    "fr": "ΔD = Δn/R = 0,012/0,0056 ≈ 2,14 δ.",
-    "en": "ΔD = Δn/R = 0.012/0.0056 ≈ 2.14 D.",
-    "de": "ΔD = Δn/R = 0,012/0,0056 ≈ 2,14 dpt."
+    "fr": "ΔD = Δn/R = 0,012/{=R/1000} ≈ {=0.012/(R/1000)} δ.",
+    "en": "ΔD = Δn/R = 0.012/{=R/1000} ≈ {=0.012/(R/1000)} D.",
+    "de": "ΔD = Δn/R = 0,012/{=R/1000} ≈ {=0.012/(R/1000)} dpt."
    },
    "id": "biophysique-12-0042",
    "chapter": {
@@ -6427,7 +6576,19 @@
     "en": "This is the order of magnitude of the eye’s chromatic aberration. Original numerical example, computed result (no correction in the book).",
     "de": "Das ist die Größenordnung der chromatischen Aberration des Auges. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "R": {
+      "v": 5.6,
+      "min": 5,
+      "max": 8,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "0.012/(R/1000)"
+   }
   },
   {
    "type": "qcm",
@@ -7635,17 +7796,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Œil réduit au repos (D = 60 δ, n = 1,337). Un objet est à 1 m devant le sommet du dioptre. À quelle distance du sommet (en mm) se forme son image ?",
-    "en": "Reduced eye at rest (D = 60 D, n = 1.337). An object is 1 m in front of the vertex. At what distance from the vertex (in mm) is its image formed?",
-    "de": "Reduziertes Auge in Ruhe (D = 60 dpt, n = 1,337). Ein Gegenstand steht 1 m vor dem Scheitel. In welchem Abstand vom Scheitel (in mm) entsteht sein Bild?"
+    "fr": "Œil réduit au repos (D = 60 δ, n = 1,337). Un objet est à {d} m devant le sommet du dioptre. À quelle distance du sommet (en mm) se forme son image ?",
+    "en": "Reduced eye at rest (D = 60 D, n = 1.337). An object is {d} m in front of the vertex. At what distance from the vertex (in mm) is its image formed?",
+    "de": "Reduziertes Auge in Ruhe (D = 60 dpt, n = 1,337). Ein Gegenstand steht {d} m vor dem Scheitel. In welchem Abstand vom Scheitel (in mm) entsteht sein Bild?"
    },
    "answer": 22.66,
    "unit": "mm",
    "tol": 0.01,
    "steps": {
-    "fr": "P_O = −1 δ ; −P_O + n·P_I = D → P_I = (60 − 1)/1,337 ≈ 44,13 δ → distance = 1/44,13 m ≈ 22,66 mm.",
-    "en": "P_O = −1 D; −P_O + n·P_I = D → P_I = (60 − 1)/1.337 ≈ 44.13 D → distance = 1/44.13 m ≈ 22.66 mm.",
-    "de": "P_O = −1 dpt; −P_O + n·P_I = D → P_I = (60 − 1)/1,337 ≈ 44,13 dpt → Abstand = 1/44,13 m ≈ 22,66 mm."
+    "fr": "P_O = −{=1/d} δ ; −P_O + n·P_I = D → P_I = (60 − {=1/d})/1,337 ≈ {=(60-1/d)/1.337} δ → distance = 1/{=(60-1/d)/1.337} m ≈ {=1000*1.337/(60-1/d)} mm.",
+    "en": "P_O = −{=1/d} D; −P_O + n·P_I = D → P_I = (60 − {=1/d})/1.337 ≈ {=(60-1/d)/1.337} D → distance = 1/{=(60-1/d)/1.337} m ≈ {=1000*1.337/(60-1/d)} mm.",
+    "de": "P_O = −{=1/d} dpt; −P_O + n·P_I = D → P_I = (60 − {=1/d})/1,337 ≈ {=(60-1/d)/1.337} dpt → Abstand = 1/{=(60-1/d)/1.337} m ≈ {=1000*1.337/(60-1/d)} mm."
    },
    "chapter": {
     "fr": "Optique de l’œil",
@@ -7660,22 +7821,34 @@
    },
    "id": "biophysique-12-0061",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 1,
+      "min": 0.2,
+      "max": 5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "1000*1.337/(60-1/d)"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Deux cônes fovéaux voisins ont leurs centres à 2,5 µm l’un de l’autre. Dans l’œil réduit (centre optique à 17 mm de la rétine), quel angle sous-tendent-ils, en minutes d’arc ?",
-    "en": "Two neighbouring foveal cones have centres 2.5 µm apart. In the reduced eye (optical centre 17 mm from the retina), what angle do they subtend, in minutes of arc?",
-    "de": "Zwei benachbarte foveale Zapfen haben 2,5 µm Mittenabstand. Welchen Winkel spannen sie im reduzierten Auge (optisches Zentrum 17 mm vor der Netzhaut) auf, in Bogenminuten?"
+    "fr": "Deux cônes fovéaux voisins ont leurs centres à {s} µm l’un de l’autre. Dans l’œil réduit (centre optique à 17 mm de la rétine), quel angle sous-tendent-ils, en minutes d’arc ?",
+    "en": "Two neighbouring foveal cones have centres {s} µm apart. In the reduced eye (optical centre 17 mm from the retina), what angle do they subtend, in minutes of arc?",
+    "de": "Zwei benachbarte foveale Zapfen haben {s} µm Mittenabstand. Welchen Winkel spannen sie im reduzierten Auge (optisches Zentrum 17 mm vor der Netzhaut) auf, in Bogenminuten?"
    },
    "answer": 0.506,
    "unit": "′",
    "tol": 0.02,
    "steps": {
-    "fr": "θ = 2,5 × 10⁻³ mm / 17 mm ≈ 1,47 × 10⁻⁴ rad ; × (180/π) × 60 ≈ 0,51′.",
-    "en": "θ = 2.5 × 10⁻³ mm / 17 mm ≈ 1.47 × 10⁻⁴ rad; × (180/π) × 60 ≈ 0.51′.",
-    "de": "θ = 2,5 × 10⁻³ mm / 17 mm ≈ 1,47 × 10⁻⁴ rad; × (180/π) × 60 ≈ 0,51′."
+    "fr": "θ = {s} × 10⁻³ mm / 17 mm ≈ {=s/1000/17} rad ; × (180/π) × 60 ≈ {=s/1000/17*180/pi*60}′.",
+    "en": "θ = {s} × 10⁻³ mm / 17 mm ≈ {=s/1000/17} rad; × (180/π) × 60 ≈ {=s/1000/17*180/pi*60}′.",
+    "de": "θ = {s} × 10⁻³ mm / 17 mm ≈ {=s/1000/17} rad; × (180/π) × 60 ≈ {=s/1000/17*180/pi*60}′."
    },
    "chapter": {
     "fr": "Accommodation et amétropies",
@@ -7690,22 +7863,34 @@
    },
    "id": "biophysique-12-0062",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "s": {
+      "v": 2.5,
+      "min": 1.5,
+      "max": 5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "s/1000/17*180/pi*60"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "On veut une lentille plan-cylindrique de +2 δ taillée dans un matériau d’indice 1,5. Quel doit être le rayon de courbure de sa face cylindrique, en mm ?",
-    "en": "A plano-cylindrical lens of +2 D is to be made from a material of index 1.5. What must the radius of curvature of its cylindrical face be, in mm?",
-    "de": "Eine plankonvexe Zylinderlinse von +2 dpt soll aus einem Material der Brechzahl 1,5 gefertigt werden. Welchen Krümmungsradius (in mm) muss die Zylinderfläche haben?"
+    "fr": "On veut une lentille plan-cylindrique de +{D} δ taillée dans un matériau d’indice {n}. Quel doit être le rayon de courbure de sa face cylindrique, en mm ?",
+    "en": "A plano-cylindrical lens of +{D} D is to be made from a material of index {n}. What must the radius of curvature of its cylindrical face be, in mm?",
+    "de": "Eine plankonvexe Zylinderlinse von +{D} dpt soll aus einem Material der Brechzahl {n} gefertigt werden. Welchen Krümmungsradius (in mm) muss die Zylinderfläche haben?"
    },
    "answer": 250,
    "unit": "mm",
    "tol": 0.01,
    "steps": {
-    "fr": "D = (n − 1)/R → R = 0,5/2 = 0,25 m = 250 mm (dans le méridien perpendiculaire aux génératrices ; puissance nulle le long des génératrices).",
-    "en": "D = (n − 1)/R → R = 0.5/2 = 0.25 m = 250 mm (in the meridian perpendicular to the axis; zero power along the axis).",
-    "de": "D = (n − 1)/R → R = 0,5/2 = 0,25 m = 250 mm (im Meridian senkrecht zur Achse; entlang der Achse keine Brechkraft)."
+    "fr": "D = (n − 1)/R → R = {=n-1}/{D} = {=(n-1)/D} m = {=1000*(n-1)/D} mm (dans le méridien perpendiculaire aux génératrices ; puissance nulle le long des génératrices).",
+    "en": "D = (n − 1)/R → R = {=n-1}/{D} = {=(n-1)/D} m = {=1000*(n-1)/D} mm (in the meridian perpendicular to the axis; zero power along the axis).",
+    "de": "D = (n − 1)/R → R = {=n-1}/{D} = {=(n-1)/D} m = {=1000*(n-1)/D} mm (im Meridian senkrecht zur Achse; entlang der Achse keine Brechkraft)."
    },
    "chapter": {
     "fr": "Astigmatisme",
@@ -7720,7 +7905,25 @@
    },
    "id": "biophysique-12-0063",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 2,
+      "min": 0.5,
+      "max": 8,
+      "step": 0.5
+     },
+     "n": {
+      "v": 1.5,
+      "min": 1.4,
+      "max": 1.8,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "1000*(n-1)/D"
+   }
   }
  ]
 }

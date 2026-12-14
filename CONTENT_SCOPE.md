@@ -76,10 +76,23 @@ PACES UE3 solutions and mock exams, and the biophysics book units on fluid compa
 | ☑ | `biophysique-03` | Équilibre acidobasique | 19 | 18 |
 | ☑ | `biophysique-05` | Diffusion et convection simultanées du solvant à travers une membrane | 20 | 19 |
 
+## Batch 6 — physics: calculations with fresh numbers
+
+Biophysics book units on electro-diffusion and electrodes, hearing, vision, radiology and ultrasound, and the PACES UE3 unit on X and gamma rays. 93 calcs now draw new numbers each attempt; 4 stay fixed on purpose (a « deux décades » explanation, the activity of saturated KCl, the Pythagorean comma, a half-life puzzle built on powers of 2). No answer key changed. Details per item in `audit/c1/batch-6-physics-calcs.md`.
+
+| | Document | | Calcs | With fresh numbers |
+|---|---|---|---|---|
+| ☑ | `biophysique-06` | Diffusion et migration électrique simultanées des ions : effet Donnan, potentiel de diffusion et électrodes | 18 | 16 |
+| ☑ | `biophysique-11` | Biophysique de l’audition | 16 | 15 |
+| ☑ | `biophysique-12` | Biophysique de la vision | 15 | 15 |
+| ☑ | `biophysique-22` | Imagerie radiologique | 17 | 17 |
+| ☑ | `biophysique-24` | Imagerie par ultrasons | 16 | 16 |
+| ☑ | `paces-qcm-13` | UE3 — Rayons X et gamma | 16 | 15 |
+
 ## Later batches (proposed order)
 
-Fixed-number calculations left: 957 of 1,225. Physics 377, physiology 170, biochemistry 139, chemistry 90, biostatistics 68, cell biology 48.
+Fixed-number calculations left: 864 of 1,225. physics 284, physiology 170, biochemistry 139, chemistry 90, biostatistics 68, cell biology 48.
 
-- Physics, next: `biophysique-06/11/12/22/24` and `paces-qcm-13` (electro-diffusion, hearing, vision, radiology, ultrasound, X/gamma rays: 97 calcs), ~6 units per batch.
+- Physics, next: `biophysique-23`, `paces-qcm-11`, `biophysique-25`, `biophysique-20`, `biophysique-26`, `biophysique-16` (83 calcs).
 - Remaining physiology units (8 or fewer calcs each).
 - The other course documents, subject by subject, starting with those that have the fewest official QCMs.

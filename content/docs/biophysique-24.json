@@ -2527,19 +2527,30 @@
     "de": "Die Wellenlänge ist Schallgeschwindigkeit durch Frequenz; in der Sonographie liegt sie unter einem Millimeter. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une sonde émet à 7 MHz dans des tissus mous (C = 1 540 m·s⁻¹). Quelle est la longueur d’onde, en mm ?",
-    "en": "A probe emits at 7 MHz in soft tissue (C = 1,540 m·s⁻¹). What is the wavelength, in mm?",
-    "de": "Ein Schallkopf sendet mit 7 MHz in Weichteilgewebe (C = 1 540 m·s⁻¹). Wie groß ist die Wellenlänge in mm?"
+    "fr": "Une sonde émet à {f} MHz dans des tissus mous (C = 1 540 m·s⁻¹). Quelle est la longueur d’onde, en mm ?",
+    "en": "A probe emits at {f} MHz in soft tissue (C = 1,540 m·s⁻¹). What is the wavelength, in mm?",
+    "de": "Ein Schallkopf sendet mit {f} MHz in Weichteilgewebe (C = 1 540 m·s⁻¹). Wie groß ist die Wellenlänge in mm?"
    },
    "answer": 0.22,
    "unit": "mm",
    "tol": 0.03,
    "steps": {
-    "fr": "λ = C/ν = 1 540 / (7 × 10⁶) = 2,2 × 10⁻⁴ m = 0,22 mm.",
-    "en": "λ = C/ν = 1,540 / (7 × 10⁶) = 2.2 × 10⁻⁴ m = 0.22 mm.",
-    "de": "λ = C/ν = 1 540 / (7 × 10⁶) = 2,2 × 10⁻⁴ m = 0,22 mm."
+    "fr": "λ = C/ν = 1 540 / ({f} × 10⁶) = {=1540/(f*10^6)} m = {=1.54/f} mm.",
+    "en": "λ = C/ν = 1,540 / ({f} × 10⁶) = {=1540/(f*10^6)} m = {=1.54/f} mm.",
+    "de": "λ = C/ν = 1 540 / ({f} × 10⁶) = {=1540/(f*10^6)} m = {=1.54/f} mm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 7,
+      "min": 2,
+      "max": 15,
+      "step": 0.5
+     }
+    },
+    "expr": "1.54/f"
+   }
   },
   {
    "id": "biophysique-24-0003",
@@ -2578,24 +2589,44 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On divise la différence des impédances par leur somme, puis on élève au carré : 99 % de l’énergie continue son chemin. Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "Divide the impedance difference by the sum, then square: 99 % of the energy continues. Answer derived from the course (no worked answer in the book).",
-    "de": "Impedanzdifferenz durch Summe teilen, dann quadrieren: 99 % der Energie laufen weiter. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
+    "fr": "On divise la différence des impédances par leur somme, puis on élève au carré : {=100-100*((Z2-Z1)/(Z1+Z2))^2|1} % de l’énergie continue son chemin. Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Divide the impedance difference by the sum, then square: {=100-100*((Z2-Z1)/(Z1+Z2))^2|1} % of the energy continues. Answer derived from the course (no worked answer in the book).",
+    "de": "Impedanzdifferenz durch Summe teilen, dann quadrieren: {=100-100*((Z2-Z1)/(Z1+Z2))^2|1} % der Energie laufen weiter. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Calculer le coefficient de réflexion R (en %) à l’interface entre de la graisse (Z = 1,35 × 10⁶ rayl) et du muscle (Z = 1,65 × 10⁶ rayl), en incidence quasi normale.",
-    "en": "Compute the reflection coefficient R (in %) at the interface between fat (Z = 1.35 × 10⁶ rayl) and muscle (Z = 1.65 × 10⁶ rayl), at near-normal incidence.",
-    "de": "Berechnen Sie den Reflexionskoeffizienten R (in %) an der Grenzfläche zwischen Fett (Z = 1,35 × 10⁶ Rayl) und Muskel (Z = 1,65 × 10⁶ Rayl) bei nahezu senkrechtem Einfall."
+    "fr": "Calculer le coefficient de réflexion R (en %) à l’interface entre de la graisse (Z = {Z1} × 10⁶ rayl) et du muscle (Z = {Z2} × 10⁶ rayl), en incidence quasi normale.",
+    "en": "Compute the reflection coefficient R (in %) at the interface between fat (Z = {Z1} × 10⁶ rayl) and muscle (Z = {Z2} × 10⁶ rayl), at near-normal incidence.",
+    "de": "Berechnen Sie den Reflexionskoeffizienten R (in %) an der Grenzfläche zwischen Fett (Z = {Z1} × 10⁶ Rayl) und Muskel (Z = {Z2} × 10⁶ Rayl) bei nahezu senkrechtem Einfall."
    },
    "answer": 1.0,
    "unit": "%",
    "tol": 0.03,
    "steps": {
-    "fr": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0,30/3,00)² = 0,01 = 1 %.",
-    "en": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0.30/3.00)² = 0.01 = 1 %.",
-    "de": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = (0,30/3,00)² = 0,01 = 1 %."
+    "fr": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = ({=Z2-Z1}/{=Z1+Z2})² = {=((Z2-Z1)/(Z1+Z2))^2} = {=100*((Z2-Z1)/(Z1+Z2))^2} %.",
+    "en": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = ({=Z2-Z1}/{=Z1+Z2})² = {=((Z2-Z1)/(Z1+Z2))^2} = {=100*((Z2-Z1)/(Z1+Z2))^2} %.",
+    "de": "R = (Z₂ − Z₁)²/(Z₂ + Z₁)² = ({=Z2-Z1}/{=Z1+Z2})² = {=((Z2-Z1)/(Z1+Z2))^2} = {=100*((Z2-Z1)/(Z1+Z2))^2} %."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Z1": {
+      "v": 1.35,
+      "min": 1.2,
+      "max": 1.5,
+      "step": 0.05,
+      "dp": 2
+     },
+     "Z2": {
+      "v": 1.65,
+      "min": 1.5,
+      "max": 1.8,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "100*((Z2-Z1)/(Z1+Z2))^2",
+    "if": "Z2-Z1"
+   }
   },
   {
    "id": "biophysique-24-0005",
@@ -2715,19 +2746,37 @@
     "de": "Die beste Zwischenschicht hat als Impedanz das geometrische Mittel der beiden verbundenen Medien. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Le cristal d’une sonde a une impédance de 30 × 10⁶ rayl et la peau de 1,5 × 10⁶ rayl. Quelle impédance (en 10⁶ rayl) doit avoir la lame d’adaptation pour transmettre le maximum d’intensité ?",
-    "en": "The crystal of a probe has an impedance of 30 × 10⁶ rayl and skin 1.5 × 10⁶ rayl. What impedance (in 10⁶ rayl) should the matching plate have to transmit maximum intensity?",
-    "de": "Der Kristall eines Schallkopfs hat eine Impedanz von 30 × 10⁶ Rayl, die Haut 1,5 × 10⁶ Rayl. Welche Impedanz (in 10⁶ Rayl) sollte die Anpassungsschicht für maximale Transmission haben?"
+    "fr": "Le cristal d’une sonde a une impédance de {a} × 10⁶ rayl et la peau de {b} × 10⁶ rayl. Quelle impédance (en 10⁶ rayl) doit avoir la lame d’adaptation pour transmettre le maximum d’intensité ?",
+    "en": "The crystal of a probe has an impedance of {a} × 10⁶ rayl and skin {b} × 10⁶ rayl. What impedance (in 10⁶ rayl) should the matching plate have to transmit maximum intensity?",
+    "de": "Der Kristall eines Schallkopfs hat eine Impedanz von {a} × 10⁶ Rayl, die Haut {b} × 10⁶ Rayl. Welche Impedanz (in 10⁶ Rayl) sollte die Anpassungsschicht für maximale Transmission haben?"
    },
    "answer": 6.7,
    "unit": "10⁶ rayl",
    "tol": 0.03,
    "steps": {
-    "fr": "Z = √(Z₁·Z₂) = √(30 × 1,5) × 10⁶ = √45 × 10⁶ ≈ 6,7 × 10⁶ rayl.",
-    "en": "Z = √(Z₁·Z₂) = √(30 × 1.5) × 10⁶ = √45 × 10⁶ ≈ 6.7 × 10⁶ rayl.",
-    "de": "Z = √(Z₁·Z₂) = √(30 × 1,5) × 10⁶ = √45 × 10⁶ ≈ 6,7 × 10⁶ Rayl."
+    "fr": "Z = √(Z₁·Z₂) = √({a} × {b}) × 10⁶ = √{=a*b} × 10⁶ ≈ {=sqrt(a*b)} × 10⁶ rayl.",
+    "en": "Z = √(Z₁·Z₂) = √({a} × {b}) × 10⁶ = √{=a*b} × 10⁶ ≈ {=sqrt(a*b)} × 10⁶ rayl.",
+    "de": "Z = √(Z₁·Z₂) = √({a} × {b}) × 10⁶ = √{=a*b} × 10⁶ ≈ {=sqrt(a*b)} × 10⁶ Rayl."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 30,
+      "min": 10,
+      "max": 40,
+      "step": 1
+     },
+     "b": {
+      "v": 1.5,
+      "min": 1.3,
+      "max": 1.7,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "sqrt(a*b)"
+   }
   },
   {
    "id": "biophysique-24-0008",
@@ -2745,19 +2794,36 @@
     "de": "In Weichteilen entspricht α in dB/cm etwa der Frequenz in MHz; dann mit der Dicke multiplizieren. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un faisceau de 4 MHz traverse 6 cm de tissus mous (α ≈ 1 dB·cm⁻¹·MHz⁻¹). De combien de décibels son intensité est-elle atténuée sur ce trajet aller ?",
-    "en": "A 4 MHz beam crosses 6 cm of soft tissue (α ≈ 1 dB·cm⁻¹·MHz⁻¹). By how many decibels is its intensity attenuated on this one-way path?",
-    "de": "Ein 4-MHz-Bündel durchläuft 6 cm Weichteilgewebe (α ≈ 1 dB·cm⁻¹·MHz⁻¹). Um wie viele Dezibel wird seine Intensität auf diesem einfachen Weg abgeschwächt?"
+    "fr": "Un faisceau de {f} MHz traverse {x} cm de tissus mous (α ≈ 1 dB·cm⁻¹·MHz⁻¹). De combien de décibels son intensité est-elle atténuée sur ce trajet aller ?",
+    "en": "A {f} MHz beam crosses {x} cm of soft tissue (α ≈ 1 dB·cm⁻¹·MHz⁻¹). By how many decibels is its intensity attenuated on this one-way path?",
+    "de": "Ein {f}-MHz-Bündel durchläuft {x} cm Weichteilgewebe (α ≈ 1 dB·cm⁻¹·MHz⁻¹). Um wie viele Dezibel wird seine Intensität auf diesem einfachen Weg abgeschwächt?"
    },
    "answer": 24,
    "unit": "dB",
    "tol": 0.02,
    "steps": {
-    "fr": "α = 1 × 4 = 4 dB·cm⁻¹ ; A = α·x = 4 × 6 = 24 dB, soit Iₓ/I₀ = 10^(−2,4) ≈ 4 × 10⁻³.",
-    "en": "α = 1 × 4 = 4 dB·cm⁻¹; A = α·x = 4 × 6 = 24 dB, i.e. Iₓ/I₀ = 10^(−2.4) ≈ 4 × 10⁻³.",
-    "de": "α = 1 × 4 = 4 dB·cm⁻¹; A = α·x = 4 × 6 = 24 dB, also Iₓ/I₀ = 10^(−2,4) ≈ 4 × 10⁻³."
+    "fr": "α = 1 × {f} = {f} dB·cm⁻¹ ; A = α·x = {f} × {x} = {=f*x} dB, soit Iₓ/I₀ = 10^(−{=f*x/10}) ≈ {=10^(-f*x/10)}.",
+    "en": "α = 1 × {f} = {f} dB·cm⁻¹; A = α·x = {f} × {x} = {=f*x} dB, i.e. Iₓ/I₀ = 10^(−{=f*x/10}) ≈ {=10^(-f*x/10)}.",
+    "de": "α = 1 × {f} = {f} dB·cm⁻¹; A = α·x = {f} × {x} = {=f*x} dB, also Iₓ/I₀ = 10^(−{=f*x/10}) ≈ {=10^(-f*x/10)}."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 4,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     },
+     "x": {
+      "v": 6,
+      "min": 1,
+      "max": 15,
+      "step": 1
+     }
+    },
+    "expr": "f*x"
+   }
   },
   {
    "id": "biophysique-24-0009",
@@ -2948,19 +3014,38 @@
     "de": "Zuerst Q berechnen, dann die Abklingzeit τ = 2Q/ν₀. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un transducteur de fréquence de résonance 5 MHz a une bande passante de 1 MHz. Au bout de combien de microsecondes l’intensité émise après l’impulsion a-t-elle chuté d’environ 85 % ?",
-    "en": "A transducer with a resonance frequency of 5 MHz has a bandwidth of 1 MHz. After how many microseconds has the intensity emitted after the pulse dropped by about 85 %?",
-    "de": "Ein Wandler mit 5 MHz Resonanzfrequenz hat eine Bandbreite von 1 MHz. Nach wie vielen Mikrosekunden ist die nach dem Impuls abgestrahlte Intensität um etwa 85 % gefallen?"
+    "fr": "Un transducteur de fréquence de résonance {f} MHz a une bande passante de {d} MHz. Au bout de combien de microsecondes l’intensité émise après l’impulsion a-t-elle chuté d’environ 85 % ?",
+    "en": "A transducer with a resonance frequency of {f} MHz has a bandwidth of {d} MHz. After how many microseconds has the intensity emitted after the pulse dropped by about 85 %?",
+    "de": "Ein Wandler mit {f} MHz Resonanzfrequenz hat eine Bandbreite von {d} MHz. Nach wie vielen Mikrosekunden ist die nach dem Impuls abgestrahlte Intensität um etwa 85 % gefallen?"
    },
    "answer": 2.0,
    "unit": "µs",
    "tol": 0.02,
    "steps": {
-    "fr": "Q = ν₀/Δν = 5 ; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs.",
-    "en": "Q = ν₀/Δν = 5; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs.",
-    "de": "Q = ν₀/Δν = 5; τ = 2Q/ν₀ = 10 / (5 × 10⁶) = 2 × 10⁻⁶ s = 2 µs."
+    "fr": "Q = ν₀/Δν = {=f/d} ; τ = 2Q/ν₀ = {=2*f/d} / ({f} × 10⁶) = {=2/d/10^6} s = {=2/d} µs.",
+    "en": "Q = ν₀/Δν = {=f/d}; τ = 2Q/ν₀ = {=2*f/d} / ({f} × 10⁶) = {=2/d/10^6} s = {=2/d} µs.",
+    "de": "Q = ν₀/Δν = {=f/d}; τ = 2Q/ν₀ = {=2*f/d} / ({f} × 10⁶) = {=2/d/10^6} s = {=2/d} µs."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 5,
+      "min": 2,
+      "max": 15,
+      "step": 1
+     },
+     "d": {
+      "v": 1,
+      "min": 0.5,
+      "max": 5,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "2/d",
+    "if": "f-2*d"
+   }
   },
   {
    "id": "biophysique-24-0013",
@@ -2978,19 +3063,36 @@
     "de": "Das Nahfeld ist umso länger, je breiter die Scheibe und je kürzer die Wellenlänge. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un transducteur non focalisé de 10 mm de diamètre fonctionne à 3 MHz dans des tissus où C = 1 500 m·s⁻¹. À quelle distance z₀ (en mm) se termine la zone de Fresnel ?",
-    "en": "An unfocused transducer 10 mm in diameter operates at 3 MHz in tissue where C = 1,500 m·s⁻¹. At what distance z₀ (in mm) does the Fresnel zone end?",
-    "de": "Ein unfokussierter Wandler mit 10 mm Durchmesser arbeitet mit 3 MHz in Gewebe mit C = 1 500 m·s⁻¹. In welchem Abstand z₀ (in mm) endet das Nahfeld (Fresnel-Zone)?"
+    "fr": "Un transducteur non focalisé de {D} mm de diamètre fonctionne à {f} MHz dans des tissus où C = 1 500 m·s⁻¹. À quelle distance z₀ (en mm) se termine la zone de Fresnel ?",
+    "en": "An unfocused transducer {D} mm in diameter operates at {f} MHz in tissue where C = 1,500 m·s⁻¹. At what distance z₀ (in mm) does the Fresnel zone end?",
+    "de": "Ein unfokussierter Wandler mit {D} mm Durchmesser arbeitet mit {f} MHz in Gewebe mit C = 1 500 m·s⁻¹. In welchem Abstand z₀ (in mm) endet das Nahfeld (Fresnel-Zone)?"
    },
    "answer": 50,
    "unit": "mm",
    "tol": 0.02,
    "steps": {
-    "fr": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm ; z₀ = D²/(4λ₀) = 100 / (4 × 0,5) = 50 mm.",
-    "en": "λ₀ = 1,500 / (3 × 10⁶) = 0.5 mm; z₀ = D²/(4λ₀) = 100 / (4 × 0.5) = 50 mm.",
-    "de": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm; z₀ = D²/(4λ₀) = 100 / (4 × 0,5) = 50 mm."
+    "fr": "λ₀ = 1 500 / ({f} × 10⁶) = {=1.5/f} mm ; z₀ = D²/(4λ₀) = {=D*D} / (4 × {=1.5/f}) = {=D*D*f/6} mm.",
+    "en": "λ₀ = 1,500 / ({f} × 10⁶) = {=1.5/f} mm; z₀ = D²/(4λ₀) = {=D*D} / (4 × {=1.5/f}) = {=D*D*f/6} mm.",
+    "de": "λ₀ = 1 500 / ({f} × 10⁶) = {=1.5/f} mm; z₀ = D²/(4λ₀) = {=D*D} / (4 × {=1.5/f}) = {=D*D*f/6} mm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 10,
+      "min": 5,
+      "max": 20,
+      "step": 1
+     },
+     "f": {
+      "v": 3,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "D*D*f/6"
+   }
   },
   {
    "id": "biophysique-24-0014",
@@ -3159,19 +3261,36 @@
     "de": "Die axiale Auflösung beträgt Q Wellenlängen: Sie wird feiner, wenn Q sinkt oder die Frequenz steigt. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Quelle est la résolution en profondeur (en mm) d’un transducteur de facteur de qualité 4 fonctionnant à 3 MHz dans des tissus où C = 1 500 m·s⁻¹ ?",
-    "en": "What is the depth resolution (in mm) of a transducer with quality factor 4 operating at 3 MHz in tissue where C = 1,500 m·s⁻¹?",
-    "de": "Wie groß ist die Tiefenauflösung (in mm) eines Wandlers mit Gütefaktor 4 bei 3 MHz in Gewebe mit C = 1 500 m·s⁻¹?"
+    "fr": "Quelle est la résolution en profondeur (en mm) d’un transducteur de facteur de qualité {Q} fonctionnant à {f} MHz dans des tissus où C = 1 500 m·s⁻¹ ?",
+    "en": "What is the depth resolution (in mm) of a transducer with quality factor {Q} operating at {f} MHz in tissue where C = 1,500 m·s⁻¹?",
+    "de": "Wie groß ist die Tiefenauflösung (in mm) eines Wandlers mit Gütefaktor {Q} bei {f} MHz in Gewebe mit C = 1 500 m·s⁻¹?"
    },
    "answer": 2.0,
    "unit": "mm",
    "tol": 0.02,
    "steps": {
-    "fr": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm ; Δx = Q·λ₀ = 4 × 0,5 = 2 mm.",
-    "en": "λ₀ = 1,500 / (3 × 10⁶) = 0.5 mm; Δx = Q·λ₀ = 4 × 0.5 = 2 mm.",
-    "de": "λ₀ = 1 500 / (3 × 10⁶) = 0,5 mm; Δx = Q·λ₀ = 4 × 0,5 = 2 mm."
+    "fr": "λ₀ = 1 500 / ({f} × 10⁶) = {=1.5/f} mm ; Δx = Q·λ₀ = {Q} × {=1.5/f} = {=Q*1.5/f} mm.",
+    "en": "λ₀ = 1,500 / ({f} × 10⁶) = {=1.5/f} mm; Δx = Q·λ₀ = {Q} × {=1.5/f} = {=Q*1.5/f} mm.",
+    "de": "λ₀ = 1 500 / ({f} × 10⁶) = {=1.5/f} mm; Δx = Q·λ₀ = {Q} × {=1.5/f} = {=Q*1.5/f} mm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Q": {
+      "v": 4,
+      "min": 2,
+      "max": 8,
+      "step": 1
+     },
+     "f": {
+      "v": 3,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "Q*1.5/f"
+   }
   },
   {
    "id": "biophysique-24-0017",
@@ -3189,19 +3308,43 @@
     "de": "Die Bündelbreite im Fokus wächst mit Brennweite und Wellenlänge und sinkt mit zunehmendem Durchmesser. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Une sonde de 12 mm de diamètre est focalisée à 60 mm et émet avec λ₀ = 0,5 mm. Calculer la résolution latérale au foyer (en mm).",
-    "en": "A probe 12 mm in diameter is focused at 60 mm and emits with λ₀ = 0.5 mm. Compute the lateral resolution at the focus (in mm).",
-    "de": "Ein Schallkopf mit 12 mm Durchmesser ist auf 60 mm fokussiert und sendet mit λ₀ = 0,5 mm. Berechnen Sie die laterale Auflösung im Fokus (in mm)."
+    "fr": "Une sonde de {D} mm de diamètre est focalisée à {F} mm et émet avec λ₀ = {L} mm. Calculer la résolution latérale au foyer (en mm).",
+    "en": "A probe {D} mm in diameter is focused at {F} mm and emits with λ₀ = {L} mm. Compute the lateral resolution at the focus (in mm).",
+    "de": "Ein Schallkopf mit {D} mm Durchmesser ist auf {F} mm fokussiert und sendet mit λ₀ = {L} mm. Berechnen Sie die laterale Auflösung im Fokus (in mm)."
    },
    "answer": 6.1,
    "unit": "mm",
    "tol": 0.03,
    "steps": {
-    "fr": "δ ≈ 2,44·f·λ₀/D = 2,44 × 60 × 0,5 / 12 = 6,1 mm. (Profondeur de champ : 3·f²·λ₀/D² = 3 × 3 600 × 0,5 / 144 ≈ 37,5 mm.)",
-    "en": "δ ≈ 2.44·f·λ₀/D = 2.44 × 60 × 0.5 / 12 = 6.1 mm. (Depth of field: 3·f²·λ₀/D² = 3 × 3,600 × 0.5 / 144 ≈ 37.5 mm.)",
-    "de": "δ ≈ 2,44·f·λ₀/D = 2,44 × 60 × 0,5 / 12 = 6,1 mm. (Schärfentiefe: 3·f²·λ₀/D² = 3 × 3 600 × 0,5 / 144 ≈ 37,5 mm.)"
+    "fr": "δ ≈ 2,44·f·λ₀/D = 2,44 × {F} × {L} / {D} = {=2.44*F*L/D} mm. (Profondeur de champ : 3·f²·λ₀/D² = 3 × {=F*F} × {L} / {=D*D} ≈ {=3*F*F*L/(D*D)} mm.)",
+    "en": "δ ≈ 2.44·f·λ₀/D = 2.44 × {F} × {L} / {D} = {=2.44*F*L/D} mm. (Depth of field: 3·f²·λ₀/D² = 3 × {=F*F} × {L} / {=D*D} ≈ {=3*F*F*L/(D*D)} mm.)",
+    "de": "δ ≈ 2,44·f·λ₀/D = 2,44 × {F} × {L} / {D} = {=2.44*F*L/D} mm. (Schärfentiefe: 3·f²·λ₀/D² = 3 × {=F*F} × {L} / {=D*D} ≈ {=3*F*F*L/(D*D)} mm.)"
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 12,
+      "min": 8,
+      "max": 20,
+      "step": 1
+     },
+     "F": {
+      "v": 60,
+      "min": 30,
+      "max": 120,
+      "step": 5
+     },
+     "L": {
+      "v": 0.5,
+      "min": 0.2,
+      "max": 1,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "2.44*F*L/D"
+   }
   },
   {
    "id": "biophysique-24-0018",
@@ -3321,19 +3464,30 @@
     "de": "Faustregel: 40 geteilt durch die Frequenz in MHz ergibt die nutzbare Tiefe in cm. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Estimer la profondeur de pénétration (en cm) dans les tissus mous d’une sonde de 8 MHz.",
-    "en": "Estimate the penetration depth (in cm) in soft tissue of an 8 MHz probe.",
-    "de": "Schätzen Sie die Eindringtiefe (in cm) eines 8-MHz-Schallkopfs in Weichteilen."
+    "fr": "Estimer la profondeur de pénétration (en cm) dans les tissus mous d’une sonde de {f} MHz.",
+    "en": "Estimate the penetration depth (in cm) in soft tissue of an {f} MHz probe.",
+    "de": "Schätzen Sie die Eindringtiefe (in cm) eines {f}-MHz-Schallkopfs in Weichteilen."
    },
    "answer": 5,
    "unit": "cm",
    "tol": 0.02,
    "steps": {
-    "fr": "Pénétration ≈ 40 / ν(MHz) = 40 / 8 = 5 cm.",
-    "en": "Penetration ≈ 40 / ν(MHz) = 40 / 8 = 5 cm.",
-    "de": "Eindringtiefe ≈ 40 / ν(MHz) = 40 / 8 = 5 cm."
+    "fr": "Pénétration ≈ 40 / ν(MHz) = 40 / {f} = {=40/f} cm.",
+    "en": "Penetration ≈ 40 / ν(MHz) = 40 / {f} = {=40/f} cm.",
+    "de": "Eindringtiefe ≈ 40 / ν(MHz) = 40 / {f} = {=40/f} cm."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 8,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "40/f"
+   }
   },
   {
    "id": "biophysique-24-0021",
@@ -3351,19 +3505,30 @@
     "de": "Vor dem nächsten Schuss muss das tiefste Echo zurück sein. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "On veut explorer 15 cm de tissus mous (C = 1 540 m·s⁻¹). Quel délai minimal (en µs) doit séparer deux impulsions successives ?",
-    "en": "One wishes to explore 15 cm of soft tissue (C = 1,540 m·s⁻¹). What minimum delay (in µs) must separate two successive pulses?",
-    "de": "Es sollen 15 cm Weichteile untersucht werden (C = 1 540 m·s⁻¹). Welche Mindestzeit (in µs) muss zwischen zwei aufeinanderfolgenden Impulsen liegen?"
+    "fr": "On veut explorer {d} cm de tissus mous (C = 1 540 m·s⁻¹). Quel délai minimal (en µs) doit séparer deux impulsions successives ?",
+    "en": "One wishes to explore {d} cm of soft tissue (C = 1,540 m·s⁻¹). What minimum delay (in µs) must separate two successive pulses?",
+    "de": "Es sollen {d} cm Weichteile untersucht werden (C = 1 540 m·s⁻¹). Welche Mindestzeit (in µs) muss zwischen zwei aufeinanderfolgenden Impulsen liegen?"
    },
    "answer": 195,
    "unit": "µs",
    "tol": 0.02,
    "steps": {
-    "fr": "Aller-retour : 2 × 0,15 = 0,30 m ; t = 0,30 / 1 540 ≈ 1,95 × 10⁻⁴ s = 195 µs.",
-    "en": "Round trip: 2 × 0.15 = 0.30 m; t = 0.30 / 1,540 ≈ 1.95 × 10⁻⁴ s = 195 µs.",
-    "de": "Hin- und Rückweg: 2 × 0,15 = 0,30 m; t = 0,30 / 1 540 ≈ 1,95 × 10⁻⁴ s = 195 µs."
+    "fr": "Aller-retour : 2 × {=d/100} = {=d/50} m ; t = {=d/50} / 1 540 ≈ {=d/50/1540} s = {=d/50/1540*10^6} µs.",
+    "en": "Round trip: 2 × {=d/100} = {=d/50} m; t = {=d/50} / 1,540 ≈ {=d/50/1540} s = {=d/50/1540*10^6} µs.",
+    "de": "Hin- und Rückweg: 2 × {=d/100} = {=d/50} m; t = {=d/50} / 1 540 ≈ {=d/50/1540} s = {=d/50/1540*10^6} µs."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 15,
+      "min": 2,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "d/50/1540*10^6"
+   }
   },
   {
    "id": "biophysique-24-0022",
@@ -3381,19 +3546,36 @@
     "de": "Das Echo wird zweimal abgeschwächt: auf dem Hin- und auf dem Rückweg. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Dans un tissu où α = 3 dB·cm⁻¹, de combien de décibels faut-il amplifier l’écho d’une interface située à 5 cm de profondeur pour compenser l’atténuation ?",
-    "en": "In a tissue where α = 3 dB·cm⁻¹, by how many decibels must the echo from an interface 5 cm deep be amplified to compensate for attenuation?",
-    "de": "In einem Gewebe mit α = 3 dB·cm⁻¹: Um wie viele Dezibel muss das Echo einer Grenzfläche in 5 cm Tiefe verstärkt werden, um die Abschwächung auszugleichen?"
+    "fr": "Dans un tissu où α = {a} dB·cm⁻¹, de combien de décibels faut-il amplifier l’écho d’une interface située à {x} cm de profondeur pour compenser l’atténuation ?",
+    "en": "In a tissue where α = {a} dB·cm⁻¹, by how many decibels must the echo from an interface {x} cm deep be amplified to compensate for attenuation?",
+    "de": "In einem Gewebe mit α = {a} dB·cm⁻¹: Um wie viele Dezibel muss das Echo einer Grenzfläche in {x} cm Tiefe verstärkt werden, um die Abschwächung auszugleichen?"
    },
    "answer": 30,
    "unit": "dB",
    "tol": 0.02,
    "steps": {
-    "fr": "Trajet aller et retour : 2 × 5 = 10 cm ; perte = 3 × 10 = 30 dB, soit un facteur 1 000 en intensité.",
-    "en": "Path there and back: 2 × 5 = 10 cm; loss = 3 × 10 = 30 dB, i.e. a factor of 1,000 in intensity.",
-    "de": "Hin- und Rückweg: 2 × 5 = 10 cm; Verlust = 3 × 10 = 30 dB, also Faktor 1 000 in der Intensität."
+    "fr": "Trajet aller et retour : 2 × {x} = {=2*x} cm ; perte = {a} × {=2*x} = {=2*a*x} dB, soit un facteur {=10^(a*x/5)} en intensité.",
+    "en": "Path there and back: 2 × {x} = {=2*x} cm; loss = {a} × {=2*x} = {=2*a*x} dB, i.e. a factor of {=10^(a*x/5)} in intensity.",
+    "de": "Hin- und Rückweg: 2 × {x} = {=2*x} cm; Verlust = {a} × {=2*x} = {=2*a*x} dB, also Faktor {=10^(a*x/5)} in der Intensität."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+     },
+     "x": {
+      "v": 5,
+      "min": 1,
+      "max": 15,
+      "step": 1
+     }
+    },
+    "expr": "2*a*x"
+   }
   },
   {
    "id": "biophysique-24-0023",
@@ -3437,19 +3619,36 @@
     "de": "Jede Linie kostet einen Hin- und Rückweg; je mehr Linien oder Tiefe, desto weniger Bilder pro Sekunde. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Un échographe explore 12 cm de profondeur avec 160 lignes par image (C = 1 540 m·s⁻¹). Quelle est la cadence maximale, en images par seconde ?",
-    "en": "A scanner explores 12 cm of depth with 160 lines per frame (C = 1,540 m·s⁻¹). What is the maximum rate, in frames per second?",
-    "de": "Ein Gerät untersucht 12 cm Tiefe mit 160 Linien pro Bild (C = 1 540 m·s⁻¹). Wie hoch ist die maximale Bildrate in Bildern pro Sekunde?"
+    "fr": "Un échographe explore {L} cm de profondeur avec {N} lignes par image (C = 1 540 m·s⁻¹). Quelle est la cadence maximale, en images par seconde ?",
+    "en": "A scanner explores {L} cm of depth with {N} lines per frame (C = 1,540 m·s⁻¹). What is the maximum rate, in frames per second?",
+    "de": "Ein Gerät untersucht {L} cm Tiefe mit {N} Linien pro Bild (C = 1 540 m·s⁻¹). Wie hoch ist die maximale Bildrate in Bildern pro Sekunde?"
    },
    "answer": 40,
    "unit": "images/s",
    "tol": 0.03,
    "steps": {
-    "fr": "N_max = C/(2·L·Z) = 1 540 / (2 × 160 × 0,12) = 1 540 / 38,4 ≈ 40 images/s.",
-    "en": "N_max = C/(2·L·Z) = 1,540 / (2 × 160 × 0.12) = 1,540 / 38.4 ≈ 40 frames/s.",
-    "de": "N_max = C/(2·L·Z) = 1 540 / (2 × 160 × 0,12) = 1 540 / 38,4 ≈ 40 Bilder/s."
+    "fr": "N_max = C/(2·L·Z) = 1 540 / (2 × {N} × {=L/100}) = 1 540 / {=2*N*L/100} ≈ {=1540/(2*N*L/100)} images/s.",
+    "en": "N_max = C/(2·L·Z) = 1,540 / (2 × {N} × {=L/100}) = 1,540 / {=2*N*L/100} ≈ {=1540/(2*N*L/100)} frames/s.",
+    "de": "N_max = C/(2·L·Z) = 1 540 / (2 × {N} × {=L/100}) = 1 540 / {=2*N*L/100} ≈ {=1540/(2*N*L/100)} Bilder/s."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "L": {
+      "v": 12,
+      "min": 5,
+      "max": 20,
+      "step": 1
+     },
+     "N": {
+      "v": 160,
+      "min": 64,
+      "max": 256,
+      "step": 32
+     }
+    },
+    "expr": "1540/(2*N*L/100)"
+   }
   },
   {
    "id": "biophysique-24-0025",
@@ -3682,19 +3881,37 @@
     "de": "Die Verschiebung ist proportional zur auf die Bündelachse projizierten Geschwindigkeit; sie liegt im Hörbereich. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Du sang s’écoule à 0,77 m·s⁻¹ en s’éloignant d’une sonde de 4 MHz, l’axe du vaisseau faisant 60° avec le faisceau (C = 1 540 m·s⁻¹). Quelle est la valeur absolue du décalage Doppler, en Hz ?",
-    "en": "Blood flows at 0.77 m·s⁻¹ away from a 4 MHz probe, the vessel axis making 60° with the beam (C = 1,540 m·s⁻¹). What is the absolute value of the Doppler shift, in Hz?",
-    "de": "Blut fließt mit 0,77 m·s⁻¹ von einem 4-MHz-Schallkopf weg; die Gefäßachse bildet 60° mit dem Bündel (C = 1 540 m·s⁻¹). Wie groß ist der Betrag der Doppler-Verschiebung in Hz?"
+    "fr": "Du sang s’écoule à {Vs} m·s⁻¹ en s’éloignant d’une sonde de {f} MHz, l’axe du vaisseau faisant 60° avec le faisceau (C = 1 540 m·s⁻¹). Quelle est la valeur absolue du décalage Doppler, en Hz ?",
+    "en": "Blood flows at {Vs} m·s⁻¹ away from a {f} MHz probe, the vessel axis making 60° with the beam (C = 1,540 m·s⁻¹). What is the absolute value of the Doppler shift, in Hz?",
+    "de": "Blut fließt mit {Vs} m·s⁻¹ von einem {f}-MHz-Schallkopf weg; die Gefäßachse bildet 60° mit dem Bündel (C = 1 540 m·s⁻¹). Wie groß ist der Betrag der Doppler-Verschiebung in Hz?"
    },
    "answer": 2000,
    "unit": "Hz",
    "tol": 0.02,
    "steps": {
-    "fr": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0,77 × 0,5 × 4 × 10⁶ / 1 540 = 2 000 Hz (fréquence reçue plus basse que ν₀ puisque le sang s’éloigne).",
-    "en": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0.77 × 0.5 × 4 × 10⁶ / 1,540 = 2,000 Hz (received frequency lower than ν₀ since the blood moves away).",
-    "de": "|Δν| = 2·V·cos θ·ν₀/C = 2 × 0,77 × 0,5 × 4 × 10⁶ / 1 540 = 2 000 Hz (Empfangsfrequenz niedriger als ν₀, da sich das Blut entfernt)."
+    "fr": "|Δν| = 2·V·cos θ·ν₀/C = 2 × {Vs} × 0,5 × {f} × 10⁶ / 1 540 = {=Vs*f*10^6/1540} Hz (fréquence reçue plus basse que ν₀ puisque le sang s’éloigne).",
+    "en": "|Δν| = 2·V·cos θ·ν₀/C = 2 × {Vs} × 0.5 × {f} × 10⁶ / 1,540 = {=Vs*f*10^6/1540} Hz (received frequency lower than ν₀ since the blood moves away).",
+    "de": "|Δν| = 2·V·cos θ·ν₀/C = 2 × {Vs} × 0,5 × {f} × 10⁶ / 1 540 = {=Vs*f*10^6/1540} Hz (Empfangsfrequenz niedriger als ν₀, da sich das Blut entfernt)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Vs": {
+      "v": 0.77,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.01,
+      "dp": 2
+     },
+     "f": {
+      "v": 4,
+      "min": 2,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "Vs*f*10^6/1540"
+   }
   },
   {
    "id": "biophysique-24-0030",
@@ -3712,19 +3929,37 @@
     "de": "Die Doppler-Formel umstellen; für eine absolute Geschwindigkeit muss der Winkel bekannt sein. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Avec une sonde de 2 MHz alignée sur l’axe du flux (θ = 0), on mesure un décalage Doppler de 1,3 kHz (C = 1 540 m·s⁻¹). Quelle est la vitesse du sang, en m·s⁻¹ ?",
-    "en": "With a 2 MHz probe aligned with the flow axis (θ = 0), a Doppler shift of 1.3 kHz is measured (C = 1,540 m·s⁻¹). What is the blood velocity, in m·s⁻¹?",
-    "de": "Mit einem 2-MHz-Schallkopf in Flussrichtung (θ = 0) wird eine Doppler-Verschiebung von 1,3 kHz gemessen (C = 1 540 m·s⁻¹). Wie groß ist die Blutgeschwindigkeit in m·s⁻¹?"
+    "fr": "Avec une sonde de {f} MHz alignée sur l’axe du flux (θ = 0), on mesure un décalage Doppler de {d} kHz (C = 1 540 m·s⁻¹). Quelle est la vitesse du sang, en m·s⁻¹ ?",
+    "en": "With a {f} MHz probe aligned with the flow axis (θ = 0), a Doppler shift of {d} kHz is measured (C = 1,540 m·s⁻¹). What is the blood velocity, in m·s⁻¹?",
+    "de": "Mit einem {f}-MHz-Schallkopf in Flussrichtung (θ = 0) wird eine Doppler-Verschiebung von {d} kHz gemessen (C = 1 540 m·s⁻¹). Wie groß ist die Blutgeschwindigkeit in m·s⁻¹?"
    },
    "answer": 0.5,
    "unit": "m·s⁻¹",
    "tol": 0.03,
    "steps": {
-    "fr": "V = |Δν|·C / (2·ν₀·cos θ) = 1 300 × 1 540 / (2 × 2 × 10⁶ × 1) ≈ 0,50 m·s⁻¹.",
-    "en": "V = |Δν|·C / (2·ν₀·cos θ) = 1,300 × 1,540 / (2 × 2 × 10⁶ × 1) ≈ 0.50 m·s⁻¹.",
-    "de": "V = |Δν|·C / (2·ν₀·cos θ) = 1 300 × 1 540 / (2 × 2 × 10⁶ × 1) ≈ 0,50 m·s⁻¹."
+    "fr": "V = |Δν|·C / (2·ν₀·cos θ) = {=1000*d} × 1 540 / (2 × {f} × 10⁶ × 1) ≈ {=1000*d*1540/(2*f*10^6)} m·s⁻¹.",
+    "en": "V = |Δν|·C / (2·ν₀·cos θ) = {=1000*d} × 1,540 / (2 × {f} × 10⁶ × 1) ≈ {=1000*d*1540/(2*f*10^6)} m·s⁻¹.",
+    "de": "V = |Δν|·C / (2·ν₀·cos θ) = {=1000*d} × 1 540 / (2 × {f} × 10⁶ × 1) ≈ {=1000*d*1540/(2*f*10^6)} m·s⁻¹."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 2,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     },
+     "d": {
+      "v": 1.3,
+      "min": 0.5,
+      "max": 5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "1000*d*1540/(2*f*10^6)"
+   }
   },
   {
    "id": "biophysique-24-0031",
@@ -3946,19 +4181,36 @@
     "de": "Die Tiefenverstärkung setzt überall normale Abschwächung voraus; hinter einer Flüssigkeit korrigiert sie einen Verlust, der nicht stattgefunden hat: die dorsale Schallverstärkung. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
    "prompt": {
-    "fr": "Avec une sonde de 4 MHz (α ≈ 1 dB·cm⁻¹·MHz⁻¹ dans les tissus mous), une même paroi est vue d’un côté à travers 3 cm de tissu mou, de l’autre à travers une poche liquide de 3 cm qui n’atténue pas. Le gain en profondeur est réglé pour les tissus mous. De combien de décibels l’écho vu à travers la poche liquide ressort-il plus fort ?",
-    "en": "With a 4 MHz probe (α ≈ 1 dB·cm⁻¹·MHz⁻¹ in soft tissue), the same wall is seen on one side through 3 cm of soft tissue and on the other through a 3 cm fluid pocket that does not attenuate. The depth gain is set for soft tissue. By how many decibels does the echo seen through the fluid pocket come out stronger?",
-    "de": "Mit einem 4-MHz-Schallkopf (α ≈ 1 dB·cm⁻¹·MHz⁻¹ in Weichteilen) wird dieselbe Wand auf einer Seite durch 3 cm Weichteilgewebe, auf der anderen durch eine 3 cm große, nicht abschwächende Flüssigkeitstasche gesehen. Die Tiefenverstärkung ist auf Weichteile eingestellt. Um wie viele Dezibel erscheint das durch die Flüssigkeit gesehene Echo stärker?"
+    "fr": "Avec une sonde de {f} MHz (α ≈ 1 dB·cm⁻¹·MHz⁻¹ dans les tissus mous), une même paroi est vue d’un côté à travers {x} cm de tissu mou, de l’autre à travers une poche liquide de {x} cm qui n’atténue pas. Le gain en profondeur est réglé pour les tissus mous. De combien de décibels l’écho vu à travers la poche liquide ressort-il plus fort ?",
+    "en": "With a {f} MHz probe (α ≈ 1 dB·cm⁻¹·MHz⁻¹ in soft tissue), the same wall is seen on one side through {x} cm of soft tissue and on the other through a {x} cm fluid pocket that does not attenuate. The depth gain is set for soft tissue. By how many decibels does the echo seen through the fluid pocket come out stronger?",
+    "de": "Mit einem {f}-MHz-Schallkopf (α ≈ 1 dB·cm⁻¹·MHz⁻¹ in Weichteilen) wird dieselbe Wand auf einer Seite durch {x} cm Weichteilgewebe, auf der anderen durch eine {x} cm große, nicht abschwächende Flüssigkeitstasche gesehen. Die Tiefenverstärkung ist auf Weichteile eingestellt. Um wie viele Dezibel erscheint das durch die Flüssigkeit gesehene Echo stärker?"
    },
    "answer": 24,
    "unit": "dB",
    "tol": 0.02,
    "steps": {
-    "fr": "α = 1 × 4 = 4 dB·cm⁻¹ ; atténuation épargnée sur l’aller-retour dans la poche : 2 × 4 × 3 = 24 dB, soit un écho environ 250 fois plus intense après correction.",
-    "en": "α = 1 × 4 = 4 dB·cm⁻¹; attenuation spared over the round trip in the pocket: 2 × 4 × 3 = 24 dB, i.e. an echo about 250 times more intense after correction.",
-    "de": "α = 1 × 4 = 4 dB·cm⁻¹; auf Hin- und Rückweg in der Tasche eingesparte Abschwächung: 2 × 4 × 3 = 24 dB, also ein nach der Korrektur etwa 250-mal stärkeres Echo."
+    "fr": "α = 1 × {f} = {f} dB·cm⁻¹ ; atténuation épargnée sur l’aller-retour dans la poche : 2 × {f} × {x} = {=2*f*x} dB, soit un écho environ {=10^(2*f*x/10)} fois plus intense après correction.",
+    "en": "α = 1 × {f} = {f} dB·cm⁻¹; attenuation spared over the round trip in the pocket: 2 × {f} × {x} = {=2*f*x} dB, i.e. an echo about {=10^(2*f*x/10)} times more intense after correction.",
+    "de": "α = 1 × {f} = {f} dB·cm⁻¹; auf Hin- und Rückweg in der Tasche eingesparte Abschwächung: 2 × {f} × {x} = {=2*f*x} dB, also ein nach der Korrektur etwa {=10^(2*f*x/10)}-mal stärkeres Echo."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 4,
+      "min": 2,
+      "max": 10,
+      "step": 1
+     },
+     "x": {
+      "v": 3,
+      "min": 1,
+      "max": 8,
+      "step": 1
+     }
+    },
+    "expr": "2*f*x"
+   }
   },
   {
    "id": "biophysique-24-0036",
@@ -3971,24 +4223,41 @@
    "level": 3,
    "source": "gen",
    "prompt": {
-    "fr": "En mode TM, on veut suivre une valve située à 5 cm de profondeur dans les tissus mous (C = 1 540 m·s⁻¹), en enregistrant au moins 20 lignes par cycle de mouvement. Quelle est la fréquence maximale du mouvement que l’on peut suivre, en Hz ?",
-    "en": "In TM mode we want to follow a valve 5 cm deep in soft tissue (C = 1 540 m·s⁻¹), recording at least 20 lines per cycle of motion. What is the maximum frequency of motion that can be followed, in Hz?",
-    "de": "Im TM-Modus soll eine Klappe in 5 cm Tiefe in Weichteilen (C = 1 540 m·s⁻¹) verfolgt werden, mit mindestens 20 Zeilen pro Bewegungszyklus. Welche maximale Bewegungsfrequenz lässt sich verfolgen, in Hz?"
+    "fr": "En mode TM, on veut suivre une valve située à {d} cm de profondeur dans les tissus mous (C = 1 540 m·s⁻¹), en enregistrant au moins {n} lignes par cycle de mouvement. Quelle est la fréquence maximale du mouvement que l’on peut suivre, en Hz ?",
+    "en": "In TM mode we want to follow a valve {d} cm deep in soft tissue (C = 1 540 m·s⁻¹), recording at least {n} lines per cycle of motion. What is the maximum frequency of motion that can be followed, in Hz?",
+    "de": "Im TM-Modus soll eine Klappe in {d} cm Tiefe in Weichteilen (C = 1 540 m·s⁻¹) verfolgt werden, mit mindestens {n} Zeilen pro Bewegungszyklus. Welche maximale Bewegungsfrequenz lässt sich verfolgen, in Hz?"
    },
    "answer": 770,
    "unit": "Hz",
    "tol": 0.02,
    "steps": {
-    "fr": "Une ligne exige un aller-retour : t = 2 × 0,05 / 1 540 ≈ 65 µs. Un cycle demande 20 lignes : 20 × 65 µs ≈ 1,3 ms. Fréquence maximale ≈ 1 / 1,3 ms ≈ 770 Hz.",
-    "en": "One line needs a round trip: t = 2 × 0.05 / 1 540 ≈ 65 µs. One cycle needs 20 lines: 20 × 65 µs ≈ 1.3 ms. Maximum frequency ≈ 1 / 1.3 ms ≈ 770 Hz.",
-    "de": "Eine Zeile braucht einen Hin- und Rückweg: t = 2 × 0,05 / 1 540 ≈ 65 µs. Ein Zyklus braucht 20 Zeilen: 20 × 65 µs ≈ 1,3 ms. Maximale Frequenz ≈ 1 / 1,3 ms ≈ 770 Hz."
+    "fr": "Une ligne exige un aller-retour : t = 2 × {=d/100} / 1 540 ≈ {=(2*d/100/1540)*10^6} µs. Un cycle demande {n} lignes : {n} × {=(2*d/100/1540)*10^6} µs ≈ {=n*(2*d/100/1540)*1000} ms. Fréquence maximale ≈ 1 / {=n*(2*d/100/1540)*1000} ms ≈ {=1/(n*(2*d/100/1540))} Hz.",
+    "en": "One line needs a round trip: t = 2 × {=d/100} / 1 540 ≈ {=(2*d/100/1540)*10^6} µs. One cycle needs {n} lines: {n} × {=(2*d/100/1540)*10^6} µs ≈ {=n*(2*d/100/1540)*1000} ms. Maximum frequency ≈ 1 / {=n*(2*d/100/1540)*1000} ms ≈ {=1/(n*(2*d/100/1540))} Hz.",
+    "de": "Eine Zeile braucht einen Hin- und Rückweg: t = 2 × {=d/100} / 1 540 ≈ {=(2*d/100/1540)*10^6} µs. Ein Zyklus braucht {n} Zeilen: {n} × {=(2*d/100/1540)*10^6} µs ≈ {=n*(2*d/100/1540)*1000} ms. Maximale Frequenz ≈ 1 / {=n*(2*d/100/1540)*1000} ms ≈ {=1/(n*(2*d/100/1540))} Hz."
    },
    "explain": {
     "fr": "Le temps d’aller-retour limite la cadence des lignes ; c’est largement assez pour les mouvements cardiaques (quelques hertz). Réponse déduite du cours (pas de corrigé dans le livre).",
     "en": "The round-trip time limits the line rate; this is ample for heart movements (a few hertz). Answer derived from the course (no worked answer in the book).",
     "de": "Die Laufzeit begrenzt die Zeilenrate; für Herzbewegungen (einige Hertz) reicht das reichlich. Antwort aus dem Kurs abgeleitet (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 5,
+      "min": 2,
+      "max": 15,
+      "step": 1
+     },
+     "n": {
+      "v": 20,
+      "min": 10,
+      "max": 50,
+      "step": 5
+     }
+    },
+    "expr": "1/(n*(2*d/100/1540))"
+   }
   },
   {
    "id": "biophysique-24-0037",

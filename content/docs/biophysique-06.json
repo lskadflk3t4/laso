@@ -3603,26 +3603,44 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Une protéine de valence −19, totalement dissociée, est à 0,5 mmol/kg d’un côté d’une membrane dialysante, face à de l’eau pure. Quelle est la différence d’osmolalité à l’équilibre (mOsm/kg) ?",
-    "en": "A protein of valence −19, fully dissociated, is at 0.5 mmol/kg on one side of a dialysis membrane, facing pure water. What is the osmolality difference at equilibrium (mOsm/kg)?",
-    "de": "Ein Protein der Wertigkeit −19, vollständig dissoziiert, liegt mit 0,5 mmol/kg auf einer Seite einer Dialysemembran gegenüber reinem Wasser. Wie groß ist die Osmolalitätsdifferenz im Gleichgewicht (mOsm/kg)?"
+    "fr": "Une protéine de valence −{z}, totalement dissociée, est à {c} mmol/kg d’un côté d’une membrane dialysante, face à de l’eau pure. Quelle est la différence d’osmolalité à l’équilibre (mOsm/kg) ?",
+    "en": "A protein of valence −{z}, fully dissociated, is at {c} mmol/kg on one side of a dialysis membrane, facing pure water. What is the osmolality difference at equilibrium (mOsm/kg)?",
+    "de": "Ein Protein der Wertigkeit −{z}, vollständig dissoziiert, liegt mit {c} mmol/kg auf einer Seite einer Dialysemembran gegenüber reinem Wasser. Wie groß ist die Osmolalitätsdifferenz im Gleichgewicht (mOsm/kg)?"
    },
    "answer": 10,
    "unit": "mOsm/kg",
    "tol": 0.02,
    "steps": {
-    "fr": "Sans ion diffusible, rien ne passe : Δcosm = (z* + 1)c0 = 20 × 0,5 = 10 mOsm/kg.",
-    "en": "With no diffusible ion nothing crosses: Δcosm = (z* + 1)c0 = 20 × 0.5 = 10 mOsm/kg.",
-    "de": "Ohne diffusibles Ion tritt nichts über: Δcosm = (z* + 1)c0 = 20 × 0,5 = 10 mOsm/kg."
+    "fr": "Sans ion diffusible, rien ne passe : Δcosm = (z* + 1)c0 = {=z+1} × {c} = {=(z+1)*c} mOsm/kg.",
+    "en": "With no diffusible ion nothing crosses: Δcosm = (z* + 1)c0 = {=z+1} × {c} = {=(z+1)*c} mOsm/kg.",
+    "de": "Ohne diffusibles Ion tritt nichts über: Δcosm = (z* + 1)c0 = {=z+1} × {c} = {=(z+1)*c} mOsm/kg."
    },
    "explain": {
-    "fr": "Chaque molécule donne 1 polyanion + 19 contre-ions, soit 20 particules osmotiquement actives. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
-    "en": "Each molecule yields 1 polyanion + 19 counter-ions, i.e. 20 osmotically active particles. Answer computed from this exercise’s own values (no worked answer in the book).",
-    "de": "Jedes Molekül liefert 1 Polyanion + 19 Gegenionen, also 20 osmotisch wirksame Teilchen. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+    "fr": "Chaque molécule donne 1 polyanion + {z} contre-ions, soit {=z+1} particules osmotiquement actives. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "Each molecule yields 1 polyanion + {z} counter-ions, i.e. {=z+1} osmotically active particles. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Jedes Molekül liefert 1 Polyanion + {z} Gegenionen, also {=z+1} osmotisch wirksame Teilchen. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0006",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "z": {
+      "v": 19,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     },
+     "c": {
+      "v": 0.5,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "(z+1)*c"
+   }
   },
   {
    "chapter": {
@@ -3992,17 +4010,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Deux compartiments de même volume, KCl à 150 mmol/kg des deux côtés ; côté 1, une protéine apporte z*c0 = 20 mEq/kg de charges négatives (contre-ion K⁺). Calculez V2 − V1 à l’équilibre (RT/F = 26 mV).",
-    "en": "Two compartments of equal volume, KCl at 150 mmol/kg on both sides; on side 1 a protein provides z*c0 = 20 mEq/kg of negative charge (counter-ion K⁺). Compute V2 − V1 at equilibrium (RT/F = 26 mV).",
-    "de": "Zwei Kompartimente gleichen Volumens, KCl mit 150 mmol/kg auf beiden Seiten; auf Seite 1 liefert ein Protein z*c0 = 20 mEq/kg negative Ladung (Gegenion K⁺). Berechnen Sie V2 − V1 im Gleichgewicht (RT/F = 26 mV)."
+    "fr": "Deux compartiments de même volume, KCl à {c} mmol/kg des deux côtés ; côté 1, une protéine apporte z*c0 = {z} mEq/kg de charges négatives (contre-ion K⁺). Calculez V2 − V1 à l’équilibre (RT/F = 26 mV).",
+    "en": "Two compartments of equal volume, KCl at {c} mmol/kg on both sides; on side 1 a protein provides z*c0 = {z} mEq/kg of negative charge (counter-ion K⁺). Compute V2 − V1 at equilibrium (RT/F = 26 mV).",
+    "de": "Zwei Kompartimente gleichen Volumens, KCl mit {c} mmol/kg auf beiden Seiten; auf Seite 1 liefert ein Protein z*c0 = {z} mEq/kg negative Ladung (Gegenion K⁺). Berechnen Sie V2 − V1 im Gleichgewicht (RT/F = 26 mV)."
    },
    "answer": 1.68,
    "unit": "mV",
    "tol": 0.04,
    "steps": {
-    "fr": "r = 1 + z*c0/(2c) = 1 + 20/300 = 1,067 ; V2 − V1 = 26 × ln 1,067 ≈ +1,7 mV.",
-    "en": "r = 1 + z*c0/(2c) = 1 + 20/300 = 1.067; V2 − V1 = 26 × ln 1.067 ≈ +1.7 mV.",
-    "de": "r = 1 + z*c0/(2c) = 1 + 20/300 = 1,067; V2 − V1 = 26 × ln 1,067 ≈ +1,7 mV."
+    "fr": "r = 1 + z*c0/(2c) = 1 + {z}/{=2*c} = {=1+z/(2*c)} ; V2 − V1 = 26 × ln {=1+z/(2*c)} ≈ +{=26*ln(1+z/(2*c))} mV.",
+    "en": "r = 1 + z*c0/(2c) = 1 + {z}/{=2*c} = {=1+z/(2*c)}; V2 − V1 = 26 × ln {=1+z/(2*c)} ≈ +{=26*ln(1+z/(2*c))} mV.",
+    "de": "r = 1 + z*c0/(2c) = 1 + {z}/{=2*c} = {=1+z/(2*c)}; V2 − V1 = 26 × ln {=1+z/(2*c)} ≈ +{=26*ln(1+z/(2*c))} mV."
    },
    "explain": {
     "fr": "Le côté sans protéine (2) est positif. Le potentiel est faible car le KCl est abondant par rapport aux charges protéiques. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4011,7 +4029,25 @@
    },
    "id": "biophysique-06-0015",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "z": {
+      "v": 20,
+      "min": 5,
+      "max": 60,
+      "step": 5
+     },
+     "c": {
+      "v": 150,
+      "min": 50,
+      "max": 200,
+      "step": 10
+     }
+    },
+    "expr": "26*ln(1+z/(2*c))",
+    "if": "c/z-2.5"
+   }
   },
   {
    "chapter": {
@@ -4022,17 +4058,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Même situation (c = 150 mmol/kg, z*c0 = 20 mEq/kg, volumes égaux). Quelle quantité x de KCl (mmol/kg) est passée du côté 1 au côté 2 ?",
-    "en": "Same situation (c = 150 mmol/kg, z*c0 = 20 mEq/kg, equal volumes). What amount x of KCl (mmol/kg) has moved from side 1 to side 2?",
-    "de": "Gleiche Situation (c = 150 mmol/kg, z*c0 = 20 mEq/kg, gleiche Volumina). Welche Menge x KCl (mmol/kg) ist von Seite 1 nach Seite 2 gewandert?"
+    "fr": "Même situation (c = {c} mmol/kg, z*c0 = {z} mEq/kg, volumes égaux). Quelle quantité x de KCl (mmol/kg) est passée du côté 1 au côté 2 ?",
+    "en": "Same situation (c = {c} mmol/kg, z*c0 = {z} mEq/kg, equal volumes). What amount x of KCl (mmol/kg) has moved from side 1 to side 2?",
+    "de": "Gleiche Situation (c = {c} mmol/kg, z*c0 = {z} mEq/kg, gleiche Volumina). Welche Menge x KCl (mmol/kg) ist von Seite 1 nach Seite 2 gewandert?"
    },
    "answer": 4.84,
    "unit": "mmol/kg",
    "tol": 0.03,
    "steps": {
-    "fr": "Donnan : (c + z*c0 − x)/(c + x) = (c + x)/(c − x) ⇒ x = z*c0·c/(z*c0 + 4c) = 20 × 150/620 ≈ 4,8 mmol/kg.",
-    "en": "Donnan: (c + z*c0 − x)/(c + x) = (c + x)/(c − x) ⇒ x = z*c0·c/(z*c0 + 4c) = 20 × 150/620 ≈ 4.8 mmol/kg.",
-    "de": "Donnan: (c + z*c0 − x)/(c + x) = (c + x)/(c − x) ⇒ x = z*c0·c/(z*c0 + 4c) = 20 × 150/620 ≈ 4,8 mmol/kg."
+    "fr": "Donnan : (c + z*c0 − x)/(c + x) = (c + x)/(c − x) ⇒ x = z*c0·c/(z*c0 + 4c) = {z} × {c}/{=z+4*c} ≈ {=z*c/(z+4*c)} mmol/kg.",
+    "en": "Donnan: (c + z*c0 − x)/(c + x) = (c + x)/(c − x) ⇒ x = z*c0·c/(z*c0 + 4c) = {z} × {c}/{=z+4*c} ≈ {=z*c/(z+4*c)} mmol/kg.",
+    "de": "Donnan: (c + z*c0 − x)/(c + x) = (c + x)/(c − x) ⇒ x = z*c0·c/(z*c0 + 4c) = {z} × {c}/{=z+4*c} ≈ {=z*c/(z+4*c)} mmol/kg."
    },
    "explain": {
     "fr": "Une partie des contre-ions K⁺ quitte le côté protéine accompagnée de Cl⁻, ce qui réduit la différence d’osmolalité. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4041,7 +4077,24 @@
    },
    "id": "biophysique-06-0016",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "z": {
+      "v": 20,
+      "min": 5,
+      "max": 60,
+      "step": 5
+     },
+     "c": {
+      "v": 150,
+      "min": 50,
+      "max": 200,
+      "step": 10
+     }
+    },
+    "expr": "z*c/(z+4*c)"
+   }
   },
   {
    "chapter": {
@@ -4236,17 +4289,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Compartiment A (1 L) : K₂A à 50 mmol/L (A²⁻ non diffusible). Compartiment B (1 L) : KCl à 75 mmol/L. Membrane perméable à K⁺ et Cl⁻ seulement ; volumes fixes. Quelle est [Cl⁻] dans A à l’équilibre (mmol/L) ?",
-    "en": "Compartment A (1 L): K₂A at 50 mmol/L (non-diffusible A²⁻). Compartment B (1 L): KCl at 75 mmol/L. Membrane permeable to K⁺ and Cl⁻ only; fixed volumes. What is [Cl⁻] in A at equilibrium (mmol/L)?",
-    "de": "Kompartiment A (1 L): K₂A mit 50 mmol/L (nicht diffusibles A²⁻). Kompartiment B (1 L): KCl mit 75 mmol/L. Membran nur für K⁺ und Cl⁻ durchlässig; feste Volumina. Wie groß ist [Cl⁻] in A im Gleichgewicht (mmol/L)?"
+    "fr": "Compartiment A (1 L) : K₂A à {a} mmol/L (A²⁻ non diffusible). Compartiment B (1 L) : KCl à {b} mmol/L. Membrane perméable à K⁺ et Cl⁻ seulement ; volumes fixes. Quelle est [Cl⁻] dans A à l’équilibre (mmol/L) ?",
+    "en": "Compartment A (1 L): K₂A at {a} mmol/L (non-diffusible A²⁻). Compartment B (1 L): KCl at {b} mmol/L. Membrane permeable to K⁺ and Cl⁻ only; fixed volumes. What is [Cl⁻] in A at equilibrium (mmol/L)?",
+    "de": "Kompartiment A (1 L): K₂A mit {a} mmol/L (nicht diffusibles A²⁻). Kompartiment B (1 L): KCl mit {b} mmol/L. Membran nur für K⁺ und Cl⁻ durchlässig; feste Volumina. Wie groß ist [Cl⁻] in A im Gleichgewicht (mmol/L)?"
    },
    "answer": 22.5,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "Soit x le KCl passé de B vers A : [K⁺]A = 100 + x, [Cl⁻]A = x, [K⁺]B = [Cl⁻]B = 75 − x. Donnan : (100 + x)·x = (75 − x)² ⇒ 250x = 5625 ⇒ x = 22,5 mmol/L.",
-    "en": "Let x be the KCl moved from B to A: [K⁺]A = 100 + x, [Cl⁻]A = x, [K⁺]B = [Cl⁻]B = 75 − x. Donnan: (100 + x)·x = (75 − x)² ⇒ 250x = 5625 ⇒ x = 22.5 mmol/L.",
-    "de": "Sei x das von B nach A gewanderte KCl: [K⁺]A = 100 + x, [Cl⁻]A = x, [K⁺]B = [Cl⁻]B = 75 − x. Donnan: (100 + x)·x = (75 − x)² ⇒ 250x = 5625 ⇒ x = 22,5 mmol/L."
+    "fr": "Soit x le KCl passé de B vers A : [K⁺]A = {=2*a} + x, [Cl⁻]A = x, [K⁺]B = [Cl⁻]B = {b} − x. Donnan : ({=2*a} + x)·x = ({b} − x)² ⇒ {=2*a+2*b}x = {=b*b} ⇒ x = {=b*b/(2*a+2*b)} mmol/L.",
+    "en": "Let x be the KCl moved from B to A: [K⁺]A = {=2*a} + x, [Cl⁻]A = x, [K⁺]B = [Cl⁻]B = {b} − x. Donnan: ({=2*a} + x)·x = ({b} − x)² ⇒ {=2*a+2*b}x = {=b*b} ⇒ x = {=b*b/(2*a+2*b)} mmol/L.",
+    "de": "Sei x das von B nach A gewanderte KCl: [K⁺]A = {=2*a} + x, [Cl⁻]A = x, [K⁺]B = [Cl⁻]B = {b} − x. Donnan: ({=2*a} + x)·x = ({b} − x)² ⇒ {=2*a+2*b}x = {=b*b} ⇒ x = {=b*b/(2*a+2*b)} mmol/L."
    },
    "explain": {
     "fr": "Le produit [K⁺]·[Cl⁻] doit être le même des deux côtés (deux ions diffusibles seulement). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4255,7 +4308,24 @@
    },
    "id": "biophysique-06-0021",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 50,
+      "min": 20,
+      "max": 100,
+      "step": 5
+     },
+     "b": {
+      "v": 75,
+      "min": 40,
+      "max": 150,
+      "step": 5
+     }
+    },
+    "expr": "b*b/(2*a+2*b)"
+   }
   },
   {
    "chapter": {
@@ -4266,17 +4336,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Même montage (à l’équilibre : [K⁺]A = 122,5 et [K⁺]B = 52,5 mmol/L). Calculez VB − VA (RT/F = 26 mV).",
-    "en": "Same set-up (at equilibrium: [K⁺]A = 122.5 and [K⁺]B = 52.5 mmol/L). Compute VB − VA (RT/F = 26 mV).",
-    "de": "Gleiche Anordnung (im Gleichgewicht: [K⁺]A = 122,5 und [K⁺]B = 52,5 mmol/L). Berechnen Sie VB − VA (RT/F = 26 mV)."
+    "fr": "Même montage (à l’équilibre : [K⁺]A = {A} et [K⁺]B = {B} mmol/L). Calculez VB − VA (RT/F = 26 mV).",
+    "en": "Same set-up (at equilibrium: [K⁺]A = {A} and [K⁺]B = {B} mmol/L). Compute VB − VA (RT/F = 26 mV).",
+    "de": "Gleiche Anordnung (im Gleichgewicht: [K⁺]A = {A} und [K⁺]B = {B} mmol/L). Berechnen Sie VB − VA (RT/F = 26 mV)."
    },
    "answer": 22.0,
    "unit": "mV",
    "tol": 0.03,
    "steps": {
-    "fr": "VB − VA = −(RT/F)·ln([K⁺]B/[K⁺]A) = −26 × ln(52,5/122,5) = −26 × (−0,847) ≈ +22 mV.",
-    "en": "VB − VA = −(RT/F)·ln([K⁺]B/[K⁺]A) = −26 × ln(52.5/122.5) = −26 × (−0.847) ≈ +22 mV.",
-    "de": "VB − VA = −(RT/F)·ln([K⁺]B/[K⁺]A) = −26 × ln(52,5/122,5) = −26 × (−0,847) ≈ +22 mV."
+    "fr": "VB − VA = −(RT/F)·ln([K⁺]B/[K⁺]A) = −26 × ln({B}/{A}) = −26 × (−{=-ln(B/A)}) ≈ +{=-26*ln(B/A)} mV.",
+    "en": "VB − VA = −(RT/F)·ln([K⁺]B/[K⁺]A) = −26 × ln({B}/{A}) = −26 × (−{=-ln(B/A)}) ≈ +{=-26*ln(B/A)} mV.",
+    "de": "VB − VA = −(RT/F)·ln([K⁺]B/[K⁺]A) = −26 × ln({B}/{A}) = −26 × (−{=-ln(B/A)}) ≈ +{=-26*ln(B/A)} mV."
    },
    "explain": {
     "fr": "Le côté de l’anion non diffusible (A) est négatif, comme attendu. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4285,7 +4355,26 @@
    },
    "id": "biophysique-06-0022",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "A": {
+      "v": 122.5,
+      "min": 100,
+      "max": 140,
+      "step": 0.5,
+      "dp": 1
+     },
+     "B": {
+      "v": 52.5,
+      "min": 40,
+      "max": 70,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "-26*ln(B/A)"
+   }
   },
   {
    "chapter": {
@@ -4458,17 +4547,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "À l’équilibre de Donnan, [K⁺]2/[K⁺]1 = 1,2. Ca²⁺ est également diffusible. Quel est le rapport [Ca²⁺]2/[Ca²⁺]1 ?",
-    "en": "At Donnan equilibrium, [K⁺]2/[K⁺]1 = 1.2. Ca²⁺ is also diffusible. What is the ratio [Ca²⁺]2/[Ca²⁺]1?",
-    "de": "Im Donnan-Gleichgewicht ist [K⁺]2/[K⁺]1 = 1,2. Ca²⁺ ist ebenfalls diffusibel. Wie groß ist das Verhältnis [Ca²⁺]2/[Ca²⁺]1?"
+    "fr": "À l’équilibre de Donnan, [K⁺]2/[K⁺]1 = {r}. Ca²⁺ est également diffusible. Quel est le rapport [Ca²⁺]2/[Ca²⁺]1 ?",
+    "en": "At Donnan equilibrium, [K⁺]2/[K⁺]1 = {r}. Ca²⁺ is also diffusible. What is the ratio [Ca²⁺]2/[Ca²⁺]1?",
+    "de": "Im Donnan-Gleichgewicht ist [K⁺]2/[K⁺]1 = {r}. Ca²⁺ ist ebenfalls diffusibel. Wie groß ist das Verhältnis [Ca²⁺]2/[Ca²⁺]1?"
    },
    "answer": 1.44,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "([Ca²⁺]2/[Ca²⁺]1)^(1/2) = [K⁺]2/[K⁺]1 = 1,2 ⇒ [Ca²⁺]2/[Ca²⁺]1 = 1,2² = 1,44.",
-    "en": "([Ca²⁺]2/[Ca²⁺]1)^(1/2) = [K⁺]2/[K⁺]1 = 1.2 ⇒ [Ca²⁺]2/[Ca²⁺]1 = 1.2² = 1.44.",
-    "de": "([Ca²⁺]2/[Ca²⁺]1)^(1/2) = [K⁺]2/[K⁺]1 = 1,2 ⇒ [Ca²⁺]2/[Ca²⁺]1 = 1,2² = 1,44."
+    "fr": "([Ca²⁺]2/[Ca²⁺]1)^(1/2) = [K⁺]2/[K⁺]1 = {r} ⇒ [Ca²⁺]2/[Ca²⁺]1 = {r}² = {=r*r}.",
+    "en": "([Ca²⁺]2/[Ca²⁺]1)^(1/2) = [K⁺]2/[K⁺]1 = {r} ⇒ [Ca²⁺]2/[Ca²⁺]1 = {r}² = {=r*r}.",
+    "de": "([Ca²⁺]2/[Ca²⁺]1)^(1/2) = [K⁺]2/[K⁺]1 = {r} ⇒ [Ca²⁺]2/[Ca²⁺]1 = {r}² = {=r*r}."
    },
    "explain": {
     "fr": "Un ion divalent est deux fois plus sensible au potentiel : son rapport de concentrations est le carré de celui d’un ion monovalent de même signe. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4477,7 +4566,19 @@
    },
    "id": "biophysique-06-0026",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "r": {
+      "v": 1.2,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "r*r"
+   }
   },
   {
    "chapter": {
@@ -4639,17 +4740,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Un plasma contient 80 g/L de protéines (densité prise égale à 1) et 138 mmol/L de sodium. Quelle est la concentration molale du sodium (mmol par litre d’eau) ?",
-    "en": "A plasma contains 80 g/L of protein (density taken as 1) and 138 mmol/L of sodium. What is the molal sodium concentration (mmol per litre of water)?",
-    "de": "Ein Plasma enthält 80 g/L Protein (Dichte = 1 angenommen) und 138 mmol/L Natrium. Wie hoch ist die molale Natriumkonzentration (mmol pro Liter Wasser)?"
+    "fr": "Un plasma contient {p} g/L de protéines (densité prise égale à 1) et {Na} mmol/L de sodium. Quelle est la concentration molale du sodium (mmol par litre d’eau) ?",
+    "en": "A plasma contains {p} g/L of protein (density taken as 1) and {Na} mmol/L of sodium. What is the molal sodium concentration (mmol per litre of water)?",
+    "de": "Ein Plasma enthält {p} g/L Protein (Dichte = 1 angenommen) und {Na} mmol/L Natrium. Wie hoch ist die molale Natriumkonzentration (mmol pro Liter Wasser)?"
    },
    "answer": 150,
    "unit": "mmol/L d’eau",
    "tol": 0.01,
    "steps": {
-    "fr": "Les protéines occupent 80 mL par litre : fraction aqueuse 0,92. Molalité = 138/0,92 = 150 mmol/L d’eau.",
-    "en": "Proteins occupy 80 mL per litre: water fraction 0.92. Molality = 138/0.92 = 150 mmol/L of water.",
-    "de": "Proteine nehmen 80 mL pro Liter ein: Wasseranteil 0,92. Molalität = 138/0,92 = 150 mmol/L Wasser."
+    "fr": "Les protéines occupent {p} mL par litre : fraction aqueuse {=1-p/1000}. Molalité = {Na}/{=1-p/1000} = {=Na/(1-p/1000)} mmol/L d’eau.",
+    "en": "Proteins occupy {p} mL per litre: water fraction {=1-p/1000}. Molality = {Na}/{=1-p/1000} = {=Na/(1-p/1000)} mmol/L of water.",
+    "de": "Proteine nehmen {p} mL pro Liter ein: Wasseranteil {=1-p/1000}. Molalität = {Na}/{=1-p/1000} = {=Na/(1-p/1000)} mmol/L Wasser."
    },
    "explain": {
     "fr": "Diviser par la fraction aqueuse convertit une concentration par litre de plasma en concentration par litre d’eau. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4658,7 +4759,24 @@
    },
    "id": "biophysique-06-0029",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "p": {
+      "v": 80,
+      "min": 50,
+      "max": 100,
+      "step": 1
+     },
+     "Na": {
+      "v": 138,
+      "min": 120,
+      "max": 160,
+      "step": 1
+     }
+    },
+    "expr": "Na/(1-p/1000)"
+   }
   },
   {
    "chapter": {
@@ -4669,17 +4787,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Eau plasmatique : cations diffusibles 156 mmol/kg, anions diffusibles 132 mmol/kg (le reste des charges négatives est protéique). Interstitium sans protéine. Calculez VI − VP (RT/F = 26 mV).",
-    "en": "Plasma water: diffusible cations 156 mmol/kg, diffusible anions 132 mmol/kg (the remaining negative charge is protein). Protein-free interstitium. Compute VI − VP (RT/F = 26 mV).",
-    "de": "Plasmawasser: diffusible Kationen 156 mmol/kg, diffusible Anionen 132 mmol/kg (die restliche negative Ladung ist Protein). Proteinfreies Interstitium. Berechnen Sie VI − VP (RT/F = 26 mV)."
+    "fr": "Eau plasmatique : cations diffusibles {a} mmol/kg, anions diffusibles {b} mmol/kg (le reste des charges négatives est protéique). Interstitium sans protéine. Calculez VI − VP (RT/F = 26 mV).",
+    "en": "Plasma water: diffusible cations {a} mmol/kg, diffusible anions {b} mmol/kg (the remaining negative charge is protein). Protein-free interstitium. Compute VI − VP (RT/F = 26 mV).",
+    "de": "Plasmawasser: diffusible Kationen {a} mmol/kg, diffusible Anionen {b} mmol/kg (die restliche negative Ladung ist Protein). Proteinfreies Interstitium. Berechnen Sie VI − VP (RT/F = 26 mV)."
    },
    "answer": 2.17,
    "unit": "mV",
    "tol": 0.05,
    "steps": {
-    "fr": "Interstitium : cations 156·r, anions 132/r, égaux ⇒ r = √(132/156) ≈ 0,920 (r = [cation]I/[cation]P). VI − VP = −26 × ln 0,920 ≈ +2,2 mV.",
-    "en": "Interstitium: cations 156·r, anions 132/r, equal ⇒ r = √(132/156) ≈ 0.920 (r = [cation]I/[cation]P). VI − VP = −26 × ln 0.920 ≈ +2.2 mV.",
-    "de": "Interstitium: Kationen 156·r, Anionen 132/r, gleich ⇒ r = √(132/156) ≈ 0,920 (r = [Kation]I/[Kation]P). VI − VP = −26 × ln 0,920 ≈ +2,2 mV."
+    "fr": "Interstitium : cations {a}·r, anions {b}/r, égaux ⇒ r = √({b}/{a}) ≈ {=sqrt(b/a)} (r = [cation]I/[cation]P). VI − VP = −26 × ln {=sqrt(b/a)} ≈ +{=-26*ln(sqrt(b/a))} mV.",
+    "en": "Interstitium: cations {a}·r, anions {b}/r, equal ⇒ r = √({b}/{a}) ≈ {=sqrt(b/a)} (r = [cation]I/[cation]P). VI − VP = −26 × ln {=sqrt(b/a)} ≈ +{=-26*ln(sqrt(b/a))} mV.",
+    "de": "Interstitium: Kationen {a}·r, Anionen {b}/r, gleich ⇒ r = √({b}/{a}) ≈ {=sqrt(b/a)} (r = [Kation]I/[Kation]P). VI − VP = −26 × ln {=sqrt(b/a)} ≈ +{=-26*ln(sqrt(b/a))} mV."
    },
    "explain": {
     "fr": "L’interstitium est positif : le plasma, qui contient les protéines anioniques, est le côté négatif. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4688,7 +4806,25 @@
    },
    "id": "biophysique-06-0030",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 156,
+      "min": 140,
+      "max": 170,
+      "step": 1
+     },
+     "b": {
+      "v": 132,
+      "min": 110,
+      "max": 150,
+      "step": 1
+     }
+    },
+    "expr": "-26*ln(sqrt(b/a))",
+    "if": "a-b"
+   }
   },
   {
    "chapter": {
@@ -4849,17 +4985,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "NaCl : c1 = 150 mmol/L, c2 = 15 mmol/L ; PNa/PCl = 1/3. Avec la relation (6-4) et RT/F = 26 mV, calculez V2 − V1.",
-    "en": "NaCl: c1 = 150 mmol/L, c2 = 15 mmol/L; PNa/PCl = 1/3. Using relation (6-4) and RT/F = 26 mV, compute V2 − V1.",
-    "de": "NaCl: c1 = 150 mmol/L, c2 = 15 mmol/L; PNa/PCl = 1/3. Berechnen Sie mit Beziehung (6-4) und RT/F = 26 mV V2 − V1."
+    "fr": "NaCl : c1 = {c1} mmol/L, c2 = {c2} mmol/L ; PNa/PCl = 1/3. Avec la relation (6-4) et RT/F = 26 mV, calculez V2 − V1.",
+    "en": "NaCl: c1 = {c1} mmol/L, c2 = {c2} mmol/L; PNa/PCl = 1/3. Using relation (6-4) and RT/F = 26 mV, compute V2 − V1.",
+    "de": "NaCl: c1 = {c1} mmol/L, c2 = {c2} mmol/L; PNa/PCl = 1/3. Berechnen Sie mit Beziehung (6-4) und RT/F = 26 mV V2 − V1."
    },
    "answer": -29.9,
    "unit": "mV",
    "tol": 0.03,
    "steps": {
-    "fr": "(PNa − PCl)/(PNa + PCl) = (1 − 3)/(1 + 3) = −0,5 ; ln(c2/c1) = ln 0,1 = −2,303. V2 − V1 = −26 × (−0,5) × (−2,303) ≈ −30 mV.",
-    "en": "(PNa − PCl)/(PNa + PCl) = (1 − 3)/(1 + 3) = −0.5; ln(c2/c1) = ln 0.1 = −2.303. V2 − V1 = −26 × (−0.5) × (−2.303) ≈ −30 mV.",
-    "de": "(PNa − PCl)/(PNa + PCl) = (1 − 3)/(1 + 3) = −0,5; ln(c2/c1) = ln 0,1 = −2,303. V2 − V1 = −26 × (−0,5) × (−2,303) ≈ −30 mV."
+    "fr": "(PNa − PCl)/(PNa + PCl) = (1 − 3)/(1 + 3) = −0,5 ; ln(c2/c1) = ln {=c2/c1} = −{=-ln(c2/c1)}. V2 − V1 = −26 × (−0,5) × (−{=-ln(c2/c1)}) ≈ −{=-13*ln(c2/c1)} mV.",
+    "en": "(PNa − PCl)/(PNa + PCl) = (1 − 3)/(1 + 3) = −0.5; ln(c2/c1) = ln {=c2/c1} = −{=-ln(c2/c1)}. V2 − V1 = −26 × (−0.5) × (−{=-ln(c2/c1)}) ≈ −{=-13*ln(c2/c1)} mV.",
+    "de": "(PNa − PCl)/(PNa + PCl) = (1 − 3)/(1 + 3) = −0,5; ln(c2/c1) = ln {=c2/c1} = −{=-ln(c2/c1)}. V2 − V1 = −26 × (−0,5) × (−{=-ln(c2/c1)}) ≈ −{=-13*ln(c2/c1)} mV."
    },
    "explain": {
     "fr": "Le côté dilué (2) est négatif car Cl⁻ y arrive plus vite que Na⁺. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -4868,7 +5004,25 @@
    },
    "id": "biophysique-06-0035",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c1": {
+      "v": 150,
+      "min": 100,
+      "max": 200,
+      "step": 10
+     },
+     "c2": {
+      "v": 15,
+      "min": 5,
+      "max": 50,
+      "step": 5
+     }
+    },
+    "expr": "13*ln(c2/c1)",
+    "if": "c1-c2"
+   }
   },
   {
    "chapter": {
@@ -4879,26 +5033,55 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Membrane de type cellulaire : [K⁺]int = 140, [K⁺]ext = 5, [Na⁺]int = 12, [Na⁺]ext = 145 mmol/L ; PK/PNa = 25 ; autres ions à l’équilibre. Avec la relation de Goldman (RT/F = 26 mV), calculez Vint − Vext.",
-    "en": "Cell-like membrane: [K⁺]int = 140, [K⁺]ext = 5, [Na⁺]int = 12, [Na⁺]ext = 145 mmol/L; PK/PNa = 25; other ions at equilibrium. Using the Goldman relation (RT/F = 26 mV), compute Vint − Vext.",
-    "de": "Zellähnliche Membran: [K⁺]int = 140, [K⁺]ext = 5, [Na⁺]int = 12, [Na⁺]ext = 145 mmol/L; PK/PNa = 25; übrige Ionen im Gleichgewicht. Berechnen Sie mit der Goldman-Gleichung (RT/F = 26 mV) Vint − Vext."
+    "fr": "Membrane de type cellulaire : [K⁺]int = {Ki}, [K⁺]ext = {Ko}, [Na⁺]int = {Ni}, [Na⁺]ext = {No} mmol/L ; PK/PNa = 25 ; autres ions à l’équilibre. Avec la relation de Goldman (RT/F = 26 mV), calculez Vint − Vext.",
+    "en": "Cell-like membrane: [K⁺]int = {Ki}, [K⁺]ext = {Ko}, [Na⁺]int = {Ni}, [Na⁺]ext = {No} mmol/L; PK/PNa = 25; other ions at equilibrium. Using the Goldman relation (RT/F = 26 mV), compute Vint − Vext.",
+    "de": "Zellähnliche Membran: [K⁺]int = {Ki}, [K⁺]ext = {Ko}, [Na⁺]int = {Ni}, [Na⁺]ext = {No} mmol/L; PK/PNa = 25; übrige Ionen im Gleichgewicht. Berechnen Sie mit der Goldman-Gleichung (RT/F = 26 mV) Vint − Vext."
    },
    "answer": -66.7,
    "unit": "mV",
    "tol": 0.03,
    "steps": {
-    "fr": "Vint − Vext = −26 × ln[(25×140 + 12)/(25×5 + 145)] = −26 × ln(3512/270) = −26 × ln 13,0 ≈ −67 mV.",
-    "en": "Vint − Vext = −26 × ln[(25×140 + 12)/(25×5 + 145)] = −26 × ln(3512/270) = −26 × ln 13.0 ≈ −67 mV.",
-    "de": "Vint − Vext = −26 × ln[(25×140 + 12)/(25×5 + 145)] = −26 × ln(3512/270) = −26 × ln 13,0 ≈ −67 mV."
+    "fr": "Vint − Vext = −26 × ln[(25×{Ki} + {Ni})/(25×{Ko} + {No})] = −26 × ln({=25*Ki+Ni}/{=25*Ko+No}) = −26 × ln {=(25*Ki+Ni)/(25*Ko+No)} ≈ −{=26*ln((25*Ki+Ni)/(25*Ko+No))} mV.",
+    "en": "Vint − Vext = −26 × ln[(25×{Ki} + {Ni})/(25×{Ko} + {No})] = −26 × ln({=25*Ki+Ni}/{=25*Ko+No}) = −26 × ln {=(25*Ki+Ni)/(25*Ko+No)} ≈ −{=26*ln((25*Ki+Ni)/(25*Ko+No))} mV.",
+    "de": "Vint − Vext = −26 × ln[(25×{Ki} + {Ni})/(25×{Ko} + {No})] = −26 × ln({=25*Ki+Ni}/{=25*Ko+No}) = −26 × ln {=(25*Ki+Ni)/(25*Ko+No)} ≈ −{=26*ln((25*Ki+Ni)/(25*Ko+No))} mV."
    },
    "explain": {
-    "fr": "La valeur est proche de EK (≈ −87 mV) mais pas égale : la faible fuite de Na⁺ la tire vers ENa. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
-    "en": "The value is close to EK (≈ −87 mV) but not equal: the small Na⁺ leak pulls it towards ENa. Answer computed from this exercise’s own values (no worked answer in the book).",
-    "de": "Der Wert liegt nahe EK (≈ −87 mV), aber nicht gleich: Das kleine Na⁺-Leck zieht ihn Richtung ENa. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+    "fr": "La valeur est proche de EK (≈ −{=26*ln(Ki/Ko)|0} mV) mais pas égale : la faible fuite de Na⁺ la tire vers ENa. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The value is close to EK (≈ −{=26*ln(Ki/Ko)|0} mV) but not equal: the small Na⁺ leak pulls it towards ENa. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Der Wert liegt nahe EK (≈ −{=26*ln(Ki/Ko)|0} mV), aber nicht gleich: Das kleine Na⁺-Leck zieht ihn Richtung ENa. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0036",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Ki": {
+      "v": 140,
+      "min": 120,
+      "max": 160,
+      "step": 5
+     },
+     "Ko": {
+      "v": 5,
+      "min": 3,
+      "max": 8,
+      "step": 1
+     },
+     "Ni": {
+      "v": 12,
+      "min": 8,
+      "max": 20,
+      "step": 1
+     },
+     "No": {
+      "v": 145,
+      "min": 130,
+      "max": 150,
+      "step": 1
+     }
+    },
+    "expr": "-26*ln((25*Ki+Ni)/(25*Ko+No))"
+   }
   },
   {
    "chapter": {
@@ -5366,17 +5549,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Mesure du pH avec deux électrodes à hydrogène (référence à pH 0, pont de KCl). Quelle tension Vel − Vel0 (mV) lit-on pour une solution de pH 7,40 ?",
-    "en": "pH measurement with two hydrogen electrodes (reference at pH 0, KCl bridge). What voltage Vel − Vel0 (mV) is read for a solution of pH 7.40?",
-    "de": "pH-Messung mit zwei Wasserstoffelektroden (Referenz bei pH 0, KCl-Brücke). Welche Spannung Vel − Vel0 (mV) liest man bei einer Lösung mit pH 7,40 ab?"
+    "fr": "Mesure du pH avec deux électrodes à hydrogène (référence à pH 0, pont de KCl). Quelle tension Vel − Vel0 (mV) lit-on pour une solution de pH {pH} ?",
+    "en": "pH measurement with two hydrogen electrodes (reference at pH 0, KCl bridge). What voltage Vel − Vel0 (mV) is read for a solution of pH {pH}?",
+    "de": "pH-Messung mit zwei Wasserstoffelektroden (Referenz bei pH 0, KCl-Brücke). Welche Spannung Vel − Vel0 (mV) liest man bei einer Lösung mit pH {pH} ab?"
    },
    "answer": -444,
    "unit": "mV",
    "tol": 0.01,
    "steps": {
-    "fr": "Vel − Vel0 = −(60 mV) × pH = −60 × 7,40 = −444 mV.",
-    "en": "Vel − Vel0 = −(60 mV) × pH = −60 × 7.40 = −444 mV.",
-    "de": "Vel − Vel0 = −(60 mV) × pH = −60 × 7,40 = −444 mV."
+    "fr": "Vel − Vel0 = −(60 mV) × pH = −60 × {pH} = −{=60*pH} mV.",
+    "en": "Vel − Vel0 = −(60 mV) × pH = −60 × {pH} = −{=60*pH} mV.",
+    "de": "Vel − Vel0 = −(60 mV) × pH = −60 × {pH} = −{=60*pH} mV."
    },
    "explain": {
     "fr": "La tension est proportionnelle au pH car l’électrode de référence est à pH 0 et le pont supprime toute différence de potentiel entre les solutions. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -5385,7 +5568,19 @@
    },
    "id": "biophysique-06-0045",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "pH": {
+      "v": 7.4,
+      "min": 6.8,
+      "max": 7.8,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "-60*pH"
+   }
   },
   {
    "chapter": {
@@ -5568,17 +5763,17 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Produit de solubilité de AgCl : 1,6 × 10⁻¹⁰ (mol/L)². Quelle est [Ag⁺] (en nmol/L) dans un liquide contenant 100 mmol/L de Cl⁻ ?",
-    "en": "Solubility product of AgCl: 1.6 × 10⁻¹⁰ (mol/L)². What is [Ag⁺] (in nmol/L) in a fluid containing 100 mmol/L Cl⁻?",
-    "de": "Löslichkeitsprodukt von AgCl: 1,6 × 10⁻¹⁰ (mol/L)². Wie groß ist [Ag⁺] (in nmol/L) in einer Flüssigkeit mit 100 mmol/L Cl⁻?"
+    "fr": "Produit de solubilité de AgCl : 1,6 × 10⁻¹⁰ (mol/L)². Quelle est [Ag⁺] (en nmol/L) dans un liquide contenant {Cl} mmol/L de Cl⁻ ?",
+    "en": "Solubility product of AgCl: 1.6 × 10⁻¹⁰ (mol/L)². What is [Ag⁺] (in nmol/L) in a fluid containing {Cl} mmol/L Cl⁻?",
+    "de": "Löslichkeitsprodukt von AgCl: 1,6 × 10⁻¹⁰ (mol/L)². Wie groß ist [Ag⁺] (in nmol/L) in einer Flüssigkeit mit {Cl} mmol/L Cl⁻?"
    },
    "answer": 1.6,
    "unit": "nmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "[Ag⁺] = S/[Cl⁻] = 1,6 × 10⁻¹⁰ / 0,1 = 1,6 × 10⁻⁹ mol/L = 1,6 nmol/L.",
-    "en": "[Ag⁺] = S/[Cl⁻] = 1.6 × 10⁻¹⁰ / 0.1 = 1.6 × 10⁻⁹ mol/L = 1.6 nmol/L.",
-    "de": "[Ag⁺] = S/[Cl⁻] = 1,6 × 10⁻¹⁰ / 0,1 = 1,6 × 10⁻⁹ mol/L = 1,6 nmol/L."
+    "fr": "[Ag⁺] = S/[Cl⁻] = 1,6 × 10⁻¹⁰ / {=Cl/1000} = {=160/Cl/10^9} mol/L = {=160/Cl} nmol/L.",
+    "en": "[Ag⁺] = S/[Cl⁻] = 1.6 × 10⁻¹⁰ / {=Cl/1000} = {=160/Cl/10^9} mol/L = {=160/Cl} nmol/L.",
+    "de": "[Ag⁺] = S/[Cl⁻] = 1,6 × 10⁻¹⁰ / {=Cl/1000} = {=160/Cl/10^9} mol/L = {=160/Cl} nmol/L."
    },
    "explain": {
     "fr": "Concentration minuscule, sans toxicité, mais bien définie : le potentiel est stable. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -5587,7 +5782,18 @@
    },
    "id": "biophysique-06-0049",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Cl": {
+      "v": 100,
+      "min": 10,
+      "max": 200,
+      "step": 10
+     }
+    },
+    "expr": "160/Cl"
+   }
   },
   {
    "chapter": {
@@ -5872,17 +6078,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Une électrode sélective au sodium étalonnée avec une solution à 145 mmol/L (même teneur en protéines que l’échantillon) donne, pour l’échantillon, une tension supérieure de 2,0 mV à celle de l’étalon. Quelle est la natrémie (mmol/L, pente 60 mV par décade) ?",
-    "en": "A sodium-selective electrode calibrated with a 145 mmol/L solution (same protein content as the sample) gives a voltage 2.0 mV higher for the sample than for the standard. What is the plasma sodium (mmol/L, slope 60 mV per decade)?",
-    "de": "Eine natriumselektive Elektrode, kalibriert mit einer 145-mmol/L-Lösung (gleicher Proteingehalt wie die Probe), liefert für die Probe eine um 2,0 mV höhere Spannung als für den Standard. Wie hoch ist das Natrium (mmol/L, Steigung 60 mV pro Dekade)?"
+    "fr": "Une électrode sélective au sodium étalonnée avec une solution à {s} mmol/L (même teneur en protéines que l’échantillon) donne, pour l’échantillon, une tension supérieure de {d} mV à celle de l’étalon. Quelle est la natrémie (mmol/L, pente 60 mV par décade) ?",
+    "en": "A sodium-selective electrode calibrated with a {s} mmol/L solution (same protein content as the sample) gives a voltage {d} mV higher for the sample than for the standard. What is the plasma sodium (mmol/L, slope 60 mV per decade)?",
+    "de": "Eine natriumselektive Elektrode, kalibriert mit einer {s}-mmol/L-Lösung (gleicher Proteingehalt wie die Probe), liefert für die Probe eine um {d} mV höhere Spannung als für den Standard. Wie hoch ist das Natrium (mmol/L, Steigung 60 mV pro Dekade)?"
    },
    "answer": 156.6,
    "unit": "mmol/L",
    "tol": 0.01,
    "steps": {
-    "fr": "2,0 = 60 × log10(x/145) ⇒ x = 145 × 10^(2/60) = 145 × 1,080 ≈ 157 mmol/L.",
-    "en": "2.0 = 60 × log10(x/145) ⇒ x = 145 × 10^(2/60) = 145 × 1.080 ≈ 157 mmol/L.",
-    "de": "2,0 = 60 × log10(x/145) ⇒ x = 145 × 10^(2/60) = 145 × 1,080 ≈ 157 mmol/L."
+    "fr": "{d} = 60 × log10(x/{s}) ⇒ x = {s} × 10^({d}/60) = {s} × {=10^(d/60)} ≈ {=s*10^(d/60)} mmol/L.",
+    "en": "{d} = 60 × log10(x/{s}) ⇒ x = {s} × 10^({d}/60) = {s} × {=10^(d/60)} ≈ {=s*10^(d/60)} mmol/L.",
+    "de": "{d} = 60 × log10(x/{s}) ⇒ x = {s} × 10^({d}/60) = {s} × {=10^(d/60)} ≈ {=s*10^(d/60)} mmol/L."
    },
    "explain": {
     "fr": "Même fraction aqueuse et même coefficient d’activité que l’étalon : ces facteurs s’éliminent dans la différence des deux mesures. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -5891,7 +6097,25 @@
    },
    "id": "biophysique-06-0054",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 2.0,
+      "min": 0.5,
+      "max": 6,
+      "step": 0.5,
+      "dp": 1
+     },
+     "s": {
+      "v": 145,
+      "min": 130,
+      "max": 150,
+      "step": 1
+     }
+    },
+    "expr": "s*10^(d/60)"
+   }
   },
   {
    "chapter": {
@@ -5902,26 +6126,45 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "La tension d’une électrode sélective au calcium est lue à ±0,2 mV près. Pour un calcium ionisé de 1,2 mmol/L, quelle est l’incertitude (mmol/L) ?",
-    "en": "The voltage of a calcium-selective electrode is read to within ±0.2 mV. For an ionised calcium of 1.2 mmol/L, what is the uncertainty (mmol/L)?",
-    "de": "Die Spannung einer calciumselektiven Elektrode wird auf ±0,2 mV genau abgelesen. Wie groß ist bei einem ionisierten Calcium von 1,2 mmol/L die Unsicherheit (mmol/L)?"
+    "fr": "La tension d’une électrode sélective au calcium est lue à ±{e} mV près. Pour un calcium ionisé de {c} mmol/L, quelle est l’incertitude (mmol/L) ?",
+    "en": "The voltage of a calcium-selective electrode is read to within ±{e} mV. For an ionised calcium of {c} mmol/L, what is the uncertainty (mmol/L)?",
+    "de": "Die Spannung einer calciumselektiven Elektrode wird auf ±{e} mV genau abgelesen. Wie groß ist bei einem ionisierten Calcium von {c} mmol/L die Unsicherheit (mmol/L)?"
    },
    "answer": 0.019,
    "unit": "mmol/L",
    "tol": 0.08,
    "steps": {
-    "fr": "Pente pour z = 2 : 30 mV par décade. Facteur 10^(0,2/30) = 1,0155 ⇒ 1,2 × 0,0155 ≈ 0,019 mmol/L.",
-    "en": "Slope for z = 2: 30 mV per decade. Factor 10^(0.2/30) = 1.0155 ⇒ 1.2 × 0.0155 ≈ 0.019 mmol/L.",
-    "de": "Steigung für z = 2: 30 mV pro Dekade. Faktor 10^(0,2/30) = 1,0155 ⇒ 1,2 × 0,0155 ≈ 0,019 mmol/L."
+    "fr": "Pente pour z = 2 : 30 mV par décade. Facteur 10^({e}/30) = {=10^(e/30)} ⇒ {c} × {=10^(e/30)-1} ≈ {=c*(10^(e/30)-1)} mmol/L.",
+    "en": "Slope for z = 2: 30 mV per decade. Factor 10^({e}/30) = {=10^(e/30)} ⇒ {c} × {=10^(e/30)-1} ≈ {=c*(10^(e/30)-1)} mmol/L.",
+    "de": "Steigung für z = 2: 30 mV pro Dekade. Faktor 10^({e}/30) = {=10^(e/30)} ⇒ {c} × {=10^(e/30)-1} ≈ {=c*(10^(e/30)-1)} mmol/L."
    },
    "explain": {
-    "fr": "Un ion divalent donne une pente deux fois plus faible : à erreur de tension égale, l’erreur relative est doublée (≈ 1,5 % ici). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
-    "en": "A divalent ion gives a slope half as steep: for the same voltage error, the relative error is doubled (≈ 1.5 % here). Answer computed from this exercise’s own values (no worked answer in the book).",
-    "de": "Ein zweiwertiges Ion ergibt eine halb so steile Steigung: Bei gleichem Spannungsfehler verdoppelt sich der relative Fehler (hier ≈ 1,5 %). Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+    "fr": "Un ion divalent donne une pente deux fois plus faible : à erreur de tension égale, l’erreur relative est doublée (≈ {=100*(10^(e/30)-1)|1} % ici). Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "A divalent ion gives a slope half as steep: for the same voltage error, the relative error is doubled (≈ {=100*(10^(e/30)-1)|1} % here). Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Ein zweiwertiges Ion ergibt eine halb so steile Steigung: Bei gleichem Spannungsfehler verdoppelt sich der relative Fehler (hier ≈ {=100*(10^(e/30)-1)|1} %). Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0055",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "e": {
+      "v": 0.2,
+      "min": 0.1,
+      "max": 0.5,
+      "step": 0.1,
+      "dp": 1
+     },
+     "c": {
+      "v": 1.2,
+      "min": 0.8,
+      "max": 1.5,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "c*(10^(e/30)-1)"
+   }
   },
   {
    "chapter": {
@@ -5932,17 +6175,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Électrode à CO₂ : la solution interne contient 20 mmol/L de bicarbonate ; son pH mesuré vaut 7,20. Quelle est la concentration de CO₂ dissous (mmol/L) ? (pK = 6,1)",
-    "en": "CO₂ electrode: the internal solution contains 20 mmol/L bicarbonate; its measured pH is 7.20. What is the dissolved CO₂ concentration (mmol/L)? (pK = 6.1)",
-    "de": "CO₂-Elektrode: Die Innenlösung enthält 20 mmol/L Hydrogencarbonat; ihr gemessener pH beträgt 7,20. Wie hoch ist die Konzentration an gelöstem CO₂ (mmol/L)? (pK = 6,1)"
+    "fr": "Électrode à CO₂ : la solution interne contient {H} mmol/L de bicarbonate ; son pH mesuré vaut {pH}. Quelle est la concentration de CO₂ dissous (mmol/L) ? (pK = 6,1)",
+    "en": "CO₂ electrode: the internal solution contains {H} mmol/L bicarbonate; its measured pH is {pH}. What is the dissolved CO₂ concentration (mmol/L)? (pK = 6.1)",
+    "de": "CO₂-Elektrode: Die Innenlösung enthält {H} mmol/L Hydrogencarbonat; ihr gemessener pH beträgt {pH}. Wie hoch ist die Konzentration an gelöstem CO₂ (mmol/L)? (pK = 6,1)"
    },
    "answer": 1.59,
    "unit": "mmol/L",
    "tol": 0.02,
    "steps": {
-    "fr": "7,20 = 6,1 + log10(20/c) ⇒ log10(20/c) = 1,1 ⇒ c = 20/12,6 ≈ 1,59 mmol/L.",
-    "en": "7.20 = 6.1 + log10(20/c) ⇒ log10(20/c) = 1.1 ⇒ c = 20/12.6 ≈ 1.59 mmol/L.",
-    "de": "7,20 = 6,1 + log10(20/c) ⇒ log10(20/c) = 1,1 ⇒ c = 20/12,6 ≈ 1,59 mmol/L."
+    "fr": "{pH} = 6,1 + log10({H}/c) ⇒ log10({H}/c) = {=pH-6.1} ⇒ c = {H}/{=10^(pH-6.1)} ≈ {=H/10^(pH-6.1)} mmol/L.",
+    "en": "{pH} = 6.1 + log10({H}/c) ⇒ log10({H}/c) = {=pH-6.1} ⇒ c = {H}/{=10^(pH-6.1)} ≈ {=H/10^(pH-6.1)} mmol/L.",
+    "de": "{pH} = 6,1 + log10({H}/c) ⇒ log10({H}/c) = {=pH-6.1} ⇒ c = {H}/{=10^(pH-6.1)} ≈ {=H/10^(pH-6.1)} mmol/L."
    },
    "explain": {
     "fr": "Le CO₂ traverse le téflon jusqu’à égalité de concentration ; il acidifie la solution interne de bicarbonate, dont le pH renseigne sur le CO₂ (et donc la PCO₂) de l’échantillon. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
@@ -5951,7 +6194,25 @@
    },
    "id": "biophysique-06-0056",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "H": {
+      "v": 20,
+      "min": 10,
+      "max": 30,
+      "step": 1
+     },
+     "pH": {
+      "v": 7.2,
+      "min": 6.8,
+      "max": 7.6,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "H/10^(pH-6.1)"
+   }
   },
   {
    "chapter": {
@@ -6144,26 +6405,43 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Deux compartiments de même volume fixe contiennent du KCl à 120 mmol/kg. On ajoute côté 1 une protéine à 1,5 mmol/kg, de valence −12, totalement dissociée (contre-ions K⁺). Quelle est la différence d’osmolalité Osm1 − Osm2 à l’équilibre (mOsm/kg) ?",
-    "en": "Two compartments of equal fixed volume contain KCl at 120 mmol/kg. A protein at 1.5 mmol/kg, valence −12, fully dissociated (K⁺ counter-ions), is added to side 1. What is the osmolality difference Osm1 − Osm2 at equilibrium (mOsm/kg)?",
-    "de": "Zwei Kompartimente gleichen, festen Volumens enthalten KCl mit 120 mmol/kg. Auf Seite 1 kommt ein Protein mit 1,5 mmol/kg, Wertigkeit −12, vollständig dissoziiert (Gegenionen K⁺). Wie groß ist die Osmolalitätsdifferenz Osm1 − Osm2 im Gleichgewicht (mOsm/kg)?"
+    "fr": "Deux compartiments de même volume fixe contiennent du KCl à {c} mmol/kg. On ajoute côté 1 une protéine à 1,5 mmol/kg, de valence −{z}, totalement dissociée (contre-ions K⁺). Quelle est la différence d’osmolalité Osm1 − Osm2 à l’équilibre (mOsm/kg) ?",
+    "en": "Two compartments of equal fixed volume contain KCl at {c} mmol/kg. A protein at 1.5 mmol/kg, valence −{z}, fully dissociated (K⁺ counter-ions), is added to side 1. What is the osmolality difference Osm1 − Osm2 at equilibrium (mOsm/kg)?",
+    "de": "Zwei Kompartimente gleichen, festen Volumens enthalten KCl mit {c} mmol/kg. Auf Seite 1 kommt ein Protein mit 1,5 mmol/kg, Wertigkeit −{z}, vollständig dissoziiert (Gegenionen K⁺). Wie groß ist die Osmolalitätsdifferenz Osm1 − Osm2 im Gleichgewicht (mOsm/kg)?"
    },
    "answer": 2.15,
    "unit": "mOsm/kg",
    "tol": 0.03,
    "steps": {
-    "fr": "z*c0 = 18 ; x = 18 × 120/(18 + 480) ≈ 4,34. Côté 1 : K⁺ = 120 + 18 − 4,34 = 133,66 ; Cl⁻ = 115,66 ; protéine 1,5 → 250,82. Côté 2 : 2 × 124,34 = 248,67. Différence ≈ 2,15 mOsm/kg.",
-    "en": "z*c0 = 18; x = 18 × 120/(18 + 480) ≈ 4.34. Side 1: K⁺ = 120 + 18 − 4.34 = 133.66; Cl⁻ = 115.66; protein 1.5 → 250.82. Side 2: 2 × 124.34 = 248.67. Difference ≈ 2.15 mOsm/kg.",
-    "de": "z*c0 = 18; x = 18 × 120/(18 + 480) ≈ 4,34. Seite 1: K⁺ = 120 + 18 − 4,34 = 133,66; Cl⁻ = 115,66; Protein 1,5 → 250,82. Seite 2: 2 × 124,34 = 248,67. Differenz ≈ 2,15 mOsm/kg."
+    "fr": "z*c0 = {=1.5*z} ; x = {=1.5*z} × {c}/({=1.5*z} + {=4*c}) ≈ {=(z*1.5*c/(z*1.5+4*c))}. Côté 1 : K⁺ = {c} + {=1.5*z} − {=(z*1.5*c/(z*1.5+4*c))} = {=c+z*1.5-(z*1.5*c/(z*1.5+4*c))} ; Cl⁻ = {=c-(z*1.5*c/(z*1.5+4*c))} ; protéine 1,5 → {=(c+z*1.5-(z*1.5*c/(z*1.5+4*c)))+(c-(z*1.5*c/(z*1.5+4*c)))+1.5}. Côté 2 : 2 × {=c+(z*1.5*c/(z*1.5+4*c))} = {=2*(c+(z*1.5*c/(z*1.5+4*c)))}. Différence ≈ {=(c+z*1.5-(z*1.5*c/(z*1.5+4*c)))+(c-(z*1.5*c/(z*1.5+4*c)))+1.5-2*(c+(z*1.5*c/(z*1.5+4*c)))} mOsm/kg.",
+    "en": "z*c0 = {=1.5*z}; x = {=1.5*z} × {c}/({=1.5*z} + {=4*c}) ≈ {=(z*1.5*c/(z*1.5+4*c))}. Side 1: K⁺ = {c} + {=1.5*z} − {=(z*1.5*c/(z*1.5+4*c))} = {=c+z*1.5-(z*1.5*c/(z*1.5+4*c))}; Cl⁻ = {=c-(z*1.5*c/(z*1.5+4*c))}; protein 1.5 → {=(c+z*1.5-(z*1.5*c/(z*1.5+4*c)))+(c-(z*1.5*c/(z*1.5+4*c)))+1.5}. Side 2: 2 × {=c+(z*1.5*c/(z*1.5+4*c))} = {=2*(c+(z*1.5*c/(z*1.5+4*c)))}. Difference ≈ {=(c+z*1.5-(z*1.5*c/(z*1.5+4*c)))+(c-(z*1.5*c/(z*1.5+4*c)))+1.5-2*(c+(z*1.5*c/(z*1.5+4*c)))} mOsm/kg.",
+    "de": "z*c0 = {=1.5*z}; x = {=1.5*z} × {c}/({=1.5*z} + {=4*c}) ≈ {=(z*1.5*c/(z*1.5+4*c))}. Seite 1: K⁺ = {c} + {=1.5*z} − {=(z*1.5*c/(z*1.5+4*c))} = {=c+z*1.5-(z*1.5*c/(z*1.5+4*c))}; Cl⁻ = {=c-(z*1.5*c/(z*1.5+4*c))}; Protein 1,5 → {=(c+z*1.5-(z*1.5*c/(z*1.5+4*c)))+(c-(z*1.5*c/(z*1.5+4*c)))+1.5}. Seite 2: 2 × {=c+(z*1.5*c/(z*1.5+4*c))} = {=2*(c+(z*1.5*c/(z*1.5+4*c)))}. Differenz ≈ {=(c+z*1.5-(z*1.5*c/(z*1.5+4*c)))+(c-(z*1.5*c/(z*1.5+4*c)))+1.5-2*(c+(z*1.5*c/(z*1.5+4*c)))} mOsm/kg."
    },
    "explain": {
-    "fr": "Le résultat se situe entre c0 = 1,5 (protéine neutre) et (z* + 1)c0 = 19,5 (sans ions diffusibles), tout près de c0 : les ions diffusibles abondants écrasent le supplément osmotique de l’effet Donnan. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
-    "en": "The result lies between c0 = 1.5 (neutral protein) and (z* + 1)c0 = 19.5 (no diffusible ions), very close to c0: abundant diffusible ions flatten the osmotic surplus of the Donnan effect. Answer computed from this exercise’s own values (no worked answer in the book).",
-    "de": "Das Ergebnis liegt zwischen c0 = 1,5 (neutrales Protein) und (z* + 1)c0 = 19,5 (ohne diffusible Ionen), sehr nahe an c0: Reichlich diffusible Ionen drücken den osmotischen Zuschlag des Donnan-Effekts. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
+    "fr": "Le résultat se situe entre c0 = 1,5 (protéine neutre) et (z* + 1)c0 = {=(z+1)*1.5} (sans ions diffusibles), tout près de c0 : les ions diffusibles abondants écrasent le supplément osmotique de l’effet Donnan. Réponse calculée avec des valeurs propres à l’exercice (pas de corrigé dans le livre).",
+    "en": "The result lies between c0 = 1.5 (neutral protein) and (z* + 1)c0 = {=(z+1)*1.5} (no diffusible ions), very close to c0: abundant diffusible ions flatten the osmotic surplus of the Donnan effect. Answer computed from this exercise’s own values (no worked answer in the book).",
+    "de": "Das Ergebnis liegt zwischen c0 = 1,5 (neutrales Protein) und (z* + 1)c0 = {=(z+1)*1.5} (ohne diffusible Ionen), sehr nahe an c0: Reichlich diffusible Ionen drücken den osmotischen Zuschlag des Donnan-Effekts. Antwort mit eigenen Werten der Aufgabe berechnet (keine Lösung im Buch)."
    },
    "id": "biophysique-06-0060",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 120,
+      "min": 80,
+      "max": 160,
+      "step": 10
+     },
+     "z": {
+      "v": 12,
+      "min": 6,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "(c+z*1.5-(z*1.5*c/(z*1.5+4*c)))+(c-(z*1.5*c/(z*1.5+4*c)))+1.5-2*(c+(z*1.5*c/(z*1.5+4*c)))"
+   }
   },
   {
    "chapter": {

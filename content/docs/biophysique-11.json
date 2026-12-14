@@ -3230,17 +3230,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Calculez la longueur d’onde (en m) d’un son pur de 4 000 Hz dans l’air (C = 340 m/s).",
-    "en": "Calculate the wavelength (in m) of a 4000 Hz pure tone in air (C = 340 m/s).",
-    "de": "Berechnen Sie die Wellenlänge (in m) eines reinen 4000-Hz-Tons in Luft (C = 340 m/s)."
+    "fr": "Calculez la longueur d’onde (en m) d’un son pur de {f} Hz dans l’air (C = 340 m/s).",
+    "en": "Calculate the wavelength (in m) of a {f} Hz pure tone in air (C = 340 m/s).",
+    "de": "Berechnen Sie die Wellenlänge (in m) eines reinen {f}-Hz-Tons in Luft (C = 340 m/s)."
    },
    "answer": 0.085,
    "unit": "m",
    "tol": 0.02,
    "steps": {
-    "fr": "λ = C/ν = 340/4 000 = 0,085 m (8,5 cm).",
-    "en": "λ = C/ν = 340/4000 = 0.085 m (8.5 cm).",
-    "de": "λ = C/ν = 340/4000 = 0,085 m (8,5 cm)."
+    "fr": "λ = C/ν = 340/{f} = {=340/f} m ({=34000/f} cm).",
+    "en": "λ = C/ν = 340/{f} = {=340/f} m ({=34000/f} cm).",
+    "de": "λ = C/ν = 340/{f} = {=340/f} m ({=34000/f} cm)."
    },
    "id": "biophysique-11-0004",
    "chapter": {
@@ -3255,7 +3255,18 @@
     "en": "High tones have wavelengths of a few centimetres, smaller than the head. Original numerical example, computed result (no correction in the book).",
     "de": "Hohe Töne haben Wellenlängen von wenigen Zentimetern, kleiner als der Kopf. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 4000,
+      "min": 2000,
+      "max": 10000,
+      "step": 100
+     }
+    },
+    "expr": "340/f"
+   }
   },
   {
    "type": "qcm",
@@ -3340,17 +3351,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Un tissu a une masse volumique de 1 050 kg/m³ et une célérité de 1 540 m/s. Quelle est son impédance acoustique, en millions de rayls (10⁶ kg·m⁻²·s⁻¹) ?",
-    "en": "A tissue has a density of 1050 kg/m³ and a celerity of 1540 m/s. What is its acoustic impedance, in millions of rayls (10⁶ kg·m⁻²·s⁻¹)?",
-    "de": "Ein Gewebe hat eine Dichte von 1050 kg/m³ und eine Schallgeschwindigkeit von 1540 m/s. Wie groß ist seine akustische Impedanz in Millionen Rayl (10⁶ kg·m⁻²·s⁻¹)?"
+    "fr": "Un tissu a une masse volumique de {r} kg/m³ et une célérité de {C} m/s. Quelle est son impédance acoustique, en millions de rayls (10⁶ kg·m⁻²·s⁻¹) ?",
+    "en": "A tissue has a density of {r} kg/m³ and a celerity of {C} m/s. What is its acoustic impedance, in millions of rayls (10⁶ kg·m⁻²·s⁻¹)?",
+    "de": "Ein Gewebe hat eine Dichte von {r} kg/m³ und eine Schallgeschwindigkeit von {C} m/s. Wie groß ist seine akustische Impedanz in Millionen Rayl (10⁶ kg·m⁻²·s⁻¹)?"
    },
    "answer": 1.617,
    "unit": "×10⁶ rayl",
    "tol": 0.02,
    "steps": {
-    "fr": "Z = ρC = 1 050 × 1 540 = 1,617 × 10⁶ kg·m⁻²·s⁻¹.",
-    "en": "Z = ρC = 1050 × 1540 = 1.617 × 10⁶ kg·m⁻²·s⁻¹.",
-    "de": "Z = ρC = 1050 × 1540 = 1,617 × 10⁶ kg·m⁻²·s⁻¹."
+    "fr": "Z = ρC = {r} × {C} = {=r*C/10^6} × 10⁶ kg·m⁻²·s⁻¹.",
+    "en": "Z = ρC = {r} × {C} = {=r*C/10^6} × 10⁶ kg·m⁻²·s⁻¹.",
+    "de": "Z = ρC = {r} × {C} = {=r*C/10^6} × 10⁶ kg·m⁻²·s⁻¹."
    },
    "id": "biophysique-11-0006",
    "chapter": {
@@ -3365,7 +3376,24 @@
     "en": "Typical value for soft tissue, close to water. Original numerical example, computed result (no correction in the book).",
     "de": "Typischer Wert für Weichgewebe, nahe Wasser. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "r": {
+      "v": 1050,
+      "min": 900,
+      "max": 1100,
+      "step": 10
+     },
+     "C": {
+      "v": 1540,
+      "min": 1400,
+      "max": 1650,
+      "step": 10
+     }
+    },
+    "expr": "r*C/10^6"
+   }
   },
   {
    "type": "tf",
@@ -3440,17 +3468,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Quel est le niveau d’intensité sonore (en dB) d’un son d’intensité 5 × 10⁻⁷ W·m⁻² ?",
-    "en": "What is the sound intensity level (in dB) of a sound of intensity 5 × 10⁻⁷ W·m⁻²?",
-    "de": "Wie groß ist der Schallintensitätspegel (in dB) eines Tons der Intensität 5 × 10⁻⁷ W·m⁻²?"
+    "fr": "Quel est le niveau d’intensité sonore (en dB) d’un son d’intensité {I} × 10⁻⁷ W·m⁻² ?",
+    "en": "What is the sound intensity level (in dB) of a sound of intensity {I} × 10⁻⁷ W·m⁻²?",
+    "de": "Wie groß ist der Schallintensitätspegel (in dB) eines Tons der Intensität {I} × 10⁻⁷ W·m⁻²?"
    },
    "answer": 57,
    "unit": "dB",
    "tol": 0.01,
    "steps": {
-    "fr": "S = 10 log(5 × 10⁻⁷ / 10⁻¹²) = 10 log(5 × 10⁵) = 10 × 5,70 = 57 dB.",
-    "en": "S = 10 log(5 × 10⁻⁷ / 10⁻¹²) = 10 log(5 × 10⁵) = 10 × 5.70 = 57 dB.",
-    "de": "S = 10 log(5 × 10⁻⁷ / 10⁻¹²) = 10 log(5 × 10⁵) = 10 × 5,70 = 57 dB."
+    "fr": "S = 10 log({I} × 10⁻⁷ / 10⁻¹²) = 10 log({I} × 10⁵) = 10 × {=log(I*10^5)} = {=10*log(I*10^5)} dB.",
+    "en": "S = 10 log({I} × 10⁻⁷ / 10⁻¹²) = 10 log({I} × 10⁵) = 10 × {=log(I*10^5)} = {=10*log(I*10^5)} dB.",
+    "de": "S = 10 log({I} × 10⁻⁷ / 10⁻¹²) = 10 log({I} × 10⁵) = 10 × {=log(I*10^5)} = {=10*log(I*10^5)} dB."
    },
    "id": "biophysique-11-0009",
    "chapter": {
@@ -3465,22 +3493,33 @@
     "en": "I₀ = 10⁻¹² W·m⁻²; decimal logarithm. Original numerical example, computed result (no correction in the book).",
     "de": "I₀ = 10⁻¹² W·m⁻²; dekadischer Logarithmus. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 5,
+      "min": 1,
+      "max": 9,
+      "step": 1
+     }
+    },
+    "expr": "10*log(I*10^5)"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Un haut-parleur produit 50 dB à votre place. On en allume 8 identiques. Quel niveau (en dB) obtient-on ?",
-    "en": "One loudspeaker produces 50 dB at your seat. Eight identical ones are switched on. What level (in dB) results?",
-    "de": "Ein Lautsprecher erzeugt an Ihrem Platz 50 dB. Acht gleiche werden eingeschaltet. Welcher Pegel (in dB) ergibt sich?"
+    "fr": "Un haut-parleur produit {S_} dB à votre place. On en allume {n} identiques. Quel niveau (en dB) obtient-on ?",
+    "en": "One loudspeaker produces {S_} dB at your seat. {n} identical ones are switched on. What level (in dB) results?",
+    "de": "Ein Lautsprecher erzeugt an Ihrem Platz {S_} dB. {n} gleiche werden eingeschaltet. Welcher Pegel (in dB) ergibt sich?"
    },
    "answer": 59,
    "unit": "dB",
    "tol": 0.01,
    "steps": {
-    "fr": "Les intensités s’additionnent : S = 50 + 10 log 8 = 50 + 9,03 ≈ 59 dB.",
-    "en": "Intensities add: S = 50 + 10 log 8 = 50 + 9.03 ≈ 59 dB.",
-    "de": "Intensitäten addieren sich: S = 50 + 10 log 8 = 50 + 9,03 ≈ 59 dB."
+    "fr": "Les intensités s’additionnent : S = {S_} + 10 log {n} = {S_} + {=10*log(n)} ≈ {=S_+10*log(n)} dB.",
+    "en": "Intensities add: S = {S_} + 10 log {n} = {S_} + {=10*log(n)} ≈ {=S_+10*log(n)} dB.",
+    "de": "Intensitäten addieren sich: S = {S_} + 10 log {n} = {S_} + {=10*log(n)} ≈ {=S_+10*log(n)} dB."
    },
    "id": "biophysique-11-0010",
    "chapter": {
@@ -3491,26 +3530,44 @@
    "level": 2,
    "source": "gen",
    "explain": {
-    "fr": "On n’additionne jamais les dB eux-mêmes (8 × 50 = 400 dB serait absurde). Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
-    "en": "Never add the dB themselves (8 × 50 = 400 dB would be absurd). Original numerical example, computed result (no correction in the book).",
-    "de": "Niemals die dB selbst addieren (8 × 50 = 400 dB wäre absurd). Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
+    "fr": "On n’additionne jamais les dB eux-mêmes ({n} × {S_} = {=n*S_} dB serait absurde). Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "Never add the dB themselves ({n} × {S_} = {=n*S_} dB would be absurd). Original numerical example, computed result (no correction in the book).",
+    "de": "Niemals die dB selbst addieren ({n} × {S_} = {=n*S_} dB wäre absurd). Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "S_": {
+      "v": 50,
+      "min": 30,
+      "max": 90,
+      "step": 1
+     },
+     "n": {
+      "v": 8,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "S_+10*log(n)",
+    "if": "n*S_-200"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Une sirène donne 90 dB à 20 m. En ne tenant compte que de la distance (intensité en 1/d²), quel niveau (dB) mesure-t-on à 200 m ?",
-    "en": "A siren gives 90 dB at 20 m. Considering only distance (intensity as 1/d²), what level (dB) is measured at 200 m?",
-    "de": "Eine Sirene erzeugt 90 dB in 20 m. Nur die Entfernung berücksichtigt (Intensität ∝ 1/d²): welcher Pegel (dB) in 200 m?"
+    "fr": "Une sirène donne {S_} dB à {d1} m. En ne tenant compte que de la distance (intensité en 1/d²), quel niveau (dB) mesure-t-on à {d2} m ?",
+    "en": "A siren gives {S_} dB at {d1} m. Considering only distance (intensity as 1/d²), what level (dB) is measured at {d2} m?",
+    "de": "Eine Sirene erzeugt {S_} dB in {d1} m. Nur die Entfernung berücksichtigt (Intensität ∝ 1/d²): welcher Pegel (dB) in {d2} m?"
    },
    "answer": 70,
    "unit": "dB",
    "tol": 0.01,
    "steps": {
-    "fr": "Distance × 10 → intensité ÷ 100 → −20 log 10 = −20 dB : 90 − 20 = 70 dB.",
-    "en": "Distance × 10 → intensity ÷ 100 → −20 log 10 = −20 dB: 90 − 20 = 70 dB.",
-    "de": "Entfernung × 10 → Intensität ÷ 100 → −20 log 10 = −20 dB: 90 − 20 = 70 dB."
+    "fr": "Distance × {=d2/d1} → intensité ÷ {=(d2/d1)^2} → −20 log {=d2/d1} = −{=20*log(d2/d1)} dB : {S_} − {=20*log(d2/d1)} = {=S_-20*log(d2/d1)} dB.",
+    "en": "Distance × {=d2/d1} → intensity ÷ {=(d2/d1)^2} → −20 log {=d2/d1} = −{=20*log(d2/d1)} dB: {S_} − {=20*log(d2/d1)} = {=S_-20*log(d2/d1)} dB.",
+    "de": "Entfernung × {=d2/d1} → Intensität ÷ {=(d2/d1)^2} → −20 log {=d2/d1} = −{=20*log(d2/d1)} dB: {S_} − {=20*log(d2/d1)} = {=S_-20*log(d2/d1)} dB."
    },
    "id": "biophysique-11-0011",
    "chapter": {
@@ -3525,22 +3582,46 @@
     "en": "Each doubling of distance removes about 6 dB. Original numerical example, computed result (no correction in the book).",
     "de": "Jede Verdopplung der Entfernung kostet etwa 6 dB. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "S_": {
+      "v": 90,
+      "min": 60,
+      "max": 120,
+      "step": 1
+     },
+     "d1": {
+      "v": 20,
+      "min": 10,
+      "max": 50,
+      "step": 5
+     },
+     "d2": {
+      "v": 200,
+      "min": 100,
+      "max": 500,
+      "step": 50
+     }
+    },
+    "expr": "S_-20*log(d2/d1)",
+    "if": "d2-d1"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Dans l’air (Z = 415 rayls), quelle est l’amplitude de pression p (en Pa) d’un son pur d’intensité 10⁻⁴ W·m⁻² ?",
-    "en": "In air (Z = 415 rayls), what is the pressure amplitude p (in Pa) of a pure tone of intensity 10⁻⁴ W·m⁻²?",
-    "de": "In Luft (Z = 415 Rayl): Wie groß ist die Druckamplitude p (in Pa) eines reinen Tons der Intensität 10⁻⁴ W·m⁻²?"
+    "fr": "Dans l’air (Z = 415 rayls), quelle est l’amplitude de pression p (en Pa) d’un son pur d’intensité {m} × 10⁻⁴ W·m⁻² ?",
+    "en": "In air (Z = 415 rayls), what is the pressure amplitude p (in Pa) of a pure tone of intensity {m} × 10⁻⁴ W·m⁻²?",
+    "de": "In Luft (Z = 415 Rayl): Wie groß ist die Druckamplitude p (in Pa) eines reinen Tons der Intensität {m} × 10⁻⁴ W·m⁻²?"
    },
    "answer": 0.288,
    "unit": "Pa",
    "tol": 0.03,
    "steps": {
-    "fr": "I = p²/2Z → p = √(2ZI) = √(2 × 415 × 10⁻⁴) = √0,083 ≈ 0,29 Pa.",
-    "en": "I = p²/2Z → p = √(2ZI) = √(2 × 415 × 10⁻⁴) = √0.083 ≈ 0.29 Pa.",
-    "de": "I = p²/2Z → p = √(2ZI) = √(2 × 415 × 10⁻⁴) = √0,083 ≈ 0,29 Pa."
+    "fr": "I = p²/2Z → p = √(2ZI) = √(2 × 415 × {m} × 10⁻⁴) = √{=0.083*m} ≈ {=sqrt(0.083*m)} Pa.",
+    "en": "I = p²/2Z → p = √(2ZI) = √(2 × 415 × {m} × 10⁻⁴) = √{=0.083*m} ≈ {=sqrt(0.083*m)} Pa.",
+    "de": "I = p²/2Z → p = √(2ZI) = √(2 × 415 × {m} × 10⁻⁴) = √{=0.083*m} ≈ {=sqrt(0.083*m)} Pa."
    },
    "id": "biophysique-11-0012",
    "chapter": {
@@ -3551,26 +3632,37 @@
    "level": 3,
    "source": "gen",
    "explain": {
-    "fr": "Un son de 80 dB correspond donc à une surpression d’à peine 0,3 Pa. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
-    "en": "An 80 dB sound thus corresponds to an excess pressure of barely 0.3 Pa. Original numerical example, computed result (no correction in the book).",
-    "de": "Ein 80-dB-Ton entspricht also einem Überdruck von kaum 0,3 Pa. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
+    "fr": "Un son de {=80+10*log(m)|0} dB correspond donc à une surpression d’à peine {=sqrt(0.083*m)|2} Pa. Exemple numérique original, résultat calculé (pas de corrigé dans le livre).",
+    "en": "An {=80+10*log(m)|0} dB sound thus corresponds to an excess pressure of barely {=sqrt(0.083*m)|2} Pa. Original numerical example, computed result (no correction in the book).",
+    "de": "Ein {=80+10*log(m)|0}-dB-Ton entspricht also einem Überdruck von kaum {=sqrt(0.083*m)|2} Pa. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "m": {
+      "v": 1,
+      "min": 1,
+      "max": 9,
+      "step": 1
+     }
+    },
+    "expr": "sqrt(0.083*m)"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Deux sons purs de même intensité dans l’air ont pour fréquences 200 Hz et 2 000 Hz. Combien de fois l’amplitude de déplacement du son grave est-elle plus grande ?",
-    "en": "Two pure tones of equal intensity in air have frequencies 200 Hz and 2000 Hz. How many times larger is the displacement amplitude of the low tone?",
-    "de": "Zwei gleich intensive reine Töne in Luft haben 200 Hz und 2000 Hz. Wievielmal größer ist die Auslenkungsamplitude des tiefen Tons?"
+    "fr": "Deux sons purs de même intensité dans l’air ont pour fréquences {a} Hz et {b} Hz. Combien de fois l’amplitude de déplacement du son grave est-elle plus grande ?",
+    "en": "Two pure tones of equal intensity in air have frequencies {a} Hz and {b} Hz. How many times larger is the displacement amplitude of the low tone?",
+    "de": "Zwei gleich intensive reine Töne in Luft haben {a} Hz und {b} Hz. Wievielmal größer ist die Auslenkungsamplitude des tiefen Tons?"
    },
    "answer": 10,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "I = 2π²ν²a²Z : à I et Z fixés, a ∝ 1/ν ; 2 000/200 = 10.",
-    "en": "I = 2π²ν²a²Z: at fixed I and Z, a ∝ 1/ν; 2000/200 = 10.",
-    "de": "I = 2π²ν²a²Z: bei festem I und Z gilt a ∝ 1/ν; 2000/200 = 10."
+    "fr": "I = 2π²ν²a²Z : à I et Z fixés, a ∝ 1/ν ; {b}/{a} = {=b/a}.",
+    "en": "I = 2π²ν²a²Z: at fixed I and Z, a ∝ 1/ν; {b}/{a} = {=b/a}.",
+    "de": "I = 2π²ν²a²Z: bei festem I und Z gilt a ∝ 1/ν; {b}/{a} = {=b/a}."
    },
    "id": "biophysique-11-0013",
    "chapter": {
@@ -3585,7 +3677,25 @@
     "en": "That is why low tones require large movements (woofers, conductive deafness). Original numerical example, computed result (no correction in the book).",
     "de": "Deshalb brauchen tiefe Töne große Bewegungen (Tieftöner, Schallleitungsstörung). Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 200,
+      "min": 50,
+      "max": 500,
+      "step": 10
+     },
+     "b": {
+      "v": 2000,
+      "min": 500,
+      "max": 10000,
+      "step": 100
+     }
+    },
+    "expr": "b/a",
+    "if": "b-2*a"
+   }
   },
   {
    "type": "match",
@@ -3741,17 +3851,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Quel intervalle (en savarts) sépare deux sons de 300 Hz et 450 Hz ?",
-    "en": "What interval (in savarts) separates two sounds of 300 Hz and 450 Hz?",
-    "de": "Welches Intervall (in Savart) trennt zwei Töne von 300 Hz und 450 Hz?"
+    "fr": "Quel intervalle (en savarts) sépare deux sons de {a} Hz et {=1.5*a} Hz ?",
+    "en": "What interval (in savarts) separates two sounds of {a} Hz and {=1.5*a} Hz?",
+    "de": "Welches Intervall (in Savart) trennt zwei Töne von {a} Hz und {=1.5*a} Hz?"
    },
    "answer": 176,
    "unit": "σ",
    "tol": 0.01,
    "steps": {
-    "fr": "ΔH = 1 000 × log(450/300) = 1 000 × log 1,5 = 1 000 × 0,176 = 176 σ (une quinte juste).",
-    "en": "ΔH = 1000 × log(450/300) = 1000 × log 1.5 = 1000 × 0.176 = 176 σ (a just fifth).",
-    "de": "ΔH = 1000 × log(450/300) = 1000 × log 1,5 = 1000 × 0,176 = 176 σ (eine reine Quinte)."
+    "fr": "ΔH = 1 000 × log({=1.5*a}/{a}) = 1 000 × log 1,5 = 1 000 × 0,176 = 176 σ (une quinte juste).",
+    "en": "ΔH = 1000 × log({=1.5*a}/{a}) = 1000 × log 1.5 = 1000 × 0.176 = 176 σ (a just fifth).",
+    "de": "ΔH = 1000 × log({=1.5*a}/{a}) = 1000 × log 1,5 = 1000 × 0,176 = 176 σ (eine reine Quinte)."
    },
    "id": "biophysique-11-0016",
    "chapter": {
@@ -3766,22 +3876,33 @@
     "en": "Only the frequency ratio matters. Original numerical example, computed result (no correction in the book).",
     "de": "Nur das Frequenzverhältnis zählt. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 300,
+      "min": 100,
+      "max": 800,
+      "step": 20
+     }
+    },
+    "expr": "1000*log(1.5)"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "En tempérament égal, quelle est la fréquence (Hz) de la note située 3 demi-tons au-dessus d’un la à 440 Hz ?",
-    "en": "In equal temperament, what is the frequency (Hz) of the note 3 semitones above an A at 440 Hz?",
-    "de": "In gleichstufiger Stimmung: Welche Frequenz (Hz) hat der Ton 3 Halbtöne über einem A mit 440 Hz?"
+    "fr": "En tempérament égal, quelle est la fréquence (Hz) de la note située {n} demi-tons au-dessus d’un la à 440 Hz ?",
+    "en": "In equal temperament, what is the frequency (Hz) of the note {n} semitones above an A at 440 Hz?",
+    "de": "In gleichstufiger Stimmung: Welche Frequenz (Hz) hat der Ton {n} Halbtöne über einem A mit 440 Hz?"
    },
    "answer": 523.3,
    "unit": "Hz",
    "tol": 0.005,
    "steps": {
-    "fr": "f = 440 × ζ³ avec ζ = 2^(1/12) ≈ 1,0595 : 440 × 1,1892 ≈ 523,3 Hz.",
-    "en": "f = 440 × ζ³ with ζ = 2^(1/12) ≈ 1.0595: 440 × 1.1892 ≈ 523.3 Hz.",
-    "de": "f = 440 × ζ³ mit ζ = 2^(1/12) ≈ 1,0595: 440 × 1,1892 ≈ 523,3 Hz."
+    "fr": "f = 440 × ζ^{n} avec ζ = 2^(1/12) ≈ 1,0595 : 440 × {=2^(n/12)} ≈ {=440*2^(n/12)} Hz.",
+    "en": "f = 440 × ζ^{n} with ζ = 2^(1/12) ≈ 1.0595: 440 × {=2^(n/12)} ≈ {=440*2^(n/12)} Hz.",
+    "de": "f = 440 × ζ^{n} mit ζ = 2^(1/12) ≈ 1,0595: 440 × {=2^(n/12)} ≈ {=440*2^(n/12)} Hz."
    },
    "id": "biophysique-11-0017",
    "chapter": {
@@ -3796,7 +3917,18 @@
     "en": "Each semitone multiplies frequency by ζ; 12 semitones double it. Original numerical example, computed result (no correction in the book).",
     "de": "Jeder Halbton multipliziert die Frequenz mit ζ; 12 Halbtöne verdoppeln sie. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 3,
+      "min": 1,
+      "max": 11,
+      "step": 1
+     }
+    },
+    "expr": "440*2^(n/12)"
+   }
   },
   {
    "type": "card",
@@ -4036,17 +4168,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "On joue ensemble deux sons de même intensité, 700 Hz et 705 Hz. Combien de fois par seconde l’intensité perçue s’annule-t-elle ?",
-    "en": "Two sounds of equal intensity, 700 Hz and 705 Hz, are played together. How many times per second does the perceived intensity vanish?",
-    "de": "Zwei gleich laute Töne, 700 Hz und 705 Hz, erklingen zusammen. Wie oft pro Sekunde verschwindet die wahrgenommene Lautstärke?"
+    "fr": "On joue ensemble deux sons de même intensité, {a} Hz et {b} Hz. Combien de fois par seconde l’intensité perçue s’annule-t-elle ?",
+    "en": "Two sounds of equal intensity, {a} Hz and {b} Hz, are played together. How many times per second does the perceived intensity vanish?",
+    "de": "Zwei gleich laute Töne, {a} Hz und {b} Hz, erklingen zusammen. Wie oft pro Sekunde verschwindet die wahrgenommene Lautstärke?"
    },
    "answer": 5,
    "unit": "Hz",
    "tol": 0.01,
    "steps": {
-    "fr": "Fréquence des battements = |f₂ − f₁| = 705 − 700 = 5 Hz ; on entend 702,5 Hz.",
-    "en": "Beat frequency = |f₂ − f₁| = 705 − 700 = 5 Hz; one hears 702.5 Hz.",
-    "de": "Schwebungsfrequenz = |f₂ − f₁| = 705 − 700 = 5 Hz; man hört 702,5 Hz."
+    "fr": "Fréquence des battements = |f₂ − f₁| = {b} − {a} = {=b-a} Hz ; on entend {=(a+b)/2} Hz.",
+    "en": "Beat frequency = |f₂ − f₁| = {b} − {a} = {=b-a} Hz; one hears {=(a+b)/2} Hz.",
+    "de": "Schwebungsfrequenz = |f₂ − f₁| = {b} − {a} = {=b-a} Hz; man hört {=(a+b)/2} Hz."
    },
    "id": "biophysique-11-0023",
    "chapter": {
@@ -4061,7 +4193,25 @@
     "en": "The perceived frequency is the mean, the modulation the difference. Original numerical example, computed result (no correction in the book).",
     "de": "Die wahrgenommene Frequenz ist der Mittelwert, die Modulation die Differenz. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 700,
+      "min": 685,
+      "max": 715,
+      "step": 1
+     },
+     "b": {
+      "v": 705,
+      "min": 686,
+      "max": 725,
+      "step": 1
+     }
+    },
+    "expr": "b-a",
+    "if": "(b-a)*(11-(b-a))"
+   }
   },
   {
    "type": "qcm",
@@ -4372,17 +4522,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Interface air (Z₁ = 420 rayls) / liquide (Z₂ = 1,47 × 10⁶ rayls) sans osselets : quelle atténuation (en dB, valeur positive) subit l’intensité transmise ?",
-    "en": "Air (Z₁ = 420 rayls) / liquid (Z₂ = 1.47 × 10⁶ rayls) interface without ossicles: what attenuation (in dB, positive value) does the transmitted intensity undergo?",
-    "de": "Grenzfläche Luft (Z₁ = 420 Rayl) / Flüssigkeit (Z₂ = 1,47 × 10⁶ Rayl) ohne Gehörknöchelchen: Welche Dämpfung (in dB, positiver Wert) erfährt die durchgelassene Intensität?"
+    "fr": "Interface air (Z₁ = 420 rayls) / liquide (Z₂ = {Z} × 10⁶ rayls) sans osselets : quelle atténuation (en dB, valeur positive) subit l’intensité transmise ?",
+    "en": "Air (Z₁ = 420 rayls) / liquid (Z₂ = {Z} × 10⁶ rayls) interface without ossicles: what attenuation (in dB, positive value) does the transmitted intensity undergo?",
+    "de": "Grenzfläche Luft (Z₁ = 420 Rayl) / Flüssigkeit (Z₂ = {Z} × 10⁶ Rayl) ohne Gehörknöchelchen: Welche Dämpfung (in dB, positiver Wert) erfährt die durchgelassene Intensität?"
    },
    "answer": 29.4,
    "unit": "dB",
    "tol": 0.02,
    "steps": {
-    "fr": "q = 1,47 × 10⁶ / 420 = 3 500 ; I_t/I_i = 4q/(1 + q)² = 14 000/(3 501)² ≈ 1,14 × 10⁻³ ; 10 log(1,14 × 10⁻³) ≈ −29,4 dB.",
-    "en": "q = 1.47 × 10⁶ / 420 = 3500; I_t/I_i = 4q/(1 + q)² = 14,000/(3501)² ≈ 1.14 × 10⁻³; 10 log(1.14 × 10⁻³) ≈ −29.4 dB.",
-    "de": "q = 1,47 × 10⁶ / 420 = 3500; I_t/I_i = 4q/(1 + q)² = 14 000/(3501)² ≈ 1,14 × 10⁻³; 10 log(1,14 × 10⁻³) ≈ −29,4 dB."
+    "fr": "q = {Z} × 10⁶ / 420 = {=(Z*10^6/420)} ; I_t/I_i = 4q/(1 + q)² = {=4*(Z*10^6/420)}/({=1+(Z*10^6/420)})² ≈ {=4*(Z*10^6/420)/(1+(Z*10^6/420))^2} ; 10 log({=4*(Z*10^6/420)/(1+(Z*10^6/420))^2}) ≈ −{=-10*log(4*(Z*10^6/420)/(1+(Z*10^6/420))^2)} dB.",
+    "en": "q = {Z} × 10⁶ / 420 = {=(Z*10^6/420)}; I_t/I_i = 4q/(1 + q)² = {=4*(Z*10^6/420)}/({=1+(Z*10^6/420)})² ≈ {=4*(Z*10^6/420)/(1+(Z*10^6/420))^2}; 10 log({=4*(Z*10^6/420)/(1+(Z*10^6/420))^2}) ≈ −{=-10*log(4*(Z*10^6/420)/(1+(Z*10^6/420))^2)} dB.",
+    "de": "q = {Z} × 10⁶ / 420 = {=(Z*10^6/420)}; I_t/I_i = 4q/(1 + q)² = {=4*(Z*10^6/420)}/({=1+(Z*10^6/420)})² ≈ {=4*(Z*10^6/420)/(1+(Z*10^6/420))^2}; 10 log({=4*(Z*10^6/420)/(1+(Z*10^6/420))^2}) ≈ −{=-10*log(4*(Z*10^6/420)/(1+(Z*10^6/420))^2)} dB."
    },
    "id": "biophysique-11-0028",
    "chapter": {
@@ -4397,22 +4547,34 @@
     "en": "Over 99.8% of the energy would be reflected: hence the matching role of the middle ear. Original numerical example, computed result (no correction in the book).",
     "de": "Über 99,8 % der Energie würden reflektiert: daher die Anpassungsrolle des Mittelohrs. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "Z": {
+      "v": 1.47,
+      "min": 1.2,
+      "max": 1.7,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "-10*log(4*(Z*10^6/420)/(1+(Z*10^6/420))^2)"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Une oreille moyenne transmet 40 % de la puissance incidente. Quelle perte (en dB, valeur positive) représente-t-elle ?",
-    "en": "A middle ear transmits 40% of the incident power. What loss (in dB, positive value) does this represent?",
-    "de": "Ein Mittelohr überträgt 40 % der einfallenden Leistung. Welchem Verlust (in dB, positiver Wert) entspricht das?"
+    "fr": "Une oreille moyenne transmet {t} % de la puissance incidente. Quelle perte (en dB, valeur positive) représente-t-elle ?",
+    "en": "A middle ear transmits {t}% of the incident power. What loss (in dB, positive value) does this represent?",
+    "de": "Ein Mittelohr überträgt {t} % der einfallenden Leistung. Welchem Verlust (in dB, positiver Wert) entspricht das?"
    },
    "answer": 3.98,
    "unit": "dB",
    "tol": 0.02,
    "steps": {
-    "fr": "10 log(0,40) = −3,98 dB, soit une perte d’environ 4 dB.",
-    "en": "10 log(0.40) = −3.98 dB, i.e. a loss of about 4 dB.",
-    "de": "10 log(0,40) = −3,98 dB, also etwa 4 dB Verlust."
+    "fr": "10 log({=t/100}) = −{=-10*log(t/100)} dB, soit une perte d’environ {=-10*log(t/100)} dB.",
+    "en": "10 log({=t/100}) = −{=-10*log(t/100)} dB, i.e. a loss of about {=-10*log(t/100)} dB.",
+    "de": "10 log({=t/100}) = −{=-10*log(t/100)} dB, also etwa {=-10*log(t/100)} dB Verlust."
    },
    "id": "biophysique-11-0029",
    "chapter": {
@@ -4427,22 +4589,33 @@
     "en": "Compare with ≈ 29 dB without ossicles. Original numerical example, computed result (no correction in the book).",
     "de": "Vergleichen Sie mit ≈ 29 dB ohne Gehörknöchelchen. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "t": {
+      "v": 40,
+      "min": 10,
+      "max": 90,
+      "step": 5
+     }
+    },
+    "expr": "-10*log(t/100)"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Après destruction des osselets, le son frappe directement l’interface air-liquide (perte 29 dB), alors que l’oreille moyenne normale perdait 3 dB. Quel niveau (dB) faut-il envoyer à l’oreille lésée pour obtenir la même impression qu’un son de 30 dB envoyé à l’oreille saine (même fréquence) ?",
-    "en": "After destruction of the ossicles, sound hits the air-liquid interface directly (29 dB loss), whereas the normal middle ear lost 3 dB. What level (dB) must be sent to the injured ear to produce the same impression as a 30 dB sound sent to the healthy ear (same frequency)?",
-    "de": "Nach Zerstörung der Gehörknöchelchen trifft der Schall direkt auf die Luft-Flüssigkeit-Grenze (29 dB Verlust), während das normale Mittelohr 3 dB verlor. Welchen Pegel (dB) muss man dem verletzten Ohr zuführen, um denselben Eindruck wie 30 dB am gesunden Ohr (gleiche Frequenz) zu erzielen?"
+    "fr": "Après destruction des osselets, le son frappe directement l’interface air-liquide (perte 29 dB), alors que l’oreille moyenne normale perdait 3 dB. Quel niveau (dB) faut-il envoyer à l’oreille lésée pour obtenir la même impression qu’un son de {S_} dB envoyé à l’oreille saine (même fréquence) ?",
+    "en": "After destruction of the ossicles, sound hits the air-liquid interface directly (29 dB loss), whereas the normal middle ear lost 3 dB. What level (dB) must be sent to the injured ear to produce the same impression as a {S_} dB sound sent to the healthy ear (same frequency)?",
+    "de": "Nach Zerstörung der Gehörknöchelchen trifft der Schall direkt auf die Luft-Flüssigkeit-Grenze (29 dB Verlust), während das normale Mittelohr 3 dB verlor. Welchen Pegel (dB) muss man dem verletzten Ohr zuführen, um denselben Eindruck wie {S_} dB am gesunden Ohr (gleiche Frequenz) zu erzielen?"
    },
    "answer": 56,
    "unit": "dB",
    "tol": 0.01,
    "steps": {
-    "fr": "Au niveau de la cochlée : sain 30 − 3 = 27 dB. Lésé : X − 29 = 27 → X = 56 dB.",
-    "en": "At the cochlea: healthy 30 − 3 = 27 dB. Injured: X − 29 = 27 → X = 56 dB.",
-    "de": "An der Cochlea: gesund 30 − 3 = 27 dB. Verletzt: X − 29 = 27 → X = 56 dB."
+    "fr": "Au niveau de la cochlée : sain {S_} − 3 = {=S_-3} dB. Lésé : X − 29 = {=S_-3} → X = {=S_+26} dB.",
+    "en": "At the cochlea: healthy {S_} − 3 = {=S_-3} dB. Injured: X − 29 = {=S_-3} → X = {=S_+26} dB.",
+    "de": "An der Cochlea: gesund {S_} − 3 = {=S_-3} dB. Verletzt: X − 29 = {=S_-3} → X = {=S_+26} dB."
    },
    "id": "biophysique-11-0030",
    "chapter": {
@@ -4457,22 +4630,33 @@
     "en": "Equalise what reaches the inner ear on each side. Original numerical example, computed result (no correction in the book).",
     "de": "Man gleicht an, was auf jeder Seite das Innenohr erreicht. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "S_": {
+      "v": 30,
+      "min": 10,
+      "max": 80,
+      "step": 1
+     }
+    },
+    "expr": "S_+26"
+   }
   },
   {
    "type": "calc",
    "prompt": {
-    "fr": "Rapport de levier 1,3 ; tympan 65 mm² ; fenêtre ovale 3,25 mm². Par combien la pression est-elle multipliée ?",
-    "en": "Lever ratio 1.3; eardrum 65 mm²; oval window 3.25 mm². By how much is pressure multiplied?",
-    "de": "Hebelverhältnis 1,3; Trommelfell 65 mm²; ovales Fenster 3,25 mm². Um welchen Faktor wird der Druck vervielfacht?"
+    "fr": "Rapport de levier {L} ; tympan {T} mm² ; fenêtre ovale {F} mm². Par combien la pression est-elle multipliée ?",
+    "en": "Lever ratio {L}; eardrum {T} mm²; oval window {F} mm². By how much is pressure multiplied?",
+    "de": "Hebelverhältnis {L}; Trommelfell {T} mm²; ovales Fenster {F} mm². Um welchen Faktor wird der Druck vervielfacht?"
    },
    "answer": 26,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "Rapport d’aires = 65/3,25 = 20 ; p₂/p₁ = 1,3 × 20 = 26.",
-    "en": "Area ratio = 65/3.25 = 20; p₂/p₁ = 1.3 × 20 = 26.",
-    "de": "Flächenverhältnis = 65/3,25 = 20; p₂/p₁ = 1,3 × 20 = 26."
+    "fr": "Rapport d’aires = {T}/{F} = {=T/F} ; p₂/p₁ = {L} × {=T/F} = {=L*T/F}.",
+    "en": "Area ratio = {T}/{F} = {=T/F}; p₂/p₁ = {L} × {=T/F} = {=L*T/F}.",
+    "de": "Flächenverhältnis = {T}/{F} = {=T/F}; p₂/p₁ = {L} × {=T/F} = {=L*T/F}."
    },
    "id": "biophysique-11-0031",
    "chapter": {
@@ -4487,7 +4671,32 @@
     "en": "Force is slightly amplified by the lever, then concentrated on a small area. Original numerical example, computed result (no correction in the book).",
     "de": "Die Kraft wird durch den Hebel leicht verstärkt und dann auf eine kleine Fläche konzentriert. Eigenes Zahlenbeispiel, berechnetes Ergebnis (keine Lösung im Buch)."
    },
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "L": {
+      "v": 1.3,
+      "min": 1.1,
+      "max": 1.5,
+      "step": 0.1,
+      "dp": 1
+     },
+     "T": {
+      "v": 65,
+      "min": 50,
+      "max": 90,
+      "step": 1
+     },
+     "F": {
+      "v": 3.25,
+      "min": 2.5,
+      "max": 4,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "L*T/F"
+   }
   },
   {
    "type": "tf",
@@ -5211,17 +5420,17 @@
   {
    "type": "calc",
    "prompt": {
-    "fr": "Un son de 1 000 Hz est perçu avec une sonie de 45 phones. Quelle est son intensité acoustique, en 10⁻⁸ W·m⁻² ?",
-    "en": "A 1000 Hz tone is perceived with a loudness level of 45 phons. What is its acoustic intensity, in 10⁻⁸ W·m⁻²?",
-    "de": "Ein 1000-Hz-Ton wird mit einem Lautstärkepegel von 45 Phon wahrgenommen. Wie groß ist seine Schallintensität, in 10⁻⁸ W·m⁻²?"
+    "fr": "Un son de 1 000 Hz est perçu avec une sonie de {S_} phones. Quelle est son intensité acoustique, en 10⁻⁸ W·m⁻² ?",
+    "en": "A 1000 Hz tone is perceived with a loudness level of {S_} phons. What is its acoustic intensity, in 10⁻⁸ W·m⁻²?",
+    "de": "Ein 1000-Hz-Ton wird mit einem Lautstärkepegel von {S_} Phon wahrgenommen. Wie groß ist seine Schallintensität, in 10⁻⁸ W·m⁻²?"
    },
    "answer": 3.16,
    "unit": "×10⁻⁸ W·m⁻²",
    "tol": 0.02,
    "steps": {
-    "fr": "À 1 000 Hz, phones et dB coïncident : S = 45 dB. I = I₀ · 10^(S/10) = 10⁻¹² × 10^4,5 ≈ 3,16 × 10⁻⁸ W·m⁻².",
-    "en": "At 1000 Hz, phons and dB coincide: S = 45 dB. I = I₀ · 10^(S/10) = 10⁻¹² × 10^4.5 ≈ 3.16 × 10⁻⁸ W·m⁻².",
-    "de": "Bei 1000 Hz stimmen Phon und dB überein: S = 45 dB. I = I₀ · 10^(S/10) = 10⁻¹² × 10^4,5 ≈ 3,16 × 10⁻⁸ W·m⁻²."
+    "fr": "À 1 000 Hz, phones et dB coïncident : S = {S_} dB. I = I₀ · 10^(S/10) = 10⁻¹² × 10^{=S_/10} ≈ {=10^(S_/10-12)} W·m⁻².",
+    "en": "At 1000 Hz, phons and dB coincide: S = {S_} dB. I = I₀ · 10^(S/10) = 10⁻¹² × 10^{=S_/10} ≈ {=10^(S_/10-12)} W·m⁻².",
+    "de": "Bei 1000 Hz stimmen Phon und dB überein: S = {S_} dB. I = I₀ · 10^(S/10) = 10⁻¹² × 10^{=S_/10} ≈ {=10^(S_/10-12)} W·m⁻²."
    },
    "chapter": {
     "fr": "Sonie",
@@ -5236,7 +5445,18 @@
    },
    "id": "biophysique-11-0045",
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "S_": {
+      "v": 45,
+      "min": 10,
+      "max": 90,
+      "step": 1
+     }
+    },
+    "expr": "10^(S_/10-4)"
+   }
   },
   {
    "type": "calc",

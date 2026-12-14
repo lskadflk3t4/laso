@@ -2971,17 +2971,34 @@
     "de": "Der Fluss ändert sich mit dem Quadrat der Spannung und proportional zum Strom."
    },
    "prompt": {
-    "fr": "Selon le modèle du spectre triangulaire, par combien est multiplié le flux énergétique d’un tube si la tension passe de 60 à 90 kV, à courant constant ?",
-    "en": "According to the triangular spectrum model, by what factor is the energy flux of a tube multiplied if the voltage goes from 60 to 90 kV at constant current?",
-    "de": "Mit welchem Faktor wird nach dem Dreiecksspektrum-Modell der Energiefluss einer Röhre multipliziert, wenn die Spannung bei konstantem Strom von 60 auf 90 kV steigt?"
+    "fr": "Selon le modèle du spectre triangulaire, par combien est multiplié le flux énergétique d’un tube si la tension passe de {a} à {b} kV, à courant constant ?",
+    "en": "According to the triangular spectrum model, by what factor is the energy flux of a tube multiplied if the voltage goes from {a} to {b} kV at constant current?",
+    "de": "Mit welchem Faktor wird nach dem Dreiecksspektrum-Modell der Energiefluss einer Röhre multipliziert, wenn die Spannung bei konstantem Strom von {a} auf {b} kV steigt?"
    },
    "answer": 2.25,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "Φ ∝ U² : (90/60)² = 1,5² = 2,25.",
-    "en": "Φ ∝ U²: (90/60)² = 1.5² = 2.25.",
-    "de": "Φ ∝ U²: (90/60)² = 1,5² = 2,25."
+    "fr": "Φ ∝ U² : ({b}/{a})² = {=b/a}² = {=(b/a)^2}.",
+    "en": "Φ ∝ U²: ({b}/{a})² = {=b/a}² = {=(b/a)^2}.",
+    "de": "Φ ∝ U²: ({b}/{a})² = {=b/a}² = {=(b/a)^2}."
+   },
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 60,
+      "min": 40,
+      "max": 120,
+      "step": 5
+     },
+     "b": {
+      "v": 90,
+      "min": 50,
+      "max": 150,
+      "step": 5
+     }
+    },
+    "expr": "(b/a)^2"
    }
   },
   {
@@ -3081,17 +3098,35 @@
     "de": "Bei fester Spannung ist die abgegebene Energie proportional zu diesem Produkt."
    },
    "prompt": {
-    "fr": "Un cliché est pris avec un courant de tube de 250 mA pendant 0,04 s. Quelle est la charge, en mA·s ?",
-    "en": "A film is taken with a tube current of 250 mA for 0.04 s. What is the charge, in mA·s?",
-    "de": "Eine Aufnahme erfolgt mit 250 mA Röhrenstrom über 0,04 s. Wie groß ist die Ladung in mA·s?"
+    "fr": "Un cliché est pris avec un courant de tube de {i} mA pendant {T} s. Quelle est la charge, en mA·s ?",
+    "en": "A film is taken with a tube current of {i} mA for {T} s. What is the charge, in mA·s?",
+    "de": "Eine Aufnahme erfolgt mit {i} mA Röhrenstrom über {T} s. Wie groß ist die Ladung in mA·s?"
    },
    "answer": 10,
    "unit": "mA·s",
    "tol": 0.01,
    "steps": {
-    "fr": "i × T = 250 × 0,04 = 10 mA·s.",
-    "en": "i × T = 250 × 0.04 = 10 mA·s.",
-    "de": "i × T = 250 × 0,04 = 10 mA·s."
+    "fr": "i × T = {i} × {T} = {=i*T} mA·s.",
+    "en": "i × T = {i} × {T} = {=i*T} mA·s.",
+    "de": "i × T = {i} × {T} = {=i*T} mA·s."
+   },
+   "gen": {
+    "vars": {
+     "i": {
+      "v": 250,
+      "min": 50,
+      "max": 800,
+      "step": 50
+     },
+     "T": {
+      "v": 0.04,
+      "min": 0.01,
+      "max": 0.5,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "i*T"
    }
   },
   {
@@ -3110,17 +3145,36 @@
     "de": "Das Bündel divergiert von einem fast punktförmigen Brennfleck; Luft schwächt kaum."
    },
    "prompt": {
-    "fr": "On recule le tube de 1,0 m à 1,5 m du patient. Par quel facteur l’intensité reçue est-elle multipliée ?",
-    "en": "The tube is moved back from 1.0 m to 1.5 m from the patient. By what factor is the received intensity multiplied?",
-    "de": "Die Röhre wird von 1,0 m auf 1,5 m Abstand zum Patienten zurückgezogen. Mit welchem Faktor wird die empfangene Intensität multipliziert?"
+    "fr": "On recule le tube de {a} m à {b} m du patient. Par quel facteur l’intensité reçue est-elle multipliée ?",
+    "en": "The tube is moved back from {a} m to {b} m from the patient. By what factor is the received intensity multiplied?",
+    "de": "Die Röhre wird von {a} m auf {b} m Abstand zum Patienten zurückgezogen. Mit welchem Faktor wird die empfangene Intensität multipliziert?"
    },
    "answer": 0.44,
    "unit": "",
    "tol": 0.03,
    "steps": {
-    "fr": "I ∝ 1/D² : (1,0/1,5)² = 0,44.",
-    "en": "I ∝ 1/D²: (1.0/1.5)² = 0.44.",
-    "de": "I ∝ 1/D²: (1,0/1,5)² = 0,44."
+    "fr": "I ∝ 1/D² : ({a}/{b})² = {=(a/b)^2}.",
+    "en": "I ∝ 1/D²: ({a}/{b})² = {=(a/b)^2}.",
+    "de": "I ∝ 1/D²: ({a}/{b})² = {=(a/b)^2}."
+   },
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 1.0,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "dp": 1
+     },
+     "b": {
+      "v": 1.5,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "(a/b)^2"
    }
   },
   {
@@ -3165,17 +3219,35 @@
     "de": "Exponentielles Schwächungsgesetz."
    },
    "prompt": {
-    "fr": "Quel pourcentage d’un faisceau traverse sans interaction 10 cm de muscle, si μ = 0,20 cm⁻¹ ?",
-    "en": "What percentage of a beam crosses 10 cm of muscle without interaction if μ = 0.20 cm⁻¹?",
-    "de": "Wie viel Prozent eines Bündels durchqueren 10 cm Muskel ohne Wechselwirkung, wenn μ = 0,20 cm⁻¹?"
+    "fr": "Quel pourcentage d’un faisceau traverse sans interaction {x} cm de muscle, si μ = {u} cm⁻¹ ?",
+    "en": "What percentage of a beam crosses {x} cm of muscle without interaction if μ = {u} cm⁻¹?",
+    "de": "Wie viel Prozent eines Bündels durchqueren {x} cm Muskel ohne Wechselwirkung, wenn μ = {u} cm⁻¹?"
    },
    "answer": 13.5,
    "unit": "%",
    "tol": 0.03,
    "steps": {
-    "fr": "I/I₀ = e^(−0,20 × 10) = e^(−2) ≈ 0,135, soit 13,5 %.",
-    "en": "I/I₀ = e^(−0.20 × 10) = e^(−2) ≈ 0.135, i.e. 13.5%.",
-    "de": "I/I₀ = e^(−0,20 × 10) = e^(−2) ≈ 0,135, also 13,5 %."
+    "fr": "I/I₀ = e^(−{u} × {x}) = e^(−{=u*x}) ≈ {=exp(-u*x)}, soit {=100*exp(-u*x)} %.",
+    "en": "I/I₀ = e^(−{u} × {x}) = e^(−{=u*x}) ≈ {=exp(-u*x)}, i.e. {=100*exp(-u*x)}%.",
+    "de": "I/I₀ = e^(−{u} × {x}) = e^(−{=u*x}) ≈ {=exp(-u*x)}, also {=100*exp(-u*x)} %."
+   },
+   "gen": {
+    "vars": {
+     "u": {
+      "v": 0.2,
+      "min": 0.1,
+      "max": 0.5,
+      "step": 0.01,
+      "dp": 2
+     },
+     "x": {
+      "v": 10,
+      "min": 2,
+      "max": 20,
+      "step": 1
+     }
+    },
+    "expr": "100*exp(-u*x)"
    }
   },
   {
@@ -3194,17 +3266,36 @@
     "de": "Der Kontrast hängt vom Koeffizientenunterschied und von der Dicke der Struktur ab."
    },
    "prompt": {
-    "fr": "Une lamelle d’os de 0,5 cm (μ = 0,50 cm⁻¹) remplace localement 0,5 cm de muscle (ν = 0,20 cm⁻¹). Estimer le contraste de l’image radiante avec la formule approchée.",
-    "en": "A 0.5 cm sliver of bone (μ = 0.50 cm⁻¹) locally replaces 0.5 cm of muscle (ν = 0.20 cm⁻¹). Estimate the radiant-image contrast with the approximate formula.",
-    "de": "Ein 0,5 cm dickes Knochenplättchen (μ = 0,50 cm⁻¹) ersetzt lokal 0,5 cm Muskel (ν = 0,20 cm⁻¹). Schätze den Kontrast des Strahlenbildes mit der Näherungsformel."
+    "fr": "Une lamelle d’os de {x} cm (μ = {a} cm⁻¹) remplace localement {x} cm de muscle (ν = 0,20 cm⁻¹). Estimer le contraste de l’image radiante avec la formule approchée.",
+    "en": "A {x} cm sliver of bone (μ = {a} cm⁻¹) locally replaces {x} cm of muscle (ν = 0.20 cm⁻¹). Estimate the radiant-image contrast with the approximate formula.",
+    "de": "Ein {x} cm dickes Knochenplättchen (μ = {a} cm⁻¹) ersetzt lokal {x} cm Muskel (ν = 0,20 cm⁻¹). Schätze den Kontrast des Strahlenbildes mit der Näherungsformel."
    },
    "answer": 0.075,
    "unit": "",
    "tol": 0.03,
    "steps": {
-    "fr": "C ≈ ½ × |0,50 − 0,20| × 0,5 = 0,075 (calcul exact : 0,0749).",
-    "en": "C ≈ ½ × |0.50 − 0.20| × 0.5 = 0.075 (exact calculation: 0.0749).",
-    "de": "C ≈ ½ × |0,50 − 0,20| × 0,5 = 0,075 (exakte Rechnung: 0,0749)."
+    "fr": "C ≈ ½ × |{a} − 0,20| × {x} = {=0.5*(a-0.2)*x} (calcul exact : {=(1-exp(-(a-0.2)*x))/(1+exp(-(a-0.2)*x))}).",
+    "en": "C ≈ ½ × |{a} − 0.20| × {x} = {=0.5*(a-0.2)*x} (exact calculation: {=(1-exp(-(a-0.2)*x))/(1+exp(-(a-0.2)*x))}).",
+    "de": "C ≈ ½ × |{a} − 0,20| × {x} = {=0.5*(a-0.2)*x} (exakte Rechnung: {=(1-exp(-(a-0.2)*x))/(1+exp(-(a-0.2)*x))})."
+   },
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 0.5,
+      "min": 0.3,
+      "max": 1,
+      "step": 0.05,
+      "dp": 2
+     },
+     "x": {
+      "v": 0.5,
+      "min": 0.2,
+      "max": 1,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "0.5*(a-0.2)*x"
    }
   },
   {
@@ -3223,17 +3314,41 @@
     "de": "Streustrahlung vergrößert den Nenner, ohne die Differenz zu ändern."
    },
    "prompt": {
-    "fr": "Deux plages de l’image radiante ont pour intensité 100 et 80. Un rayonnement diffusé uniforme d’intensité 60 s’y ajoute. Que vaut alors le contraste ?",
-    "en": "Two areas of the radiant image have intensities 100 and 80. Uniform scattered radiation of intensity 60 is added. What is the contrast then?",
-    "de": "Zwei Bereiche des Strahlenbildes haben die Intensitäten 100 und 80. Gleichmäßige Streustrahlung der Intensität 60 kommt hinzu. Wie groß ist dann der Kontrast?"
+    "fr": "Deux plages de l’image radiante ont pour intensité {a} et {b}. Un rayonnement diffusé uniforme d’intensité {s} s’y ajoute. Que vaut alors le contraste ?",
+    "en": "Two areas of the radiant image have intensities {a} and {b}. Uniform scattered radiation of intensity {s} is added. What is the contrast then?",
+    "de": "Zwei Bereiche des Strahlenbildes haben die Intensitäten {a} und {b}. Gleichmäßige Streustrahlung der Intensität {s} kommt hinzu. Wie groß ist dann der Kontrast?"
    },
    "answer": 0.067,
    "unit": "",
    "tol": 0.03,
    "steps": {
-    "fr": "(160 − 140)/(160 + 140) = 20/300 ≈ 0,067, contre 20/180 ≈ 0,111 sans diffusé.",
-    "en": "(160 − 140)/(160 + 140) = 20/300 ≈ 0.067, versus 20/180 ≈ 0.111 without scatter.",
-    "de": "(160 − 140)/(160 + 140) = 20/300 ≈ 0,067, gegenüber 20/180 ≈ 0,111 ohne Streustrahlung."
+    "fr": "({=a+s} − {=b+s})/({=a+s} + {=b+s}) = {=a-b}/{=a+b+2*s} ≈ {=(a-b)/(a+b+2*s)}, contre {=a-b}/{=a+b} ≈ {=(a-b)/(a+b)} sans diffusé.",
+    "en": "({=a+s} − {=b+s})/({=a+s} + {=b+s}) = {=a-b}/{=a+b+2*s} ≈ {=(a-b)/(a+b+2*s)}, versus {=a-b}/{=a+b} ≈ {=(a-b)/(a+b)} without scatter.",
+    "de": "({=a+s} − {=b+s})/({=a+s} + {=b+s}) = {=a-b}/{=a+b+2*s} ≈ {=(a-b)/(a+b+2*s)}, gegenüber {=a-b}/{=a+b} ≈ {=(a-b)/(a+b)} ohne Streustrahlung."
+   },
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 100,
+      "min": 60,
+      "max": 150,
+      "step": 10
+     },
+     "b": {
+      "v": 80,
+      "min": 30,
+      "max": 140,
+      "step": 10
+     },
+     "s": {
+      "v": 60,
+      "min": 10,
+      "max": 100,
+      "step": 10
+     }
+    },
+    "expr": "(a-b)/(a+b+2*s)",
+    "if": "a-b"
    }
   },
   {
@@ -3689,17 +3804,41 @@
     "de": "Je weiter die Struktur vom Film entfernt ist, desto stärker wird sie vergrößert."
    },
    "prompt": {
-    "fr": "Foyer à 120 cm du film ; une vertèbre large de 5,0 cm se trouve à 20 cm du film. Quelle largeur mesure son image ?",
-    "en": "Focal spot 120 cm from the film; a vertebra 5.0 cm wide lies 20 cm from the film. How wide is its image?",
-    "de": "Brennfleck 120 cm vom Film; ein 5,0 cm breiter Wirbel liegt 20 cm vor dem Film. Wie breit ist sein Bild?"
+    "fr": "Foyer à {F} cm du film ; une vertèbre large de {w} cm se trouve à {Sd} cm du film. Quelle largeur mesure son image ?",
+    "en": "Focal spot {F} cm from the film; a vertebra {w} cm wide lies {Sd} cm from the film. How wide is its image?",
+    "de": "Brennfleck {F} cm vom Film; ein {w} cm breiter Wirbel liegt {Sd} cm vor dem Film. Wie breit ist sein Bild?"
    },
    "answer": 6.0,
    "unit": "cm",
    "tol": 0.02,
    "steps": {
-    "fr": "r = F/(F − S) = 120/100 = 1,2 ; image = 5,0 × 1,2 = 6,0 cm.",
-    "en": "r = F/(F − S) = 120/100 = 1.2; image = 5.0 × 1.2 = 6.0 cm.",
-    "de": "r = F/(F − S) = 120/100 = 1,2; Bild = 5,0 × 1,2 = 6,0 cm."
+    "fr": "r = F/(F − S) = {F}/{=F-Sd} = {=F/(F-Sd)} ; image = {w} × {=F/(F-Sd)} = {=w*F/(F-Sd)} cm.",
+    "en": "r = F/(F − S) = {F}/{=F-Sd} = {=F/(F-Sd)}; image = {w} × {=F/(F-Sd)} = {=w*F/(F-Sd)} cm.",
+    "de": "r = F/(F − S) = {F}/{=F-Sd} = {=F/(F-Sd)}; Bild = {w} × {=F/(F-Sd)} = {=w*F/(F-Sd)} cm."
+   },
+   "gen": {
+    "vars": {
+     "F": {
+      "v": 120,
+      "min": 80,
+      "max": 180,
+      "step": 10
+     },
+     "Sd": {
+      "v": 20,
+      "min": 5,
+      "max": 40,
+      "step": 5
+     },
+     "w": {
+      "v": 5.0,
+      "min": 2,
+      "max": 10,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "w*F/(F-Sd)"
    }
   },
   {
@@ -3718,17 +3857,34 @@
     "de": "Richtig belichtet verstärkt das Film-Folien-System den Kontrast um den Faktor γ."
    },
    "prompt": {
-    "fr": "Un film a un gamma de 3. Deux plages de l’image radiante présentent un contraste de 4 % et sont exposées dans la partie rectiligne de la courbe. Quel est le contraste visuel, en % ?",
-    "en": "A film has a gamma of 3. Two areas of the radiant image show a contrast of 4% and are exposed in the straight part of the curve. What is the visual contrast, in %?",
-    "de": "Ein Film hat ein Gamma von 3. Zwei Bereiche des Strahlenbildes zeigen 4 % Kontrast und liegen im geraden Kurventeil. Wie groß ist der sichtbare Kontrast in %?"
+    "fr": "Un film a un gamma de {g}. Deux plages de l’image radiante présentent un contraste de {c} % et sont exposées dans la partie rectiligne de la courbe. Quel est le contraste visuel, en % ?",
+    "en": "A film has a gamma of {g}. Two areas of the radiant image show a contrast of {c}% and are exposed in the straight part of the curve. What is the visual contrast, in %?",
+    "de": "Ein Film hat ein Gamma von {g}. Zwei Bereiche des Strahlenbildes zeigen {c} % Kontrast und liegen im geraden Kurventeil. Wie groß ist der sichtbare Kontrast in %?"
    },
    "answer": 12,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "C_L ≈ γ × C_R = 3 × 4 % = 12 %.",
-    "en": "C_L ≈ γ × C_R = 3 × 4% = 12%.",
-    "de": "C_L ≈ γ × C_R = 3 × 4 % = 12 %."
+    "fr": "C_L ≈ γ × C_R = {g} × {c} % = {=g*c} %.",
+    "en": "C_L ≈ γ × C_R = {g} × {c}% = {=g*c}%.",
+    "de": "C_L ≈ γ × C_R = {g} × {c} % = {=g*c} %."
+   },
+   "gen": {
+    "vars": {
+     "g": {
+      "v": 3,
+      "min": 1.5,
+      "max": 4,
+      "step": 0.5
+     },
+     "c": {
+      "v": 4,
+      "min": 1,
+      "max": 10,
+      "step": 1
+     }
+    },
+    "expr": "g*c"
    }
   },
   {
@@ -3827,17 +3983,29 @@
     "de": "B = B₀ × 10^(−OD)."
    },
    "prompt": {
-    "fr": "Le voile de fond d’un film a une densité optique de 0,12. Quel pourcentage de la lumière du négatoscope laisse-t-il passer ?",
-    "en": "The base fog of a film has an optical density of 0.12. What percentage of the light-box light does it transmit?",
-    "de": "Der Grundschleier eines Films hat die optische Dichte 0,12. Wie viel Prozent des Schaukastenlichts lässt er durch?"
+    "fr": "Le voile de fond d’un film a une densité optique de {D}. Quel pourcentage de la lumière du négatoscope laisse-t-il passer ?",
+    "en": "The base fog of a film has an optical density of {D}. What percentage of the light-box light does it transmit?",
+    "de": "Der Grundschleier eines Films hat die optische Dichte {D}. Wie viel Prozent des Schaukastenlichts lässt er durch?"
    },
    "answer": 76,
    "unit": "%",
    "tol": 0.02,
    "steps": {
-    "fr": "10^(−0,12) ≈ 0,76 : 76 % transmis, 24 % arrêtés.",
-    "en": "10^(−0.12) ≈ 0.76: 76% transmitted, 24% stopped.",
-    "de": "10^(−0,12) ≈ 0,76: 76 % durchgelassen, 24 % zurückgehalten."
+    "fr": "10^(−{D}) ≈ {=10^(-D)} : {=100*10^(-D)} % transmis, {=100-100*10^(-D)} % arrêtés.",
+    "en": "10^(−{D}) ≈ {=10^(-D)}: {=100*10^(-D)}% transmitted, {=100-100*10^(-D)}% stopped.",
+    "de": "10^(−{D}) ≈ {=10^(-D)}: {=100*10^(-D)} % durchgelassen, {=100-100*10^(-D)} % zurückgehalten."
+   },
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 0.12,
+      "min": 0.05,
+      "max": 1,
+      "step": 0.01,
+      "dp": 2
+     }
+    },
+    "expr": "100*10^(-D)"
    }
   },
   {
@@ -3856,17 +4024,41 @@
     "de": "Ähnliche Dreiecke: Brennfleckgröße × Abstand Objekt–Film / Abstand Brennfleck–Objekt."
    },
    "prompt": {
-    "fr": "Foyer de 1,2 mm de diamètre ; objet à 80 cm du foyer et à 20 cm du film. Quelle est la largeur de la pénombre ?",
-    "en": "Focal spot 1.2 mm in diameter; object 80 cm from the focal spot and 20 cm from the film. What is the penumbra width?",
-    "de": "Brennfleck 1,2 mm Durchmesser; Objekt 80 cm vom Brennfleck und 20 cm vom Film. Wie breit ist der Halbschatten?"
+    "fr": "Foyer de {f} mm de diamètre ; objet à {a} cm du foyer et à {b} cm du film. Quelle est la largeur de la pénombre ?",
+    "en": "Focal spot {f} mm in diameter; object {a} cm from the focal spot and {b} cm from the film. What is the penumbra width?",
+    "de": "Brennfleck {f} mm Durchmesser; Objekt {a} cm vom Brennfleck und {b} cm vom Film. Wie breit ist der Halbschatten?"
    },
    "answer": 0.3,
    "unit": "mm",
    "tol": 0.03,
    "steps": {
-    "fr": "Pénombre = 1,2 × 20/80 = 0,3 mm.",
-    "en": "Penumbra = 1.2 × 20/80 = 0.3 mm.",
-    "de": "Halbschatten = 1,2 × 20/80 = 0,3 mm."
+    "fr": "Pénombre = {f} × {b}/{a} = {=f*b/a} mm.",
+    "en": "Penumbra = {f} × {b}/{a} = {=f*b/a} mm.",
+    "de": "Halbschatten = {f} × {b}/{a} = {=f*b/a} mm."
+   },
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 1.2,
+      "min": 0.3,
+      "max": 2,
+      "step": 0.1,
+      "dp": 1
+     },
+     "a": {
+      "v": 80,
+      "min": 40,
+      "max": 150,
+      "step": 10
+     },
+     "b": {
+      "v": 20,
+      "min": 5,
+      "max": 50,
+      "step": 5
+     }
+    },
+    "expr": "f*b/a"
    }
   },
   {
@@ -4144,17 +4336,28 @@
     "de": "Das Verhältnis eliminiert I₀ und die Schwächung durch Knochen und Weichteile."
    },
    "prompt": {
-    "fr": "En angiographie numérisée, un pixel vaut 800 sur le masque et 200 après injection. Quelle est la valeur du facteur d’atténuation V dû au produit de contraste en ce point ?",
-    "en": "In digital angiography a pixel equals 800 on the mask and 200 after injection. What is the attenuation factor V due to the contrast agent at this point?",
-    "de": "In der digitalen Angiographie hat ein Pixel auf der Maske den Wert 800 und nach Injektion 200. Wie groß ist der Schwächungsfaktor V durch das Kontrastmittel in diesem Punkt?"
+    "fr": "En angiographie numérisée, un pixel vaut {M} sur le masque et {=M/4} après injection. Quelle est la valeur du facteur d’atténuation V dû au produit de contraste en ce point ?",
+    "en": "In digital angiography a pixel equals {M} on the mask and {=M/4} after injection. What is the attenuation factor V due to the contrast agent at this point?",
+    "de": "In der digitalen Angiographie hat ein Pixel auf der Maske den Wert {M} und nach Injektion {=M/4}. Wie groß ist der Schwächungsfaktor V durch das Kontrastmittel in diesem Punkt?"
    },
    "answer": 0.25,
    "unit": "",
    "tol": 0.01,
    "steps": {
-    "fr": "V = N/M = 200/800 = 0,25 : le vaisseau opacifié ne laisse passer qu’un quart du faisceau.",
-    "en": "V = N/M = 200/800 = 0.25: the opacified vessel lets through only a quarter of the beam.",
-    "de": "V = N/M = 200/800 = 0,25: Das kontrastierte Gefäß lässt nur ein Viertel des Bündels durch."
+    "fr": "V = N/M = {=M/4}/{M} = 0,25 : le vaisseau opacifié ne laisse passer qu’un quart du faisceau.",
+    "en": "V = N/M = {=M/4}/{M} = 0.25: the opacified vessel lets through only a quarter of the beam.",
+    "de": "V = N/M = {=M/4}/{M} = 0,25: Das kontrastierte Gefäß lässt nur ein Viertel des Bündels durch."
+   },
+   "gen": {
+    "vars": {
+     "M": {
+      "v": 800,
+      "min": 400,
+      "max": 1200,
+      "step": 40
+     }
+    },
+    "expr": "0.25"
    }
   },
   {
@@ -4301,17 +4504,29 @@
     "de": "Die Skala misst die relative Abweichung von Wasser in Tausendsteln."
    },
    "prompt": {
-    "fr": "Pour un faisceau où μ_eau = 0,19 cm⁻¹, un tissu a μ = 0,2014 cm⁻¹. Quelle est sa valeur en unités Hounsfield ?",
-    "en": "For a beam where μ_water = 0.19 cm⁻¹, a tissue has μ = 0.2014 cm⁻¹. What is its value in Hounsfield units?",
-    "de": "Für ein Bündel mit μ_Wasser = 0,19 cm⁻¹ hat ein Gewebe μ = 0,2014 cm⁻¹. Wie groß ist sein Wert in Hounsfield-Einheiten?"
+    "fr": "Pour un faisceau où μ_eau = 0,19 cm⁻¹, un tissu a μ = {u} cm⁻¹. Quelle est sa valeur en unités Hounsfield ?",
+    "en": "For a beam where μ_water = 0.19 cm⁻¹, a tissue has μ = {u} cm⁻¹. What is its value in Hounsfield units?",
+    "de": "Für ein Bündel mit μ_Wasser = 0,19 cm⁻¹ hat ein Gewebe μ = {u} cm⁻¹. Wie groß ist sein Wert in Hounsfield-Einheiten?"
    },
    "answer": 60,
    "unit": "UH",
    "tol": 0.03,
    "steps": {
-    "fr": "UH = 1 000 × (0,2014 − 0,19)/0,19 = 1 000 × 0,06 = 60.",
-    "en": "HU = 1,000 × (0.2014 − 0.19)/0.19 = 1,000 × 0.06 = 60.",
-    "de": "HE = 1 000 × (0,2014 − 0,19)/0,19 = 1 000 × 0,06 = 60."
+    "fr": "UH = 1 000 × ({u} − 0,19)/0,19 = 1 000 × {=(u-0.19)/0.19} = {=1000*(u-0.19)/0.19}.",
+    "en": "HU = 1,000 × ({u} − 0.19)/0.19 = 1,000 × {=(u-0.19)/0.19} = {=1000*(u-0.19)/0.19}.",
+    "de": "HE = 1 000 × ({u} − 0,19)/0,19 = 1 000 × {=(u-0.19)/0.19} = {=1000*(u-0.19)/0.19}."
+   },
+   "gen": {
+    "vars": {
+     "u": {
+      "v": 0.2014,
+      "min": 0.171,
+      "max": 0.247,
+      "step": 0.0019,
+      "dp": 4
+     }
+    },
+    "expr": "1000*(u-0.19)/0.19"
    }
   },
   {
@@ -4330,17 +4545,28 @@
     "de": "Man kehrt die Definition der Hounsfield-Einheiten um."
    },
    "prompt": {
-    "fr": "Avec μ_eau = 0,19 cm⁻¹, quel est le coefficient d’atténuation d’une structure mesurée à +300 UH ?",
-    "en": "With μ_water = 0.19 cm⁻¹, what is the attenuation coefficient of a structure measured at +300 HU?",
-    "de": "Wie groß ist bei μ_Wasser = 0,19 cm⁻¹ der Schwächungskoeffizient einer Struktur mit +300 HE?"
+    "fr": "Avec μ_eau = 0,19 cm⁻¹, quel est le coefficient d’atténuation d’une structure mesurée à +{H} UH ?",
+    "en": "With μ_water = 0.19 cm⁻¹, what is the attenuation coefficient of a structure measured at +{H} HU?",
+    "de": "Wie groß ist bei μ_Wasser = 0,19 cm⁻¹ der Schwächungskoeffizient einer Struktur mit +{H} HE?"
    },
    "answer": 0.247,
    "unit": "cm⁻¹",
    "tol": 0.02,
    "steps": {
-    "fr": "μ = μ_eau × (1 + UH/1 000) = 0,19 × 1,3 = 0,247 cm⁻¹.",
-    "en": "μ = μ_water × (1 + HU/1,000) = 0.19 × 1.3 = 0.247 cm⁻¹.",
-    "de": "μ = μ_Wasser × (1 + HE/1 000) = 0,19 × 1,3 = 0,247 cm⁻¹."
+    "fr": "μ = μ_eau × (1 + UH/1 000) = 0,19 × {=1+H/1000} = {=0.19*(1+H/1000)} cm⁻¹.",
+    "en": "μ = μ_water × (1 + HU/1,000) = 0.19 × {=1+H/1000} = {=0.19*(1+H/1000)} cm⁻¹.",
+    "de": "μ = μ_Wasser × (1 + HE/1 000) = 0,19 × {=1+H/1000} = {=0.19*(1+H/1000)} cm⁻¹."
+   },
+   "gen": {
+    "vars": {
+     "H": {
+      "v": 300,
+      "min": 50,
+      "max": 1500,
+      "step": 50
+     }
+    },
+    "expr": "0.19*(1+H/1000)"
    }
   },
   {
@@ -4535,17 +4761,34 @@
     "de": "Jede Messung ist ein Wert von ln(I₀/I)."
    },
    "prompt": {
-    "fr": "Un scanner de première génération mesure 180 positions pour chacun de 360 angles. Combien de mesures par coupe ?",
-    "en": "A first-generation scanner measures 180 positions for each of 360 angles. How many measurements per slice?",
-    "de": "Ein CT der ersten Generation misst 180 Positionen für jeden von 360 Winkeln. Wie viele Messungen pro Schicht?"
+    "fr": "Un scanner de première génération mesure {R} positions pour chacun de {T} angles. Combien de mesures par coupe ?",
+    "en": "A first-generation scanner measures {R} positions for each of {T} angles. How many measurements per slice?",
+    "de": "Ein CT der ersten Generation misst {R} Positionen für jeden von {T} Winkeln. Wie viele Messungen pro Schicht?"
    },
    "answer": 64800,
    "unit": "",
    "tol": 0,
    "steps": {
-    "fr": "T × R = 360 × 180 = 64 800.",
-    "en": "T × R = 360 × 180 = 64,800.",
-    "de": "T × R = 360 × 180 = 64 800."
+    "fr": "T × R = {T} × {R} = {=T*R}.",
+    "en": "T × R = {T} × {R} = {=T*R}.",
+    "de": "T × R = {T} × {R} = {=T*R}."
+   },
+   "gen": {
+    "vars": {
+     "R": {
+      "v": 180,
+      "min": 100,
+      "max": 400,
+      "step": 10
+     },
+     "T": {
+      "v": 360,
+      "min": 180,
+      "max": 720,
+      "step": 10
+     }
+    },
+    "expr": "T*R"
    }
   },
   {
@@ -4608,17 +4851,29 @@
     "de": "Effektive Dosis = DFP × Regionskoeffizient."
    },
    "prompt": {
-    "fr": "Un cliché d’abdomen à 70 kV délivre un produit dose × surface de 1,2 Gy·cm². Avec un coefficient de 0,17 mSv par Gy·cm², quelle est la dose efficace ?",
-    "en": "An abdominal film at 70 kV delivers a dose–area product of 1.2 Gy·cm². With a coefficient of 0.17 mSv per Gy·cm², what is the effective dose?",
-    "de": "Eine Abdomenaufnahme bei 70 kV liefert ein Dosisflächenprodukt von 1,2 Gy·cm². Wie groß ist die effektive Dosis bei einem Koeffizienten von 0,17 mSv pro Gy·cm²?"
+    "fr": "Un cliché d’abdomen à 70 kV délivre un produit dose × surface de {P} Gy·cm². Avec un coefficient de 0,17 mSv par Gy·cm², quelle est la dose efficace ?",
+    "en": "An abdominal film at 70 kV delivers a dose–area product of {P} Gy·cm². With a coefficient of 0.17 mSv per Gy·cm², what is the effective dose?",
+    "de": "Eine Abdomenaufnahme bei 70 kV liefert ein Dosisflächenprodukt von {P} Gy·cm². Wie groß ist die effektive Dosis bei einem Koeffizienten von 0,17 mSv pro Gy·cm²?"
    },
    "answer": 0.204,
    "unit": "mSv",
    "tol": 0.03,
    "steps": {
-    "fr": "1,2 × 0,17 ≈ 0,20 mSv.",
-    "en": "1.2 × 0.17 ≈ 0.20 mSv.",
-    "de": "1,2 × 0,17 ≈ 0,20 mSv."
+    "fr": "{P} × 0,17 ≈ {=0.17*P} mSv.",
+    "en": "{P} × 0.17 ≈ {=0.17*P} mSv.",
+    "de": "{P} × 0,17 ≈ {=0.17*P} mSv."
+   },
+   "gen": {
+    "vars": {
+     "P": {
+      "v": 1.2,
+      "min": 0.2,
+      "max": 5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "0.17*P"
    }
   },
   {
@@ -4637,17 +4892,34 @@
     "de": "DLP = CTDI × untersuchte Länge, dann Multiplikation mit dem Regionskoeffizienten."
    },
    "prompt": {
-    "fr": "Scanner abdominal : CTDI = 12 mGy sur une longueur de 30 cm. Avec un coefficient de 0,015 mSv par mGy·cm, estimer la dose efficace.",
-    "en": "Abdominal CT: CTDI = 12 mGy over a length of 30 cm. With a coefficient of 0.015 mSv per mGy·cm, estimate the effective dose.",
-    "de": "Abdomen-CT: CTDI = 12 mGy über 30 cm Länge. Schätze die effektive Dosis mit einem Koeffizienten von 0,015 mSv pro mGy·cm."
+    "fr": "Scanner abdominal : CTDI = {C} mGy sur une longueur de {L} cm. Avec un coefficient de 0,015 mSv par mGy·cm, estimer la dose efficace.",
+    "en": "Abdominal CT: CTDI = {C} mGy over a length of {L} cm. With a coefficient of 0.015 mSv per mGy·cm, estimate the effective dose.",
+    "de": "Abdomen-CT: CTDI = {C} mGy über {L} cm Länge. Schätze die effektive Dosis mit einem Koeffizienten von 0,015 mSv pro mGy·cm."
    },
    "answer": 5.4,
    "unit": "mSv",
    "tol": 0.03,
    "steps": {
-    "fr": "PDL = 12 × 30 = 360 mGy·cm ; dose = 360 × 0,015 = 5,4 mSv.",
-    "en": "DLP = 12 × 30 = 360 mGy·cm; dose = 360 × 0.015 = 5.4 mSv.",
-    "de": "DLP = 12 × 30 = 360 mGy·cm; Dosis = 360 × 0,015 = 5,4 mSv."
+    "fr": "PDL = {C} × {L} = {=C*L} mGy·cm ; dose = {=C*L} × 0,015 = {=0.015*C*L} mSv.",
+    "en": "DLP = {C} × {L} = {=C*L} mGy·cm; dose = {=C*L} × 0.015 = {=0.015*C*L} mSv.",
+    "de": "DLP = {C} × {L} = {=C*L} mGy·cm; Dosis = {=C*L} × 0,015 = {=0.015*C*L} mSv."
+   },
+   "gen": {
+    "vars": {
+     "C": {
+      "v": 12,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     },
+     "L": {
+      "v": 30,
+      "min": 10,
+      "max": 60,
+      "step": 5
+     }
+    },
+    "expr": "0.015*C*L"
    }
   },
   {
@@ -5023,22 +5295,39 @@
     "de": "Röntgenstrahlen erzeugen: die Röhre"
    },
    "prompt": {
-    "fr": "Modèle du spectre triangulaire : on passe de 70 kV et 200 mA à 84 kV et 300 mA. Par quel facteur le flux énergétique émis est-il multiplié ?",
-    "en": "Triangular spectrum model: settings go from 70 kV and 200 mA to 84 kV and 300 mA. By what factor is the emitted energy flux multiplied?",
-    "de": "Modell des Dreiecksspektrums: Man geht von 70 kV und 200 mA auf 84 kV und 300 mA. Um welchen Faktor steigt der abgegebene Energiefluss?"
+    "fr": "Modèle du spectre triangulaire : on passe de 70 kV et 200 mA à {U} kV et {i} mA. Par quel facteur le flux énergétique émis est-il multiplié ?",
+    "en": "Triangular spectrum model: settings go from 70 kV and 200 mA to {U} kV and {i} mA. By what factor is the emitted energy flux multiplied?",
+    "de": "Modell des Dreiecksspektrums: Man geht von 70 kV und 200 mA auf {U} kV und {i} mA. Um welchen Faktor steigt der abgegebene Energiefluss?"
    },
    "answer": 2.16,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "Φ ∝ i·U² : (300/200) × (84/70)² = 1,5 × 1,44 = 2,16.",
-    "en": "Φ ∝ i·U²: (300/200) × (84/70)² = 1.5 × 1.44 = 2.16.",
-    "de": "Φ ∝ i·U²: (300/200) × (84/70)² = 1,5 × 1,44 = 2,16."
+    "fr": "Φ ∝ i·U² : ({i}/200) × ({U}/70)² = {=i/200} × {=(U/70)^2} = {=i/200*(U/70)^2}.",
+    "en": "Φ ∝ i·U²: ({i}/200) × ({U}/70)² = {=i/200} × {=(U/70)^2} = {=i/200*(U/70)^2}.",
+    "de": "Φ ∝ i·U²: ({i}/200) × ({U}/70)² = {=i/200} × {=(U/70)^2} = {=i/200*(U/70)^2}."
    },
    "explain": {
     "fr": "Le flux est proportionnel au courant et au carré de la tension.",
     "en": "The flux is proportional to the current and to the square of the voltage.",
     "de": "Der Fluss ist proportional zum Strom und zum Quadrat der Spannung."
+   },
+   "gen": {
+    "vars": {
+     "U": {
+      "v": 84,
+      "min": 60,
+      "max": 120,
+      "step": 2
+     },
+     "i": {
+      "v": 300,
+      "min": 100,
+      "max": 500,
+      "step": 50
+     }
+    },
+    "expr": "i/200*(U/70)^2"
    }
   },
   {

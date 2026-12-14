@@ -1137,17 +1137,29 @@
     "de": "GHz vor dem Teilen in Hz umrechnen, dann Meter in Zentimeter."
    },
    "prompt": {
-    "fr": "Un four à micro-ondes fonctionne à 2,45 GHz. Quelle est la longueur d’onde de son rayonnement dans le vide, en centimètres ?",
-    "en": "A microwave oven works at 2.45 GHz. What is the wavelength of its radiation in vacuum, in centimetres?",
-    "de": "Ein Mikrowellenherd arbeitet mit 2,45 GHz. Wie groß ist die Wellenlänge seiner Strahlung im Vakuum in Zentimetern?"
+    "fr": "Un four à micro-ondes fonctionne à {f} GHz. Quelle est la longueur d’onde de son rayonnement dans le vide, en centimètres ?",
+    "en": "A microwave oven works at {f} GHz. What is the wavelength of its radiation in vacuum, in centimetres?",
+    "de": "Ein Mikrowellenherd arbeitet mit {f} GHz. Wie groß ist die Wellenlänge seiner Strahlung im Vakuum in Zentimetern?"
    },
    "answer": 12.2,
    "unit": "cm",
    "tol": 0.02,
    "steps": {
-    "fr": "λ = c/ν = 3 × 10⁸ / 2,45 × 10⁹ = 0,122 m ≈ 12,2 cm ; la période vaut 1/ν ≈ 4,1 × 10⁻¹⁰ s.",
-    "en": "λ = c/ν = 3 × 10⁸ / 2.45 × 10⁹ = 0.122 m ≈ 12.2 cm; the period is 1/ν ≈ 4.1 × 10⁻¹⁰ s.",
-    "de": "λ = c/ν = 3 × 10⁸ / 2,45 × 10⁹ = 0,122 m ≈ 12,2 cm; die Periode beträgt 1/ν ≈ 4,1 × 10⁻¹⁰ s."
+    "fr": "λ = c/ν = 3 × 10⁸ / {f} × 10⁹ = {=0.3/f} m ≈ {=30/f} cm ; la période vaut 1/ν ≈ {=1/(f*10^9)} s.",
+    "en": "λ = c/ν = 3 × 10⁸ / {f} × 10⁹ = {=0.3/f} m ≈ {=30/f} cm; the period is 1/ν ≈ {=1/(f*10^9)} s.",
+    "de": "λ = c/ν = 3 × 10⁸ / {f} × 10⁹ = {=0.3/f} m ≈ {=30/f} cm; die Periode beträgt 1/ν ≈ {=1/(f*10^9)} s."
+   },
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 2.45,
+      "min": 0.5,
+      "max": 10,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "30/f"
    }
   },
   {
@@ -1166,17 +1178,29 @@
     "de": "Joule → Elektronvolt: durch die Elementarladung teilen."
    },
    "prompt": {
-    "fr": "Quelle est l’énergie, en keV, d’un photon de fréquence 3,0 × 10¹⁹ Hz ? (h = 6,63 × 10⁻³⁴ J·s ; 1 eV = 1,6 × 10⁻¹⁹ J)",
-    "en": "What is the energy, in keV, of a photon of frequency 3.0 × 10¹⁹ Hz? (h = 6.63 × 10⁻³⁴ J·s; 1 eV = 1.6 × 10⁻¹⁹ J)",
-    "de": "Wie groß ist die Energie in keV eines Photons der Frequenz 3,0 × 10¹⁹ Hz? (h = 6,63 × 10⁻³⁴ J·s; 1 eV = 1,6 × 10⁻¹⁹ J)"
+    "fr": "Quelle est l’énergie, en keV, d’un photon de fréquence {n} × 10¹⁹ Hz ? (h = 6,63 × 10⁻³⁴ J·s ; 1 eV = 1,6 × 10⁻¹⁹ J)",
+    "en": "What is the energy, in keV, of a photon of frequency {n} × 10¹⁹ Hz? (h = 6.63 × 10⁻³⁴ J·s; 1 eV = 1.6 × 10⁻¹⁹ J)",
+    "de": "Wie groß ist die Energie in keV eines Photons der Frequenz {n} × 10¹⁹ Hz? (h = 6,63 × 10⁻³⁴ J·s; 1 eV = 1,6 × 10⁻¹⁹ J)"
    },
    "answer": 124,
    "unit": "keV",
    "tol": 0.03,
    "steps": {
-    "fr": "E = hν = 6,63 × 10⁻³⁴ × 3,0 × 10¹⁹ = 1,99 × 10⁻¹⁴ J ; en eV : 1,99 × 10⁻¹⁴ / 1,6 × 10⁻¹⁹ ≈ 1,24 × 10⁵ eV = 124 keV.",
-    "en": "E = hν = 6.63 × 10⁻³⁴ × 3.0 × 10¹⁹ = 1.99 × 10⁻¹⁴ J; in eV: 1.99 × 10⁻¹⁴ / 1.6 × 10⁻¹⁹ ≈ 1.24 × 10⁵ eV = 124 keV.",
-    "de": "E = hν = 6,63 × 10⁻³⁴ × 3,0 × 10¹⁹ = 1,99 × 10⁻¹⁴ J; in eV: 1,99 × 10⁻¹⁴ / 1,6 × 10⁻¹⁹ ≈ 1,24 × 10⁵ eV = 124 keV."
+    "fr": "E = hν = 6,63 × 10⁻³⁴ × {n} × 10¹⁹ = {=6.63*n/10^15} J ; en eV : {=6.63*n/10^15} / 1,6 × 10⁻¹⁹ ≈ {=6.63*n*10^4/1.6} eV = {=6.63*n*10/1.6} keV.",
+    "en": "E = hν = 6.63 × 10⁻³⁴ × {n} × 10¹⁹ = {=6.63*n/10^15} J; in eV: {=6.63*n/10^15} / 1.6 × 10⁻¹⁹ ≈ {=6.63*n*10^4/1.6} eV = {=6.63*n*10/1.6} keV.",
+    "de": "E = hν = 6,63 × 10⁻³⁴ × {n} × 10¹⁹ = {=6.63*n/10^15} J; in eV: {=6.63*n/10^15} / 1,6 × 10⁻¹⁹ ≈ {=6.63*n*10^4/1.6} eV = {=6.63*n*10/1.6} keV."
+   },
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 3.0,
+      "min": 0.5,
+      "max": 10,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "6.63*n*10/1.6"
    }
   },
   {
@@ -1276,17 +1300,28 @@
     "de": "Das Zählen in Halbwertsschichten erspart die Exponentialfunktion."
    },
    "prompt": {
-    "fr": "Un écran de plomb de 2 mm protège un manipulateur de photons dont la CDA dans le plomb vaut 0,25 mm. Par quel facteur le débit de photons est-il divisé ?",
-    "en": "A 2 mm lead screen protects a technologist from photons whose half-value layer in lead is 0.25 mm. By what factor is the photon flux divided?",
-    "de": "Ein 2-mm-Bleischirm schützt eine MTRA vor Photonen mit einer Halbwertsschicht in Blei von 0,25 mm. Um welchen Faktor wird der Photonenfluss geteilt?"
+    "fr": "Un écran de plomb de {e} mm protège un manipulateur de photons dont la CDA dans le plomb vaut 0,25 mm. Par quel facteur le débit de photons est-il divisé ?",
+    "en": "A {e} mm lead screen protects a technologist from photons whose half-value layer in lead is 0.25 mm. By what factor is the photon flux divided?",
+    "de": "Ein {e}-mm-Bleischirm schützt eine MTRA vor Photonen mit einer Halbwertsschicht in Blei von 0,25 mm. Um welchen Faktor wird der Photonenfluss geteilt?"
    },
    "answer": 256,
    "unit": "",
    "tol": 0.02,
    "steps": {
-    "fr": "2 mm = 8 CDA ; facteur = 2⁸ = 256. Coefficient linéaire : µ = ln 2 / 0,025 cm ≈ 27,7 cm⁻¹.",
-    "en": "2 mm = 8 half-value layers; factor = 2⁸ = 256. Linear coefficient: µ = ln 2 / 0.025 cm ≈ 27.7 cm⁻¹.",
-    "de": "2 mm = 8 Halbwertsschichten; Faktor = 2⁸ = 256. Linearer Koeffizient: µ = ln 2 / 0,025 cm ≈ 27,7 cm⁻¹."
+    "fr": "{e} mm = {=e/0.25} CDA ; facteur = 2^{=e/0.25} = {=2^(e/0.25)}. Coefficient linéaire : µ = ln 2 / 0,025 cm ≈ 27,7 cm⁻¹.",
+    "en": "{e} mm = {=e/0.25} half-value layers; factor = 2^{=e/0.25} = {=2^(e/0.25)}. Linear coefficient: µ = ln 2 / 0.025 cm ≈ 27.7 cm⁻¹.",
+    "de": "{e} mm = {=e/0.25} Halbwertsschichten; Faktor = 2^{=e/0.25} = {=2^(e/0.25)}. Linearer Koeffizient: µ = ln 2 / 0,025 cm ≈ 27,7 cm⁻¹."
+   },
+   "gen": {
+    "vars": {
+     "e": {
+      "v": 2,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.25
+     }
+    },
+    "expr": "2^(e/0.25)"
    }
   },
   {
@@ -1305,17 +1340,36 @@
     "de": "Das Quadrat des Abstands im Nenner, nicht der Abstand."
    },
    "prompt": {
-    "fr": "À 50 cm d’un flacon radioactif assimilé à une source ponctuelle, le débit de dose vaut 0,9 µGy·h⁻¹. Que vaut-il à 1,5 m, en µGy·h⁻¹ ?",
-    "en": "At 50 cm from a radioactive vial treated as a point source, the dose rate is 0.9 µGy·h⁻¹. What is it at 1.5 m, in µGy·h⁻¹?",
-    "de": "In 50 cm Abstand von einem als Punktquelle betrachteten radioaktiven Fläschchen beträgt die Dosisleistung 0,9 µGy·h⁻¹. Wie groß ist sie in 1,5 m, in µGy·h⁻¹?"
+    "fr": "À 50 cm d’un flacon radioactif assimilé à une source ponctuelle, le débit de dose vaut {D} µGy·h⁻¹. Que vaut-il à {r2} m, en µGy·h⁻¹ ?",
+    "en": "At 50 cm from a radioactive vial treated as a point source, the dose rate is {D} µGy·h⁻¹. What is it at {r2} m, in µGy·h⁻¹?",
+    "de": "In 50 cm Abstand von einem als Punktquelle betrachteten radioaktiven Fläschchen beträgt die Dosisleistung {D} µGy·h⁻¹. Wie groß ist sie in {r2} m, in µGy·h⁻¹?"
    },
    "answer": 0.1,
    "unit": "µGy/h",
    "tol": 0.02,
    "steps": {
-    "fr": "La distance est multipliée par 3 : débit divisé par 3² = 9. 0,9 / 9 = 0,1 µGy·h⁻¹.",
-    "en": "The distance is multiplied by 3: dose rate divided by 3² = 9. 0.9 / 9 = 0.1 µGy·h⁻¹.",
-    "de": "Der Abstand wird verdreifacht: Dosisleistung durch 3² = 9 geteilt. 0,9 / 9 = 0,1 µGy·h⁻¹."
+    "fr": "La distance est multipliée par {=2*r2} : débit divisé par {=2*r2}² = {=4*r2*r2}. {D} / {=4*r2*r2} = {=D/(4*r2*r2)} µGy·h⁻¹.",
+    "en": "The distance is multiplied by {=2*r2}: dose rate divided by {=2*r2}² = {=4*r2*r2}. {D} / {=4*r2*r2} = {=D/(4*r2*r2)} µGy·h⁻¹.",
+    "de": "Der Abstand wird um den Faktor {=2*r2} vergrößert: Dosisleistung durch {=2*r2}² = {=4*r2*r2} geteilt. {D} / {=4*r2*r2} = {=D/(4*r2*r2)} µGy·h⁻¹."
+   },
+   "gen": {
+    "vars": {
+     "D": {
+      "v": 0.9,
+      "min": 0.1,
+      "max": 5,
+      "step": 0.1,
+      "dp": 1
+     },
+     "r2": {
+      "v": 1.5,
+      "min": 1,
+      "max": 4,
+      "step": 0.5,
+      "dp": 1
+     }
+    },
+    "expr": "D/(4*r2*r2)"
    }
   },
   {
@@ -1555,17 +1609,28 @@
     "de": "Ist die Dauer ein Vielfaches der Halbwertszeit, teilt man entsprechend oft durch 2."
    },
    "prompt": {
-    "fr": "Une source de période 6 h a une activité de 800 MBq. Quelle est son activité, en MBq, 18 h plus tard ?",
-    "en": "A source with a half-life of 6 h has an activity of 800 MBq. What is its activity, in MBq, 18 h later?",
-    "de": "Eine Quelle mit Halbwertszeit 6 h hat eine Aktivität von 800 MBq. Wie groß ist ihre Aktivität in MBq nach 18 h?"
+    "fr": "Une source de période 6 h a une activité de {A} MBq. Quelle est son activité, en MBq, 18 h plus tard ?",
+    "en": "A source with a half-life of 6 h has an activity of {A} MBq. What is its activity, in MBq, 18 h later?",
+    "de": "Eine Quelle mit Halbwertszeit 6 h hat eine Aktivität von {A} MBq. Wie groß ist ihre Aktivität in MBq nach 18 h?"
    },
    "answer": 100,
    "unit": "MBq",
    "tol": 0.02,
    "steps": {
-    "fr": "18 h = 3 périodes ; 800 / 2³ = 100 MBq.",
-    "en": "18 h = 3 half-lives; 800 / 2³ = 100 MBq.",
-    "de": "18 h = 3 Halbwertszeiten; 800 / 2³ = 100 MBq."
+    "fr": "18 h = 3 périodes ; {A} / 2³ = {=A/8} MBq.",
+    "en": "18 h = 3 half-lives; {A} / 2³ = {=A/8} MBq.",
+    "de": "18 h = 3 Halbwertszeiten; {A} / 2³ = {=A/8} MBq."
+   },
+   "gen": {
+    "vars": {
+     "A": {
+      "v": 800,
+      "min": 100,
+      "max": 2000,
+      "step": 100
+     }
+    },
+    "expr": "A/8"
    }
   },
   {
@@ -1762,17 +1827,28 @@
     "de": "Den Rückweg nicht vergessen: Die Strecke ist die doppelte Tiefe."
    },
    "prompt": {
-    "fr": "Une sonde reçoit l’écho d’une interface située à 6 cm de profondeur dans un tissu où les ultrasons vont à 1500 m·s⁻¹. Quel est le délai entre émission et réception, en microsecondes ?",
-    "en": "A probe receives the echo from an interface 6 cm deep in a tissue where ultrasound travels at 1500 m·s⁻¹. What is the delay between emission and reception, in microseconds?",
-    "de": "Eine Sonde empfängt das Echo einer Grenzfläche in 6 cm Tiefe in einem Gewebe mit Schallgeschwindigkeit 1500 m·s⁻¹. Wie groß ist die Laufzeit zwischen Senden und Empfang in Mikrosekunden?"
+    "fr": "Une sonde reçoit l’écho d’une interface située à {d} cm de profondeur dans un tissu où les ultrasons vont à 1500 m·s⁻¹. Quel est le délai entre émission et réception, en microsecondes ?",
+    "en": "A probe receives the echo from an interface {d} cm deep in a tissue where ultrasound travels at 1500 m·s⁻¹. What is the delay between emission and reception, in microseconds?",
+    "de": "Eine Sonde empfängt das Echo einer Grenzfläche in {d} cm Tiefe in einem Gewebe mit Schallgeschwindigkeit 1500 m·s⁻¹. Wie groß ist die Laufzeit zwischen Senden und Empfang in Mikrosekunden?"
    },
    "answer": 80,
    "unit": "µs",
    "tol": 0.02,
    "steps": {
-    "fr": "Aller-retour : 2 × 0,06 = 0,12 m ; t = 0,12 / 1500 = 8 × 10⁻⁵ s = 80 µs.",
-    "en": "Round trip: 2 × 0.06 = 0.12 m; t = 0.12 / 1500 = 8 × 10⁻⁵ s = 80 µs.",
-    "de": "Hin und zurück: 2 × 0,06 = 0,12 m; t = 0,12 / 1500 = 8 × 10⁻⁵ s = 80 µs."
+    "fr": "Aller-retour : 2 × {=d/100} = {=d/50} m ; t = {=d/50} / 1500 = {=d/50/1500} s = {=d/50/1500*10^6} µs.",
+    "en": "Round trip: 2 × {=d/100} = {=d/50} m; t = {=d/50} / 1500 = {=d/50/1500} s = {=d/50/1500*10^6} µs.",
+    "de": "Hin und zurück: 2 × {=d/100} = {=d/50} m; t = {=d/50} / 1500 = {=d/50/1500} s = {=d/50/1500*10^6} µs."
+   },
+   "gen": {
+    "vars": {
+     "d": {
+      "v": 6,
+      "min": 1,
+      "max": 15,
+      "step": 1
+     }
+    },
+    "expr": "d/50/1500*10^6"
    }
   },
   {
@@ -1872,17 +1948,29 @@
     "de": "Die Resonanzfrequenz ist proportional zu B₀."
    },
    "prompt": {
-    "fr": "Quelle est la fréquence de Larmor du proton, en MHz, dans un champ de 1,5 T ? (γ/2π = 42,6 MHz·T⁻¹)",
-    "en": "What is the proton’s Larmor frequency, in MHz, in a 1.5 T field? (γ/2π = 42.6 MHz·T⁻¹)",
-    "de": "Wie groß ist die Larmor-Frequenz des Protons in MHz in einem Feld von 1,5 T? (γ/2π = 42,6 MHz·T⁻¹)"
+    "fr": "Quelle est la fréquence de Larmor du proton, en MHz, dans un champ de {B} T ? (γ/2π = 42,6 MHz·T⁻¹)",
+    "en": "What is the proton’s Larmor frequency, in MHz, in a {B} T field? (γ/2π = 42.6 MHz·T⁻¹)",
+    "de": "Wie groß ist die Larmor-Frequenz des Protons in MHz in einem Feld von {B} T? (γ/2π = 42,6 MHz·T⁻¹)"
    },
    "answer": 63.9,
    "unit": "MHz",
    "tol": 0.01,
    "steps": {
-    "fr": "ν₀ = 42,6 × 1,5 = 63,9 MHz.",
-    "en": "ν₀ = 42.6 × 1.5 = 63.9 MHz.",
-    "de": "ν₀ = 42,6 × 1,5 = 63,9 MHz."
+    "fr": "ν₀ = 42,6 × {B} = {=42.6*B} MHz.",
+    "en": "ν₀ = 42.6 × {B} = {=42.6*B} MHz.",
+    "de": "ν₀ = 42,6 × {B} = {=42.6*B} MHz."
+   },
+   "gen": {
+    "vars": {
+     "B": {
+      "v": 1.5,
+      "min": 0.2,
+      "max": 7,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "42.6*B"
    }
   },
   {
@@ -1901,17 +1989,28 @@
     "de": "π/2 = eine Viertelumdrehung der Präzession um B₁."
    },
    "prompt": {
-    "fr": "Quelle est la durée, en millisecondes, d’une impulsion π/2 appliquée à des protons avec un champ tournant B₁ = 10 µT ? (γ/2π = 42,6 MHz·T⁻¹)",
-    "en": "What is the duration, in milliseconds, of a π/2 pulse applied to protons with a rotating field B₁ = 10 µT? (γ/2π = 42.6 MHz·T⁻¹)",
-    "de": "Wie lange dauert in Millisekunden ein π/2-Puls für Protonen bei einem rotierenden Feld B₁ = 10 µT? (γ/2π = 42,6 MHz·T⁻¹)"
+    "fr": "Quelle est la durée, en millisecondes, d’une impulsion π/2 appliquée à des protons avec un champ tournant B₁ = {B} µT ? (γ/2π = 42,6 MHz·T⁻¹)",
+    "en": "What is the duration, in milliseconds, of a π/2 pulse applied to protons with a rotating field B₁ = {B} µT? (γ/2π = 42.6 MHz·T⁻¹)",
+    "de": "Wie lange dauert in Millisekunden ein π/2-Puls für Protonen bei einem rotierenden Feld B₁ = {B} µT? (γ/2π = 42,6 MHz·T⁻¹)"
    },
    "answer": 0.587,
    "unit": "ms",
    "tol": 0.03,
    "steps": {
-    "fr": "Fréquence de précession autour de B₁ : 42,6 × 10⁶ × 10⁻⁵ = 426 Hz, soit un tour en 2,35 ms. Un quart de tour (π/2) : 2,35 / 4 ≈ 0,59 ms.",
-    "en": "Precession frequency about B₁: 42.6 × 10⁶ × 10⁻⁵ = 426 Hz, i.e. one turn in 2.35 ms. A quarter turn (π/2): 2.35 / 4 ≈ 0.59 ms.",
-    "de": "Präzessionsfrequenz um B₁: 42,6 × 10⁶ × 10⁻⁵ = 426 Hz, also eine Umdrehung in 2,35 ms. Eine Viertelumdrehung (π/2): 2,35 / 4 ≈ 0,59 ms."
+    "fr": "Fréquence de précession autour de B₁ : 42,6 × 10⁶ × {B} × 10⁻⁶ = {=42.6*B} Hz, soit un tour en {=1000/(42.6*B)} ms. Un quart de tour (π/2) : {=1000/(42.6*B)} / 4 ≈ {=250/(42.6*B)} ms.",
+    "en": "Precession frequency about B₁: 42.6 × 10⁶ × {B} × 10⁻⁶ = {=42.6*B} Hz, i.e. one turn in {=1000/(42.6*B)} ms. A quarter turn (π/2): {=1000/(42.6*B)} / 4 ≈ {=250/(42.6*B)} ms.",
+    "de": "Präzessionsfrequenz um B₁: 42,6 × 10⁶ × {B} × 10⁻⁶ = {=42.6*B} Hz, also eine Umdrehung in {=1000/(42.6*B)} ms. Eine Viertelumdrehung (π/2): {=1000/(42.6*B)} / 4 ≈ {=250/(42.6*B)} ms."
+   },
+   "gen": {
+    "vars": {
+     "B": {
+      "v": 10,
+      "min": 5,
+      "max": 30,
+      "step": 1
+     }
+    },
+    "expr": "250/(42.6*B)"
    }
   },
   {
@@ -1946,24 +2045,36 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Quelle est la température équivalente, en kelvins, d’un photon de longueur d’onde 1 mm ? (h = 6,63 × 10⁻³⁴ J·s ; c = 3 × 10⁸ m·s⁻¹ ; k = 1,38 × 10⁻²³ J·K⁻¹)",
-    "en": "What is the equivalent temperature, in kelvins, of a photon of wavelength 1 mm? (h = 6.63 × 10⁻³⁴ J·s; c = 3 × 10⁸ m·s⁻¹; k = 1.38 × 10⁻²³ J·K⁻¹)",
-    "de": "Wie groß ist die Äquivalenttemperatur in Kelvin eines Photons der Wellenlänge 1 mm? (h = 6,63 × 10⁻³⁴ J·s; c = 3 × 10⁸ m·s⁻¹; k = 1,38 × 10⁻²³ J·K⁻¹)"
+    "fr": "Quelle est la température équivalente, en kelvins, d’un photon de longueur d’onde {L} mm ? (h = 6,63 × 10⁻³⁴ J·s ; c = 3 × 10⁸ m·s⁻¹ ; k = 1,38 × 10⁻²³ J·K⁻¹)",
+    "en": "What is the equivalent temperature, in kelvins, of a photon of wavelength {L} mm? (h = 6.63 × 10⁻³⁴ J·s; c = 3 × 10⁸ m·s⁻¹; k = 1.38 × 10⁻²³ J·K⁻¹)",
+    "de": "Wie groß ist die Äquivalenttemperatur in Kelvin eines Photons der Wellenlänge {L} mm? (h = 6,63 × 10⁻³⁴ J·s; c = 3 × 10⁸ m·s⁻¹; k = 1,38 × 10⁻²³ J·K⁻¹)"
    },
    "answer": 14.4,
    "unit": "K",
    "tol": 0.03,
    "steps": {
-    "fr": "E = hc/λ = 6,63 × 10⁻³⁴ × 3 × 10⁸ / 10⁻³ = 1,99 × 10⁻²² J ; T = E/k = 1,99 × 10⁻²² / 1,38 × 10⁻²³ ≈ 14,4 K.",
-    "en": "E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ / 10⁻³ = 1.99 × 10⁻²² J; T = E/k = 1.99 × 10⁻²² / 1.38 × 10⁻²³ ≈ 14.4 K.",
-    "de": "E = hc/λ = 6,63 × 10⁻³⁴ × 3 × 10⁸ / 10⁻³ = 1,99 × 10⁻²² J; T = E/k = 1,99 × 10⁻²² / 1,38 × 10⁻²³ ≈ 14,4 K."
+    "fr": "E = hc/λ = 6,63 × 10⁻³⁴ × 3 × 10⁸ / ({L} × 10⁻³) = {=1.989/L/10^22} J ; T = E/k = {=1.989/L/10^22} / 1,38 × 10⁻²³ ≈ {=14.41/L} K.",
+    "en": "E = hc/λ = 6.63 × 10⁻³⁴ × 3 × 10⁸ / ({L} × 10⁻³) = {=1.989/L/10^22} J; T = E/k = {=1.989/L/10^22} / 1.38 × 10⁻²³ ≈ {=14.41/L} K.",
+    "de": "E = hc/λ = 6,63 × 10⁻³⁴ × 3 × 10⁸ / ({L} × 10⁻³) = {=1.989/L/10^22} J; T = E/k = {=1.989/L/10^22} / 1,38 × 10⁻²³ ≈ {=14.41/L} K."
    },
    "explain": {
     "fr": "La température équivalente est celle pour laquelle kT égale l’énergie du photon : λ en mètres, E en joules.",
     "en": "The equivalent temperature is the one at which kT equals the photon energy: λ in metres, E in joules.",
     "de": "Die Äquivalenttemperatur ist die, bei der kT der Photonenenergie entspricht: λ in Metern, E in Joule."
    },
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "L": {
+      "v": 1,
+      "min": 0.1,
+      "max": 10,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "14.41/L"
+   }
   },
   {
    "id": "paces-qcm-13-0020",
@@ -1975,24 +2086,36 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Un radionucléide a une constante radioactive λ = 0,050 j⁻¹. Au bout de combien de jours son activité n’est-elle plus que 10 % de l’activité initiale ?",
-    "en": "A radionuclide has a decay constant λ = 0.050 d⁻¹. After how many days is its activity down to 10 % of the initial activity?",
-    "de": "Ein Radionuklid hat die Zerfallskonstante λ = 0,050 d⁻¹. Nach wie vielen Tagen beträgt seine Aktivität nur noch 10 % der Anfangsaktivität?"
+    "fr": "Un radionucléide a une constante radioactive λ = {l} j⁻¹. Au bout de combien de jours son activité n’est-elle plus que 10 % de l’activité initiale ?",
+    "en": "A radionuclide has a decay constant λ = {l} d⁻¹. After how many days is its activity down to 10 % of the initial activity?",
+    "de": "Ein Radionuklid hat die Zerfallskonstante λ = {l} d⁻¹. Nach wie vielen Tagen beträgt seine Aktivität nur noch 10 % der Anfangsaktivität?"
    },
    "answer": 46.1,
    "unit": "j",
    "tol": 0.01,
    "steps": {
-    "fr": "t = ln(A₀/A)/λ = ln 10 / 0,050 = 2,303 / 0,050 ≈ 46,1 jours (la période vaut ln 2/λ ≈ 13,9 j : un peu plus de 3 périodes).",
-    "en": "t = ln(A₀/A)/λ = ln 10 / 0.050 = 2.303 / 0.050 ≈ 46.1 days (the half-life is ln 2/λ ≈ 13.9 d: a little over 3 half-lives).",
-    "de": "t = ln(A₀/A)/λ = ln 10 / 0,050 = 2,303 / 0,050 ≈ 46,1 Tage (die Halbwertszeit ist ln 2/λ ≈ 13,9 d: gut 3 Halbwertszeiten)."
+    "fr": "t = ln(A₀/A)/λ = ln 10 / {l} = 2,303 / {l} ≈ {=ln(10)/l} jours (la période vaut ln 2/λ ≈ {=ln(2)/l} j : un peu plus de 3 périodes).",
+    "en": "t = ln(A₀/A)/λ = ln 10 / {l} = 2.303 / {l} ≈ {=ln(10)/l} days (the half-life is ln 2/λ ≈ {=ln(2)/l} d: a little over 3 half-lives).",
+    "de": "t = ln(A₀/A)/λ = ln 10 / {l} = 2,303 / {l} ≈ {=ln(10)/l} Tage (die Halbwertszeit ist ln 2/λ ≈ {=ln(2)/l} d: gut 3 Halbwertszeiten)."
    },
    "explain": {
     "fr": "On isole t dans A = A₀·e^(−λt) en prenant le logarithme ; garder λ et t dans la même unité de temps.",
     "en": "Isolate t in A = A₀·e^(−λt) by taking the logarithm; keep λ and t in the same time unit.",
     "de": "t aus A = A₀·e^(−λt) durch Logarithmieren isolieren; λ und t in derselben Zeiteinheit halten."
    },
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "l": {
+      "v": 0.05,
+      "min": 0.01,
+      "max": 0.2,
+      "step": 0.005,
+      "dp": 3
+     }
+    },
+    "expr": "ln(10)/l"
+   }
   },
   {
    "id": "paces-qcm-13-0021",
@@ -2004,17 +2127,17 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Un positon et un électron, ayant chacun une énergie cinétique de 0,30 MeV, se heurtent de front et s’annihilent en deux photons d’égale énergie. Quelle est l’énergie de chaque photon, en MeV ?",
-    "en": "A positron and an electron, each with a kinetic energy of 0.30 MeV, collide head-on and annihilate into two photons of equal energy. What is the energy of each photon, in MeV?",
-    "de": "Ein Positron und ein Elektron mit je 0,30 MeV kinetischer Energie stoßen frontal zusammen und annihilieren in zwei Photonen gleicher Energie. Wie groß ist die Energie jedes Photons in MeV?"
+    "fr": "Un positon et un électron, ayant chacun une énergie cinétique de {E} MeV, se heurtent de front et s’annihilent en deux photons d’égale énergie. Quelle est l’énergie de chaque photon, en MeV ?",
+    "en": "A positron and an electron, each with a kinetic energy of {E} MeV, collide head-on and annihilate into two photons of equal energy. What is the energy of each photon, in MeV?",
+    "de": "Ein Positron und ein Elektron mit je {E} MeV kinetischer Energie stoßen frontal zusammen und annihilieren in zwei Photonen gleicher Energie. Wie groß ist die Energie jedes Photons in MeV?"
    },
    "answer": 0.811,
    "unit": "MeV",
    "tol": 0.01,
    "steps": {
-    "fr": "Énergie totale = 2 × (0,511 + 0,30) = 1,622 MeV, partagée entre deux photons : 0,811 MeV chacun.",
-    "en": "Total energy = 2 × (0.511 + 0.30) = 1.622 MeV, shared between two photons: 0.811 MeV each.",
-    "de": "Gesamtenergie = 2 × (0,511 + 0,30) = 1,622 MeV, auf zwei Photonen verteilt: je 0,811 MeV."
+    "fr": "Énergie totale = 2 × (0,511 + {E}) = {=2*(0.511+E)} MeV, partagée entre deux photons : {=0.511+E} MeV chacun.",
+    "en": "Total energy = 2 × (0.511 + {E}) = {=2*(0.511+E)} MeV, shared between two photons: {=0.511+E} MeV each.",
+    "de": "Gesamtenergie = 2 × (0,511 + {E}) = {=2*(0.511+E)} MeV, auf zwei Photonen verteilt: je {=0.511+E} MeV."
    },
    "explain": {
     "fr": "Chaque photon emporte l’énergie totale d’une particule : énergie de masse (511 keV) plus énergie cinétique. Réponse déduite du cours (pas de corrigé dans le livre).",
@@ -2022,7 +2145,19 @@
     "de": "Jedes Photon trägt die Gesamtenergie eines Teilchens: Ruheenergie (511 keV) plus kinetische Energie. Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "E": {
+      "v": 0.3,
+      "min": 0,
+      "max": 2,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "0.511+E"
+   }
   },
   {
    "id": "paces-qcm-13-0022",
@@ -2210,24 +2345,36 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Pour des photons donnés, la CDA du plomb vaut 0,40 mm. Sachant que ρ(Pb) = 11,3 g·cm⁻³, quel est le coefficient d’atténuation massique, en cm²·g⁻¹ ?",
-    "en": "For given photons, the half-value layer of lead is 0.40 mm. Given ρ(Pb) = 11.3 g·cm⁻³, what is the mass attenuation coefficient, in cm²·g⁻¹?",
-    "de": "Für bestimmte Photonen beträgt die Halbwertsschicht von Blei 0,40 mm. Mit ρ(Pb) = 11,3 g·cm⁻³: Wie groß ist der Massenschwächungskoeffizient in cm²·g⁻¹?"
+    "fr": "Pour des photons donnés, la CDA du plomb vaut {c} mm. Sachant que ρ(Pb) = 11,3 g·cm⁻³, quel est le coefficient d’atténuation massique, en cm²·g⁻¹ ?",
+    "en": "For given photons, the half-value layer of lead is {c} mm. Given ρ(Pb) = 11.3 g·cm⁻³, what is the mass attenuation coefficient, in cm²·g⁻¹?",
+    "de": "Für bestimmte Photonen beträgt die Halbwertsschicht von Blei {c} mm. Mit ρ(Pb) = 11,3 g·cm⁻³: Wie groß ist der Massenschwächungskoeffizient in cm²·g⁻¹?"
    },
    "answer": 1.53,
    "unit": "cm²/g",
    "tol": 0.02,
    "steps": {
-    "fr": "µ = ln 2 / CDA = 0,693 / 0,040 cm ≈ 17,3 cm⁻¹ ; µ/ρ = 17,3 / 11,3 ≈ 1,53 cm²·g⁻¹.",
-    "en": "µ = ln 2 / HVL = 0.693 / 0.040 cm ≈ 17.3 cm⁻¹; µ/ρ = 17.3 / 11.3 ≈ 1.53 cm²·g⁻¹.",
-    "de": "µ = ln 2 / HWS = 0,693 / 0,040 cm ≈ 17,3 cm⁻¹; µ/ρ = 17,3 / 11,3 ≈ 1,53 cm²·g⁻¹."
+    "fr": "µ = ln 2 / CDA = 0,693 / {=c/10} cm ≈ {=0.693/(c/10)} cm⁻¹ ; µ/ρ = {=0.693/(c/10)} / 11,3 ≈ {=0.693/(c/10)/11.3} cm²·g⁻¹.",
+    "en": "µ = ln 2 / HVL = 0.693 / {=c/10} cm ≈ {=0.693/(c/10)} cm⁻¹; µ/ρ = {=0.693/(c/10)} / 11.3 ≈ {=0.693/(c/10)/11.3} cm²·g⁻¹.",
+    "de": "µ = ln 2 / HWS = 0,693 / {=c/10} cm ≈ {=0.693/(c/10)} cm⁻¹; µ/ρ = {=0.693/(c/10)} / 11,3 ≈ {=0.693/(c/10)/11.3} cm²·g⁻¹."
    },
    "explain": {
     "fr": "Exprimer la CDA en cm pour obtenir µ en cm⁻¹, puis diviser par la masse volumique en g·cm⁻³.",
     "en": "Express the HVL in cm to get µ in cm⁻¹, then divide by the density in g·cm⁻³.",
     "de": "HWS in cm angeben, um µ in cm⁻¹ zu erhalten, dann durch die Dichte in g·cm⁻³ teilen."
    },
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "c": {
+      "v": 0.4,
+      "min": 0.1,
+      "max": 2,
+      "step": 0.05,
+      "dp": 2
+     }
+    },
+    "expr": "0.693/(c/10)/11.3"
+   }
   },
   {
    "id": "paces-qcm-13-0026",
@@ -2239,25 +2386,43 @@
    "type": "calc",
    "level": 3,
    "prompt": {
-    "fr": "Une impulsion traverse 3 cm de tissu (Z₁ = 1,6 × 10⁶ kg·m⁻²·s⁻¹, coefficient d’atténuation en intensité 20 m⁻¹) puis atteint un os (Z₂ = 6,4 × 10⁶ kg·m⁻²·s⁻¹) en incidence normale. Quel pourcentage de l’intensité émise revient à la sonde ?",
-    "en": "A pulse crosses 3 cm of tissue (Z₁ = 1.6 × 10⁶ kg·m⁻²·s⁻¹, intensity attenuation coefficient 20 m⁻¹) and then reaches bone (Z₂ = 6.4 × 10⁶ kg·m⁻²·s⁻¹) at normal incidence. What percentage of the emitted intensity returns to the probe?",
-    "de": "Ein Impuls durchquert 3 cm Gewebe (Z₁ = 1,6 × 10⁶ kg·m⁻²·s⁻¹, Intensitäts-Schwächungskoeffizient 20 m⁻¹) und trifft dann senkrecht auf Knochen (Z₂ = 6,4 × 10⁶ kg·m⁻²·s⁻¹). Wie viel Prozent der gesendeten Intensität kehren zur Sonde zurück?"
+    "fr": "Une impulsion traverse {x} cm de tissu (Z₁ = 1,6 × 10⁶ kg·m⁻²·s⁻¹, coefficient d’atténuation en intensité 20 m⁻¹) puis atteint un os (Z₂ = {Z} × 10⁶ kg·m⁻²·s⁻¹) en incidence normale. Quel pourcentage de l’intensité émise revient à la sonde ?",
+    "en": "A pulse crosses {x} cm of tissue (Z₁ = 1.6 × 10⁶ kg·m⁻²·s⁻¹, intensity attenuation coefficient 20 m⁻¹) and then reaches bone (Z₂ = {Z} × 10⁶ kg·m⁻²·s⁻¹) at normal incidence. What percentage of the emitted intensity returns to the probe?",
+    "de": "Ein Impuls durchquert {x} cm Gewebe (Z₁ = 1,6 × 10⁶ kg·m⁻²·s⁻¹, Intensitäts-Schwächungskoeffizient 20 m⁻¹) und trifft dann senkrecht auf Knochen (Z₂ = {Z} × 10⁶ kg·m⁻²·s⁻¹). Wie viel Prozent der gesendeten Intensität kehren zur Sonde zurück?"
    },
    "answer": 10.8,
    "unit": "%",
    "tol": 0.03,
    "steps": {
-    "fr": "R = (4,8/8,0)² = 0,36 ; atténuation aller-retour : e^(−20 × 0,06) = e^(−1,2) ≈ 0,301 ; écho = 0,36 × 0,301 ≈ 0,108, soit ≈ 10,8 %.",
-    "en": "R = (4.8/8.0)² = 0.36; round-trip attenuation: e^(−20 × 0.06) = e^(−1.2) ≈ 0.301; echo = 0.36 × 0.301 ≈ 0.108, i.e. ≈ 10.8 %.",
-    "de": "R = (4,8/8,0)² = 0,36; Schwächung hin und zurück: e^(−20 × 0,06) = e^(−1,2) ≈ 0,301; Echo = 0,36 × 0,301 ≈ 0,108, also ≈ 10,8 %."
+    "fr": "R = ({=Z-1.6}/{=Z+1.6})² = {=((Z-1.6)/(Z+1.6))^2} ; atténuation aller-retour : e^(−20 × {=x/50}) = e^(−{=0.4*x}) ≈ {=exp(-0.4*x)} ; écho = {=((Z-1.6)/(Z+1.6))^2} × {=exp(-0.4*x)} ≈ {=((Z-1.6)/(Z+1.6))^2*exp(-0.4*x)}, soit ≈ {=100*((Z-1.6)/(Z+1.6))^2*exp(-0.4*x)} %.",
+    "en": "R = ({=Z-1.6}/{=Z+1.6})² = {=((Z-1.6)/(Z+1.6))^2}; round-trip attenuation: e^(−20 × {=x/50}) = e^(−{=0.4*x}) ≈ {=exp(-0.4*x)}; echo = {=((Z-1.6)/(Z+1.6))^2} × {=exp(-0.4*x)} ≈ {=((Z-1.6)/(Z+1.6))^2*exp(-0.4*x)}, i.e. ≈ {=100*((Z-1.6)/(Z+1.6))^2*exp(-0.4*x)} %.",
+    "de": "R = ({=Z-1.6}/{=Z+1.6})² = {=((Z-1.6)/(Z+1.6))^2}; Schwächung hin und zurück: e^(−20 × {=x/50}) = e^(−{=0.4*x}) ≈ {=exp(-0.4*x)}; Echo = {=((Z-1.6)/(Z+1.6))^2} × {=exp(-0.4*x)} ≈ {=((Z-1.6)/(Z+1.6))^2*exp(-0.4*x)}, also ≈ {=100*((Z-1.6)/(Z+1.6))^2*exp(-0.4*x)} %."
    },
    "explain": {
-    "fr": "Trois facteurs : atténuation à l’aller, réflexion à l’interface, atténuation au retour (distance totale = 2 × 3 cm). Réponse déduite du cours (pas de corrigé dans le livre).",
-    "en": "Three factors: attenuation on the way out, reflection at the interface, attenuation on the way back (total distance = 2 × 3 cm). Answer derived from the course (no worked correction in the book).",
-    "de": "Drei Faktoren: Schwächung auf dem Hinweg, Reflexion an der Grenzfläche, Schwächung auf dem Rückweg (Gesamtstrecke = 2 × 3 cm). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
+    "fr": "Trois facteurs : atténuation à l’aller, réflexion à l’interface, atténuation au retour (distance totale = 2 × {x} cm). Réponse déduite du cours (pas de corrigé dans le livre).",
+    "en": "Three factors: attenuation on the way out, reflection at the interface, attenuation on the way back (total distance = 2 × {x} cm). Answer derived from the course (no worked correction in the book).",
+    "de": "Drei Faktoren: Schwächung auf dem Hinweg, Reflexion an der Grenzfläche, Schwächung auf dem Rückweg (Gesamtstrecke = 2 × {x} cm). Antwort aus dem Kursstoff abgeleitet (keine Lösung im Buch)."
    },
    "source": "gen",
-   "derived": true
+   "derived": true,
+   "gen": {
+    "vars": {
+     "x": {
+      "v": 3,
+      "min": 1,
+      "max": 8,
+      "step": 1
+     },
+     "Z": {
+      "v": 6.4,
+      "min": 3,
+      "max": 8,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "100*((Z-1.6)/(Z+1.6))^2*exp(-0.4*x)"
+   }
   },
   {
    "id": "paces-qcm-13-0027",
@@ -2269,24 +2434,36 @@
    "type": "calc",
    "level": 2,
    "prompt": {
-    "fr": "Une onde ultrasonore d’intensité 2 W·m⁻² se propage dans un milieu d’impédance 1,5 × 10⁶ kg·m⁻²·s⁻¹. Quelle est sa pression acoustique efficace, en pascals ?",
-    "en": "An ultrasound wave of intensity 2 W·m⁻² travels in a medium of impedance 1.5 × 10⁶ kg·m⁻²·s⁻¹. What is its effective (RMS) acoustic pressure, in pascals?",
-    "de": "Eine Ultraschallwelle der Intensität 2 W·m⁻² breitet sich in einem Medium der Impedanz 1,5 × 10⁶ kg·m⁻²·s⁻¹ aus. Wie groß ist ihr effektiver Schalldruck in Pascal?"
+    "fr": "Une onde ultrasonore d’intensité {I} W·m⁻² se propage dans un milieu d’impédance 1,5 × 10⁶ kg·m⁻²·s⁻¹. Quelle est sa pression acoustique efficace, en pascals ?",
+    "en": "An ultrasound wave of intensity {I} W·m⁻² travels in a medium of impedance 1.5 × 10⁶ kg·m⁻²·s⁻¹. What is its effective (RMS) acoustic pressure, in pascals?",
+    "de": "Eine Ultraschallwelle der Intensität {I} W·m⁻² breitet sich in einem Medium der Impedanz 1,5 × 10⁶ kg·m⁻²·s⁻¹ aus. Wie groß ist ihr effektiver Schalldruck in Pascal?"
    },
    "answer": 1732,
    "unit": "Pa",
    "tol": 0.02,
    "steps": {
-    "fr": "I = p²/Z ⇒ p = √(I·Z) = √(2 × 1,5 × 10⁶) = √(3 × 10⁶) ≈ 1732 Pa ≈ 1,7 kPa.",
-    "en": "I = p²/Z ⇒ p = √(I·Z) = √(2 × 1.5 × 10⁶) = √(3 × 10⁶) ≈ 1732 Pa ≈ 1.7 kPa.",
-    "de": "I = p²/Z ⇒ p = √(I·Z) = √(2 × 1,5 × 10⁶) = √(3 × 10⁶) ≈ 1732 Pa ≈ 1,7 kPa."
+    "fr": "I = p²/Z ⇒ p = √(I·Z) = √({I} × 1,5 × 10⁶) = √({=1.5*I} × 10⁶) ≈ {=sqrt(1.5*I*10^6)} Pa ≈ {=sqrt(1.5*I)} kPa.",
+    "en": "I = p²/Z ⇒ p = √(I·Z) = √({I} × 1.5 × 10⁶) = √({=1.5*I} × 10⁶) ≈ {=sqrt(1.5*I*10^6)} Pa ≈ {=sqrt(1.5*I)} kPa.",
+    "de": "I = p²/Z ⇒ p = √(I·Z) = √({I} × 1,5 × 10⁶) = √({=1.5*I} × 10⁶) ≈ {=sqrt(1.5*I*10^6)} Pa ≈ {=sqrt(1.5*I)} kPa."
    },
    "explain": {
-    "fr": "Avec la pression efficace, I = p²/Z ; si l’on demandait l’amplitude, il faudrait multiplier par √2 (≈ 2,45 kPa).",
-    "en": "With the RMS pressure, I = p²/Z; if the amplitude were asked for, multiply by √2 (≈ 2.45 kPa).",
-    "de": "Mit dem Effektivdruck gilt I = p²/Z; wäre die Amplitude gefragt, mit √2 multiplizieren (≈ 2,45 kPa)."
+    "fr": "Avec la pression efficace, I = p²/Z ; si l’on demandait l’amplitude, il faudrait multiplier par √2 (≈ {=sqrt(3*I)} kPa).",
+    "en": "With the RMS pressure, I = p²/Z; if the amplitude were asked for, multiply by √2 (≈ {=sqrt(3*I)} kPa).",
+    "de": "Mit dem Effektivdruck gilt I = p²/Z; wäre die Amplitude gefragt, mit √2 multiplizieren (≈ {=sqrt(3*I)} kPa)."
    },
-   "source": "gen"
+   "source": "gen",
+   "gen": {
+    "vars": {
+     "I": {
+      "v": 2,
+      "min": 0.1,
+      "max": 10,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "sqrt(1.5*I*10^6)"
+   }
   },
   {
    "id": "paces-qcm-13-0028",
