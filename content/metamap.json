@@ -1,0 +1,2322 @@
+{
+ "maps": {
+  "glyco": {
+   "id": "glyco",
+   "vb": [
+    400,
+    734
+   ],
+   "title": {
+    "fr": "La glycolyse",
+    "en": "Glycolysis",
+    "de": "Die Glykolyse"
+   },
+   "sum": {
+    "fr": "Glucose → 2 pyruvates, dans le cytosol, sans O₂. Bilan net : 2 ATP et 2 NADH. Trois étapes irréversibles et régulées : hexokinase, PFK1, pyruvate kinase.",
+    "en": "Glucose → 2 pyruvate, in the cytosol, without O₂. Net yield: 2 ATP and 2 NADH. Three irreversible, regulated steps: hexokinase, PFK1, pyruvate kinase.",
+    "de": "Glucose → 2 Pyruvat, im Zytosol, ohne O₂. Nettobilanz: 2 ATP und 2 NADH. Drei irreversible, regulierte Schritte: Hexokinase, PFK1, Pyruvatkinase."
+   },
+   "zones": [],
+   "mets": {
+    "glc": {
+     "t": {
+      "fr": "Glucose",
+      "en": "Glucose",
+      "de": "Glucose"
+     },
+     "full": {
+      "fr": "glucose",
+      "en": "glucose",
+      "de": "Glucose"
+     },
+     "x": 200,
+     "y": 34,
+     "w": 118
+    },
+    "g6p": {
+     "t": {
+      "fr": "G6P",
+      "en": "G6P",
+      "de": "G6P"
+     },
+     "full": {
+      "fr": "glucose 6-phosphate",
+      "en": "glucose 6-phosphate",
+      "de": "Glucose-6-phosphat"
+     },
+     "x": 200,
+     "y": 108,
+     "w": 118
+    },
+    "f6p": {
+     "t": {
+      "fr": "F6P",
+      "en": "F6P",
+      "de": "F6P"
+     },
+     "full": {
+      "fr": "fructose 6-phosphate",
+      "en": "fructose 6-phosphate",
+      "de": "Fructose-6-phosphat"
+     },
+     "x": 200,
+     "y": 182,
+     "w": 118
+    },
+    "f16bp": {
+     "t": {
+      "fr": "F1,6BP",
+      "en": "F1,6BP",
+      "de": "F1,6BP"
+     },
+     "full": {
+      "fr": "fructose 1,6-bisphosphate",
+      "en": "fructose 1,6-bisphosphate",
+      "de": "Fructose-1,6-bisphosphat"
+     },
+     "x": 200,
+     "y": 256,
+     "w": 118
+    },
+    "dhap": {
+     "t": {
+      "fr": "DHAP",
+      "en": "DHAP",
+      "de": "DHAP"
+     },
+     "full": {
+      "fr": "dihydroxyacétone phosphate",
+      "en": "dihydroxyacetone phosphate",
+      "de": "Dihydroxyacetonphosphat"
+     },
+     "x": 56,
+     "y": 330,
+     "w": 84
+    },
+    "gap": {
+     "t": {
+      "fr": "GAP",
+      "en": "GAP",
+      "de": "GAP"
+     },
+     "full": {
+      "fr": "glycéraldéhyde 3-phosphate",
+      "en": "glyceraldehyde 3-phosphate",
+      "de": "Glycerinaldehyd-3-phosphat"
+     },
+     "x": 200,
+     "y": 330,
+     "w": 118
+    },
+    "bpg": {
+     "t": {
+      "fr": "1,3-BPG",
+      "en": "1,3-BPG",
+      "de": "1,3-BPG"
+     },
+     "full": {
+      "fr": "1,3-bisphosphoglycérate",
+      "en": "1,3-bisphosphoglycerate",
+      "de": "1,3-Bisphosphoglycerat"
+     },
+     "x": 200,
+     "y": 404,
+     "w": 118
+    },
+    "pg3": {
+     "t": {
+      "fr": "3-PG",
+      "en": "3-PG",
+      "de": "3-PG"
+     },
+     "full": {
+      "fr": "3-phosphoglycérate",
+      "en": "3-phosphoglycerate",
+      "de": "3-Phosphoglycerat"
+     },
+     "x": 200,
+     "y": 478,
+     "w": 118
+    },
+    "pg2": {
+     "t": {
+      "fr": "2-PG",
+      "en": "2-PG",
+      "de": "2-PG"
+     },
+     "full": {
+      "fr": "2-phosphoglycérate",
+      "en": "2-phosphoglycerate",
+      "de": "2-Phosphoglycerat"
+     },
+     "x": 200,
+     "y": 552,
+     "w": 118
+    },
+    "pep": {
+     "t": {
+      "fr": "PEP",
+      "en": "PEP",
+      "de": "PEP"
+     },
+     "full": {
+      "fr": "phosphoénolpyruvate",
+      "en": "phosphoenolpyruvate",
+      "de": "Phosphoenolpyruvat"
+     },
+     "x": 200,
+     "y": 626,
+     "w": 118
+    },
+    "pyr": {
+     "t": {
+      "fr": "Pyruvate",
+      "en": "Pyruvate",
+      "de": "Pyruvat"
+     },
+     "full": {
+      "fr": "pyruvate",
+      "en": "pyruvate",
+      "de": "Pyruvat"
+     },
+     "x": 200,
+     "y": 700,
+     "w": 118
+    }
+   },
+   "steps": [
+    {
+     "id": "hk",
+     "from": [
+      "glc"
+     ],
+     "to": [
+      "g6p"
+     ],
+     "enz": {
+      "fr": "hexokinase",
+      "en": "hexokinase",
+      "de": "Hexokinase"
+     },
+     "full": {
+      "fr": "hexokinase (glucokinase = hexokinase IV dans le foie et le pancréas)",
+      "en": "hexokinase (glucokinase = hexokinase IV in liver and pancreas)",
+      "de": "Hexokinase (Glucokinase = Hexokinase IV in Leber und Pankreas)"
+     },
+     "rev": false,
+     "co": {
+      "fr": "ATP → ADP",
+      "en": "ATP → ADP",
+      "de": "ATP → ADP"
+     },
+     "key": true,
+     "inh": {
+      "fr": "G6P (hexokinases I–III ; pas la glucokinase)",
+      "en": "G6P (hexokinases I–III; not glucokinase)",
+      "de": "G6P (Hexokinasen I–III; nicht die Glucokinase)"
+     },
+     "note": {
+      "fr": "Le phosphate chargé empêche le glucose de ressortir de la cellule.",
+      "en": "The charged phosphate stops glucose from leaving the cell.",
+      "de": "Das geladene Phosphat hindert die Glucose daran, die Zelle zu verlassen."
+     },
+     "dg": "−33",
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "pgi",
+     "from": [
+      "g6p"
+     ],
+     "to": [
+      "f6p"
+     ],
+     "enz": {
+      "fr": "PGI",
+      "en": "PGI",
+      "de": "PGI"
+     },
+     "full": {
+      "fr": "phosphoglucose isomérase",
+      "en": "phosphoglucose isomerase",
+      "de": "Phosphoglucose-Isomerase"
+     },
+     "rev": true,
+     "note": {
+      "fr": "Isomérisation aldose → cétose, via un ènediol lié à l’enzyme.",
+      "en": "Aldose → ketose isomerisation, through an enzyme-bound enediol.",
+      "de": "Aldose-Ketose-Isomerisierung über ein enzymgebundenes Endiol."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "pfk1",
+     "from": [
+      "f6p"
+     ],
+     "to": [
+      "f16bp"
+     ],
+     "enz": {
+      "fr": "PFK1",
+      "en": "PFK1",
+      "de": "PFK1"
+     },
+     "full": {
+      "fr": "phosphofructokinase 1",
+      "en": "phosphofructokinase 1",
+      "de": "Phosphofructokinase 1"
+     },
+     "rev": false,
+     "co": {
+      "fr": "ATP → ADP",
+      "en": "ATP → ADP",
+      "de": "ATP → ADP"
+     },
+     "key": true,
+     "act": {
+      "fr": "AMP (lève le frein de l’ATP), fructose 2,6-bisphosphate (activateur le plus puissant)",
+      "en": "AMP (lifts the ATP brake), fructose 2,6-bisphosphate (strongest activator)",
+      "de": "AMP (hebt die ATP-Hemmung auf), Fructose-2,6-bisphosphat (stärkster Aktivator)"
+     },
+     "inh": {
+      "fr": "ATP en forte concentration, renforcé par le citrate",
+      "en": "ATP at high concentration, reinforced by citrate",
+      "de": "ATP in hoher Konzentration, verstärkt durch Citrat"
+     },
+     "note": {
+      "fr": "Étape d’engagement : le principal point de contrôle de la glycolyse.",
+      "en": "Committed step: the main control point of glycolysis.",
+      "de": "Geschwindigkeitsbestimmender Schritt: der wichtigste Kontrollpunkt der Glykolyse."
+     },
+     "dg": "−22",
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "ald",
+     "from": [
+      "f16bp"
+     ],
+     "to": [
+      "gap",
+      "dhap"
+     ],
+     "enz": {
+      "fr": "aldolase",
+      "en": "aldolase",
+      "de": "Aldolase"
+     },
+     "full": {
+      "fr": "aldolase",
+      "en": "aldolase",
+      "de": "Aldolase"
+     },
+     "rev": true,
+     "note": {
+      "fr": "Coupure aldolique C3–C4 : c’est la « lyse » qui donne son nom à la glycolyse.",
+      "en": "Aldol cleavage of C3–C4: the “lysis” that gives glycolysis its name.",
+      "de": "Aldolspaltung zwischen C3 und C4: die „Lyse“, die der Glykolyse den Namen gibt."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "tpi",
+     "from": [
+      "dhap"
+     ],
+     "to": [
+      "gap"
+     ],
+     "enz": {
+      "fr": "TPI",
+      "en": "TPI",
+      "de": "TPI"
+     },
+     "full": {
+      "fr": "triose phosphate isomérase",
+      "en": "triose phosphate isomerase",
+      "de": "Triosephosphat-Isomerase"
+     },
+     "rev": true,
+     "note": {
+      "fr": "Convertit vite le DHAP en GAP : un glucose donne deux GAP. Enzyme « cinétiquement parfait ».",
+      "en": "Quickly turns DHAP into GAP: one glucose gives two GAP. A “kinetically perfect” enzyme.",
+      "de": "Wandelt DHAP rasch in GAP um: Aus einer Glucose entstehen zwei GAP. Ein „kinetisch perfektes“ Enzym."
+     },
+     "pp": [
+      120,
+      308,
+      "middle"
+     ],
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "gapdh",
+     "from": [
+      "gap"
+     ],
+     "to": [
+      "bpg"
+     ],
+     "enz": {
+      "fr": "GAPDH",
+      "en": "GAPDH",
+      "de": "GAPDH"
+     },
+     "full": {
+      "fr": "GAP déshydrogénase",
+      "en": "GAP dehydrogenase",
+      "de": "GAP-Dehydrogenase"
+     },
+     "rev": true,
+     "co": {
+      "fr": "NAD⁺ + Pi → NADH",
+      "en": "NAD⁺ + Pi → NADH",
+      "de": "NAD⁺ + Pi → NADH"
+     },
+     "x2": true,
+     "note": {
+      "fr": "La seule oxydation de la glycolyse ; elle crée une liaison acyl-phosphate à haut potentiel.",
+      "en": "The only oxidation in glycolysis; it creates a high-energy acyl-phosphate bond.",
+      "de": "Die einzige Oxidation der Glykolyse; sie bildet eine energiereiche Acylphosphatbindung."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "pgk",
+     "from": [
+      "bpg"
+     ],
+     "to": [
+      "pg3"
+     ],
+     "enz": {
+      "fr": "PGK",
+      "en": "PGK",
+      "de": "PGK"
+     },
+     "full": {
+      "fr": "phosphoglycérate kinase",
+      "en": "phosphoglycerate kinase",
+      "de": "Phosphoglyceratkinase"
+     },
+     "rev": true,
+     "co": {
+      "fr": "ADP → ATP",
+      "en": "ADP → ATP",
+      "de": "ADP → ATP"
+     },
+     "x2": true,
+     "note": {
+      "fr": "Première phosphorylation au niveau du substrat ; proche de l’équilibre, pas un point de régulation.",
+      "en": "First substrate-level phosphorylation; near equilibrium, not a control point.",
+      "de": "Erste Substratkettenphosphorylierung; nahe am Gleichgewicht, kein Kontrollpunkt."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "pgm",
+     "from": [
+      "pg3"
+     ],
+     "to": [
+      "pg2"
+     ],
+     "enz": {
+      "fr": "PGM",
+      "en": "PGM",
+      "de": "PGM"
+     },
+     "full": {
+      "fr": "phosphoglycérate mutase",
+      "en": "phosphoglycerate mutase",
+      "de": "Phosphoglyceratmutase"
+     },
+     "rev": true,
+     "x2": true,
+     "note": {
+      "fr": "Le phosphate passe du C3 au C2.",
+      "en": "The phosphate moves from C3 to C2.",
+      "de": "Das Phosphat wandert von C3 nach C2."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "eno",
+     "from": [
+      "pg2"
+     ],
+     "to": [
+      "pep"
+     ],
+     "enz": {
+      "fr": "énolase",
+      "en": "enolase",
+      "de": "Enolase"
+     },
+     "full": {
+      "fr": "énolase",
+      "en": "enolase",
+      "de": "Enolase"
+     },
+     "rev": true,
+     "co": {
+      "fr": "− H₂O",
+      "en": "− H₂O",
+      "de": "− H₂O"
+     },
+     "x2": true,
+     "note": {
+      "fr": "Le phosphate du PEP devient « explosif » (≈ −62 kJ/mol à l’hydrolyse).",
+      "en": "The PEP phosphate becomes “explosive” (≈ −62 kJ/mol on hydrolysis).",
+      "de": "Das Phosphat des PEP wird „explosiv“ (≈ −62 kJ/mol bei der Hydrolyse)."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "pk",
+     "from": [
+      "pep"
+     ],
+     "to": [
+      "pyr"
+     ],
+     "enz": {
+      "fr": "PK",
+      "en": "PK",
+      "de": "PK"
+     },
+     "full": {
+      "fr": "pyruvate kinase",
+      "en": "pyruvate kinase",
+      "de": "Pyruvatkinase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "ADP → ATP",
+      "en": "ADP → ATP",
+      "de": "ADP → ATP"
+     },
+     "key": true,
+     "x2": true,
+     "act": {
+      "fr": "fructose 1,6-bisphosphate (activation anticipée)",
+      "en": "fructose 1,6-bisphosphate (feed-forward activation)",
+      "de": "Fructose-1,6-bisphosphat (Vorwärtsaktivierung)"
+     },
+     "inh": {
+      "fr": "ATP, alanine ; phosphorylation par la protéine kinase A (foie)",
+      "en": "ATP, alanine; phosphorylation by protein kinase A (liver)",
+      "de": "ATP, Alanin; Phosphorylierung durch Proteinkinase A (Leber)"
+     },
+     "note": {
+      "fr": "Seconde phosphorylation au niveau du substrat.",
+      "en": "Second substrate-level phosphorylation.",
+      "de": "Zweite Substratkettenphosphorylierung."
+     },
+     "dg": "−17",
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    }
+   ],
+   "layout": "line"
+  },
+  "krebs": {
+   "id": "krebs",
+   "vb": [
+    456,
+    601
+   ],
+   "title": {
+    "fr": "Complexe PDH et cycle de Krebs",
+    "en": "PDH complex and the Krebs cycle",
+    "de": "PDH-Komplex und Citratzyklus"
+   },
+   "sum": {
+    "fr": "Dans la matrice mitochondriale. Par acétyl CoA : 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂ ; l’oxaloacétate est régénéré. Contrôles : PDH en amont, isocitrate DH et α-cétoglutarate DH.",
+    "en": "In the mitochondrial matrix. Per acetyl-CoA: 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂; oxaloacetate is regenerated. Control points: PDH upstream, isocitrate DH and α-ketoglutarate DH.",
+    "de": "In der Mitochondrienmatrix. Pro Acetyl-CoA: 3 NADH, 1 FADH₂, 1 GTP, 2 CO₂; Oxalacetat wird regeneriert. Kontrollpunkte: PDH davor, Isocitrat-DH und α-Ketoglutarat-DH."
+   },
+   "zones": [],
+   "mets": {
+    "cit": {
+     "t": {
+      "fr": "Citrate",
+      "en": "Citrate",
+      "de": "Citrat"
+     },
+     "full": {
+      "fr": "citrate (6 C)",
+      "en": "citrate (6 C)",
+      "de": "Citrat (6 C)"
+     },
+     "x": 232,
+     "y": 185,
+     "w": 94
+    },
+    "icit": {
+     "t": {
+      "fr": "Isocitrate",
+      "en": "Isocitrate",
+      "de": "Isocitrat"
+     },
+     "full": {
+      "fr": "isocitrate (6 C)",
+      "en": "isocitrate (6 C)",
+      "de": "Isocitrat (6 C)"
+     },
+     "x": 349,
+     "y": 241,
+     "w": 94
+    },
+    "akg": {
+     "t": {
+      "fr": "α-KG",
+      "en": "α-KG",
+      "de": "α-KG"
+     },
+     "full": {
+      "fr": "α-cétoglutarate (5 C)",
+      "en": "α-ketoglutarate (5 C)",
+      "de": "α-Ketoglutarat (5 C)"
+     },
+     "x": 397,
+     "y": 375,
+     "w": 94
+    },
+    "succoa": {
+     "t": {
+      "fr": "Succinyl-CoA",
+      "en": "Succinyl-CoA",
+      "de": "Succinyl-CoA"
+     },
+     "full": {
+      "fr": "succinyl CoA (4 C)",
+      "en": "succinyl-CoA (4 C)",
+      "de": "Succinyl-CoA (4 C)"
+     },
+     "x": 349,
+     "y": 509,
+     "w": 94
+    },
+    "succ": {
+     "t": {
+      "fr": "Succinate",
+      "en": "Succinate",
+      "de": "Succinat"
+     },
+     "full": {
+      "fr": "succinate (4 C)",
+      "en": "succinate (4 C)",
+      "de": "Succinat (4 C)"
+     },
+     "x": 232,
+     "y": 565,
+     "w": 94
+    },
+    "fum": {
+     "t": {
+      "fr": "Fumarate",
+      "en": "Fumarate",
+      "de": "Fumarat"
+     },
+     "full": {
+      "fr": "fumarate (4 C)",
+      "en": "fumarate (4 C)",
+      "de": "Fumarat (4 C)"
+     },
+     "x": 115,
+     "y": 509,
+     "w": 94
+    },
+    "mal": {
+     "t": {
+      "fr": "Malate",
+      "en": "Malate",
+      "de": "Malat"
+     },
+     "full": {
+      "fr": "L-malate (4 C)",
+      "en": "L-malate (4 C)",
+      "de": "L-Malat (4 C)"
+     },
+     "x": 67,
+     "y": 375,
+     "w": 94
+    },
+    "oaa": {
+     "t": {
+      "fr": "OAA",
+      "en": "OAA",
+      "de": "OAA"
+     },
+     "full": {
+      "fr": "oxaloacétate (4 C)",
+      "en": "oxaloacetate (4 C)",
+      "de": "Oxalacetat (4 C)"
+     },
+     "x": 115,
+     "y": 241,
+     "w": 94
+    },
+    "pyr": {
+     "t": {
+      "fr": "Pyruvate",
+      "en": "Pyruvate",
+      "de": "Pyruvat"
+     },
+     "full": {
+      "fr": "pyruvate (3 C)",
+      "en": "pyruvate (3 C)",
+      "de": "Pyruvat (3 C)"
+     },
+     "x": 232,
+     "y": 30,
+     "w": 118
+    },
+    "accoa": {
+     "t": {
+      "fr": "Acétyl-CoA",
+      "en": "Acetyl-CoA",
+      "de": "Acetyl-CoA"
+     },
+     "full": {
+      "fr": "acétyl CoA (2 C)",
+      "en": "acetyl-CoA (2 C)",
+      "de": "Acetyl-CoA (2 C)"
+     },
+     "x": 232,
+     "y": 105,
+     "w": 118
+    }
+   },
+   "steps": [
+    {
+     "id": "pdh",
+     "from": [
+      "pyr"
+     ],
+     "to": [
+      "accoa"
+     ],
+     "enz": {
+      "fr": "PDH",
+      "en": "PDH",
+      "de": "PDH"
+     },
+     "full": {
+      "fr": "complexe pyruvate déshydrogénase (E1, E2, E3)",
+      "en": "pyruvate dehydrogenase complex (E1, E2, E3)",
+      "de": "Pyruvatdehydrogenase-Komplex (E1, E2, E3)"
+     },
+     "rev": false,
+     "co": {
+      "fr": "CoA, NAD⁺ → NADH + CO₂",
+      "en": "CoA, NAD⁺ → NADH + CO₂",
+      "de": "CoA, NAD⁺ → NADH + CO₂"
+     },
+     "key": true,
+     "act": {
+      "fr": "AMP, CoA, NAD⁺, Ca²⁺ ; déphosphorylation (forme active)",
+      "en": "AMP, CoA, NAD⁺, Ca²⁺; dephosphorylation (active form)",
+      "de": "AMP, CoA, NAD⁺, Ca²⁺; Dephosphorylierung (aktive Form)"
+     },
+     "inh": {
+      "fr": "ATP, acétyl CoA, NADH ; phosphorylation par la PDH kinase",
+      "en": "ATP, acetyl-CoA, NADH; phosphorylation by PDH kinase",
+      "de": "ATP, Acetyl-CoA, NADH; Phosphorylierung durch die PDH-Kinase"
+     },
+     "note": {
+      "fr": "Décarboxylation oxydative irréversible : l’acétyl CoA ne redonne pas de glucose. Coenzymes catalytiques : TPP, lipoamide, FAD.",
+      "en": "Irreversible oxidative decarboxylation: acetyl-CoA cannot give glucose back. Catalytic coenzymes: TPP, lipoamide, FAD.",
+      "de": "Irreversible oxidative Decarboxylierung: Aus Acetyl-CoA entsteht keine Glucose mehr. Katalytische Coenzyme: TPP, Liponamid, FAD."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "cs",
+     "from": [
+      "oaa",
+      "accoa"
+     ],
+     "to": [
+      "cit"
+     ],
+     "enz": {
+      "fr": "citrate synthase",
+      "en": "citrate synthase",
+      "de": "Citratsynthase"
+     },
+     "full": {
+      "fr": "citrate synthase",
+      "en": "citrate synthase",
+      "de": "Citratsynthase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "+ H₂O, − CoA",
+      "en": "+ H₂O, − CoA",
+      "de": "+ H₂O, − CoA"
+     },
+     "note": {
+      "fr": "Condensation 2 C + 4 C → 6 C ; deux ajustements induits évitent de gaspiller l’acétyl CoA.",
+      "en": "Condensation 2 C + 4 C → 6 C; two induced fits avoid wasting acetyl-CoA.",
+      "de": "Kondensation 2 C + 4 C → 6 C; zwei induzierte Passformen verhindern die Verschwendung von Acetyl-CoA."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "aco",
+     "from": [
+      "cit"
+     ],
+     "to": [
+      "icit"
+     ],
+     "enz": {
+      "fr": "aconitase",
+      "en": "aconitase",
+      "de": "Aconitase"
+     },
+     "full": {
+      "fr": "aconitase (protéine fer-soufre)",
+      "en": "aconitase (iron–sulfur protein)",
+      "de": "Aconitase (Eisen-Schwefel-Protein)"
+     },
+     "rev": true,
+     "note": {
+      "fr": "Déshydratation puis réhydratation : l’OH tertiaire devient secondaire, donc oxydable.",
+      "en": "Dehydration then rehydration: the tertiary OH becomes secondary, so it can be oxidised.",
+      "de": "Dehydratisierung, dann Rehydratisierung: Das tertiäre OH wird sekundär und damit oxidierbar."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "idh",
+     "from": [
+      "icit"
+     ],
+     "to": [
+      "akg"
+     ],
+     "enz": {
+      "fr": "IDH",
+      "en": "IDH",
+      "de": "IDH"
+     },
+     "full": {
+      "fr": "isocitrate déshydrogénase (NAD-dépendante)",
+      "en": "isocitrate dehydrogenase (NAD-dependent)",
+      "de": "Isocitratdehydrogenase (NAD-abhängig)"
+     },
+     "rev": false,
+     "co": {
+      "fr": "NAD⁺ → NADH + CO₂",
+      "en": "NAD⁺ → NADH + CO₂",
+      "de": "NAD⁺ → NADH + CO₂"
+     },
+     "key": true,
+     "act": {
+      "fr": "ADP, Ca²⁺",
+      "en": "ADP, Ca²⁺",
+      "de": "ADP, Ca²⁺"
+     },
+     "inh": {
+      "fr": "ATP, NADH",
+      "en": "ATP, NADH",
+      "de": "ATP, NADH"
+     },
+     "note": {
+      "fr": "Première décarboxylation oxydative ; un des deux contrôles majeurs du cycle.",
+      "en": "First oxidative decarboxylation; one of the two main control points of the cycle.",
+      "de": "Erste oxidative Decarboxylierung; einer der beiden Hauptkontrollpunkte des Zyklus."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "akgdh",
+     "from": [
+      "akg"
+     ],
+     "to": [
+      "succoa"
+     ],
+     "enz": {
+      "fr": "α-KGDH",
+      "en": "α-KGDH",
+      "de": "α-KGDH"
+     },
+     "full": {
+      "fr": "complexe α-cétoglutarate déshydrogénase",
+      "en": "α-ketoglutarate dehydrogenase complex",
+      "de": "α-Ketoglutaratdehydrogenase-Komplex"
+     },
+     "rev": false,
+     "co": {
+      "fr": "CoA, NAD⁺ → NADH + CO₂",
+      "en": "CoA, NAD⁺ → NADH + CO₂",
+      "de": "CoA, NAD⁺ → NADH + CO₂"
+     },
+     "key": true,
+     "act": {
+      "fr": "Ca²⁺",
+      "en": "Ca²⁺",
+      "de": "Ca²⁺"
+     },
+     "inh": {
+      "fr": "succinyl CoA, NADH, ATP (charge énergétique élevée)",
+      "en": "succinyl-CoA, NADH, ATP (high energy charge)",
+      "de": "Succinyl-CoA, NADH, ATP (hohe Energieladung)"
+     },
+     "note": {
+      "fr": "« Jumeau » de la PDH : mêmes coenzymes, même mécanisme.",
+      "en": "The “twin” of PDH: same coenzymes, same mechanism.",
+      "de": "„Zwilling“ der PDH: gleiche Coenzyme, gleicher Mechanismus."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "scs",
+     "from": [
+      "succoa"
+     ],
+     "to": [
+      "succ"
+     ],
+     "enz": {
+      "fr": "SCS",
+      "en": "SCS",
+      "de": "SCS"
+     },
+     "full": {
+      "fr": "succinyl CoA synthétase",
+      "en": "succinyl-CoA synthetase",
+      "de": "Succinyl-CoA-Synthetase"
+     },
+     "rev": true,
+     "co": {
+      "fr": "GDP + Pi → GTP, − CoA",
+      "en": "GDP + Pi → GTP, − CoA",
+      "de": "GDP + Pi → GTP, − CoA"
+     },
+     "note": {
+      "fr": "Seule phosphorylation au niveau du substrat du cycle.",
+      "en": "The only substrate-level phosphorylation of the cycle.",
+      "de": "Die einzige Substratkettenphosphorylierung des Zyklus."
+     },
+     "cp": [
+      304,
+      478,
+      "end"
+     ],
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "sdh",
+     "from": [
+      "succ"
+     ],
+     "to": [
+      "fum"
+     ],
+     "enz": {
+      "fr": "SDH",
+      "en": "SDH",
+      "de": "SDH"
+     },
+     "full": {
+      "fr": "succinate déshydrogénase (complexe II, membrane interne)",
+      "en": "succinate dehydrogenase (complex II, inner membrane)",
+      "de": "Succinatdehydrogenase (Komplex II, innere Membran)"
+     },
+     "rev": true,
+     "co": {
+      "fr": "FAD → FADH₂",
+      "en": "FAD → FADH₂",
+      "de": "FAD → FADH₂"
+     },
+     "note": {
+      "fr": "Oxydation d’un –CH₂–CH₂– en double liaison ; accepteur FAD.",
+      "en": "Oxidises –CH₂–CH₂– to a double bond; FAD is the acceptor.",
+      "de": "Oxidiert –CH₂–CH₂– zu einer Doppelbindung; FAD ist der Akzeptor."
+     },
+     "cp": [
+      174,
+      500,
+      "start"
+     ],
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "fumase",
+     "from": [
+      "fum"
+     ],
+     "to": [
+      "mal"
+     ],
+     "enz": {
+      "fr": "fumarase",
+      "en": "fumarase",
+      "de": "Fumarase"
+     },
+     "full": {
+      "fr": "fumarase",
+      "en": "fumarase",
+      "de": "Fumarase"
+     },
+     "rev": true,
+     "co": {
+      "fr": "+ H₂O",
+      "en": "+ H₂O",
+      "de": "+ H₂O"
+     },
+     "note": {
+      "fr": "Addition stéréospécifique d’eau : L-malate.",
+      "en": "Stereospecific addition of water: L-malate.",
+      "de": "Stereospezifische Wasseranlagerung: L-Malat."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "mdh",
+     "from": [
+      "mal"
+     ],
+     "to": [
+      "oaa"
+     ],
+     "enz": {
+      "fr": "MDH",
+      "en": "MDH",
+      "de": "MDH"
+     },
+     "full": {
+      "fr": "malate déshydrogénase",
+      "en": "malate dehydrogenase",
+      "de": "Malatdehydrogenase"
+     },
+     "rev": true,
+     "co": {
+      "fr": "NAD⁺ → NADH",
+      "en": "NAD⁺ → NADH",
+      "de": "NAD⁺ → NADH"
+     },
+     "note": {
+      "fr": "Régénère l’oxaloacétate, qui accueille l’acétyl CoA suivant.",
+      "en": "Regenerates oxaloacetate, ready for the next acetyl-CoA.",
+      "de": "Regeneriert Oxalacetat für das nächste Acetyl-CoA."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    }
+   ],
+   "layout": "ring",
+   "center": [
+    232,
+    375
+   ],
+   "ring": [
+    "cit",
+    "icit",
+    "akg",
+    "succoa",
+    "succ",
+    "fum",
+    "mal",
+    "oaa"
+   ]
+  },
+  "box": {
+   "id": "box",
+   "vb": [
+    420,
+    572
+   ],
+   "title": {
+    "fr": "Activation, navette carnitine et β-oxydation",
+    "en": "Activation, carnitine shuttle and β-oxidation",
+    "de": "Aktivierung, Carnitin-Shuttle und β-Oxidation"
+   },
+   "sum": {
+    "fr": "Chaque tour (oxydation, hydratation, oxydation, thiolyse) raccourcit l’acyl-CoA de 2 C et donne 1 FADH₂, 1 NADH et 1 acétyl-CoA. Contrôle à l’entrée : la carnitine acyltransférase I, inhibée par le malonyl-CoA.",
+    "en": "Each turn (oxidation, hydration, oxidation, thiolysis) shortens the acyl-CoA by 2 C and gives 1 FADH₂, 1 NADH and 1 acetyl-CoA. Control at the entry: carnitine acyltransferase I, inhibited by malonyl-CoA.",
+    "de": "Jede Runde (Oxidation, Hydratisierung, Oxidation, Thiolyse) verkürzt das Acyl-CoA um 2 C und liefert 1 FADH₂, 1 NADH und 1 Acetyl-CoA. Kontrolle am Eingang: Carnitin-Acyltransferase I, gehemmt durch Malonyl-CoA."
+   },
+   "zones": [
+    {
+     "x": 4,
+     "y": 4,
+     "w": 412,
+     "h": 136,
+     "label": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "x": 4,
+     "y": 144,
+     "w": 412,
+     "h": 74,
+     "label": {
+      "fr": "membranes mitochondriales",
+      "en": "mitochondrial membranes",
+      "de": "Mitochondrienmembranen"
+     }
+    },
+    {
+     "x": 4,
+     "y": 224,
+     "w": 412,
+     "h": 344,
+     "label": {
+      "fr": "matrice",
+      "en": "matrix",
+      "de": "Matrix"
+     }
+    }
+   ],
+   "mets": {
+    "fa": {
+     "t": {
+      "fr": "Acide gras",
+      "en": "Fatty acid",
+      "de": "Fettsäure"
+     },
+     "full": {
+      "fr": "acide gras (Cn)",
+      "en": "fatty acid (Cn)",
+      "de": "Fettsäure (Cn)"
+     },
+     "x": 210,
+     "y": 34,
+     "w": 130
+    },
+    "acoa0": {
+     "t": {
+      "fr": "Acyl-CoA",
+      "en": "Acyl-CoA",
+      "de": "Acyl-CoA"
+     },
+     "full": {
+      "fr": "acyl-CoA (cytosol)",
+      "en": "acyl-CoA (cytosol)",
+      "de": "Acyl-CoA (Zytosol)"
+     },
+     "x": 210,
+     "y": 106,
+     "w": 130
+    },
+    "acarn": {
+     "t": {
+      "fr": "Acyl-carnitine",
+      "en": "Acylcarnitine",
+      "de": "Acylcarnitin"
+     },
+     "full": {
+      "fr": "acyl-carnitine",
+      "en": "acylcarnitine",
+      "de": "Acylcarnitin"
+     },
+     "x": 210,
+     "y": 178,
+     "w": 130
+    },
+    "acoa": {
+     "t": {
+      "fr": "Acyl-CoA (Cn)",
+      "en": "Acyl-CoA (Cn)",
+      "de": "Acyl-CoA (Cn)"
+     },
+     "full": {
+      "fr": "acyl-CoA (Cn), dans la matrice",
+      "en": "acyl-CoA (Cn), in the matrix",
+      "de": "Acyl-CoA (Cn), in der Matrix"
+     },
+     "x": 210,
+     "y": 250,
+     "w": 130
+    },
+    "enoyl": {
+     "t": {
+      "fr": "trans-Δ²-énoyl-CoA",
+      "en": "trans-Δ²-enoyl-CoA",
+      "de": "trans-Δ²-Enoyl-CoA"
+     },
+     "full": {
+      "fr": "trans-Δ²-énoyl-CoA",
+      "en": "trans-Δ²-enoyl-CoA",
+      "de": "trans-Δ²-Enoyl-CoA"
+     },
+     "x": 210,
+     "y": 322,
+     "w": 150
+    },
+    "hyd": {
+     "t": {
+      "fr": "L-3-hydroxyacyl-CoA",
+      "en": "L-3-hydroxyacyl-CoA",
+      "de": "L-3-hydroxyacyl-CoA"
+     },
+     "full": {
+      "fr": "L-3-hydroxyacyl-CoA",
+      "en": "L-3-hydroxyacyl-CoA",
+      "de": "L-3-Hydroxyacyl-CoA"
+     },
+     "x": 210,
+     "y": 394,
+     "w": 150
+    },
+    "keto": {
+     "t": {
+      "fr": "β-cétoacyl-CoA",
+      "en": "β-ketoacyl-CoA",
+      "de": "β-Ketoacyl-CoA"
+     },
+     "full": {
+      "fr": "β-cétoacyl-CoA",
+      "en": "β-ketoacyl-CoA",
+      "de": "β-Ketoacyl-CoA"
+     },
+     "x": 210,
+     "y": 466,
+     "w": 150
+    },
+    "out": {
+     "t": {
+      "fr": "Acétyl-CoA + acyl-CoA (Cn−2)",
+      "en": "Acetyl-CoA + acyl-CoA (Cn−2)",
+      "de": "Acetyl-CoA + Acyl-CoA (Cn−2)"
+     },
+     "full": {
+      "fr": "acétyl-CoA + acyl-CoA raccourci de 2 C",
+      "en": "acetyl-CoA + acyl-CoA shortened by 2 C",
+      "de": "Acetyl-CoA + um 2 C verkürztes Acyl-CoA"
+     },
+     "x": 210,
+     "y": 538,
+     "w": 200
+    }
+   },
+   "steps": [
+    {
+     "id": "acs",
+     "from": [
+      "fa"
+     ],
+     "to": [
+      "acoa0"
+     ],
+     "enz": {
+      "fr": "acyl-CoA synthétase",
+      "en": "acyl-CoA synthetase",
+      "de": "Acyl-CoA-Synthetase"
+     },
+     "full": {
+      "fr": "acyl-CoA synthétase",
+      "en": "acyl-CoA synthetase",
+      "de": "Acyl-CoA-Synthetase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "ATP → AMP + PPi",
+      "en": "ATP → AMP + PPi",
+      "de": "ATP → AMP + PPi"
+     },
+     "note": {
+      "fr": "Activation en deux temps (acyl-adénylate) ; l’hydrolyse du PPi rend l’ensemble irréversible. Coût : 2 ATP.",
+      "en": "Two-step activation (acyl-adenylate); hydrolysis of PPi makes it irreversible. Cost: 2 ATP.",
+      "de": "Aktivierung in zwei Schritten (Acyladenylat); die Hydrolyse von PPi macht sie irreversibel. Kosten: 2 ATP."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "cpt1",
+     "from": [
+      "acoa0"
+     ],
+     "to": [
+      "acarn"
+     ],
+     "enz": {
+      "fr": "CAT I",
+      "en": "CAT I",
+      "de": "CAT I"
+     },
+     "full": {
+      "fr": "carnitine acyltransférase I (membrane externe)",
+      "en": "carnitine acyltransferase I (outer membrane)",
+      "de": "Carnitin-Acyltransferase I (äußere Membran)"
+     },
+     "rev": false,
+     "co": {
+      "fr": "+ carnitine, − CoA",
+      "en": "+ carnitine, − CoA",
+      "de": "+ Carnitin, − CoA"
+     },
+     "key": true,
+     "inh": {
+      "fr": "malonyl-CoA (1ᵉʳ intermédiaire de la synthèse des acides gras : quand on synthétise, on n’oxyde pas)",
+      "en": "malonyl-CoA (first intermediate of fatty acid synthesis: when you build, you don’t burn)",
+      "de": "Malonyl-CoA (erstes Zwischenprodukt der Fettsäuresynthese: Wer aufbaut, baut nicht ab)"
+     },
+     "note": {
+      "fr": "La membrane interne ne laisse pas passer les acyl-CoA : l’acyle passe sur la carnitine.",
+      "en": "The inner membrane does not let acyl-CoA through: the acyl group moves onto carnitine.",
+      "de": "Die innere Membran lässt kein Acyl-CoA durch: Der Acylrest wird auf Carnitin übertragen."
+     },
+     "where": {
+      "fr": "membrane mitochondriale externe",
+      "en": "outer mitochondrial membrane",
+      "de": "äußere Mitochondrienmembran"
+     }
+    },
+    {
+     "id": "cpt2",
+     "from": [
+      "acarn"
+     ],
+     "to": [
+      "acoa"
+     ],
+     "enz": {
+      "fr": "translocase + CAT II",
+      "en": "translocase + CAT II",
+      "de": "Translokase + CAT II"
+     },
+     "full": {
+      "fr": "translocase, puis carnitine acyltransférase II (matrice)",
+      "en": "translocase, then carnitine acyltransferase II (matrix)",
+      "de": "Translokase, dann Carnitin-Acyltransferase II (Matrix)"
+     },
+     "rev": false,
+     "co": {
+      "fr": "+ CoA, − carnitine",
+      "en": "+ CoA, − carnitine",
+      "de": "+ CoA, − Carnitin"
+     },
+     "note": {
+      "fr": "L’acyl-CoA est reformé dans la matrice ; la carnitine repart vers le cytosol.",
+      "en": "Acyl-CoA is re-formed in the matrix; carnitine goes back to the cytosol.",
+      "de": "In der Matrix entsteht wieder Acyl-CoA; Carnitin kehrt ins Zytosol zurück."
+     },
+     "where": {
+      "fr": "membrane interne → matrice",
+      "en": "inner membrane → matrix",
+      "de": "innere Membran → Matrix"
+     }
+    },
+    {
+     "id": "acad",
+     "from": [
+      "acoa"
+     ],
+     "to": [
+      "enoyl"
+     ],
+     "enz": {
+      "fr": "acyl-CoA DH",
+      "en": "acyl-CoA DH",
+      "de": "Acyl-CoA-DH"
+     },
+     "full": {
+      "fr": "acyl-CoA déshydrogénase (3 isoformes selon la longueur)",
+      "en": "acyl-CoA dehydrogenase (3 isoforms by chain length)",
+      "de": "Acyl-CoA-Dehydrogenase (3 Isoformen je nach Kettenlänge)"
+     },
+     "rev": false,
+     "co": {
+      "fr": "FAD → FADH₂",
+      "en": "FAD → FADH₂",
+      "de": "FAD → FADH₂"
+     },
+     "note": {
+      "fr": "1ʳᵉ oxydation : double liaison Cα=Cβ, comme la succinate déshydrogénase du cycle. FADH₂ → ETF → ubiquinone : ≈ 1,5 ATP.",
+      "en": "First oxidation: Cα=Cβ double bond, like succinate dehydrogenase in the cycle. FADH₂ → ETF → ubiquinone: ≈ 1.5 ATP.",
+      "de": "1. Oxidation: Cα=Cβ-Doppelbindung, wie die Succinatdehydrogenase im Zyklus. FADH₂ → ETF → Ubichinon: ≈ 1,5 ATP."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "ech",
+     "from": [
+      "enoyl"
+     ],
+     "to": [
+      "hyd"
+     ],
+     "enz": {
+      "fr": "énoyl-CoA hydratase",
+      "en": "enoyl-CoA hydratase",
+      "de": "Enoyl-CoA-Hydratase"
+     },
+     "full": {
+      "fr": "énoyl-CoA hydratase",
+      "en": "enoyl-CoA hydratase",
+      "de": "Enoyl-CoA-Hydratase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "+ H₂O",
+      "en": "+ H₂O",
+      "de": "+ H₂O"
+     },
+     "note": {
+      "fr": "Hydratation stéréospécifique, comme la fumarase du cycle.",
+      "en": "Stereospecific hydration, like fumarase in the cycle.",
+      "de": "Stereospezifische Hydratisierung, wie die Fumarase im Zyklus."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "hadh",
+     "from": [
+      "hyd"
+     ],
+     "to": [
+      "keto"
+     ],
+     "enz": {
+      "fr": "3-OH-acyl-CoA DH",
+      "en": "3-OH-acyl-CoA DH",
+      "de": "3-OH-Acyl-CoA-DH"
+     },
+     "full": {
+      "fr": "L-3-hydroxyacyl-CoA déshydrogénase",
+      "en": "L-3-hydroxyacyl-CoA dehydrogenase",
+      "de": "L-3-Hydroxyacyl-CoA-Dehydrogenase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "NAD⁺ → NADH",
+      "en": "NAD⁺ → NADH",
+      "de": "NAD⁺ → NADH"
+     },
+     "note": {
+      "fr": "2ᵉ oxydation : alcool → cétone, comme la malate déshydrogénase. NADH : ≈ 2,5 ATP.",
+      "en": "Second oxidation: alcohol → ketone, like malate dehydrogenase. NADH: ≈ 2.5 ATP.",
+      "de": "2. Oxidation: Alkohol → Keton, wie die Malatdehydrogenase. NADH: ≈ 2,5 ATP."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "thio",
+     "from": [
+      "keto"
+     ],
+     "to": [
+      "out"
+     ],
+     "enz": {
+      "fr": "thiolase",
+      "en": "thiolase",
+      "de": "Thiolase"
+     },
+     "full": {
+      "fr": "β-cétothiolase",
+      "en": "β-ketothiolase",
+      "de": "β-Ketothiolase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "+ CoA",
+      "en": "+ CoA",
+      "de": "+ CoA"
+     },
+     "note": {
+      "fr": "Thiolyse : libère un acétyl-CoA ; l’acyl-CoA raccourci de 2 C refait un tour. Palmitate (C16) : 7 tours → 8 acétyl-CoA, 7 FADH₂, 7 NADH, bilan net 106 ATP.",
+      "en": "Thiolysis: releases one acetyl-CoA; the acyl-CoA, 2 C shorter, goes round again. Palmitate (C16): 7 turns → 8 acetyl-CoA, 7 FADH₂, 7 NADH, net 106 ATP.",
+      "de": "Thiolyse: setzt ein Acetyl-CoA frei; das um 2 C kürzere Acyl-CoA durchläuft eine weitere Runde. Palmitat (C16): 7 Runden → 8 Acetyl-CoA, 7 FADH₂, 7 NADH, netto 106 ATP."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    }
+   ],
+   "layout": "line",
+   "loops": [
+    {
+     "from": "out",
+     "to": "acoa",
+     "label": {
+      "fr": "Cn−2 : tour suivant",
+      "en": "Cn−2: next turn",
+      "de": "Cn−2: nächste Runde"
+     }
+    }
+   ]
+  },
+  "uree": {
+   "id": "uree",
+   "vb": [
+    500,
+    478
+   ],
+   "title": {
+    "fr": "Le cycle de l’urée",
+    "en": "The urea cycle",
+    "de": "Der Harnstoffzyklus"
+   },
+   "sum": {
+    "fr": "Dans le foie : début dans la mitochondrie, fin dans le cytosol. NH₄⁺ et l’aspartate fournissent les deux azotes de l’urée. Contrôle : CPS I, activée par le N-acétylglutamate.",
+    "en": "In the liver: starts in the mitochondrion, ends in the cytosol. NH₄⁺ and aspartate supply the two nitrogens of urea. Control: CPS I, activated by N-acetylglutamate.",
+    "de": "In der Leber: Beginn im Mitochondrium, Ende im Zytosol. NH₄⁺ und Aspartat liefern die beiden Stickstoffe des Harnstoffs. Kontrolle: CPS I, aktiviert durch N-Acetylglutamat."
+   },
+   "zones": [
+    {
+     "x": 4,
+     "y": 4,
+     "w": 208,
+     "h": 400,
+     "label": {
+      "fr": "mitochondrie",
+      "en": "mitochondrion",
+      "de": "Mitochondrium"
+     }
+    },
+    {
+     "x": 216,
+     "y": 4,
+     "w": 280,
+     "h": 470,
+     "label": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    }
+   ],
+   "mets": {
+    "nh4": {
+     "t": {
+      "fr": "NH₄⁺ + HCO₃⁻",
+      "en": "NH₄⁺ + HCO₃⁻",
+      "de": "NH₄⁺ + HCO₃⁻"
+     },
+     "full": {
+      "fr": "ammonium et bicarbonate",
+      "en": "ammonium and bicarbonate",
+      "de": "Ammonium und Hydrogencarbonat"
+     },
+     "x": 108,
+     "y": 34,
+     "w": 120
+    },
+    "cp": {
+     "t": {
+      "fr": "Carbamyl-P",
+      "en": "Carbamoyl-P",
+      "de": "Carbamoyl-P"
+     },
+     "full": {
+      "fr": "carbamyl phosphate",
+      "en": "carbamoyl phosphate",
+      "de": "Carbamoylphosphat"
+     },
+     "x": 108,
+     "y": 124,
+     "w": 120
+    },
+    "cit": {
+     "t": {
+      "fr": "Citrulline",
+      "en": "Citrulline",
+      "de": "Citrullin"
+     },
+     "full": {
+      "fr": "citrulline",
+      "en": "citrulline",
+      "de": "Citrullin"
+     },
+     "x": 108,
+     "y": 222,
+     "w": 110
+    },
+    "asp": {
+     "t": {
+      "fr": "Aspartate",
+      "en": "Aspartate",
+      "de": "Aspartat"
+     },
+     "full": {
+      "fr": "aspartate (apporte le 2ᵉ azote)",
+      "en": "aspartate (brings the 2nd nitrogen)",
+      "de": "Aspartat (liefert den 2. Stickstoff)"
+     },
+     "x": 322,
+     "y": 124,
+     "w": 110
+    },
+    "asa": {
+     "t": {
+      "fr": "Argininosuccinate",
+      "en": "Argininosuccinate",
+      "de": "Argininosuccinat"
+     },
+     "full": {
+      "fr": "argininosuccinate",
+      "en": "argininosuccinate",
+      "de": "Argininosuccinat"
+     },
+     "x": 322,
+     "y": 222,
+     "w": 134
+    },
+    "arg": {
+     "t": {
+      "fr": "Arginine",
+      "en": "Arginine",
+      "de": "Arginin"
+     },
+     "full": {
+      "fr": "arginine",
+      "en": "arginine",
+      "de": "Arginin"
+     },
+     "x": 322,
+     "y": 352,
+     "w": 110
+    },
+    "fum": {
+     "t": {
+      "fr": "Fumarate",
+      "en": "Fumarate",
+      "de": "Fumarat"
+     },
+     "full": {
+      "fr": "fumarate (→ cycle de Krebs)",
+      "en": "fumarate (→ Krebs cycle)",
+      "de": "Fumarat (→ Citratzyklus)"
+     },
+     "x": 444,
+     "y": 150,
+     "w": 96
+    },
+    "orn": {
+     "t": {
+      "fr": "Ornithine",
+      "en": "Ornithine",
+      "de": "Ornithin"
+     },
+     "full": {
+      "fr": "ornithine",
+      "en": "ornithine",
+      "de": "Ornithin"
+     },
+     "x": 108,
+     "y": 352,
+     "w": 110
+    },
+    "urea": {
+     "t": {
+      "fr": "Urée",
+      "en": "Urea",
+      "de": "Harnstoff"
+     },
+     "full": {
+      "fr": "urée (excrétée par le rein)",
+      "en": "urea (excreted by the kidney)",
+      "de": "Harnstoff (über die Niere ausgeschieden)"
+     },
+     "x": 300,
+     "y": 440,
+     "w": 96
+    }
+   },
+   "steps": [
+    {
+     "id": "cps1",
+     "from": [
+      "nh4"
+     ],
+     "to": [
+      "cp"
+     ],
+     "enz": {
+      "fr": "CPS I",
+      "en": "CPS I",
+      "de": "CPS I"
+     },
+     "full": {
+      "fr": "carbamyl phosphate synthétase I (mitochondriale)",
+      "en": "carbamoyl phosphate synthetase I (mitochondrial)",
+      "de": "Carbamoylphosphat-Synthetase I (mitochondrial)"
+     },
+     "rev": false,
+     "co": {
+      "fr": "2 ATP → 2 ADP + Pi",
+      "en": "2 ATP → 2 ADP + Pi",
+      "de": "2 ATP → 2 ADP + Pi"
+     },
+     "key": true,
+     "act": {
+      "fr": "N-acétylglutamate (formé quand les acides aminés libres sont en excès)",
+      "en": "N-acetylglutamate (made when free amino acids are in excess)",
+      "de": "N-Acetylglutamat (entsteht bei Überschuss an freien Aminosäuren)"
+     },
+     "note": {
+      "fr": "Fixe NH₄⁺, toxique, sous forme non toxique ; l’hydrolyse des 2 ATP rend la réaction irréversible. Distincte de la CPS II cytosolique des pyrimidines.",
+      "en": "Traps toxic NH₄⁺ in a non-toxic form; hydrolysis of the 2 ATP makes it irreversible. Not the cytosolic CPS II of pyrimidine synthesis.",
+      "de": "Bindet das toxische NH₄⁺ in ungiftiger Form; die Hydrolyse der 2 ATP macht die Reaktion irreversibel. Nicht die zytosolische CPS II der Pyrimidinsynthese."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "otc",
+     "from": [
+      "cp",
+      "orn"
+     ],
+     "to": [
+      "cit"
+     ],
+     "enz": {
+      "fr": "OTC",
+      "en": "OTC",
+      "de": "OTC"
+     },
+     "full": {
+      "fr": "ornithine transcarbamylase",
+      "en": "ornithine transcarbamylase",
+      "de": "Ornithin-Transcarbamylase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "− Pi",
+      "en": "− Pi",
+      "de": "− Pi"
+     },
+     "note": {
+      "fr": "Transfère le carbamyle sur l’ornithine ; la citrulline sort ensuite de la mitochondrie.",
+      "en": "Transfers the carbamoyl group to ornithine; citrulline then leaves the mitochondrion.",
+      "de": "Überträgt den Carbamoylrest auf Ornithin; Citrullin verlässt danach das Mitochondrium."
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "ass",
+     "from": [
+      "cit",
+      "asp"
+     ],
+     "to": [
+      "asa"
+     ],
+     "enz": {
+      "fr": "ASS",
+      "en": "ASS",
+      "de": "ASS"
+     },
+     "full": {
+      "fr": "argininosuccinate synthétase",
+      "en": "argininosuccinate synthetase",
+      "de": "Argininosuccinat-Synthetase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "ATP → AMP + PPi",
+      "en": "ATP → AMP + PPi",
+      "de": "ATP → AMP + PPi"
+     },
+     "note": {
+      "fr": "L’aspartate apporte le second azote de l’urée ; PPi → 2 Pi rend l’étape irréversible.",
+      "en": "Aspartate brings the second nitrogen of urea; PPi → 2 Pi makes the step irreversible.",
+      "de": "Aspartat liefert den zweiten Stickstoff des Harnstoffs; PPi → 2 Pi macht den Schritt irreversibel."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     },
+     "pill": "above"
+    },
+    {
+     "id": "asl",
+     "from": [
+      "asa"
+     ],
+     "to": [
+      "arg",
+      "fum"
+     ],
+     "enz": {
+      "fr": "argininosuccinase",
+      "en": "argininosuccinase",
+      "de": "Argininosuccinase"
+     },
+     "full": {
+      "fr": "argininosuccinase (argininosuccinate lyase)",
+      "en": "argininosuccinase (argininosuccinate lyase)",
+      "de": "Argininosuccinase (Argininosuccinat-Lyase)"
+     },
+     "rev": true,
+     "note": {
+      "fr": "Libère l’arginine et le fumarate, qui rejoint le cycle de Krebs (malate → oxaloacétate → aspartate).",
+      "en": "Releases arginine and fumarate, which joins the Krebs cycle (malate → oxaloacetate → aspartate).",
+      "de": "Setzt Arginin und Fumarat frei; Fumarat kehrt in den Citratzyklus zurück (Malat → Oxalacetat → Aspartat)."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     }
+    },
+    {
+     "id": "arg1",
+     "from": [
+      "arg"
+     ],
+     "to": [
+      "orn",
+      "urea"
+     ],
+     "enz": {
+      "fr": "arginase",
+      "en": "arginase",
+      "de": "Arginase"
+     },
+     "full": {
+      "fr": "arginase",
+      "en": "arginase",
+      "de": "Arginase"
+     },
+     "rev": false,
+     "co": {
+      "fr": "+ H₂O",
+      "en": "+ H₂O",
+      "de": "+ H₂O"
+     },
+     "note": {
+      "fr": "Libère l’urée ; l’ornithine retourne dans la mitochondrie pour un nouveau tour. Coût du cycle : 3 ATP (4 liaisons riches en énergie).",
+      "en": "Releases urea; ornithine goes back into the mitochondrion for another turn. Cost of the cycle: 3 ATP (4 high-energy bonds).",
+      "de": "Setzt Harnstoff frei; Ornithin kehrt für eine neue Runde ins Mitochondrium zurück. Kosten des Zyklus: 3 ATP (4 energiereiche Bindungen)."
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     },
+     "pill": "above"
+    }
+   ],
+   "layout": "free"
+  },
+  "overview": {
+   "id": "overview",
+   "vb": [
+    440,
+    560
+   ],
+   "title": {
+    "fr": "Carte d’ensemble du métabolisme énergétique",
+    "en": "Overview of energy metabolism",
+    "de": "Übersicht des Energiestoffwechsels"
+   },
+   "sum": {
+    "fr": "Touchez une voie pour ouvrir sa carte détaillée.",
+    "en": "Tap a pathway to open its detailed map.",
+    "de": "Tippe auf einen Stoffwechselweg, um seine Detailkarte zu öffnen."
+   },
+   "zones": [],
+   "mets": {
+    "glc": {
+     "t": {
+      "fr": "Glucose",
+      "en": "Glucose",
+      "de": "Glucose"
+     },
+     "full": {
+      "fr": "glucose",
+      "en": "glucose",
+      "de": "Glucose"
+     },
+     "x": 92,
+     "y": 40,
+     "w": 120
+    },
+    "fa": {
+     "t": {
+      "fr": "Acides gras",
+      "en": "Fatty acids",
+      "de": "Fettsäuren"
+     },
+     "full": {
+      "fr": "acides gras",
+      "en": "fatty acids",
+      "de": "Fettsäuren"
+     },
+     "x": 300,
+     "y": 40,
+     "w": 130
+    },
+    "pyr": {
+     "t": {
+      "fr": "Pyruvate",
+      "en": "Pyruvate",
+      "de": "Pyruvat"
+     },
+     "full": {
+      "fr": "pyruvate",
+      "en": "pyruvate",
+      "de": "Pyruvat"
+     },
+     "x": 92,
+     "y": 210,
+     "w": 120
+    },
+    "accoa": {
+     "t": {
+      "fr": "Acétyl-CoA",
+      "en": "Acetyl-CoA",
+      "de": "Acetyl-CoA"
+     },
+     "full": {
+      "fr": "acétyl-CoA",
+      "en": "acetyl-CoA",
+      "de": "Acetyl-CoA"
+     },
+     "x": 300,
+     "y": 210,
+     "w": 130
+    },
+    "aa": {
+     "t": {
+      "fr": "Acides aminés",
+      "en": "Amino acids",
+      "de": "Aminosäuren"
+     },
+     "full": {
+      "fr": "acides aminés",
+      "en": "amino acids",
+      "de": "Aminosäuren"
+     },
+     "x": 92,
+     "y": 320,
+     "w": 130
+    },
+    "krebs": {
+     "t": {
+      "fr": "Cycle de Krebs",
+      "en": "Krebs cycle",
+      "de": "Citratzyklus"
+     },
+     "full": {
+      "fr": "cycle de Krebs",
+      "en": "Krebs cycle",
+      "de": "Citratzyklus"
+     },
+     "x": 300,
+     "y": 320,
+     "w": 150,
+     "path": "krebs"
+    },
+    "uree": {
+     "t": {
+      "fr": "Cycle de l’urée",
+      "en": "Urea cycle",
+      "de": "Harnstoffzyklus"
+     },
+     "full": {
+      "fr": "cycle de l’urée",
+      "en": "urea cycle",
+      "de": "Harnstoffzyklus"
+     },
+     "x": 92,
+     "y": 450,
+     "w": 150,
+     "path": "uree"
+    },
+    "red": {
+     "t": {
+      "fr": "NADH, FADH₂",
+      "en": "NADH, FADH₂",
+      "de": "NADH, FADH₂"
+     },
+     "full": {
+      "fr": "transporteurs d’électrons réduits",
+      "en": "reduced electron carriers",
+      "de": "reduzierte Elektronenüberträger"
+     },
+     "x": 300,
+     "y": 430,
+     "w": 130
+    },
+    "atp": {
+     "t": {
+      "fr": "Chaîne respiratoire → ATP",
+      "en": "Respiratory chain → ATP",
+      "de": "Atmungskette → ATP"
+     },
+     "full": {
+      "fr": "chaîne respiratoire et ATP synthase",
+      "en": "respiratory chain and ATP synthase",
+      "de": "Atmungskette und ATP-Synthase"
+     },
+     "x": 300,
+     "y": 530,
+     "w": 200
+    }
+   },
+   "steps": [
+    {
+     "id": "o_gly",
+     "from": [
+      "glc"
+     ],
+     "to": [
+      "pyr"
+     ],
+     "enz": {
+      "fr": "glycolyse",
+      "en": "glycolysis",
+      "de": "Glykolyse"
+     },
+     "full": {
+      "fr": "glycolyse",
+      "en": "glycolysis",
+      "de": "Glykolyse"
+     },
+     "rev": false,
+     "co": {
+      "fr": "2 ATP, 2 NADH",
+      "en": "2 ATP, 2 NADH",
+      "de": "2 ATP, 2 NADH"
+     },
+     "where": {
+      "fr": "cytosol",
+      "en": "cytosol",
+      "de": "Zytosol"
+     },
+     "path": "glyco"
+    },
+    {
+     "id": "o_pdh",
+     "from": [
+      "pyr"
+     ],
+     "to": [
+      "accoa"
+     ],
+     "enz": {
+      "fr": "PDH",
+      "en": "PDH",
+      "de": "PDH"
+     },
+     "full": {
+      "fr": "complexe pyruvate déshydrogénase",
+      "en": "pyruvate dehydrogenase complex",
+      "de": "Pyruvatdehydrogenase-Komplex"
+     },
+     "rev": false,
+     "co": {
+      "fr": "NADH + CO₂",
+      "en": "NADH + CO₂",
+      "de": "NADH + CO₂"
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     },
+     "path": "krebs"
+    },
+    {
+     "id": "o_box",
+     "from": [
+      "fa"
+     ],
+     "to": [
+      "accoa"
+     ],
+     "enz": {
+      "fr": "β-oxydation",
+      "en": "β-oxidation",
+      "de": "β-Oxidation"
+     },
+     "full": {
+      "fr": "β-oxydation",
+      "en": "β-oxidation",
+      "de": "β-Oxidation"
+     },
+     "rev": false,
+     "co": {
+      "fr": "FADH₂, NADH",
+      "en": "FADH₂, NADH",
+      "de": "FADH₂, NADH"
+     },
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     },
+     "path": "box"
+    },
+    {
+     "id": "o_cs",
+     "from": [
+      "accoa"
+     ],
+     "to": [
+      "krebs"
+     ],
+     "enz": {
+      "fr": "citrate synthase",
+      "en": "citrate synthase",
+      "de": "Citratsynthase"
+     },
+     "full": {
+      "fr": "entrée dans le cycle",
+      "en": "entry into the cycle",
+      "de": "Eintritt in den Zyklus"
+     },
+     "rev": false,
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "o_red",
+     "from": [
+      "krebs"
+     ],
+     "to": [
+      "red"
+     ],
+     "enz": {
+      "fr": "4 oxydations",
+      "en": "4 oxidations",
+      "de": "4 Oxidationen"
+     },
+     "full": {
+      "fr": "3 NADH + 1 FADH₂ par tour",
+      "en": "3 NADH + 1 FADH₂ per turn",
+      "de": "3 NADH + 1 FADH₂ pro Runde"
+     },
+     "rev": false,
+     "where": {
+      "fr": "matrice mitochondriale",
+      "en": "mitochondrial matrix",
+      "de": "Mitochondrienmatrix"
+     }
+    },
+    {
+     "id": "o_ox",
+     "from": [
+      "red"
+     ],
+     "to": [
+      "atp"
+     ],
+     "enz": {
+      "fr": "O₂ → H₂O",
+      "en": "O₂ → H₂O",
+      "de": "O₂ → H₂O"
+     },
+     "full": {
+      "fr": "phosphorylation oxydative",
+      "en": "oxidative phosphorylation",
+      "de": "oxidative Phosphorylierung"
+     },
+     "rev": false,
+     "where": {
+      "fr": "membrane mitochondriale interne",
+      "en": "inner mitochondrial membrane",
+      "de": "innere Mitochondrienmembran"
+     }
+    },
+    {
+     "id": "o_nh4",
+     "from": [
+      "aa"
+     ],
+     "to": [
+      "uree"
+     ],
+     "enz": {
+      "fr": "NH₄⁺",
+      "en": "NH₄⁺",
+      "de": "NH₄⁺"
+     },
+     "full": {
+      "fr": "désamination puis uréogenèse (foie)",
+      "en": "deamination, then urea synthesis (liver)",
+      "de": "Desaminierung, dann Harnstoffsynthese (Leber)"
+     },
+     "rev": false,
+     "pp": [
+      80,
+      389,
+      "end"
+     ]
+    },
+    {
+     "id": "o_fum",
+     "from": [
+      "uree"
+     ],
+     "to": [
+      "krebs"
+     ],
+     "enz": {
+      "fr": "fumarate ⇄ aspartate",
+      "en": "fumarate ⇄ aspartate",
+      "de": "Fumarat ⇄ Aspartat"
+     },
+     "full": {
+      "fr": "le fumarate du cycle de l’urée revient dans le cycle de Krebs, qui fournit l’aspartate",
+      "en": "fumarate from the urea cycle returns to the Krebs cycle, which supplies aspartate",
+      "de": "Fumarat aus dem Harnstoffzyklus kehrt in den Citratzyklus zurück, der Aspartat liefert"
+     },
+     "rev": true,
+     "pp": [
+      178,
+      410,
+      "middle"
+     ]
+    }
+   ],
+   "layout": "free",
+   "overview": true
+  }
+ },
+ "places": {
+  "glyco": [
+   [
+    "biochimie-weinman-08",
+    4
+   ]
+  ],
+  "krebs": [
+   [
+    "biochimie-weinman-11",
+    2
+   ]
+  ],
+  "box": [
+   [
+    "biochimie-weinman-09",
+    3
+   ]
+  ],
+  "uree": [
+   [
+    "biochimie-weinman-10",
+    4
+   ]
+  ],
+  "overview": [
+   [
+    "biochimie-weinman-11",
+    0
+   ],
+   [
+    "biochimie-weinman-08",
+    3
+   ]
+  ]
+ }
+}

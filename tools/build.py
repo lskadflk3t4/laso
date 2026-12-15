@@ -255,6 +255,81 @@ def aa_charge_items(d):
     return out
 
 
+MAP_MATCH = {"fr": "Associe chaque réaction à son enzyme ({})", "en": "Match each reaction with its enzyme ({})", "de": "Ordne jeder Reaktion ihr Enzym zu ({})"}
+MAP_ORDER = {"fr": "Remets dans l’ordre ({})", "en": "Put in order ({})", "de": "Bring in die richtige Reihenfolge ({})"}
+MAP_EXPL = {"fr": "Revois la carte « {} » du chapitre : touche chaque enzyme pour sa réaction.", "en": "Go back to the map “{}” in the chapter: tap each enzyme to see its reaction.", "de": "Sieh dir die Karte „{}“ im Kapitel an: Tippe auf jedes Enzym, um seine Reaktion zu sehen."}
+# MCQs: (pathway, id, question, test on a step, why-true, why-false)
+MAP_QCM = [
+    ("glyco", "irr", {"fr": "Glycolyse : quelles étapes sont irréversibles et régulées ?", "en": "Glycolysis: which steps are irreversible and regulated?", "de": "Glykolyse: Welche Schritte sind irreversibel und reguliert?"},
+     lambda s: s.get("key"), {"fr": "irréversible, point de contrôle", "en": "irreversible, a control point", "de": "irreversibel, Kontrollpunkt"}, {"fr": "réversible, proche de l’équilibre", "en": "reversible, near equilibrium", "de": "reversibel, nahe am Gleichgewicht"}),
+    ("glyco", "atp", {"fr": "Glycolyse : quelles enzymes produisent de l’ATP ?", "en": "Glycolysis: which enzymes produce ATP?", "de": "Glykolyse: Welche Enzyme bilden ATP?"},
+     lambda s: "ADP → ATP" in (s.get("co") or {}).get("fr", ""), {"fr": "ADP → ATP (phosphorylation au niveau du substrat)", "en": "ADP → ATP (substrate-level phosphorylation)", "de": "ADP → ATP (Substratkettenphosphorylierung)"}, None),
+    ("krebs", "nadh", {"fr": "PDH et cycle de Krebs : quelles enzymes produisent du NADH ?", "en": "PDH and Krebs cycle: which enzymes produce NADH?", "de": "PDH und Citratzyklus: Welche Enzyme bilden NADH?"},
+     lambda s: "NADH" in (s.get("co") or {}).get("fr", ""), {"fr": "NAD⁺ → NADH", "en": "NAD⁺ → NADH", "de": "NAD⁺ → NADH"}, None),
+    ("krebs", "co2", {"fr": "PDH et cycle de Krebs : quelles étapes libèrent du CO₂ ?", "en": "PDH and Krebs cycle: which steps release CO₂?", "de": "PDH und Citratzyklus: Welche Schritte setzen CO₂ frei?"},
+     lambda s: "CO₂" in (s.get("co") or {}).get("fr", ""), {"fr": "décarboxylation oxydative", "en": "oxidative decarboxylation", "de": "oxidative Decarboxylierung"}, None),
+    ("box", "red", {"fr": "β-oxydation : quelles enzymes réduisent un transporteur d’électrons (FAD ou NAD⁺) ?", "en": "β-oxidation: which enzymes reduce an electron carrier (FAD or NAD⁺)?", "de": "β-Oxidation: Welche Enzyme reduzieren einen Elektronenüberträger (FAD oder NAD⁺)?"},
+     lambda s: any(x in (s.get("co") or {}).get("fr", "") for x in ("FADH₂", "NADH")), {"fr": "oxydation du substrat", "en": "oxidises the substrate", "de": "oxidiert das Substrat"}, None),
+    ("uree", "mito", {"fr": "Cycle de l’urée : quelles enzymes agissent dans la mitochondrie ?", "en": "Urea cycle: which enzymes work in the mitochondrion?", "de": "Harnstoffzyklus: Welche Enzyme arbeiten im Mitochondrium?"},
+     lambda s: "mitochond" in (s.get("where") or {}).get("fr", ""), {"fr": "mitochondriale", "en": "mitochondrial", "de": "mitochondrial"}, {"fr": "cytosolique", "en": "cytosolic", "de": "zytosolisch"}),
+]
+ORDER_SEQ = {"glyco": [["glc", "g6p", "f6p", "f16bp", "gap"], ["gap", "bpg", "pg3", "pg2", "pep", "pyr"]],
+             "krebs": [["cit", "icit", "akg", "succoa", "succ", "fum", "mal", "oaa"]]}
+ORDER_ENZ = {"box": ["acad", "ech", "hadh", "thio"], "uree": ["cps1", "otc", "ass", "asl", "arg1"]}
+
+
+def map_items(d, MM):
+    """Questions from the metabolic maps (content/metamap.json), attached to the chapter that holds the detailed map."""
+    import random
+    out = []
+    for path, places in MM["places"].items():
+        if path == "overview" or places[0][0] != d["id"] or not d.get("lesson"):
+            continue
+        m, si = MM["maps"][path], places[0][1]
+        chap, title = d["lesson"]["sections"][si]["title"], m["title"]
+        nm = lambda ks, l: " + ".join(m["mets"][k]["t"][l] for k in ks)
+        enz = lambda s, l: s["full"][l].split(" (")[0]
+        expl = {l: MAP_EXPL[l].format(title[l]) for l in LANGS}
+        steps = m["steps"]
+        chunks = [steps[i:i + 5] for i in range(0, len(steps), 5)]
+        if len(chunks) > 1 and len(chunks[-1]) < 3:
+            chunks[-2], chunks[-1] = chunks[-2][:-1], [chunks[-2][-1]] + chunks[-1]
+        for n, ch in enumerate(chunks):
+            out.append({"id": f"{d['id']}-map-{path}-m{n + 1}", "chapter": chap, "type": "match", "level": 1, "source": "gen",
+                        "prompt": {l: MAP_MATCH[l].format(title[l]) for l in LANGS},
+                        "pairs": [{"left": {l: f"{nm(s['from'], l)} → {nm(s['to'], l)}" for l in LANGS}, "right": {l: enz(s, l) for l in LANGS}} for s in ch],
+                        "explain": expl})
+        for n, seq in enumerate(ORDER_SEQ.get(path, [])):
+            out.append({"id": f"{d['id']}-map-{path}-o{n + 1}", "chapter": chap, "type": "order", "level": 1, "source": "gen",
+                        "prompt": {l: MAP_ORDER[l].format(title[l]) for l in LANGS},
+                        "steps": [{l: m["mets"][k]["full"][l] for l in LANGS} for k in seq], "explain": expl})
+        if path in ORDER_ENZ:
+            by = {s["id"]: s for s in steps}
+            out.append({"id": f"{d['id']}-map-{path}-oe", "chapter": chap, "type": "order", "level": 2, "source": "gen",
+                        "prompt": {l: MAP_ORDER[l].format(title[l]) for l in LANGS},
+                        "steps": [{l: enz(by[k], l) + (f" ({by[k]['co'][l]})" if by[k].get("co") else "") for l in LANGS} for k in ORDER_ENZ[path]], "explain": expl})
+        for p, qid, stem, test, yes, no in MAP_QCM:
+            if p != path:
+                continue
+            rnd = random.Random(f"{d['id']}-{path}-{qid}")
+            good = [s for s in steps if test(s)]; bad = [s for s in steps if not test(s)]
+            rnd.shuffle(good); rnd.shuffle(bad)
+            pick = good[:3] + bad[:max(2, 5 - len(good[:3]))]
+            pick = pick[:5]; rnd.shuffle(pick)
+            def why(s, l):
+                sep = " : " if l == "fr" else ": "
+                co = (s.get("co") or {}).get(l, "")
+                if test(s):
+                    txt = co if qid in ("atp", "nadh") and co else yes[l] + (f" ({co})" if co and qid in ("co2", "red") else "")
+                else:
+                    txt = no[l] if no else (co or {"fr": "ni NADH, ni CO₂, ni ATP ici", "en": "no NADH, CO₂ or ATP here", "de": "kein NADH, CO₂ oder ATP hier"}[l])
+                return enz(s, l) + sep + txt
+            out.append({"id": f"{d['id']}-map-{path}-q{qid}", "chapter": chap, "type": "qcm", "level": 2, "source": "gen",
+                        "stem": stem, "options": [{l: enz(s, l) for l in LANGS} for s in pick], "correct": [i for i, s in enumerate(pick) if test(s)],
+                        "why": [{l: why(s, l) for l in LANGS} for s in pick], "explain": expl})
+    return out
+
+
 # QCM options whose meaning depends on the others ("aucune des propositions", "A et B") keep their order;
 # all other QCMs are shown with shuffled options. Letters are upper case on purpose (not "a et b" constants).
 NO_SHUFFLE = re.compile(r"(?i:aucune des (?:propositions|réponses|affirmations)|aucune (?:proposition|réponse|affirmation)\b|toutes les (?:propositions|réponses|affirmations)"
@@ -332,10 +407,17 @@ def main():
     # generated "label the diagram" questions (not stored in content/docs)
     n_label = n_spot = n_route = 0
     routes = json.load(open(os.path.join(ROOT, "content", "plate_routes.json"), encoding="utf-8"))
+    MM = json.load(open(os.path.join(ROOT, "content", "metamap.json"), encoding="utf-8"))
+    mm_links = {k: f"#d-{v[0][0]}-read-{v[0][1]}" for k, v in MM["places"].items()}
+    n_map = 0
     for d in docs:
         n_route += attach_routes(d, routes)
+        for s in (d.get("lesson") or {}).get("sections", []):     # metabolic maps: attach the pathway and the links between maps
+            for blk in s["blocks"]:
+                if blk.get("t") == "map":
+                    blk["data"] = MM["maps"][blk["path"]]; blk["links"] = mm_links; n_map += 1
         spots = spot_items(d); n_spot += len(spots)
-        gen = label_items(d) + mol_items(d) + molclass_items(d) + aa_charge_items(d) + spots
+        gen = label_items(d) + mol_items(d) + molclass_items(d) + aa_charge_items(d) + map_items(d, MM) + spots
         for it in gen:
             if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
             seen.add(it["id"])
@@ -390,7 +472,7 @@ def main():
         json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
-    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
+    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/metamap.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "plates", "*.svg")))
@@ -407,7 +489,7 @@ def main():
     open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8").write(sw)
 
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
-    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
+    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {n_map} metabolic maps · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ {n_see} questions show a textbook figure with their answer")
     n_gen = sum(1 for d in docs for it in d["items"] if it.get("gen"))
     print(f"✓ QCM options shuffled except {n_nos} QCMs with options that point at others · {n_dup} exact duplicates skipped in mixed modes · {n_gen} calculations with fresh numbers")

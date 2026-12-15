@@ -96,3 +96,15 @@ The build copies the route onto every `plate` block that uses that file (steps w
 Besides "which molecule is this?" (`<doc>-mol-<hash>`), `tools/build.py` adds, as `type: "mol"` items:
 - `<doc>-molc-<hash>`: "which family?" for the sets `aa20` and `bases` (`pick: "f"`);
 - `fiche-3-les-acides-amines-aach-<aa>-<ph>`: net charge at pH 1, 7.4 and 13 (`pick: "q"`), from the pK table in `tools/aa_species.py`.
+
+## Metabolic maps (`content/metamap.json`, block `{"t": "map", "path": "<key>"}`)
+Written by `tools/metamap_spec.py` (edit the spec there, then run it): it writes `content/metamap.json` and inserts the
+`map` blocks into the chapters listed in `PLACES`. Each map has `mets` (`t`, `full`, `x`, `y`, `w`, optional `path` = link
+to a detailed map) and `steps` (`id`, `from`, `to`, `enz`, `full`, `co`, `rev`, `key`, `x2`, `act`, `inh`, `where`, `dg`,
+`note`, optional `pill`/`pp`/`cp` position overrides). `overview: true` maps have no quiz modes; their linked items open
+the detailed map's chapter. Drawn by `assets/metamap.js`.
+
+Generated questions (`<doc>-map-<path>-…`, in the chapter of the detailed map): `m<n>` match reaction ↔ enzyme
+(steps in groups of 3–5), `o<n>` order the intermediates (`ORDER_SEQ`), `oe` order the enzymes (`ORDER_ENZ`), and
+`q<id>` QCMs from `MAP_QCM` (which steps are irreversible, make ATP / NADH / CO₂, reduce FAD or NAD⁺, are mitochondrial),
+with a per-option explanation taken from the step's cofactors.

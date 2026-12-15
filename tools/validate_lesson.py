@@ -6,7 +6,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 LANGS = ("fr", "en", "de")
 CALLOUTS = {"key", "trap", "tip", "mnemonic", "exam", "erratum"}
-VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate", "mol"}
+VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate", "mol", "map"}
+# metabolic maps defined in content/metamap.json (tools/metamap_spec.py)
+MAPS = set(json.load(open(os.path.join(ROOT, "content", "metamap.json"), encoding="utf-8"))["maps"]) if os.path.exists(os.path.join(ROOT, "content", "metamap.json")) else set()
 # interactive graph models implemented in assets/graphs.js (keep in sync)
 GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk", "aaph"}
 BAD_SVG = re.compile(r"<\s*(script|image|foreignObject|iframe|a\b)|on\w+\s*=|href\s*=|url\(", re.I)
@@ -134,6 +136,8 @@ def check_obj(d):
                 for k in ("title", "caption"):
                     if b.get(k) is not None: L(b[k], f"{bw}.{k}")
                 if b.get("init") is not None and not isinstance(b["init"], dict): errs.append(f"{bw}: init must be an object")
+            elif t == "map":
+                if b.get("path") not in MAPS: errs.append(f"{bw}: unknown metabolic map {b.get('path')!r}")
             else:
                 errs.append(f"{bw}: unknown block type {t!r}")
     if nvis < min(6, 2 * len(secs)): errs.append(f"only {nvis} visual blocks (need ≥ 6, or ≥ 2 per section for short chapters)")
