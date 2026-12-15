@@ -44,6 +44,7 @@ ERRATUM = `{"where": "short location, e.g. QCM 5 / §II.B / slide 12", "claim": 
 | `mol` | `set`, `title`, `groups: [{label?, mols: [{name, smiles | fischer | haworth}]}]` | molecule cards (skeletal formula, Fischer or Haworth projection) |
 | `plate` | `plate`, `src` (assets/plates/…svg), `size` [w,h], `vb` [x,y,w,h] (crop), `title`, `labels: {k: {..}}`, `pins: [[k, x, y], …]` (drawing units), `credit: {author, license, license_url, source}`, optional `r` (pin radius) | real anatomical illustration with numbered pins + legend |
 | `graph` | `model` (see below), optional `init: {param: value}`, optional `title`, `caption` | interactive graph with sliders (assets/graphs.js) |
+| `stages` | `set` (`mitosis` `meiosis` `embryo`), optional `init`, `from`, `to` (stage ids) | stage slider with one drawing per stage (texts in content/stages.json, written by tools/stages_spec.py; drawings in assets/stages.js) |
 
 ### Rules for `svg`
 - Self-contained: `<svg viewBox="0 0 W H" xmlns="http://www.w3.org/2000/svg">…</svg>`, only basic shapes (rect, circle, ellipse, line, polyline, polygon, path, text, g, marker/defs). No scripts, no images, no external refs, no `style` attributes with url().

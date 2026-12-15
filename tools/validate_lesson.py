@@ -6,8 +6,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 LANGS = ("fr", "en", "de")
 CALLOUTS = {"key", "trap", "tip", "mnemonic", "exam", "erratum"}
-VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate", "mol", "map"}
+VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate", "mol", "map", "stages"}
 # metabolic maps defined in content/metamap.json (tools/metamap_spec.py)
+_ST = os.path.join(ROOT, "content", "stages.json")
+STAGES = {k: [st["id"] for st in v["stages"]] for k, v in json.load(open(_ST, encoding="utf-8"))["sets"].items()} if os.path.exists(_ST) else {}
 MAPS = set(json.load(open(os.path.join(ROOT, "content", "metamap.json"), encoding="utf-8"))["maps"]) if os.path.exists(os.path.join(ROOT, "content", "metamap.json")) else set()
 # interactive graph models implemented in assets/graphs.js (keep in sync)
 GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk", "aaph", "ap", "ecg", "wig", "spiro", "vems", "dav"}
@@ -138,6 +140,13 @@ def check_obj(d):
                 if b.get("init") is not None and not isinstance(b["init"], dict): errs.append(f"{bw}: init must be an object")
             elif t == "map":
                 if b.get("path") not in MAPS: errs.append(f"{bw}: unknown metabolic map {b.get('path')!r}")
+            elif t == "stages":
+                ids = STAGES.get(b.get("set"))
+                if ids is None: errs.append(f"{bw}: unknown stage set {b.get('set')!r}")
+                else:
+                    for k in ("init", "from", "to"):
+                        if b.get(k) is not None and b[k] not in ids: errs.append(f"{bw}: {k} {b[k]!r} is not a stage of {b['set']}")
+                    if b.get("from") and b.get("to") and ids.index(b["from"]) > ids.index(b["to"]): errs.append(f"{bw}: from after to")
             else:
                 errs.append(f"{bw}: unknown block type {t!r}")
     if nvis < min(6, 2 * len(secs)): errs.append(f"only {nvis} visual blocks (need ≥ 6, or ≥ 2 per section for short chapters)")

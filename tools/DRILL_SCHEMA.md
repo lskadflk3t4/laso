@@ -114,3 +114,9 @@ Written by `tools/calc_sketches.py` (edit the table there and run it: it checks 
 Keyed by item id; the build copies the spec into the item as `sketch`. After Check, `assets/sketch.js` draws it under the worked
 solution with the values just drawn. Expressions use the calc grammar plus `ans` (the answer) and `X` (abscissa of a curve).
 Kinds: `curve`, `dav` (Davenport point), `scale`, `stack`, `gamble` (ionogram, anion gap), `t22` (2 × 2 table); see the tool's docstring.
+
+## Picture questions from the stage sliders (`<doc>-pic-<set>-…`, don't write these by hand)
+`tools/build.py` adds them to the chapter named in `QUIZ` (tools/stages_spec.py):
+- `qcm` with `"pic": {"set", "id"}`: the stage drawing (without labels) is shown above the stem; options are the stage name and look-alikes
+  (neighbouring stages, and for meiosis the mitotic counterpart), `why` = each stage's description;
+- `order` with `"pics": {"set", "ids"}` (parallel to `steps`): the drawings are the steps; their names appear after Check.

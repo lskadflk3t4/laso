@@ -330,6 +330,53 @@ def map_items(d, MM):
     return out
 
 
+PIC_WHICH = {"fr": "Quelle étape est représentée ?", "en": "Which stage is shown?", "de": "Welches Stadium ist dargestellt?"}
+PIC_ORDER = {"fr": "Remets les images dans l’ordre ({}).", "en": "Put the pictures in order ({}).", "de": "Bring die Bilder in die richtige Reihenfolge ({})."}
+PIC_EXPL = {"fr": "Revois le pas à pas illustré « {} » du chapitre.", "en": "Go back to the illustrated stages “{}” in the chapter.", "de": "Sieh dir die Bildfolge „{}“ im Kapitel an."}
+MIT_SFX = {"fr": " (mitose)", "en": " (mitosis)", "de": " (Mitose)"}
+# order questions (set → sequences of stage ids) and look-alike stages offered as wrong answers
+PIC_SEQ = {"mitosis": [["pro", "prom", "meta", "ana", "telo", "cyto"]], "meiosis": [["pro1", "meta1", "ana1", "telo1", "meta2", "ana2", "telo2"]],
+           "embryo": [["zyg", "c2", "c8", "mor", "bla"], ["imp", "amn", "w2", "w2b", "gas", "cho", "neu", "del"]]}
+PIC_SKIP = {("meiosis", "g2")}          # same picture as in mitosis
+PIC_CONF = {"meta1": ["meta2", "m:meta"], "meta2": ["meta1", "m:meta"], "ana1": ["ana2", "m:ana"], "ana2": ["ana1", "m:ana"],
+            "telo1": ["telo2", "m:cyto"], "telo2": ["telo1", "m:cyto"], "pro1": ["m:pro", "meta1"]}
+
+
+def stage_items(d, ST):
+    """Picture questions from the stage sliders: "which stage?" (QCM with a picture) and "put the pictures in order"."""
+    import random
+    out = []
+    for k, (doc, si) in ST["quiz"].items():
+        if doc != d["id"] or not d.get("lesson"):
+            continue
+        S = ST["sets"][k]; stages = S["stages"]; by = {x["id"]: x for x in stages}; mit = {x["id"]: x for x in ST["sets"]["mitosis"]["stages"]}
+        chap = d["lesson"]["sections"][si]["title"]; expl = {l: PIC_EXPL[l].format(S["title"][l]) for l in LANGS}
+        for n, seq in enumerate(PIC_SEQ.get(k, [])):
+            out.append({"id": f"{d['id']}-pic-{k}-o{n + 1}", "chapter": chap, "type": "order", "level": 2, "source": "gen",
+                        "prompt": {l: PIC_ORDER[l].format(S["title"][l]) for l in LANGS}, "steps": [by[i]["t"] for i in seq],
+                        "pics": {"set": k, "ids": seq}, "explain": expl})
+        for j, x in enumerate(stages):
+            if (k, x["id"]) in PIC_SKIP:
+                continue
+            rnd = random.Random(f"{d['id']}-{k}-{x['id']}")
+            conf = []
+            for c in PIC_CONF.get(x["id"], []):
+                if c.startswith("m:"):
+                    m = mit[c[2:]]; conf.append(({l: m["t"][l] + MIT_SFX[l] for l in LANGS}, m["s"]))
+                else:
+                    conf.append((by[c]["t"], by[c]["s"]))
+            near = [stages[i] for i in (j - 1, j + 1, j - 2, j + 2, j - 3, j + 3) if 0 <= i < len(stages) and stages[i]["id"] != x["id"] and (k, stages[i]["id"]) not in PIC_SKIP]
+            for y in near:
+                if len(conf) >= 3: break
+                if all(y["t"]["fr"] != c[0]["fr"] for c in conf): conf.append((y["t"], y["s"]))
+            opts = [(x["t"], x["s"], True)] + [(t, s_, False) for t, s_ in conf[:3]]
+            rnd.shuffle(opts)
+            out.append({"id": f"{d['id']}-pic-{k}-{x['id']}", "chapter": chap, "type": "qcm", "level": 1, "source": "gen",
+                        "stem": PIC_WHICH, "pic": {"set": k, "id": x["id"]}, "options": [o[0] for o in opts],
+                        "correct": [i for i, o in enumerate(opts) if o[2]], "why": [o[1] for o in opts], "explain": expl})
+    return out
+
+
 # QCM options whose meaning depends on the others ("aucune des propositions", "A et B") keep their order;
 # all other QCMs are shown with shuffled options. Letters are upper case on purpose (not "a et b" constants).
 NO_SHUFFLE = re.compile(r"(?i:aucune des (?:propositions|réponses|affirmations)|aucune (?:proposition|réponse|affirmation)\b|toutes les (?:propositions|réponses|affirmations)"
@@ -410,6 +457,8 @@ def main():
     MM = json.load(open(os.path.join(ROOT, "content", "metamap.json"), encoding="utf-8"))
     mm_links = {k: f"#d-{v[0][0]}-read-{v[0][1]}" for k, v in MM["places"].items()}
     n_map = 0
+    ST = json.load(open(os.path.join(ROOT, "content", "stages.json"), encoding="utf-8"))   # stage sliders and their picture questions
+    n_st = 0
     SK = json.load(open(os.path.join(ROOT, "content", "calc_sketches.json"), encoding="utf-8"))   # sketches under fresh-number calculations
     n_sk = 0
     for d in docs:
@@ -421,8 +470,10 @@ def main():
             for blk in s["blocks"]:
                 if blk.get("t") == "map":
                     blk["data"] = MM["maps"][blk["path"]]; blk["links"] = mm_links; n_map += 1
+                elif blk.get("t") == "stages":
+                    blk["data"] = ST["sets"][blk["set"]]; n_st += 1
         spots = spot_items(d); n_spot += len(spots)
-        gen = label_items(d) + mol_items(d) + molclass_items(d) + aa_charge_items(d) + map_items(d, MM) + spots
+        gen = label_items(d) + mol_items(d) + molclass_items(d) + aa_charge_items(d) + map_items(d, MM) + stage_items(d, ST) + spots
         for it in gen:
             if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
             seen.add(it["id"])
@@ -477,7 +528,7 @@ def main():
         json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
-    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/metamap.js", "assets/sketch.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
+    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/metamap.js", "assets/sketch.js", "assets/stages.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "plates", "*.svg")))
@@ -494,7 +545,7 @@ def main():
     open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8").write(sw)
 
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
-    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {n_map} metabolic maps · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
+    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {n_map} metabolic maps · {n_st} stage sliders · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ {n_see} questions show a textbook figure with their answer")
     n_gen = sum(1 for d in docs for it in d["items"] if it.get("gen"))
     print(f"✓ QCM options shuffled except {n_nos} QCMs with options that point at others · {n_dup} exact duplicates skipped in mixed modes · {n_gen} calculations with fresh numbers ({n_sk} with a sketch)")
