@@ -93,6 +93,56 @@ def label_items(d):
     return out
 
 
+SPOT_ASK = {"fr": "Situe les structures sur le schéma : {}", "en": "Find the structures on the diagram: {}", "de": "Finde die Strukturen im Schema: {}"}
+SPOT_SUBJECTS = {"anatomie", "histologie", "embryologie", "physiologie", "biocell"}
+
+
+def spot_items(d):
+    """'Tap the structure' questions: the app names a structure, you tap where it is among all the dots.
+    One per anatomy plate, and one per chapter drawing in the visual subjects, when the drawing has at least
+    4 distinct short labels (so there are dots to choose between). Same fig/ask fields as label items."""
+    L = d.get("lesson")
+    if not L:
+        return []
+    out, used = [], set()
+    for si, s in enumerate(L["sections"]):
+        for bi, b in enumerate(s["blocks"]):
+            if b.get("t") not in ("svg", "plate") or (b["t"] == "svg" and d["subject"] not in SPOT_SUBJECTS):
+                continue
+            labels = b.get("labels") or {}
+            found = [p[0] for p in b["pins"]] if b["t"] == "plate" else re.findall(r'<text\b[^>]*\bdata-k="([^"]+)"', b["svg"])
+            keys = [k for k in dict.fromkeys(found) if k in labels and _labelable(labels[k])]
+            if len({labels[k]["fr"].strip() for k in keys}) < 4:
+                continue
+            title = b.get("title") or s["title"]
+            h = hashlib.sha1(title["fr"].encode("utf-8")).hexdigest()[:6]
+            iid, n = f'{d["id"]}-spot-{h}', 2
+            while iid in used:
+                iid, n = f'{d["id"]}-spot-{h}-{n}', n + 1
+            used.add(iid)
+            out.append({
+                "id": iid, "chapter": s["title"], "type": "spot", "level": 2, "source": "gen",
+                "prompt": {l: SPOT_ASK[l].format(title.get(l) or title["fr"]) for l in LANGS},
+                "explain": b.get("caption") or {l: LABEL_EXPL[l].format(s["title"].get(l) or s["title"]["fr"]) for l in LANGS},
+                "fig": [si, bi], "ask": keys,
+            })
+    return out
+
+
+def attach_routes(d, routes):
+    """Give every copy of a plate its route (content/plate_routes.json, keyed by drawing file):
+    the steps whose pin exists on that plate. Returns the number of plates that got one."""
+    L, n = d.get("lesson"), 0
+    for s in (L or {}).get("sections", []):
+        for b in s["blocks"]:
+            r = routes.get(b.get("src")) if b.get("t") == "plate" else None
+            if r:
+                pins = {p[0] for p in b["pins"]}
+                b["route"] = {"title": r["title"], "steps": [st for st in r["steps"] if st["k"] in pins]}
+                n += 1
+    return n
+
+
 MOL_ASK = {"fr": "Quelle est cette molécule ?", "en": "Which molecule is this?", "de": "Welches Molekül ist das?"}
 MOL_EXPL = {"fr": "C’est : {} ({}).", "en": "This is: {} ({}).", "de": "Das ist: {} ({})."}
 
@@ -201,9 +251,12 @@ def main():
             seen.add(it["id"])
     n_nos, n_dup = flag_qcm_order(docs), flag_duplicates(docs)
     # generated "label the diagram" questions (not stored in content/docs)
-    n_label = 0
+    n_label = n_spot = n_route = 0
+    routes = json.load(open(os.path.join(ROOT, "content", "plate_routes.json"), encoding="utf-8"))
     for d in docs:
-        gen = label_items(d) + mol_items(d)
+        n_route += attach_routes(d, routes)
+        spots = spot_items(d); n_spot += len(spots)
+        gen = label_items(d) + mol_items(d) + spots
         for it in gen:
             if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
             seen.add(it["id"])
@@ -275,7 +328,7 @@ def main():
     open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8").write(sw)
 
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
-    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules) · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
+    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ {n_see} questions show a textbook figure with their answer")
     n_gen = sum(1 for d in docs for it in d["items"] if it.get("gen"))
     print(f"✓ QCM options shuffled except {n_nos} QCMs with options that point at others · {n_dup} exact duplicates skipped in mixed modes · {n_gen} calculations with fresh numbers")

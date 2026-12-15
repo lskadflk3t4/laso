@@ -463,3 +463,30 @@ figure.molb figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-co
 .fbfig .svgw svg{max-height:340px}
 .fbfig .plleg{font-size:13px}
 a.resit{text-decoration:none;color:inherit}
+
+/* "find the structure" questions */
+.svgw .mk.sp circle{fill:var(--card);stroke:var(--pen);opacity:.95}
+.svgw .mk.sp:hover circle,.svgw .mk.sp:focus circle{fill:var(--pen-bg)}
+.svgw .mk.sp text{fill:var(--pen)}
+.svgw .mk.sp.fill circle{fill:var(--pen);stroke:var(--pen)} .svgw .mk.sp.fill text{fill:var(--pen-ink)}
+.svgw .mk.sp.ok circle{fill:var(--ok-bg);stroke:var(--ok)} .svgw .mk.sp.ok text{fill:var(--ok)}
+.svgw .mk.sp.miss circle{fill:var(--ok-bg);stroke:var(--ok);stroke-dasharray:4 3} .svgw .mk.sp.miss text{fill:var(--ok)}
+.svgw .mk.sp.no circle{fill:var(--no-bg);stroke:var(--no)} .svgw .mk.sp.no text{fill:var(--no)}
+.svgw .mk.sp.dim{opacity:.35;cursor:default}
+.spq .mk.ok,.spq .mk.no,.spq .mk.miss{cursor:default}
+.spchips{margin:0 0 10px}
+.spchips .chip b{display:inline-block;min-width:1.4em;text-align:center}
+.spchips .chip.on{background:var(--pen);color:var(--pen-ink);border-color:var(--pen)}
+.spchips .chip.used:not(.on){opacity:.65}
+.spchips .chip.ok{border-color:var(--ok);color:var(--ok)} .spchips .chip.no{border-color:var(--no);color:var(--no)}
+/* routes on anatomy plates */
+figure.rte figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}
+.plw g.route .rl{stroke:var(--pen);stroke-linecap:round;opacity:.55;fill:none}
+.plw g.route .rl.cur{opacity:1}
+.plw g.route .rh{fill:var(--pen);opacity:.55} .plw g.route .rh.cur{opacity:1}
+.plw g.route .rc{fill:none;stroke:var(--pen)}
+@media (prefers-reduced-motion:no-preference){ .plw g.route .rc{animation:rpulse 1.4s ease-in-out infinite} }
+@keyframes rpulse{50%{stroke-opacity:.35}}
+figure.rte.stepping .pin.rfut{opacity:.35}
+.rbar .rtt{flex-basis:100%;font-size:14px}
+.rbar .rtx{font-size:15px;color:var(--ink);line-height:1.45}

@@ -28,7 +28,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  examSet:"Matières de l'examen",examN:"Nombre de QCM",examGo:"Lancer l'examen",perQ:"barème : 1 pt sans faute, 0,7 avec 1 discordance, 0,1 avec 2",
  reset:"Effacer ma progression",resetQ:"Effacer toute ta progression ?",yes:"Oui, effacer",no:"Annuler",
  discord:"discordance(s)",sources:"Document source",loading:"Chargement…",
- types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma",mol:"Molécule"},molHide:"Masquer les noms",molShow:"Afficher les noms",molHint:"Noms masqués : touche une molécule pour vérifier.",molPick:"Choisis le bon nom.",labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",lv:["","Base","Compréhension","Concours"],
+ types_:{qcm:"QCM",tf:"Vrai/Faux",card:"Carte",order:"Ordre",calc:"Calcul",match:"Association",label:"Schéma",mol:"Molécule",spot:"Repérage"},molHide:"Masquer les noms",molShow:"Afficher les noms",molHint:"Noms masqués : touche une molécule pour vérifier.",molPick:"Choisis le bon nom.",labelHint:"Touche une case numérotée, puis le bon terme. Touche une case remplie pour la changer.",spotHint:"Touche sur le schéma le point qui correspond au nom surligné. Touche un autre nom pour le placer d’abord.",spotGot:"tu as touché :",routeGo:"Suivre le trajet",lv:["","Base","Compréhension","Concours"],
  graphTag:"Interactif",fbFig:"Le schéma du manuel",fbFigGo:"Voir dans le chapitre",molCredit:"Formules dessinées avec SmilesDrawer (licence MIT) ; structures vérifiées avec RDKit.",plCredit:"Illustration",plMod:"numéros et légendes ajoutés par LASO",stepGo:"Pas à pas",step:"Étape",stepPrev:"Précédente",stepAll:"Tout afficher",stepAgain:"Recommencer",stepLoop:"Nouveau tour",stepLoopHint:"C’est un cycle : la dernière étape ramène à la première.",stepGuess:"Devine l’étape suivante avant de toucher « Suivant ».",fr2:"FR dessous",offline:"Hors ligne",ready:"Disponible hors ligne ✓",install:"Installer",update:"Nouvelle version — recharger",
  co:{key:"À retenir",trap:"Piège",tip:"Astuce",mnemonic:"Moyen mnémotechnique",exam:"Au concours",erratum:"⚠ Erratum — le support se trompe"},
  ek:{error:"Erreur factuelle",key:"Corrigé faux",imprecise:"Imprécis",inconsistency:"Incohérence"},
@@ -56,7 +56,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  examSet:"Exam subjects",examN:"Number of MCQs",examGo:"Start exam",perQ:"marking: 1 pt if perfect, 0.7 with 1 mismatch, 0.1 with 2",
  reset:"Reset my progress",resetQ:"Erase all your progress?",yes:"Yes, erase",no:"Cancel",
  discord:"mismatch(es)",sources:"Source document",loading:"Loading…",
- types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram",mol:"Molecule"},molHide:"Hide names",molShow:"Show names",molHint:"Names hidden: tap a molecule to check.",molPick:"Pick the right name.",labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",lv:["","Basic","Understanding","Exam-hard"],
+ types_:{qcm:"MCQ",tf:"True/False",card:"Card",order:"Order",calc:"Calculation",match:"Matching",label:"Diagram",mol:"Molecule",spot:"Find it"},molHide:"Hide names",molShow:"Show names",molHint:"Names hidden: tap a molecule to check.",molPick:"Pick the right name.",labelHint:"Tap a numbered box, then the right term. Tap a filled box to change it.",spotHint:"Tap the dot on the diagram that matches the highlighted name. Tap another name to place it first.",spotGot:"you tapped:",routeGo:"Follow the path",lv:["","Basic","Understanding","Exam-hard"],
  graphTag:"Interactive",fbFig:"From the textbook",fbFigGo:"See it in the chapter",molCredit:"Formulas drawn with SmilesDrawer (MIT licence); structures checked with RDKit.",plCredit:"Illustration",plMod:"numbers and labels added by LASO",stepGo:"Step by step",step:"Step",stepPrev:"Previous",stepAll:"Show all",stepAgain:"Start again",stepLoop:"Next round",stepLoopHint:"It’s a cycle: the last step leads back to the first.",stepGuess:"Guess the next step before you tap “Next”.",fr2:"FR below",offline:"Offline",ready:"Available offline ✓",install:"Install",update:"New version — reload",
  co:{key:"Key point",trap:"Trap",tip:"Tip",mnemonic:"Mnemonic",exam:"In the exam",erratum:"⚠ Erratum — the course is wrong here"},
  ek:{error:"Factual error",key:"Wrong answer key",imprecise:"Imprecise",inconsistency:"Inconsistency"},
@@ -84,7 +84,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  examSet:"Fächer der Klausur",examN:"Anzahl MC-Fragen",examGo:"Klausur starten",perQ:"Wertung: 1 Pkt fehlerfrei, 0,7 bei 1 Abweichung, 0,1 bei 2",
  reset:"Fortschritt löschen",resetQ:"Gesamten Fortschritt löschen?",yes:"Ja, löschen",no:"Abbrechen",
  discord:"Abweichung(en)",sources:"Quelldokument",loading:"Wird geladen…",
- types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema",mol:"Molekül"},molHide:"Namen ausblenden",molShow:"Namen zeigen",molHint:"Namen verborgen: Tippe ein Molekül an, um nachzusehen.",molPick:"Wähle den richtigen Namen.",labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",lv:["","Basis","Verständnis","Prüfung"],
+ types_:{qcm:"MC-Frage",tf:"Richtig/Falsch",card:"Karte",order:"Reihenfolge",calc:"Rechnung",match:"Zuordnung",label:"Schema",mol:"Molekül",spot:"Finden"},molHide:"Namen ausblenden",molShow:"Namen zeigen",molHint:"Namen verborgen: Tippe ein Molekül an, um nachzusehen.",molPick:"Wähle den richtigen Namen.",labelHint:"Tippe ein nummeriertes Feld an, dann den passenden Begriff. Tippe ein ausgefülltes Feld an, um es zu ändern.",spotHint:"Tippe im Schema auf den Punkt, der zum markierten Namen passt. Tippe einen anderen Namen an, um ihn zuerst zu platzieren.",spotGot:"du hast getippt:",routeGo:"Dem Weg folgen",lv:["","Basis","Verständnis","Prüfung"],
  graphTag:"Interaktiv",fbFig:"Aus dem Lehrbuch",fbFigGo:"Im Kapitel ansehen",molCredit:"Formeln mit SmilesDrawer gezeichnet (MIT-Lizenz); Strukturen mit RDKit geprüft.",plCredit:"Abbildung",plMod:"Nummern und Beschriftungen von LASO ergänzt",stepGo:"Schritt für Schritt",step:"Schritt",stepPrev:"Zurück",stepAll:"Alles zeigen",stepAgain:"Neu starten",stepLoop:"Nächste Runde",stepLoopHint:"Das ist ein Zyklus: Der letzte Schritt führt zum ersten zurück.",stepGuess:"Errate den nächsten Schritt, bevor du auf „Weiter“ tippst.",fr2:"FR darunter",offline:"Offline",ready:"Offline verfügbar ✓",install:"Installieren",update:"Neue Version — neu laden",
  co:{key:"Merke",trap:"Falle",tip:"Tipp",mnemonic:"Eselsbrücke",exam:"In der Prüfung",erratum:"⚠ Erratum — die Unterlage irrt hier"},
  ek:{error:"Sachfehler",key:"Falsche Lösung",imprecise:"Ungenau",inconsistency:"Widerspruch"},
@@ -440,7 +440,7 @@ function block(b){
         ${b.groups.map((g, gi) => `${g.label ? `<h4 class="molg">${H(g.label)}</h4>` : ''}<div class="molgrid">${g.mols.map((m, mi) => `<div class="molc" data-g="${gi}" data-m="${mi}" tabindex="0"><div class="molsvg"></div><div class="moln">${H(m.name)}</div></div>`).join('')}</div>`).join('')}
         <p class="cap">${esc(u('molCredit'))}</p></figure>`; }
     case 'plate': { BLK.push(b);
-      return `<figure class="vz plate"><figcaption>${H(b.title)}</figcaption><div class="svgw plw" data-b="${BLK.length - 1}"></div>
+      return `<figure class="vz plate${b.route ? ' rte' : ''}"><figcaption>${H(b.title)}${b.route ? `<button type="button" class="stepgo" data-step="go">▶ ${esc(u('routeGo'))}</button>` : ''}</figcaption><div class="svgw plw" data-b="${BLK.length - 1}"></div>
         <ol class="plleg">${b.pins.map(([k], i) => `<li data-i="${i}" tabindex="0" role="button" aria-pressed="false"><b>${i + 1}</b><span>${H(b.labels[k])}</span></li>`).join('')}</ol>${plateCredit(b)}</figure>`; }
     case 'graph': { if (!window.LGraph?.models[b.model]) return ''; BLK.push(b);
       return `<figure class="vz gr"><figcaption><span class="gtag">📈 ${esc(u('graphTag'))}</span>${b.title ? H(b.title) : esc(LGraph.title(b.model, S.lang))}</figcaption><div class="gw" data-model="${esc(b.model)}" data-b="${BLK.length - 1}"></div></figure>`; }
@@ -484,10 +484,59 @@ function stepAction(f, act){
   }
   stepPaint(f);
 }
+/* ---------- routes on anatomy plates: blood, food, air, sound, light… one pin at a time ---------- */
+// b.route = {title, steps: [{k: pin key, t: text}]} (attached at build time from content/plate_routes.json)
+function routePaint(f){
+  const w = f.querySelector('.plw'), b = BLK[+w.dataset.b], svg = w.querySelector('svg'), R = b.route, k = +f.dataset.k, n = R.steps.length;
+  if (!svg) return;
+  const NS = 'http://www.w3.org/2000/svg', pin = Object.fromEntries(b.pins.map(([key, x, y], i) => [key, {x, y, i}]));
+  const r = b.r || Math.max(b.vb[2], b.vb[3]) * 0.024;
+  svg.querySelector('g.route')?.remove();
+  const g = document.createElementNS(NS, 'g'); g.setAttribute('class', 'route');
+  const pts = R.steps.slice(0, k + 1).map(st => pin[st.k]).filter(Boolean);
+  for (let j = 1; j < pts.length; j++){
+    const a = pts[j - 1], c = pts[j], dx = c.x - a.x, dy = c.y - a.y, L = Math.hypot(dx, dy) || 1, ux = dx / L, uy = dy / L;
+    const ln = document.createElementNS(NS, 'line');
+    ln.setAttribute('x1', a.x + ux * r * 1.1); ln.setAttribute('y1', a.y + uy * r * 1.1); ln.setAttribute('x2', c.x - ux * r * 1.6); ln.setAttribute('y2', c.y - uy * r * 1.6);
+    ln.setAttribute('stroke-width', r * 0.32); ln.setAttribute('class', j === pts.length - 1 ? 'rl cur' : 'rl');
+    const hx = c.x - ux * r * 1.15, hy = c.y - uy * r * 1.15, s = r * 0.75, hd = document.createElementNS(NS, 'path');
+    hd.setAttribute('d', `M${hx},${hy} L${hx - ux * s - uy * s * 0.6},${hy - uy * s + ux * s * 0.6} L${hx - ux * s + uy * s * 0.6},${hy - uy * s - ux * s * 0.6} Z`);
+    hd.setAttribute('class', j === pts.length - 1 ? 'rh cur' : 'rh');
+    g.append(ln, hd);
+  }
+  const cur = pin[R.steps[k].k];
+  if (cur){ const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', cur.x); c.setAttribute('cy', cur.y); c.setAttribute('r', r * 1.55); c.setAttribute('stroke-width', r * 0.3); c.setAttribute('class', 'rc'); g.append(c); }
+  svg.append(g);
+  const seen = new Set(R.steps.slice(0, k + 1).map(st => pin[st.k]?.i));
+  f.querySelectorAll('.pin').forEach(p => { p.classList.toggle('hl', cur && +p.dataset.i === cur.i); p.classList.toggle('rfut', !seen.has(+p.dataset.i)); });
+  f.querySelectorAll('.plleg li').forEach(li => li.classList.toggle('hl', cur && +li.dataset.i === cur.i));
+  const bar = f.querySelector('.stepbar'), last = k >= n - 1;
+  bar.querySelector('.sct').textContent = `${u('step')} ${k + 1} / ${n}`;
+  bar.querySelector('[data-step="prev"]').disabled = k === 0;
+  bar.querySelector('[data-step="next"]').textContent = last ? `↺ ${u('stepAgain')}` : `${u('next')} →`;
+  bar.querySelector('.shint').innerHTML = H(R.steps[k].t);
+}
+function routeAction(f, act){
+  const w = f.querySelector('.plw'), b = BLK[+w?.dataset.b]; if (!b?.route?.steps.length) return;
+  const n = b.route.steps.length;
+  if (act === 'go'){
+    f.classList.add('stepping'); f.dataset.k = 0;
+    if (!f.querySelector('.stepbar')) f.querySelector('.plw').insertAdjacentHTML('afterend', `<div class="stepbar rbar" role="group" aria-label="${esc(T(b.route.title))}"><strong class="rtt">${H(b.route.title)}</strong><button type="button" class="btn" data-step="prev">← ${esc(u('stepPrev'))}</button><span class="sct" aria-live="polite"></span><button type="button" class="btn p" data-step="next"></button><button type="button" class="btn sx" data-step="stop">${esc(u('stepAll'))}</button><p class="shint rtx" aria-live="polite"></p></div>`);
+    f.querySelector('.stepgo').hidden = true; f.setAttribute('tabindex', '-1');
+  } else if (act === 'stop'){
+    f.classList.remove('stepping'); delete f.dataset.k; f.querySelector('.stepbar')?.remove(); f.querySelector('.stepgo').hidden = false;
+    f.querySelector('svg g.route')?.remove(); f.querySelectorAll('.pin').forEach(p => p.classList.remove('hl', 'rfut')); f.querySelectorAll('.plleg li').forEach(li => li.classList.remove('hl'));
+    return;
+  } else {
+    let k = +f.dataset.k; k = act === 'prev' ? Math.max(0, k - 1) : (k >= n - 1 ? 0 : k + 1); f.dataset.k = k;
+  }
+  routePaint(f);
+}
 function bindSteps(box){
-  box.addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (!b) return; const f = b.closest('figure.stp'); if (f) stepAction(f, b.dataset.step); });
+  const act = (f, a) => f.classList.contains('rte') ? routeAction(f, a) : stepAction(f, a);
+  box.addEventListener('click', e => { const b = e.target.closest('[data-step]'); if (!b) return; const f = b.closest('figure.stp, figure.rte'); if (f) act(f, b.dataset.step); });
   box.addEventListener('keydown', e => { const f = e.target.closest?.('figure.stepping'); if (!f) return;
-    if (e.key === 'ArrowRight'){ e.preventDefault(); stepAction(f, 'next'); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); stepAction(f, 'prev'); } else if (e.key === 'Escape') stepAction(f, 'stop'); });
+    if (e.key === 'ArrowRight'){ e.preventDefault(); act(f, 'next'); } else if (e.key === 'ArrowLeft'){ e.preventDefault(); act(f, 'prev'); } else if (e.key === 'Escape') act(f, 'stop'); });
 }
 function fillSvg(w, b = BLK[+w.dataset.b], ask = null){
   if (!b) return null;
@@ -801,6 +850,7 @@ function newQ(){
   if (it.type === 'order') q.pool = shuffle(it.steps.map((s, i) => i));
   if (it.type === 'match'){ q.rights = shuffle(it.pairs.map((p, i) => i)); q.match = it.pairs.map(() => -1); }
   if (it.type === 'label'){ q.ks = null; q.lab = {}; q.act = null; }  // filled in once the drawing is loaded (labelPrep)
+  if (it.type === 'spot'){ q.ks = null; q.tap = {}; q.cur = 0; }    // idem (spotPrep)
   if (it.type === 'mol'){ q.order = shuffle(it.options.map((o, i) => i)); q.pick = null; }
   // QCM options are shown in a new order each time, unless an option points at others ("aucune des propositions", "A et B")
   if (it.type === 'qcm') q.order = it.nos ? it.options.map((o, i) => i) : shuffle(it.options.map((o, i) => i));
@@ -876,23 +926,87 @@ function mountLabel(){
   });
   if (b.t !== 'plate') fitSvg(svg);
 }
+/* ---------- "find the structure" questions (it.type === 'spot') ----------
+   Same drawing and keys as a label question. Every labelled place becomes a plain dot; the app names up to
+   SPOT_MAX structures, one after the other, and you tap where each one is. Duplicate names count as the same place. */
+const SPOT_MAX = 4;
+const spotOk = (b, q, k) => q.tap[k] != null && labKey(b.labels[q.tap[k]]) === labKey(b.labels[k]);
+function spotPrep(q){
+  const b = figOf(q.it); if (!b) return false;
+  if (!q.ks){
+    q.all = q.it.ask.filter(k => b.labels?.[k]);
+    const seen = new Set(); q.ks = [];
+    for (const k of shuffle(q.all)){ const t = labKey(b.labels[k]); if (!seen.has(t)){ seen.add(t); q.ks.push(k); } }
+    q.ks = q.ks.slice(0, SPOT_MAX); q.cur = 0;
+  }
+  return q.ks.length > 0;
+}
+function mountSpot(){
+  const q = D.q, b = figOf(q.it), w = $('#lsvg'); if (!b || !w) return;
+  const svg = fillSvg(w, b, b.t === 'plate' ? new Set(q.all) : null); if (!svg) return;
+  const NS = 'http://www.w3.org/2000/svg', K = b.t === 'plate' ? Math.max(b.vb[2], b.vb[3] * 0.8) / 440 : 1;
+  const num = k => q.ks.indexOf(k), tapper = k => q.ks.find(t => q.tap[t] === k);
+  for (const k of q.all){
+    for (const el of svg.querySelectorAll(`text[data-k="${CSS.escape(k)}"], text[data-pk="${CSS.escape(k)}"]`)){
+      let bb; try { bb = el.getBBox(); } catch (e) { continue; }
+      const R = 13 * K, cy = bb.y + bb.height / 2, cx = q.checked && b.t !== 'plate' ? bb.x - R * 1.15 : bb.x + bb.width / 2;  // once checked, the mark sits left of the revealed name
+      // before checking, names stay hidden; afterwards the drawing's own labels come back (not on plates: the legend names them)
+      if (!q.checked || b.t === 'plate') el.style.visibility = 'hidden';
+      let st = 'sp', mark = '';
+      if (!q.checked){ const t = tapper(k); if (t != null){ st += ' fill'; mark = String(num(t) + 1); } }
+      else {
+        const isT = num(k) >= 0, ok = isT && spotOk(b, q, k), wrongTap = q.ks.find(t => q.tap[t] === k && !spotOk(b, q, t));
+        if (isT){ st += ok ? ' ok' : ' miss'; mark = String(num(k) + 1); }
+        else if (wrongTap != null){ st += ' no'; mark = '✗'; }
+        else st += ' dim';
+        if (!isT && wrongTap == null && q.ks.some(t => q.tap[t] === k && spotOk(b, q, t))){ st = 'sp ok'; mark = String(num(q.ks.find(t => q.tap[t] === k)) + 1); }
+      }
+      const g = document.createElementNS(NS, 'g'); g.setAttribute('class', `mk ${st}`);
+      const c = document.createElementNS(NS, 'circle'); c.setAttribute('cx', cx); c.setAttribute('cy', cy); c.setAttribute('r', mark ? R : R * 0.62); c.setAttribute('stroke-width', 2.2 * K);
+      g.append(c);
+      if (mark){ const t = document.createElementNS(NS, 'text'); t.setAttribute('x', cx); t.setAttribute('y', cy); t.setAttribute('text-anchor', 'middle'); t.setAttribute('dominant-baseline', 'central'); t.setAttribute('font-size', 15 * K); t.textContent = mark; g.append(t); }
+      if (!q.checked){
+        g.setAttribute('role', 'button'); g.setAttribute('tabindex', '0'); g.setAttribute('aria-label', T(b.labels[q.ks[q.cur]] || {}));
+        const tap = () => { const cur = q.ks[q.cur]; if (cur == null) return;
+          for (const t of q.ks) if (q.tap[t] === k && t !== cur) delete q.tap[t];   // a dot answers one name at a time
+          q.tap[cur] = k;
+          const i = q.cur, order = [...q.ks.slice(i + 1), ...q.ks.slice(0, i)].map(t => q.ks.indexOf(t));
+          const nx = order.find(j => q.tap[q.ks[j]] == null); q.cur = nx != null ? nx : i;
+          showDrill(); };
+        g.addEventListener('click', tap);
+        g.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' '){ e.preventDefault(); tap(); } });
+      }
+      el.after(g);
+    }
+  }
+  if (b.t !== 'plate') fitSvg(svg);
+}
 const fmtNum = x => { if (x === 0) return '0'; const a = Math.abs(x); return (a >= 1e5 || a < 1e-3) ? x.toExponential(3).replace(/\.?0+e/, 'e') : String(+x.toPrecision(6)); };
 function parseNum(s){ s = String(s).trim().replace(/\s/g, '').replace(/,/g, '.').replace(/[×x·*]10\^?([−-]?\d+)/i, 'e$1').replace(/−/g, '-'); const v = Number(s); return Number.isFinite(v) ? v : NaN; }
 function showDrill(){
   S.view = showDrill;
   const q = D.q, it = q.it, d = S.cat.docs[it.fi], L = 'ABCDEF', ex = D.opt.exam && (it.type === 'qcm' || it.type === 'calc');
-  if (it.type === 'label' && !S.lessons[d.id]){
+  if ((it.type === 'label' || it.type === 'spot') && !S.lessons[d.id]){
     // the drawing lives in the chapter file: load it, then come back (skip the question if it can't be read)
     app.innerHTML = `<div class="drill"><div class="loading">${esc(u('loading'))}</div></div>`;
     loadLesson(d).then(() => { if (D.q === q) showDrill(); }).catch(() => { if (D.q === q) next(); });
     return;
   }
   if (it.type === 'label' && !labelPrep(q)) return next();
+  if (it.type === 'spot' && !spotPrep(q)) return next();
   let body = '';
   if (it.type === 'mol'){
     body = `<p class="stem">${H(it.prompt)}</p><figure class="vz molq"><div class="molsvg" id="molsvg"></div></figure><p class="small muted" style="margin:-4px 0 10px">${u('molPick')}</p>
       <div class="opts">${q.order.map(i => { let cls = q.pick === i ? 'sel' : ''; if (q.checked) cls += i === it.answer ? ' ok' : (q.pick === i ? ' no' : '');
         return `<button class="opt ${cls}" data-mo="${i}" ${q.checked ? 'disabled' : ''}><span>${H(it.options[i])}</span></button>`; }).join('')}</div>`;
+  } else if (it.type === 'spot'){
+    const b = figOf(it), nm = k => T(b.labels[k]);
+    const fixes = q.checked ? q.ks.map((k, n) => spotOk(b, q, k) ? '' : `<li><b>${n + 1}.</b> ${H(b.labels[k])} — ${esc(u('spotGot'))} <s>${esc(nm(q.tap[k]))}</s></li>`).filter(Boolean) : [];
+    body = `<p class="stem">${H(it.prompt)}</p>${q.checked ? '' : `<p class="small muted" style="margin:-8px 0 12px">${u('spotHint')}</p>`}
+      <div class="chips spchips">${q.ks.map((k, n) => { const st = q.checked ? (spotOk(b, q, k) ? ' ok' : ' no') : (q.tap[k] != null ? ' used' : '') + (!q.checked && q.cur === n ? ' on' : '');
+        return `<button class="chip${st}" data-st="${n}" ${q.checked ? 'disabled' : ''}><b>${n + 1}</b> ${esc(nm(k))}</button>`; }).join('')}</div>
+      <figure class="vz lbq spq${b.t === 'plate' ? ' plate' : ''}"><div class="svgw${b.t === 'plate' ? ' plw' : ''}" id="lsvg"></div>${b.t === 'plate' ? plateCredit(b) : ''}</figure>
+      ${fixes.length ? `<div class="card-b"><strong>${u('sol')}</strong><ul style="margin:6px 0 0;padding-left:1.2em">${fixes.join('')}</ul></div>` : ''}`;
   } else if (it.type === 'label'){
     const used = new Set(Object.values(q.lab)), b = figOf(it);
     const fixes = q.checked ? q.ks.map((k, n) => q.lab[k] === labKey(b.labels[k]) ? '' : `<li><b>${n + 1}.</b> <s>${esc(T(q.chips.find(c => labKey(c) === q.lab[k])))}</s> → ${H(b.labels[k])}</li>`).filter(Boolean) : [];
@@ -944,6 +1058,7 @@ function showDrill(){
     <div class="actions">${act}</div></div>`;
   if (D.end) tickTimer();
   if (it.type === 'label') mountLabel();
+  if (it.type === 'spot') mountSpot();
   if (it.type === 'mol') LMol.draw($('#molsvg'), it.mol);
   const ff = document.querySelector('.fbfig');
   if (ff){ mountFigs(ff); ff.addEventListener('toggle', () => store.set('l3.fbfig', ff.open)); }
@@ -960,6 +1075,7 @@ function canCheck(){
   if (it.type === 'calc') return (D.opt.exam && q.val === '') || (q.val !== '' && !Number.isNaN(parseNum(q.val)));
   if (it.type === 'match') return q.match.every(m => m >= 0);
   if (it.type === 'label') return !!q.ks && q.ks.every(k => q.lab[k]);
+  if (it.type === 'spot') return !!q.ks && q.ks.every(k => q.tap[k] != null);
   if (it.type === 'mol') return q.pick != null;
   return false;
 }
@@ -975,6 +1091,7 @@ function bindDrill(){
     if (b.dataset.add != null){ q.seq.push(+b.dataset.add); return showDrill(); }
     if (b.dataset.rm != null){ q.seq.splice(+b.dataset.rm, 1); return showDrill(); }
     if (b.dataset.mo != null){ q.pick = +b.dataset.mo; return showDrill(); }
+    if (b.dataset.st != null){ q.cur = +b.dataset.st; return showDrill(); }
     if (b.dataset.lc != null){
       if (!q.act) return;
       q.lab[q.act] = labKey(q.chips[+b.dataset.lc]);
@@ -999,6 +1116,7 @@ function check(){
   else if (it.type === 'match') ok = q.match.every((m, i) => mOk(it, q, i));
   else if (it.type === 'mol') ok = q.pick === it.answer;
   else if (it.type === 'label'){ const b = figOf(it); ok = q.ks.every(k => q.lab[k] === labKey(b.labels[k])); }
+  else if (it.type === 'spot'){ const b = figOf(it); ok = q.ks.every(k => spotOk(b, q, k)); }
   q.ok = ok; q.checked = true; record(it.id, ok); D.res.push({id: it.id, ok, disc: q.disc, type: it.type, ms: Date.now() - q.t0, vals: q.vals, blank: D.opt.exam && (it.type === 'qcm' ? !q.sel.size : it.type === 'calc' && q.val === '')});
   if (D.opt.exam && (it.type === 'qcm' || it.type === 'calc')) return next();
   showDrill(); const fb = document.querySelector('.fb'); fb && fb.scrollIntoView({block: 'nearest', behavior: 'smooth'});

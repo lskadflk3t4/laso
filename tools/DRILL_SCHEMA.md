@@ -81,3 +81,13 @@ Give a calc item a `gen` block and the app draws new numbers each time it is sho
 `{"id": "<doc>-fig-<hash>", "type": "label", "chapter", "level", "source": "gen", "prompt", "explain", "fig": [section, block], "ask": [label keys]}`.
 The id hashes the drawing's French title, so keep drawing titles stable once published (renaming one resets its progress).
 To get good labelling questions, give drawings short noun labels (one structure per `data-k`) rather than sentences.
+
+## Generated type: `spot` (don't write these by hand)
+`tools/build.py` adds one "find the structure" question per anatomy plate, and per chapter drawing in anatomy, histology,
+embryology, physiology and cell biology, when it has at least 4 distinct short labels:
+`{"id": "<doc>-spot-<hash>", "type": "spot", "chapter", "level": 2, "source": "gen", "prompt", "explain", "fig": [section, block], "ask": [label keys]}`.
+The app names up to 4 structures; every labelled place is a dot to tap.
+
+## Plate routes (`content/plate_routes.json`)
+Keyed by plate file (`assets/plates/<name>.svg`): `{"title": {fr,en,de}, "steps": [{"k": pin key, "t": {fr,en,de}}]}`.
+The build copies the route onto every `plate` block that uses that file (steps whose pin is missing on a plate are dropped).
