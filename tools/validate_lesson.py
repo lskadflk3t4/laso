@@ -10,7 +10,7 @@ VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg
 # metabolic maps defined in content/metamap.json (tools/metamap_spec.py)
 MAPS = set(json.load(open(os.path.join(ROOT, "content", "metamap.json"), encoding="utf-8"))["maps"]) if os.path.exists(os.path.join(ROOT, "content", "metamap.json")) else set()
 # interactive graph models implemented in assets/graphs.js (keep in sync)
-GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk", "aaph"}
+GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk", "aaph", "ap", "ecg", "wig", "spiro", "vems", "dav"}
 BAD_SVG = re.compile(r"<\s*(script|image|foreignObject|iframe|a\b)|on\w+\s*=|href\s*=|url\(", re.I)
 
 

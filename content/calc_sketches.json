@@ -1,0 +1,894 @@
+{
+ "biophysique-03-0037": {
+  "k": "dav",
+  "ph": "pH",
+  "h": "H",
+  "p": "ans"
+ },
+ "biophysique-03-0039": {
+  "k": "dav",
+  "ph": "pH",
+  "h": "ans",
+  "p": "40"
+ },
+ "biophysique-03-0045": {
+  "k": "dav",
+  "ph": "pH",
+  "h": "0.03*ans*10^(pH-6.1)",
+  "p": "ans"
+ },
+ "biophysique-03-0050": {
+  "k": "dav",
+  "ph": "pH",
+  "h": "H",
+  "line": "p",
+  "be": "-ans"
+ },
+ "physio-41-0013": {
+  "k": "dav",
+  "ph": "ans",
+  "h": "H",
+  "p": "P"
+ },
+ "physio-41-0014": {
+  "k": "dav",
+  "ph": "ans",
+  "h": "0.6*P",
+  "p": "P"
+ },
+ "physio-41-0020": {
+  "k": "dav",
+  "ph": "ans",
+  "h": "24-a",
+  "p": "(1.2+a)/0.03"
+ },
+ "physio-41-0043": {
+  "k": "dav",
+  "ph": "pH",
+  "h": "H",
+  "p": "ans"
+ },
+ "paces-qcm-13-0009": {
+  "k": "curve",
+  "x": [
+   "0",
+   "30"
+  ],
+  "f": "A*0.5^(X/6)",
+  "xl": {
+   "fr": "temps (h)",
+   "en": "time (h)",
+   "de": "Zeit (h)"
+  },
+  "yl": {
+   "fr": "activité (MBq)",
+   "en": "activity (MBq)",
+   "de": "Aktivität (MBq)"
+  },
+  "mx": "18",
+  "my": "ans",
+  "halves": "6"
+ },
+ "paces-qcm-20-0023": {
+  "k": "curve",
+  "x": [
+   "0",
+   "30"
+  ],
+  "f": "A*0.5^(X/6)",
+  "xl": {
+   "fr": "temps (h)",
+   "en": "time (h)",
+   "de": "Zeit (h)"
+  },
+  "yl": {
+   "fr": "activité (MBq)",
+   "en": "activity (MBq)",
+   "de": "Aktivität (MBq)"
+  },
+  "mx": "18",
+  "my": "ans",
+  "halves": "6"
+ },
+ "physio-02-0004": {
+  "k": "curve",
+  "x": [
+   "0",
+   "t*1.25"
+  ],
+  "f": "100*0.5^(X/6)",
+  "xl": {
+   "fr": "temps (h)",
+   "en": "time (h)",
+   "de": "Zeit (h)"
+  },
+  "yl": {
+   "fr": "activité restante (%)",
+   "en": "activity left (%)",
+   "de": "verbleibende Aktivität (%)"
+  },
+  "mx": "t",
+  "my": "ans",
+  "halves": "6"
+ },
+ "paces-qcm-13-0010": {
+  "k": "curve",
+  "x": [
+   "0",
+   "3*Tp"
+  ],
+  "f": "100*0.5^(X/ans)",
+  "f2": "100*0.5^(X/Tp)",
+  "f2l": {
+   "fr": "décroissance physique seule",
+   "en": "physical decay alone",
+   "de": "nur physikalischer Zerfall"
+  },
+  "xl": {
+   "fr": "temps (h)",
+   "en": "time (h)",
+   "de": "Zeit (h)"
+  },
+  "yl": {
+   "fr": "activité restante (%)",
+   "en": "activity left (%)",
+   "de": "verbleibende Aktivität (%)"
+  },
+  "mx": "ans",
+  "my": "50"
+ },
+ "paces-qcm-21-0014": {
+  "k": "curve",
+  "x": [
+   "0",
+   "2*T"
+  ],
+  "f": "100*0.5^(X/T)",
+  "xl": {
+   "fr": "temps (ans)",
+   "en": "time (years)",
+   "de": "Zeit (Jahre)"
+  },
+  "yl": {
+   "fr": "noyaux restants (%)",
+   "en": "nuclei left (%)",
+   "de": "verbleibende Kerne (%)"
+  },
+  "mx": "ans",
+  "my": "80",
+  "halves": "T"
+ },
+ "paces-qcm-13-0020": {
+  "k": "curve",
+  "x": [
+   "0",
+   "ans*1.3"
+  ],
+  "f": "100*exp(-l*X)",
+  "xl": {
+   "fr": "temps (j)",
+   "en": "time (days)",
+   "de": "Zeit (Tage)"
+  },
+  "yl": {
+   "fr": "activité restante (%)",
+   "en": "activity left (%)",
+   "de": "verbleibende Aktivität (%)"
+  },
+  "mx": "ans",
+  "my": "10"
+ },
+ "biophysique-22-0007": {
+  "k": "curve",
+  "x": [
+   "0",
+   "x*1.3"
+  ],
+  "f": "100*exp(-u*X)",
+  "xl": {
+   "fr": "épaisseur de muscle (cm)",
+   "en": "muscle thickness (cm)",
+   "de": "Muskeldicke (cm)"
+  },
+  "yl": {
+   "fr": "faisceau transmis (%)",
+   "en": "beam transmitted (%)",
+   "de": "durchgelassener Strahl (%)"
+  },
+  "mx": "x",
+  "my": "ans"
+ },
+ "paces-qcm-13-0004": {
+  "k": "curve",
+  "x": [
+   "0",
+   "e*1.3"
+  ],
+  "f": "100*0.5^(X/0.25)",
+  "xl": {
+   "fr": "épaisseur (mm)",
+   "en": "thickness (mm)",
+   "de": "Dicke (mm)"
+  },
+  "yl": {
+   "fr": "faisceau transmis (%)",
+   "en": "beam transmitted (%)",
+   "de": "durchgelassener Strahl (%)"
+  },
+  "mx": "e",
+  "my": "100/ans",
+  "ylog": true,
+  "halves": "0.25"
+ },
+ "paces-qcm-14-0005": {
+  "k": "curve",
+  "x": [
+   "0",
+   "ans*1.2"
+  ],
+  "f": "100*0.5^(X/c)",
+  "xl": {
+   "fr": "épaisseur (mm)",
+   "en": "thickness (mm)",
+   "de": "Dicke (mm)"
+  },
+  "yl": {
+   "fr": "faisceau transmis (%)",
+   "en": "beam transmitted (%)",
+   "de": "durchgelassener Strahl (%)"
+  },
+  "mx": "ans",
+  "my": "0.1",
+  "ylog": true,
+  "halves": "c"
+ },
+ "paces-qcm-20-0028": {
+  "k": "curve",
+  "x": [
+   "0",
+   "((e)+(ans)+abs((e)-(ans)))/2*2.2"
+  ],
+  "f": "100*0.5^(X/ans)",
+  "xl": {
+   "fr": "épaisseur (mm)",
+   "en": "thickness (mm)",
+   "de": "Dicke (mm)"
+  },
+  "yl": {
+   "fr": "faisceau transmis (%)",
+   "en": "beam transmitted (%)",
+   "de": "durchgelassener Strahl (%)"
+  },
+  "mx": "e",
+  "my": "t",
+  "halves": "ans"
+ },
+ "physio-05-0004": {
+  "k": "curve",
+  "x": [
+   "1",
+   "20"
+  ],
+  "f": "26.7*ln(X/Ki)",
+  "xl": {
+   "fr": "[K⁺] extérieur (mM)",
+   "en": "outside [K⁺] (mM)",
+   "de": "äußeres [K⁺] (mM)"
+  },
+  "yl": {
+   "fr": "potentiel d’équilibre (mV)",
+   "en": "equilibrium potential (mV)",
+   "de": "Gleichgewichtspotenzial (mV)"
+  },
+  "mx": "Ko",
+  "my": "ans",
+  "xlog": true
+ },
+ "physio-05-0005": {
+  "k": "curve",
+  "x": [
+   "2",
+   "60"
+  ],
+  "f": "26.7*ln(No/X)",
+  "xl": {
+   "fr": "[Na⁺] intérieur (mM)",
+   "en": "inside [Na⁺] (mM)",
+   "de": "inneres [Na⁺] (mM)"
+  },
+  "yl": {
+   "fr": "potentiel d’équilibre (mV)",
+   "en": "equilibrium potential (mV)",
+   "de": "Gleichgewichtspotenzial (mV)"
+  },
+  "mx": "Ni",
+  "my": "ans",
+  "xlog": true
+ },
+ "physio-05-0007": {
+  "k": "curve",
+  "x": [
+   "2",
+   "60"
+  ],
+  "f": "-26.7*ln(Co/X)",
+  "xl": {
+   "fr": "[Cl⁻] intérieur (mM)",
+   "en": "inside [Cl⁻] (mM)",
+   "de": "inneres [Cl⁻] (mM)"
+  },
+  "yl": {
+   "fr": "potentiel d’équilibre (mV)",
+   "en": "equilibrium potential (mV)",
+   "de": "Gleichgewichtspotenzial (mV)"
+  },
+  "mx": "Ci",
+  "my": "ans",
+  "xlog": true
+ },
+ "physio-05-0041": {
+  "k": "curve",
+  "x": [
+   "1",
+   "20"
+  ],
+  "f": "26.7*ln((X+r*140)/(140+r*Nai))",
+  "f2": "26.7*ln(X/140)",
+  "f2l": {
+   "fr": "EK (Nernst)",
+   "en": "EK (Nernst)",
+   "de": "EK (Nernst)"
+  },
+  "xl": {
+   "fr": "[K⁺] extérieur (mM)",
+   "en": "outside [K⁺] (mM)",
+   "de": "äußeres [K⁺] (mM)"
+  },
+  "yl": {
+   "fr": "potentiel de repos (mV)",
+   "en": "resting potential (mV)",
+   "de": "Ruhepotenzial (mV)"
+  },
+  "mx": "Ko",
+  "my": "ans",
+  "xlog": true
+ },
+ "physio-25-0026": {
+  "k": "curve",
+  "x": [
+   "0",
+   "100"
+  ],
+  "f": "Hb*1.34*X/100+P*0.0225",
+  "xl": {
+   "fr": "SaO₂ (%)",
+   "en": "SaO₂ (%)",
+   "de": "SaO₂ (%)"
+  },
+  "yl": {
+   "fr": "contenu en O₂ (mL/dL)",
+   "en": "O₂ content (mL/dL)",
+   "de": "O₂-Gehalt (mL/dL)"
+  },
+  "mx": "Sa",
+  "my": "ans",
+  "ymin": 0
+ },
+ "physio-34-0010": {
+  "k": "curve",
+  "x": [
+   "0",
+   "100"
+  ],
+  "f": "Hb*1.34*X/100+0.3",
+  "xl": {
+   "fr": "saturation (%)",
+   "en": "saturation (%)",
+   "de": "Sättigung (%)"
+  },
+  "yl": {
+   "fr": "contenu en O₂ (mL/dL)",
+   "en": "O₂ content (mL/dL)",
+   "de": "O₂-Gehalt (mL/dL)"
+  },
+  "mx": "Sa",
+  "my": "ans",
+  "ymin": 0
+ },
+ "biochimie-weinman-01-0033": {
+  "k": "curve",
+  "x": [
+   "0",
+   "((ans*1.3)+(Kd*4)+abs((ans*1.3)-(Kd*4)))/2"
+  ],
+  "f": "100*X/(Kd+X)",
+  "xl": {
+   "fr": "[ligand libre] (µM)",
+   "en": "[free ligand] (µM)",
+   "de": "[freier Ligand] (µM)"
+  },
+  "yl": {
+   "fr": "sites occupés (%)",
+   "en": "sites occupied (%)",
+   "de": "besetzte Stellen (%)"
+  },
+  "mx": "ans",
+  "my": "Y",
+  "ymin": 0,
+  "ymax": 100
+ },
+ "biophysique-11-0011": {
+  "k": "curve",
+  "x": [
+   "d1",
+   "d2*1.3"
+  ],
+  "f": "S_-20*log(X/d1)",
+  "xl": {
+   "fr": "distance (m)",
+   "en": "distance (m)",
+   "de": "Entfernung (m)"
+  },
+  "yl": {
+   "fr": "niveau (dB)",
+   "en": "level (dB)",
+   "de": "Pegel (dB)"
+  },
+  "mx": "d2",
+  "my": "ans",
+  "xlog": true
+ },
+ "biophysique-11-0010": {
+  "k": "curve",
+  "x": [
+   "1",
+   "n*1.5"
+  ],
+  "f": "S_+10*log(X)",
+  "xl": {
+   "fr": "nombre de haut-parleurs",
+   "en": "number of loudspeakers",
+   "de": "Anzahl Lautsprecher"
+  },
+  "yl": {
+   "fr": "niveau (dB)",
+   "en": "level (dB)",
+   "de": "Pegel (dB)"
+  },
+  "mx": "n",
+  "my": "ans"
+ },
+ "physio-41-0022": {
+  "k": "curve",
+  "x": [
+   "1.5",
+   "10"
+  ],
+  "f": "40*v1/X",
+  "xl": {
+   "fr": "ventilation alvéolaire (L/min)",
+   "en": "alveolar ventilation (L/min)",
+   "de": "alveoläre Ventilation (L/min)"
+  },
+  "yl": {
+   "fr": "PaCO₂ (mmHg)",
+   "en": "PaCO₂ (mmHg)",
+   "de": "PaCO₂ (mmHg)"
+  },
+  "mx": "v2",
+  "my": "ans",
+  "ymin": 0,
+  "ymax": 120,
+  "ref": [
+   "v1",
+   "40"
+  ]
+ },
+ "biophysique-11-0009": {
+  "k": "scale",
+  "min": 0,
+  "max": 130,
+  "v": "ans",
+  "unit": "dB",
+  "ticks": [
+   [
+    0,
+    {
+     "fr": "seuil",
+     "en": "threshold",
+     "de": "Hörschwelle"
+    }
+   ],
+   [
+    30,
+    {
+     "fr": "chuchotement",
+     "en": "whisper",
+     "de": "Flüstern"
+    }
+   ],
+   [
+    60,
+    {
+     "fr": "conversation",
+     "en": "speech",
+     "de": "Gespräch"
+    }
+   ],
+   [
+    90,
+    {
+     "fr": "trafic",
+     "en": "traffic",
+     "de": "Verkehr"
+    }
+   ],
+   [
+    120,
+    {
+     "fr": "douleur",
+     "en": "pain",
+     "de": "Schmerz"
+    }
+   ]
+  ]
+ },
+ "physio-05-0023": {
+  "k": "scale",
+  "min": 6.8,
+  "max": 7.8,
+  "v": "ans",
+  "zones": [
+   [
+    6.8,
+    7.38,
+    {
+     "fr": "acidose",
+     "en": "acidosis",
+     "de": "Azidose"
+    }
+   ],
+   [
+    7.38,
+    7.42,
+    {
+     "fr": "normal",
+     "en": "normal",
+     "de": "normal"
+    }
+   ],
+   [
+    7.42,
+    7.8,
+    {
+     "fr": "alcalose",
+     "en": "alkalosis",
+     "de": "Alkalose"
+    }
+   ]
+  ],
+  "unit": "pH"
+ },
+ "physio-02-0026": {
+  "k": "scale",
+  "min": 6.8,
+  "max": 7.8,
+  "v": "pH",
+  "zones": [
+   [
+    6.8,
+    7.38,
+    {
+     "fr": "acidose",
+     "en": "acidosis",
+     "de": "Azidose"
+    }
+   ],
+   [
+    7.38,
+    7.42,
+    {
+     "fr": "normal",
+     "en": "normal",
+     "de": "normal"
+    }
+   ],
+   [
+    7.42,
+    7.8,
+    {
+     "fr": "alcalose",
+     "en": "alkalosis",
+     "de": "Alkalose"
+    }
+   ]
+  ],
+  "unit": "pH"
+ },
+ "physio-41-0003": {
+  "k": "scale",
+  "min": 6.8,
+  "max": 7.8,
+  "v": "pH",
+  "zones": [
+   [
+    6.8,
+    7.38,
+    {
+     "fr": "acidose",
+     "en": "acidosis",
+     "de": "Azidose"
+    }
+   ],
+   [
+    7.38,
+    7.42,
+    {
+     "fr": "normal",
+     "en": "normal",
+     "de": "normal"
+    }
+   ],
+   [
+    7.42,
+    7.8,
+    {
+     "fr": "alcalose",
+     "en": "alkalosis",
+     "de": "Alkalose"
+    }
+   ]
+  ],
+  "unit": "pH"
+ },
+ "biophysique-22-0031": {
+  "k": "scale",
+  "min": -1000,
+  "max": 1000,
+  "v": "ans",
+  "unit": "UH",
+  "ticks": [
+   [
+    -1000,
+    {
+     "fr": "air",
+     "en": "air",
+     "de": "Luft"
+    }
+   ],
+   [
+    -100,
+    {
+     "fr": "graisse",
+     "en": "fat",
+     "de": "Fett"
+    }
+   ],
+   [
+    0,
+    {
+     "fr": "eau",
+     "en": "water",
+     "de": "Wasser"
+    }
+   ],
+   [
+    1000,
+    {
+     "fr": "os",
+     "en": "bone",
+     "de": "Knochen"
+    }
+   ]
+  ]
+ },
+ "biophysique-22-0032": {
+  "k": "scale",
+  "min": -1000,
+  "max": 1600,
+  "v": "H",
+  "unit": "UH",
+  "ticks": [
+   [
+    -1000,
+    {
+     "fr": "air",
+     "en": "air",
+     "de": "Luft"
+    }
+   ],
+   [
+    -100,
+    {
+     "fr": "graisse",
+     "en": "fat",
+     "de": "Fett"
+    }
+   ],
+   [
+    0,
+    {
+     "fr": "eau",
+     "en": "water",
+     "de": "Wasser"
+    }
+   ],
+   [
+    1000,
+    {
+     "fr": "os",
+     "en": "bone",
+     "de": "Knochen"
+    }
+   ]
+  ]
+ },
+ "physio-28-0007": {
+  "k": "stack",
+  "parts": [
+   [
+    {
+     "fr": "VTS",
+     "en": "ESV",
+     "de": "ESV"
+    },
+    "b"
+   ],
+   [
+    {
+     "fr": "VES (éjecté)",
+     "en": "SV (ejected)",
+     "de": "SV (ausgeworfen)"
+    },
+    "a-b"
+   ]
+  ],
+  "total": {
+   "fr": "VTD",
+   "en": "EDV",
+   "de": "EDV"
+  },
+  "unit": "mL"
+ },
+ "physio-34-0001": {
+  "k": "stack",
+  "parts": [
+   [
+    {
+     "fr": "espace mort",
+     "en": "dead space",
+     "de": "Totraum"
+    },
+    "VD"
+   ],
+   [
+    {
+     "fr": "part alvéolaire",
+     "en": "alveolar part",
+     "de": "alveolärer Anteil"
+    },
+    "VT-VD"
+   ]
+  ],
+  "total": {
+   "fr": "volume courant",
+   "en": "tidal volume",
+   "de": "Atemzugvolumen"
+  },
+  "unit": "L"
+ },
+ "physio-33-0033": {
+  "k": "stack",
+  "parts": [
+   [
+    {
+     "fr": "CRF",
+     "en": "FRC",
+     "de": "FRC"
+    },
+    "CRF"
+   ],
+   [
+    {
+     "fr": "VT",
+     "en": "VT",
+     "de": "VT"
+    },
+    "VT"
+   ],
+   [
+    {
+     "fr": "VRI",
+     "en": "IRV",
+     "de": "IRV"
+    },
+    "VRI"
+   ]
+  ],
+  "total": {
+   "fr": "CPT",
+   "en": "TLC",
+   "de": "TLK"
+  },
+  "unit": "L"
+ },
+ "paces-qcm-20-0039": {
+  "k": "gamble",
+  "cat": [
+   [
+    "Na⁺",
+    "Na"
+   ],
+   [
+    "K⁺",
+    "K"
+   ]
+  ],
+  "an": [
+   [
+    "Cl⁻",
+    "Cl"
+   ],
+   [
+    "HCO₃⁻",
+    "H"
+   ]
+  ]
+ },
+ "paces-qcm-21-0063": {
+  "k": "gamble",
+  "cat": [
+   [
+    "Na⁺",
+    "Na"
+   ],
+   [
+    "K⁺",
+    "K"
+   ]
+  ],
+  "an": [
+   [
+    "Cl⁻",
+    "Cl"
+   ],
+   [
+    "HCO₃⁻",
+    "H"
+   ]
+  ]
+ },
+ "physio-41-0044": {
+  "k": "gamble",
+  "cat": [
+   [
+    "Na⁺",
+    "Na"
+   ]
+  ],
+  "an": [
+   [
+    "Cl⁻",
+    "Cl"
+   ],
+   [
+    "HCO₃⁻",
+    "H"
+   ]
+  ]
+ },
+ "paces-qcm-26-0006": {
+  "k": "t22",
+  "vp": "1000*p/100*Se",
+  "fn": "1000*p/100*(1-Se)",
+  "fp": "1000*(1-p/100)*(1-Sp)",
+  "vn": "1000*(1-p/100)*Sp",
+  "hl": "vpn"
+ },
+ "paces-qcm-48-0008": {
+  "k": "t22",
+  "vp": "VP",
+  "fn": "N-VP",
+  "hl": "se"
+ }
+}

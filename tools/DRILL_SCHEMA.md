@@ -108,3 +108,9 @@ Generated questions (`<doc>-map-<path>-…`, in the chapter of the detailed map)
 (steps in groups of 3–5), `o<n>` order the intermediates (`ORDER_SEQ`), `oe` order the enzymes (`ORDER_ENZ`), and
 `q<id>` QCMs from `MAP_QCM` (which steps are irreversible, make ATP / NADH / CO₂, reduce FAD or NAD⁺, are mitochondrial),
 with a per-option explanation taken from the step's cofactors.
+
+## Sketches for fresh-number calculations (`content/calc_sketches.json`)
+Written by `tools/calc_sketches.py` (edit the table there and run it: it checks every expression with the item's base values).
+Keyed by item id; the build copies the spec into the item as `sketch`. After Check, `assets/sketch.js` draws it under the worked
+solution with the values just drawn. Expressions use the calc grammar plus `ans` (the answer) and `X` (abscissa of a curve).
+Kinds: `curve`, `dav` (Davenport point), `scale`, `stack`, `gamble` (ionogram, anion gap), `t22` (2 × 2 table); see the tool's docstring.

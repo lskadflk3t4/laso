@@ -370,7 +370,7 @@ figure.gr{border-color:color-mix(in srgb,var(--pen) 35%,var(--line))}
 .gsvg .gv{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4} .gsvg .gvl{fill:var(--muted);font-size:11px}
 .gsvg .c{fill:none;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
 .gsvg .c.main{stroke:var(--pen);stroke-width:3.2}
-.gsvg .c.aux{stroke:var(--vio);stroke-dasharray:7 4} .gsvg .c.aux2{stroke:var(--warn);stroke-dasharray:2 4}
+.gsvg .c.aux{stroke:var(--vio);stroke-dasharray:7 4} .gsvg .c.s2{stroke:var(--no);stroke-width:2.4} .gsvg .c.s3{stroke:var(--vio);stroke-width:2.4} .gsvg .c.aux2{stroke:var(--warn);stroke-dasharray:2 4}
 .gsvg .cr{fill:none;stroke:var(--muted);stroke-width:2;stroke-dasharray:6 5;opacity:.85}
 .gsvg .gd{fill:none;stroke-width:1.2;stroke-dasharray:3 3} .gsvg .gd.main{stroke:var(--pen)} .gsvg .gd.aux{stroke:var(--vio)}
 .gsvg .gm.main{fill:var(--pen);stroke:var(--card);stroke-width:2} .gsvg .gm.aux{fill:var(--vio);stroke:var(--card);stroke-width:2}
@@ -379,7 +379,7 @@ figure.gr{border-color:color-mix(in srgb,var(--pen) 35%,var(--line))}
 .gleg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--muted);margin:6px 0 2px}
 .gleg span{display:inline-flex;align-items:center;gap:6px}
 .gleg .sw{display:inline-block;width:22px;height:0;border-top:3px solid var(--pen)}
-.gleg .sw.aux{border-top:2px dashed var(--vio)} .gleg .sw.aux2{border-top:2px dotted var(--warn)} .gleg .sw.ref{border-top:2px dashed var(--muted)}
+.gleg .sw.aux{border-top:2px dashed var(--vio)} .gleg .sw.s2{border-top:3px solid var(--no)} .gleg .sw.s3{border-top:3px solid var(--vio)} .gsvg .gml.aux2{fill:var(--warn)} .gnote{margin:2px 0 0} .gleg .sw.aux2{border-top:2px dotted var(--warn)} .gleg .sw.ref{border-top:2px dashed var(--muted)}
 .gread{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;margin:10px 0}
 .gread div{background:var(--paper);border-radius:10px;padding:6px 10px;display:flex;flex-direction:column}
 .gread span{font-size:12px;color:var(--muted)} .gread b{font-size:16px;font-variant-numeric:tabular-nums}
@@ -528,3 +528,17 @@ figure.rte.stepping .pin.rfut{opacity:.35}
 .mmp .mpg div{display:flex;flex-direction:column} .mmp .mpg span{font-size:12px;color:var(--muted)} .mmp .mpg b{font-weight:600}
 .mmp .mpn{color:var(--ink)} .mmp .mpb{display:flex;gap:8px;justify-content:space-between;margin-top:8px}
 .mmp .mpq{margin:0 0 6px}
+/* sketches under fresh-number calculations */
+.sk{margin:10px 0 2px;padding-top:8px;border-top:1px dashed var(--line)}
+.sk svg{max-height:260px}
+.sk .skbar{fill:var(--paper);stroke:var(--line)}
+.sk .skz.z0,.sk .skz.z2{fill:var(--warn-bg)} .sk .skz.z1{fill:var(--ok-bg)}
+.sk .sks{stroke:var(--card);stroke-width:2} .sk .sks.s0{fill:var(--pen-bg)} .sk .sks.s1{fill:var(--vio-bg)} .sk .sks.s2{fill:var(--ok-bg)} .sk .sks.s3{fill:var(--warn-bg)}
+.sk .skgap{fill:var(--no-bg);stroke:var(--no);stroke-dasharray:4 3}
+.sk .skt{fill:var(--ink);font-size:12px;font-weight:700}
+.sk .gml.aux2{fill:var(--warn)}
+.sk22{border-collapse:collapse;margin:4px 0;font-size:14px}
+.sk22 th,.sk22 td{border:1px solid var(--line);padding:6px 10px;text-align:center}
+.sk22 th{background:var(--paper);font-weight:700}
+.sk22 td small{display:block;color:var(--muted);font-size:11px}
+.sk22 td.on{background:var(--pen-bg);outline:2px solid var(--pen);outline-offset:-2px}

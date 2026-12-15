@@ -14,6 +14,8 @@ HINT = {
     "starling": r"Starling|précharge|télédiastolique", "pv": r"pression[- ]volume|boucle", "decay": r"période|décroissance",
     "att": r"atténuation|CDA|μ", "titr": r"tampon|titrage|pKa", "ion": r"ionis|pKa", "pk": r"Cmax|concentration plasmatique|biodisponibilité|demi-vie",
     "dr": r"agoniste|CE50|EC50", "ghk": r"potentiel de repos|Goldman|Nernst",
+    "ap": r"seuil|tout ou rien|réfractaire|phases", "ecg": r"onde|intervalle|QRS|kali", "wig": r"valve|pression|isovolum",
+    "spiro": r"spirom|capacité|volume courant", "vems": r"VEMS|Tiffeneau|forcée|obstruct", "dav": r"Davenport|isobare|compensation|PCO",
 }
 # (document id, section index, model, init)
 PLACES = [
@@ -53,6 +55,24 @@ PLACES = [
     ("biophysique-07", 2, "ghk", None),
     ("physio-05", 8, "ghk", None),
     ("paces-qcm-18", 0, "ghk", None),
+    # phase 4: physiology
+    ("biophysique-07", 9, "ap", None),
+    ("physio-07", 2, "ap", None),
+    ("paces-qcm-18", 3, "ap", {"isi": 4}),
+    ("physio-29", 2, "ecg", None),
+    ("biophysique-08", 10, "ecg", None),
+    ("paces-qcm-18", 6, "ecg", None),
+    ("physio-29", 8, "ecg", {"ion": "hk"}),
+    ("physio-28", 3, "wig", None),
+    ("physio-28", 2, "wig", {"view": "v"}),
+    ("paces-qcm-16", 0, "wig", None),
+    ("physio-33", 1, "spiro", None),
+    ("physio-36", 3, "spiro", {"pat": "o"}),
+    ("physio-33", 9, "vems", None),
+    ("physio-36", 2, "vems", {"tau": 1.4}),
+    ("biophysique-03", 10, "dav", None),
+    ("physio-41", 8, "dav", {"pco2": 30, "be": -12}),
+    ("paces-qcm-19", 6, "dav", None),
 ]
 
 

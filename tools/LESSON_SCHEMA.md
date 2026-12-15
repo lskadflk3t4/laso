@@ -77,6 +77,13 @@ Put one right after the paragraph that introduces the curve. `init` sets the sta
 | `pk` | plasma concentration after oral dosing (single / repeated) | `dose`, `f`, `vd`, `th`, `ta`, `mode` (`once` `rep`), `tau` |
 | `dr` | log dose–response, partial agonist, antagonists | `ec` (log₁₀ M), `eff`, `ant` (`none` `comp` `nonc`), `b` |
 | `ghk` | resting potential vs [K⁺]o: Nernst EK and Goldman Vm | `ko`, `r` (PNa/PK) |
+| `aaph` | amino acid net charge vs pH, pI, dominant ionic form | `aa` |
+| `ap` | action potential (Hodgkin–Huxley): threshold, refractory period, Na⁺/K⁺ blockers, [K⁺]o | `I`, `isi` (2nd stimulus, ms; 0 = none), `nab`, `kb` (% blocked), `ko` |
+| `ecg` | schematic lead II ECG: rate, PR, QRS, electrolyte disorders | `hr`, `pr`, `qrs`, `ion` (`n` `hk` `lk` `hc` `lc`) |
+| `wig` | Wiggers diagram: LV, aortic, LA pressures or LV volume, valve events | `view` (`p` `lo` `v`), `hr`, `ps`, `vlv` (`n` `ra`) |
+| `spiro` | spirogram: lung volumes and capacities | `pat` (`n` `o` `r`), `vt` |
+| `vems` | forced expiration: FEV₁, FVC, Tiffeneau ratio | `cvf`, `tau` |
+| `dav` | Davenport diagram: isobars, CO₂ equilibration lines, patient point | `pco2`, `be` (base excess), `ps` (p*) |
 
 `tools/place_graphs.py` lists where the current graphs are placed (re-running it is harmless). A new model must be added to `assets/graphs.js` and to `GRAPH_MODELS` in `tools/validate_lesson.py`.
 

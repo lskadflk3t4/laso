@@ -74,6 +74,118 @@ const drApp = p => { const eff = p.eff * 100, b = p.ant === 'none' ? 0 : p.b;
 
 const GHK = {ki: 140, nao: 145, nai: 15, z: 61.5};
 
+// ---- action potential: Hodgkin–Huxley (rest −65 mV), kinetics ×3 (φ), 0.5 ms pulses at 1 ms (and 1 ms + isi) ----
+const apEK = p => -77 + 61.5 * log10(p.ko / 4);
+const memo = fn => { let key = null, val = null; return p => { const k = JSON.stringify(p); if (k !== key){ key = k; val = fn(p); } return val; }; };
+const apSim = memo(p => {
+  const dt = 0.01, phi = 3, gNa = 120 * (1 - p.nab / 100), gK = 36 * (1 - p.kb / 100), gL = 0.3, ENa = 50, EK = apEK(p), EL = -54.4;
+  const am = V => { const x = V + 40; return Math.abs(x) < 1e-6 ? 1 : 0.1 * x / (1 - Math.exp(-x / 10)); }, bm = V => 4 * Math.exp(-(V + 65) / 18);
+  const ah = V => 0.07 * Math.exp(-(V + 65) / 20), bh = V => 1 / (1 + Math.exp(-(V + 35) / 10));
+  const an = V => { const x = V + 55; return Math.abs(x) < 1e-6 ? 0.1 : 0.01 * x / (1 - Math.exp(-x / 10)); }, bn = V => 0.125 * Math.exp(-(V + 65) / 80);
+  let V = -65, m = am(V) / (am(V) + bm(V)), h = ah(V) / (ah(V) + bh(V)), n = an(V) / (an(V) + bn(V));
+  const step = I => { const dV = I - gNa * m ** 3 * h * (V - ENa) - gK * n ** 4 * (V - EK) - gL * (V - EL);
+    m += phi * dt * (am(V) * (1 - m) - bm(V) * m); h += phi * dt * (ah(V) * (1 - h) - bh(V) * h); n += phi * dt * (an(V) * (1 - n) - bn(V) * n); V += dt * dV; };
+  for (let k = 0; k < 6000; k++) step(0);   // settle at rest (60 ms)
+  const rest = V, pts = [];
+  for (let k = 0; k <= 1500; k++){ const t = k * dt; let I = 0;
+    if ((t >= 1 && t < 1.5) || (p.isi > 0 && t >= 1 + p.isi && t < 1.5 + p.isi)) I = p.I;
+    if (k % 4 === 0) pts.push([t, V]); step(I); }
+  const peaks = [];   // spikes = local maxima above −20 mV
+  for (let i = 1; i < pts.length - 1; i++) if (pts[i][1] > -20 && pts[i][1] > pts[i - 1][1] && pts[i][1] >= pts[i + 1][1]) peaks.push(pts[i]);
+  const r = {pts, rest, n: peaks.length};
+  if (peaks.length){ [r.tp, r.vp] = peaks[0]; const half = (r.vp + rest) / 2; let a = null, b = null;
+    for (const [t, v] of pts){ if (a == null && v >= half) a = t; else if (a != null && t > r.tp && v < half){ b = t; break; } } r.dur = a != null && b != null ? b - a : NaN;
+    if (p.isi){ const s2 = peaks.find(([t]) => t > 1 + p.isi && t < 1 + p.isi + 4); r.second = !s2 ? 0 : (s2[1] < r.vp - 8 ? 1 : 2); } }
+  else if (p.isi) r.second = 0;
+  return r;
+});
+
+// ---- ECG: sum of Gaussian waves (lead II), beat starts at P onset ----
+const gau = (t, c, s, a) => a * Math.exp(-0.5 * ((t - c) / s) ** 2);
+const ecgBeat = p => { const rr = 60 / p.hr, ion = p.ion;
+  let pr = p.pr, qrs = p.qrs, pa = 0.15, ta = 0.3, tw = 0.045, ua = 0.03, qtf = 1;
+  if (ion === 'hk'){ pa = 0.05; ta = 0.85; tw = 0.03; qrs += 0.04; pr += 0.03; }
+  if (ion === 'lk'){ pa = 0.22; ta = 0.06; ua = 0.14; pr += 0.02; qtf = 1.05; }
+  if (ion === 'hc') qtf = 0.8;
+  if (ion === 'lc') qtf = 1.3;
+  const qt = Math.min(0.4 * Math.sqrt(rr) * qtf, rr - pr - 0.04), q0 = pr;
+  return {rr, pr, qrs, qt, q0, pa, pc: 0.045, ps: 0.016, qa: 0.08, qc: 0.1 * qrs, ra: 1.2, rc: 0.45 * qrs, rs: qrs / 7, sa: 0.25, sc: 0.8 * qrs, ta, tw,
+    tc: q0 + qt - 2.2 * tw, ua, uc: q0 + qt + 0.1}; };
+const ecgV = (p, t) => { const b = ecgBeat(p); let v = 0;
+  for (let k = -1; k < 8; k++){ const t0 = 0.12 + k * b.rr, u = t - t0; if (u < -0.4 || u > b.rr + 0.4) continue;
+    v += gau(u, b.pc, b.ps, b.pa) + gau(u, b.q0 + b.qc, b.qrs / 14, -b.qa) + gau(u, b.q0 + b.rc, b.rs, b.ra) + gau(u, b.q0 + b.sc, b.qrs / 10, -b.sa)
+      + (u < b.tc ? gau(u, b.tc, b.tw * 1.4, b.ta) : gau(u, b.tc, b.tw, b.ta)) + gau(u, b.uc, 0.035, b.ua); }
+  return v; };
+
+// ---- Wiggers: LV, aortic and left-atrial pressures and LV volume over the cycle (t = 0 at mitral closure) ----
+const sm = u => (1 - Math.cos(Math.PI * Math.max(0, Math.min(1, u)))) / 2;
+const wigOf = memo(p => {
+  const rr = 60 / p.hr, ivc = 0.05, ej = Math.max(0.16, 0.3 - 0.0016 * (p.hr - 70)), ivr = Math.max(0.05, 0.08 - 0.0002 * (p.hr - 70));
+  const dia = rr - ivc - ej - ivr, at = Math.min(0.12, 0.4 * dia), fill = dia - at;
+  const pd = 80 + 0.25 * (p.ps - 120) + 0.12 * (p.hr - 70), ps = p.ps, pend = pd + 0.62 * (ps - pd), grad = p.vlv === 'ra' ? 60 : 0;
+  const esv = 50 + 0.35 * (p.ps - 120) + (p.vlv === 'ra' ? 12 : 0), edv = esv + (120 - 15 - esv) * (1 - Math.exp(-fill / 0.08)) / (1 - Math.exp(-0.47 / 0.08)) + 15 * (at / 0.12);
+  const edp = 8, lvmin = 2, tc = 0.45, D = ivr + dia + ivc, t0 = 0.12;
+  const ph = t => { let u = (t - t0) % rr; if (u < 0) u += rr; return u; };
+  const aoDia = tau => { const base = pd + (pend - 2 - pd) * (Math.exp(-tau / tc) - Math.exp(-D / tc)) / (1 - Math.exp(-D / tc));
+    return base - 7 * Math.exp(-0.5 * ((tau - 0.012) / 0.008) ** 2) + 3 * Math.exp(-0.5 * ((tau - 0.04) / 0.015) ** 2); };
+  const lvom = 10, lvFill = w => lvmin + 4 * (1 - Math.exp(-w / 0.12)) + (lvom - lvmin) * Math.exp(-w / 0.025);   // w = time since mitral opening (opens at ≈ LA pressure, then LV suction)
+  const lvEnd = lvFill(fill);
+  const lv = t => { const u = ph(t);
+    if (u < ivc) return edp + (pd - edp) * sm(u / ivc);
+    if (u < ivc + ej){ const v = (u - ivc) / ej; return pd + (pend - pd) * v + (ps - (pd + pend) / 2) * Math.sin(Math.PI * v) * 1.05 + grad * Math.sin(Math.PI * v); }
+    if (u < ivc + ej + ivr) return pend - (pend - lvom) * sm((u - ivc - ej) / ivr);
+    const w = u - ivc - ej - ivr; if (w < fill) return lvFill(w);
+    const a = (w - fill) / at; return lvEnd + (edp - lvEnd) * a + 4 * Math.sin(Math.PI * a); };
+  const ao = t => { const u = ph(t);
+    if (u >= ivc && u < ivc + ej){ const v = (u - ivc) / ej; return pd + (pend - pd) * v + (ps - (pd + pend) / 2) * Math.sin(Math.PI * v) * 1.05 - 2 * Math.sin(Math.PI * v); }
+    return aoDia(u >= ivc + ej ? u - ivc - ej : u + rr - ivc - ej); };
+  const la = t => { const u = ph(t);
+    if (u < ivc) return edp + 1 - 3 * sm(u / ivc) + 3 * Math.sin(Math.PI * u / ivc);                 // c wave
+    if (u < ivc + ej + ivr){ const q = (u - ivc) / (ej + ivr); return 6 - 3 * Math.sin(Math.PI * Math.min(1, q / 0.6)) + 5 * q * q; }   // x descent, v wave
+    const w = u - ivc - ej - ivr; if (w < fill) return lvFill(w) + 1 + Math.exp(-w / 0.05);   // y descent
+    const a = (w - fill) / at; return lvEnd + (edp - lvEnd) * a + 4 * Math.sin(Math.PI * a) + 1 + 2 * Math.sin(Math.PI * a); };      // a wave
+  const vol = t => { const u = ph(t);
+    if (u < ivc) return edv;
+    if (u < ivc + ej) return edv - (edv - esv) * (1 - (1 - (u - ivc) / ej) ** 1.8);
+    if (u < ivc + ej + ivr) return esv;
+    const w = u - ivc - ej - ivr, pre = edv - 15 * (at / 0.12);
+    if (w < fill) return esv + (pre - esv) * (1 - Math.exp(-w / 0.08)) / (1 - Math.exp(-fill / 0.08));
+    return pre + (edv - pre) * sm((w - fill) / at); };
+  return {t0, ivc, ej, ivr, dia, edv, esv, grad: grad + 0.0, lv, ao, la, vol};
+});
+
+// ---- spirometry (typical adult man; L) ----
+const SPIRO = {n: {tlc: 6, frc: 2.4, rv: 1.2}, o: {tlc: 7, frc: 4.2, rv: 3.2}, r: {tlc: 4, frc: 1.8, rv: 1}};
+const spiroTrace = p => { const v = SPIRO[p.pat], vt = Math.min(p.vt, v.tlc - v.frc - 0.3), pts = [];
+  for (let k = 0; k <= 600; k++){ const t = k * 0.05; let y;
+    if (t < 12) y = v.frc + vt * (1 - Math.cos(2 * Math.PI * t / 4)) / 2;                      // 3 quiet breaths
+    else if (t < 15) y = v.frc + (v.tlc - v.frc) * sm((t - 12) / 3);                          // maximal inspiration
+    else if (t < 19) y = v.tlc - (v.tlc - v.rv) * sm((t - 15) / 4);                           // maximal (slow) expiration
+    else if (t < 21) y = v.rv + (v.frc - v.rv) * sm((t - 19) / 2);                            // back to FRC
+    else y = v.frc + vt * (1 - Math.cos(2 * Math.PI * (t - 21) / 4)) / 2;
+    pts.push([t, y]); }
+  return pts; };
+const vemsV = (p, t) => t <= 0 ? 0 : p.cvf * (1 - Math.exp(-t / p.tau)) / (1 - Math.exp(-6 / p.tau));
+
+// ---- Davenport: the patient's point = his CO₂ equilibration line ∩ his PCO₂ isobar ----
+const davPt = p => { let lo = 6.5, hi = 8.2;
+  for (let k = 0; k < 50; k++){ const m = (lo + hi) / 2; if (0.03 * p.pco2 * 10 ** (m - 6.1) > 24 + p.be - p.ps * (m - 7.4)) hi = m; else lo = m; }
+  const ph = (lo + hi) / 2; return {ph, h: 24 + p.be - p.ps * (ph - 7.4)}; };
+const davDx = (p, ph) => {
+  const r = p.pco2 > 44 ? 'a' : p.pco2 < 36 ? 'b' : '', m = p.be < -3 ? 'a' : p.be > 3 ? 'b' : '';
+  const T = {
+    n: L('équilibre normal', 'normal acid–base status', 'normaler Säure-Basen-Status'),
+    ra: L('acidose respiratoire', 'respiratory acidosis', 'respiratorische Azidose'), ma: L('acidose métabolique', 'metabolic acidosis', 'metabolische Azidose'),
+    rb: L('alcalose respiratoire', 'respiratory alkalosis', 'respiratorische Alkalose'), mb: L('alcalose métabolique', 'metabolic alkalosis', 'metabolische Alkalose'),
+    mixa: L('acidose mixte (respiratoire + métabolique)', 'mixed acidosis (respiratory + metabolic)', 'gemischte Azidose (respiratorisch + metabolisch)'),
+    mixb: L('alcalose mixte (respiratoire + métabolique)', 'mixed alkalosis (respiratory + metabolic)', 'gemischte Alkalose (respiratorisch + metabolisch)'),
+    comp: L('pH normal : trouble compensé ou mixte', 'normal pH: compensated or mixed disorder', 'normaler pH: kompensierte oder gemischte Störung'),
+    pc: L(', partiellement compensée', ', partly compensated', ', teilweise kompensiert') };
+  const j = (a, b) => L(a.fr + (b ? b.fr : ''), a.en + (b ? b.en : ''), a.de + (b ? b.de : ''));
+  if (ph < 7.38){ if (r === 'a' && m === 'a') return T.mixa; if (r === 'a') return j(T.ra, m === 'b' ? T.pc : null); if (m === 'a') return j(T.ma, r === 'b' ? T.pc : null); return T.ma; }
+  if (ph > 7.42){ if (r === 'b' && m === 'b') return T.mixb; if (r === 'b') return j(T.rb, m === 'a' ? T.pc : null); if (m === 'b') return j(T.mb, r === 'a' ? T.pc : null); return T.mb; }
+  return r || m ? T.comp : T.n; };
+
 const M = {
 mm: {
   title: L('Cinétique de Michaelis-Menten', 'Michaelis–Menten kinetics', 'Michaelis-Menten-Kinetik'),
@@ -301,6 +413,149 @@ ghk: {
   marks: p => [{x: p.ko, y: GHK.z * log10((p.ko + p.r * GHK.nao) / (GHK.ki + p.r * GHK.nai)), label: 'Vm', guide: true, side: 'l'}, {x: p.ko, y: GHK.z * log10(p.ko / GHK.ki), label: 'EK', cls: 'aux', side: 'r'}],
   read: p => [[L('EK', 'EK', 'EK'), `${nf(GHK.z * log10(p.ko / GHK.ki), 0)} mV`], [L('Vm (Goldman)', 'Vm (Goldman)', 'Vm (Goldman)'), `${nf(GHK.z * log10((p.ko + p.r * GHK.nao) / (GHK.ki + p.r * GHK.nai)), 0)} mV`], [L('ENa', 'ENa', 'ENa'), `+${nf(GHK.z * log10(GHK.nao / GHK.nai), 0)} mV`]],
 },
+ap: {
+  simple: true,
+  title: L('Potentiel d’action : seuil, réfractaire, bloqueurs', 'Action potential: threshold, refractoriness, blockers', 'Aktionspotenzial: Schwelle, Refraktärzeit, Blocker'),
+  cap: L('Modèle de Hodgkin-Huxley (axone géant de calmar). Sous le seuil, la réponse reste locale ; au-delà, c’est tout ou rien. Un 2ᵉ stimulus trop proche tombe en période réfractaire. Bloquer les canaux Na⁺ (TTX, anesthésiques locaux) supprime le PA ; bloquer les canaux K⁺ (TEA) ralentit la repolarisation. L’hyperkaliémie dépolarise le repos et inactive les canaux Na⁺.',
+         'Hodgkin–Huxley model (squid giant axon). Below threshold the response stays local; above it, all or nothing. A 2nd stimulus too soon falls in the refractory period. Blocking Na⁺ channels (TTX, local anaesthetics) abolishes the AP; blocking K⁺ channels (TEA) slows repolarisation. Hyperkalaemia depolarises the resting potential and inactivates Na⁺ channels.',
+         'Hodgkin-Huxley-Modell (Riesenaxon des Tintenfischs). Unter der Schwelle bleibt die Antwort lokal; darüber gilt Alles-oder-nichts. Ein zu früher 2. Reiz fällt in die Refraktärzeit. Na⁺-Kanal-Blocker (TTX, Lokalanästhetika) heben das AP auf; K⁺-Kanal-Blocker (TEA) verlangsamen die Repolarisation. Hyperkaliämie depolarisiert das Ruhepotenzial und inaktiviert Na⁺-Kanäle.'),
+  x: {label: L('temps (ms)', 'time (ms)', 'Zeit (ms)'), min: 0, max: 15},
+  y: {label: L('Potentiel de membrane (mV)', 'Membrane potential (mV)', 'Membranpotenzial (mV)'), min: -100, max: 60},
+  params: [
+    {k: 'I', label: L('Intensité du stimulus (0,5 ms)', 'Stimulus strength (0.5 ms)', 'Reizstärke (0,5 ms)'), min: 0, max: 50, step: 1, v: 25, unit: 'µA/cm²', dec: 0},
+    {k: 'isi', label: L('2ᵉ stimulus après', '2nd stimulus after', '2. Reiz nach'), min: 0, max: 12, step: 0.5, v: 0, dec: 1, show: v => v ? `${nf(v, 1)} ms` : tr(L('aucun', 'none', 'keiner'), LANG)},
+    {k: 'nab', label: L('Canaux Na⁺ bloqués', 'Na⁺ channels blocked', 'Na⁺-Kanäle blockiert'), min: 0, max: 80, step: 5, v: 0, unit: '%', dec: 0},
+    {k: 'kb', label: L('Canaux K⁺ bloqués', 'K⁺ channels blocked', 'K⁺-Kanäle blockiert'), min: 0, max: 50, step: 5, v: 0, unit: '%', dec: 0},
+    {k: 'ko', label: L('[K⁺] extracellulaire', 'Extracellular [K⁺]', 'Extrazelluläres [K⁺]'), min: 2, max: 12, step: 0.5, v: 4, unit: 'mM', dec: 1},
+  ],
+  series: p => [{pts: apSim(p).pts}],
+  refLabel: L('réglages de départ', 'starting settings', 'Ausgangseinstellungen'),
+  lines: p => [{y: 50, label: 'ENa'}, {y: apEK(p), label: 'EK'}, {x: 1, label: L('stimulus', 'stimulus', 'Reiz'), below: true}].concat(p.isi ? [{x: 1 + p.isi, label: '2ᵉ', below: true, row: 1}] : []),
+  marks: p => { const r = apSim(p); return r.n ? [{x: r.tp, y: r.vp, label: L('pic', 'peak', 'Spitze')[LANG] || 'pic', small: true, side: 'r'}] : []; },
+  read: p => { const r = apSim(p);
+    const out = [[L('Potentiel de repos', 'Resting potential', 'Ruhepotenzial'), `${nf(r.rest, 0)} mV`],
+      [L('Réponse au stimulus', 'Response to the stimulus', 'Antwort auf den Reiz'), r.n ? tr(L('PA déclenché', 'AP fired', 'AP ausgelöst'), LANG) : tr(L('réponse locale (sous le seuil)', 'local response (below threshold)', 'lokale Antwort (unterschwellig)'), LANG)]];
+    if (r.n) out.push([L('Pic · amplitude', 'Peak · amplitude', 'Spitze · Amplitude'), `${nf(r.vp, 0)} mV · ${nf(r.vp - r.rest, 0)} mV`], [L('Durée à mi-amplitude', 'Duration at half amplitude', 'Dauer bei halber Amplitude'), `${nf(r.dur, 1)} ms`]);
+    if (p.isi) out.push([L('2ᵉ stimulus', '2nd stimulus', '2. Reiz'), tr(r.second === 2 ? L('2ᵉ PA', '2nd AP', '2. AP') : r.second === 1 ? L('PA réduit (réfractaire relative)', 'smaller AP (relative refractory)', 'kleineres AP (relative Refraktärzeit)') : L('pas de PA (réfractaire)', 'no AP (refractory)', 'kein AP (refraktär)'), LANG)]);
+    if (r.n > (p.isi ? 2 : 1)) out.push([L('Activité', 'Activity', 'Aktivität'), tr(L('décharges répétées (hyperexcitabilité)', 'repetitive firing (hyperexcitability)', 'repetitive Entladungen (Übererregbarkeit)'), LANG)]);
+    return out; },
+},
+ecg: {
+  simple: true,
+  title: L('ECG : ondes, intervalles et troubles ioniques', 'ECG: waves, intervals and electrolyte disorders', 'EKG: Wellen, Intervalle und Elektrolytstörungen'),
+  cap: L('Tracé schématique en D2. P = dépolarisation atriale, PR = passage par le nœud AV (0,12–0,20 s), QRS = dépolarisation ventriculaire (≤ 0,10 s), T = repolarisation ventriculaire. QTc = QT / √RR (Bazett). Hyperkaliémie : T pointue, P plate, QRS large ; hypokaliémie : T plate, onde U ; la calcémie change surtout le QT.',
+         'Schematic lead II trace. P = atrial depolarisation, PR = passage through the AV node (0.12–0.20 s), QRS = ventricular depolarisation (≤ 0.10 s), T = ventricular repolarisation. QTc = QT / √RR (Bazett). Hyperkalaemia: peaked T, flat P, wide QRS; hypokalaemia: flat T, U wave; calcium mostly changes QT.',
+         'Schematische Ableitung II. P = Vorhoferregung, PR = Überleitung durch den AV-Knoten (0,12–0,20 s), QRS = Kammererregung (≤ 0,10 s), T = Kammerrepolarisation. QTc = QT / √RR (Bazett). Hyperkaliämie: spitzes T, flaches P, breites QRS; Hypokaliämie: flaches T, U-Welle; Calcium verändert vor allem QT.'),
+  x: {label: L('temps (s)', 'time (s)', 'Zeit (s)'), min: 0, max: 3},
+  y: {label: L('mV', 'mV', 'mV'), min: -0.6, max: 1.6},
+  params: [
+    {k: 'hr', label: L('Fréquence cardiaque', 'Heart rate', 'Herzfrequenz'), min: 40, max: 150, step: 1, v: 70, unit: 'bpm', dec: 0},
+    {k: 'pr', label: L('Intervalle PR', 'PR interval', 'PR-Intervall'), min: 0.1, max: 0.4, step: 0.01, v: 0.16, unit: 's', dec: 2},
+    {k: 'qrs', label: L('Durée du QRS', 'QRS duration', 'QRS-Dauer'), min: 0.06, max: 0.16, step: 0.01, v: 0.08, unit: 's', dec: 2},
+    {k: 'ion', label: L('Ionogramme', 'Electrolytes', 'Elektrolyte'), v: 'n', opts: [['n', L('normal', 'normal', 'normal')], ['hk', L('hyperK⁺', 'high K⁺', 'Hyper-K⁺')], ['lk', L('hypoK⁺', 'low K⁺', 'Hypo-K⁺')], ['hc', L('hyperCa²⁺', 'high Ca²⁺', 'Hyper-Ca²⁺')], ['lc', L('hypoCa²⁺', 'low Ca²⁺', 'Hypo-Ca²⁺')]]},
+  ],
+  series: p => [{f: t => ecgV(p, t), n: 900}],
+  ref: p => (p.hr === 70 && p.pr === 0.16 && p.qrs === 0.08 && p.ion === 'n') ? null : {hr: 70, pr: 0.16, qrs: 0.08, ion: 'n'}, refLabel: L('ECG normal', 'normal ECG', 'normales EKG'),
+  marks: p => { const b = ecgBeat(p), t0 = 0.12; const mk = [{x: t0 + b.pc, y: b.pa + 0.12, label: 'P'}, {x: t0 + b.q0 + b.rc, y: b.ra + 0.08, label: 'R'}, {x: t0 + b.q0 + b.sc, y: -b.sa - 0.12, label: 'S'}, {x: t0 + b.tc, y: b.ta + 0.12, label: 'T'}];
+    if (b.ua > 0.06) mk.push({x: t0 + b.uc, y: b.ua + 0.12, label: 'U'});
+    return mk.map(m => ({...m, nodot: true})); },
+  read: p => { const b = ecgBeat(p), rr = 60 / p.hr;
+    return [[L('RR · fréquence', 'RR · rate', 'RR · Frequenz'), `${nf(rr, 2)} s · ${nf(p.hr, 0)} bpm`], [L('PR', 'PR', 'PR'), `${nf(b.pr, 2)} s${b.pr > 0.2 ? ' — ' + tr(L('BAV 1ᵉʳ degré', '1st-degree AV block', 'AV-Block I°'), LANG) : ''}`],
+      [L('QRS', 'QRS', 'QRS'), `${nf(b.qrs, 2)} s${b.qrs > 0.12 ? ' — ' + tr(L('élargi', 'wide', 'verbreitert'), LANG) : ''}`], [L('QT · QTc', 'QT · QTc', 'QT · QTc'), `${nf(b.qt, 2)} s · ${nf(b.qt / Math.sqrt(rr), 2)} s`]]; },
+},
+wig: {
+  simple: true,
+  title: L('Cycle cardiaque (diagramme de Wiggers)', 'Cardiac cycle (Wiggers diagram)', 'Herzzyklus (Wiggers-Diagramm)'),
+  cap: L('Les valves s’ouvrent et se ferment quand les pressions se croisent : fermeture mitrale (B1) → contraction isovolumique → ouverture aortique → éjection → fermeture aortique (B2, incisure) → relaxation isovolumique → ouverture mitrale → remplissage, complété par la systole atriale. La tachycardie raccourcit surtout la diastole, donc le remplissage.',
+         'Valves open and close where the pressures cross: mitral closure (S1) → isovolumic contraction → aortic opening → ejection → aortic closure (S2, notch) → isovolumic relaxation → mitral opening → filling, topped up by atrial systole. Tachycardia mostly shortens diastole, and so filling.',
+         'Die Klappen öffnen und schließen sich, wo sich die Drücke kreuzen: Mitralschluss (1. HT) → isovolumetrische Kontraktion → Aortenklappenöffnung → Austreibung → Aortenklappenschluss (2. HT, Inzisur) → isovolumetrische Relaxation → Mitralöffnung → Füllung, ergänzt durch die Vorhofsystole. Tachykardie verkürzt vor allem die Diastole, also die Füllung.'),
+  x: {label: L('temps (s)', 'time (s)', 'Zeit (s)'), min: 0, max: 1.2},
+  y: p => p.view === 'v' ? {label: L('Volume du VG (mL)', 'LV volume (mL)', 'LV-Volumen (mL)'), min: 0, max: 160}
+    : p.view === 'lo' ? {label: L('Pression (mmHg)', 'Pressure (mmHg)', 'Druck (mmHg)'), min: 0, max: 25}
+    : {label: L('Pression (mmHg)', 'Pressure (mmHg)', 'Druck (mmHg)'), min: 0, max: Math.max(150, p.ps + (p.vlv === 'ra' ? 75 : 20))},
+  params: [
+    {k: 'view', label: L('Afficher', 'Show', 'Anzeigen'), v: 'p', opts: [['p', L('pressions', 'pressures', 'Drücke')], ['lo', L('zoom basses pressions', 'low pressures (zoom)', 'Niederdruck (Zoom)')], ['v', L('volume du VG', 'LV volume', 'LV-Volumen')]]},
+    {k: 'hr', label: L('Fréquence cardiaque', 'Heart rate', 'Herzfrequenz'), min: 50, max: 160, step: 1, v: 70, unit: 'bpm', dec: 0},
+    {k: 'ps', label: L('Pression artérielle systolique', 'Systolic arterial pressure', 'Systolischer Blutdruck'), min: 90, max: 180, step: 5, v: 120, unit: 'mmHg', dec: 0},
+    {k: 'vlv', label: L('Valve aortique', 'Aortic valve', 'Aortenklappe'), v: 'n', opts: [['n', L('normale', 'normal', 'normal')], ['ra', L('rétrécissement aortique', 'aortic stenosis', 'Aortenstenose')]]},
+  ],
+  series: p => { const w = wigOf(p), ser = [];
+    if (p.view === 'v') return [{f: t => w.vol(t), n: 500, label: L('volume du VG', 'LV volume', 'LV-Volumen')}];
+    return [{f: t => w.lv(t), n: 600, label: L('ventricule gauche', 'left ventricle', 'linker Ventrikel')}, {f: t => w.ao(t), n: 600, cls: 's2', label: L('aorte', 'aorta', 'Aorta')}, {f: t => w.la(t), n: 600, cls: 's3', label: L('atrium gauche', 'left atrium', 'linker Vorhof')}]; },
+  ref: p => (p.hr === 70 && p.ps === 120 && p.vlv === 'n') ? null : {...p, hr: 70, ps: 120, vlv: 'n'}, refLabel: L('repos, valve normale', 'rest, normal valve', 'Ruhe, normale Klappe'),
+  lines: p => { const w = wigOf(p), t0 = w.t0;
+    return [{x: t0, label: L('FM · B1', 'MC · S1', 'MS · 1.HT')}, {x: t0 + w.ivc, label: L('OA', 'AO', 'AÖ'), below: true}, {x: t0 + w.ivc + w.ej, label: L('FA · B2', 'AC · S2', 'AS · 2.HT')}, {x: t0 + w.ivc + w.ej + w.ivr, label: L('OM', 'MO', 'MÖ'), below: true}]; },
+  read: p => { const w = wigOf(p);
+    const r = [[L('Systole · diastole', 'Systole · diastole', 'Systole · Diastole'), `${nf(w.ivc + w.ej, 2)} s · ${nf(w.dia + w.ivr, 2)} s`],
+      [L('VTD · VTS', 'EDV · ESV', 'EDV · ESV'), `${nf(w.edv, 0)} mL · ${nf(w.esv, 0)} mL`],
+      [L('VES · fraction d’éjection', 'Stroke volume · ejection fraction', 'Schlagvolumen · Ejektionsfraktion'), `${nf(w.edv - w.esv, 0)} mL · ${nf(100 * (w.edv - w.esv) / w.edv, 0)} %`],
+      [L('Débit cardiaque', 'Cardiac output', 'Herzzeitvolumen'), `${nf((w.edv - w.esv) * p.hr / 1000, 1)} L/min`]];
+    if (p.vlv === 'ra') r.push([L('Gradient VG–aorte (pic)', 'LV–aorta gradient (peak)', 'Gradient LV–Aorta (Spitze)'), `${nf(w.grad, 0)} mmHg`]);
+    return r; },
+},
+spiro: {
+  title: L('Spirogramme : volumes et capacités', 'Spirogram: lung volumes and capacities', 'Spirogramm: Lungenvolumina und -kapazitäten'),
+  cap: L('Respiration calme, puis inspiration et expiration maximales. CV = VRI + VT + VRE ; CRF = VRE + VR ; CPT = CV + VR. Le spiromètre ne mesure ni VR ni CRF (dilution de l’hélium, pléthysmographie). Obstruction (emphysème) : VR et CRF ↑ (distension), CV ↓ ; restriction (fibrose) : tous les volumes ↓.',
+         'Quiet breathing, then maximal inspiration and expiration. VC = IRV + VT + ERV; FRC = ERV + RV; TLC = VC + RV. A spirometer measures neither RV nor FRC (helium dilution, plethysmography). Obstruction (emphysema): RV and FRC ↑ (hyperinflation), VC ↓; restriction (fibrosis): all volumes ↓.',
+         'Ruheatmung, dann maximale Ein- und Ausatmung. VK = IRV + VT + ERV; FRC = ERV + RV; TLK = VK + RV. Ein Spirometer misst weder RV noch FRC (Heliumverdünnung, Plethysmographie). Obstruktion (Emphysem): RV und FRC ↑ (Überblähung), VK ↓; Restriktion (Fibrose): alle Volumina ↓.'),
+  x: {label: L('temps (s)', 'time (s)', 'Zeit (s)'), min: -5, max: 30, fmt: v => v < 0 ? '' : nf(v, 0)},
+  y: {label: L('Volume pulmonaire (L)', 'Lung volume (L)', 'Lungenvolumen (L)'), min: 0, max: 8},
+  note: L('* non mesurable au spiromètre', '* not measurable by spirometry', '* spirometrisch nicht messbar'),
+  params: [
+    {k: 'pat', label: L('Profil', 'Pattern', 'Muster'), v: 'n', opts: [['n', L('normal', 'normal', 'normal')], ['o', L('obstructif (emphysème)', 'obstructive (emphysema)', 'obstruktiv (Emphysem)')], ['r', L('restrictif (fibrose)', 'restrictive (fibrosis)', 'restriktiv (Fibrose)')]]},
+    {k: 'vt', label: L('Volume courant', 'Tidal volume', 'Atemzugvolumen'), min: 0.3, max: 1.5, step: 0.05, v: 0.5, unit: 'L', dec: 2},
+  ],
+  series: p => [{pts: spiroTrace(p)}],
+  refLabel: L('sujet normal', 'normal subject', 'Gesunder'), ref: p => p.pat === 'n' && p.vt === 0.5 ? null : {...p, pat: 'n', vt: 0.5},
+  lines: p => { const v = SPIRO[p.pat]; return [{y: v.tlc, label: L('CPT', 'TLC', 'TLK')}, {y: v.frc, label: L('CRF', 'FRC', 'FRC')}, {y: v.rv, label: L('VR*', 'RV*', 'RV*')}]; },
+  marks: p => { const v = SPIRO[p.pat], vt = Math.min(p.vt, v.tlc - v.frc - 0.3);
+    return [{x: 4, y: v.frc + vt + 0.35, label: 'VT'}, {x: 13.2, y: (v.frc + vt + v.tlc) / 2, label: L('VRI', 'IRV', 'IRV')[LANG], nodot: true, anchor: 'end'},
+      {x: 26.5, y: (v.rv + v.frc) / 2 + 0.15, label: L('VRE', 'ERV', 'ERV')[LANG], nodot: true}].map(m => m.nodot ? m : {...m, nodot: true}); },
+  read: p => { const v = SPIRO[p.pat], vt = Math.min(p.vt, v.tlc - v.frc - 0.3), irv = v.tlc - v.frc - vt, erv = v.frc - v.rv;
+    return [[L('VT · VRI · VRE', 'VT · IRV · ERV', 'VT · IRV · ERV'), `${nf(vt, 2)} · ${nf(irv, 2)} · ${nf(erv, 2)} L`], [L('Capacité vitale', 'Vital capacity', 'Vitalkapazität'), `${nf(v.tlc - v.rv, 1)} L`],
+      [L('VR · CRF · CPT', 'RV · FRC · TLC', 'RV · FRC · TLK'), `${nf(v.rv, 1)} · ${nf(v.frc, 1)} · ${nf(v.tlc, 1)} L`], [L('VR / CPT', 'RV / TLC', 'RV / TLK'), `${nf(100 * v.rv / v.tlc, 0)} %`]]; },
+},
+vems: {
+  title: L('Expiration forcée : VEMS, CVF et rapport de Tiffeneau', 'Forced expiration: FEV₁, FVC and FEV₁/FVC', 'Forcierte Exspiration: FEV₁, FVC und Tiffeneau-Index'),
+  cap: L('Volume expiré en fonction du temps après une inspiration maximale. VEMS = volume de la 1ʳᵉ seconde. Obstruction (asthme, BPCO) : l’expiration est lente, VEMS/CV < 70 %. Restriction (fibrose) : CVF petite mais vidée vite, rapport normal ou élevé.',
+         'Volume breathed out against time after a maximal inspiration. FEV₁ = volume in the 1st second. Obstruction (asthma, COPD): slow emptying, FEV₁/FVC < 70 %. Restriction (fibrosis): small FVC emptied fast, normal or high ratio.',
+         'Ausgeatmetes Volumen über der Zeit nach maximaler Inspiration. FEV₁ = Volumen der 1. Sekunde. Obstruktion (Asthma, COPD): langsame Entleerung, FEV₁/FVC < 70 %. Restriktion (Fibrose): kleine FVC, schnell entleert, Index normal oder hoch.'),
+  x: {label: L('temps (s)', 'time (s)', 'Zeit (s)'), min: 0, max: 6},
+  y: {label: L('Volume expiré (L)', 'Volume breathed out (L)', 'Ausgeatmetes Volumen (L)'), min: 0, max: 6.5},
+  params: [
+    {k: 'cvf', label: L('Capacité vitale forcée', 'Forced vital capacity', 'Forcierte Vitalkapazität'), min: 1.5, max: 6, step: 0.1, v: 5, unit: 'L', dec: 1},
+    {k: 'tau', label: L('Constante de temps (résistance)', 'Time constant (resistance)', 'Zeitkonstante (Widerstand)'), min: 0.25, max: 2.5, step: 0.05, v: 0.45, unit: 's', dec: 2},
+  ],
+  series: p => [{f: t => vemsV(p, t)}],
+  refLabel: L('sujet normal', 'normal subject', 'Gesunder'), ref: p => p.cvf === 5 && p.tau === 0.45 ? null : {cvf: 5, tau: 0.45},
+  lines: p => [{x: 1, label: L('1 s', '1 s', '1 s'), below: true}, {y: p.cvf, label: L('CVF', 'FVC', 'FVC')}],
+  marks: p => [{x: 1, y: vemsV(p, 1), label: L('VEMS', 'FEV₁', 'FEV₁')[LANG], guide: true, side: 'r'}],
+  read: p => { const v1 = vemsV(p, 1), r = v1 / p.cvf;
+    return [[L('VEMS', 'FEV₁', 'FEV₁'), `${nf(v1, 2)} L`], [L('CVF', 'FVC', 'FVC'), `${nf(p.cvf, 1)} L`], [L('VEMS / CVF (Tiffeneau)', 'FEV₁ / FVC', 'FEV₁ / FVC (Tiffeneau)'), `${nf(100 * r, 0)} %`],
+      [L('Lecture', 'Reading', 'Befund'), tr(r < 0.7 ? L('trouble ventilatoire obstructif', 'obstructive pattern', 'obstruktive Ventilationsstörung') : p.cvf < 3.5 ? L('CVF basse, rapport normal : évoque une restriction (à confirmer par la CPT)', 'low FVC, normal ratio: suggests restriction (confirm with TLC)', 'niedrige FVC, normaler Index: spricht für Restriktion (TLK bestätigen)') : L('normal', 'normal', 'normal'), LANG)]]; },
+},
+dav: {
+  title: L('Diagramme de Davenport', 'Davenport diagram', 'Davenport-Diagramm'),
+  cap: L('pH en abscisse, [HCO₃⁻] en ordonnée. Les isobares (courbes) relient les points de même PCO₂ ; les droites d’équilibration du CO₂ (pente −p*) relient ceux de même charge en acides fixes. Changer la PCO₂ (trouble respiratoire) fait glisser le point le long de la droite ; ajouter ou retirer des acides fixes (trouble métabolique) le fait changer de droite.',
+         'pH on the x-axis, [HCO₃⁻] on the y-axis. Isobars (curves) join points with the same PCO₂; CO₂ equilibration lines (slope −p*) join points with the same fixed-acid load. Changing PCO₂ (respiratory disorder) slides the point along its line; adding or removing fixed acid (metabolic disorder) moves it to another line.',
+         'pH auf der x-Achse, [HCO₃⁻] auf der y-Achse. Isobaren (Kurven) verbinden Punkte gleichen PCO₂; CO₂-Äquilibrierungsgeraden (Steigung −p*) verbinden Punkte gleicher Belastung mit fixen Säuren. Eine PCO₂-Änderung (respiratorische Störung) verschiebt den Punkt entlang seiner Geraden; Zufuhr oder Verlust fixer Säuren (metabolische Störung) bringt ihn auf eine andere Gerade.'),
+  x: {label: L('pH plasmatique', 'Plasma pH', 'Plasma-pH'), min: 7, max: 7.8},
+  y: {label: L('[HCO₃⁻] (mmol/L)', '[HCO₃⁻] (mmol/L)', '[HCO₃⁻] (mmol/L)'), min: 0, max: 50},
+  params: [
+    {k: 'pco2', label: L('PCO₂', 'PCO₂', 'PCO₂'), min: 15, max: 90, step: 1, v: 40, unit: 'mmHg', dec: 0},
+    {k: 'be', label: L('Acides fixes : excès de base', 'Fixed acids: base excess', 'Fixe Säuren: Basenüberschuss'), min: -20, max: 20, step: 1, v: 0, unit: 'mmol/L', dec: 0},
+    {k: 'ps', label: L('Pouvoir tampon des tampons fermés p*', 'Closed-buffer power p*', 'Pufferkapazität der geschlossenen Puffer p*'), min: 10, max: 40, step: 1, v: 25, unit: 'mmol/L/pH', dec: 0},
+  ],
+  series: p => [{f: x => 24 + p.be - p.ps * (x - 7.4), label: L('droite d’équilibration du patient', 'patient’s equilibration line', 'Äquilibrierungsgerade des Patienten')},
+    ...[20, 40, 60, 80].map((c, i) => ({f: x => 0.03 * c * 10 ** (x - 6.1), cls: c === 40 ? 'aux2' : 'aux', label: c === 40 ? L('isobare normale (40 mmHg)', 'normal isobar (40 mmHg)', 'normale Isobare (40 mmHg)') : i === 0 ? L('isobares 20, 60, 80 mmHg', 'isobars 20, 60, 80 mmHg', 'Isobaren 20, 60, 80 mmHg') : null}))],
+  ref: p => (p.be === 0 && p.ps === 25) ? null : {...p, be: 0, ps: 25}, refLabel: L('DNE (droite normale d’équilibration)', 'NBL (normal buffer line)', 'Normale Pufferlinie'),
+  marks: p => { const d = davPt(p);
+    const iso = [20, 40, 60, 80].map(c => { const x = Math.min(7.785, 6.1 + log10(47 / (0.03 * c))); return {x, y: Math.min(47, 0.03 * c * 10 ** (x - 6.1)), label: String(c), nodot: true, anchor: x > 7.7 ? 'end' : 'middle', cls: c === 40 ? 'aux2' : 'aux'}; });
+    const atN = Math.abs(d.ph - 7.4) < 0.015 && Math.abs(d.h - 24) < 1;
+    return [...iso, ...(atN ? [] : [{x: 7.4, y: 24, label: 'N', small: true, cls: 'aux', side: 'l'}]), {x: d.ph, y: d.h, label: tr(L('patient', 'patient', 'Patient'), LANG), guide: true, side: 'r'}]; },
+  read: p => { const d = davPt(p);
+    return [[L('pH', 'pH', 'pH'), nf(d.ph, 2)], [L('[HCO₃⁻]', '[HCO₃⁻]', '[HCO₃⁻]'), `${nf(d.h, 1)} mmol/L`], [L('PCO₂ · CO₂ dissous', 'PCO₂ · dissolved CO₂', 'PCO₂ · gelöstes CO₂'), `${nf(p.pco2, 0)} mmHg · ${nf(0.03 * p.pco2, 2)} mmol/L`], [L('Lecture', 'Reading', 'Befund'), tr(davDx(p, d.ph), LANG)]]; },
+},
 };
 
 /* ---------- drawing ---------- */
@@ -317,7 +572,7 @@ const tickTxt = (ax, v) => ax.fmt ? ax.fmt(v) : (Math.abs(v) >= 1000 ? nf(v, 0) 
 let CLIP = 0;
 function plot(m, p, ref){
   const cid = 'gclip' + (++CLIP);
-  const X = m.x, Y = m.y, iw = W - PAD.l - PAD.r, ih = H - PAD.t - PAD.b;
+  const X = typeof m.x === 'function' ? m.x(p) : m.x, Y = typeof m.y === 'function' ? m.y(p) : m.y, iw = W - PAD.l - PAD.r, ih = H - PAD.t - PAD.b;
   const fx = X.log ? (v => (log10(v) - log10(X.min)) / (log10(X.max) - log10(X.min))) : (v => (v - X.min) / (X.max - X.min));
   const sx = v => PAD.l + fx(v) * iw, sy = v => PAD.t + (1 - (v - Y.min) / (Y.max - Y.min)) * ih;
   const inv = t => X.log ? 10 ** (log10(X.min) + t * (log10(X.max) - log10(X.min))) : X.min + t * (X.max - X.min);
@@ -341,7 +596,7 @@ function plot(m, p, ref){
   const band = m.band && m.band(p);
   if (band){ const y1 = sy(Math.min(Y.max, band.y2)), y2 = sy(Math.max(Y.min, band.y1)); g += `<rect class="gb" x="${PAD.l}" y="${y1}" width="${iw}" height="${Math.max(0, y2 - y1)}"/><text class="gbl" x="${PAD.l + iw - 6}" y="${y1 + 13}" text-anchor="end">${esc(tr(band.label, LANG))}</text>`; }
   for (const ln of (m.lines ? m.lines(p) : [])){
-    if (ln.x != null){ const x = sx(ln.x); g += `<line class="gv" x1="${x}" x2="${x}" y1="${PAD.t}" y2="${PAD.t + ih}"/><text class="gvl" x="${x + 4}" y="${ln.below ? PAD.t + ih - 6 : PAD.t + 12}">${esc(tr(ln.label, LANG))}</text>`; }
+    if (ln.x != null){ const x = sx(ln.x); g += `<line class="gv" x1="${x}" x2="${x}" y1="${PAD.t}" y2="${PAD.t + ih}"/><text class="gvl" x="${x + 4}" y="${ln.below ? PAD.t + ih - 6 - 13 * (ln.row || 0) : PAD.t + 12 + 13 * (ln.row || 0)}">${esc(tr(ln.label, LANG))}</text>`; }
     else { const y = sy(ln.y); g += `<line class="gv" x1="${PAD.l}" x2="${PAD.l + iw}" y1="${y}" y2="${y}"/><text class="gvl" x="${PAD.l + 6}" y="${y - 5}">${esc(tr(ln.label, LANG))}</text>`; }
   }
   if (ref) for (const s of m.series(ref).filter(s => !s.cls)) g += `<path class="cr" d="${path(s)}"/>`;
@@ -353,7 +608,8 @@ function plot(m, p, ref){
     if (!Number.isFinite(mk.x) || !Number.isFinite(mk.y) || mk.x < X.min || mk.x > X.max || mk.y < Y.min || mk.y > Y.max) continue;
     const x = sx(mk.x), y = sy(mk.y), cls = mk.cls || 'main';
     if (mk.guide) g += `<path class="gd ${cls}" d="M${PAD.l} ${y}H${x}V${PAD.t + ih}"/>`;
-    g += `<circle class="gm ${cls}" cx="${x}" cy="${y}" r="${mk.small ? 3.5 : 5}"/>`;
+    if (!mk.nodot) g += `<circle class="gm ${cls}" cx="${x}" cy="${y}" r="${mk.small ? 3.5 : 5}"/>`;
+    if (mk.nodot && mk.label){ g += `<text class="gml ${cls}" x="${x}" y="${y + 4}" text-anchor="${mk.anchor || 'middle'}">${esc(mk.label)}</text>`; continue; }
     if (mk.label){
       // keep the label inside the drawing: flip it to the other side of the point if it would overflow
       let s = mk.side || 'r'; const w = mk.label.length * 6.6;
@@ -380,7 +636,7 @@ function mount(el, block, lang){
     const ss = m.series(p), ref = refOf();
     const leg = [];
     if (ss.length > 1 || ref) leg.push(`<span><i class="sw main"></i>${esc(tr(ss[0].label || UI.now, LANG))}</span>`);
-    for (const s of ss.filter(s => s.cls)) leg.push(`<span><i class="sw ${s.cls}"></i>${esc(tr(s.label, LANG))}</span>`);
+    for (const s of ss.filter(s => s.cls && s.label)) leg.push(`<span><i class="sw ${s.cls}"></i>${esc(tr(s.label, LANG))}</span>`);
     if (ref) leg.push(`<span><i class="sw ref"></i>${esc(tr(m.refLabel || UI.start, LANG))}</span>`);
     el.querySelector('.gleg').innerHTML = leg.join('');
     if (m.extra) m.extra(p, el.querySelector('.gext'), LANG);   // optional drawing under the graph (e.g. a molecule)
@@ -393,7 +649,7 @@ function mount(el, block, lang){
   const build = () => {
     el.innerHTML = `<div class="gsvg"></div><div class="gleg"></div>${m.extra ? '<div class="gext"></div>' : ''}<div class="gread"></div><div class="gctl">${controls()}</div>
       <div class="grow"><button type="button" class="btn gres">${esc(tr(UI.reset, LANG))}</button>${m.noHint ? '' : `<span class="small muted">${esc(tr(UI.hint, LANG))}</span>`}</div>
-      <p class="cap">${esc(tr(block.caption || m.cap, LANG))}${m.simple ? ` <span class="gsim">${esc(tr(UI.simple, LANG))}</span>` : ''}</p>`;
+      ${m.note ? `<p class="small muted gnote">${esc(tr(m.note, LANG))}</p>` : ''}<p class="cap">${esc(tr(block.caption || m.cap, LANG))}${m.simple ? ` <span class="gsim">${esc(tr(UI.simple, LANG))}</span>` : ''}</p>`;
     for (const inp of el.querySelectorAll('input[type=range]')) inp.oninput = () => { p[inp.dataset.k] = +inp.value; draw(); };
     for (const b of el.querySelectorAll('.gseg button')) b.onclick = () => { p[b.dataset.k] = b.dataset.v; build(); };
     el.querySelector('.gres').onclick = () => { Object.assign(p, start); build(); };

@@ -1053,7 +1053,7 @@ function showDrill(){
       ${q.checked && !q.ok ? `<div class="card-b"><strong>${u('sol')}</strong><ol style="margin:6px 0 0;padding-left:1.3em">${it.steps.map(s => `<li>${H(s)}</li>`).join('')}</ol></div>` : ''}`;
   } else if (it.type === 'calc'){
     body = `<p class="stem">${H(inst(it.prompt, it, q.vals))}</p><div class="calc"><input type="text" inputmode="decimal" id="cv" placeholder="${esc(u('calcPh'))}" value="${esc(q.val)}" ${q.checked ? 'disabled' : ''} autocomplete="off"><span class="u">${esc(it.unit)}</span></div>
-      ${q.checked && !ex ? `<div class="card-b"><strong>${u('sol')} : ${esc(it.gen ? fmtL(q.answer, S.lang) : fmtNum(it.answer))} ${esc(it.unit)}</strong><div style="margin-top:6px">${H(inst(it.steps, it, q.vals))}</div></div>` : ''}`;
+      ${q.checked && !ex ? `<div class="card-b"><strong>${u('sol')} : ${esc(it.gen ? fmtL(q.answer, S.lang) : fmtNum(it.answer))} ${esc(it.unit)}</strong><div style="margin-top:6px">${H(inst(it.steps, it, q.vals))}</div>${it.sketch && it.gen && window.LSketch ? LSketch.draw(it.sketch, (e, x) => calcEval(e, Object.assign({}, q.vals, {ans: q.answer}, x || {})), S.lang) : ''}</div>` : ''}`;
   } else if (it.type === 'match'){
     body = `<p class="stem">${H(it.prompt)}</p>${it.pairs.map((p, i) => { const st = q.checked ? (mOk(it, q, i) ? 'ok' : 'no') : '';
       return `<div class="mrow ${st}"><div>${H(p.left)}</div><select data-m="${i}" ${q.checked ? 'disabled' : ''}><option value="-1">${u('matchPick')}</option>${q.rights.map(r => `<option value="${r}" ${q.match[i] === r ? 'selected' : ''}>${esc(T(it.pairs[r].right))}</option>`).join('')}</select>${q.checked && !mOk(it, q, i) ? `<span class="fix">→ ${H(p.right)}</span>` : ''}</div>`; }).join('')}`;

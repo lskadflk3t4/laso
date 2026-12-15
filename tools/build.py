@@ -410,7 +410,12 @@ def main():
     MM = json.load(open(os.path.join(ROOT, "content", "metamap.json"), encoding="utf-8"))
     mm_links = {k: f"#d-{v[0][0]}-read-{v[0][1]}" for k, v in MM["places"].items()}
     n_map = 0
+    SK = json.load(open(os.path.join(ROOT, "content", "calc_sketches.json"), encoding="utf-8"))   # sketches under fresh-number calculations
+    n_sk = 0
     for d in docs:
+        for it in d["items"]:
+            if it["id"] in SK and it.get("gen"):
+                it["sketch"] = SK[it["id"]]; n_sk += 1
         n_route += attach_routes(d, routes)
         for s in (d.get("lesson") or {}).get("sections", []):     # metabolic maps: attach the pathway and the links between maps
             for blk in s["blocks"]:
@@ -472,7 +477,7 @@ def main():
         json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
-    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/metamap.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
+    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/metamap.js", "assets/sketch.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "plates", "*.svg")))
@@ -492,7 +497,7 @@ def main():
     print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {n_map} metabolic maps · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ {n_see} questions show a textbook figure with their answer")
     n_gen = sum(1 for d in docs for it in d["items"] if it.get("gen"))
-    print(f"✓ QCM options shuffled except {n_nos} QCMs with options that point at others · {n_dup} exact duplicates skipped in mixed modes · {n_gen} calculations with fresh numbers")
+    print(f"✓ QCM options shuffled except {n_nos} QCMs with options that point at others · {n_dup} exact duplicates skipped in mixed modes · {n_gen} calculations with fresh numbers ({n_sk} with a sketch)")
     print(f"✓ offline bundle: {len(files)} files, {size/1e6:.1f} MB · sw version {version}")
 
 
