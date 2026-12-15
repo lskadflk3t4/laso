@@ -2,6 +2,8 @@
 const VERSION = "__VERSION__";
 const CACHE = "laso-" + VERSION;
 const FILES = __FILES__;
+// optional packs: their own caches, kept across versions; files under packs/<name>/ go there when fetched
+const PACKS = __PACKS__;
 
 self.addEventListener("install", e => {
   e.waitUntil((async () => {
@@ -13,7 +15,8 @@ self.addEventListener("install", e => {
 });
 self.addEventListener("activate", e => {
   e.waitUntil((async () => {
-    for (const k of await caches.keys()) if (k.startsWith("laso-") && k !== CACHE) await caches.delete(k);
+    const keep = new Set(Object.values(PACKS));
+    for (const k of await caches.keys()) if ((k.startsWith("laso-") && k !== CACHE) || (k.startsWith("lasopack-") && !keep.has(k))) await caches.delete(k);
     await self.clients.claim();
   })());
 });
@@ -21,8 +24,9 @@ self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
   e.respondWith((async () => {
-    const c = await caches.open(CACHE);
-    const hit = await c.match(req, {ignoreSearch: true}) || (req.mode === "navigate" ? await c.match("./") : null);
+    const path = new URL(req.url).pathname, pm = path.match(/\/packs\/([^/]+)\//);
+    const c = await caches.open(pm && PACKS[pm[1]] ? PACKS[pm[1]] : CACHE);
+    const hit = await c.match(req, {ignoreSearch: true}) || (req.mode === "navigate" ? await (await caches.open(CACHE)).match("./") : null);
     if (hit) return hit;
     try { const r = await fetch(req); if (r.ok) c.put(req, r.clone()); return r; }
     catch (err) { return new Response("offline", {status: 503, statusText: "offline"}); }

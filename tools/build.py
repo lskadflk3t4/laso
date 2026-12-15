@@ -336,8 +336,9 @@ PIC_EXPL = {"fr": "Revois le pas à pas illustré « {} » du chapitre.", "en": 
 MIT_SFX = {"fr": " (mitose)", "en": " (mitosis)", "de": " (Mitose)"}
 # order questions (set → sequences of stage ids) and look-alike stages offered as wrong answers
 PIC_SEQ = {"mitosis": [["pro", "prom", "meta", "ana", "telo", "cyto"]], "meiosis": [["pro1", "meta1", "ana1", "telo1", "meta2", "ana2", "telo2"]],
-           "embryo": [["zyg", "c2", "c8", "mor", "bla"], ["imp", "amn", "w2", "w2b", "gas", "cho", "neu", "del"]]}
-PIC_SKIP = {("meiosis", "g2")}          # same picture as in mitosis
+           "embryo": [["zyg", "c2", "c8", "mor", "bla"], ["imp", "amn", "w2", "w2b", "gas", "cho", "neu", "del"]],
+           "gitwall": [["muq", "smq", "mus", "ser"]], "vessel": [["int", "lei", "med", "lee", "adv"]], "skin": [["hyp", "der", "bas", "epi", "gra", "cla", "cor"]]}
+PIC_SKIP = {("meiosis", "g2"), ("gitwall", "all"), ("vessel", "all"), ("vessel", "vei"), ("skin", "all")}   # same picture elsewhere, or nothing highlighted
 PIC_CONF = {"meta1": ["meta2", "m:meta"], "meta2": ["meta1", "m:meta"], "ana1": ["ana2", "m:ana"], "ana2": ["ana1", "m:ana"],
             "telo1": ["telo2", "m:cyto"], "telo2": ["telo1", "m:cyto"], "pro1": ["m:pro", "meta1"]}
 
@@ -353,7 +354,7 @@ def stage_items(d, ST):
         chap = d["lesson"]["sections"][si]["title"]; expl = {l: PIC_EXPL[l].format(S["title"][l]) for l in LANGS}
         for n, seq in enumerate(PIC_SEQ.get(k, [])):
             out.append({"id": f"{d['id']}-pic-{k}-o{n + 1}", "chapter": chap, "type": "order", "level": 2, "source": "gen",
-                        "prompt": {l: PIC_ORDER[l].format(S["title"][l]) for l in LANGS}, "steps": [by[i]["t"] for i in seq],
+                        "prompt": {l: PIC_ORDER[l].format(S["title"][l] + (", " + S["order"][l] if S.get("order") else "")) for l in LANGS}, "steps": [by[i]["t"] for i in seq],
                         "pics": {"set": k, "ids": seq}, "explain": expl})
         for j, x in enumerate(stages):
             if (k, x["id"]) in PIC_SKIP:
@@ -372,7 +373,7 @@ def stage_items(d, ST):
             opts = [(x["t"], x["s"], True)] + [(t, s_, False) for t, s_ in conf[:3]]
             rnd.shuffle(opts)
             out.append({"id": f"{d['id']}-pic-{k}-{x['id']}", "chapter": chap, "type": "qcm", "level": 1, "source": "gen",
-                        "stem": PIC_WHICH, "pic": {"set": k, "id": x["id"]}, "options": [o[0] for o in opts],
+                        "stem": S.get("which", PIC_WHICH), "pic": {"set": k, "id": x["id"]}, "options": [o[0] for o in opts],
                         "correct": [i for i, o in enumerate(opts) if o[2]], "why": [o[1] for o in opts], "explain": expl})
     return out
 
@@ -458,6 +459,8 @@ def main():
     mm_links = {k: f"#d-{v[0][0]}-read-{v[0][1]}" for k, v in MM["places"].items()}
     n_map = 0
     ST = json.load(open(os.path.join(ROOT, "content", "stages.json"), encoding="utf-8"))   # stage sliders and their picture questions
+    M3 = json.load(open(os.path.join(ROOT, "content", "mol3d.json"), encoding="utf-8"))    # 3D models (optional pack)
+    n_m3 = 0
     n_st = 0
     SK = json.load(open(os.path.join(ROOT, "content", "calc_sketches.json"), encoding="utf-8"))   # sketches under fresh-number calculations
     n_sk = 0
@@ -472,6 +475,8 @@ def main():
                     blk["data"] = MM["maps"][blk["path"]]; blk["links"] = mm_links; n_map += 1
                 elif blk.get("t") == "stages":
                     blk["data"] = ST["sets"][blk["set"]]; n_st += 1
+                elif blk.get("t") == "mol3d":
+                    blk["data"] = M3["models"][blk["m"]]; blk["credit"] = M3["credit"]; n_m3 += 1
         spots = spot_items(d); n_spot += len(spots)
         gen = label_items(d) + mol_items(d) + molclass_items(d) + aa_charge_items(d) + map_items(d, MM) + stage_items(d, ST) + spots
         for it in gen:
@@ -528,24 +533,37 @@ def main():
         json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
-    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/metamap.js", "assets/sketch.js", "assets/stages.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
+    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/metamap.js", "assets/sketch.js", "assets/stages.js", "assets/packs.js", "assets/mol3d.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "plates", "*.svg")))
     files += ["data/catalog.json", "data/errata.json", "data/netmap.json"] + [f"data/mapterms-{l}.json" for l in ("fr", "en", "de")]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "items", "*.json")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(out, "lessons", "*.json")))
+    # optional packs (not precached): data/packs.json lists their files, size and version
+    PACKS = {"mol3d": {"title": {"fr": "Molécules 3D", "en": "3D molecules", "de": "3D-Moleküle"},
+                       "desc": {"fr": "Hémoglobine, ubiquitine, porine, p53 sur l’ADN, MDM2–p53, glucose, alanine L/D, cholestérol, phospholipide, ATP — à faire tourner. Visionneuse 3Dmol.js (BSD-3) ; structures de la Protein Data Bank.",
+                                "en": "Haemoglobin, ubiquitin, porin, p53 on DNA, MDM2–p53, glucose, L/D-alanine, cholesterol, phospholipid, ATP — to rotate. 3Dmol.js viewer (BSD-3); structures from the Protein Data Bank.",
+                                "de": "Hämoglobin, Ubiquitin, Porin, p53 an DNA, MDM2–p53, Glucose, L/D-Alanin, Cholesterin, Phospholipid, ATP — zum Drehen. Viewer 3Dmol.js (BSD-3); Strukturen aus der Protein Data Bank."}}}
+    packs = {}
+    for name, meta in PACKS.items():
+        pf = sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "packs", name, "*")) if os.path.isfile(p))
+        ph = hashlib.sha256()
+        for f in pf: ph.update(f.encode()); ph.update(open(os.path.join(ROOT, f), "rb").read())
+        packs[name] = {**meta, "files": pf, "bytes": sum(os.path.getsize(os.path.join(ROOT, f)) for f in pf), "version": ph.hexdigest()[:8]}
+    json.dump(packs, open(os.path.join(out, "packs.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    files.append("data/packs.json")
     h = hashlib.sha256()
     for f in files:
         fp = os.path.join(ROOT, "index.html" if f == "./" else f)
         h.update(f.encode()); h.update(open(fp, "rb").read())
     version = h.hexdigest()[:12]
     tpl = open(os.path.join(ROOT, "tools", "sw.template.js"), encoding="utf-8").read()
-    sw = tpl.replace("__VERSION__", version).replace("__FILES__", json.dumps(files, ensure_ascii=False, indent=1))
+    sw = tpl.replace("__VERSION__", version).replace("__FILES__", json.dumps(files, ensure_ascii=False, indent=1)).replace("__PACKS__", json.dumps({k: f"lasopack-{k}-{v['version']}" for k, v in packs.items()}))
     open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8").write(sw)
 
     size = sum(os.path.getsize(os.path.join(ROOT, "index.html" if f == "./" else f)) for f in files)
-    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {n_map} metabolic maps · {n_st} stage sliders · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
+    print(f"✓ {len(docs)} documents · {cat['nItems']} questions (incl. {n_label} generated: diagrams + molecules, of which {n_spot} “find the structure”) · {n_route} plates with a route to follow · {n_map} metabolic maps · {n_st} stage sliders · {n_m3} 3D models (pack: {sum(p['bytes'] for p in packs.values()) / 1048576:.1f} MB) · {sum(1 for d in catalog_docs if d['lesson'])} chapters · {len(errata)} errata")
     print(f"✓ {n_see} questions show a textbook figure with their answer")
     n_gen = sum(1 for d in docs for it in d["items"] if it.get("gen"))
     print(f"✓ QCM options shuffled except {n_nos} QCMs with options that point at others · {n_dup} exact duplicates skipped in mixed modes · {n_gen} calculations with fresh numbers ({n_sk} with a sketch)")

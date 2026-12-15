@@ -161,6 +161,78 @@ SETS = {
                 "The neural tube is closed (anterior then posterior neuropore) and neural crest cells leave it. The embryo folds: the flat disc becomes a curved cylinder surrounded by the amnion.",
                 "Das Neuralrohr ist geschlossen (vorderer, dann hinterer Neuroporus), die Neuralleistenzellen lösen sich. Der Embryo faltet sich ab: Die flache Scheibe wird zu einem gekrümmten Zylinder, vom Amnion umgeben.")},
     ]},
+"gitwall": {
+    "title": L("Paroi du tube digestif : les 4 tuniques", "Wall of the digestive tract: the 4 layers", "Wand des Verdauungstrakts: die 4 Schichten"),
+    "note": L("Coupe transversale schématique (intestin grêle), de la lumière vers l’extérieur. Non à l’échelle.", "Schematic cross-section (small intestine), from the lumen outwards. Not to scale.", "Schematischer Querschnitt (Dünndarm), vom Lumen nach außen. Nicht maßstabsgetreu."),
+    "which": L("Quelle tunique est surlignée ?", "Which layer is highlighted?", "Welche Schicht ist hervorgehoben?"),
+    "order": L("de la lumière vers l’extérieur", "from the lumen outwards", "vom Lumen nach außen"),
+    "stages": [
+        {"id": "all", "t": L("Vue d’ensemble", "Overview", "Übersicht"),
+         "s": L("De la lumière vers l’extérieur : muqueuse, sous-muqueuse, musculeuse, séreuse (ou adventice). Le contenu de la lumière est encore « dehors ».",
+                "From the lumen outwards: mucosa, submucosa, muscularis, serosa (or adventitia). What is in the lumen is still “outside” the body.",
+                "Vom Lumen nach außen: Mukosa, Submukosa, Muskularis, Serosa (oder Adventitia). Der Lumeninhalt ist noch „außerhalb“ des Körpers.")},
+        {"id": "muq", "t": L("Muqueuse", "Mucosa", "Mukosa"),
+         "s": L("Épithélium (ici des villosités), chorion (tissu conjonctif lâche, vaisseaux, lymphoïdes) et musculaire muqueuse, une fine couche de muscle lisse.",
+                "Epithelium (here villi), lamina propria (loose connective tissue, vessels, lymphoid cells) and muscularis mucosae, a thin layer of smooth muscle.",
+                "Epithel (hier Zotten), Lamina propria (lockeres Bindegewebe, Gefäße, Lymphozyten) und Lamina muscularis mucosae, eine dünne glatte Muskelschicht.")},
+        {"id": "smq", "t": L("Sous-muqueuse", "Submucosa", "Submukosa"),
+         "s": L("Tissu conjonctif dense riche en vaisseaux sanguins et lymphatiques ; il contient le plexus nerveux sous-muqueux (de Meissner), qui commande sécrétions et flux sanguin local.",
+                "Dense connective tissue rich in blood and lymph vessels; it holds the submucosal nerve plexus (Meissner’s), which controls secretions and local blood flow.",
+                "Dichtes Bindegewebe mit vielen Blut- und Lymphgefäßen; es enthält den submukösen Nervenplexus (Meissner), der Sekretion und lokale Durchblutung steuert.")},
+        {"id": "mus", "t": L("Musculeuse", "Muscularis externa", "Muskularis"),
+         "s": L("Deux couches de muscle lisse : circulaire interne et longitudinale externe ; entre elles, le plexus myentérique (d’Auerbach) commande le péristaltisme.",
+                "Two layers of smooth muscle: inner circular and outer longitudinal; between them, the myenteric plexus (Auerbach’s) drives peristalsis.",
+                "Zwei glatte Muskelschichten: innen zirkulär, außen longitudinal; dazwischen steuert der Plexus myentericus (Auerbach) die Peristaltik.")},
+        {"id": "ser", "t": L("Séreuse", "Serosa", "Serosa"),
+         "s": L("Péritoine viscéral : fine couche conjonctive tapissée d’un mésothélium pavimenteux simple. Les segments hors de la cavité péritonéale (œsophage thoracique…) ont une adventice à la place.",
+                "Visceral peritoneum: a thin connective layer lined by simple squamous mesothelium. Segments outside the peritoneal cavity (thoracic oesophagus…) have an adventitia instead.",
+                "Viszerales Peritoneum: dünne Bindegewebsschicht mit einschichtigem Plattenepithel (Mesothel). Abschnitte außerhalb der Peritonealhöhle (thorakaler Ösophagus…) haben stattdessen eine Adventitia.")},
+    ]},
+"vessel": {
+    "title": L("Paroi des vaisseaux : les 3 tuniques", "Vessel wall: the 3 layers", "Gefäßwand: die 3 Schichten"),
+    "note": L("Artère musculaire schématique, puis comparaison avec une veine de même calibre. Non à l’échelle.", "Schematic muscular artery, then a vein of the same size for comparison. Not to scale.", "Schematische muskuläre Arterie, dann eine gleich große Vene zum Vergleich. Nicht maßstabsgetreu."),
+    "which": L("Quelle structure est surlignée ?", "Which structure is highlighted?", "Welche Struktur ist hervorgehoben?"),
+    "order": L("de la lumière vers l’extérieur", "from the lumen outwards", "vom Lumen nach außen"),
+    "stages": [
+        {"id": "all", "t": L("Artère : vue d’ensemble", "Artery: overview", "Arterie: Übersicht"),
+         "s": L("De l’intérieur vers l’extérieur : intima, lame élastique interne, média, lame élastique externe, adventice.", "From inside out: intima, internal elastic lamina, media, external elastic lamina, adventitia.", "Von innen nach außen: Intima, Membrana elastica interna, Media, Membrana elastica externa, Adventitia.")},
+        {"id": "int", "t": L("Intima", "Intima", "Intima"),
+         "s": L("Endothélium (cellules aplaties au contact du sang) sur un mince tissu conjonctif.", "Endothelium (flat cells in contact with the blood) on a thin layer of connective tissue.", "Endothel (flache Zellen in Kontakt mit dem Blut) auf dünnem Bindegewebe.")},
+        {"id": "lei", "t": L("Lame élastique interne", "Internal elastic lamina", "Membrana elastica interna"),
+         "s": L("Sépare l’intima de la média dans les artères et les grosses artérioles ; absente des capillaires, veinules et petites veines.", "Separates intima from media in arteries and large arterioles; absent from capillaries, venules and small veins.", "Trennt Intima und Media in Arterien und großen Arteriolen; fehlt in Kapillaren, Venolen und kleinen Venen.")},
+        {"id": "med", "t": L("Média", "Media", "Media"),
+         "s": L("Cellules musculaires lisses en spirale et fibres élastiques ; c’est elle qui règle le diamètre (vasomotricité, innervation sympathique).", "Smooth muscle cells in a spiral and elastic fibres; it sets the diameter (vasomotion, sympathetic nerves).", "Spiralig angeordnete glatte Muskelzellen und elastische Fasern; sie bestimmt den Durchmesser (Vasomotorik, Sympathikus).")},
+        {"id": "lee", "t": L("Lame élastique externe", "External elastic lamina", "Membrana elastica externa"),
+         "s": L("Bien visible dans les artères : elle sépare la média de l’adventice.", "Clearly seen in arteries: it separates the media from the adventitia.", "In Arterien deutlich: Sie trennt Media und Adventitia.")},
+        {"id": "adv", "t": L("Adventice", "Adventitia", "Adventitia"),
+         "s": L("Conjonctif lâche de fibres orientées dans l’axe du vaisseau ; ancre le vaisseau et contient les vasa vasorum et les nerfs.", "Loose connective tissue with fibres along the vessel axis; anchors the vessel and carries the vasa vasorum and nerves.", "Lockeres Bindegewebe mit längs verlaufenden Fasern; verankert das Gefäß und führt Vasa vasorum und Nerven.")},
+        {"id": "vei", "t": L("Veine (comparaison)", "Vein (comparison)", "Vene (Vergleich)"),
+         "s": L("Paroi plus mince et lumière plus large, souvent aplatie ; média mince, pas de lame élastique nette, adventice épaisse ; valvules dans les veines des membres.", "Thinner wall and wider, often flattened lumen; thin media, no distinct elastic lamina, thick adventitia; valves in limb veins.", "Dünnere Wand und weiteres, oft abgeflachtes Lumen; dünne Media, keine deutliche elastische Membran, dicke Adventitia; Klappen in Extremitätenvenen.")},
+    ]},
+"skin": {
+    "title": L("Couches de la peau", "Layers of the skin", "Schichten der Haut"),
+    "note": L("Coupe schématique de peau épaisse (paume, plante), de la profondeur vers la surface pour l’épiderme. Non à l’échelle.", "Schematic section of thick skin (palm, sole), deep to surface for the epidermis. Not to scale.", "Schematischer Schnitt durch Leistenhaut (Handfläche, Fußsohle), für die Epidermis von tief nach oberflächlich. Nicht maßstabsgetreu."),
+    "which": L("Quelle couche est surlignée ?", "Which layer is highlighted?", "Welche Schicht ist hervorgehoben?"),
+    "order": L("de la profondeur vers la surface", "from deep to surface", "von tief nach oberflächlich"),
+    "stages": [
+        {"id": "all", "t": L("Vue d’ensemble", "Overview", "Übersicht"),
+         "s": L("Épiderme (épithélium pavimenteux stratifié kératinisé, sans vaisseaux ni nerfs), derme (papilles, vaisseaux, récepteurs), puis hypoderme graisseux.", "Epidermis (keratinised stratified squamous epithelium, no vessels or nerves), dermis (papillae, vessels, receptors), then fatty hypodermis.", "Epidermis (verhorntes mehrschichtiges Plattenepithel, ohne Gefäße und Nerven), Dermis (Papillen, Gefäße, Rezeptoren), dann fettreiche Subkutis.")},
+        {"id": "hyp", "t": L("Hypoderme", "Hypodermis", "Subkutis"),
+         "s": L("Surtout du tissu adipeux ; il amarre la peau au fascia et lui apporte vaisseaux et nerfs (pas la peau au sens strict).", "Mostly adipose tissue; anchors the skin to the fascia and brings it vessels and nerves (not skin in the strict sense).", "Vor allem Fettgewebe; verankert die Haut an der Faszie und versorgt sie mit Gefäßen und Nerven (nicht Haut im engeren Sinn).")},
+        {"id": "der", "t": L("Derme", "Dermis", "Dermis"),
+         "s": L("Tissu conjonctif épais : ses papilles s’engrènent avec l’épiderme ; il porte vaisseaux, récepteurs sensitifs et glandes sudoripares.", "Thick connective tissue: its papillae interlock with the epidermis; it carries vessels, sensory receptors and sweat glands.", "Dickes Bindegewebe: Seine Papillen verzahnen sich mit der Epidermis; es enthält Gefäße, Sinnesrezeptoren und Schweißdrüsen.")},
+        {"id": "bas", "t": L("Couche basale", "Stratum basale", "Stratum basale"),
+         "s": L("Une rangée de cellules germinales sur la lame basale, qui se divisent et produisent les kératinocytes.", "A single row of germinative cells on the basal lamina; they divide and produce keratinocytes.", "Eine Reihe teilungsfähiger Zellen auf der Basallamina, die Keratinozyten bilden.")},
+        {"id": "epi", "t": L("Couche épineuse", "Stratum spinosum", "Stratum spinosum"),
+         "s": L("Cellules « à épines » (ponts entre cellules) ; apparaissent les granules lamellaires et la kératohyaline.", "“Prickle” cells (bridges between cells); lamellar granules and keratohyalin appear.", "„Stachelzellen“ (Brücken zwischen den Zellen); Lamellenkörperchen und Keratohyalin erscheinen.")},
+        {"id": "gra", "t": L("Couche granuleuse", "Stratum granulosum", "Stratum granulosum"),
+         "s": L("Grains de kératohyaline ; les lipides des granules sont libérés entre les cellules et rendent la barrière imperméable.", "Keratohyalin granules; lipids from the granules are released between the cells and make the barrier waterproof.", "Keratohyalinkörner; Lipide aus den Granula werden zwischen die Zellen abgegeben und dichten die Barriere ab.")},
+        {"id": "cla", "t": L("Couche claire", "Stratum lucidum", "Stratum lucidum"),
+         "s": L("Quelques assises de cellules mortes aplaties, floues au microscope ; nette seulement dans la peau épaisse.", "A few rows of flat dead cells, blurred under the microscope; distinct only in thick skin.", "Einige Reihen flacher toter Zellen, unscharf im Mikroskop; nur in Leistenhaut deutlich.")},
+        {"id": "cor", "t": L("Couche cornée", "Stratum corneum", "Stratum corneum"),
+         "s": L("Cellules mortes pleines de kératine, soudées par des lipides, qui desquament en surface.", "Dead cells full of keratin, sealed by lipids, shed at the surface.", "Tote, keratingefüllte Zellen, durch Lipide verbunden, die an der Oberfläche abschilfern.")},
+    ]},
+
 }
 
 # (doc, section, set, init stage id, first stage id, last stage id)
@@ -182,9 +254,15 @@ PLACES = [
     ("paces-qcm-08", 4, "embryo", "neu", "cho", "del"),
     ("paces-qcm-10", 11, "embryo", None, None, None),
     ("paces-qcm-09", 7, "embryo", "w2", "imp", "del"),
+    ("physio-43", 1, "gitwall", None, None, None),
+    ("physio-27", 4, "vessel", None, None, None),
+    ("physio-42", 1, "skin", None, None, None),
+    ("paces-qcm-32", 11, "skin", None, None, None),
+    ("paces-qcm-07", 1, "skin", None, None, None),
 ]
 # picture questions: set → chapter (doc, section) that receives them
-QUIZ = {"mitosis": ("biocell-favro-10", 3), "meiosis": ("biocell-favro-11", 2), "embryo": ("paces-qcm-08", 0)}
+QUIZ = {"mitosis": ("biocell-favro-10", 3), "meiosis": ("biocell-favro-11", 2), "embryo": ("paces-qcm-08", 0),
+        "gitwall": ("physio-43", 1), "vessel": ("physio-27", 4), "skin": ("physio-42", 1)}
 
 
 def main():

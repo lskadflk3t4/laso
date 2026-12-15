@@ -211,7 +211,88 @@ const EMB = {
     + `<path class="vit" d="M186 112C186 150 180 170 178 186"/><circle class="vv" cx="178" cy="200" r="16"/>`
     + lab(176, 104, 110, 216, E.crt) + lab(150, 72, 60, 30, E.bra) + lab(260, 110, 320, 200, E.som) + lab(178, 200, 250, 226, E.vv2) + lab(290, 70, 320, 30, E.amn2),
 };
-const DRAW = {mitosis: DIV, meiosis: MEI, embryo: EMB};
+
+/* ---------- layered plates: one layer highlighted per stage ('all' = none) ---------- */
+const ringD = (cx, cy, r1, r2) => `M${cx - r2} ${cy}a${r2} ${r2} 0 1 0 ${2 * r2} 0a${r2} ${r2} 0 1 0 ${-2 * r2} 0ZM${cx - r1} ${cy}a${r1} ${r1} 0 1 0 ${2 * r1} 0a${r1} ${r1} 0 1 0 ${-2 * r1} 0Z`;
+const lyc = (k, on) => `ly ${k}${on === 'all' ? '' : on === k ? ' on' : ' dim'}`;
+const wavyRing = (cx, cy, r, amp, n, cls) => { let d = ''; for (let k = 0; k <= 180; k++){ const a = k / 180 * 2 * Math.PI, rr = r + amp * Math.sin(n * a); d += (k ? 'L' : 'M') + f1(cx + rr * Math.cos(a)) + ' ' + f1(cy + rr * Math.sin(a)); } return `<path class="${cls}" d="${d}Z"/>`; };
+const LY = {
+  lum: L('lumière', 'lumen', 'Lumen'), muq: L('muqueuse', 'mucosa', 'Mukosa'), vil: L('villosités', 'villi', 'Zotten'), mm: L('musculaire muqueuse', 'muscularis mucosae', 'Muscularis mucosae'),
+  smq: L('sous-muqueuse', 'submucosa', 'Submukosa'), mei: L('plexus de Meissner', 'Meissner’s plexus', 'Meissner-Plexus'), mus: L('musculeuse', 'muscularis', 'Muskularis'),
+  circ: L('circulaire interne', 'inner circular', 'innen zirkulär'), lon: L('longitudinale externe', 'outer longitudinal', 'außen longitudinal'), aue: L('plexus d’Auerbach', 'Auerbach’s plexus', 'Auerbach-Plexus'),
+  ser: L('séreuse', 'serosa', 'Serosa'),
+  int: L('intima', 'intima', 'Intima'), lei: L('lame élastique interne', 'internal elastic lamina', 'M. elastica interna'), med: L('média', 'media', 'Media'),
+  lee: L('lame élastique externe', 'external elastic lamina', 'M. elastica externa'), adv: L('adventice', 'adventitia', 'Adventitia'), vv: L('vasa vasorum', 'vasa vasorum', 'Vasa vasorum'),
+  art: L('artère', 'artery', 'Arterie'), vei: L('veine', 'vein', 'Vene'), val: L('valvule', 'valve', 'Klappe'),
+  cor: L('couche cornée', 'stratum corneum', 'Str. corneum'), cla: L('couche claire', 'stratum lucidum', 'Str. lucidum'), gra: L('couche granuleuse', 'stratum granulosum', 'Str. granulosum'),
+  epi: L('couche épineuse', 'stratum spinosum', 'Str. spinosum'), bas: L('couche basale', 'stratum basale', 'Str. basale'), der: L('derme', 'dermis', 'Dermis'), hyp: L('hypoderme', 'hypodermis', 'Subkutis'),
+  pap: L('papille dermique', 'dermal papilla', 'dermale Papille'), sud: L('glande sudoripare', 'sweat gland', 'Schweißdrüse'),
+};
+function gitwall(on){
+  const cx = 116, cy = 120; let g = '';
+  g += `<path class="${lyc('ser', on)} lyS" d="${ringD(cx, cy, 108, 113)}" fill-rule="evenodd"/>`;
+  g += `<path class="${lyc('mus', on)} lyM" d="${ringD(cx, cy, 81, 108)}" fill-rule="evenodd"/>`;
+  for (let r = 84; r < 96; r += 3) g += `<circle class="${lyc('mus', on)} lyH" cx="${cx}" cy="${cy}" r="${r}"/>`;
+  for (let k = 0; k < 44; k++){ const a = k / 44 * 2 * Math.PI; g += `<circle class="${lyc('mus', on)} lyD" cx="${f1(cx + 103 * Math.cos(a))}" cy="${f1(cy + 103 * Math.sin(a))}" r="1.6"/>`; }
+  for (let k = 0; k < 10; k++){ const a = (k + 0.3) / 10 * 2 * Math.PI; g += `<circle class="${lyc('mus', on)} lyN" cx="${f1(cx + 98 * Math.cos(a))}" cy="${f1(cy + 98 * Math.sin(a))}" r="2.6"/>`; }
+  g += `<path class="${lyc('smq', on)} lyC" d="${ringD(cx, cy, 63, 81)}" fill-rule="evenodd"/>`;
+  for (let k = 0; k < 9; k++){ const a = (k + 0.5) / 9 * 2 * Math.PI; g += `<circle class="${lyc('smq', on)} lyR" cx="${f1(cx + 72 * Math.cos(a))}" cy="${f1(cy + 72 * Math.sin(a))}" r="3.4"/>`; }
+  for (let k = 0; k < 8; k++){ const a = k / 8 * 2 * Math.PI; g += `<circle class="${lyc('smq', on)} lyN" cx="${f1(cx + 66.5 * Math.cos(a))}" cy="${f1(cy + 66.5 * Math.sin(a))}" r="2.2"/>`; }
+  g += `<path class="${lyc('muq', on)} lyMM" d="${ringD(cx, cy, 59, 63)}" fill-rule="evenodd"/><path class="${lyc('muq', on)} lyP" d="${ringD(cx, cy, 44, 59)}" fill-rule="evenodd"/>`;
+  for (let k = 0; k < 14; k++){ const a = k / 14 * 2 * Math.PI, w = 0.1; const P = (r, da) => `${f1(cx + r * Math.cos(a + da))} ${f1(cy + r * Math.sin(a + da))}`;
+    g += `<path class="${lyc('muq', on)} lyV" d="M${P(46, -w)}L${P(24, -w * 0.9)}Q${P(18, 0)} ${P(24, w * 0.9)}L${P(46, w)}Z"/>`; }
+  g += lab(cx - 10, cy - 4, 14, 16, LY.lum) + labR(cx, cy, 34, 246, 16, LY.vil) + labR(cx, cy, 52, 246, 40, LY.muq) + labR(cx, cy, 61, 246, 64, LY.mm)
+    + labR(cx, cy, 76, 246, 88, LY.smq) + labR(cx, cy, 66.5, 246, 112, LY.mei) + labR(cx, cy, 90, 246, 136, LY.circ) + labR(cx, cy, 98, 246, 160, LY.aue)
+    + labR(cx, cy, 104, 246, 186, LY.lon) + labR(cx, cy, 111, 246, 214, LY.ser);
+  return g; }
+function artery(cx, cy, k, on, lab_ = true){
+  const R = r => r * k; let g = '';
+  g += `<path class="${lyc('adv', on)} lyA" d="${ringD(cx, cy, R(78), R(100))}" fill-rule="evenodd"/>`;
+  for (let j = 0; j < 5; j++){ const a = (j + 0.2) / 5 * 2 * Math.PI; g += `<circle class="${lyc('adv', on)} lyR" cx="${f1(cx + R(91) * Math.cos(a))}" cy="${f1(cy + R(91) * Math.sin(a))}" r="${f1(R(3.5))}"/>`; }
+  g += wavyRing(cx, cy, R(77), R(1), 30, lyc('lee', on) + ' lyE');
+  g += `<path class="${lyc('med', on)} lyM" d="${ringD(cx, cy, R(46.5), R(76))}" fill-rule="evenodd"/>`;
+  for (let j = 0; j < 40; j++){ const a = j / 40 * 2 * Math.PI, r = R(52 + (j % 4) * 6); g += `<path class="${lyc('med', on)} lyH" d="M${f1(cx + r * Math.cos(a))} ${f1(cy + r * Math.sin(a))}A${f1(r)} ${f1(r)} 0 0 1 ${f1(cx + r * Math.cos(a + 0.2))} ${f1(cy + r * Math.sin(a + 0.2))}"/>`; }
+  g += wavyRing(cx, cy, R(45.5), R(1.2), 26, lyc('lei', on) + ' lyE');
+  g += `<path class="${lyc('int', on)} lyI" d="${ringD(cx, cy, R(40), R(44.5))}" fill-rule="evenodd"/>`;
+  for (let j = 0; j < 16; j++){ const a = j / 16 * 2 * Math.PI; g += `<ellipse class="${lyc('int', on)} lyN" cx="${f1(cx + R(42.2) * Math.cos(a))}" cy="${f1(cy + R(42.2) * Math.sin(a))}" rx="${f1(R(2.6))}" ry="${f1(R(1))}" transform="rotate(${f1(a / R_ + 90)} ${f1(cx + R(42.2) * Math.cos(a))} ${f1(cy + R(42.2) * Math.sin(a))})"/>`; }
+  return g; }
+const R_ = R;
+function vessel(on){
+  if (on === 'vei'){
+    let g = artery(90, 120, 0.62, 'all');
+    g += `<ellipse class="ly lyA" cx="262" cy="120" rx="88" ry="62"/><ellipse class="ly lyM" cx="262" cy="120" rx="70" ry="44"/><ellipse class="ly lyI" cx="262" cy="120" rx="64" ry="38"/><ellipse class="bc" cx="262" cy="120" rx="62" ry="36"/>`;
+    g += `<path class="ly lyV2" d="M214 104Q246 112 262 132M310 104Q278 112 262 132"/>`;
+    return g + lab(90, 58, 90, 16, LY.art, 'middle') + lab(262, 58, 262, 16, LY.vei, 'middle') + lab(262, 132, 262, 222, LY.val, 'middle') + lab(196, 120, 200, 200, LY.med); }
+  const cx = 140, cy = 120; let g = artery(cx, cy, 1, on);
+  return g + lab(cx - 10, cy - 4, 14, 16, LY.lum) + labR(cx, cy, 42.2, 300, 40, LY.int) + labR(cx, cy, 45.5, 300, 70, LY.lei) + labR(cx, cy, 62, 300, 100, LY.med)
+    + labR(cx, cy, 77, 300, 130, LY.lee) + labR(cx, cy, 90, 300, 162, LY.adv) + lab(cx + 91 * Math.cos(0.2 * 2 * Math.PI), cy + 91 * Math.sin(0.2 * 2 * Math.PI), 300, 200, LY.vv); }
+function skin(on){
+  const x0 = 10, x1 = 240, yb = x => 100 + 9 * Math.sin((x - 10) / 18);
+  const band = (fa, fb, cls) => { let d = ''; for (let x = x0; x <= x1; x += 5) d += (x === x0 ? 'M' : 'L') + x + ' ' + f1(fa(x)); for (let x = x1; x >= x0; x -= 5) d += 'L' + x + ' ' + f1(fb(x)); return `<path class="${cls}" d="${d}Z"/>`; };
+  const k = (a, b) => x => a + (b - a) * 0, c = y => () => y;
+  let g = '';
+  g += band(c(176), c(232), lyc('hyp', on) + ' lyF');
+  for (let x = 22; x < x1; x += 22) for (const y of [190, 214]) g += `<circle class="${lyc('hyp', on)} lyFc" cx="${x + (y > 200 ? 11 : 0)}" cy="${y}" r="10"/>`;
+  g += band(yb, c(176), lyc('der', on) + ' lyC');
+  for (let x = 10 + 18 * 1.5 * Math.PI; x < x1; x += 18 * 2 * Math.PI) g += `<path class="${lyc('der', on)} lyR2" d="M${f1(x - 5)} 130V${f1(yb(x) + 4)}Q${f1(x)} ${f1(yb(x) - 4)} ${f1(x + 5)} ${f1(yb(x) + 4)}V130"/>`;
+  g += `<path class="${lyc('der', on)} lyG" d="M200 200c-12 0-12 -10 0 -10s12 -10 0 -10 -12 -10 0 -10V150Q196 120 204 104"/>`;
+  g += band(x => yb(x) - 9, yb, lyc('bas', on) + ' lyB');
+  for (let x = x0 + 4; x < x1; x += 7) g += `<ellipse class="${lyc('bas', on)} lyN" cx="${x}" cy="${f1(yb(x) - 4.5)}" rx="2" ry="3"/>`;
+  g += band(c(54), x => yb(x) - 9, lyc('epi', on) + ' lyS2');
+  for (let x = x0 + 8; x < x1; x += 14) for (let y = 62; y < 92; y += 12) if (y < yb(x) - 12) g += `<circle class="${lyc('epi', on)} lyS3" cx="${x + (y % 24 ? 7 : 0)}" cy="${y}" r="5.5"/>`;
+  g += band(c(42), c(54), lyc('gra', on) + ' lyGr');
+  for (let x = x0 + 8; x < x1; x += 16) g += `<ellipse class="${lyc('gra', on)} lyS3" cx="${x}" cy="48" rx="7" ry="3"/><circle class="${lyc('gra', on)} lyK" cx="${x - 2}" cy="48" r="1"/><circle class="${lyc('gra', on)} lyK" cx="${x + 3}" cy="47" r="1"/>`;
+  g += band(c(36), c(42), lyc('cla', on) + ' lyL');
+  g += band(c(12), c(36), lyc('cor', on) + ' lyK2');
+  for (let y = 15; y < 36; y += 4) g += `<path class="${lyc('cor', on)} lyH" d="M${x0 + (y % 8 ? 4 : 12)} ${y}H${x1 - 6}" stroke-dasharray="${18} ${4}"/>`;
+  g += `<path class="ly lyG" d="M204 104Q212 80 200 60Q190 40 204 12"/>`;
+  return g + lab(x1, 24, 252, 20, LY.cor, 'start') + lab(x1, 39, 252, 42, LY.cla, 'start') + lab(x1, 48, 252, 62, LY.gra, 'start') + lab(x1, 74, 252, 84, LY.epi, 'start')
+    + lab(x1, yb(x1) - 4, 252, 106, LY.bas, 'start') + lab(x1, 140, 252, 136, LY.der, 'start') + lab(10 + 18 * 1.5 * Math.PI, 112, 70, 150, LY.pap) + lab(200, 186, 252, 170, LY.sud, 'start') + lab(x1, 205, 252, 206, LY.hyp, 'start'); }
+// label for a ring of radius r: the leader starts on the right side of the ring at the label's height (no crossing lines)
+const labR = (cx, cy, r, tx, ty, t) => { const dy = Math.max(-0.85 * r, Math.min(0.85 * r, ty - cy)); return lab(cx + Math.sqrt(r * r - dy * dy), cy + dy, tx, ty, t); };
+const lay = (fn, ids) => Object.fromEntries(ids.map(i => [i, () => fn(i)]));
+const LAYERS = {gitwall: lay(gitwall, ['all', 'muq', 'smq', 'mus', 'ser']), vessel: lay(vessel, ['all', 'int', 'lei', 'med', 'lee', 'adv', 'vei']), skin: lay(skin, ['all', 'hyp', 'der', 'bas', 'epi', 'gra', 'cla', 'cor'])};
+const DRAW = {mitosis: DIV, meiosis: MEI, embryo: EMB, ...LAYERS};
 
 const svgOf = (set, id, opt = {}) => { const f = DRAW[set]?.[id]; if (!f) return '';
   return `<svg viewBox="0 0 ${W} ${H}" class="stsvg${opt.nolab ? ' nolab' : ''}" role="img" aria-label="${esc(opt.aria || '')}">${f()}</svg>`; };
