@@ -383,6 +383,7 @@ function mount(el, block, lang){
     for (const s of ss.filter(s => s.cls)) leg.push(`<span><i class="sw ${s.cls}"></i>${esc(tr(s.label, LANG))}</span>`);
     if (ref) leg.push(`<span><i class="sw ref"></i>${esc(tr(m.refLabel || UI.start, LANG))}</span>`);
     el.querySelector('.gleg').innerHTML = leg.join('');
+    if (m.extra) m.extra(p, el.querySelector('.gext'), LANG);   // optional drawing under the graph (e.g. a molecule)
     el.querySelector('.gread').innerHTML = (m.read ? m.read(p) : []).map(([k, v]) => `<div><span>${esc(tr(k, LANG))}</span><b>${esc(v)}</b></div>`).join('');
     for (const pr of m.params) if (!pr.opts){ const o = el.querySelector(`output[data-k="${pr.k}"]`); if (o) o.textContent = pVal(pr, p[pr.k]); }
   };
@@ -390,8 +391,8 @@ function mount(el, block, lang){
     ? `<div class="gc"><span class="gcl">${esc(tr(pr.label, LANG))}</span><div class="seg gseg">${pr.opts.map(([v, lb]) => `<button type="button" data-k="${pr.k}" data-v="${esc(v)}" class="${p[pr.k] === v ? 'on' : ''}">${esc(tr(lb, LANG))}</button>`).join('')}</div></div>`
     : `<label class="gc"><span class="gcl">${esc(tr(pr.label, LANG))} <output data-k="${pr.k}">${esc(pVal(pr, p[pr.k]))}</output></span><input type="range" data-k="${pr.k}" min="${pr.min}" max="${pr.max}" step="${pr.step}" value="${p[pr.k]}" aria-label="${esc(tr(pr.label, LANG))}"></label>`).join('');
   const build = () => {
-    el.innerHTML = `<div class="gsvg"></div><div class="gleg"></div><div class="gread"></div><div class="gctl">${controls()}</div>
-      <div class="grow"><button type="button" class="btn gres">${esc(tr(UI.reset, LANG))}</button><span class="small muted">${esc(tr(UI.hint, LANG))}</span></div>
+    el.innerHTML = `<div class="gsvg"></div><div class="gleg"></div>${m.extra ? '<div class="gext"></div>' : ''}<div class="gread"></div><div class="gctl">${controls()}</div>
+      <div class="grow"><button type="button" class="btn gres">${esc(tr(UI.reset, LANG))}</button>${m.noHint ? '' : `<span class="small muted">${esc(tr(UI.hint, LANG))}</span>`}</div>
       <p class="cap">${esc(tr(block.caption || m.cap, LANG))}${m.simple ? ` <span class="gsim">${esc(tr(UI.simple, LANG))}</span>` : ''}</p>`;
     for (const inp of el.querySelectorAll('input[type=range]')) inp.oninput = () => { p[inp.dataset.k] = +inp.value; draw(); };
     for (const b of el.querySelectorAll('.gseg button')) b.onclick = () => { p[b.dataset.k] = b.dataset.v; build(); };
@@ -401,5 +402,5 @@ function mount(el, block, lang){
   build();
 }
 
-window.LGraph = {models: M, mount, title: (model, lang) => tr(M[model]?.title, lang)};
+window.LGraph = {models: M, mount, title: (model, lang) => tr(M[model]?.title, lang), lang: () => LANG, nf: (x, d) => nf(x, d), tr};
 })();

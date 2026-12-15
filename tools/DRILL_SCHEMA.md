@@ -91,3 +91,8 @@ The app names up to 4 structures; every labelled place is a dot to tap.
 ## Plate routes (`content/plate_routes.json`)
 Keyed by plate file (`assets/plates/<name>.svg`): `{"title": {fr,en,de}, "steps": [{"k": pin key, "t": {fr,en,de}}]}`.
 The build copies the route onto every `plate` block that uses that file (steps whose pin is missing on a plate are dropped).
+
+## Generated molecule questions (don't write these by hand)
+Besides "which molecule is this?" (`<doc>-mol-<hash>`), `tools/build.py` adds, as `type: "mol"` items:
+- `<doc>-molc-<hash>`: "which family?" for the sets `aa20` and `bases` (`pick: "f"`);
+- `fiche-3-les-acides-amines-aach-<aa>-<ph>`: net charge at pH 1, 7.4 and 13 (`pick: "q"`), from the pK table in `tools/aa_species.py`.

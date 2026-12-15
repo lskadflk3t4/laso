@@ -8,7 +8,7 @@ LANGS = ("fr", "en", "de")
 CALLOUTS = {"key", "trap", "tip", "mnemonic", "exam", "erratum"}
 VISUAL = {"table", "formula", "flow", "cycle", "tree", "timeline", "scale", "svg", "graph", "plate", "mol"}
 # interactive graph models implemented in assets/graphs.js (keep in sync)
-GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk"}
+GRAPH_MODELS = {"mm", "lb", "o2", "starling", "pv", "decay", "att", "titr", "ion", "pk", "dr", "ghk", "aaph"}
 BAD_SVG = re.compile(r"<\s*(script|image|foreignObject|iframe|a\b)|on\w+\s*=|href\s*=|url\(", re.I)
 
 

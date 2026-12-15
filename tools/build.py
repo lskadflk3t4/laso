@@ -176,6 +176,85 @@ def mol_items(d):
     return out
 
 
+MOLCLS_ASK = {"fr": "À quelle famille appartient cette molécule ?", "en": "Which family does this molecule belong to?", "de": "Zu welcher Gruppe gehört dieses Molekül?"}
+MOLCLS_SETS = {"aa20", "bases"}   # sets whose groups are real families (not worked examples)
+MOLCLS_EXPL = {"fr": "{} : {}.", "en": "{}: {}.", "de": "{}: {}."}
+
+
+def molclass_items(d):
+    """'Which family?' questions for the molecule sets whose groups are families (20 amino acids, purines/pyrimidines):
+    the drawing, the right group and up to 3 other groups of the same set."""
+    import random
+    L = d.get("lesson")
+    if not L:
+        return []
+    out = []
+    for si, s in enumerate(L["sections"]):
+        for b in s["blocks"]:
+            if b.get("t") != "mol":
+                continue
+            grps = [(gi, g) for gi, g in enumerate(b["groups"]) if g.get("label")]
+            if b.get("set") not in MOLCLS_SETS or len(grps) < 2 or len(grps) != len(b["groups"]):
+                continue
+            for gi, g in grps:
+                for m in g["mols"]:
+                    if "smiles" not in m:
+                        continue
+                    iid = f'{d["id"]}-molc-{hashlib.sha1((b.get("set", "") + m["name"]["fr"]).encode("utf-8")).hexdigest()[:6]}'
+                    rnd = random.Random(iid)
+                    others = [x for x in grps if x[0] != gi]; rnd.shuffle(others)
+                    opts = [g["label"]] + [x[1]["label"] for x in others[:3]]
+                    out.append({"id": iid, "chapter": s["title"], "type": "mol", "level": 1, "source": "gen", "prompt": MOLCLS_ASK, "pick": "f",
+                                "mol": {"smiles": m["smiles"]}, "options": opts, "answer": 0,
+                                "explain": {l: MOLCLS_EXPL[l].format(m["name"][l], g["label"][l]) for l in LANGS}})
+    return out
+
+
+AACH_DOC, AACH_SEC = "fiche-3-les-acides-amines", 13
+AACH_ASK = {"fr": "Quelle est la charge nette de cet acide aminé à pH {} ?", "en": "What is the net charge of this amino acid at pH {}?", "de": "Welche Nettoladung trägt diese Aminosäure bei pH {}?"}
+AACH_GRP = {"c": "α-COOH", "a": "α-NH₃⁺"}
+
+
+def aa_charge_items(d):
+    """'Net charge at pH 1 / 7.4 / 13' for the 20 amino acids, with the pK values of the aaph widget
+    (tools/aa_species.py). Skipped when the charge is not clearly an integer at that pH (within 0.15)."""
+    if d["id"] != AACH_DOC or not d.get("lesson"):
+        return []
+    from aa_species import AA, SIDE_LABEL
+    from molecules_spec import AMINO
+    names = {m["name"]["en"].split("(")[1][:3]: m for g in AMINO["groups"] for m in g["mols"]}
+    chap = d["lesson"]["sections"][AACH_SEC]["title"]
+    fr_n = lambda x, l: (f"{x:g}" if l == "en" else f"{x:g}".replace(".", ","))
+    sg = lambda q: "+" + str(q) if q > 0 else ("−" + str(-q) if q < 0 else "0")
+    out = []
+    for code, (tpl, pc, pa, side) in AA.items():
+        groups = [("c", pc, True), ("a", pa, False)] + ([("r", side[1], side[2])] if side else [])
+        for ph in (1.0, 7.4, 13.0):
+            net = sum((1 / (1 + 10 ** (ph - pk))) - (1 if acid else 0) for _, pk, acid in groups)
+            q = round(net)
+            if abs(net - q) > 0.15:
+                continue
+            iid = f"{AACH_DOC}-aach-{code.lower()}-{str(ph).replace('.', '')}"
+            wrong = [w for w in sorted({-2, -1, 0, 1, 2} - {q}, key=lambda w: (abs(w - q), w))][:3]
+            m = names[code]
+            def why(l):
+                parts = []
+                for g, pk, acid in sorted(groups, key=lambda x: x[1]):
+                    lab = AACH_GRP.get(g) or SIDE_LABEL[side[0]][l]
+                    prot = ph < pk
+                    st = {"fr": ("protoné" if prot else "déprotoné"), "en": ("protonated" if prot else "deprotonated"), "de": ("protoniert" if prot else "deprotoniert")}[l]
+                    ch = (0 if acid else 1) if prot else (-1 if acid else 0)
+                    parts.append(f"{lab} (pKa {fr_n(pk, l)}) {st} → {sg(ch)}")
+                head = {"fr": f"À pH {fr_n(ph, l)} : ", "en": f"At pH {fr_n(ph, l)}: ", "de": f"Bei pH {fr_n(ph, l)}: "}[l]
+                tail = {"fr": f". Charge nette {sg(q)}. Règle : un groupe est protoné quand pH < pKa.", "en": f". Net charge {sg(q)}. Rule: a group is protonated when pH < pKa.", "de": f". Nettoladung {sg(q)}. Regel: Eine Gruppe ist protoniert, wenn pH < pKa."}[l]
+                return head + " ; ".join(parts) + tail if l == "fr" else head + "; ".join(parts) + tail
+            out.append({"id": iid, "chapter": chap, "type": "mol", "level": 2, "source": "gen", "pick": "q",
+                        "prompt": {l: m["name"][l] + " — " + AACH_ASK[l].format(fr_n(ph, l)) for l in LANGS},
+                        "mol": {"smiles": m["smiles"]}, "options": [{l: sg(x) for l in LANGS} for x in [q] + wrong], "answer": 0,
+                        "explain": {l: why(l) for l in LANGS}})
+    return out
+
+
 # QCM options whose meaning depends on the others ("aucune des propositions", "A et B") keep their order;
 # all other QCMs are shown with shuffled options. Letters are upper case on purpose (not "a et b" constants).
 NO_SHUFFLE = re.compile(r"(?i:aucune des (?:propositions|réponses|affirmations)|aucune (?:proposition|réponse|affirmation)\b|toutes les (?:propositions|réponses|affirmations)"
@@ -256,7 +335,7 @@ def main():
     for d in docs:
         n_route += attach_routes(d, routes)
         spots = spot_items(d); n_spot += len(spots)
-        gen = label_items(d) + mol_items(d) + spots
+        gen = label_items(d) + mol_items(d) + molclass_items(d) + aa_charge_items(d) + spots
         for it in gen:
             if it["id"] in seen: sys.exit(f"duplicate item id {it['id']}")
             seen.add(it["id"])
@@ -311,7 +390,7 @@ def main():
         json.dump([map_terms(d, lang) for d in docs], open(os.path.join(out, f"mapterms-{lang}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
     # service worker: precache everything the app needs offline
-    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
+    files = ["./", "index.html", "manifest.webmanifest", "assets/app.css", "assets/graphs.js", "assets/mol.js", "assets/aaph.js", "assets/app.js", "assets/vendor/smiles-drawer.min.js"]
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "fonts", "*.woff2")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "icons", "*.png")))
     files += sorted(os.path.relpath(p, ROOT) for p in glob.glob(os.path.join(ROOT, "assets", "plates", "*.svg")))
