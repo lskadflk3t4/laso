@@ -11,7 +11,7 @@ Two kinds of work:
 
 Status: ☐ not started · ☑ done
 
-## Plain-language introductions: 189 of 271 chapters
+## Plain-language introductions: 217 of 273 chapters
 
 | | Subject | Chapters | Done |
 |---|---|---|---|
@@ -21,11 +21,11 @@ Status: ☐ not started · ☑ done
 | ☑ | biochimie, book units | 25 | 25 |
 | ☑ | microbiologie (new) | 4 | 4 |
 | ☑ | biocell | 30 | 30 |
-| ☑ | histologie, embryologie | 10 | 10 |
+| ☑ | histologie, embryologie | 12 | 12 |
 | ☑ | anatomie | 29 | 29 |
 | ☑ | physique | 42 | 42 |
 | ☑ | biostatistiques, complement chapters | 2 | 2 |
-| ☐ | physiologie | 51 | 0 |
+| ◐ | physiologie | 51 | 26 |
 | ☐ | pharma, shs, méthodo, biostat | 31 | 0 |
 
 ## Complement chapters
@@ -43,8 +43,8 @@ Status: ☐ not started · ☑ done
 | ☑ | 5 | Chimie générale — Cinétique chimique et oxydoréduction (26 questions, 7 calculations with fresh numbers, + 1 diagram) | chimie |
 | ☑ | 6 | Biostatistiques 1 — Statistique descriptive et probabilités (25 questions, 7 calculations with fresh numbers, + 1 diagram) | biostat |
 | ☑ | 6 | Biostatistiques 2 — Estimation, tests statistiques et mesures d'association (25 questions, 8 calculations with fresh numbers, + 1 diagram) | biostat |
-| ☐ | 7 | Histologie — tissus musculaires et tissu nerveux | histologie |
-| ☐ | 7 | Histologie — cartilage, os, sang et hématopoïèse | histologie |
+| ☑ | 7 | Histologie — tissus musculaires et tissu nerveux | histologie |
+| ☑ | 7 | Histologie — cartilage, os, sang et hématopoïèse | histologie |
 | ☐ | 8 | Embryologie — 2e à 4e semaines | embryologie |
 | ☐ | 8 | Embryologie — organogenèse et tératologie | embryologie |
 | ☐ | 9 | Pharmacie — pharmacocinétique (ADME) | pharma |
