@@ -11,7 +11,7 @@ Two kinds of work:
 
 Status: ☐ not started · ☑ done
 
-## Plain-language introductions: 145 of 269 chapters
+## Plain-language introductions: 189 of 271 chapters
 
 | | Subject | Chapters | Done |
 |---|---|---|---|
@@ -23,7 +23,8 @@ Status: ☐ not started · ☑ done
 | ☑ | biocell | 30 | 30 |
 | ☑ | histologie, embryologie | 10 | 10 |
 | ☑ | anatomie | 29 | 29 |
-| ☐ | physique | 42 | 0 |
+| ☑ | physique | 42 | 42 |
+| ☑ | biostatistiques, complement chapters | 2 | 2 |
 | ☐ | physiologie | 51 | 0 |
 | ☐ | pharma, shs, méthodo, biostat | 31 | 0 |
 
@@ -40,8 +41,8 @@ Status: ☐ not started · ☑ done
 | ☑ | 4 | Immunologie — immunité innée et adaptative (25 questions + 1 diagram) | microbio |
 | ☑ | 5 | Chimie organique — Mécanismes réactionnels (SN1/SN2, E1/E2, additions, SEAr; 25 questions + 1 diagram) | chimie |
 | ☑ | 5 | Chimie générale — Cinétique chimique et oxydoréduction (26 questions, 7 calculations with fresh numbers, + 1 diagram) | chimie |
-| ☐ | 6 | Biostatistiques 1 — statistique descriptive et probabilités (course chapter) | biostat |
-| ☐ | 6 | Biostatistiques 2 — tests statistiques, intervalles de confiance | biostat |
+| ☑ | 6 | Biostatistiques 1 — Statistique descriptive et probabilités (25 questions, 7 calculations with fresh numbers, + 1 diagram) | biostat |
+| ☑ | 6 | Biostatistiques 2 — Estimation, tests statistiques et mesures d'association (25 questions, 8 calculations with fresh numbers, + 1 diagram) | biostat |
 | ☐ | 7 | Histologie — tissus musculaires et tissu nerveux | histologie |
 | ☐ | 7 | Histologie — cartilage, os, sang et hématopoïèse | histologie |
 | ☐ | 8 | Embryologie — 2e à 4e semaines | embryologie |

@@ -1,0 +1,2567 @@
+{
+ "id": "biostat-c2-estimation-et-tests",
+ "file": "Compléments LASO — Biostatistiques 2 — Estimation, tests statistiques et mesures d'association",
+ "collection": "livres",
+ "book": {
+  "id": "laso",
+  "title": "Compléments LASO",
+  "n": 11
+ },
+ "subject": "biostat",
+ "kind": "livre",
+ "title": {
+  "fr": "Biostatistiques 2 — Estimation, tests statistiques et mesures d'association",
+  "en": "Biostatistics 2 — Estimation, statistical tests and measures of association",
+  "de": "Biostatistik 2 — Schätzung, statistische Tests und Assoziationsmaße"
+ },
+ "keypoints": [
+  {
+   "fr": "Erreur standard = s / √n : précision de la moyenne ; elle diminue quand n augmente.",
+   "en": "Standard error = s / √n: precision of the mean; it decreases as n increases.",
+   "de": "Standardfehler = s / √n: Genauigkeit des Mittelwerts; er sinkt, wenn n wächst."
+  },
+  {
+   "fr": "IC 95 % d'une moyenne : m ± 1,96 s/√n ; d'une proportion : p ± 1,96 √(p(1 − p)/n).",
+   "en": "95 % CI of a mean: m ± 1.96 s/√n; of a proportion: p ± 1.96 √(p(1 − p)/n).",
+   "de": "95-%-KI eines Mittelwerts: m ± 1,96 s/√n; eines Anteils: p ± 1,96 √(p(1 − p)/n)."
+  },
+  {
+   "fr": "H₀ : pas de différence. On la rejette si p < α (5 % en général).",
+   "en": "H₀: no difference. It is rejected if p < α (usually 5 %).",
+   "de": "H₀: kein Unterschied. Sie wird abgelehnt, wenn p < α (meist 5 %)."
+  },
+  {
+   "fr": "p = probabilité d'un résultat au moins aussi extrême si H₀ est vraie ; ce n'est pas la probabilité de H₀.",
+   "en": "p = probability of a result at least as extreme if H₀ is true; it is not the probability of H₀.",
+   "de": "p = Wahrscheinlichkeit eines mindestens so extremen Ergebnisses, wenn H₀ wahr ist; nicht die Wahrscheinlichkeit von H₀."
+  },
+  {
+   "fr": "Ne pas rejeter H₀ n'est pas l'accepter.",
+   "en": "Not rejecting H₀ is not accepting it.",
+   "de": "H₀ nicht abzulehnen heißt nicht, sie anzunehmen."
+  },
+  {
+   "fr": "α : faux positif. β : faux négatif. Puissance = 1 − β, augmente avec n.",
+   "en": "α: false positive. β: false negative. Power = 1 − β, increases with n.",
+   "de": "α: falsch positiv. β: falsch negativ. Power = 1 − β, steigt mit n."
+  },
+  {
+   "fr": "Significatif ne veut pas dire cliniquement important.",
+   "en": "Significant does not mean clinically important.",
+   "de": "Signifikant heißt nicht klinisch bedeutsam."
+  },
+  {
+   "fr": "Deux moyennes : Student. Plus de deux : ANOVA. Proportions : χ² (Fisher si petits effectifs). Deux quantitatives : corrélation.",
+   "en": "Two means: Student. More than two: ANOVA. Proportions: χ² (Fisher for small counts). Two quantitative variables: correlation.",
+   "de": "Zwei Mittelwerte: Student. Mehr als zwei: ANOVA. Anteile: χ² (Fisher bei kleinen Häufigkeiten). Zwei quantitative Variablen: Korrelation."
+  },
+  {
+   "fr": "χ² : ddl = (L − 1)(C − 1) ; effectifs théoriques ≥ 5.",
+   "en": "χ²: df = (L − 1)(C − 1); expected counts ≥ 5.",
+   "de": "χ²: FG = (L − 1)(C − 1); erwartete Häufigkeiten ≥ 5."
+  },
+  {
+   "fr": "Corrélation n'est pas causalité.",
+   "en": "Correlation is not causation.",
+   "de": "Korrelation ist nicht Kausalität."
+  },
+  {
+   "fr": "RR : cohorte. OR = ad/bc : cas-témoins. NNT = 1 / réduction absolue du risque. Valeur neutre d'un rapport : 1.",
+   "en": "RR: cohort. OR = ad/bc: case-control. NNT = 1 / absolute risk reduction. Neutral value of a ratio: 1.",
+   "de": "RR: Kohorte. OR = ad/bc: Fall-Kontroll. NNT = 1 / absolute Risikoreduktion. Neutraler Wert eines Verhältnisses: 1."
+  }
+ ],
+ "lesson": {
+  "file": "Compléments LASO — Biostatistiques 2 — Estimation, tests statistiques et mesures d'association",
+  "title": {
+   "fr": "Biostatistiques 2 — Estimation, tests statistiques et mesures d'association",
+   "en": "Biostatistics 2 — Estimation, statistical tests and measures of association",
+   "de": "Biostatistik 2 — Schätzung, statistische Tests und Assoziationsmaße"
+  },
+  "intro": {
+   "fr": "Ce chapitre explique comment passer de l'échantillon à la population : erreur standard, intervalle de confiance, principe des tests, risques α et β, choix du test, puis corrélation, risque relatif, odds ratio et nombre de sujets à traiter. C'est un complément rédigé par LASO, sans document de cours correspondant.",
+   "en": "This chapter explains how to go from sample to population: standard error, confidence interval, principle of tests, α and β risks, choice of test, then correlation, relative risk, odds ratio and number needed to treat. It is a supplement written by LASO, with no matching course document.",
+   "de": "Dieses Kapitel erklärt den Schluss von der Stichprobe auf die Grundgesamtheit: Standardfehler, Konfidenzintervall, Testprinzip, α- und β-Risiko, Testwahl, dann Korrelation, relatives Risiko, Odds Ratio und Number needed to treat. Es ist eine von LASO verfasste Ergänzung ohne entsprechendes Kursdokument."
+  },
+  "simple": [
+   {
+    "fr": "Lance une pièce dix fois : tu n'obtiendras pas toujours cinq piles. Le hasard fait varier les résultats, même quand rien n'a changé. En médecine c'est pareil : deux groupes de patients ne donnent jamais exactement le même résultat. La question est donc toujours : la différence que je vois est-elle réelle, ou est-ce juste le hasard ?",
+    "en": "Toss a coin ten times: you will not always get five heads. Chance makes results vary even when nothing has changed. It is the same in medicine: two groups of patients never give exactly the same result. So the question is always: is the difference I see real, or is it just chance?",
+    "de": "Wirf eine Münze zehnmal: Du erhältst nicht immer fünfmal Kopf. Der Zufall lässt Ergebnisse schwanken, auch wenn sich nichts geändert hat. In der Medizin ist es ebenso: Zwei Patientengruppen liefern nie genau dasselbe Ergebnis. Die Frage lautet also immer: Ist der Unterschied, den ich sehe, echt oder nur Zufall?"
+   },
+   {
+    "fr": "Un test statistique fonctionne comme un procès. On part du principe que l'accusé est innocent, c'est-à-dire qu'il n'y a pas de différence. On ne le déclare coupable que si les preuves sont très fortes. Le tribunal peut se tromper dans les deux sens : condamner un innocent ou relâcher un coupable.",
+    "en": "A statistical test works like a trial. The starting principle is that the accused is innocent, that is, there is no difference. He is found guilty only if the evidence is very strong. The court can be wrong both ways: convicting an innocent person or releasing a guilty one.",
+    "de": "Ein statistischer Test funktioniert wie ein Prozess. Man geht davon aus, dass der Angeklagte unschuldig ist, also kein Unterschied besteht. Schuldig gesprochen wird er nur bei sehr starken Beweisen. Das Gericht kann sich in beide Richtungen irren: einen Unschuldigen verurteilen oder einen Schuldigen freilassen."
+   },
+   {
+    "fr": "L'intervalle de confiance, lui, est la marge d'erreur d'un sondage : au lieu de dire « 20 % », on dit « entre 16 et 24 % ». Plus on interroge de monde, plus la marge se resserre.",
+    "en": "The confidence interval is the margin of error of a survey: instead of saying '20 %' you say 'between 16 and 24 %'. The more people are asked, the tighter the margin.",
+    "de": "Das Konfidenzintervall ist die Fehlermarge einer Umfrage: Statt „20 %“ sagt man „zwischen 16 und 24 %“. Je mehr Menschen man befragt, desto enger wird die Marge."
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "fr": "Fluctuation d'échantillonnage et erreur standard",
+     "en": "Sampling fluctuation and standard error",
+     "de": "Stichprobenschwankung und Standardfehler"
+    },
+    "blocks": [
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Ce chapitre est un complément rédigé par LASO à partir des connaissances classiques de première année (niveau PASS/LAS). Il ne vient d'aucun de tes documents de cours : si ton enseignant donne une définition ou un chiffre différent, c'est sa version qui compte à l'examen.",
+       "en": "This chapter is a supplement written by LASO from standard first-year knowledge (PASS/LAS level). It does not come from any of your course documents: if your teacher gives a different definition or figure, their version is the one that counts in the exam.",
+       "de": "Dieses Kapitel ist eine Ergänzung, die LASO aus dem Standardwissen des ersten Studienjahres (Niveau PASS/LAS) verfasst hat. Es stammt aus keinem deiner Kursdokumente: Wenn deine Lehrperson eine andere Definition oder Zahl nennt, zählt in der Prüfung ihre Fassung."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Si l'on tire deux échantillons dans la même population, on n'obtient pas exactement la même moyenne. Cette variation due au hasard du tirage s'appelle la fluctuation d'échantillonnage. Toute la statistique inférentielle consiste à en tenir compte avant de conclure.",
+       "en": "If two samples are drawn from the same population, exactly the same mean is not obtained. This variation due to the chance of sampling is called sampling fluctuation. All inferential statistics consists in allowing for it before concluding.",
+       "de": "Zieht man zwei Stichproben aus derselben Grundgesamtheit, erhält man nicht genau denselben Mittelwert. Diese zufallsbedingte Schwankung heißt Stichprobenschwankung. Die gesamte schließende Statistik besteht darin, sie zu berücksichtigen, bevor man Schlüsse zieht."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "ES = s / √n",
+      "where": [
+       {
+        "sym": "ES",
+        "text": {
+         "fr": "erreur standard de la moyenne : écart-type des moyennes que l'on obtiendrait en répétant l'échantillonnage",
+         "en": "standard error of the mean: standard deviation of the means that repeated sampling would give",
+         "de": "Standardfehler des Mittelwerts: Standardabweichung der Mittelwerte bei wiederholter Stichprobenziehung"
+        }
+       },
+       {
+        "sym": "s",
+        "text": {
+         "fr": "écart-type de l'échantillon",
+         "en": "sample standard deviation",
+         "de": "Standardabweichung der Stichprobe"
+        }
+       },
+       {
+        "sym": "n",
+        "text": {
+         "fr": "taille de l'échantillon",
+         "en": "sample size",
+         "de": "Stichprobenumfang"
+        }
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Écart-type s",
+        "en": "Standard deviation s",
+        "de": "Standardabweichung s"
+       },
+       {
+        "fr": "Erreur standard ES",
+        "en": "Standard error SE",
+        "de": "Standardfehler SE"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Ce qu'il mesure",
+         "en": "What it measures",
+         "de": "Was er misst"
+        },
+        {
+         "fr": "La dispersion des individus",
+         "en": "The spread of individuals",
+         "de": "Die Streuung der Individuen"
+        },
+        {
+         "fr": "La précision de la moyenne estimée",
+         "en": "The precision of the estimated mean",
+         "de": "Die Genauigkeit des geschätzten Mittelwerts"
+        }
+       ],
+       [
+        {
+         "fr": "Quand n augmente",
+         "en": "As n increases",
+         "de": "Wenn n wächst"
+        },
+        {
+         "fr": "Reste à peu près stable",
+         "en": "Stays roughly stable",
+         "de": "Bleibt etwa gleich"
+        },
+        {
+         "fr": "Diminue",
+         "en": "Decreases",
+         "de": "Nimmt ab"
+        }
+       ],
+       [
+        {
+         "fr": "Sert à",
+         "en": "Used to",
+         "de": "Dient dazu"
+        },
+        {
+         "fr": "Décrire l'échantillon",
+         "en": "Describe the sample",
+         "de": "Die Stichprobe zu beschreiben"
+        },
+        {
+         "fr": "Construire un intervalle de confiance, faire un test",
+         "en": "Build a confidence interval, perform a test",
+         "de": "Ein Konfidenzintervall zu bilden, einen Test durchzuführen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Théorème central limite : quelle que soit la forme de la distribution dans la population, la moyenne d'un échantillon assez grand (n ≥ 30 en pratique) suit à peu près une loi normale. C'est ce qui autorise à utiliser 1,96 presque partout.",
+       "en": "Central limit theorem: whatever the shape of the distribution in the population, the mean of a large enough sample (n ≥ 30 in practice) roughly follows a normal distribution. This is what allows 1.96 to be used almost everywhere.",
+       "de": "Zentraler Grenzwertsatz: Unabhängig von der Form der Verteilung in der Grundgesamtheit ist der Mittelwert einer ausreichend großen Stichprobe (praktisch n ≥ 30) annähernd normalverteilt. Das erlaubt es, fast überall 1,96 zu verwenden."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Erreur standard pour un écart-type de 20, selon n",
+       "en": "Standard error for a standard deviation of 20, by n",
+       "de": "Standardfehler bei einer Standardabweichung von 20, je nach n"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "n = 25",
+         "en": "n = 25",
+         "de": "n = 25"
+        },
+        "value": 4,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "n = 100",
+         "en": "n = 100",
+         "de": "n = 100"
+        },
+        "value": 2,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "n = 400",
+         "en": "n = 400",
+         "de": "n = 400"
+        },
+        "value": 1,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "n = 1 600",
+         "en": "n = 1 600",
+         "de": "n = 1 600"
+        },
+        "value": 0.5,
+        "unit": ""
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Pour diviser l'erreur standard par 2, il faut multiplier la taille de l'échantillon par 4, et non par 2, à cause de la racine carrée.",
+       "en": "To halve the standard error the sample size must be multiplied by 4, not 2, because of the square root.",
+       "de": "Um den Standardfehler zu halbieren, muss man den Stichprobenumfang vervierfachen, nicht verdoppeln, wegen der Wurzel."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L'intervalle de confiance",
+     "en": "The confidence interval",
+     "de": "Das Konfidenzintervall"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une estimation seule, comme « la moyenne vaut 120 », ne dit rien de sa fiabilité. L'intervalle de confiance donne une fourchette autour de l'estimation : un intervalle qui a 95 % de chances de contenir la vraie valeur de la population.",
+       "en": "An estimate alone, such as 'the mean is 120', says nothing about its reliability. The confidence interval gives a range around the estimate: an interval with a 95 % chance of containing the true population value.",
+       "de": "Ein Schätzwert allein, etwa „der Mittelwert beträgt 120“, sagt nichts über seine Verlässlichkeit. Das Konfidenzintervall gibt einen Bereich um den Schätzwert an: ein Intervall, das mit 95 % Wahrscheinlichkeit den wahren Wert der Grundgesamtheit enthält."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "IC₉₅ = m ± 1,96 × s / √n",
+      "where": [
+       {
+        "sym": "m",
+        "text": {
+         "fr": "moyenne observée",
+         "en": "observed mean",
+         "de": "beobachteter Mittelwert"
+        }
+       },
+       {
+        "sym": "s / √n",
+        "text": {
+         "fr": "erreur standard",
+         "en": "standard error",
+         "de": "Standardfehler"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Valable pour un grand échantillon (n ≥ 30).",
+       "en": "Valid for a large sample (n ≥ 30).",
+       "de": "Gilt für eine große Stichprobe (n ≥ 30)."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "IC₉₅ = p ± 1,96 × √( p (1 − p) / n )",
+      "where": [
+       {
+        "sym": "p",
+        "text": {
+         "fr": "proportion observée, entre 0 et 1",
+         "en": "observed proportion, between 0 and 1",
+         "de": "beobachteter Anteil, zwischen 0 und 1"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Valable si np et n(1 − p) sont au moins égaux à 5.",
+       "en": "Valid if np and n(1 − p) are at least 5.",
+       "de": "Gilt, wenn np und n(1 − p) mindestens 5 betragen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Pour rétrécir l'intervalle",
+        "en": "To narrow the interval",
+        "de": "Um das Intervall zu verengen"
+       },
+       {
+        "fr": "Effet",
+        "en": "Effect",
+        "de": "Wirkung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Augmenter n",
+         "en": "Increase n",
+         "de": "n vergrößern"
+        },
+        {
+         "fr": "L'intervalle rétrécit comme 1/√n",
+         "en": "The interval narrows as 1/√n",
+         "de": "Das Intervall verengt sich wie 1/√n"
+        }
+       ],
+       [
+        {
+         "fr": "Variable moins dispersée (s plus petit)",
+         "en": "Less spread variable (smaller s)",
+         "de": "Weniger streuende Variable (kleineres s)"
+        },
+        {
+         "fr": "L'intervalle rétrécit",
+         "en": "The interval narrows",
+         "de": "Das Intervall wird enger"
+        }
+       ],
+       [
+        {
+         "fr": "Se contenter d'un niveau de confiance de 90 %",
+         "en": "Settle for a 90 % confidence level",
+         "de": "Sich mit 90 % Konfidenz begnügen"
+        },
+        {
+         "fr": "L'intervalle rétrécit, mais on se trompe plus souvent",
+         "en": "The interval narrows, but you are wrong more often",
+         "de": "Das Intervall wird enger, aber man irrt häufiger"
+        }
+       ],
+       [
+        {
+         "fr": "Exiger 99 % de confiance",
+         "en": "Demand 99 % confidence",
+         "de": "99 % Konfidenz verlangen"
+        },
+        {
+         "fr": "L'intervalle s'élargit (2,58 au lieu de 1,96)",
+         "en": "The interval widens (2.58 instead of 1.96)",
+         "de": "Das Intervall wird breiter (2,58 statt 1,96)"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Exemple : 100 patients, pression moyenne 130, écart-type 20",
+       "en": "Example: 100 patients, mean pressure 130, standard deviation 20",
+       "de": "Beispiel: 100 Patienten, mittlerer Druck 130, Standardabweichung 20"
+      },
+      "steps": [
+       {
+        "fr": "Erreur standard = 20 / √100 = 2",
+        "en": "Standard error = 20 / √100 = 2",
+        "de": "Standardfehler = 20 / √100 = 2"
+       },
+       {
+        "fr": "Demi-largeur = 1,96 × 2 = 3,92",
+        "en": "Half-width = 1.96 × 2 = 3.92",
+        "de": "Halbe Breite = 1,96 × 2 = 3,92"
+       },
+       {
+        "fr": "IC 95 % = 130 ± 3,92, soit de 126,1 à 133,9",
+        "en": "95 % CI = 130 ± 3.92, i.e. 126.1 to 133.9",
+        "de": "95-%-KI = 130 ± 3,92, also 126,1 bis 133,9"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "L'intervalle de confiance concerne la moyenne de la population, pas les individus. Il ne signifie pas que 95 % des patients ont une valeur dans cet intervalle : pour cela, il faudrait utiliser m ± 1,96 s, bien plus large.",
+       "en": "The confidence interval concerns the population mean, not individuals. It does not mean that 95 % of patients have a value in this interval: that would require m ± 1.96 s, which is much wider.",
+       "de": "Das Konfidenzintervall betrifft den Mittelwert der Grundgesamtheit, nicht die Individuen. Es bedeutet nicht, dass 95 % der Patienten einen Wert in diesem Intervall haben: Dafür bräuchte man m ± 1,96 s, was viel breiter ist."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Lien avec les tests : si l'intervalle de confiance à 95 % d'une différence ne contient pas 0, la différence est significative au seuil de 5 %. Pour un risque relatif ou un odds ratio, la valeur à regarder est 1.",
+       "en": "Link with tests: if the 95 % confidence interval of a difference does not contain 0, the difference is significant at the 5 % level. For a relative risk or odds ratio, the value to look at is 1.",
+       "de": "Bezug zu Tests: Enthält das 95-%-Konfidenzintervall einer Differenz die 0 nicht, ist die Differenz auf dem 5-%-Niveau signifikant. Bei einem relativen Risiko oder Odds Ratio ist der entscheidende Wert die 1."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le principe d'un test statistique",
+     "en": "The principle of a statistical test",
+     "de": "Das Prinzip eines statistischen Tests"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "On observe une différence entre deux groupes. Est-elle réelle, ou peut-elle s'expliquer par le seul hasard de l'échantillonnage ? Un test statistique répond à cette question en raisonnant comme un tribunal : on suppose d'abord qu'il n'y a pas de différence, et on ne renonce à cette supposition que si les données la rendent trop invraisemblable.",
+       "en": "A difference is observed between two groups. Is it real, or could it be explained by sampling chance alone? A statistical test answers this by reasoning like a court: first assume there is no difference, and give up that assumption only if the data make it too implausible.",
+       "de": "Man beobachtet einen Unterschied zwischen zwei Gruppen. Ist er echt, oder lässt er sich allein durch den Stichprobenzufall erklären? Ein statistischer Test beantwortet das wie ein Gericht: Zunächst nimmt man an, dass es keinen Unterschied gibt, und gibt diese Annahme nur auf, wenn die Daten sie zu unplausibel machen."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les étapes d'un test",
+       "en": "The steps of a test",
+       "de": "Die Schritte eines Tests"
+      },
+      "steps": [
+       {
+        "fr": "Poser l'hypothèse nulle H₀ (pas de différence) et l'hypothèse alternative H₁",
+        "en": "State the null hypothesis H₀ (no difference) and the alternative hypothesis H₁",
+        "de": "Nullhypothese H₀ (kein Unterschied) und Alternativhypothese H₁ aufstellen"
+       },
+       {
+        "fr": "Fixer le seuil α avant de voir les données, en général 5 %",
+        "en": "Set the threshold α before seeing the data, usually 5 %",
+        "de": "Die Schwelle α vor Sichtung der Daten festlegen, meist 5 %"
+       },
+       {
+        "fr": "Choisir le test adapté et vérifier ses conditions",
+        "en": "Choose the suitable test and check its conditions",
+        "de": "Den passenden Test wählen und seine Voraussetzungen prüfen"
+       },
+       {
+        "fr": "Calculer la statistique du test et en déduire p",
+        "en": "Calculate the test statistic and derive p",
+        "de": "Die Teststatistik berechnen und p ableiten"
+       },
+       {
+        "fr": "Conclure : si p < α, on rejette H₀ ; sinon, on ne la rejette pas",
+        "en": "Conclude: if p < α, reject H₀; otherwise do not reject it",
+        "de": "Schließen: Ist p < α, wird H₀ abgelehnt; sonst nicht"
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Zone de rejet d'un test bilatéral au seuil de 5 %",
+       "en": "Rejection region of a two-sided test at the 5 % level",
+       "de": "Ablehnungsbereich eines zweiseitigen Tests auf dem 5-%-Niveau"
+      },
+      "svg": "<svg viewBox=\"0 0 600 270\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"f1\" d=\"M150 200C210 190 250 50 300 50C350 50 390 190 450 200Z\"/><path class=\"f3\" d=\"M60 208C100 207 130 204 150 200V210H60Z\"/><path class=\"f3\" d=\"M540 208C500 207 470 204 450 200V210H540Z\"/><path class=\"s\" d=\"M60 208C100 207 130 204 150 200C210 190 250 50 300 50C350 50 390 190 450 200C470 204 500 207 540 208\" stroke-width=\"2.5\"/><line class=\"s\" x1=\"40\" y1=\"210\" x2=\"560\" y2=\"210\" stroke-width=\"1.5\"/><line class=\"s\" x1=\"150\" y1=\"196\" x2=\"150\" y2=\"218\" stroke-width=\"2\"/><line class=\"s\" x1=\"450\" y1=\"196\" x2=\"450\" y2=\"218\" stroke-width=\"2\"/><text class=\"t\" x=\"150\" y=\"236\" text-anchor=\"middle\" font-size=\"14\">−1,96</text><text class=\"t\" x=\"300\" y=\"236\" text-anchor=\"middle\" font-size=\"14\">0</text><text class=\"t\" x=\"450\" y=\"236\" text-anchor=\"middle\" font-size=\"14\">+1,96</text><text class=\"t\" x=\"300\" y=\"150\" text-anchor=\"middle\" font-size=\"14\" data-k=\"nr\"></text><text class=\"tm\" x=\"95\" y=\"186\" text-anchor=\"middle\" font-size=\"12\">2,5 %</text><text class=\"tm\" x=\"505\" y=\"186\" text-anchor=\"middle\" font-size=\"12\">2,5 %</text><text class=\"tm\" x=\"95\" y=\"258\" text-anchor=\"middle\" font-size=\"12\" data-k=\"rej\"></text><text class=\"tm\" x=\"505\" y=\"258\" text-anchor=\"middle\" font-size=\"12\" data-k=\"rej\"></text></svg>",
+      "labels": {
+       "nr": {
+        "fr": "Non-rejet de H₀ : 95 %",
+        "en": "H₀ not rejected: 95 %",
+        "de": "H₀ nicht abgelehnt: 95 %"
+       },
+       "rej": {
+        "fr": "Rejet de H₀",
+        "en": "H₀ rejected",
+        "de": "H₀ abgelehnt"
+       }
+      },
+      "caption": {
+       "fr": "Si H₀ est vraie, la statistique du test tombe dans la zone centrale 95 fois sur 100. Une valeur au-delà de ± 1,96 est jugée trop improbable : on rejette H₀.",
+       "en": "If H₀ is true, the test statistic falls in the central region 95 times in 100. A value beyond ± 1.96 is judged too unlikely: H₀ is rejected.",
+       "de": "Ist H₀ wahr, fällt die Teststatistik in 95 von 100 Fällen in den mittleren Bereich. Ein Wert jenseits von ± 1,96 gilt als zu unwahrscheinlich: H₀ wird abgelehnt."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le degré de signification p est la probabilité d'observer une différence au moins aussi grande que celle obtenue, si H₀ était vraie. Un p petit signifie : sous H₀, un tel résultat serait surprenant.",
+       "en": "The p-value is the probability of observing a difference at least as large as the one obtained, if H₀ were true. A small p means: under H₀ such a result would be surprising.",
+       "de": "Der p-Wert ist die Wahrscheinlichkeit, einen mindestens so großen Unterschied wie den beobachteten zu erhalten, wenn H₀ wahr wäre. Ein kleines p bedeutet: Unter H₀ wäre ein solches Ergebnis überraschend."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Affirmation",
+        "en": "Statement",
+        "de": "Aussage"
+       },
+       {
+        "fr": "Vrai ou faux",
+        "en": "True or false",
+        "de": "Richtig oder falsch"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "p est la probabilité que H₀ soit vraie",
+         "en": "p is the probability that H₀ is true",
+         "de": "p ist die Wahrscheinlichkeit, dass H₀ wahr ist"
+        },
+        {
+         "fr": "Faux",
+         "en": "False",
+         "de": "Falsch"
+        }
+       ],
+       [
+        {
+         "fr": "p < 0,05 prouve que l'effet est important",
+         "en": "p < 0.05 proves the effect is large",
+         "de": "p < 0,05 beweist, dass der Effekt groß ist"
+        },
+        {
+         "fr": "Faux : p ne mesure pas la taille de l'effet",
+         "en": "False: p does not measure effect size",
+         "de": "Falsch: p misst nicht die Effektgröße"
+        }
+       ],
+       [
+        {
+         "fr": "p > 0,05 prouve qu'il n'y a pas de différence",
+         "en": "p > 0.05 proves there is no difference",
+         "de": "p > 0,05 beweist, dass es keinen Unterschied gibt"
+        },
+        {
+         "fr": "Faux : on n'a pas réussi à la mettre en évidence",
+         "en": "False: the study failed to show one",
+         "de": "Falsch: Man konnte ihn nicht nachweisen"
+        }
+       ],
+       [
+        {
+         "fr": "p dépend de la taille de l'échantillon",
+         "en": "p depends on the sample size",
+         "de": "p hängt vom Stichprobenumfang ab"
+        },
+        {
+         "fr": "Vrai",
+         "en": "True",
+         "de": "Richtig"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Ne pas rejeter H₀ n'est pas l'accepter. L'absence de preuve n'est pas la preuve de l'absence : l'étude était peut-être trop petite pour voir une différence qui existe.",
+       "en": "Not rejecting H₀ is not accepting it. Absence of evidence is not evidence of absence: the study may have been too small to see a difference that exists.",
+       "de": "H₀ nicht abzulehnen heißt nicht, sie anzunehmen. Fehlender Beweis ist kein Beweis des Fehlens: Die Studie war vielleicht zu klein, um einen vorhandenen Unterschied zu sehen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les risques d'erreur et la puissance",
+     "en": "Error risks and power",
+     "de": "Fehlerrisiken und Power"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Comme un tribunal, un test peut se tromper de deux façons : condamner un innocent, ou relâcher un coupable. Ces deux erreurs ont un nom et une probabilité.",
+       "en": "Like a court, a test can be wrong in two ways: convicting an innocent person, or releasing a guilty one. These two errors have a name and a probability.",
+       "de": "Wie ein Gericht kann sich ein Test auf zwei Arten irren: einen Unschuldigen verurteilen oder einen Schuldigen freilassen. Diese beiden Fehler haben einen Namen und eine Wahrscheinlichkeit."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Décision du test",
+        "en": "Decision of the test",
+        "de": "Entscheidung des Tests"
+       },
+       {
+        "fr": "En réalité, H₀ est vraie",
+        "en": "In reality H₀ is true",
+        "de": "In Wirklichkeit ist H₀ wahr"
+       },
+       {
+        "fr": "En réalité, H₀ est fausse",
+        "en": "In reality H₀ is false",
+        "de": "In Wirklichkeit ist H₀ falsch"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Rejet de H₀",
+         "en": "H₀ rejected",
+         "de": "H₀ abgelehnt"
+        },
+        {
+         "fr": "Erreur de 1re espèce, risque α : faux positif",
+         "en": "Type I error, risk α: false positive",
+         "de": "Fehler 1. Art, Risiko α: falsch positiv"
+        },
+        {
+         "fr": "Bonne décision : puissance 1 − β",
+         "en": "Correct decision: power 1 − β",
+         "de": "Richtige Entscheidung: Power 1 − β"
+        }
+       ],
+       [
+        {
+         "fr": "Non-rejet de H₀",
+         "en": "H₀ not rejected",
+         "de": "H₀ nicht abgelehnt"
+        },
+        {
+         "fr": "Bonne décision : 1 − α",
+         "en": "Correct decision: 1 − α",
+         "de": "Richtige Entscheidung: 1 − α"
+        },
+        {
+         "fr": "Erreur de 2e espèce, risque β : faux négatif",
+         "en": "Type II error, risk β: false negative",
+         "de": "Fehler 2. Art, Risiko β: falsch negativ"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "α est le risque de conclure à une différence qui n'existe pas ; on le fixe à l'avance, le plus souvent à 5 %. β est le risque de manquer une différence qui existe. La puissance, 1 − β, est la probabilité de détecter une différence réelle ; on vise au moins 80 %.",
+       "en": "α is the risk of concluding there is a difference that does not exist; it is set in advance, usually at 5 %. β is the risk of missing a difference that exists. Power, 1 − β, is the probability of detecting a real difference; at least 80 % is aimed for.",
+       "de": "α ist das Risiko, einen nicht vorhandenen Unterschied zu behaupten; es wird vorab festgelegt, meist auf 5 %. β ist das Risiko, einen vorhandenen Unterschied zu übersehen. Die Power, 1 − β, ist die Wahrscheinlichkeit, einen echten Unterschied zu erkennen; angestrebt werden mindestens 80 %."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "La puissance augmente si…",
+        "en": "Power increases if…",
+        "de": "Die Power steigt, wenn …"
+       },
+       {
+        "fr": "Pourquoi",
+        "en": "Why",
+        "de": "Warum"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "la taille de l'échantillon augmente",
+         "en": "the sample size increases",
+         "de": "der Stichprobenumfang wächst"
+        },
+        {
+         "fr": "L'erreur standard diminue",
+         "en": "The standard error decreases",
+         "de": "Der Standardfehler sinkt"
+        }
+       ],
+       [
+        {
+         "fr": "la différence réelle est grande",
+         "en": "the real difference is large",
+         "de": "der wahre Unterschied groß ist"
+        },
+        {
+         "fr": "Elle est plus facile à voir",
+         "en": "It is easier to see",
+         "de": "Er ist leichter zu erkennen"
+        }
+       ],
+       [
+        {
+         "fr": "la variabilité est faible",
+         "en": "variability is low",
+         "de": "die Variabilität gering ist"
+        },
+        {
+         "fr": "Moins de bruit autour du signal",
+         "en": "Less noise around the signal",
+         "de": "Weniger Rauschen um das Signal"
+        }
+       ],
+       [
+        {
+         "fr": "on accepte un α plus grand",
+         "en": "a larger α is accepted",
+         "de": "man ein größeres α zulässt"
+        },
+        {
+         "fr": "On rejette H₀ plus facilement, au prix de plus de faux positifs",
+         "en": "H₀ is rejected more readily, at the cost of more false positives",
+         "de": "H₀ wird leichter abgelehnt, auf Kosten von mehr falsch Positiven"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Statistiquement significatif ne veut pas dire cliniquement important. Avec des dizaines de milliers de patients, une différence minuscule et sans intérêt pour le malade peut donner p < 0,001. Il faut toujours regarder la taille de l'effet et son intervalle de confiance.",
+       "en": "Statistically significant does not mean clinically important. With tens of thousands of patients, a tiny difference of no interest to the patient may give p < 0.001. Always look at the effect size and its confidence interval.",
+       "de": "Statistisch signifikant heißt nicht klinisch bedeutsam. Bei Zehntausenden Patienten kann ein winziger, für den Kranken belangloser Unterschied p < 0,001 ergeben. Man muss immer die Effektgröße und ihr Konfidenzintervall betrachten."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Si l'on fait 20 tests au seuil de 5 % alors qu'il n'y a aucune différence réelle, on s'attend à en trouver un « significatif » par hasard. Multiplier les comparaisons multiplie les faux positifs.",
+       "en": "If 20 tests are run at the 5 % level when there is no real difference, one 'significant' result is expected by chance. Multiplying comparisons multiplies false positives.",
+       "de": "Führt man 20 Tests auf dem 5-%-Niveau durch, obwohl kein echter Unterschied besteht, erwartet man einen zufällig „signifikanten“. Mehr Vergleiche bedeuten mehr falsch Positive."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Choisir le bon test",
+     "en": "Choosing the right test",
+     "de": "Den richtigen Test wählen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le choix du test dépend de deux choses : le type des variables que l'on compare, et la façon dont les groupes ont été constitués. Deux groupes sont indépendants si ce sont des personnes différentes ; ils sont appariés si ce sont les mêmes personnes mesurées deux fois, par exemple avant et après un traitement.",
+       "en": "The choice of test depends on two things: the type of variables compared, and how the groups were formed. Two groups are independent if they are different people; they are paired if the same people are measured twice, for example before and after a treatment.",
+       "de": "Die Wahl des Tests hängt von zwei Dingen ab: vom Typ der verglichenen Variablen und davon, wie die Gruppen gebildet wurden. Zwei Gruppen sind unabhängig, wenn es verschiedene Personen sind; sie sind gepaart, wenn dieselben Personen zweimal gemessen werden, etwa vor und nach einer Behandlung."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Question posée",
+        "en": "Question asked",
+        "de": "Fragestellung"
+       },
+       {
+        "fr": "Test paramétrique",
+        "en": "Parametric test",
+        "de": "Parametrischer Test"
+       },
+       {
+        "fr": "Équivalent non paramétrique",
+        "en": "Non-parametric equivalent",
+        "de": "Nichtparametrische Entsprechung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Comparer deux moyennes, groupes indépendants",
+         "en": "Compare two means, independent groups",
+         "de": "Zwei Mittelwerte vergleichen, unabhängige Gruppen"
+        },
+        {
+         "fr": "t de Student",
+         "en": "Student's t",
+         "de": "Student-t-Test"
+        },
+        {
+         "fr": "Mann-Whitney",
+         "en": "Mann-Whitney",
+         "de": "Mann-Whitney"
+        }
+       ],
+       [
+        {
+         "fr": "Comparer deux moyennes, groupes appariés",
+         "en": "Compare two means, paired groups",
+         "de": "Zwei Mittelwerte vergleichen, gepaarte Gruppen"
+        },
+        {
+         "fr": "t de Student apparié",
+         "en": "Paired Student's t",
+         "de": "Gepaarter t-Test"
+        },
+        {
+         "fr": "Wilcoxon",
+         "en": "Wilcoxon",
+         "de": "Wilcoxon"
+        }
+       ],
+       [
+        {
+         "fr": "Comparer plus de deux moyennes",
+         "en": "Compare more than two means",
+         "de": "Mehr als zwei Mittelwerte vergleichen"
+        },
+        {
+         "fr": "Analyse de variance (ANOVA)",
+         "en": "Analysis of variance (ANOVA)",
+         "de": "Varianzanalyse (ANOVA)"
+        },
+        {
+         "fr": "Kruskal-Wallis",
+         "en": "Kruskal-Wallis",
+         "de": "Kruskal-Wallis"
+        }
+       ],
+       [
+        {
+         "fr": "Comparer des proportions, ou lier deux variables qualitatives",
+         "en": "Compare proportions, or relate two qualitative variables",
+         "de": "Anteile vergleichen oder zwei qualitative Variablen verknüpfen"
+        },
+        {
+         "fr": "χ² (chi-deux)",
+         "en": "χ² (chi-squared)",
+         "de": "χ² (Chi-Quadrat)"
+        },
+        {
+         "fr": "Test exact de Fisher si les effectifs sont petits",
+         "en": "Fisher's exact test if counts are small",
+         "de": "Exakter Fisher-Test bei kleinen Häufigkeiten"
+        }
+       ],
+       [
+        {
+         "fr": "Lier deux variables quantitatives",
+         "en": "Relate two quantitative variables",
+         "de": "Zwei quantitative Variablen verknüpfen"
+        },
+        {
+         "fr": "Corrélation de Pearson, régression linéaire",
+         "en": "Pearson correlation, linear regression",
+         "de": "Pearson-Korrelation, lineare Regression"
+        },
+        {
+         "fr": "Corrélation de Spearman",
+         "en": "Spearman correlation",
+         "de": "Spearman-Korrelation"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Arbre de décision simplifié",
+       "en": "Simplified decision tree",
+       "de": "Vereinfachter Entscheidungsbaum"
+      },
+      "root": {
+       "fr": "Quelle est la variable étudiée ?",
+       "en": "What is the variable studied?",
+       "de": "Welche Variable wird untersucht?"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Quantitative, comparée entre groupes",
+         "en": "Quantitative, compared between groups",
+         "de": "Quantitativ, zwischen Gruppen verglichen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Deux groupes : Student",
+           "en": "Two groups: Student",
+           "de": "Zwei Gruppen: Student"
+          }
+         },
+         {
+          "label": {
+           "fr": "Plus de deux groupes : ANOVA",
+           "en": "More than two groups: ANOVA",
+           "de": "Mehr als zwei Gruppen: ANOVA"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Qualitative, comparée entre groupes",
+         "en": "Qualitative, compared between groups",
+         "de": "Qualitativ, zwischen Gruppen verglichen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Effectifs suffisants : χ²",
+           "en": "Sufficient counts: χ²",
+           "de": "Ausreichende Häufigkeiten: χ²"
+          }
+         },
+         {
+          "label": {
+           "fr": "Petits effectifs : Fisher",
+           "en": "Small counts: Fisher",
+           "de": "Kleine Häufigkeiten: Fisher"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Deux variables quantitatives chez les mêmes sujets",
+         "en": "Two quantitative variables in the same subjects",
+         "de": "Zwei quantitative Variablen bei denselben Personen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Corrélation, régression",
+           "en": "Correlation, regression",
+           "de": "Korrelation, Regression"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "formula",
+      "expr": "χ² = Σ (O − T)² / T ;  ddl = (L − 1) × (C − 1)",
+      "where": [
+       {
+        "sym": "O",
+        "text": {
+         "fr": "effectif observé dans une case",
+         "en": "observed count in a cell",
+         "de": "beobachtete Häufigkeit in einer Zelle"
+        }
+       },
+       {
+        "sym": "T",
+        "text": {
+         "fr": "effectif théorique, attendu sous H₀ : total de la ligne × total de la colonne / total général",
+         "en": "expected count under H₀: row total × column total / grand total",
+         "de": "unter H₀ erwartete Häufigkeit: Zeilensumme × Spaltensumme / Gesamtsumme"
+        }
+       },
+       {
+        "sym": "ddl",
+        "text": {
+         "fr": "degrés de liberté, pour un tableau à L lignes et C colonnes",
+         "en": "degrees of freedom, for a table with L rows and C columns",
+         "de": "Freiheitsgrade für eine Tafel mit L Zeilen und C Spalten"
+        }
+       }
+      ],
+      "note": {
+       "fr": "Condition : tous les effectifs théoriques doivent être au moins égaux à 5.",
+       "en": "Condition: all expected counts must be at least 5.",
+       "de": "Voraussetzung: Alle erwarteten Häufigkeiten müssen mindestens 5 betragen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Un test paramétrique suppose que la variable suit une loi connue, le plus souvent normale. Un test non paramétrique ne suppose rien de tel : il travaille sur les rangs des valeurs. On l'utilise pour de petits échantillons ou des distributions très dissymétriques ; il est un peu moins puissant.",
+       "en": "A parametric test assumes the variable follows a known distribution, usually normal. A non-parametric test assumes nothing of the kind: it works on the ranks of the values. It is used for small samples or very skewed distributions; it is slightly less powerful.",
+       "de": "Ein parametrischer Test setzt voraus, dass die Variable einer bekannten Verteilung folgt, meist der Normalverteilung. Ein nichtparametrischer Test setzt nichts dergleichen voraus: Er arbeitet mit den Rängen der Werte. Man verwendet ihn bei kleinen Stichproben oder sehr schiefen Verteilungen; er ist etwas weniger trennscharf."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Pour un tableau 2 × 2, le χ² a 1 degré de liberté, et sa valeur seuil à 5 % est 3,84. C'est le carré de 1,96.",
+       "en": "For a 2 × 2 table, χ² has 1 degree of freedom, and its 5 % critical value is 3.84. This is the square of 1.96.",
+       "de": "Bei einer 2 × 2-Tafel hat χ² 1 Freiheitsgrad, und der kritische Wert auf dem 5-%-Niveau ist 3,84. Das ist das Quadrat von 1,96."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Corrélation et mesures d'association",
+     "en": "Correlation and measures of association",
+     "de": "Korrelation und Assoziationsmaße"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le coefficient de corrélation r mesure à quel point deux variables quantitatives varient ensemble de façon linéaire. Il va de −1 à +1. Proche de +1 : quand l'une augmente, l'autre aussi. Proche de −1 : quand l'une augmente, l'autre diminue. Proche de 0 : pas de liaison linéaire.",
+       "en": "The correlation coefficient r measures how far two quantitative variables vary together in a linear way. It ranges from −1 to +1. Near +1: when one rises, so does the other. Near −1: when one rises, the other falls. Near 0: no linear relationship.",
+       "de": "Der Korrelationskoeffizient r misst, wie stark zwei quantitative Variablen linear gemeinsam variieren. Er reicht von −1 bis +1. Nahe +1: Steigt die eine, steigt auch die andere. Nahe −1: Steigt die eine, sinkt die andere. Nahe 0: kein linearer Zusammenhang."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Corrélation n'est pas causalité. Deux variables peuvent varier ensemble parce qu'une troisième les influence toutes les deux : c'est un facteur de confusion. Les ventes de glaces et les noyades augmentent ensemble, à cause de la chaleur.",
+       "en": "Correlation is not causation. Two variables may vary together because a third influences both: a confounding factor. Ice-cream sales and drownings rise together, because of the heat.",
+       "de": "Korrelation ist nicht Kausalität. Zwei Variablen können gemeinsam variieren, weil eine dritte beide beeinflusst: ein Störfaktor. Eisverkäufe und Ertrinkungsfälle steigen gemeinsam, wegen der Hitze."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "En épidémiologie, on mesure la force du lien entre une exposition et une maladie à partir d'un tableau à quatre cases : a et b sont les malades et les non-malades parmi les exposés, c et d parmi les non-exposés.",
+       "en": "In epidemiology the strength of the link between an exposure and a disease is measured from a four-cell table: a and b are the diseased and non-diseased among the exposed, c and d among the unexposed.",
+       "de": "In der Epidemiologie misst man die Stärke des Zusammenhangs zwischen Exposition und Krankheit anhand einer Vierfeldertafel: a und b sind Kranke und Nichtkranke unter den Exponierten, c und d unter den Nichtexponierten."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mesure",
+        "en": "Measure",
+        "de": "Maß"
+       },
+       {
+        "fr": "Formule",
+        "en": "Formula",
+        "de": "Formel"
+       },
+       {
+        "fr": "Type d'étude",
+        "en": "Type of study",
+        "de": "Studientyp"
+       },
+       {
+        "fr": "Lecture",
+        "en": "Reading",
+        "de": "Deutung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Risque relatif (RR)",
+         "en": "Relative risk (RR)",
+         "de": "Relatives Risiko (RR)"
+        },
+        {
+         "fr": "[a / (a + b)] / [c / (c + d)]",
+         "en": "[a / (a + b)] / [c / (c + d)]",
+         "de": "[a / (a + b)] / [c / (c + d)]"
+        },
+        {
+         "fr": "Cohorte, essai clinique",
+         "en": "Cohort, clinical trial",
+         "de": "Kohorte, klinische Studie"
+        },
+        {
+         "fr": "Par combien l'exposition multiplie le risque",
+         "en": "By how much exposure multiplies the risk",
+         "de": "Um wie viel die Exposition das Risiko vervielfacht"
+        }
+       ],
+       [
+        {
+         "fr": "Odds ratio (OR)",
+         "en": "Odds ratio (OR)",
+         "de": "Odds Ratio (OR)"
+        },
+        {
+         "fr": "(a × d) / (b × c)",
+         "en": "(a × d) / (b × c)",
+         "de": "(a × d) / (b × c)"
+        },
+        {
+         "fr": "Cas-témoins ; proche du RR si la maladie est rare",
+         "en": "Case-control; close to RR if the disease is rare",
+         "de": "Fall-Kontroll; nahe am RR bei seltener Krankheit"
+        },
+        {
+         "fr": "Rapport des cotes d'exposition",
+         "en": "Ratio of the odds of exposure",
+         "de": "Verhältnis der Expositionschancen"
+        }
+       ],
+       [
+        {
+         "fr": "Réduction absolue du risque (RAR)",
+         "en": "Absolute risk reduction (ARR)",
+         "de": "Absolute Risikoreduktion (ARR)"
+        },
+        {
+         "fr": "risque témoin − risque traité",
+         "en": "control risk − treated risk",
+         "de": "Kontrollrisiko − Behandlungsrisiko"
+        },
+        {
+         "fr": "Essai clinique",
+         "en": "Clinical trial",
+         "de": "Klinische Studie"
+        },
+        {
+         "fr": "Bénéfice réel pour le patient",
+         "en": "Real benefit for the patient",
+         "de": "Tatsächlicher Nutzen für den Patienten"
+        }
+       ],
+       [
+        {
+         "fr": "Nombre de sujets à traiter (NNT)",
+         "en": "Number needed to treat (NNT)",
+         "de": "Number needed to treat (NNT)"
+        },
+        {
+         "fr": "1 / RAR",
+         "en": "1 / RAR",
+         "de": "1 / RAR"
+        },
+        {
+         "fr": "Essai clinique",
+         "en": "Clinical trial",
+         "de": "Klinische Studie"
+        },
+        {
+         "fr": "Nombre de patients à traiter pour éviter un événement",
+         "en": "Number of patients to treat to avoid one event",
+         "de": "Zahl der Patienten, die man behandeln muss, um ein Ereignis zu verhindern"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Lire un risque relatif ou un odds ratio",
+       "en": "Reading a relative risk or odds ratio",
+       "de": "Ein relatives Risiko oder Odds Ratio lesen"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Facteur protecteur : inférieur à 1 (exemple 0,5)",
+         "en": "Protective factor: below 1 (example 0.5)",
+         "de": "Schutzfaktor: unter 1 (Beispiel 0,5)"
+        },
+        "value": 0.5,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Pas de lien : égal à 1",
+         "en": "No link: equal to 1",
+         "de": "Kein Zusammenhang: gleich 1"
+        },
+        "value": 1,
+        "unit": ""
+       },
+       {
+        "label": {
+         "fr": "Facteur de risque : supérieur à 1 (exemple 3)",
+         "en": "Risk factor: above 1 (example 3)",
+         "de": "Risikofaktor: über 1 (Beispiel 3)"
+        },
+        "value": 3,
+        "unit": ""
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Dans une étude cas-témoins, on choisit soi-même le nombre de malades et de témoins : on ne peut donc pas calculer un risque, ni un risque relatif. On calcule un odds ratio. Si son intervalle de confiance à 95 % contient 1, le lien n'est pas significatif.",
+       "en": "In a case-control study the numbers of cases and controls are chosen by the investigator: a risk, and hence a relative risk, cannot be calculated. An odds ratio is calculated. If its 95 % confidence interval contains 1, the link is not significant.",
+       "de": "In einer Fall-Kontroll-Studie legt man die Zahl der Fälle und Kontrollen selbst fest: Ein Risiko und damit ein relatives Risiko lässt sich nicht berechnen. Man berechnet ein Odds Ratio. Enthält sein 95-%-Konfidenzintervall die 1, ist der Zusammenhang nicht signifikant."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Un médicament qui fait passer le risque de 2 % à 1 % réduit le risque relatif de 50 %, ce qui paraît énorme, mais la réduction absolue n'est que de 1 % : il faut traiter 100 patients pour éviter un événement. Regarde toujours le risque absolu.",
+       "en": "A drug that takes the risk from 2 % to 1 % reduces the relative risk by 50 %, which sounds huge, but the absolute reduction is only 1 %: 100 patients must be treated to avoid one event. Always look at the absolute risk.",
+       "de": "Ein Arzneimittel, das das Risiko von 2 % auf 1 % senkt, reduziert das relative Risiko um 50 %, was riesig klingt, aber die absolute Reduktion beträgt nur 1 %: 100 Patienten müssen behandelt werden, um ein Ereignis zu verhindern. Immer das absolute Risiko betrachten."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Erreur standard = s / √n : précision de la moyenne ; elle diminue quand n augmente.",
+    "en": "Standard error = s / √n: precision of the mean; it decreases as n increases.",
+    "de": "Standardfehler = s / √n: Genauigkeit des Mittelwerts; er sinkt, wenn n wächst."
+   },
+   {
+    "fr": "IC 95 % d'une moyenne : m ± 1,96 s/√n ; d'une proportion : p ± 1,96 √(p(1 − p)/n).",
+    "en": "95 % CI of a mean: m ± 1.96 s/√n; of a proportion: p ± 1.96 √(p(1 − p)/n).",
+    "de": "95-%-KI eines Mittelwerts: m ± 1,96 s/√n; eines Anteils: p ± 1,96 √(p(1 − p)/n)."
+   },
+   {
+    "fr": "H₀ : pas de différence. On la rejette si p < α (5 % en général).",
+    "en": "H₀: no difference. It is rejected if p < α (usually 5 %).",
+    "de": "H₀: kein Unterschied. Sie wird abgelehnt, wenn p < α (meist 5 %)."
+   },
+   {
+    "fr": "p = probabilité d'un résultat au moins aussi extrême si H₀ est vraie ; ce n'est pas la probabilité de H₀.",
+    "en": "p = probability of a result at least as extreme if H₀ is true; it is not the probability of H₀.",
+    "de": "p = Wahrscheinlichkeit eines mindestens so extremen Ergebnisses, wenn H₀ wahr ist; nicht die Wahrscheinlichkeit von H₀."
+   },
+   {
+    "fr": "Ne pas rejeter H₀ n'est pas l'accepter.",
+    "en": "Not rejecting H₀ is not accepting it.",
+    "de": "H₀ nicht abzulehnen heißt nicht, sie anzunehmen."
+   },
+   {
+    "fr": "α : faux positif. β : faux négatif. Puissance = 1 − β, augmente avec n.",
+    "en": "α: false positive. β: false negative. Power = 1 − β, increases with n.",
+    "de": "α: falsch positiv. β: falsch negativ. Power = 1 − β, steigt mit n."
+   },
+   {
+    "fr": "Significatif ne veut pas dire cliniquement important.",
+    "en": "Significant does not mean clinically important.",
+    "de": "Signifikant heißt nicht klinisch bedeutsam."
+   },
+   {
+    "fr": "Deux moyennes : Student. Plus de deux : ANOVA. Proportions : χ² (Fisher si petits effectifs). Deux quantitatives : corrélation.",
+    "en": "Two means: Student. More than two: ANOVA. Proportions: χ² (Fisher for small counts). Two quantitative variables: correlation.",
+    "de": "Zwei Mittelwerte: Student. Mehr als zwei: ANOVA. Anteile: χ² (Fisher bei kleinen Häufigkeiten). Zwei quantitative Variablen: Korrelation."
+   },
+   {
+    "fr": "χ² : ddl = (L − 1)(C − 1) ; effectifs théoriques ≥ 5.",
+    "en": "χ²: df = (L − 1)(C − 1); expected counts ≥ 5.",
+    "de": "χ²: FG = (L − 1)(C − 1); erwartete Häufigkeiten ≥ 5."
+   },
+   {
+    "fr": "Corrélation n'est pas causalité.",
+    "en": "Correlation is not causation.",
+    "de": "Korrelation ist nicht Kausalität."
+   },
+   {
+    "fr": "RR : cohorte. OR = ad/bc : cas-témoins. NNT = 1 / réduction absolue du risque. Valeur neutre d'un rapport : 1.",
+    "en": "RR: cohort. OR = ad/bc: case-control. NNT = 1 / absolute risk reduction. Neutral value of a ratio: 1.",
+    "de": "RR: Kohorte. OR = ad/bc: Fall-Kontroll. NNT = 1 / absolute Risikoreduktion. Neutraler Wert eines Verhältnisses: 1."
+   }
+  ],
+  "errata": []
+ },
+ "items": [
+  {
+   "chapter": {
+    "fr": "Fluctuation d'échantillonnage et erreur standard",
+    "en": "Sampling fluctuation and standard error",
+    "de": "Stichprobenschwankung und Standardfehler"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L'erreur standard diminue comme la racine carrée de n. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The standard error decreases as the square root of n. Answer derived from the chapter (written by LASO).",
+    "de": "Der Standardfehler sinkt mit der Wurzel aus n. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans un échantillon de {n} sujets, l'écart-type d'une mesure est {s}. Quelle est l'erreur standard de la moyenne ?",
+    "en": "In a sample of {n} subjects the standard deviation of a measurement is {s}. What is the standard error of the mean?",
+    "de": "In einer Stichprobe von {n} Personen beträgt die Standardabweichung einer Messung {s}. Wie groß ist der Standardfehler des Mittelwerts?"
+   },
+   "steps": {
+    "fr": "ES = s / √n = {s} / √{n} = {s} / {=sqrt(n)|1} = {=s/sqrt(n)|2}.",
+    "en": "SE = s / √n = {s} / √{n} = {s} / {=sqrt(n)|1} = {=s/sqrt(n)|2}.",
+    "de": "SE = s / √n = {s} / √{n} = {s} / {=sqrt(n)|1} = {=s/sqrt(n)|2}."
+   },
+   "answer": 2,
+   "unit": "",
+   "tol": 0.02,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 100,
+      "min": 100,
+      "max": 400,
+      "step": 100
+     },
+     "s": {
+      "v": 20,
+      "min": 10,
+      "max": 30,
+      "step": 5
+     }
+    },
+    "expr": "s/sqrt(n)"
+   },
+   "id": "biostat-c2-estimation-et-tests-0001"
+  },
+  {
+   "chapter": {
+    "fr": "Fluctuation d'échantillonnage et erreur standard",
+    "en": "Sampling fluctuation and standard error",
+    "de": "Stichprobenschwankung und Standardfehler"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Écart-type : les individus. Erreur standard : la précision de la moyenne. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Standard deviation: individuals. Standard error: precision of the mean. Answer derived from the chapter (written by LASO).",
+    "de": "Standardabweichung: Individuen. Standardfehler: Genauigkeit des Mittelwerts. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quelles propositions sont exactes ?",
+    "en": "Which statements are correct?",
+    "de": "Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "L'erreur standard diminue quand n augmente.",
+     "en": "The standard error decreases as n increases.",
+     "de": "Der Standardfehler sinkt, wenn n wächst."
+    },
+    {
+     "fr": "L'écart-type mesure la dispersion des individus.",
+     "en": "The standard deviation measures the spread of individuals.",
+     "de": "Die Standardabweichung misst die Streuung der Individuen."
+    },
+    {
+     "fr": "Pour diviser l'erreur standard par 2, il suffit de doubler n.",
+     "en": "To halve the standard error it is enough to double n.",
+     "de": "Um den Standardfehler zu halbieren, genügt es, n zu verdoppeln."
+    },
+    {
+     "fr": "La moyenne d'un grand échantillon suit à peu près une loi normale.",
+     "en": "The mean of a large sample roughly follows a normal distribution.",
+     "de": "Der Mittelwert einer großen Stichprobe ist annähernd normalverteilt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "ES = s / √n.",
+     "en": "SE = s / √n.",
+     "de": "SE = s / √n."
+    },
+    {
+     "fr": "Il décrit l'échantillon.",
+     "en": "It describes the sample.",
+     "de": "Sie beschreibt die Stichprobe."
+    },
+    {
+     "fr": "Il faut multiplier n par 4.",
+     "en": "n must be multiplied by 4.",
+     "de": "n muss vervierfacht werden."
+    },
+    {
+     "fr": "Théorème central limite.",
+     "en": "Central limit theorem.",
+     "de": "Zentraler Grenzwertsatz."
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0002"
+  },
+  {
+   "chapter": {
+    "fr": "Fluctuation d'échantillonnage et erreur standard",
+    "en": "Sampling fluctuation and standard error",
+    "de": "Stichprobenschwankung und Standardfehler"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est elle que les tests et les intervalles de confiance prennent en compte. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "This is what tests and confidence intervals allow for. Answer derived from the chapter (written by LASO).",
+    "de": "Sie wird von Tests und Konfidenzintervallen berücksichtigt. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Qu'est-ce que la fluctuation d'échantillonnage ?",
+    "en": "What is sampling fluctuation?",
+    "de": "Was ist die Stichprobenschwankung?"
+   },
+   "back": {
+    "fr": "La variation, due au seul hasard, des résultats obtenus d'un échantillon à l'autre dans une même population.",
+    "en": "The variation, due to chance alone, in results from one sample to another within the same population.",
+    "de": "Die allein zufallsbedingte Schwankung der Ergebnisse von Stichprobe zu Stichprobe in derselben Grundgesamtheit."
+   },
+   "id": "biostat-c2-estimation-et-tests-0003"
+  },
+  {
+   "chapter": {
+    "fr": "L'intervalle de confiance",
+    "en": "The confidence interval",
+    "de": "Das Konfidenzintervall"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "IC 95 % = moyenne ± 1,96 × erreur standard. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "95 % CI = mean ± 1.96 × standard error. Answer derived from the chapter (written by LASO).",
+    "de": "95-%-KI = Mittelwert ± 1,96 × Standardfehler. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Chez {n} patients, la moyenne d'une mesure est {m} et l'écart-type {s}. Quelle est la borne supérieure de l'intervalle de confiance à 95 % de la moyenne ?",
+    "en": "In {n} patients the mean of a measurement is {m} and the standard deviation {s}. What is the upper limit of the 95 % confidence interval of the mean?",
+    "de": "Bei {n} Patienten beträgt der Mittelwert einer Messung {m} und die Standardabweichung {s}. Wie groß ist die Obergrenze des 95-%-Konfidenzintervalls des Mittelwerts?"
+   },
+   "steps": {
+    "fr": "ES = {s} / √{n} = {=s/sqrt(n)|2}. Borne supérieure = {m} + 1,96 × {=s/sqrt(n)|2} = {=m+1.96*s/sqrt(n)|2}.",
+    "en": "SE = {s} / √{n} = {=s/sqrt(n)|2}. Upper limit = {m} + 1.96 × {=s/sqrt(n)|2} = {=m+1.96*s/sqrt(n)|2}.",
+    "de": "SE = {s} / √{n} = {=s/sqrt(n)|2}. Obergrenze = {m} + 1,96 × {=s/sqrt(n)|2} = {=m+1.96*s/sqrt(n)|2}."
+   },
+   "answer": 133.92,
+   "unit": "",
+   "tol": 0.005,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 100,
+      "min": 100,
+      "max": 400,
+      "step": 100
+     },
+     "m": {
+      "v": 130,
+      "min": 120,
+      "max": 150,
+      "step": 10
+     },
+     "s": {
+      "v": 20,
+      "min": 10,
+      "max": 30,
+      "step": 10
+     }
+    },
+    "expr": "m+1.96*s/sqrt(n)"
+   },
+   "id": "biostat-c2-estimation-et-tests-0004"
+  },
+  {
+   "chapter": {
+    "fr": "L'intervalle de confiance",
+    "en": "The confidence interval",
+    "de": "Das Konfidenzintervall"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est la « marge d'erreur » d'un sondage. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "This is the 'margin of error' of a survey. Answer derived from the chapter (written by LASO).",
+    "de": "Das ist die „Fehlermarge“ einer Umfrage. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans un échantillon de {n} personnes, {p} % sont fumeuses. Quelle est la demi-largeur de l'intervalle de confiance à 95 % de cette proportion, en points de pourcentage ?",
+    "en": "In a sample of {n} people, {p} % are smokers. What is the half-width of the 95 % confidence interval of this proportion, in percentage points?",
+    "de": "In einer Stichprobe von {n} Personen rauchen {p} %. Wie groß ist die halbe Breite des 95-%-Konfidenzintervalls dieses Anteils in Prozentpunkten?"
+   },
+   "steps": {
+    "fr": "Demi-largeur = 1,96 × √(p(1 − p)/n) = 1,96 × √({=p/100|2} × {=1-p/100|2} / {n}) = {=1.96*sqrt(p/100*(1-p/100)/n)|4}, soit {=196*sqrt(p/100*(1-p/100)/n)|1} points.",
+    "en": "Half-width = 1.96 × √(p(1 − p)/n) = 1.96 × √({=p/100|2} × {=1-p/100|2} / {n}) = {=1.96*sqrt(p/100*(1-p/100)/n)|4}, i.e. {=196*sqrt(p/100*(1-p/100)/n)|1} points.",
+    "de": "Halbe Breite = 1,96 × √(p(1 − p)/n) = 1,96 × √({=p/100|2} × {=1-p/100|2} / {n}) = {=1.96*sqrt(p/100*(1-p/100)/n)|4}, also {=196*sqrt(p/100*(1-p/100)/n)|1} Punkte."
+   },
+   "answer": 3.92,
+   "unit": "",
+   "tol": 0.03,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 400,
+      "min": 100,
+      "max": 900,
+      "step": 100
+     },
+     "p": {
+      "v": 20,
+      "min": 10,
+      "max": 50,
+      "step": 10
+     }
+    },
+    "expr": "196*sqrt(p/100*(1-p/100)/n)"
+   },
+   "id": "biostat-c2-estimation-et-tests-0005"
+  },
+  {
+   "chapter": {
+    "fr": "L'intervalle de confiance",
+    "en": "The confidence interval",
+    "de": "Das Konfidenzintervall"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L'intervalle de confiance porte sur le paramètre de la population, pas sur les individus. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The confidence interval is about the population parameter, not individuals. Answer derived from the chapter (written by LASO).",
+    "de": "Das Konfidenzintervall betrifft den Parameter der Grundgesamtheit, nicht die Individuen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Que signifie un intervalle de confiance à 95 % de la moyenne ?",
+    "en": "What does a 95 % confidence interval of the mean signify?",
+    "de": "Was bedeutet ein 95-%-Konfidenzintervall des Mittelwerts?"
+   },
+   "options": [
+    {
+     "fr": "Il a 95 % de chances de contenir la vraie moyenne de la population.",
+     "en": "It has a 95 % chance of containing the true population mean.",
+     "de": "Es enthält mit 95 % Wahrscheinlichkeit den wahren Mittelwert der Grundgesamtheit."
+    },
+    {
+     "fr": "95 % des individus ont une valeur dans cet intervalle.",
+     "en": "95 % of individuals have a value in this interval.",
+     "de": "95 % der Individuen haben einen Wert in diesem Intervall."
+    },
+    {
+     "fr": "Il s'élargit quand n augmente.",
+     "en": "It widens as n increases.",
+     "de": "Es wird breiter, wenn n wächst."
+    },
+    {
+     "fr": "La moyenne de l'échantillon y est forcément comprise.",
+     "en": "The sample mean necessarily lies within it.",
+     "de": "Der Stichprobenmittelwert liegt zwingend darin."
+    }
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Définition.",
+     "en": "Definition.",
+     "de": "Definition."
+    },
+    {
+     "fr": "Ce serait m ± 1,96 s.",
+     "en": "That would be m ± 1.96 s.",
+     "de": "Das wäre m ± 1,96 s."
+    },
+    {
+     "fr": "Il rétrécit.",
+     "en": "It narrows.",
+     "de": "Es wird enger."
+    },
+    {
+     "fr": "Elle en est le centre.",
+     "en": "It is its centre.",
+     "de": "Er ist sein Mittelpunkt."
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0006"
+  },
+  {
+   "chapter": {
+    "fr": "L'intervalle de confiance",
+    "en": "The confidence interval",
+    "de": "Das Konfidenzintervall"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Il est plus large : on utilise 2,58 au lieu de 1,96. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "It is wider: 2.58 is used instead of 1.96. Answer derived from the chapter (written by LASO).",
+    "de": "Es ist breiter: Man verwendet 2,58 statt 1,96. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Un intervalle de confiance à 99 % est plus étroit qu'un intervalle à 95 % calculé sur les mêmes données.",
+    "en": "A 99 % confidence interval is narrower than a 95 % interval calculated from the same data.",
+    "de": "Ein 99-%-Konfidenzintervall ist enger als ein 95-%-Intervall aus denselben Daten."
+   },
+   "answer": false,
+   "id": "biostat-c2-estimation-et-tests-0007"
+  },
+  {
+   "chapter": {
+    "fr": "Le principe d'un test statistique",
+    "en": "The principle of a statistical test",
+    "de": "Das Prinzip eines statistischen Tests"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Le seuil se fixe avant de regarder les données. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The threshold is set before looking at the data. Answer derived from the chapter (written by LASO).",
+    "de": "Die Schwelle wird festgelegt, bevor man die Daten ansieht. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Remets dans l'ordre les étapes d'un test statistique.",
+    "en": "Put the steps of a statistical test in order.",
+    "de": "Bringe die Schritte eines statistischen Tests in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Poser H₀ et H₁",
+     "en": "State H₀ and H₁",
+     "de": "H₀ und H₁ aufstellen"
+    },
+    {
+     "fr": "Fixer le seuil α",
+     "en": "Set the threshold α",
+     "de": "Die Schwelle α festlegen"
+    },
+    {
+     "fr": "Choisir le test et vérifier ses conditions",
+     "en": "Choose the test and check its conditions",
+     "de": "Den Test wählen und Voraussetzungen prüfen"
+    },
+    {
+     "fr": "Calculer la statistique et p",
+     "en": "Calculate the statistic and p",
+     "de": "Statistik und p berechnen"
+    },
+    {
+     "fr": "Conclure",
+     "en": "Conclude",
+     "de": "Schlussfolgern"
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0008"
+  },
+  {
+   "chapter": {
+    "fr": "Le principe d'un test statistique",
+    "en": "The principle of a statistical test",
+    "de": "Das Prinzip eines statistischen Tests"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "p compare les données à H₀ ; il ne dit ni la probabilité de H₀ ni l'importance de l'effet. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "p compares the data with H₀; it gives neither the probability of H₀ nor the size of the effect. Answer derived from the chapter (written by LASO).",
+    "de": "p vergleicht die Daten mit H₀; es nennt weder die Wahrscheinlichkeit von H₀ noch die Größe des Effekts. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un test donne p = 0,03. Quelles interprétations sont correctes ?",
+    "en": "A test gives p = 0.03. Which interpretations are correct?",
+    "de": "Ein Test ergibt p = 0,03. Welche Deutungen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Si H₀ était vraie, on observerait une différence au moins aussi grande 3 fois sur 100.",
+     "en": "If H₀ were true, a difference at least as large would be observed 3 times in 100.",
+     "de": "Wäre H₀ wahr, würde man in 3 von 100 Fällen einen mindestens so großen Unterschied beobachten."
+    },
+    {
+     "fr": "On rejette H₀ au seuil de 5 %.",
+     "en": "H₀ is rejected at the 5 % level.",
+     "de": "H₀ wird auf dem 5-%-Niveau abgelehnt."
+    },
+    {
+     "fr": "Il y a 3 % de chances que H₀ soit vraie.",
+     "en": "There is a 3 % chance that H₀ is true.",
+     "de": "H₀ ist mit 3 % Wahrscheinlichkeit wahr."
+    },
+    {
+     "fr": "La différence est forcément importante en pratique.",
+     "en": "The difference is necessarily important in practice.",
+     "de": "Der Unterschied ist zwangsläufig praktisch bedeutsam."
+    },
+    {
+     "fr": "On rejetterait H₀ au seuil de 1 %.",
+     "en": "H₀ would be rejected at the 1 % level.",
+     "de": "H₀ würde auf dem 1-%-Niveau abgelehnt."
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "Définition de p.",
+     "en": "Definition of p.",
+     "de": "Definition von p."
+    },
+    {
+     "fr": "0,03 < 0,05.",
+     "en": "0.03 < 0.05.",
+     "de": "0,03 < 0,05."
+    },
+    {
+     "fr": "p n'est pas la probabilité de H₀.",
+     "en": "p is not the probability of H₀.",
+     "de": "p ist nicht die Wahrscheinlichkeit von H₀."
+    },
+    {
+     "fr": "p ne mesure pas la taille de l'effet.",
+     "en": "p does not measure effect size.",
+     "de": "p misst nicht die Effektgröße."
+    },
+    {
+     "fr": "0,03 > 0,01.",
+     "en": "0.03 > 0.01.",
+     "de": "0,03 > 0,01."
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0009"
+  },
+  {
+   "chapter": {
+    "fr": "Le principe d'un test statistique",
+    "en": "The principle of a statistical test",
+    "de": "Das Prinzip eines statistischen Tests"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Ne pas rejeter H₀ n'est pas l'accepter : l'étude manquait peut-être de puissance. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Not rejecting H₀ is not accepting it: the study may have lacked power. Answer derived from the chapter (written by LASO).",
+    "de": "H₀ nicht abzulehnen heißt nicht, sie anzunehmen: Der Studie fehlte vielleicht die Power. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Un résultat non significatif prouve que les deux traitements sont équivalents.",
+    "en": "A non-significant result proves that the two treatments are equivalent.",
+    "de": "Ein nicht signifikantes Ergebnis beweist, dass die beiden Behandlungen gleichwertig sind."
+   },
+   "answer": false,
+   "id": "biostat-c2-estimation-et-tests-0010"
+  },
+  {
+   "chapter": {
+    "fr": "Le principe d'un test statistique",
+    "en": "The principle of a statistical test",
+    "de": "Das Prinzip eines statistischen Tests"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est elle que le test cherche à rejeter. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "It is the one the test tries to reject. Answer derived from the chapter (written by LASO).",
+    "de": "Sie ist es, die der Test abzulehnen versucht. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Hypothèse nulle H₀ : définition ?",
+    "en": "Null hypothesis H₀: definition?",
+    "de": "Nullhypothese H₀: Definition?"
+   },
+   "back": {
+    "fr": "L'hypothèse de départ selon laquelle il n'y a pas de différence ou pas de lien : toute différence observée serait due au hasard.",
+    "en": "The starting hypothesis that there is no difference or no link: any observed difference would be due to chance.",
+    "de": "Die Ausgangshypothese, dass es keinen Unterschied oder keinen Zusammenhang gibt: Jeder beobachtete Unterschied wäre zufallsbedingt."
+   },
+   "id": "biostat-c2-estimation-et-tests-0011"
+  },
+  {
+   "chapter": {
+    "fr": "Les risques d'erreur et la puissance",
+    "en": "Error risks and power",
+    "de": "Fehlerrisiken und Power"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "α : faux positif. β : faux négatif. Puissance = 1 − β. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "α: false positive. β: false negative. Power = 1 − β. Answer derived from the chapter (written by LASO).",
+    "de": "α: falsch positiv. β: falsch negativ. Power = 1 − β. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque notion à sa définition.",
+    "en": "Match each concept with its definition.",
+    "de": "Ordne jedem Begriff seine Definition zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Risque α",
+      "en": "Risk α",
+      "de": "Risiko α"
+     },
+     "right": {
+      "fr": "Rejeter H₀ alors qu'elle est vraie",
+      "en": "Rejecting H₀ when it is true",
+      "de": "H₀ ablehnen, obwohl sie wahr ist"
+     }
+    },
+    {
+     "left": {
+      "fr": "Risque β",
+      "en": "Risk β",
+      "de": "Risiko β"
+     },
+     "right": {
+      "fr": "Ne pas rejeter H₀ alors qu'elle est fausse",
+      "en": "Not rejecting H₀ when it is false",
+      "de": "H₀ nicht ablehnen, obwohl sie falsch ist"
+     }
+    },
+    {
+     "left": {
+      "fr": "Puissance",
+      "en": "Power",
+      "de": "Power"
+     },
+     "right": {
+      "fr": "Probabilité de détecter une différence réelle",
+      "en": "Probability of detecting a real difference",
+      "de": "Wahrscheinlichkeit, einen echten Unterschied zu erkennen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Degré de signification p",
+      "en": "p-value",
+      "de": "p-Wert"
+     },
+     "right": {
+      "fr": "Probabilité du résultat observé, ou plus extrême, sous H₀",
+      "en": "Probability of the observed result, or more extreme, under H₀",
+      "de": "Wahrscheinlichkeit des beobachteten oder eines extremeren Ergebnisses unter H₀"
+     }
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0012"
+  },
+  {
+   "chapter": {
+    "fr": "Les risques d'erreur et la puissance",
+    "en": "Error risks and power",
+    "de": "Fehlerrisiken und Power"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Puissance : n grand, effet grand, variabilité faible, α plus large. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Power: large n, large effect, low variability, larger α. Answer derived from the chapter (written by LASO).",
+    "de": "Power: großes n, großer Effekt, geringe Variabilität, größeres α. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Qu'est-ce qui augmente la puissance d'une étude ?",
+    "en": "What increases the power of a study?",
+    "de": "Was erhöht die Power einer Studie?"
+   },
+   "options": [
+    {
+     "fr": "Augmenter la taille de l'échantillon",
+     "en": "Increasing the sample size",
+     "de": "Den Stichprobenumfang vergrößern"
+    },
+    {
+     "fr": "Une différence réelle plus grande",
+     "en": "A larger real difference",
+     "de": "Ein größerer wahrer Unterschied"
+    },
+    {
+     "fr": "Une variabilité plus faible",
+     "en": "Lower variability",
+     "de": "Geringere Variabilität"
+    },
+    {
+     "fr": "Abaisser α de 5 % à 1 %",
+     "en": "Lowering α from 5 % to 1 %",
+     "de": "α von 5 % auf 1 % senken"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Moyen principal.",
+     "en": "The main way.",
+     "de": "Wichtigster Weg."
+    },
+    {
+     "fr": "Plus facile à détecter.",
+     "en": "Easier to detect.",
+     "de": "Leichter zu erkennen."
+    },
+    {
+     "fr": "Moins de bruit.",
+     "en": "Less noise.",
+     "de": "Weniger Rauschen."
+    },
+    {
+     "fr": "Cela la diminue : on rejette H₀ plus difficilement.",
+     "en": "That reduces it: H₀ is harder to reject.",
+     "de": "Das senkt sie: H₀ wird schwerer abgelehnt."
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0013"
+  },
+  {
+   "chapter": {
+    "fr": "Les risques d'erreur et la puissance",
+    "en": "Error risks and power",
+    "de": "Fehlerrisiken und Power"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La puissance est le complément du risque de deuxième espèce. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Power is the complement of the type II risk. Answer derived from the chapter (written by LASO).",
+    "de": "Die Power ist das Komplement des Risikos 2. Art. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Une étude a un risque β de {b} %. Quelle est sa puissance, en % ?",
+    "en": "A study has a β risk of {b} %. What is its power, in %?",
+    "de": "Eine Studie hat ein β-Risiko von {b} %. Wie groß ist ihre Power in %?"
+   },
+   "steps": {
+    "fr": "Puissance = 1 − β = 100 − {b} = {=100-b} %.",
+    "en": "Power = 1 − β = 100 − {b} = {=100-b} %.",
+    "de": "Power = 1 − β = 100 − {b} = {=100-b} %."
+   },
+   "answer": 80,
+   "unit": "%",
+   "tol": 0.005,
+   "gen": {
+    "vars": {
+     "b": {
+      "v": 20,
+      "min": 5,
+      "max": 30,
+      "step": 5
+     }
+    },
+    "expr": "100-b"
+   },
+   "id": "biostat-c2-estimation-et-tests-0014"
+  },
+  {
+   "chapter": {
+    "fr": "Les risques d'erreur et la puissance",
+    "en": "Error risks and power",
+    "de": "Fehlerrisiken und Power"
+   },
+   "type": "tf",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "La signification dépend de n ; il faut regarder la taille de l'effet. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Significance depends on n; look at the effect size. Answer derived from the chapter (written by LASO).",
+    "de": "Die Signifikanz hängt von n ab; man muss die Effektgröße betrachten. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Avec un très grand échantillon, une différence sans intérêt clinique peut être statistiquement significative.",
+    "en": "With a very large sample, a difference of no clinical interest may be statistically significant.",
+    "de": "Bei einer sehr großen Stichprobe kann ein klinisch belangloser Unterschied statistisch signifikant sein."
+   },
+   "answer": true,
+   "id": "biostat-c2-estimation-et-tests-0015"
+  },
+  {
+   "chapter": {
+    "fr": "Choisir le bon test",
+    "en": "Choosing the right test",
+    "de": "Den richtigen Test wählen"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Type de variable et nombre de groupes décident du test. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Type of variable and number of groups decide the test. Answer derived from the chapter (written by LASO).",
+    "de": "Variablentyp und Zahl der Gruppen bestimmen den Test. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque situation au test adapté.",
+    "en": "Match each situation with the suitable test.",
+    "de": "Ordne jeder Situation den passenden Test zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Comparer la glycémie moyenne de deux groupes de patients différents",
+      "en": "Compare mean blood glucose in two groups of different patients",
+      "de": "Mittleren Blutzucker zweier Gruppen verschiedener Patienten vergleichen"
+     },
+     "right": {
+      "fr": "t de Student",
+      "en": "Student's t",
+      "de": "Student-t-Test"
+     }
+    },
+    {
+     "left": {
+      "fr": "Comparer la pression artérielle des mêmes patients avant et après traitement",
+      "en": "Compare blood pressure in the same patients before and after treatment",
+      "de": "Blutdruck derselben Patienten vor und nach Behandlung vergleichen"
+     },
+     "right": {
+      "fr": "t de Student apparié",
+      "en": "Paired Student's t",
+      "de": "Gepaarter t-Test"
+     }
+    },
+    {
+     "left": {
+      "fr": "Comparer la proportion de guérisons dans deux groupes",
+      "en": "Compare the proportion of recoveries in two groups",
+      "de": "Anteil der Genesungen in zwei Gruppen vergleichen"
+     },
+     "right": {
+      "fr": "χ²",
+      "en": "χ²",
+      "de": "χ²"
+     }
+    },
+    {
+     "left": {
+      "fr": "Comparer la moyenne de trois groupes",
+      "en": "Compare the mean of three groups",
+      "de": "Mittelwert dreier Gruppen vergleichen"
+     },
+     "right": {
+      "fr": "ANOVA",
+      "en": "ANOVA",
+      "de": "ANOVA"
+     }
+    },
+    {
+     "left": {
+      "fr": "Étudier le lien entre l'âge et le taux de cholestérol",
+      "en": "Study the link between age and cholesterol level",
+      "de": "Zusammenhang zwischen Alter und Cholesterinwert untersuchen"
+     },
+     "right": {
+      "fr": "Corrélation",
+      "en": "Correlation",
+      "de": "Korrelation"
+     }
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0016"
+  },
+  {
+   "chapter": {
+    "fr": "Choisir le bon test",
+    "en": "Choosing the right test",
+    "de": "Den richtigen Test wählen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un tableau 2 × 2 a un seul degré de liberté. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "A 2 × 2 table has a single degree of freedom. Answer derived from the chapter (written by LASO).",
+    "de": "Eine 2 × 2-Tafel hat einen einzigen Freiheitsgrad. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Un tableau de contingence a {L} lignes et {C} colonnes. Combien de degrés de liberté a le test du χ² ?",
+    "en": "A contingency table has {L} rows and {C} columns. How many degrees of freedom does the χ² test have?",
+    "de": "Eine Kontingenztafel hat {L} Zeilen und {C} Spalten. Wie viele Freiheitsgrade hat der χ²-Test?"
+   },
+   "steps": {
+    "fr": "ddl = (L − 1) × (C − 1) = ({L} − 1) × ({C} − 1) = {=(L-1)*(C-1)}.",
+    "en": "df = (L − 1) × (C − 1) = ({L} − 1) × ({C} − 1) = {=(L-1)*(C-1)}.",
+    "de": "FG = (L − 1) × (C − 1) = ({L} − 1) × ({C} − 1) = {=(L-1)*(C-1)}."
+   },
+   "answer": 2,
+   "unit": "",
+   "tol": 0.01,
+   "gen": {
+    "vars": {
+     "L": {
+      "v": 2,
+      "min": 2,
+      "max": 4,
+      "step": 1
+     },
+     "C": {
+      "v": 3,
+      "min": 2,
+      "max": 5,
+      "step": 1
+     }
+    },
+    "expr": "(L-1)*(C-1)"
+   },
+   "id": "biostat-c2-estimation-et-tests-0017"
+  },
+  {
+   "chapter": {
+    "fr": "Choisir le bon test",
+    "en": "Choosing the right test",
+    "de": "Den richtigen Test wählen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Petits effectifs : Fisher. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Small counts: Fisher. Answer derived from the chapter (written by LASO).",
+    "de": "Kleine Häufigkeiten: Fisher. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Dans un test du χ², un effectif théorique vaut 3. Que faut-il faire ?",
+    "en": "In a χ² test one expected count is 3. What should be done?",
+    "de": "In einem χ²-Test beträgt eine erwartete Häufigkeit 3. Was ist zu tun?"
+   },
+   "options": [
+    {
+     "fr": "Utiliser le test exact de Fisher",
+     "en": "Use Fisher's exact test",
+     "de": "Den exakten Fisher-Test verwenden"
+    },
+    {
+     "fr": "Utiliser quand même le χ²",
+     "en": "Use χ² anyway",
+     "de": "Trotzdem χ² verwenden"
+    },
+    {
+     "fr": "Utiliser un test de Student",
+     "en": "Use a Student's t-test",
+     "de": "Einen t-Test verwenden"
+    },
+    {
+     "fr": "Supprimer la case",
+     "en": "Delete the cell",
+     "de": "Die Zelle löschen"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Les effectifs théoriques doivent être d'au moins 5 pour le χ².",
+     "en": "Expected counts must be at least 5 for χ².",
+     "de": "Für χ² müssen die erwarteten Häufigkeiten mindestens 5 betragen."
+    },
+    {
+     "fr": "Sa condition d'application n'est pas remplie.",
+     "en": "Its condition of use is not met.",
+     "de": "Seine Voraussetzung ist nicht erfüllt."
+    },
+    {
+     "fr": "Il compare des moyennes, pas des proportions.",
+     "en": "It compares means, not proportions.",
+     "de": "Er vergleicht Mittelwerte, nicht Anteile."
+    },
+    {
+     "fr": "On ne supprime pas des données.",
+     "en": "Data are not deleted.",
+     "de": "Daten werden nicht gelöscht."
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0018"
+  },
+  {
+   "chapter": {
+    "fr": "Choisir le bon test",
+    "en": "Choosing the right test",
+    "de": "Den richtigen Test wählen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est justement ce qu'il ne suppose pas : il travaille sur les rangs. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "That is exactly what it does not assume: it works on ranks. Answer derived from the chapter (written by LASO).",
+    "de": "Genau das setzt er nicht voraus: Er arbeitet mit Rängen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Un test non paramétrique suppose que la variable suit une loi normale.",
+    "en": "A non-parametric test assumes the variable follows a normal distribution.",
+    "de": "Ein nichtparametrischer Test setzt voraus, dass die Variable normalverteilt ist."
+   },
+   "answer": false,
+   "id": "biostat-c2-estimation-et-tests-0019"
+  },
+  {
+   "chapter": {
+    "fr": "Corrélation et mesures d'association",
+    "en": "Correlation and measures of association",
+    "de": "Korrelation und Assoziationsmaße"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un RR de 3 signifie que l'exposition multiplie le risque par 3. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "An RR of 3 means exposure multiplies the risk by 3. Answer derived from the chapter (written by LASO).",
+    "de": "Ein RR von 3 bedeutet, dass die Exposition das Risiko verdreifacht. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans une cohorte, l'incidence d'une maladie est de {ie} % chez les exposés et de {ine} % chez les non-exposés. Quel est le risque relatif ?",
+    "en": "In a cohort the incidence of a disease is {ie} % in the exposed and {ine} % in the unexposed. What is the relative risk?",
+    "de": "In einer Kohorte beträgt die Inzidenz einer Krankheit {ie} % bei Exponierten und {ine} % bei Nichtexponierten. Wie groß ist das relative Risiko?"
+   },
+   "steps": {
+    "fr": "RR = incidence chez les exposés / incidence chez les non-exposés = {ie} / {ine} = {=ie/ine|2}.",
+    "en": "RR = incidence in the exposed / incidence in the unexposed = {ie} / {ine} = {=ie/ine|2}.",
+    "de": "RR = Inzidenz bei Exponierten / Inzidenz bei Nichtexponierten = {ie} / {ine} = {=ie/ine|2}."
+   },
+   "answer": 3,
+   "unit": "",
+   "tol": 0.02,
+   "gen": {
+    "vars": {
+     "ie": {
+      "v": 15,
+      "min": 10,
+      "max": 30,
+      "step": 5
+     },
+     "ine": {
+      "v": 5,
+      "min": 2,
+      "max": 8,
+      "step": 1
+     }
+    },
+    "expr": "ie/ine"
+   },
+   "id": "biostat-c2-estimation-et-tests-0020"
+  },
+  {
+   "chapter": {
+    "fr": "Corrélation et mesures d'association",
+    "en": "Correlation and measures of association",
+    "de": "Korrelation und Assoziationsmaße"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Produit en croix : exposés malades × non-exposés sains, divisé par l'autre diagonale. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Cross-product: exposed cases × unexposed controls, divided by the other diagonal. Answer derived from the chapter (written by LASO).",
+    "de": "Kreuzprodukt: exponierte Fälle × nicht exponierte Kontrollen, geteilt durch die andere Diagonale. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Étude cas-témoins : parmi les cas, {a} sont exposés et {c} non exposés ; parmi les témoins, {b} sont exposés et {dd} non exposés. Quel est l'odds ratio ?",
+    "en": "Case-control study: among cases {a} are exposed and {c} unexposed; among controls {b} are exposed and {dd} unexposed. What is the odds ratio?",
+    "de": "Fall-Kontroll-Studie: Unter den Fällen sind {a} exponiert und {c} nicht exponiert; unter den Kontrollen sind {b} exponiert und {dd} nicht exponiert. Wie groß ist das Odds Ratio?"
+   },
+   "steps": {
+    "fr": "OR = (a × d) / (b × c) = ({a} × {dd}) / ({b} × {c}) = {=a*dd} / {=b*c} = {=a*dd/(b*c)|2}.",
+    "en": "OR = (a × d) / (b × c) = ({a} × {dd}) / ({b} × {c}) = {=a*dd} / {=b*c} = {=a*dd/(b*c)|2}.",
+    "de": "OR = (a × d) / (b × c) = ({a} × {dd}) / ({b} × {c}) = {=a*dd} / {=b*c} = {=a*dd/(b*c)|2}."
+   },
+   "answer": 6,
+   "unit": "",
+   "tol": 0.02,
+   "gen": {
+    "vars": {
+     "a": {
+      "v": 60,
+      "min": 40,
+      "max": 80,
+      "step": 10
+     },
+     "c": {
+      "v": 40,
+      "min": 20,
+      "max": 60,
+      "step": 10
+     },
+     "b": {
+      "v": 20,
+      "min": 10,
+      "max": 40,
+      "step": 10
+     },
+     "dd": {
+      "v": 80,
+      "min": 60,
+      "max": 90,
+      "step": 10
+     }
+    },
+    "expr": "a*dd/(b*c)"
+   },
+   "id": "biostat-c2-estimation-et-tests-0021"
+  },
+  {
+   "chapter": {
+    "fr": "Corrélation et mesures d'association",
+    "en": "Correlation and measures of association",
+    "de": "Korrelation und Assoziationsmaße"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le NNT est l'inverse de la réduction absolue du risque. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The NNT is the inverse of the absolute risk reduction. Answer derived from the chapter (written by LASO).",
+    "de": "Die NNT ist der Kehrwert der absoluten Risikoreduktion. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans un essai, {r0} % des patients du groupe placebo font un infarctus, contre {r1} % dans le groupe traité. Combien de patients faut-il traiter pour éviter un infarctus (NNT) ?",
+    "en": "In a trial, {r0} % of patients in the placebo group have a heart attack, against {r1} % in the treated group. How many patients must be treated to avoid one heart attack (NNT)?",
+    "de": "In einer Studie erleiden {r0} % der Patienten der Placebogruppe einen Infarkt, gegenüber {r1} % in der Behandlungsgruppe. Wie viele Patienten muss man behandeln, um einen Infarkt zu verhindern (NNT)?"
+   },
+   "steps": {
+    "fr": "RAR = {r0} % − {r1} % = {=r0-r1} %, soit {=(r0-r1)/100|2}. NNT = 1 / RAR = 100 / {=r0-r1} = {=100/(r0-r1)|1}.",
+    "en": "ARR = {r0} % − {r1} % = {=r0-r1} %, i.e. {=(r0-r1)/100|2}. NNT = 1 / ARR = 100 / {=r0-r1} = {=100/(r0-r1)|1}.",
+    "de": "ARR = {r0} % − {r1} % = {=r0-r1} %, also {=(r0-r1)/100|2}. NNT = 1 / ARR = 100 / {=r0-r1} = {=100/(r0-r1)|1}."
+   },
+   "answer": 25,
+   "unit": "",
+   "tol": 0.03,
+   "gen": {
+    "vars": {
+     "r0": {
+      "v": 10,
+      "min": 8,
+      "max": 20,
+      "step": 2
+     },
+     "r1": {
+      "v": 6,
+      "min": 2,
+      "max": 6,
+      "step": 2
+     }
+    },
+    "expr": "100/(r0-r1)"
+   },
+   "id": "biostat-c2-estimation-et-tests-0022"
+  },
+  {
+   "chapter": {
+    "fr": "Corrélation et mesures d'association",
+    "en": "Correlation and measures of association",
+    "de": "Korrelation und Assoziationsmaße"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Pour un rapport (RR, OR), la valeur neutre est 1. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "For a ratio (RR, OR) the neutral value is 1. Answer derived from the chapter (written by LASO).",
+    "de": "Bei einem Verhältnis (RR, OR) ist der neutrale Wert 1. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un odds ratio vaut 2,4 avec un intervalle de confiance à 95 % allant de 0,9 à 6,1. Que conclure ?",
+    "en": "An odds ratio is 2.4 with a 95 % confidence interval from 0.9 to 6.1. What can be concluded?",
+    "de": "Ein Odds Ratio beträgt 2,4 mit einem 95-%-Konfidenzintervall von 0,9 bis 6,1. Was folgt daraus?"
+   },
+   "options": [
+    {
+     "fr": "Le lien n'est pas statistiquement significatif au seuil de 5 %.",
+     "en": "The link is not statistically significant at the 5 % level.",
+     "de": "Der Zusammenhang ist auf dem 5-%-Niveau nicht statistisch signifikant."
+    },
+    {
+     "fr": "L'exposition est un facteur de risque prouvé.",
+     "en": "Exposure is a proven risk factor.",
+     "de": "Die Exposition ist ein bewiesener Risikofaktor."
+    },
+    {
+     "fr": "L'exposition est protectrice.",
+     "en": "Exposure is protective.",
+     "de": "Die Exposition schützt."
+    },
+    {
+     "fr": "L'étude manque peut-être de puissance.",
+     "en": "The study may lack power.",
+     "de": "Der Studie fehlt möglicherweise die Power."
+    }
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "why": [
+    {
+     "fr": "L'intervalle contient 1.",
+     "en": "The interval contains 1.",
+     "de": "Das Intervall enthält die 1."
+    },
+    {
+     "fr": "Non prouvé : 1 est dans l'intervalle.",
+     "en": "Not proven: 1 is in the interval.",
+     "de": "Nicht bewiesen: Die 1 liegt im Intervall."
+    },
+    {
+     "fr": "L'estimation est supérieure à 1.",
+     "en": "The estimate is above 1.",
+     "de": "Der Schätzwert liegt über 1."
+    },
+    {
+     "fr": "Intervalle large : effectif insuffisant.",
+     "en": "Wide interval: insufficient numbers.",
+     "de": "Breites Intervall: zu kleine Fallzahl."
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0023"
+  },
+  {
+   "chapter": {
+    "fr": "Corrélation et mesures d'association",
+    "en": "Correlation and measures of association",
+    "de": "Korrelation und Assoziationsmaße"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Corrélation n'est pas causalité : un facteur de confusion peut expliquer le lien. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Correlation is not causation: a confounding factor may explain the link. Answer derived from the chapter (written by LASO).",
+    "de": "Korrelation ist nicht Kausalität: Ein Störfaktor kann den Zusammenhang erklären. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Un coefficient de corrélation proche de +1 prouve que l'une des variables cause l'autre.",
+    "en": "A correlation coefficient close to +1 proves that one variable causes the other.",
+    "de": "Ein Korrelationskoeffizient nahe +1 beweist, dass eine Variable die andere verursacht."
+   },
+   "answer": false,
+   "id": "biostat-c2-estimation-et-tests-0024"
+  },
+  {
+   "chapter": {
+    "fr": "Corrélation et mesures d'association",
+    "en": "Correlation and measures of association",
+    "de": "Korrelation und Assoziationsmaße"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Dans une étude cas-témoins, on ne peut pas calculer d'incidence, donc pas de risque relatif. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "In a case-control study incidence cannot be calculated, hence no relative risk. Answer derived from the chapter (written by LASO).",
+    "de": "In einer Fall-Kontroll-Studie lässt sich keine Inzidenz berechnen, also kein relatives Risiko. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque mesure au type d'étude où on l'utilise.",
+    "en": "Match each measure with the type of study in which it is used.",
+    "de": "Ordne jedem Maß den Studientyp zu, in dem es verwendet wird."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Risque relatif",
+      "en": "Relative risk",
+      "de": "Relatives Risiko"
+     },
+     "right": {
+      "fr": "Étude de cohorte",
+      "en": "Cohort study",
+      "de": "Kohortenstudie"
+     }
+    },
+    {
+     "left": {
+      "fr": "Odds ratio",
+      "en": "Odds ratio",
+      "de": "Odds Ratio"
+     },
+     "right": {
+      "fr": "Étude cas-témoins",
+      "en": "Case-control study",
+      "de": "Fall-Kontroll-Studie"
+     }
+    },
+    {
+     "left": {
+      "fr": "Nombre de sujets à traiter",
+      "en": "Number needed to treat",
+      "de": "Number needed to treat"
+     },
+     "right": {
+      "fr": "Essai clinique randomisé",
+      "en": "Randomised clinical trial",
+      "de": "Randomisierte klinische Studie"
+     }
+    }
+   ],
+   "id": "biostat-c2-estimation-et-tests-0025"
+  }
+ ]
+}
