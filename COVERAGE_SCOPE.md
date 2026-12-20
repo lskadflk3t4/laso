@@ -11,7 +11,7 @@ Two kinds of work:
 
 Status: ☐ not started · ☑ done
 
-## Plain-language introductions: 72 of 265 chapters
+## Plain-language introductions: 104 of 267 chapters
 
 | | Subject | Chapters | Done |
 |---|---|---|---|
@@ -19,8 +19,8 @@ Status: ☐ not started · ☑ done
 | ☑ | génétique (new) | 3 | 3 |
 | ☑ | biochimie, course documents | 29 | 29 |
 | ☑ | biochimie, book units | 25 | 25 |
-| ☑ | microbiologie (new) | 2 | 2 |
-| ☐ | biocell | 30 | 0 |
+| ☑ | microbiologie (new) | 4 | 4 |
+| ☑ | biocell | 30 | 30 |
 | ☐ | histologie, embryologie | 10 | 0 |
 | ☐ | anatomie | 29 | 0 |
 | ☐ | physique | 42 | 0 |
@@ -36,8 +36,8 @@ Status: ☐ not started · ☑ done
 | ☑ | 2 | Génétique 3 — Génétique des populations (Hardy-Weinberg) et hérédité multifactorielle (22 questions, 5 calculations with fresh numbers) | genetique |
 | ☑ | 3 | Microbiologie 1 — Bactériologie générale (23 questions + 2 diagrams) | microbio (new subject) |
 | ☑ | 3 | Microbiologie 2 — Virologie générale (24 questions) | microbio |
-| ☐ | 4 | Microbiologie 3 — Parasitologie et mycologie | microbio |
-| ☐ | 4 | Immunologie — immunité innée et adaptative (course-style chapter) | microbio |
+| ☑ | 4 | Microbiologie 3 — Parasitologie et mycologie (23 questions) | microbio |
+| ☑ | 4 | Immunologie — immunité innée et adaptative (25 questions + 1 diagram) | microbio |
 | ☐ | 5 | Chimie organique — mécanismes réactionnels (SN1/SN2, E1/E2, additions, SEAr) | chimie |
 | ☐ | 5 | Chimie générale — cinétique chimique et oxydoréduction | chimie |
 | ☐ | 6 | Biostatistiques 1 — statistique descriptive et probabilités (course chapter) | biostat |
