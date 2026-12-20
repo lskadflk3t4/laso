@@ -11,18 +11,18 @@ Two kinds of work:
 
 Status: ☐ not started · ☑ done
 
-## Plain-language introductions: 104 of 267 chapters
+## Plain-language introductions: 145 of 269 chapters
 
 | | Subject | Chapters | Done |
 |---|---|---|---|
-| ☑ | chimie | 13 | 13 |
+| ☑ | chimie | 15 | 15 |
 | ☑ | génétique (new) | 3 | 3 |
 | ☑ | biochimie, course documents | 29 | 29 |
 | ☑ | biochimie, book units | 25 | 25 |
 | ☑ | microbiologie (new) | 4 | 4 |
 | ☑ | biocell | 30 | 30 |
-| ☐ | histologie, embryologie | 10 | 0 |
-| ☐ | anatomie | 29 | 0 |
+| ☑ | histologie, embryologie | 10 | 10 |
+| ☑ | anatomie | 29 | 29 |
 | ☐ | physique | 42 | 0 |
 | ☐ | physiologie | 51 | 0 |
 | ☐ | pharma, shs, méthodo, biostat | 31 | 0 |
@@ -38,8 +38,8 @@ Status: ☐ not started · ☑ done
 | ☑ | 3 | Microbiologie 2 — Virologie générale (24 questions) | microbio |
 | ☑ | 4 | Microbiologie 3 — Parasitologie et mycologie (23 questions) | microbio |
 | ☑ | 4 | Immunologie — immunité innée et adaptative (25 questions + 1 diagram) | microbio |
-| ☐ | 5 | Chimie organique — mécanismes réactionnels (SN1/SN2, E1/E2, additions, SEAr) | chimie |
-| ☐ | 5 | Chimie générale — cinétique chimique et oxydoréduction | chimie |
+| ☑ | 5 | Chimie organique — Mécanismes réactionnels (SN1/SN2, E1/E2, additions, SEAr; 25 questions + 1 diagram) | chimie |
+| ☑ | 5 | Chimie générale — Cinétique chimique et oxydoréduction (26 questions, 7 calculations with fresh numbers, + 1 diagram) | chimie |
 | ☐ | 6 | Biostatistiques 1 — statistique descriptive et probabilités (course chapter) | biostat |
 | ☐ | 6 | Biostatistiques 2 — tests statistiques, intervalles de confiance | biostat |
 | ☐ | 7 | Histologie — tissus musculaires et tissu nerveux | histologie |
