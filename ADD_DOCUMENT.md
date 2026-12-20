@@ -10,7 +10,7 @@ The app picks up whatever is in `content/docs/` the next time you run the build.
   "id": "fiche-9-mitochondrie",          // = the file name without .json (lowercase, a–z 0–9 and -)
   "file": "Fiche 9 - Mitochondrie.md",   // original file name
   "driveId": "…",                        // optional: Google Drive file id of the source
-  "subject": "biocell",                  // chimie | physique | biochimie | biocell | histologie | embryologie | anatomie | pharma | shs | methodo
+  "subject": "biocell",                  // chimie | physique | biostat | biochimie | biocell | genetique | histologie | embryologie | anatomie | physiologie | pharma | shs | methodo
   "kind": "fiche",                       // fiche | poly-cours | diapo | qcm | exercices | ed | mindmap | schema
   "title": {"fr": "…", "en": "…", "de": "…"},
   "keypoints": [ {"fr","en","de"}, … ],  // 6–15 "what you must know" lines

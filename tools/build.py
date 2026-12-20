@@ -20,7 +20,7 @@ import validate as VI            # drill item checks
 import validate_lesson as VL     # chapter checks
 import see_also as SEE           # textbook figure shown with each answer
 
-ORDER = ["chimie", "physique", "biostat", "biochimie", "biocell", "histologie", "embryologie", "anatomie", "physiologie", "pharma", "shs", "methodo"]
+ORDER = ["chimie", "physique", "biostat", "biochimie", "biocell", "genetique", "histologie", "embryologie", "anatomie", "physiologie", "pharma", "shs", "methodo"]
 KIND = {"fiche": 0, "poly-cours": 1, "diapo": 2, "mindmap": 3, "schema": 3, "qcm": 4, "ed": 5, "exercices": 6, "livre": 7}
 
 

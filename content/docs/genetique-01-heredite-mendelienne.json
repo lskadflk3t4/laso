@@ -1,0 +1,3190 @@
+{
+ "id": "genetique-01-heredite-mendelienne",
+ "file": "Compléments LASO — Génétique 1 — Hérédité mendélienne et arbres généalogiques",
+ "collection": "livres",
+ "book": {
+  "id": "laso",
+  "title": "Compléments LASO",
+  "n": 1
+ },
+ "subject": "genetique",
+ "kind": "livre",
+ "title": {
+  "fr": "Génétique 1 — Hérédité mendélienne et arbres généalogiques",
+  "en": "Genetics 1 — Mendelian inheritance and pedigrees",
+  "de": "Genetik 1 — Mendelsche Vererbung und Stammbäume"
+ },
+ "keypoints": [
+  {
+   "fr": "Génotype = allèles portés ; phénotype = caractère observé. Dominant = s'exprime chez l'hétérozygote.",
+   "en": "Genotype = alleles carried; phenotype = observed trait. Dominant = expressed in the heterozygote.",
+   "de": "Genotyp = getragene Allele; Phänotyp = beobachtetes Merkmal. Dominant = beim Heterozygoten ausgeprägt."
+  },
+  {
+   "fr": "Aa × Aa : 1/4 AA, 1/2 Aa, 1/4 aa, soit 3 : 1 en phénotypes ; AaBb × AaBb : 9 : 3 : 3 : 1 si les gènes sont indépendants.",
+   "en": "Aa × Aa: 1/4 AA, 1/2 Aa, 1/4 aa, i.e. 3 : 1 in phenotypes; AaBb × AaBb: 9 : 3 : 3 : 1 if the genes are independent.",
+   "de": "Aa × Aa: 1/4 AA, 1/2 Aa, 1/4 aa, also 3 : 1 im Phänotyp; AaBb × AaBb: 9 : 3 : 3 : 1 bei unabhängigen Genen."
+  },
+  {
+   "fr": "AD : vertical, les deux sexes, risque 1/2. AR : parents sains, fratrie, risque 1/4, consanguinité.",
+   "en": "AD: vertical, both sexes, risk 1/2. AR: healthy parents, sibship, risk 1/4, consanguinity.",
+   "de": "AD: vertikal, beide Geschlechter, Risiko 1/2. AR: gesunde Eltern, Geschwister, Risiko 1/4, Blutsverwandtschaft."
+  },
+  {
+   "fr": "RLX : garçons atteints, femmes conductrices, jamais de père à fils. DLX : père atteint → toutes les filles, aucun fils.",
+   "en": "XR: boys affected, women carriers, never father to son. XD: affected father → all daughters, no sons.",
+   "de": "XR: Jungen betroffen, Frauen Konduktorinnen, nie Vater-Sohn. XD: betroffener Vater → alle Töchter, kein Sohn."
+  },
+  {
+   "fr": "Mitochondrial : transmission par la mère uniquement, hétéroplasmie et effet de seuil.",
+   "en": "Mitochondrial: transmission by the mother only, heteroplasmy and threshold effect.",
+   "de": "Mitochondrial: Vererbung nur durch die Mutter, Heteroplasmie und Schwelleneffekt."
+  },
+  {
+   "fr": "Une transmission père → fils exclut l'hérédité liée à l'X.",
+   "en": "Father → son transmission rules out X-linked inheritance.",
+   "de": "Eine Vater-Sohn-Übertragung schließt X-chromosomale Vererbung aus."
+  },
+  {
+   "fr": "Frère ou sœur sain d'un malade AR : hétérozygote avec une probabilité de 2/3.",
+   "en": "Healthy brother or sister of an AR patient: heterozygous with probability 2/3.",
+   "de": "Gesundes Geschwister eines AR-Kranken: mit Wahrscheinlichkeit 2/3 heterozygot."
+  },
+  {
+   "fr": "Risque AR = P(père Aa) × P(mère Aa) × 1/4 ; chaque grossesse est indépendante.",
+   "en": "AR risk = P(father Aa) × P(mother Aa) × 1/4; each pregnancy is independent.",
+   "de": "AR-Risiko = P(Vater Aa) × P(Mutter Aa) × 1/4; jede Schwangerschaft ist unabhängig."
+  },
+  {
+   "fr": "Pénétrance = tout ou rien ; expressivité = gravité. Anticipation = expansion de triplets.",
+   "en": "Penetrance = all or nothing; expressivity = severity. Anticipation = triplet expansion.",
+   "de": "Penetranz = alles oder nichts; Expressivität = Schweregrad. Antizipation = Triplett-Expansion."
+  },
+  {
+   "fr": "Empreinte : délétion 15q11-q13 paternelle = Prader-Willi, maternelle = Angelman.",
+   "en": "Imprinting: paternal 15q11-q13 deletion = Prader-Willi, maternal = Angelman.",
+   "de": "Prägung: väterliche Deletion 15q11-q13 = Prader-Willi, mütterliche = Angelman."
+  }
+ ],
+ "lesson": {
+  "file": "Compléments LASO — Génétique 1 — Hérédité mendélienne et arbres généalogiques",
+  "title": {
+   "fr": "Génétique 1 — Hérédité mendélienne et arbres généalogiques",
+   "en": "Genetics 1 — Mendelian inheritance and pedigrees",
+   "de": "Genetik 1 — Mendelsche Vererbung und Stammbäume"
+  },
+  "intro": {
+   "fr": "Ce chapitre pose les bases de la génétique humaine : le vocabulaire, les lois de Mendel, les cinq grands modes de transmission des maladies monogéniques, la lecture d'un arbre généalogique et le calcul de risque. Il se termine par les situations qui brouillent les règles simples (pénétrance, néomutation, anticipation, empreinte). C'est un complément rédigé par LASO, sans document de cours correspondant.",
+   "en": "This chapter lays the foundations of human genetics: the vocabulary, Mendel's laws, the five main inheritance patterns of single-gene diseases, reading a pedigree and calculating risk. It ends with the situations that blur the simple rules (penetrance, new mutation, anticipation, imprinting). It is a supplement written by LASO, with no matching course document.",
+   "de": "Dieses Kapitel legt die Grundlagen der Humangenetik: Vokabular, Mendelsche Regeln, die fünf wichtigsten Erbgänge monogener Krankheiten, das Lesen eines Stammbaums und die Risikoberechnung. Am Ende stehen die Situationen, die die einfachen Regeln verwischen (Penetranz, Neumutation, Antizipation, Prägung). Es ist eine von LASO verfasste Ergänzung ohne entsprechendes Kursdokument."
+  },
+  "simple": [
+   {
+    "fr": "Pour presque chaque caractère, tu as reçu deux exemplaires d'une même recette : un de ta mère, un de ton père. Ces recettes sont les gènes, et leurs versions s'appellent des allèles. Parfois une seule version « parle plus fort » que l'autre : on la dit dominante. L'autre, récessive, ne se voit que si tu l'as en double.",
+    "en": "For almost every trait you received two copies of the same recipe: one from your mother, one from your father. These recipes are genes, and their versions are called alleles. Sometimes one version 'speaks louder' than the other: it is called dominant. The other, recessive, shows only if you have it twice.",
+    "de": "Für fast jedes Merkmal hast du zwei Exemplare desselben Rezepts erhalten: eines von der Mutter, eines vom Vater. Diese Rezepte sind die Gene, ihre Versionen heißen Allele. Manchmal „spricht“ eine Version lauter als die andere: Man nennt sie dominant. Die andere, rezessive, zeigt sich nur, wenn du sie doppelt hast."
+   },
+   {
+    "fr": "À chaque enfant, chaque parent ne donne qu'un de ses deux exemplaires, comme à pile ou face. C'est pour cela que la génétique est une affaire de probabilités : deux parents en bonne santé qui portent chacun une recette abîmée cachée ont une chance sur quatre d'avoir un enfant malade.",
+    "en": "To each child, each parent gives only one of their two copies, like tossing a coin. That is why genetics is a matter of probabilities: two healthy parents who each carry one hidden faulty recipe have a one in four chance of having an affected child.",
+    "de": "Jedem Kind gibt jeder Elternteil nur eines seiner beiden Exemplare weiter, wie beim Münzwurf. Deshalb ist Genetik eine Sache der Wahrscheinlichkeit: Zwei gesunde Eltern, die je ein verborgenes fehlerhaftes Rezept tragen, haben eine Chance von eins zu vier, ein krankes Kind zu bekommen."
+   },
+   {
+    "fr": "Un arbre généalogique est le dessin d'une famille : en regardant qui est atteint (hommes, femmes, à chaque génération ou non), on devine comment la maladie se transmet, puis on calcule le risque pour un futur enfant.",
+    "en": "A pedigree is a drawing of a family: by looking at who is affected (men, women, in every generation or not) you work out how the disease is passed on, then calculate the risk for a future child.",
+    "de": "Ein Stammbaum ist die Zeichnung einer Familie: Wer betroffen ist (Männer, Frauen, in jeder Generation oder nicht), verrät, wie die Krankheit vererbt wird; dann berechnet man das Risiko für ein künftiges Kind."
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "fr": "Le vocabulaire : gène, allèle, génotype, phénotype",
+     "en": "The vocabulary: gene, allele, genotype, phenotype",
+     "de": "Das Vokabular: Gen, Allel, Genotyp, Phänotyp"
+    },
+    "blocks": [
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Ce chapitre est un complément rédigé par LASO à partir des connaissances classiques de génétique de première année (niveau PASS/LAS). Il ne vient d'aucun de tes documents de cours : si ton enseignant donne une définition ou un chiffre différent, c'est sa version qui compte à l'examen.",
+       "en": "This chapter is a supplement written by LASO from standard first-year genetics (PASS/LAS level). It does not come from any of your course documents: if your teacher gives a different definition or figure, their version is the one that counts in the exam.",
+       "de": "Dieses Kapitel ist eine Ergänzung, die LASO aus dem Standardwissen der Genetik im ersten Studienjahr (Niveau PASS/LAS) verfasst hat. Es stammt aus keinem deiner Kursdokumente: Wenn deine Lehrperson eine andere Definition oder Zahl nennt, zählt in der Prüfung ihre Fassung."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un gène est un segment d'ADN qui porte l'information pour fabriquer un produit, le plus souvent une protéine. Sa place sur le chromosome s'appelle le locus. Un même gène peut exister en plusieurs versions, les allèles, qui diffèrent par leur séquence.",
+       "en": "A gene is a segment of DNA carrying the information to make a product, most often a protein. Its position on the chromosome is called the locus. One gene can exist in several versions, the alleles, which differ in their sequence.",
+       "de": "Ein Gen ist ein DNA-Abschnitt, der die Information für ein Produkt trägt, meist ein Protein. Sein Ort auf dem Chromosom heißt Locus. Ein Gen kann in mehreren Versionen vorkommen, den Allelen, die sich in ihrer Sequenz unterscheiden."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Nos cellules sont diploïdes : 23 paires de chromosomes, dont 22 paires d'autosomes et une paire de chromosomes sexuels (XX chez la femme, XY chez l'homme). Pour chaque gène autosomique, nous avons donc deux allèles, l'un reçu du père, l'autre de la mère.",
+       "en": "Our cells are diploid: 23 pairs of chromosomes, of which 22 pairs are autosomes and one pair is sex chromosomes (XX in women, XY in men). For every autosomal gene we therefore have two alleles, one received from the father, the other from the mother.",
+       "de": "Unsere Zellen sind diploid: 23 Chromosomenpaare, davon 22 Autosomenpaare und ein Paar Geschlechtschromosomen (XX bei der Frau, XY beim Mann). Für jedes autosomale Gen haben wir daher zwei Allele, eines vom Vater, eines von der Mutter."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Terme",
+        "en": "Term",
+        "de": "Begriff"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       },
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Génotype",
+         "en": "Genotype",
+         "de": "Genotyp"
+        },
+        {
+         "fr": "Les allèles portés à un locus",
+         "en": "The alleles carried at a locus",
+         "de": "Die Allele an einem Locus"
+        },
+        {
+         "fr": "Aa",
+         "en": "Aa",
+         "de": "Aa"
+        }
+       ],
+       [
+        {
+         "fr": "Phénotype",
+         "en": "Phenotype",
+         "de": "Phänotyp"
+        },
+        {
+         "fr": "Le caractère observable qui en résulte",
+         "en": "The observable trait that results",
+         "de": "Das daraus entstehende sichtbare Merkmal"
+        },
+        {
+         "fr": "Groupe sanguin A",
+         "en": "Blood group A",
+         "de": "Blutgruppe A"
+        }
+       ],
+       [
+        {
+         "fr": "Homozygote",
+         "en": "Homozygous",
+         "de": "Homozygot"
+        },
+        {
+         "fr": "Deux allèles identiques",
+         "en": "Two identical alleles",
+         "de": "Zwei gleiche Allele"
+        },
+        {
+         "fr": "AA ou aa",
+         "en": "AA or aa",
+         "de": "AA oder aa"
+        }
+       ],
+       [
+        {
+         "fr": "Hétérozygote",
+         "en": "Heterozygous",
+         "de": "Heterozygot"
+        },
+        {
+         "fr": "Deux allèles différents",
+         "en": "Two different alleles",
+         "de": "Zwei verschiedene Allele"
+        },
+        {
+         "fr": "Aa",
+         "en": "Aa",
+         "de": "Aa"
+        }
+       ],
+       [
+        {
+         "fr": "Hémizygote",
+         "en": "Hemizygous",
+         "de": "Hemizygot"
+        },
+        {
+         "fr": "Un seul allèle présent : gènes de l'X chez l'homme",
+         "en": "Only one allele present: X-linked genes in men",
+         "de": "Nur ein Allel vorhanden: X-chromosomale Gene beim Mann"
+        },
+        {
+         "fr": "XᵃY",
+         "en": "XᵃY",
+         "de": "XᵃY"
+        }
+       ],
+       [
+        {
+         "fr": "Hétérozygote composite",
+         "en": "Compound heterozygous",
+         "de": "Compound-heterozygot"
+        },
+        {
+         "fr": "Deux allèles mutés différents du même gène",
+         "en": "Two different mutant alleles of the same gene",
+         "de": "Zwei verschiedene mutierte Allele desselben Gens"
+        },
+        {
+         "fr": "Deux mutations différentes de CFTR",
+         "en": "Two different CFTR mutations",
+         "de": "Zwei verschiedene CFTR-Mutationen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Dominant, récessif, codominant",
+       "en": "Dominant, recessive, codominant",
+       "de": "Dominant, rezessiv, kodominant"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un allèle est dominant s'il s'exprime dans le phénotype de l'hétérozygote, récessif s'il ne s'exprime que chez l'homozygote. Dominant et récessif qualifient donc un caractère (un phénotype), pas la fréquence de l'allèle : un allèle dominant peut être très rare.",
+       "en": "An allele is dominant if it shows in the phenotype of the heterozygote, recessive if it shows only in the homozygote. Dominant and recessive therefore describe a trait (a phenotype), not how frequent the allele is: a dominant allele may be very rare.",
+       "de": "Ein Allel ist dominant, wenn es sich im Phänotyp des Heterozygoten zeigt, rezessiv, wenn es sich nur beim Homozygoten zeigt. Dominant und rezessiv beschreiben also ein Merkmal (einen Phänotyp), nicht die Häufigkeit des Allels: Ein dominantes Allel kann sehr selten sein."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Trois relations possibles entre deux allèles",
+       "en": "Three possible relationships between two alleles",
+       "de": "Drei mögliche Beziehungen zwischen zwei Allelen"
+      },
+      "root": {
+       "fr": "Phénotype de l'hétérozygote",
+       "en": "Phenotype of the heterozygote",
+       "de": "Phänotyp des Heterozygoten"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Dominance complète : identique à l'un des homozygotes",
+         "en": "Complete dominance: same as one homozygote",
+         "de": "Vollständige Dominanz: wie einer der Homozygoten"
+        }
+       },
+       {
+        "label": {
+         "fr": "Dominance incomplète : intermédiaire (fleurs roses)",
+         "en": "Incomplete dominance: intermediate (pink flowers)",
+         "de": "Unvollständige Dominanz: intermediär (rosa Blüten)"
+        }
+       },
+       {
+        "label": {
+         "fr": "Codominance : les deux allèles s'expriment (groupe AB)",
+         "en": "Codominance: both alleles are expressed (group AB)",
+         "de": "Kodominanz: beide Allele werden ausgeprägt (Gruppe AB)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Système ABO : les allèles A et B sont codominants entre eux, et tous deux dominants sur O. Un sujet de groupe A peut donc être AA ou AO, un sujet de groupe O est forcément OO.",
+       "en": "ABO system: alleles A and B are codominant with each other, and both dominant over O. A group A person can therefore be AA or AO; a group O person is necessarily OO.",
+       "de": "AB0-System: Die Allele A und B sind untereinander kodominant und beide dominant über 0. Eine Person der Gruppe A kann also AA oder A0 sein, eine Person der Gruppe 0 ist zwingend 00."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les lois de Mendel et l'échiquier de croisement",
+     "en": "Mendel's laws and the Punnett square",
+     "de": "Die Mendelschen Regeln und das Kreuzungsschema"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Gregor Mendel (1865) a croisé des petits pois qui différaient par un caractère net (graine lisse ou ridée). Il a compris que chaque parent transmet un seul des deux « facteurs » qu'il possède, au hasard. Ces facteurs sont nos allèles, et leur séparation correspond à la séparation des chromosomes homologues en méiose.",
+       "en": "Gregor Mendel (1865) crossed peas that differed in one clear trait (smooth or wrinkled seed). He understood that each parent passes on only one of the two 'factors' it carries, at random. These factors are our alleles, and their separation corresponds to the separation of homologous chromosomes in meiosis.",
+       "de": "Gregor Mendel (1865) kreuzte Erbsen, die sich in einem klaren Merkmal unterschieden (glatter oder runzliger Samen). Er erkannte, dass jeder Elternteil zufällig nur einen seiner beiden „Faktoren“ weitergibt. Diese Faktoren sind unsere Allele, und ihre Trennung entspricht der Trennung der homologen Chromosomen in der Meiose."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "1re loi, uniformité des hybrides : le croisement de deux lignées pures (AA × aa) donne une F1 100 % Aa, de phénotype identique.",
+        "en": "1st law, uniformity of hybrids: crossing two pure lines (AA × aa) gives an F1 that is 100 % Aa, with one phenotype.",
+        "de": "1. Regel, Uniformität: Die Kreuzung zweier reiner Linien (AA × aa) ergibt eine F1, die zu 100 % Aa ist, mit einheitlichem Phänotyp."
+       },
+       {
+        "fr": "2e loi, ségrégation (pureté des gamètes) : les deux allèles d'un gène se séparent en méiose, chaque gamète n'en reçoit qu'un. F1 × F1 donne 1/4 AA, 1/2 Aa, 1/4 aa.",
+        "en": "2nd law, segregation (purity of gametes): the two alleles of a gene separate in meiosis, each gamete receives only one. F1 × F1 gives 1/4 AA, 1/2 Aa, 1/4 aa.",
+        "de": "2. Regel, Spaltung (Reinheit der Gameten): Die beiden Allele eines Gens trennen sich in der Meiose, jeder Gamet erhält nur eines. F1 × F1 ergibt 1/4 AA, 1/2 Aa, 1/4 aa."
+       },
+       {
+        "fr": "3e loi, assortiment indépendant : deux gènes portés par des chromosomes différents se transmettent indépendamment l'un de l'autre.",
+        "en": "3rd law, independent assortment: two genes on different chromosomes are transmitted independently of each other.",
+        "de": "3. Regel, Unabhängigkeit: Zwei Gene auf verschiedenen Chromosomen werden unabhängig voneinander vererbt."
+       }
+      ],
+      "ordered": true
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Échiquier de croisement : deux parents hétérozygotes Aa × Aa",
+       "en": "Punnett square: two heterozygous parents Aa × Aa",
+       "de": "Kreuzungsschema: zwei heterozygote Eltern Aa × Aa"
+      },
+      "svg": "<svg viewBox=\"0 0 600 330\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"tm\" x=\"330\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" data-k=\"pere\"></text><text class=\"tm\" x=\"122\" y=\"195\" text-anchor=\"end\" font-size=\"12\" data-k=\"mere\"></text><rect class=\"fl\" x=\"200\" y=\"40\" width=\"130\" height=\"50\"/><rect class=\"fl\" x=\"330\" y=\"40\" width=\"130\" height=\"50\"/><rect class=\"fl\" x=\"130\" y=\"90\" width=\"70\" height=\"100\"/><rect class=\"fl\" x=\"130\" y=\"190\" width=\"70\" height=\"100\"/><rect class=\"f1\" x=\"200\" y=\"90\" width=\"130\" height=\"100\"/><rect class=\"f2\" x=\"330\" y=\"90\" width=\"130\" height=\"100\"/><rect class=\"f2\" x=\"200\" y=\"190\" width=\"130\" height=\"100\"/><rect class=\"f3\" x=\"330\" y=\"190\" width=\"130\" height=\"100\"/><path class=\"s\" d=\"M130 90H460M130 190H460M130 290H460M200 40V290M330 40V290M460 40V290M130 90V290M200 40H460\" stroke-width=\"1.5\"/><text class=\"t\" x=\"265\" y=\"72\" text-anchor=\"middle\" font-size=\"18\">A</text><text class=\"t\" x=\"395\" y=\"72\" text-anchor=\"middle\" font-size=\"18\">a</text><text class=\"t\" x=\"165\" y=\"146\" text-anchor=\"middle\" font-size=\"18\">A</text><text class=\"t\" x=\"165\" y=\"246\" text-anchor=\"middle\" font-size=\"18\">a</text><text class=\"t\" x=\"265\" y=\"136\" text-anchor=\"middle\" font-size=\"18\">AA</text><text class=\"t\" x=\"395\" y=\"136\" text-anchor=\"middle\" font-size=\"18\">Aa</text><text class=\"t\" x=\"265\" y=\"236\" text-anchor=\"middle\" font-size=\"18\">Aa</text><text class=\"t\" x=\"395\" y=\"236\" text-anchor=\"middle\" font-size=\"18\">aa</text><text class=\"tm\" x=\"265\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" data-k=\"homd\"></text><text class=\"tm\" x=\"395\" y=\"162\" text-anchor=\"middle\" font-size=\"12\" data-k=\"het\"></text><text class=\"tm\" x=\"265\" y=\"262\" text-anchor=\"middle\" font-size=\"12\" data-k=\"het\"></text><text class=\"tm\" x=\"395\" y=\"262\" text-anchor=\"middle\" font-size=\"12\" data-k=\"homr\"></text><text class=\"tm\" x=\"530\" y=\"146\" text-anchor=\"middle\" font-size=\"13\">1/4 · 1/4</text><text class=\"tm\" x=\"530\" y=\"246\" text-anchor=\"middle\" font-size=\"13\">1/4 · 1/4</text></svg>",
+      "labels": {
+       "pere": {
+        "fr": "Gamètes du père",
+        "en": "Father's gametes",
+        "de": "Gameten des Vaters"
+       },
+       "mere": {
+        "fr": "Gamètes de la mère",
+        "en": "Mother's gametes",
+        "de": "Gameten der Mutter"
+       },
+       "homd": {
+        "fr": "Homozygote dominant",
+        "en": "Homozygous dominant",
+        "de": "Homozygot dominant"
+       },
+       "het": {
+        "fr": "Hétérozygote",
+        "en": "Heterozygous",
+        "de": "Heterozygot"
+       },
+       "homr": {
+        "fr": "Homozygote récessif",
+        "en": "Homozygous recessive",
+        "de": "Homozygot rezessiv"
+       }
+      },
+      "caption": {
+       "fr": "Chaque case a une probabilité de 1/4. Génotypes : 1 AA, 2 Aa, 1 aa. Phénotypes si A domine : 3 dominants pour 1 récessif.",
+       "en": "Each box has a probability of 1/4. Genotypes: 1 AA, 2 Aa, 1 aa. Phenotypes if A is dominant: 3 dominant to 1 recessive.",
+       "de": "Jedes Feld hat die Wahrscheinlichkeit 1/4. Genotypen: 1 AA, 2 Aa, 1 aa. Phänotypen, wenn A dominant ist: 3 dominant zu 1 rezessiv."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Croisement",
+        "en": "Cross",
+        "de": "Kreuzung"
+       },
+       {
+        "fr": "Génotypes obtenus",
+        "en": "Genotypes obtained",
+        "de": "Genotypen"
+       },
+       {
+        "fr": "Phénotypes (dominance complète)",
+        "en": "Phenotypes (complete dominance)",
+        "de": "Phänotypen (vollständige Dominanz)"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "AA × aa",
+         "en": "AA × aa",
+         "de": "AA × aa"
+        },
+        {
+         "fr": "100 % Aa",
+         "en": "100 % Aa",
+         "de": "100 % Aa"
+        },
+        {
+         "fr": "100 % dominant",
+         "en": "100 % dominant",
+         "de": "100 % dominant"
+        }
+       ],
+       [
+        {
+         "fr": "Aa × Aa",
+         "en": "Aa × Aa",
+         "de": "Aa × Aa"
+        },
+        {
+         "fr": "1/4 AA, 1/2 Aa, 1/4 aa",
+         "en": "1/4 AA, 1/2 Aa, 1/4 aa",
+         "de": "1/4 AA, 1/2 Aa, 1/4 aa"
+        },
+        {
+         "fr": "3 : 1",
+         "en": "3 : 1",
+         "de": "3 : 1"
+        }
+       ],
+       [
+        {
+         "fr": "Aa × aa (croisement-test)",
+         "en": "Aa × aa (test cross)",
+         "de": "Aa × aa (Testkreuzung)"
+        },
+        {
+         "fr": "1/2 Aa, 1/2 aa",
+         "en": "1/2 Aa, 1/2 aa",
+         "de": "1/2 Aa, 1/2 aa"
+        },
+        {
+         "fr": "1 : 1",
+         "en": "1 : 1",
+         "de": "1 : 1"
+        }
+       ],
+       [
+        {
+         "fr": "AaBb × AaBb (gènes indépendants)",
+         "en": "AaBb × AaBb (independent genes)",
+         "de": "AaBb × AaBb (unabhängige Gene)"
+        },
+        {
+         "fr": "16 combinaisons",
+         "en": "16 combinations",
+         "de": "16 Kombinationen"
+        },
+        {
+         "fr": "9 : 3 : 3 : 1",
+         "en": "9 : 3 : 3 : 1",
+         "de": "9 : 3 : 3 : 1"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Pour deux gènes indépendants, multiplie les probabilités de chaque gène. Exemple : probabilité d'être aabb dans AaBb × AaBb = 1/4 × 1/4 = 1/16.",
+       "en": "For two independent genes, multiply the probabilities for each gene. Example: probability of being aabb in AaBb × AaBb = 1/4 × 1/4 = 1/16.",
+       "de": "Bei zwei unabhängigen Genen multipliziert man die Wahrscheinlichkeiten je Gen. Beispiel: Wahrscheinlichkeit für aabb bei AaBb × AaBb = 1/4 × 1/4 = 1/16."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "La 3e loi ne vaut pas pour deux gènes proches sur le même chromosome : ils sont liés et se transmettent le plus souvent ensemble. Seul un crossing-over entre eux peut les séparer, d'autant plus souvent qu'ils sont éloignés.",
+       "en": "The 3rd law does not hold for two genes close together on the same chromosome: they are linked and are usually transmitted together. Only a crossing-over between them can separate them, the more often the farther apart they are.",
+       "de": "Die 3. Regel gilt nicht für zwei Gene, die nahe beieinander auf demselben Chromosom liegen: Sie sind gekoppelt und werden meist gemeinsam vererbt. Nur ein Crossing-over zwischen ihnen kann sie trennen, umso häufiger, je weiter sie auseinanderliegen."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les modes de transmission des maladies monogéniques",
+     "en": "Inheritance patterns of single-gene diseases",
+     "de": "Erbgänge monogener Krankheiten"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une maladie monogénique est due à l'anomalie d'un seul gène. Son mode de transmission dépend de deux choses : le gène est-il sur un autosome, sur l'X ou dans l'ADN mitochondrial, et un seul allèle muté suffit-il à rendre malade (dominant) ou en faut-il deux (récessif) ?",
+       "en": "A single-gene (monogenic) disease is due to an abnormality in one gene. Its inheritance pattern depends on two things: is the gene on an autosome, on the X or in mitochondrial DNA, and is one mutant allele enough to cause disease (dominant) or are two needed (recessive)?",
+       "de": "Eine monogene Krankheit beruht auf dem Defekt eines einzigen Gens. Ihr Erbgang hängt von zwei Dingen ab: Liegt das Gen auf einem Autosom, auf dem X oder in der mitochondrialen DNA, und genügt ein mutiertes Allel für die Krankheit (dominant) oder braucht es zwei (rezessiv)?"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mode",
+        "en": "Pattern",
+        "de": "Erbgang"
+       },
+       {
+        "fr": "Ce que montre l'arbre",
+        "en": "What the pedigree shows",
+        "de": "Was der Stammbaum zeigt"
+       },
+       {
+        "fr": "Risque classique",
+        "en": "Classic risk",
+        "de": "Klassisches Risiko"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Autosomique dominant (AD)",
+         "en": "Autosomal dominant (AD)",
+         "de": "Autosomal-dominant (AD)"
+        },
+        {
+         "fr": "Atteints à chaque génération (transmission verticale), les deux sexes, transmission père-fils possible",
+         "en": "Affected in every generation (vertical), both sexes, father-to-son transmission possible",
+         "de": "Betroffene in jeder Generation (vertikal), beide Geschlechter, Vater-Sohn-Übertragung möglich"
+        },
+        {
+         "fr": "1/2 pour chaque enfant d'un atteint",
+         "en": "1/2 for each child of an affected person",
+         "de": "1/2 für jedes Kind eines Betroffenen"
+        },
+        {
+         "fr": "Maladie de Huntington, achondroplasie, hypercholestérolémie familiale, neurofibromatose de type 1",
+         "en": "Huntington disease, achondroplasia, familial hypercholesterolaemia, neurofibromatosis type 1",
+         "de": "Chorea Huntington, Achondroplasie, familiäre Hypercholesterinämie, Neurofibromatose Typ 1"
+        }
+       ],
+       [
+        {
+         "fr": "Autosomique récessif (AR)",
+         "en": "Autosomal recessive (AR)",
+         "de": "Autosomal-rezessiv (AR)"
+        },
+        {
+         "fr": "Parents sains, plusieurs atteints dans une même fratrie (horizontale), les deux sexes, consanguinité plus fréquente",
+         "en": "Healthy parents, several affected in one sibship (horizontal), both sexes, consanguinity more frequent",
+         "de": "Gesunde Eltern, mehrere Betroffene in einer Geschwisterreihe (horizontal), beide Geschlechter, Verwandtenehen häufiger"
+        },
+        {
+         "fr": "1/4 pour chaque enfant de deux hétérozygotes",
+         "en": "1/4 for each child of two heterozygotes",
+         "de": "1/4 für jedes Kind zweier Heterozygoter"
+        },
+        {
+         "fr": "Mucoviscidose, drépanocytose, phénylcétonurie, β-thalassémie",
+         "en": "Cystic fibrosis, sickle cell disease, phenylketonuria, β-thalassaemia",
+         "de": "Mukoviszidose, Sichelzellkrankheit, Phenylketonurie, β-Thalassämie"
+        }
+       ],
+       [
+        {
+         "fr": "Récessif lié à l'X (RLX)",
+         "en": "X-linked recessive (XR)",
+         "de": "X-chromosomal-rezessiv (XR)"
+        },
+        {
+         "fr": "Presque uniquement des garçons, reliés par des femmes conductrices saines, jamais de transmission père-fils",
+         "en": "Almost only boys, linked through healthy carrier women, never father to son",
+         "de": "Fast nur Jungen, verbunden über gesunde Konduktorinnen, nie Vater-Sohn"
+        },
+        {
+         "fr": "Mère conductrice : 1/2 des fils atteints, 1/2 des filles conductrices",
+         "en": "Carrier mother: 1/2 of sons affected, 1/2 of daughters carriers",
+         "de": "Konduktorin: 1/2 der Söhne betroffen, 1/2 der Töchter Konduktorinnen"
+        },
+        {
+         "fr": "Hémophilie A et B, myopathie de Duchenne, daltonisme, déficit en G6PD",
+         "en": "Haemophilia A and B, Duchenne muscular dystrophy, colour blindness, G6PD deficiency",
+         "de": "Hämophilie A und B, Muskeldystrophie Duchenne, Rot-Grün-Schwäche, G6PD-Mangel"
+        }
+       ],
+       [
+        {
+         "fr": "Dominant lié à l'X (DLX)",
+         "en": "X-linked dominant (XD)",
+         "de": "X-chromosomal-dominant (XD)"
+        },
+        {
+         "fr": "Les deux sexes, plus de femmes ; un père atteint a toutes ses filles atteintes et aucun fils atteint",
+         "en": "Both sexes, more women; an affected father has all daughters affected and no son affected",
+         "de": "Beide Geschlechter, mehr Frauen; ein betroffener Vater hat nur betroffene Töchter und keinen betroffenen Sohn"
+        },
+        {
+         "fr": "Mère atteinte hétérozygote : 1/2 des enfants",
+         "en": "Heterozygous affected mother: 1/2 of children",
+         "de": "Heterozygot betroffene Mutter: 1/2 der Kinder"
+        },
+        {
+         "fr": "Rachitisme hypophosphatémique lié à l'X",
+         "en": "X-linked hypophosphataemic rickets",
+         "de": "X-chromosomale hypophosphatämische Rachitis"
+        }
+       ],
+       [
+        {
+         "fr": "Mitochondrial",
+         "en": "Mitochondrial",
+         "de": "Mitochondrial"
+        },
+        {
+         "fr": "Transmission uniquement par les mères, à des enfants des deux sexes ; un père atteint ne transmet pas",
+         "en": "Transmitted only by mothers, to children of both sexes; an affected father does not transmit",
+         "de": "Vererbung nur durch Mütter, an Kinder beider Geschlechter; ein betroffener Vater gibt nichts weiter"
+        },
+        {
+         "fr": "Tous les enfants d'une mère atteinte sont à risque, gravité variable (hétéroplasmie)",
+         "en": "All children of an affected mother are at risk, variable severity (heteroplasmy)",
+         "de": "Alle Kinder einer betroffenen Mutter sind gefährdet, Schweregrad variabel (Heteroplasmie)"
+        },
+        {
+         "fr": "Neuropathie optique de Leber, MELAS",
+         "en": "Leber hereditary optic neuropathy, MELAS",
+         "de": "Lebersche Optikusneuropathie, MELAS"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Le test le plus rentable : une transmission père → fils exclut toute hérédité liée à l'X, car un père donne son Y à ses fils et son X à toutes ses filles.",
+       "en": "The most useful test: father → son transmission rules out any X-linked inheritance, because a father gives his Y to his sons and his X to all his daughters.",
+       "de": "Der nützlichste Test: Eine Vater-Sohn-Übertragung schließt jeden X-chromosomalen Erbgang aus, denn ein Vater gibt sein Y an die Söhne und sein X an alle Töchter."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "L'ADN mitochondrial est un petit ADN circulaire, présent en de nombreuses copies par cellule et transmis par l'ovocyte. Une cellule peut contenir un mélange de copies normales et mutées : c'est l'hétéroplasmie. La maladie n'apparaît qu'au-delà d'un certain pourcentage de copies mutées (effet de seuil), ce qui explique des atteintes très inégales dans une même fratrie.",
+       "en": "Mitochondrial DNA is a small circular DNA, present in many copies per cell and transmitted by the oocyte. A cell may hold a mixture of normal and mutant copies: this is heteroplasmy. Disease appears only above a certain percentage of mutant copies (threshold effect), which explains very unequal severity within one sibship.",
+       "de": "Die mitochondriale DNA ist eine kleine ringförmige DNA, die in vielen Kopien je Zelle vorliegt und über die Eizelle vererbt wird. Eine Zelle kann ein Gemisch normaler und mutierter Kopien enthalten: Heteroplasmie. Die Krankheit tritt erst oberhalb eines bestimmten Anteils mutierter Kopien auf (Schwelleneffekt), was sehr ungleiche Schweregrade unter Geschwistern erklärt."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Classer les maladies monogéniques",
+       "en": "Classifying single-gene diseases",
+       "de": "Monogene Krankheiten einteilen"
+      },
+      "root": {
+       "fr": "Où est le gène ?",
+       "en": "Where is the gene?",
+       "de": "Wo liegt das Gen?"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Autosome (chromosomes 1 à 22)",
+         "en": "Autosome (chromosomes 1 to 22)",
+         "de": "Autosom (Chromosomen 1 bis 22)"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Dominant : AD",
+           "en": "Dominant: AD",
+           "de": "Dominant: AD"
+          }
+         },
+         {
+          "label": {
+           "fr": "Récessif : AR",
+           "en": "Recessive: AR",
+           "de": "Rezessiv: AR"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Chromosome X",
+         "en": "X chromosome",
+         "de": "X-Chromosom"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Récessif : RLX",
+           "en": "Recessive: XR",
+           "de": "Rezessiv: XR"
+          }
+         },
+         {
+          "label": {
+           "fr": "Dominant : DLX",
+           "en": "Dominant: XD",
+           "de": "Dominant: XD"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "ADN mitochondrial",
+         "en": "Mitochondrial DNA",
+         "de": "Mitochondriale DNA"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Transmission maternelle",
+           "en": "Maternal transmission",
+           "de": "Mütterliche Vererbung"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Lire un arbre généalogique",
+     "en": "Reading a pedigree",
+     "de": "Einen Stammbaum lesen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un arbre généalogique résume une famille sur plusieurs générations avec des symboles fixes. Le sujet par lequel la famille a été étudiée s'appelle le propositus (ou cas index) : il est désigné par une flèche.",
+       "en": "A pedigree summarises a family over several generations with fixed symbols. The person through whom the family came to be studied is the proband (or index case), marked by an arrow.",
+       "de": "Ein Stammbaum fasst eine Familie über mehrere Generationen mit festen Symbolen zusammen. Die Person, über die die Familie untersucht wurde, heißt Proband (Indexfall) und wird mit einem Pfeil markiert."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Les symboles d'un arbre généalogique",
+       "en": "Pedigree symbols",
+       "de": "Die Symbole eines Stammbaums"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><rect class=\"s\" x=\"30\" y=\"30\" width=\"34\" height=\"34\" fill=\"none\" stroke-width=\"2\"/><text class=\"t\" x=\"80\" y=\"52\" font-size=\"14\" data-k=\"h\"></text><circle class=\"s\" cx=\"47\" cy=\"105\" r=\"17\" fill=\"none\" stroke-width=\"2\"/><text class=\"t\" x=\"80\" y=\"110\" font-size=\"14\" data-k=\"f\"></text><rect class=\"t\" x=\"30\" y=\"146\" width=\"34\" height=\"34\"/><circle class=\"t\" cx=\"47\" cy=\"221\" r=\"17\"/><text class=\"t\" x=\"80\" y=\"168\" font-size=\"14\" data-k=\"ha\"></text><text class=\"t\" x=\"80\" y=\"226\" font-size=\"14\" data-k=\"fa\"></text><circle class=\"s\" cx=\"327\" cy=\"47\" r=\"17\" fill=\"none\" stroke-width=\"2\"/><circle class=\"t\" cx=\"327\" cy=\"47\" r=\"5\"/><text class=\"t\" x=\"360\" y=\"52\" font-size=\"14\" data-k=\"cond\"></text><rect class=\"s\" x=\"310\" y=\"88\" width=\"34\" height=\"34\" fill=\"none\" stroke-width=\"2\"/><line class=\"s\" x1=\"304\" y1=\"128\" x2=\"350\" y2=\"82\" stroke-width=\"2\"/><text class=\"t\" x=\"360\" y=\"110\" font-size=\"14\" data-k=\"dcd\"></text><rect class=\"s\" x=\"300\" y=\"150\" width=\"26\" height=\"26\" fill=\"none\" stroke-width=\"2\"/><circle class=\"s\" cx=\"353\" cy=\"163\" r=\"13\" fill=\"none\" stroke-width=\"2\"/><line class=\"s\" x1=\"326\" y1=\"160\" x2=\"340\" y2=\"160\" stroke-width=\"2\"/><line class=\"s\" x1=\"326\" y1=\"166\" x2=\"340\" y2=\"166\" stroke-width=\"2\"/><text class=\"t\" x=\"380\" y=\"168\" font-size=\"14\" data-k=\"cons\"></text><polygon class=\"s\" points=\"327,204 344,221 327,238 310,221\" fill=\"none\" stroke-width=\"2\"/><text class=\"t\" x=\"360\" y=\"226\" font-size=\"14\" data-k=\"inc\"></text><path class=\"s\" d=\"M30 275L52 262\" stroke-width=\"2\" fill=\"none\"/><polygon class=\"t\" points=\"52,262 44,262 49,269\"/><text class=\"t\" x=\"80\" y=\"278\" font-size=\"14\" data-k=\"prop\"></text></svg>",
+      "labels": {
+       "h": {
+        "fr": "Homme sain",
+        "en": "Unaffected male",
+        "de": "Gesunder Mann"
+       },
+       "f": {
+        "fr": "Femme saine",
+        "en": "Unaffected female",
+        "de": "Gesunde Frau"
+       },
+       "ha": {
+        "fr": "Homme atteint",
+        "en": "Affected male",
+        "de": "Betroffener Mann"
+       },
+       "fa": {
+        "fr": "Femme atteinte",
+        "en": "Affected female",
+        "de": "Betroffene Frau"
+       },
+       "cond": {
+        "fr": "Conductrice",
+        "en": "Carrier female",
+        "de": "Konduktorin"
+       },
+       "dcd": {
+        "fr": "Sujet décédé",
+        "en": "Deceased",
+        "de": "Verstorben"
+       },
+       "cons": {
+        "fr": "Union consanguine",
+        "en": "Consanguineous union",
+        "de": "Verwandtenehe"
+       },
+       "inc": {
+        "fr": "Sexe inconnu",
+        "en": "Sex unknown",
+        "de": "Geschlecht unbekannt"
+       },
+       "prop": {
+        "fr": "Propositus (cas index)",
+        "en": "Proband (index case)",
+        "de": "Proband (Indexfall)"
+       }
+      },
+      "caption": {
+       "fr": "Les générations sont numérotées en chiffres romains (I, II, III) de haut en bas, les individus en chiffres arabes de gauche à droite.",
+       "en": "Generations are numbered in Roman numerals (I, II, III) from top to bottom, individuals in Arabic numerals from left to right.",
+       "de": "Die Generationen werden von oben nach unten mit römischen Ziffern (I, II, III) nummeriert, die Personen von links nach rechts mit arabischen Ziffern."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Méthode : trouver le mode de transmission",
+       "en": "Method: finding the inheritance pattern",
+       "de": "Methode: den Erbgang finden"
+      },
+      "steps": [
+       {
+        "fr": "Deux parents sains ont un enfant atteint ? Alors récessif. Des atteints à chaque génération ? Plutôt dominant.",
+        "en": "Two healthy parents with an affected child? Then recessive. Affected people in every generation? Rather dominant.",
+        "de": "Zwei gesunde Eltern mit betroffenem Kind? Dann rezessiv. Betroffene in jeder Generation? Eher dominant."
+       },
+       {
+        "fr": "Cherche une transmission père → fils : si elle existe, le gène n'est pas sur l'X.",
+        "en": "Look for father → son transmission: if present, the gene is not on the X.",
+        "de": "Suche eine Vater-Sohn-Übertragung: Gibt es sie, liegt das Gen nicht auf dem X."
+       },
+       {
+        "fr": "Compare les sexes : seulement des garçons atteints, reliés par des femmes saines, oriente vers le récessif lié à l'X.",
+        "en": "Compare the sexes: only boys affected, linked through healthy women, points to X-linked recessive.",
+        "de": "Vergleiche die Geschlechter: nur betroffene Jungen, verbunden über gesunde Frauen, spricht für X-chromosomal-rezessiv."
+       },
+       {
+        "fr": "Père atteint : toutes ses filles atteintes et aucun fils ? Dominant lié à l'X.",
+        "en": "Affected father: all daughters affected and no son? X-linked dominant.",
+        "de": "Betroffener Vater: alle Töchter betroffen und kein Sohn? X-chromosomal-dominant."
+       },
+       {
+        "fr": "Transmission seulement par les femmes, aux deux sexes ? Mitochondrial.",
+        "en": "Transmission only through women, to both sexes? Mitochondrial.",
+        "de": "Vererbung nur über Frauen, an beide Geschlechter? Mitochondrial."
+       },
+       {
+        "fr": "Écris les génotypes sur l'arbre et vérifie qu'aucun individu ne contredit l'hypothèse.",
+        "en": "Write the genotypes on the pedigree and check that no individual contradicts the hypothesis.",
+        "de": "Schreibe die Genotypen in den Stammbaum und prüfe, dass keine Person der Hypothese widerspricht."
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Au concours, on demande souvent le mode « le plus probable » ou les modes « compatibles ». Un petit arbre peut être compatible avec plusieurs modes : élimine ceux qu'un seul individu rend impossibles, au lieu de chercher une preuve positive.",
+       "en": "In the exam you are often asked for the 'most likely' pattern or the 'compatible' patterns. A small pedigree may fit several patterns: eliminate those that a single individual makes impossible, rather than looking for positive proof.",
+       "de": "In der Prüfung wird oft nach dem „wahrscheinlichsten“ oder den „vereinbaren“ Erbgängen gefragt. Ein kleiner Stammbaum kann zu mehreren passen: Schließe die aus, die eine einzige Person unmöglich macht, statt einen positiven Beweis zu suchen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Une fille atteinte née d'un père sain exclut le récessif lié à l'X : pour être atteinte, elle devrait avoir reçu un X muté de son père, qui serait alors lui-même atteint.",
+       "en": "An affected daughter of a healthy father rules out X-linked recessive: to be affected she would need a mutant X from her father, who would then be affected himself.",
+       "de": "Eine betroffene Tochter eines gesunden Vaters schließt X-chromosomal-rezessiv aus: Um betroffen zu sein, müsste sie ein mutiertes X vom Vater haben, der dann selbst betroffen wäre."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Calculer un risque",
+     "en": "Calculating a risk",
+     "de": "Ein Risiko berechnen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un risque génétique est une probabilité. Deux règles suffisent presque toujours : on multiplie les probabilités d'événements qui doivent tous se produire (ET), on additionne celles d'événements qui s'excluent (OU). Chaque grossesse est un tirage indépendant : avoir déjà un enfant atteint ne change pas le risque du suivant.",
+       "en": "A genetic risk is a probability. Two rules are nearly always enough: multiply the probabilities of events that must all happen (AND), add those of events that exclude each other (OR). Each pregnancy is an independent draw: already having an affected child does not change the risk for the next.",
+       "de": "Ein genetisches Risiko ist eine Wahrscheinlichkeit. Zwei Regeln genügen fast immer: Wahrscheinlichkeiten von Ereignissen, die alle eintreten müssen, werden multipliziert (UND), die von sich ausschließenden Ereignissen addiert (ODER). Jede Schwangerschaft ist eine unabhängige Ziehung: Ein bereits betroffenes Kind ändert das Risiko für das nächste nicht."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "R = P(♂ Aa) × P(♀ Aa) × 1/4",
+      "where": [
+       {
+        "sym": "R",
+        "text": {
+         "fr": "risque d'enfant atteint pour une maladie autosomique récessive",
+         "en": "risk of an affected child for an autosomal recessive disease",
+         "de": "Risiko eines betroffenen Kindes bei einer autosomal-rezessiven Krankheit"
+        }
+       },
+       {
+        "sym": "P(♂ Aa), P(♀ Aa)",
+        "text": {
+         "fr": "probabilité que le père, puis la mère, soit hétérozygote",
+         "en": "probability that the father, then the mother, is heterozygous",
+         "de": "Wahrscheinlichkeit, dass der Vater bzw. die Mutter heterozygot ist"
+        }
+       },
+       {
+        "sym": "1/4",
+        "text": {
+         "fr": "probabilité que deux hétérozygotes transmettent tous deux l'allèle muté (1/2 × 1/2)",
+         "en": "probability that two heterozygotes both pass on the mutant allele (1/2 × 1/2)",
+         "de": "Wahrscheinlichkeit, dass zwei Heterozygote beide das mutierte Allel weitergeben (1/2 × 1/2)"
+        }
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Situation",
+        "en": "Situation",
+        "de": "Situation"
+       },
+       {
+        "fr": "Probabilité",
+        "en": "Probability",
+        "de": "Wahrscheinlichkeit"
+       },
+       {
+        "fr": "Pourquoi",
+        "en": "Why",
+        "de": "Warum"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Parents d'un enfant atteint d'une maladie AR",
+         "en": "Parents of a child with an AR disease",
+         "de": "Eltern eines Kindes mit AR-Krankheit"
+        },
+        {
+         "fr": "Hétérozygotes : 1",
+         "en": "Heterozygous: 1",
+         "de": "Heterozygot: 1"
+        },
+        {
+         "fr": "Hétérozygotes obligatoires (hors néomutation)",
+         "en": "Obligate heterozygotes (barring a new mutation)",
+         "de": "Obligat heterozygot (außer bei Neumutation)"
+        }
+       ],
+       [
+        {
+         "fr": "Frère ou sœur sain d'un atteint AR",
+         "en": "Healthy brother or sister of an AR patient",
+         "de": "Gesundes Geschwister eines AR-Betroffenen"
+        },
+        {
+         "fr": "Hétérozygote : 2/3",
+         "en": "Heterozygous: 2/3",
+         "de": "Heterozygot: 2/3"
+        },
+        {
+         "fr": "On sait qu'il n'est pas aa : restent AA, Aa, Aa",
+         "en": "We know they are not aa: AA, Aa, Aa remain",
+         "de": "Sicher nicht aa: Es bleiben AA, Aa, Aa"
+        }
+       ],
+       [
+        {
+         "fr": "Enfant d'un sujet atteint AD (hétérozygote)",
+         "en": "Child of an AD patient (heterozygous)",
+         "de": "Kind eines AD-Betroffenen (heterozygot)"
+        },
+        {
+         "fr": "Atteint : 1/2",
+         "en": "Affected: 1/2",
+         "de": "Betroffen: 1/2"
+        },
+        {
+         "fr": "Reçoit l'allèle muté une fois sur deux",
+         "en": "Receives the mutant allele one time in two",
+         "de": "Erhält das mutierte Allel in der Hälfte der Fälle"
+        }
+       ],
+       [
+        {
+         "fr": "Fils d'une conductrice RLX",
+         "en": "Son of an XR carrier",
+         "de": "Sohn einer XR-Konduktorin"
+        },
+        {
+         "fr": "Atteint : 1/2",
+         "en": "Affected: 1/2",
+         "de": "Betroffen: 1/2"
+        },
+        {
+         "fr": "Reçoit l'un des deux X maternels",
+         "en": "Receives one of the two maternal X",
+         "de": "Erhält eines der beiden mütterlichen X"
+        }
+       ],
+       [
+        {
+         "fr": "Fille d'un homme atteint RLX",
+         "en": "Daughter of an XR-affected man",
+         "de": "Tochter eines XR-betroffenen Mannes"
+        },
+        {
+         "fr": "Conductrice : 1",
+         "en": "Carrier: 1",
+         "de": "Konduktorin: 1"
+        },
+        {
+         "fr": "Reçoit forcément l'X paternel",
+         "en": "Necessarily receives the paternal X",
+         "de": "Erhält zwingend das väterliche X"
+        }
+       ],
+       [
+        {
+         "fr": "Sujet pris au hasard dans la population",
+         "en": "Person taken at random from the population",
+         "de": "Zufällig gewählte Person aus der Bevölkerung"
+        },
+        {
+         "fr": "Fréquence des hétérozygotes",
+         "en": "Carrier frequency",
+         "de": "Heterozygotenfrequenz"
+        },
+        {
+         "fr": "Environ 1/30 pour la mucoviscidose en Europe",
+         "en": "About 1/30 for cystic fibrosis in Europe",
+         "de": "Etwa 1/30 für Mukoviszidose in Europa"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Exemple : le frère sain d'un enfant atteint de mucoviscidose veut un enfant",
+       "en": "Example: the healthy brother of a child with cystic fibrosis wants a child",
+       "de": "Beispiel: Der gesunde Bruder eines Kindes mit Mukoviszidose wünscht sich ein Kind"
+      },
+      "steps": [
+       {
+        "fr": "Lui : sain, donc hétérozygote avec une probabilité de 2/3",
+        "en": "He: healthy, so heterozygous with probability 2/3",
+        "de": "Er: gesund, also mit Wahrscheinlichkeit 2/3 heterozygot"
+       },
+       {
+        "fr": "Sa compagne, sans antécédent : hétérozygote avec une probabilité de 1/30",
+        "en": "His partner, no family history: heterozygous with probability 1/30",
+        "de": "Seine Partnerin, ohne Familienanamnese: mit Wahrscheinlichkeit 1/30 heterozygot"
+       },
+       {
+        "fr": "Si les deux le sont : enfant atteint 1 fois sur 4",
+        "en": "If both are: child affected 1 time in 4",
+        "de": "Sind es beide: Kind in 1 von 4 Fällen betroffen"
+       },
+       {
+        "fr": "Risque = 2/3 × 1/30 × 1/4 = 1/180",
+        "en": "Risk = 2/3 × 1/30 × 1/4 = 1/180",
+        "de": "Risiko = 2/3 × 1/30 × 1/4 = 1/180"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Le 2/3 est le piège le plus classique : il ne vaut que pour un frère ou une sœur dont on sait qu'il est sain. Avant la naissance, ou si l'on ignore son état, la probabilité d'être hétérozygote est 1/2.",
+       "en": "The 2/3 is the classic trap: it applies only to a brother or sister known to be healthy. Before birth, or if their status is unknown, the probability of being heterozygous is 1/2.",
+       "de": "Die 2/3 sind die klassische Falle: Sie gelten nur für ein Geschwister, von dem man weiß, dass es gesund ist. Vor der Geburt oder bei unbekanntem Status beträgt die Wahrscheinlichkeit, heterozygot zu sein, 1/2."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Quand les règles simples ne suffisent plus",
+     "en": "When the simple rules are not enough",
+     "de": "Wenn die einfachen Regeln nicht mehr reichen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les arbres réels ne suivent pas toujours les schémas de la partie 3. Ces écarts ont des noms précis, et ce sont eux que les QCM difficiles interrogent.",
+       "en": "Real pedigrees do not always follow the patterns of section 3. These departures have precise names, and they are what hard questions ask about.",
+       "de": "Echte Stammbäume folgen nicht immer den Mustern aus Abschnitt 3. Diese Abweichungen haben genaue Namen, und nach ihnen fragen die schwierigen Aufgaben."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Notion",
+        "en": "Concept",
+        "de": "Begriff"
+       },
+       {
+        "fr": "Définition",
+        "en": "Definition",
+        "de": "Definition"
+       },
+       {
+        "fr": "Conséquence sur l'arbre",
+        "en": "Effect on the pedigree",
+        "de": "Folge im Stammbaum"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Pénétrance incomplète",
+         "en": "Incomplete penetrance",
+         "de": "Unvollständige Penetranz"
+        },
+        {
+         "fr": "Une partie des porteurs du génotype à risque n'a aucun signe ; la pénétrance est le pourcentage de porteurs qui expriment la maladie",
+         "en": "Some carriers of the at-risk genotype show no sign; penetrance is the percentage of carriers who express the disease",
+         "de": "Ein Teil der Träger des Risikogenotyps zeigt keine Zeichen; die Penetranz ist der Anteil der Träger, die die Krankheit ausprägen"
+        },
+        {
+         "fr": "Une maladie AD semble « sauter » une génération",
+         "en": "An AD disease seems to 'skip' a generation",
+         "de": "Eine AD-Krankheit scheint eine Generation zu „überspringen“"
+        }
+       ],
+       [
+        {
+         "fr": "Expressivité variable",
+         "en": "Variable expressivity",
+         "de": "Variable Expressivität"
+        },
+        {
+         "fr": "Tous les porteurs sont atteints, mais avec une gravité différente",
+         "en": "All carriers are affected, but with different severity",
+         "de": "Alle Träger sind betroffen, aber unterschiedlich schwer"
+        },
+        {
+         "fr": "Formes légères et sévères dans la même famille",
+         "en": "Mild and severe forms in the same family",
+         "de": "Leichte und schwere Formen in derselben Familie"
+        }
+       ],
+       [
+        {
+         "fr": "Néomutation (mutation de novo)",
+         "en": "New (de novo) mutation",
+         "de": "Neumutation (de novo)"
+        },
+        {
+         "fr": "Mutation apparue dans un gamète d'un parent sain",
+         "en": "Mutation that arose in a gamete of a healthy parent",
+         "de": "Mutation, die in einem Gameten eines gesunden Elternteils entstand"
+        },
+        {
+         "fr": "Cas isolé d'une maladie AD ; fréquente dans l'achondroplasie",
+         "en": "Isolated case of an AD disease; frequent in achondroplasia",
+         "de": "Einzelfall einer AD-Krankheit; häufig bei Achondroplasie"
+        }
+       ],
+       [
+        {
+         "fr": "Mosaïque germinale",
+         "en": "Germline mosaicism",
+         "de": "Keimbahnmosaik"
+        },
+        {
+         "fr": "Mutation présente dans une partie des gamètes d'un parent sain",
+         "en": "Mutation present in part of the gametes of a healthy parent",
+         "de": "Mutation in einem Teil der Gameten eines gesunden Elternteils"
+        },
+        {
+         "fr": "Plusieurs enfants atteints de parents sains pour une maladie dominante",
+         "en": "Several affected children of healthy parents for a dominant disease",
+         "de": "Mehrere betroffene Kinder gesunder Eltern bei einer dominanten Krankheit"
+        }
+       ],
+       [
+        {
+         "fr": "Anticipation",
+         "en": "Anticipation",
+         "de": "Antizipation"
+        },
+        {
+         "fr": "Maladie plus précoce et plus grave de génération en génération, par expansion de triplets répétés",
+         "en": "Earlier and more severe disease from one generation to the next, through expansion of triplet repeats",
+         "de": "Früherer und schwererer Verlauf von Generation zu Generation durch Expansion von Triplett-Repeats"
+        },
+        {
+         "fr": "Huntington (CAG), dystrophie myotonique de Steinert (CTG), X fragile (CGG)",
+         "en": "Huntington (CAG), myotonic dystrophy (CTG), fragile X (CGG)",
+         "de": "Huntington (CAG), myotone Dystrophie (CTG), Fragiles-X-Syndrom (CGG)"
+        }
+       ],
+       [
+        {
+         "fr": "Empreinte parentale",
+         "en": "Genomic imprinting",
+         "de": "Genomische Prägung"
+        },
+        {
+         "fr": "Pour quelques gènes, un seul allèle s'exprime, selon qu'il vient du père ou de la mère",
+         "en": "For a few genes only one allele is expressed, depending on whether it comes from the father or the mother",
+         "de": "Bei wenigen Genen wird nur ein Allel exprimiert, je nachdem, ob es vom Vater oder von der Mutter stammt"
+        },
+        {
+         "fr": "Même délétion 15q11-q13 : Prader-Willi si elle est paternelle, Angelman si elle est maternelle",
+         "en": "Same 15q11-q13 deletion: Prader-Willi if paternal, Angelman if maternal",
+         "de": "Gleiche Deletion 15q11-q13: Prader-Willi, wenn väterlich, Angelman, wenn mütterlich"
+        }
+       ],
+       [
+        {
+         "fr": "Inactivation de l'X (lyonisation)",
+         "en": "X inactivation (lyonisation)",
+         "de": "X-Inaktivierung (Lyonisierung)"
+        },
+        {
+         "fr": "Dans chaque cellule d'une femme, un des deux X est inactivé au hasard tôt dans le développement (corpuscule de Barr)",
+         "en": "In each cell of a woman one of the two X is inactivated at random early in development (Barr body)",
+         "de": "In jeder Zelle einer Frau wird früh in der Entwicklung zufällig eines der beiden X inaktiviert (Barr-Körperchen)"
+        },
+        {
+         "fr": "Une conductrice RLX peut avoir des signes légers si l'inactivation est déséquilibrée",
+         "en": "An XR carrier may show mild signs if inactivation is skewed",
+         "de": "Eine XR-Konduktorin kann leichte Zeichen haben, wenn die Inaktivierung unausgewogen ist"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Ne confonds pas pénétrance (la maladie s'exprime ou non : tout ou rien) et expressivité (à quel point elle s'exprime).",
+       "en": "Do not confuse penetrance (the disease shows or not: all or nothing) with expressivity (how strongly it shows).",
+       "de": "Verwechsle nicht Penetranz (Krankheit tritt auf oder nicht: alles oder nichts) mit Expressivität (wie stark sie auftritt)."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Hétérogénéité génétique et consanguinité",
+       "en": "Genetic heterogeneity and consanguinity",
+       "de": "Genetische Heterogenität und Blutsverwandtschaft"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Hétérogénéité allélique : des mutations différentes du même gène donnent la même maladie (plus de 2 000 mutations de CFTR).",
+        "en": "Allelic heterogeneity: different mutations of the same gene cause the same disease (over 2,000 CFTR mutations).",
+        "de": "Allelische Heterogenität: Verschiedene Mutationen desselben Gens verursachen dieselbe Krankheit (über 2 000 CFTR-Mutationen)."
+       },
+       {
+        "fr": "Hétérogénéité de locus : des gènes différents donnent le même tableau clinique (surdités, rétinites pigmentaires).",
+        "en": "Locus heterogeneity: different genes give the same clinical picture (deafness, retinitis pigmentosa).",
+        "de": "Locus-Heterogenität: Verschiedene Gene ergeben dasselbe klinische Bild (Schwerhörigkeit, Retinitis pigmentosa)."
+       },
+       {
+        "fr": "Pléiotropie : un seul gène touche plusieurs organes (syndrome de Marfan : squelette, œil, aorte).",
+        "en": "Pleiotropy: one gene affects several organs (Marfan syndrome: skeleton, eye, aorta).",
+        "de": "Pleiotropie: Ein Gen betrifft mehrere Organe (Marfan-Syndrom: Skelett, Auge, Aorta)."
+       },
+       {
+        "fr": "Consanguinité : deux apparentés partagent des allèles hérités d'un ancêtre commun, ce qui augmente le risque de maladie récessive. Deux cousins germains ont en moyenne 1/8 de leurs allèles en commun ; leur enfant a un coefficient de consanguinité de 1/16.",
+        "en": "Consanguinity: two relatives share alleles inherited from a common ancestor, which raises the risk of recessive disease. First cousins share on average 1/8 of their alleles; their child has an inbreeding coefficient of 1/16.",
+        "de": "Blutsverwandtschaft: Zwei Verwandte teilen Allele eines gemeinsamen Vorfahren, was das Risiko rezessiver Krankheiten erhöht. Cousin und Cousine ersten Grades teilen im Mittel 1/8 ihrer Allele; ihr Kind hat einen Inzuchtkoeffizienten von 1/16."
+       }
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Part moyenne d'allèles en commun avec un apparenté",
+       "en": "Average share of alleles in common with a relative",
+       "de": "Mittlerer Anteil gemeinsamer Allele mit einem Verwandten"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Parent, enfant, frère ou sœur (1er degré)",
+         "en": "Parent, child, brother or sister (1st degree)",
+         "de": "Elternteil, Kind, Geschwister (1. Grad)"
+        },
+        "value": 50,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "Grand-parent, oncle, tante, demi-frère (2e degré)",
+         "en": "Grandparent, uncle, aunt, half-sibling (2nd degree)",
+         "de": "Großeltern, Onkel, Tante, Halbgeschwister (2. Grad)"
+        },
+        "value": 25,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "Cousin germain (3e degré)",
+         "en": "First cousin (3rd degree)",
+         "de": "Cousin/Cousine ersten Grades (3. Grad)"
+        },
+        "value": 12.5,
+        "unit": "%"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Génotype = allèles portés ; phénotype = caractère observé. Dominant = s'exprime chez l'hétérozygote.",
+    "en": "Genotype = alleles carried; phenotype = observed trait. Dominant = expressed in the heterozygote.",
+    "de": "Genotyp = getragene Allele; Phänotyp = beobachtetes Merkmal. Dominant = beim Heterozygoten ausgeprägt."
+   },
+   {
+    "fr": "Aa × Aa : 1/4 AA, 1/2 Aa, 1/4 aa, soit 3 : 1 en phénotypes ; AaBb × AaBb : 9 : 3 : 3 : 1 si les gènes sont indépendants.",
+    "en": "Aa × Aa: 1/4 AA, 1/2 Aa, 1/4 aa, i.e. 3 : 1 in phenotypes; AaBb × AaBb: 9 : 3 : 3 : 1 if the genes are independent.",
+    "de": "Aa × Aa: 1/4 AA, 1/2 Aa, 1/4 aa, also 3 : 1 im Phänotyp; AaBb × AaBb: 9 : 3 : 3 : 1 bei unabhängigen Genen."
+   },
+   {
+    "fr": "AD : vertical, les deux sexes, risque 1/2. AR : parents sains, fratrie, risque 1/4, consanguinité.",
+    "en": "AD: vertical, both sexes, risk 1/2. AR: healthy parents, sibship, risk 1/4, consanguinity.",
+    "de": "AD: vertikal, beide Geschlechter, Risiko 1/2. AR: gesunde Eltern, Geschwister, Risiko 1/4, Blutsverwandtschaft."
+   },
+   {
+    "fr": "RLX : garçons atteints, femmes conductrices, jamais de père à fils. DLX : père atteint → toutes les filles, aucun fils.",
+    "en": "XR: boys affected, women carriers, never father to son. XD: affected father → all daughters, no sons.",
+    "de": "XR: Jungen betroffen, Frauen Konduktorinnen, nie Vater-Sohn. XD: betroffener Vater → alle Töchter, kein Sohn."
+   },
+   {
+    "fr": "Mitochondrial : transmission par la mère uniquement, hétéroplasmie et effet de seuil.",
+    "en": "Mitochondrial: transmission by the mother only, heteroplasmy and threshold effect.",
+    "de": "Mitochondrial: Vererbung nur durch die Mutter, Heteroplasmie und Schwelleneffekt."
+   },
+   {
+    "fr": "Une transmission père → fils exclut l'hérédité liée à l'X.",
+    "en": "Father → son transmission rules out X-linked inheritance.",
+    "de": "Eine Vater-Sohn-Übertragung schließt X-chromosomale Vererbung aus."
+   },
+   {
+    "fr": "Frère ou sœur sain d'un malade AR : hétérozygote avec une probabilité de 2/3.",
+    "en": "Healthy brother or sister of an AR patient: heterozygous with probability 2/3.",
+    "de": "Gesundes Geschwister eines AR-Kranken: mit Wahrscheinlichkeit 2/3 heterozygot."
+   },
+   {
+    "fr": "Risque AR = P(père Aa) × P(mère Aa) × 1/4 ; chaque grossesse est indépendante.",
+    "en": "AR risk = P(father Aa) × P(mother Aa) × 1/4; each pregnancy is independent.",
+    "de": "AR-Risiko = P(Vater Aa) × P(Mutter Aa) × 1/4; jede Schwangerschaft ist unabhängig."
+   },
+   {
+    "fr": "Pénétrance = tout ou rien ; expressivité = gravité. Anticipation = expansion de triplets.",
+    "en": "Penetrance = all or nothing; expressivity = severity. Anticipation = triplet expansion.",
+    "de": "Penetranz = alles oder nichts; Expressivität = Schweregrad. Antizipation = Triplett-Expansion."
+   },
+   {
+    "fr": "Empreinte : délétion 15q11-q13 paternelle = Prader-Willi, maternelle = Angelman.",
+    "en": "Imprinting: paternal 15q11-q13 deletion = Prader-Willi, maternal = Angelman.",
+    "de": "Prägung: väterliche Deletion 15q11-q13 = Prader-Willi, mütterliche = Angelman."
+   }
+  ],
+  "errata": []
+ },
+ "items": [
+  {
+   "chapter": {
+    "fr": "Le vocabulaire : gène, allèle, génotype, phénotype",
+    "en": "The vocabulary: gene, allele, genotype, phenotype",
+    "de": "Das Vokabular: Gen, Allel, Genotyp, Phänotyp"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Locus = place, allèle = version, génotype = allèles, phénotype = caractère. Dominant ne veut pas dire fréquent. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Locus = place, allele = version, genotype = alleles, phenotype = trait. Dominant does not mean frequent. Answer derived from the chapter (written by LASO).",
+    "de": "Locus = Ort, Allel = Version, Genotyp = Allele, Phänotyp = Merkmal. Dominant heißt nicht häufig. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "À propos du vocabulaire de la génétique, quelles propositions sont exactes ?",
+    "en": "About the vocabulary of genetics, which statements are correct?",
+    "de": "Welche Aussagen zum Vokabular der Genetik sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Le locus est l'emplacement d'un gène sur un chromosome.",
+     "en": "The locus is the position of a gene on a chromosome.",
+     "de": "Der Locus ist der Ort eines Gens auf einem Chromosom."
+    },
+    {
+     "fr": "Les allèles sont les différentes versions d'un même gène.",
+     "en": "Alleles are the different versions of the same gene.",
+     "de": "Allele sind die verschiedenen Versionen desselben Gens."
+    },
+    {
+     "fr": "Le phénotype désigne les allèles portés à un locus.",
+     "en": "The phenotype is the alleles carried at a locus.",
+     "de": "Der Phänotyp bezeichnet die Allele an einem Locus."
+    },
+    {
+     "fr": "Un homme est hémizygote pour les gènes portés par le chromosome X.",
+     "en": "A man is hemizygous for genes on the X chromosome.",
+     "de": "Ein Mann ist für Gene auf dem X-Chromosom hemizygot."
+    },
+    {
+     "fr": "Un allèle dominant est toujours l'allèle le plus fréquent dans la population.",
+     "en": "A dominant allele is always the most frequent allele in the population.",
+     "de": "Ein dominantes Allel ist immer das häufigste Allel in der Bevölkerung."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "C'est la définition.",
+     "en": "That is the definition.",
+     "de": "Das ist die Definition."
+    },
+    {
+     "fr": "Ils diffèrent par leur séquence.",
+     "en": "They differ in their sequence.",
+     "de": "Sie unterscheiden sich in ihrer Sequenz."
+    },
+    {
+     "fr": "C'est le génotype ; le phénotype est le caractère observable.",
+     "en": "That is the genotype; the phenotype is the observable trait.",
+     "de": "Das ist der Genotyp; der Phänotyp ist das sichtbare Merkmal."
+    },
+    {
+     "fr": "Il n'a qu'un seul X, donc un seul allèle.",
+     "en": "He has only one X, hence one allele.",
+     "de": "Er hat nur ein X, also nur ein Allel."
+    },
+    {
+     "fr": "La dominance décrit l'expression chez l'hétérozygote, pas la fréquence.",
+     "en": "Dominance describes expression in the heterozygote, not frequency.",
+     "de": "Dominanz beschreibt die Ausprägung beim Heterozygoten, nicht die Häufigkeit."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0001"
+  },
+  {
+   "chapter": {
+    "fr": "Le vocabulaire : gène, allèle, génotype, phénotype",
+    "en": "The vocabulary: gene, allele, genotype, phenotype",
+    "de": "Das Vokabular: Gen, Allel, Genotyp, Phänotyp"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "A domine O : le groupe A correspond aux génotypes AA et AO. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "A is dominant over O: group A corresponds to genotypes AA and AO. Answer derived from the chapter (written by LASO).",
+    "de": "A ist dominant über 0: Gruppe A entspricht den Genotypen AA und A0. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Un sujet de groupe sanguin A est obligatoirement de génotype AA.",
+    "en": "A person with blood group A necessarily has the genotype AA.",
+    "de": "Eine Person mit Blutgruppe A hat zwingend den Genotyp AA."
+   },
+   "answer": false,
+   "id": "genetique-01-heredite-mendelienne-0002"
+  },
+  {
+   "chapter": {
+    "fr": "Le vocabulaire : gène, allèle, génotype, phénotype",
+    "en": "The vocabulary: gene, allele, genotype, phenotype",
+    "de": "Das Vokabular: Gen, Allel, Genotyp, Phänotyp"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Fréquent dans les maladies récessives à nombreuses mutations, comme la mucoviscidose. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Common in recessive diseases with many mutations, such as cystic fibrosis. Answer derived from the chapter (written by LASO).",
+    "de": "Häufig bei rezessiven Krankheiten mit vielen Mutationen, etwa Mukoviszidose. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Hétérozygote composite : définition ?",
+    "en": "Compound heterozygote: definition?",
+    "de": "Compound-Heterozygoter: Definition?"
+   },
+   "back": {
+    "fr": "Sujet qui porte deux allèles mutés différents du même gène, un sur chaque chromosome homologue.",
+    "en": "A person carrying two different mutant alleles of the same gene, one on each homologous chromosome.",
+    "de": "Person mit zwei verschiedenen mutierten Allelen desselben Gens, je eines auf jedem homologen Chromosom."
+   },
+   "id": "genetique-01-heredite-mendelienne-0003"
+  },
+  {
+   "chapter": {
+    "fr": "Le vocabulaire : gène, allèle, génotype, phénotype",
+    "en": "The vocabulary: gene, allele, genotype, phenotype",
+    "de": "Das Vokabular: Gen, Allel, Genotyp, Phänotyp"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La mère donne A ou B, le père donne toujours O : l'enfant est AO (groupe A) ou BO (groupe B), une fois sur deux chacun. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The mother gives A or B, the father always gives O: the child is AO (group A) or BO (group B), half the time each. Answer derived from the chapter (written by LASO).",
+    "de": "Die Mutter gibt A oder B, der Vater immer 0: Das Kind ist A0 (Gruppe A) oder B0 (Gruppe B), je zur Hälfte. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Une mère de groupe AB et un père de groupe O ont un enfant. Quels groupes sanguins sont possibles pour cet enfant ?",
+    "en": "A group AB mother and a group O father have a child. Which blood groups are possible for this child?",
+    "de": "Eine Mutter mit Blutgruppe AB und ein Vater mit Blutgruppe 0 bekommen ein Kind. Welche Blutgruppen sind möglich?"
+   },
+   "options": [
+    {
+     "fr": "A",
+     "en": "A",
+     "de": "A"
+    },
+    {
+     "fr": "B",
+     "en": "B",
+     "de": "B"
+    },
+    {
+     "fr": "AB",
+     "en": "AB",
+     "de": "AB"
+    },
+    {
+     "fr": "O",
+     "en": "O",
+     "de": "0"
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "Génotype AO.",
+     "en": "Genotype AO.",
+     "de": "Genotyp A0."
+    },
+    {
+     "fr": "Génotype BO.",
+     "en": "Genotype BO.",
+     "de": "Genotyp B0."
+    },
+    {
+     "fr": "Il faudrait que le père donne A ou B, or il est OO.",
+     "en": "The father would have to give A or B, but he is OO.",
+     "de": "Der Vater müsste A oder B geben, er ist aber 00."
+    },
+    {
+     "fr": "Il faudrait que la mère donne O, or elle est AB.",
+     "en": "The mother would have to give O, but she is AB.",
+     "de": "Die Mutter müsste 0 geben, sie ist aber AB."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0004"
+  },
+  {
+   "chapter": {
+    "fr": "Le vocabulaire : gène, allèle, génotype, phénotype",
+    "en": "The vocabulary: gene, allele, genotype, phenotype",
+    "de": "Das Vokabular: Gen, Allel, Genotyp, Phänotyp"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Complète : un allèle masque l'autre. Incomplète : phénotype intermédiaire. Codominance : les deux s'expriment côte à côte. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Complete: one allele masks the other. Incomplete: intermediate phenotype. Codominance: both are expressed side by side. Answer derived from the chapter (written by LASO).",
+    "de": "Vollständig: Ein Allel überdeckt das andere. Unvollständig: intermediärer Phänotyp. Kodominanz: Beide werden nebeneinander ausgeprägt. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque relation entre allèles à son exemple.",
+    "en": "Match each relationship between alleles with its example.",
+    "de": "Ordne jeder Beziehung zwischen Allelen ihr Beispiel zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Dominance complète",
+      "en": "Complete dominance",
+      "de": "Vollständige Dominanz"
+     },
+     "right": {
+      "fr": "L'hétérozygote Aa a le même phénotype que AA",
+      "en": "The heterozygote Aa has the same phenotype as AA",
+      "de": "Der Heterozygote Aa hat denselben Phänotyp wie AA"
+     }
+    },
+    {
+     "left": {
+      "fr": "Dominance incomplète",
+      "en": "Incomplete dominance",
+      "de": "Unvollständige Dominanz"
+     },
+     "right": {
+      "fr": "Fleurs roses issues de rouges × blanches",
+      "en": "Pink flowers from red × white",
+      "de": "Rosa Blüten aus rot × weiß"
+     }
+    },
+    {
+     "left": {
+      "fr": "Codominance",
+      "en": "Codominance",
+      "de": "Kodominanz"
+     },
+     "right": {
+      "fr": "Groupe sanguin AB",
+      "en": "Blood group AB",
+      "de": "Blutgruppe AB"
+     }
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0005"
+  },
+  {
+   "chapter": {
+    "fr": "Les lois de Mendel et l'échiquier de croisement",
+    "en": "Mendel's laws and the Punnett square",
+    "de": "Die Mendelschen Regeln und das Kreuzungsschema"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Aa × Aa donne 1 AA : 2 Aa : 1 aa. Parmi les trois « dominants », deux sont hétérozygotes : c'est l'origine du 2/3. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Aa × Aa gives 1 AA : 2 Aa : 1 aa. Of the three 'dominant' ones, two are heterozygous: this is where 2/3 comes from. Answer derived from the chapter (written by LASO).",
+    "de": "Aa × Aa ergibt 1 AA : 2 Aa : 1 aa. Von den drei „Dominanten“ sind zwei heterozygot: Daher kommen die 2/3. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "On croise deux hétérozygotes Aa × Aa (A dominant sur a). Quelles propositions sont exactes ?",
+    "en": "Two heterozygotes Aa × Aa are crossed (A dominant over a). Which statements are correct?",
+    "de": "Zwei Heterozygote Aa × Aa werden gekreuzt (A dominant über a). Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "1/4 des descendants sont aa.",
+     "en": "1/4 of the offspring are aa.",
+     "de": "1/4 der Nachkommen sind aa."
+    },
+    {
+     "fr": "1/2 des descendants sont hétérozygotes.",
+     "en": "1/2 of the offspring are heterozygous.",
+     "de": "1/2 der Nachkommen sind heterozygot."
+    },
+    {
+     "fr": "3/4 des descendants ont le phénotype dominant.",
+     "en": "3/4 of the offspring have the dominant phenotype.",
+     "de": "3/4 der Nachkommen haben den dominanten Phänotyp."
+    },
+    {
+     "fr": "Parmi les descendants de phénotype dominant, la moitié sont hétérozygotes.",
+     "en": "Among offspring with the dominant phenotype, half are heterozygous.",
+     "de": "Unter den Nachkommen mit dominantem Phänotyp ist die Hälfte heterozygot."
+    },
+    {
+     "fr": "Tous les descendants ont le même génotype.",
+     "en": "All offspring have the same genotype.",
+     "de": "Alle Nachkommen haben denselben Genotyp."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "1/2 × 1/2.",
+     "en": "1/2 × 1/2.",
+     "de": "1/2 × 1/2."
+    },
+    {
+     "fr": "Deux cases sur quatre de l'échiquier.",
+     "en": "Two boxes out of four in the square.",
+     "de": "Zwei von vier Feldern im Schema."
+    },
+    {
+     "fr": "AA et Aa : 1/4 + 1/2.",
+     "en": "AA and Aa: 1/4 + 1/2.",
+     "de": "AA und Aa: 1/4 + 1/2."
+    },
+    {
+     "fr": "Ce sont 2/3 : 2 Aa pour 1 AA.",
+     "en": "It is 2/3: 2 Aa for 1 AA.",
+     "de": "Es sind 2/3: 2 Aa auf 1 AA."
+    },
+    {
+     "fr": "Cela vaut pour AA × aa, pas pour Aa × Aa.",
+     "en": "That holds for AA × aa, not for Aa × Aa.",
+     "de": "Das gilt für AA × aa, nicht für Aa × Aa."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0006"
+  },
+  {
+   "chapter": {
+    "fr": "Les lois de Mendel et l'échiquier de croisement",
+    "en": "Mendel's laws and the Punnett square",
+    "de": "Die Mendelschen Regeln und das Kreuzungsschema"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Uniformité en F1, puis réapparition du caractère récessif chez 1/4 des F2 : c'est la preuve que l'allèle a n'avait pas disparu. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Uniformity in F1, then the recessive trait reappears in 1/4 of F2: proof that allele a had not disappeared. Answer derived from the chapter (written by LASO).",
+    "de": "Uniformität in der F1, dann taucht das rezessive Merkmal bei 1/4 der F2 wieder auf: Beweis, dass das Allel a nicht verschwunden war. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Remets dans l'ordre l'expérience de Mendel sur un caractère.",
+    "en": "Put Mendel's one-trait experiment in order.",
+    "de": "Bringe Mendels Versuch mit einem Merkmal in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Croiser deux lignées pures : AA × aa",
+     "en": "Cross two pure lines: AA × aa",
+     "de": "Zwei reine Linien kreuzen: AA × aa"
+    },
+    {
+     "fr": "Obtenir une F1 uniforme : 100 % Aa",
+     "en": "Obtain a uniform F1: 100 % Aa",
+     "de": "Eine einheitliche F1 erhalten: 100 % Aa"
+    },
+    {
+     "fr": "Croiser les F1 entre eux : Aa × Aa",
+     "en": "Cross the F1 with each other: Aa × Aa",
+     "de": "Die F1 untereinander kreuzen: Aa × Aa"
+    },
+    {
+     "fr": "Observer en F2 trois phénotypes dominants pour un récessif",
+     "en": "Observe in F2 three dominant phenotypes for one recessive",
+     "de": "In der F2 drei dominante Phänotypen auf einen rezessiven beobachten"
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0007"
+  },
+  {
+   "chapter": {
+    "fr": "Les lois de Mendel et l'échiquier de croisement",
+    "en": "Mendel's laws and the Punnett square",
+    "de": "Die Mendelschen Regeln und das Kreuzungsschema"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Deux gènes proches sont liés : ils sont transmis ensemble sauf crossing-over entre eux. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Two close genes are linked: they are transmitted together unless a crossing-over occurs between them. Answer derived from the chapter (written by LASO).",
+    "de": "Zwei nahe Gene sind gekoppelt: Sie werden gemeinsam vererbt, außer bei einem Crossing-over zwischen ihnen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "La loi d'assortiment indépendant s'applique à deux gènes très proches sur le même chromosome.",
+    "en": "The law of independent assortment applies to two genes very close together on the same chromosome.",
+    "de": "Die Unabhängigkeitsregel gilt für zwei Gene, die sehr nahe beieinander auf demselben Chromosom liegen."
+   },
+   "answer": false,
+   "id": "genetique-01-heredite-mendelienne-0008"
+  },
+  {
+   "chapter": {
+    "fr": "Les lois de Mendel et l'échiquier de croisement",
+    "en": "Mendel's laws and the Punnett square",
+    "de": "Die Mendelschen Regeln und das Kreuzungsschema"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Pour deux gènes indépendants, on multiplie les probabilités de chaque gène : 1/4 pour aa, 1/4 pour bb. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "For two independent genes, multiply the probabilities of each gene: 1/4 for aa, 1/4 for bb. Answer derived from the chapter (written by LASO).",
+    "de": "Bei zwei unabhängigen Genen multipliziert man die Wahrscheinlichkeiten: 1/4 für aa, 1/4 für bb. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "On croise AaBb × AaBb (deux gènes indépendants, dominance complète). Sur {N} descendants, combien attend-on de doubles récessifs aabb ?",
+    "en": "AaBb × AaBb are crossed (two independent genes, complete dominance). Out of {N} offspring, how many aabb double recessives are expected?",
+    "de": "Man kreuzt AaBb × AaBb (zwei unabhängige Gene, vollständige Dominanz). Wie viele doppelt rezessive aabb erwartet man unter {N} Nachkommen?"
+   },
+   "steps": {
+    "fr": "P(aabb) = 1/4 × 1/4 = 1/16. Effectif attendu = {N} / 16 = {=N/16}.",
+    "en": "P(aabb) = 1/4 × 1/4 = 1/16. Expected number = {N} / 16 = {=N/16}.",
+    "de": "P(aabb) = 1/4 × 1/4 = 1/16. Erwartete Anzahl = {N} / 16 = {=N/16}."
+   },
+   "answer": 10,
+   "unit": "",
+   "tol": 0.01,
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 160,
+      "min": 160,
+      "max": 1600,
+      "step": 160
+     }
+    },
+    "expr": "N/16"
+   },
+   "id": "genetique-01-heredite-mendelienne-0009"
+  },
+  {
+   "chapter": {
+    "fr": "Les lois de Mendel et l'échiquier de croisement",
+    "en": "Mendel's laws and the Punnett square",
+    "de": "Die Mendelschen Regeln und das Kreuzungsschema"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le croisement-test révèle le génotype caché d'un individu de phénotype dominant : 100 % dominants s'il est AA, moitié-moitié s'il est Aa. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The test cross reveals the hidden genotype of a dominant-phenotype individual: 100 % dominant if AA, half and half if Aa. Answer derived from the chapter (written by LASO).",
+    "de": "Die Testkreuzung zeigt den verborgenen Genotyp eines Individuums mit dominantem Phänotyp: 100 % dominant bei AA, halb und halb bei Aa. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un croisement-test (individu de phénotype dominant × homozygote récessif) donne 50 % de descendants récessifs. Que peut-on conclure ?",
+    "en": "A test cross (dominant-phenotype individual × homozygous recessive) gives 50 % recessive offspring. What can be concluded?",
+    "de": "Eine Testkreuzung (Individuum mit dominantem Phänotyp × homozygot rezessiv) ergibt 50 % rezessive Nachkommen. Was folgt daraus?"
+   },
+   "options": [
+    {
+     "fr": "L'individu testé est hétérozygote Aa.",
+     "en": "The tested individual is heterozygous Aa.",
+     "de": "Das getestete Individuum ist heterozygot Aa."
+    },
+    {
+     "fr": "L'individu testé est homozygote AA.",
+     "en": "The tested individual is homozygous AA.",
+     "de": "Das getestete Individuum ist homozygot AA."
+    },
+    {
+     "fr": "Les deux gènes étudiés sont liés.",
+     "en": "The two genes studied are linked.",
+     "de": "Die beiden untersuchten Gene sind gekoppelt."
+    },
+    {
+     "fr": "Le caractère est codominant.",
+     "en": "The trait is codominant.",
+     "de": "Das Merkmal ist kodominant."
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Aa × aa donne 1/2 Aa et 1/2 aa.",
+     "en": "Aa × aa gives 1/2 Aa and 1/2 aa.",
+     "de": "Aa × aa ergibt 1/2 Aa und 1/2 aa."
+    },
+    {
+     "fr": "AA × aa donnerait 100 % de phénotype dominant.",
+     "en": "AA × aa would give 100 % dominant phenotype.",
+     "de": "AA × aa ergäbe 100 % dominanten Phänotyp."
+    },
+    {
+     "fr": "Un seul gène est étudié ici.",
+     "en": "Only one gene is studied here.",
+     "de": "Hier wird nur ein Gen untersucht."
+    },
+    {
+     "fr": "Rien ne l'indique : il n'y a que deux phénotypes.",
+     "en": "Nothing suggests it: there are only two phenotypes.",
+     "de": "Nichts spricht dafür: Es gibt nur zwei Phänotypen."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0010"
+  },
+  {
+   "chapter": {
+    "fr": "Les lois de Mendel et l'échiquier de croisement",
+    "en": "Mendel's laws and the Punnett square",
+    "de": "Die Mendelschen Regeln und das Kreuzungsschema"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "9 doubles dominants, 3 + 3 dominants pour un seul caractère, 1 double récessif, sur 16. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "9 double dominant, 3 + 3 dominant for one trait only, 1 double recessive, out of 16. Answer derived from the chapter (written by LASO).",
+    "de": "9 doppelt dominant, 3 + 3 nur für ein Merkmal dominant, 1 doppelt rezessiv, von 16. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Proportions phénotypiques en F2 d'un dihybridisme (gènes indépendants) ?",
+    "en": "Phenotypic ratio in the F2 of a dihybrid cross (independent genes)?",
+    "de": "Phänotypenverhältnis in der F2 einer dihybriden Kreuzung (unabhängige Gene)?"
+   },
+   "back": {
+    "fr": "9 : 3 : 3 : 1",
+    "en": "9 : 3 : 3 : 1",
+    "de": "9 : 3 : 3 : 1"
+   },
+   "id": "genetique-01-heredite-mendelienne-0011"
+  },
+  {
+   "chapter": {
+    "fr": "Les modes de transmission des maladies monogéniques",
+    "en": "Inheritance patterns of single-gene diseases",
+    "de": "Erbgänge monogener Krankheiten"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Ces cinq exemples sont les « têtes d'affiche » de chaque mode : à connaître par cœur. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "These five examples are the headline cases for each pattern: know them by heart. Answer derived from the chapter (written by LASO).",
+    "de": "Diese fünf Beispiele sind die Paradefälle jedes Erbgangs: auswendig lernen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque maladie à son mode de transmission.",
+    "en": "Match each disease with its inheritance pattern.",
+    "de": "Ordne jeder Krankheit ihren Erbgang zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Mucoviscidose",
+      "en": "Cystic fibrosis",
+      "de": "Mukoviszidose"
+     },
+     "right": {
+      "fr": "Autosomique récessif",
+      "en": "Autosomal recessive",
+      "de": "Autosomal-rezessiv"
+     }
+    },
+    {
+     "left": {
+      "fr": "Maladie de Huntington",
+      "en": "Huntington disease",
+      "de": "Chorea Huntington"
+     },
+     "right": {
+      "fr": "Autosomique dominant",
+      "en": "Autosomal dominant",
+      "de": "Autosomal-dominant"
+     }
+    },
+    {
+     "left": {
+      "fr": "Hémophilie A",
+      "en": "Haemophilia A",
+      "de": "Hämophilie A"
+     },
+     "right": {
+      "fr": "Récessif lié à l'X",
+      "en": "X-linked recessive",
+      "de": "X-chromosomal-rezessiv"
+     }
+    },
+    {
+     "left": {
+      "fr": "Rachitisme hypophosphatémique lié à l'X",
+      "en": "X-linked hypophosphataemic rickets",
+      "de": "X-chromosomale hypophosphatämische Rachitis"
+     },
+     "right": {
+      "fr": "Dominant lié à l'X",
+      "en": "X-linked dominant",
+      "de": "X-chromosomal-dominant"
+     }
+    },
+    {
+     "left": {
+      "fr": "Neuropathie optique de Leber",
+      "en": "Leber hereditary optic neuropathy",
+      "de": "Lebersche Optikusneuropathie"
+     },
+     "right": {
+      "fr": "Mitochondrial",
+      "en": "Mitochondrial",
+      "de": "Mitochondrial"
+     }
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0012"
+  },
+  {
+   "chapter": {
+    "fr": "Les modes de transmission des maladies monogéniques",
+    "en": "Inheritance patterns of single-gene diseases",
+    "de": "Erbgänge monogener Krankheiten"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "AD : vertical, les deux sexes à égalité, père-fils possible, un parent atteint. La consanguinité évoque au contraire le récessif. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "AD: vertical, both sexes equally, father-to-son possible, one parent affected. Consanguinity instead suggests recessive. Answer derived from the chapter (written by LASO).",
+    "de": "AD: vertikal, beide Geschlechter gleich, Vater-Sohn möglich, ein Elternteil betroffen. Blutsverwandtschaft spricht dagegen für rezessiv. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Parmi ces arguments, lesquels orientent vers une transmission autosomique dominante ?",
+    "en": "Which of these features point to autosomal dominant inheritance?",
+    "de": "Welche dieser Merkmale sprechen für einen autosomal-dominanten Erbgang?"
+   },
+   "options": [
+    {
+     "fr": "Des sujets atteints à chaque génération",
+     "en": "Affected people in every generation",
+     "de": "Betroffene in jeder Generation"
+    },
+    {
+     "fr": "Une transmission père → fils",
+     "en": "Father → son transmission",
+     "de": "Vater-Sohn-Übertragung"
+    },
+    {
+     "fr": "Autant d'hommes que de femmes atteints",
+     "en": "As many men as women affected",
+     "de": "Gleich viele betroffene Männer wie Frauen"
+    },
+    {
+     "fr": "Des parents sains consanguins",
+     "en": "Healthy consanguineous parents",
+     "de": "Gesunde blutsverwandte Eltern"
+    },
+    {
+     "fr": "Un sujet atteint a en général un parent atteint",
+     "en": "An affected person usually has an affected parent",
+     "de": "Ein Betroffener hat in der Regel einen betroffenen Elternteil"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Transmission verticale.",
+     "en": "Vertical transmission.",
+     "de": "Vertikale Vererbung."
+    },
+    {
+     "fr": "Elle exclut l'X et reste compatible avec un autosome.",
+     "en": "It rules out the X and fits an autosome.",
+     "de": "Sie schließt das X aus und passt zu einem Autosom."
+    },
+    {
+     "fr": "Le gène est sur un autosome.",
+     "en": "The gene is on an autosome.",
+     "de": "Das Gen liegt auf einem Autosom."
+    },
+    {
+     "fr": "C'est l'argument typique du récessif.",
+     "en": "That is the typical argument for recessive.",
+     "de": "Das ist das typische Argument für rezessiv."
+    },
+    {
+     "fr": "Sauf néomutation ou pénétrance incomplète.",
+     "en": "Except for a new mutation or incomplete penetrance.",
+     "de": "Außer bei Neumutation oder unvollständiger Penetranz."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0013"
+  },
+  {
+   "chapter": {
+    "fr": "Les modes de transmission des maladies monogéniques",
+    "en": "Inheritance patterns of single-gene diseases",
+    "de": "Erbgänge monogener Krankheiten"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un père donne son X à toutes ses filles et son Y à tous ses fils : jamais de transmission père-fils pour un gène de l'X. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "A father gives his X to all his daughters and his Y to all his sons: never father-to-son transmission for an X-linked gene. Answer derived from the chapter (written by LASO).",
+    "de": "Ein Vater gibt sein X an alle Töchter und sein Y an alle Söhne: bei einem X-chromosomalen Gen nie Vater-Sohn-Übertragung. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un homme atteint d'hémophilie A (récessif lié à l'X) a des enfants avec une femme non conductrice. Quelles propositions sont exactes ?",
+    "en": "A man with haemophilia A (X-linked recessive) has children with a non-carrier woman. Which statements are correct?",
+    "de": "Ein Mann mit Hämophilie A (X-chromosomal-rezessiv) bekommt Kinder mit einer Frau, die keine Konduktorin ist. Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Tous ses fils sont sains.",
+     "en": "All his sons are healthy.",
+     "de": "Alle seine Söhne sind gesund."
+    },
+    {
+     "fr": "Toutes ses filles sont conductrices.",
+     "en": "All his daughters are carriers.",
+     "de": "Alle seine Töchter sind Konduktorinnen."
+    },
+    {
+     "fr": "La moitié de ses fils sont atteints.",
+     "en": "Half of his sons are affected.",
+     "de": "Die Hälfte seiner Söhne ist betroffen."
+    },
+    {
+     "fr": "Ses filles sont toutes atteintes.",
+     "en": "His daughters are all affected.",
+     "de": "Seine Töchter sind alle betroffen."
+    },
+    {
+     "fr": "Il peut transmettre la maladie à ses petits-fils par ses filles.",
+     "en": "He can pass the disease to his grandsons through his daughters.",
+     "de": "Er kann die Krankheit über seine Töchter an Enkel weitergeben."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Ils reçoivent son Y et un X normal de leur mère.",
+     "en": "They receive his Y and a normal X from their mother.",
+     "de": "Sie erhalten sein Y und ein normales X von der Mutter."
+    },
+    {
+     "fr": "Elles reçoivent forcément son X muté.",
+     "en": "They necessarily receive his mutant X.",
+     "de": "Sie erhalten zwingend sein mutiertes X."
+    },
+    {
+     "fr": "C'est le cas des fils d'une mère conductrice.",
+     "en": "That is the case for sons of a carrier mother.",
+     "de": "Das gilt für Söhne einer Konduktorin."
+    },
+    {
+     "fr": "Leur second X, maternel, est normal : elles sont conductrices saines.",
+     "en": "Their second, maternal X is normal: they are healthy carriers.",
+     "de": "Ihr zweites, mütterliches X ist normal: Sie sind gesunde Konduktorinnen."
+    },
+    {
+     "fr": "Chaque fils d'une fille conductrice a un risque de 1/2.",
+     "en": "Each son of a carrier daughter has a 1/2 risk.",
+     "de": "Jeder Sohn einer Konduktorin hat ein Risiko von 1/2."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0014"
+  },
+  {
+   "chapter": {
+    "fr": "Les modes de transmission des maladies monogéniques",
+    "en": "Inheritance patterns of single-gene diseases",
+    "de": "Erbgänge monogener Krankheiten"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "L'ADN mitochondrial vient de l'ovocyte : seules les mères le transmettent. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Mitochondrial DNA comes from the oocyte: only mothers transmit it. Answer derived from the chapter (written by LASO).",
+    "de": "Die mitochondriale DNA stammt aus der Eizelle: Nur Mütter vererben sie. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Un homme atteint d'une maladie mitochondriale la transmet à tous ses enfants.",
+    "en": "A man with a mitochondrial disease passes it on to all his children.",
+    "de": "Ein Mann mit einer mitochondrialen Krankheit gibt sie an alle seine Kinder weiter."
+   },
+   "answer": false,
+   "id": "genetique-01-heredite-mendelienne-0015"
+  },
+  {
+   "chapter": {
+    "fr": "Les modes de transmission des maladies monogéniques",
+    "en": "Inheritance patterns of single-gene diseases",
+    "de": "Erbgänge monogener Krankheiten"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le pourcentage de copies mutées varie d'un ovocyte à l'autre et d'un tissu à l'autre. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The percentage of mutant copies varies from one oocyte to another and from one tissue to another. Answer derived from the chapter (written by LASO).",
+    "de": "Der Anteil mutierter Kopien schwankt von Eizelle zu Eizelle und von Gewebe zu Gewebe. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Hétéroplasmie : définition et conséquence ?",
+    "en": "Heteroplasmy: definition and consequence?",
+    "de": "Heteroplasmie: Definition und Folge?"
+   },
+   "back": {
+    "fr": "Coexistence, dans une même cellule, de copies normales et mutées de l'ADN mitochondrial. La maladie n'apparaît qu'au-delà d'un seuil de copies mutées, d'où une gravité très variable.",
+    "en": "Coexistence, in one cell, of normal and mutant copies of mitochondrial DNA. Disease appears only above a threshold of mutant copies, hence very variable severity.",
+    "de": "Nebeneinander von normalen und mutierten Kopien der mitochondrialen DNA in einer Zelle. Die Krankheit tritt erst oberhalb einer Schwelle mutierter Kopien auf, daher sehr variabler Schweregrad."
+   },
+   "id": "genetique-01-heredite-mendelienne-0016"
+  },
+  {
+   "chapter": {
+    "fr": "Les modes de transmission des maladies monogéniques",
+    "en": "Inheritance patterns of single-gene diseases",
+    "de": "Erbgänge monogener Krankheiten"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "« Toutes les filles, aucun fils » chez un père atteint est la signature du dominant lié à l'X. L'autosomique dominant resterait possible mais bien moins probable avec cette répartition. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "'All daughters, no sons' for an affected father is the signature of X-linked dominant. Autosomal dominant would remain possible but far less likely with this distribution. Answer derived from the chapter (written by LASO).",
+    "de": "„Alle Töchter, kein Sohn“ bei einem betroffenen Vater ist das Kennzeichen von X-chromosomal-dominant. Autosomal-dominant bliebe möglich, ist bei dieser Verteilung aber viel unwahrscheinlicher. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un homme atteint a 3 filles toutes atteintes et 2 fils sains ; sa mère était atteinte. Quel mode est le plus probable ?",
+    "en": "An affected man has 3 daughters, all affected, and 2 healthy sons; his mother was affected. Which pattern is most likely?",
+    "de": "Ein betroffener Mann hat 3 Töchter, alle betroffen, und 2 gesunde Söhne; seine Mutter war betroffen. Welcher Erbgang ist am wahrscheinlichsten?"
+   },
+   "options": [
+    {
+     "fr": "Dominant lié à l'X",
+     "en": "X-linked dominant",
+     "de": "X-chromosomal-dominant"
+    },
+    {
+     "fr": "Récessif lié à l'X",
+     "en": "X-linked recessive",
+     "de": "X-chromosomal-rezessiv"
+    },
+    {
+     "fr": "Mitochondrial",
+     "en": "Mitochondrial",
+     "de": "Mitochondrial"
+    },
+    {
+     "fr": "Autosomique récessif",
+     "en": "Autosomal recessive",
+     "de": "Autosomal-rezessiv"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Père atteint : toutes les filles, aucun fils.",
+     "en": "Affected father: all daughters, no sons.",
+     "de": "Betroffener Vater: alle Töchter, kein Sohn."
+    },
+    {
+     "fr": "Ses filles seraient conductrices saines si la mère n'est pas porteuse.",
+     "en": "His daughters would be healthy carriers if the mother is not a carrier.",
+     "de": "Seine Töchter wären gesunde Konduktorinnen, wenn die Mutter keine Trägerin ist."
+    },
+    {
+     "fr": "Un père ne transmet pas l'ADN mitochondrial.",
+     "en": "A father does not transmit mitochondrial DNA.",
+     "de": "Ein Vater vererbt keine mitochondriale DNA."
+    },
+    {
+     "fr": "Atteinte sur trois générations et répartition selon le sexe : très peu probable.",
+     "en": "Affected over three generations with a sex-dependent pattern: very unlikely.",
+     "de": "Betroffene über drei Generationen und geschlechtsabhängiges Muster: sehr unwahrscheinlich."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0017"
+  },
+  {
+   "chapter": {
+    "fr": "Lire un arbre généalogique",
+    "en": "Reading a pedigree",
+    "de": "Einen Stammbaum lesen"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Carré = homme, cercle = femme, plein = atteint. Le reste précise le statut. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Square = male, circle = female, filled = affected. The rest specifies the status. Answer derived from the chapter (written by LASO).",
+    "de": "Quadrat = Mann, Kreis = Frau, ausgefüllt = betroffen. Der Rest präzisiert den Status. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque symbole d'arbre généalogique à sa signification.",
+    "en": "Match each pedigree symbol with its meaning.",
+    "de": "Ordne jedem Stammbaumsymbol seine Bedeutung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Carré plein",
+      "en": "Filled square",
+      "de": "Ausgefülltes Quadrat"
+     },
+     "right": {
+      "fr": "Homme atteint",
+      "en": "Affected male",
+      "de": "Betroffener Mann"
+     }
+    },
+    {
+     "left": {
+      "fr": "Cercle vide",
+      "en": "Empty circle",
+      "de": "Leerer Kreis"
+     },
+     "right": {
+      "fr": "Femme saine",
+      "en": "Unaffected female",
+      "de": "Gesunde Frau"
+     }
+    },
+    {
+     "left": {
+      "fr": "Cercle avec un point central",
+      "en": "Circle with a central dot",
+      "de": "Kreis mit Punkt in der Mitte"
+     },
+     "right": {
+      "fr": "Conductrice",
+      "en": "Carrier female",
+      "de": "Konduktorin"
+     }
+    },
+    {
+     "left": {
+      "fr": "Double trait entre deux conjoints",
+      "en": "Double line between two partners",
+      "de": "Doppellinie zwischen zwei Partnern"
+     },
+     "right": {
+      "fr": "Union consanguine",
+      "en": "Consanguineous union",
+      "de": "Verwandtenehe"
+     }
+    },
+    {
+     "left": {
+      "fr": "Symbole barré",
+      "en": "Symbol with a slash",
+      "de": "Durchgestrichenes Symbol"
+     },
+     "right": {
+      "fr": "Sujet décédé",
+      "en": "Deceased",
+      "de": "Verstorben"
+     }
+    },
+    {
+     "left": {
+      "fr": "Flèche",
+      "en": "Arrow",
+      "de": "Pfeil"
+     },
+     "right": {
+      "fr": "Propositus",
+      "en": "Proband",
+      "de": "Proband"
+     }
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0018"
+  },
+  {
+   "chapter": {
+    "fr": "Lire un arbre généalogique",
+    "en": "Reading a pedigree",
+    "de": "Einen Stammbaum lesen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Parents sains et enfant atteint : récessif. Fille atteinte de père sain : pas sur l'X. Il reste l'autosomique récessif. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Healthy parents and affected child: recessive. Affected daughter of a healthy father: not on the X. Autosomal recessive remains. Answer derived from the chapter (written by LASO).",
+    "de": "Gesunde Eltern und betroffenes Kind: rezessiv. Betroffene Tochter eines gesunden Vaters: nicht auf dem X. Es bleibt autosomal-rezessiv. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Dans un arbre, deux parents sains ont une fille atteinte. Quels modes de transmission sont exclus ?",
+    "en": "In a pedigree, two healthy parents have an affected daughter. Which inheritance patterns are excluded?",
+    "de": "In einem Stammbaum haben zwei gesunde Eltern eine betroffene Tochter. Welche Erbgänge sind ausgeschlossen?"
+   },
+   "options": [
+    {
+     "fr": "Récessif lié à l'X",
+     "en": "X-linked recessive",
+     "de": "X-chromosomal-rezessiv"
+    },
+    {
+     "fr": "Autosomique récessif",
+     "en": "Autosomal recessive",
+     "de": "Autosomal-rezessiv"
+    },
+    {
+     "fr": "Dominant lié à l'X à pénétrance complète",
+     "en": "X-linked dominant with complete penetrance",
+     "de": "X-chromosomal-dominant mit vollständiger Penetranz"
+    },
+    {
+     "fr": "Mitochondrial à pénétrance complète",
+     "en": "Mitochondrial with complete penetrance",
+     "de": "Mitochondrial mit vollständiger Penetranz"
+    }
+   ],
+   "correct": [
+    0,
+    2,
+    3
+   ],
+   "why": [
+    {
+     "fr": "La fille devrait avoir reçu un X muté de son père, qui serait atteint.",
+     "en": "The daughter would need a mutant X from her father, who would be affected.",
+     "de": "Die Tochter müsste ein mutiertes X vom Vater haben, der dann betroffen wäre."
+    },
+    {
+     "fr": "C'est au contraire la situation typique : deux parents hétérozygotes.",
+     "en": "On the contrary, this is the typical situation: two heterozygous parents.",
+     "de": "Im Gegenteil, das ist die typische Situation: zwei heterozygote Eltern."
+    },
+    {
+     "fr": "Un des parents devrait être atteint.",
+     "en": "One of the parents would have to be affected.",
+     "de": "Einer der Eltern müsste betroffen sein."
+    },
+    {
+     "fr": "La mère devrait être atteinte.",
+     "en": "The mother would have to be affected.",
+     "de": "Die Mutter müsste betroffen sein."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0019"
+  },
+  {
+   "chapter": {
+    "fr": "Lire un arbre généalogique",
+    "en": "Reading a pedigree",
+    "de": "Einen Stammbaum lesen"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On va du plus général (dominant ou récessif) au plus précis, puis on vérifie l'hypothèse individu par individu. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Go from the most general (dominant or recessive) to the most precise, then check the hypothesis individual by individual. Answer derived from the chapter (written by LASO).",
+    "de": "Vom Allgemeinen (dominant oder rezessiv) zum Genauen, dann die Hypothese Person für Person prüfen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Remets dans l'ordre la démarche pour analyser un arbre généalogique.",
+    "en": "Put the steps for analysing a pedigree in order.",
+    "de": "Bringe die Schritte zur Analyse eines Stammbaums in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Dominant ou récessif ? (parents sains avec enfant atteint = récessif)",
+     "en": "Dominant or recessive? (healthy parents with affected child = recessive)",
+     "de": "Dominant oder rezessiv? (gesunde Eltern mit betroffenem Kind = rezessiv)"
+    },
+    {
+     "fr": "Chercher une transmission père → fils pour exclure l'X",
+     "en": "Look for father → son transmission to rule out the X",
+     "de": "Vater-Sohn-Übertragung suchen, um das X auszuschließen"
+    },
+    {
+     "fr": "Comparer le nombre d'hommes et de femmes atteints",
+     "en": "Compare the numbers of affected men and women",
+     "de": "Zahl der betroffenen Männer und Frauen vergleichen"
+    },
+    {
+     "fr": "Écrire les génotypes et vérifier chaque individu",
+     "en": "Write the genotypes and check every individual",
+     "de": "Genotypen eintragen und jede Person prüfen"
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0020"
+  },
+  {
+   "chapter": {
+    "fr": "Lire un arbre généalogique",
+    "en": "Reading a pedigree",
+    "de": "Einen Stammbaum lesen"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Générations en chiffres romains, individus en chiffres arabes : II-3 est le 3e individu de la 2e génération. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Generations in Roman numerals, individuals in Arabic numerals: II-3 is the 3rd individual of the 2nd generation. Answer derived from the chapter (written by LASO).",
+    "de": "Generationen römisch, Personen arabisch: II-3 ist die 3. Person der 2. Generation. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Sur un arbre généalogique, les générations sont numérotées en chiffres romains.",
+    "en": "In a pedigree, generations are numbered in Roman numerals.",
+    "de": "In einem Stammbaum werden die Generationen mit römischen Ziffern nummeriert."
+   },
+   "answer": true,
+   "id": "genetique-01-heredite-mendelienne-0021"
+  },
+  {
+   "chapter": {
+    "fr": "Calculer un risque",
+    "en": "Calculating a risk",
+    "de": "Ein Risiko berechnen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Parents hétérozygotes obligatoires, risque 1/4 à chaque grossesse, et 2/3 pour le frère ou la sœur sain. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Obligate heterozygous parents, 1/4 risk at each pregnancy, and 2/3 for the healthy brother or sister. Answer derived from the chapter (written by LASO).",
+    "de": "Obligat heterozygote Eltern, Risiko 1/4 bei jeder Schwangerschaft und 2/3 für das gesunde Geschwister. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un couple sain a un premier enfant atteint de mucoviscidose (autosomique récessif). Quelles propositions sont exactes ?",
+    "en": "A healthy couple has a first child with cystic fibrosis (autosomal recessive). Which statements are correct?",
+    "de": "Ein gesundes Paar hat ein erstes Kind mit Mukoviszidose (autosomal-rezessiv). Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Les deux parents sont hétérozygotes.",
+     "en": "Both parents are heterozygous.",
+     "de": "Beide Eltern sind heterozygot."
+    },
+    {
+     "fr": "Le risque pour le prochain enfant est de 1/4.",
+     "en": "The risk for the next child is 1/4.",
+     "de": "Das Risiko für das nächste Kind beträgt 1/4."
+    },
+    {
+     "fr": "Le risque pour le prochain enfant est plus faible, puisqu'un enfant est déjà atteint.",
+     "en": "The risk for the next child is lower, since one child is already affected.",
+     "de": "Das Risiko für das nächste Kind ist geringer, da schon ein Kind betroffen ist."
+    },
+    {
+     "fr": "Un frère sain de l'enfant atteint a une probabilité de 2/3 d'être hétérozygote.",
+     "en": "A healthy brother of the affected child has a 2/3 probability of being heterozygous.",
+     "de": "Ein gesunder Bruder des betroffenen Kindes ist mit Wahrscheinlichkeit 2/3 heterozygot."
+    },
+    {
+     "fr": "Le risque est de 1/2 pour un garçon et nul pour une fille.",
+     "en": "The risk is 1/2 for a boy and zero for a girl.",
+     "de": "Das Risiko beträgt 1/2 für einen Jungen und null für ein Mädchen."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Hétérozygotes obligatoires.",
+     "en": "Obligate heterozygotes.",
+     "de": "Obligat heterozygot."
+    },
+    {
+     "fr": "Chaque grossesse est indépendante.",
+     "en": "Each pregnancy is independent.",
+     "de": "Jede Schwangerschaft ist unabhängig."
+    },
+    {
+     "fr": "Le hasard n'a pas de mémoire.",
+     "en": "Chance has no memory.",
+     "de": "Der Zufall hat kein Gedächtnis."
+    },
+    {
+     "fr": "AA, Aa, Aa : on a exclu aa.",
+     "en": "AA, Aa, Aa: aa has been excluded.",
+     "de": "AA, Aa, Aa: aa ist ausgeschlossen."
+    },
+    {
+     "fr": "Ce serait un raisonnement de maladie liée à l'X.",
+     "en": "That would be X-linked reasoning.",
+     "de": "Das wäre eine Überlegung für X-chromosomale Krankheiten."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0022"
+  },
+  {
+   "chapter": {
+    "fr": "Calculer un risque",
+    "en": "Calculating a risk",
+    "de": "Ein Risiko berechnen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Il faut que les deux parents soient hétérozygotes ET que chacun transmette l'allèle muté : on multiplie. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Both parents must be heterozygous AND each must pass on the mutant allele: multiply. Answer derived from the chapter (written by LASO).",
+    "de": "Beide Eltern müssen heterozygot sein UND jeder muss das mutierte Allel weitergeben: multiplizieren. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans une population, 1 personne sur {n} est hétérozygote pour une maladie autosomique récessive. Un couple pris au hasard, sans antécédent, a un risque de 1 sur N d'avoir un enfant atteint. Que vaut N ?",
+    "en": "In a population, 1 person in {n} is heterozygous for an autosomal recessive disease. A couple taken at random, with no family history, has a 1 in N risk of an affected child. What is N?",
+    "de": "In einer Bevölkerung ist 1 von {n} Personen heterozygot für eine autosomal-rezessive Krankheit. Ein zufällig gewähltes Paar ohne Familienanamnese hat ein Risiko von 1 zu N für ein betroffenes Kind. Wie groß ist N?"
+   },
+   "steps": {
+    "fr": "Risque = 1/{n} × 1/{n} × 1/4 = 1/{=4*n^2}. Donc N = {=4*n^2}.",
+    "en": "Risk = 1/{n} × 1/{n} × 1/4 = 1/{=4*n^2}. So N = {=4*n^2}.",
+    "de": "Risiko = 1/{n} × 1/{n} × 1/4 = 1/{=4*n^2}. Also N = {=4*n^2}."
+   },
+   "answer": 3600,
+   "unit": "",
+   "tol": 0.01,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 30,
+      "min": 20,
+      "max": 60,
+      "step": 5
+     }
+    },
+    "expr": "4*n^2"
+   },
+   "id": "genetique-01-heredite-mendelienne-0023"
+  },
+  {
+   "chapter": {
+    "fr": "Calculer un risque",
+    "en": "Calculating a risk",
+    "de": "Ein Risiko berechnen"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le frère est sain : sa probabilité d'être hétérozygote est 2/3, pas 1/2. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The brother is healthy: his probability of being heterozygous is 2/3, not 1/2. Answer derived from the chapter (written by LASO).",
+    "de": "Der Bruder ist gesund: Seine Wahrscheinlichkeit, heterozygot zu sein, beträgt 2/3, nicht 1/2. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Le frère sain d'un enfant atteint d'une maladie autosomique récessive attend un enfant avec une femme sans antécédent. Dans la population, 1 personne sur {n} est hétérozygote. Le risque pour l'enfant est de 1 sur N. Que vaut N ?",
+    "en": "The healthy brother of a child with an autosomal recessive disease is expecting a child with a woman with no family history. In the population, 1 person in {n} is heterozygous. The risk for the child is 1 in N. What is N?",
+    "de": "Der gesunde Bruder eines Kindes mit einer autosomal-rezessiven Krankheit erwartet ein Kind mit einer Frau ohne Familienanamnese. In der Bevölkerung ist 1 von {n} Personen heterozygot. Das Risiko für das Kind beträgt 1 zu N. Wie groß ist N?"
+   },
+   "steps": {
+    "fr": "Lui : 2/3. Elle : 1/{n}. Transmission : 1/4. Risque = 2/3 × 1/{n} × 1/4 = 1/{=6*n}. Donc N = {=6*n}.",
+    "en": "He: 2/3. She: 1/{n}. Transmission: 1/4. Risk = 2/3 × 1/{n} × 1/4 = 1/{=6*n}. So N = {=6*n}.",
+    "de": "Er: 2/3. Sie: 1/{n}. Weitergabe: 1/4. Risiko = 2/3 × 1/{n} × 1/4 = 1/{=6*n}. Also N = {=6*n}."
+   },
+   "answer": 180,
+   "unit": "",
+   "tol": 0.01,
+   "gen": {
+    "vars": {
+     "n": {
+      "v": 30,
+      "min": 20,
+      "max": 60,
+      "step": 5
+     }
+    },
+    "expr": "6*n"
+   },
+   "id": "genetique-01-heredite-mendelienne-0024"
+  },
+  {
+   "chapter": {
+    "fr": "Calculer un risque",
+    "en": "Calculating a risk",
+    "de": "Ein Risiko berechnen"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Trois événements indépendants à multiplier : elle est conductrice (1/2), l'enfant est un garçon (1/2), il reçoit l'X muté (1/2). Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Three independent events to multiply: she is a carrier (1/2), the child is a boy (1/2), he receives the mutant X (1/2). Answer derived from the chapter (written by LASO).",
+    "de": "Drei unabhängige Ereignisse multiplizieren: Sie ist Konduktorin (1/2), das Kind ist ein Junge (1/2), er erhält das mutierte X (1/2). Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Une femme a un frère atteint de myopathie de Duchenne (récessif lié à l'X) ; leur mère est conductrice. Quelle est la probabilité que le premier enfant de cette femme soit un garçon atteint ?",
+    "en": "A woman has a brother with Duchenne muscular dystrophy (X-linked recessive); their mother is a carrier. What is the probability that this woman's first child is an affected boy?",
+    "de": "Eine Frau hat einen Bruder mit Muskeldystrophie Duchenne (X-chromosomal-rezessiv); ihre Mutter ist Konduktorin. Wie groß ist die Wahrscheinlichkeit, dass das erste Kind dieser Frau ein betroffener Junge ist?"
+   },
+   "options": [
+    {
+     "fr": "1/8",
+     "en": "1/8",
+     "de": "1/8"
+    },
+    {
+     "fr": "1/4",
+     "en": "1/4",
+     "de": "1/4"
+    },
+    {
+     "fr": "1/2",
+     "en": "1/2",
+     "de": "1/2"
+    },
+    {
+     "fr": "1/16",
+     "en": "1/16",
+     "de": "1/16"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "1/2 (conductrice) × 1/2 (garçon) × 1/2 (X muté).",
+     "en": "1/2 (carrier) × 1/2 (boy) × 1/2 (mutant X).",
+     "de": "1/2 (Konduktorin) × 1/2 (Junge) × 1/2 (mutiertes X)."
+    },
+    {
+     "fr": "C'est le risque si elle était conductrice certaine.",
+     "en": "That is the risk if she were a certain carrier.",
+     "de": "Das ist das Risiko, wenn sie sicher Konduktorin wäre."
+    },
+    {
+     "fr": "C'est le risque pour un fils d'une conductrice certaine.",
+     "en": "That is the risk for a son of a certain carrier.",
+     "de": "Das ist das Risiko für einen Sohn einer sicheren Konduktorin."
+    },
+    {
+     "fr": "Un facteur 1/2 de trop.",
+     "en": "One factor of 1/2 too many.",
+     "de": "Ein Faktor 1/2 zu viel."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0025"
+  },
+  {
+   "chapter": {
+    "fr": "Calculer un risque",
+    "en": "Calculating a risk",
+    "de": "Ein Risiko berechnen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Avant la naissance, c'est 1/2. Le 2/3 ne vaut qu'une fois que l'on sait l'enfant sain. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Before birth it is 1/2. The 2/3 applies only once the child is known to be healthy. Answer derived from the chapter (written by LASO).",
+    "de": "Vor der Geburt sind es 1/2. Die 2/3 gelten erst, wenn man weiß, dass das Kind gesund ist. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Avant sa naissance, l'enfant de deux hétérozygotes pour une maladie autosomique récessive a une probabilité de 2/3 d'être hétérozygote.",
+    "en": "Before birth, the child of two heterozygotes for an autosomal recessive disease has a 2/3 probability of being heterozygous.",
+    "de": "Vor der Geburt ist das Kind zweier Heterozygoter für eine autosomal-rezessive Krankheit mit Wahrscheinlichkeit 2/3 heterozygot."
+   },
+   "answer": false,
+   "id": "genetique-01-heredite-mendelienne-0026"
+  },
+  {
+   "chapter": {
+    "fr": "Quand les règles simples ne suffisent plus",
+    "en": "When the simple rules are not enough",
+    "de": "Wenn die einfachen Regeln nicht mehr reichen"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Pénétrance = tout ou rien, expressivité = intensité. Pléiotropie et hétérogénéité de locus sont l'inverse l'une de l'autre. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Penetrance = all or nothing, expressivity = intensity. Pleiotropy and locus heterogeneity are mirror images. Answer derived from the chapter (written by LASO).",
+    "de": "Penetranz = alles oder nichts, Expressivität = Stärke. Pleiotropie und Locus-Heterogenität sind Gegenstücke. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque notion à sa définition.",
+    "en": "Match each concept with its definition.",
+    "de": "Ordne jedem Begriff seine Definition zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Pénétrance incomplète",
+      "en": "Incomplete penetrance",
+      "de": "Unvollständige Penetranz"
+     },
+     "right": {
+      "fr": "Des porteurs du génotype à risque n'ont aucun signe",
+      "en": "Some carriers of the at-risk genotype show no sign",
+      "de": "Manche Träger des Risikogenotyps zeigen keine Zeichen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Expressivité variable",
+      "en": "Variable expressivity",
+      "de": "Variable Expressivität"
+     },
+     "right": {
+      "fr": "Gravité différente d'un porteur à l'autre",
+      "en": "Severity differs from one carrier to another",
+      "de": "Schweregrad unterscheidet sich zwischen Trägern"
+     }
+    },
+    {
+     "left": {
+      "fr": "Anticipation",
+      "en": "Anticipation",
+      "de": "Antizipation"
+     },
+     "right": {
+      "fr": "Maladie plus précoce et plus grave au fil des générations",
+      "en": "Earlier and more severe disease over generations",
+      "de": "Früherer und schwererer Verlauf über die Generationen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Pléiotropie",
+      "en": "Pleiotropy",
+      "de": "Pleiotropie"
+     },
+     "right": {
+      "fr": "Un gène, plusieurs organes touchés",
+      "en": "One gene, several organs affected",
+      "de": "Ein Gen, mehrere betroffene Organe"
+     }
+    },
+    {
+     "left": {
+      "fr": "Hétérogénéité de locus",
+      "en": "Locus heterogeneity",
+      "de": "Locus-Heterogenität"
+     },
+     "right": {
+      "fr": "Plusieurs gènes, un même tableau clinique",
+      "en": "Several genes, one clinical picture",
+      "de": "Mehrere Gene, ein klinisches Bild"
+     }
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0027"
+  },
+  {
+   "chapter": {
+    "fr": "Quand les règles simples ne suffisent plus",
+    "en": "When the simple rules are not enough",
+    "de": "Wenn die einfachen Regeln nicht mehr reichen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Huntington (CAG), Steinert (CTG) et X fragile (CGG) : le nombre de répétitions peut augmenter d'une génération à l'autre. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Huntington (CAG), Steinert (CTG) and fragile X (CGG): the number of repeats can increase from one generation to the next. Answer derived from the chapter (written by LASO).",
+    "de": "Huntington (CAG), Steinert (CTG) und Fragiles X (CGG): Die Zahl der Wiederholungen kann von Generation zu Generation zunehmen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quelles maladies sont dues à une expansion de triplets répétés et peuvent montrer une anticipation ?",
+    "en": "Which diseases are due to an expansion of triplet repeats and may show anticipation?",
+    "de": "Welche Krankheiten beruhen auf einer Expansion von Triplett-Repeats und können Antizipation zeigen?"
+   },
+   "options": [
+    {
+     "fr": "Maladie de Huntington",
+     "en": "Huntington disease",
+     "de": "Chorea Huntington"
+    },
+    {
+     "fr": "Dystrophie myotonique de Steinert",
+     "en": "Myotonic dystrophy (Steinert)",
+     "de": "Myotone Dystrophie (Steinert)"
+    },
+    {
+     "fr": "Syndrome de l'X fragile",
+     "en": "Fragile X syndrome",
+     "de": "Fragiles-X-Syndrom"
+    },
+    {
+     "fr": "Mucoviscidose",
+     "en": "Cystic fibrosis",
+     "de": "Mukoviszidose"
+    },
+    {
+     "fr": "Drépanocytose",
+     "en": "Sickle cell disease",
+     "de": "Sichelzellkrankheit"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "CAG",
+     "en": "CAG",
+     "de": "CAG"
+    },
+    {
+     "fr": "CTG",
+     "en": "CTG",
+     "de": "CTG"
+    },
+    {
+     "fr": "CGG",
+     "en": "CGG",
+     "de": "CGG"
+    },
+    {
+     "fr": "Mutations ponctuelles ou petites délétions de CFTR.",
+     "en": "Point mutations or small deletions of CFTR.",
+     "de": "Punktmutationen oder kleine Deletionen in CFTR."
+    },
+    {
+     "fr": "Substitution d'un seul acide aminé de la β-globine.",
+     "en": "Substitution of a single amino acid in β-globin.",
+     "de": "Austausch einer einzigen Aminosäure im β-Globin."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0028"
+  },
+  {
+   "chapter": {
+    "fr": "Quand les règles simples ne suffisent plus",
+    "en": "When the simple rules are not enough",
+    "de": "Wenn die einfachen Regeln nicht mehr reichen"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Maladie dominante, parents sains, pénétrance complète : pense d'abord à la néomutation. Le risque de récidive est faible mais non nul (mosaïque germinale). Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Dominant disease, healthy parents, complete penetrance: think first of a new mutation. The recurrence risk is low but not zero (germline mosaicism). Answer derived from the chapter (written by LASO).",
+    "de": "Dominante Krankheit, gesunde Eltern, vollständige Penetranz: zuerst an eine Neumutation denken. Das Wiederholungsrisiko ist gering, aber nicht null (Keimbahnmosaik). Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un enfant est atteint d'achondroplasie (autosomique dominant, pénétrance complète). Ses deux parents sont de taille normale. Quelle est l'explication la plus probable ?",
+    "en": "A child has achondroplasia (autosomal dominant, complete penetrance). Both parents are of normal height. What is the most likely explanation?",
+    "de": "Ein Kind hat Achondroplasie (autosomal-dominant, vollständige Penetranz). Beide Eltern sind normal groß. Was ist die wahrscheinlichste Erklärung?"
+   },
+   "options": [
+    {
+     "fr": "Une néomutation dans un gamète parental",
+     "en": "A new mutation in a parental gamete",
+     "de": "Eine Neumutation in einem elterlichen Gameten"
+    },
+    {
+     "fr": "Les deux parents sont hétérozygotes sains",
+     "en": "Both parents are healthy heterozygotes",
+     "de": "Beide Eltern sind gesunde Heterozygote"
+    },
+    {
+     "fr": "Une pénétrance incomplète chez un parent",
+     "en": "Incomplete penetrance in one parent",
+     "de": "Unvollständige Penetranz bei einem Elternteil"
+    },
+    {
+     "fr": "Une transmission mitochondriale",
+     "en": "Mitochondrial transmission",
+     "de": "Mitochondriale Vererbung"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "C'est le cas de la grande majorité des achondroplasies.",
+     "en": "This is the case in the great majority of achondroplasia.",
+     "de": "Das trifft auf die große Mehrheit der Achondroplasien zu."
+    },
+    {
+     "fr": "Raisonnement de maladie récessive.",
+     "en": "Recessive-disease reasoning.",
+     "de": "Überlegung für eine rezessive Krankheit."
+    },
+    {
+     "fr": "L'énoncé précise que la pénétrance est complète.",
+     "en": "The question states that penetrance is complete.",
+     "de": "Die Aufgabe nennt vollständige Penetranz."
+    },
+    {
+     "fr": "Le gène FGFR3 est autosomique.",
+     "en": "The FGFR3 gene is autosomal.",
+     "de": "Das Gen FGFR3 ist autosomal."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0029"
+  },
+  {
+   "chapter": {
+    "fr": "Quand les règles simples ne suffisent plus",
+    "en": "When the simple rules are not enough",
+    "de": "Wenn die einfachen Regeln nicht mehr reichen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Délétion paternelle : Prader-Willi. Délétion maternelle : Angelman. Moyen : P comme Paternel et Prader. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Paternal deletion: Prader-Willi. Maternal deletion: Angelman. Tip: P for Paternal and Prader. Answer derived from the chapter (written by LASO).",
+    "de": "Väterliche Deletion: Prader-Willi. Mütterliche Deletion: Angelman. Merkhilfe: P wie paternal und Prader. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Une délétion 15q11-q13 sur le chromosome 15 d'origine paternelle donne un syndrome d'Angelman.",
+    "en": "A 15q11-q13 deletion on the paternal chromosome 15 causes Angelman syndrome.",
+    "de": "Eine Deletion 15q11-q13 auf dem väterlichen Chromosom 15 führt zum Angelman-Syndrom."
+   },
+   "answer": false,
+   "id": "genetique-01-heredite-mendelienne-0030"
+  },
+  {
+   "chapter": {
+    "fr": "Quand les règles simples ne suffisent plus",
+    "en": "When the simple rules are not enough",
+    "de": "Wenn die einfachen Regeln nicht mehr reichen"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Une femme est donc une mosaïque de cellules exprimant l'X paternel ou l'X maternel. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "A woman is therefore a mosaic of cells expressing the paternal or the maternal X. Answer derived from the chapter (written by LASO).",
+    "de": "Eine Frau ist also ein Mosaik aus Zellen, die das väterliche oder das mütterliche X exprimieren. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Qu'est-ce que la lyonisation ?",
+    "en": "What is lyonisation?",
+    "de": "Was ist Lyonisierung?"
+   },
+   "back": {
+    "fr": "L'inactivation au hasard d'un des deux chromosomes X dans chaque cellule de la femme, tôt dans le développement. L'X inactif forme le corpuscule de Barr.",
+    "en": "Random inactivation of one of the two X chromosomes in each cell of a woman, early in development. The inactive X forms the Barr body.",
+    "de": "Die zufällige Inaktivierung eines der beiden X-Chromosomen in jeder Zelle der Frau, früh in der Entwicklung. Das inaktive X bildet das Barr-Körperchen."
+   },
+   "id": "genetique-01-heredite-mendelienne-0031"
+  },
+  {
+   "chapter": {
+    "fr": "Quand les règles simples ne suffisent plus",
+    "en": "When the simple rules are not enough",
+    "de": "Wenn die einfachen Regeln nicht mehr reichen"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Il faut recevoir l'allèle muté ET l'exprimer : on multiplie le risque de transmission par la pénétrance. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The child must receive the mutant allele AND express it: multiply the transmission risk by the penetrance. Answer derived from the chapter (written by LASO).",
+    "de": "Das Kind muss das mutierte Allel erhalten UND ausprägen: Übertragungsrisiko mal Penetranz. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Une maladie autosomique dominante a une pénétrance de {pen} %. Un sujet atteint hétérozygote attend un enfant. Quelle est la probabilité, en %, que cet enfant développe la maladie ?",
+    "en": "An autosomal dominant disease has a penetrance of {pen} %. An affected heterozygous person is expecting a child. What is the probability, in %, that this child will develop the disease?",
+    "de": "Eine autosomal-dominante Krankheit hat eine Penetranz von {pen} %. Eine heterozygot betroffene Person erwartet ein Kind. Wie groß ist die Wahrscheinlichkeit in %, dass dieses Kind erkrankt?"
+   },
+   "steps": {
+    "fr": "P = 1/2 (recevoir l'allèle muté) × {pen} % (pénétrance) = {=pen/2} %.",
+    "en": "P = 1/2 (receiving the mutant allele) × {pen} % (penetrance) = {=pen/2} %.",
+    "de": "P = 1/2 (mutiertes Allel erhalten) × {pen} % (Penetranz) = {=pen/2} %."
+   },
+   "answer": 40,
+   "unit": "%",
+   "tol": 0.01,
+   "gen": {
+    "vars": {
+     "pen": {
+      "v": 80,
+      "min": 40,
+      "max": 90,
+      "step": 10
+     }
+    },
+    "expr": "pen/2"
+   },
+   "id": "genetique-01-heredite-mendelienne-0032"
+  },
+  {
+   "chapter": {
+    "fr": "Quand les règles simples ne suffisent plus",
+    "en": "When the simple rules are not enough",
+    "de": "Wenn die einfachen Regeln nicht mehr reichen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "La consanguinité ne crée pas de mutation ; elle augmente la probabilité d'être homozygote pour un allèle rare. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Consanguinity creates no mutation; it raises the probability of being homozygous for a rare allele. Answer derived from the chapter (written by LASO).",
+    "de": "Blutsverwandtschaft erzeugt keine Mutation; sie erhöht die Wahrscheinlichkeit, für ein seltenes Allel homozygot zu sein. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "À propos de la consanguinité, quelles propositions sont exactes ?",
+    "en": "About consanguinity, which statements are correct?",
+    "de": "Welche Aussagen zur Blutsverwandtschaft sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Elle augmente surtout le risque de maladies autosomiques récessives.",
+     "en": "It mainly raises the risk of autosomal recessive diseases.",
+     "de": "Sie erhöht vor allem das Risiko autosomal-rezessiver Krankheiten."
+    },
+    {
+     "fr": "Deux cousins germains ont en moyenne 1/8 de leurs allèles en commun.",
+     "en": "First cousins share on average 1/8 of their alleles.",
+     "de": "Cousin und Cousine ersten Grades teilen im Mittel 1/8 ihrer Allele."
+    },
+    {
+     "fr": "Elle crée de nouvelles mutations.",
+     "en": "It creates new mutations.",
+     "de": "Sie erzeugt neue Mutationen."
+    },
+    {
+     "fr": "Elle se note par un double trait sur l'arbre.",
+     "en": "It is shown by a double line in the pedigree.",
+     "de": "Sie wird im Stammbaum mit einer Doppellinie dargestellt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Les deux parents peuvent porter le même allèle rare hérité d'un ancêtre commun.",
+     "en": "Both parents may carry the same rare allele inherited from a common ancestor.",
+     "de": "Beide Eltern können dasselbe seltene Allel eines gemeinsamen Vorfahren tragen."
+    },
+    {
+     "fr": "Apparentés du 3e degré.",
+     "en": "Third-degree relatives.",
+     "de": "Verwandte dritten Grades."
+    },
+    {
+     "fr": "Elle ne crée rien : elle réunit des allèles déjà présents.",
+     "en": "It creates nothing: it brings together alleles already present.",
+     "de": "Sie erzeugt nichts: Sie bringt vorhandene Allele zusammen."
+    },
+    {
+     "fr": "Symbole conventionnel.",
+     "en": "Conventional symbol.",
+     "de": "Übliches Symbol."
+    }
+   ],
+   "id": "genetique-01-heredite-mendelienne-0033"
+  }
+ ]
+}

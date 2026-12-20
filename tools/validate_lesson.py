@@ -38,6 +38,14 @@ def check_obj(d):
 
     if not isinstance(d.get("file"), str): errs.append("missing file")
     L(d.get("title"), "title"); L(d.get("intro"), "intro")
+    # optional plain-language introduction: 1-4 short paragraphs, everyday words, shown before the chapter
+    sp = d.get("simple")
+    if sp is not None:
+        if not isinstance(sp, list) or not 1 <= len(sp) <= 4: errs.append("simple: expected 1-4 paragraphs")
+        else:
+            for i, x in enumerate(sp):
+                L(x, f"simple[{i}]")
+                if isinstance(x, dict) and any(len(x.get(k) or "") > 520 for k in LANGS): errs.append(f"simple[{i}]: too long (max 520 characters)")
     secs = d.get("sections") or []
     if not secs: errs.append("no sections")
     nvis = 0

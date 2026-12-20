@@ -17,6 +17,9 @@ A real textbook chapter that a first-year LAS student can learn the whole docume
   "file": "exact Drive title",
   "title": {"fr","en","de"},
   "intro": {"fr","en","de"},                 // 2–4 sentences: what this chapter is about and why it matters
+  "simple": [ {"fr","en","de"}, ... ],       // 1–4 short paragraphs "En clair, pour commencer": the topic explained to a beginner in
+                                             // everyday words, with one concrete picture or comparison and no jargon (any technical word is
+                                             // explained at once). Shown in a box above the intro. It simplifies, it never adds new facts.
   "sections": [ SECTION, ... ],
   "summary": [ {"fr","en","de"}, ... ],      // 6–15 "à retenir" lines
   "errata": [ ERRATUM, ... ]                  // every factual problem in the source (may be empty)

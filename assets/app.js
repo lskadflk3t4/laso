@@ -16,7 +16,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  exam:"Examen blanc",examD:"QCM chronométrés, notés sur 20",new:"Jamais vues",newD:"20 questions que tu n'as jamais faites",
  errata:"Errata des supports",errataD:"Toutes les erreurs repérées dans tes polys et corrigés",
  search:"Chercher une notion (ex. : glycolyse, Kant, épithélium)…",subjects:"Matières",library:"Bibliothèque complète",
- manual:"Manuel",drill:"Drill",essentials:"L'essentiel",contents:"Sommaire",summary:"À retenir",readTime:"min de lecture",
+ plainIntro:"En clair, pour commencer",manual:"Manuel",drill:"Drill",essentials:"L'essentiel",contents:"Sommaire",summary:"À retenir",readTime:"min de lecture",
  noLesson:"Le chapitre de manuel de ce document arrive bientôt. En attendant : l'essentiel et le drill.",
  prev:"Chapitre précédent",nextc:"Chapitre suivant",drillDoc:"S'entraîner sur ce document",
  chapter:"Chapitre",all:"Tous",types:"Types",level:"Niveau",source:"Origine",
@@ -44,7 +44,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  exam:"Mock exam",examD:"Timed MCQs, marked out of 20",new:"Never seen",newD:"20 questions you haven't done yet",
  errata:"Course errata",errataD:"Every error found in your course files and answer keys",
  search:"Search a concept (e.g. glycolysis, Kant, epithelium)…",subjects:"Subjects",library:"Full library",
- manual:"Textbook",drill:"Drill",essentials:"Key points",contents:"Contents",summary:"Remember",readTime:"min read",
+ plainIntro:"In plain words, to start",manual:"Textbook",drill:"Drill",essentials:"Key points",contents:"Contents",summary:"Remember",readTime:"min read",
  noLesson:"The textbook chapter for this document is coming soon. Meanwhile: key points and drill.",
  prev:"Previous chapter",nextc:"Next chapter",drillDoc:"Practise this document",
  chapter:"Chapter",all:"All",types:"Types",level:"Level",source:"Origin",
@@ -72,7 +72,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  exam:"Probeklausur",examD:"MC-Fragen auf Zeit, Note von 20",new:"Noch nie gesehen",newD:"20 Fragen, die du noch nicht gemacht hast",
  errata:"Errata der Unterlagen",errataD:"Alle Fehler in deinen Skripten und Lösungen",
  search:"Begriff suchen (z. B. Glykolyse, Kant, Epithel)…",subjects:"Fächer",library:"Gesamte Bibliothek",
- manual:"Lehrbuch",drill:"Drill",essentials:"Das Wichtigste",contents:"Inhalt",summary:"Merke",readTime:"Min. Lesezeit",
+ plainIntro:"Einfach erklärt, zum Einstieg",manual:"Lehrbuch",drill:"Drill",essentials:"Das Wichtigste",contents:"Inhalt",summary:"Merke",readTime:"Min. Lesezeit",
  noLesson:"Das Lehrbuchkapitel zu diesem Dokument folgt bald. Bis dahin: das Wichtigste und der Drill.",
  prev:"Vorheriges Kapitel",nextc:"Nächstes Kapitel",drillDoc:"Dieses Dokument üben",
  chapter:"Kapitel",all:"Alle",types:"Typen",level:"Niveau",source:"Herkunft",
@@ -101,6 +101,7 @@ const SUBJ = [
   ['biostat',{fr:"Biostatistiques",en:"Biostatistics",de:"Biostatistik"}],
   ['biochimie',{fr:"Biochimie",en:"Biochemistry",de:"Biochemie"}],
   ['biocell',{fr:"Biologie cellulaire",en:"Cell biology",de:"Zellbiologie"}],
+  ['genetique',{fr:"Génétique",en:"Genetics",de:"Genetik"}],
   ['histologie',{fr:"Histologie",en:"Histology",de:"Histologie"}],
   ['embryologie',{fr:"Embryologie",en:"Embryology",de:"Embryologie"}],
   ['anatomie',{fr:"Anatomie",en:"Anatomy",de:"Anatomie"}],
@@ -328,7 +329,7 @@ async function showDoc(i, tab, sec){
   const d = S.cat.docs[i]; if (!d) return showHome();
   S.view = () => showDoc(i, tab, null);
   const tabs = [['read', u('manual')], ['drill', `${u('drill')} · ${d.n}`], ['kp', u('essentials')], ['err', `${u('errata')}${d.nErr ? ' · ' + d.nErr : ''}`]];
-  if (isBook(d)) tabs.push(['orig', u('orig')]);
+  if (isBook(d) && !(S.cat.books.find(b => b.id === d.book.id) || {}).noSource) tabs.push(['orig', u('orig')]);
   const head = `<div class="crumb"><button data-h="home">${u('home')}</button> / <button data-h="s-${d.subject}">${esc(T(SUBN[d.subject]))}</button></div>
     <h1>${H(d.title)}</h1><p class="src">${esc(u('sources'))} : ${esc(d.file)} · ${d.n} ${u('items')} · ${u('mastery')} ${pct(docMastery(d))}</p>
     <nav class="tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tab="${k}" class="${k === tab ? 'on' : ''}" aria-selected="${k === tab}">${esc(l)}</button>`).join('')}</nav><div id="tabc"></div>`;
@@ -395,6 +396,7 @@ async function renderReader(d, box, sec){
     <nav class="toc" aria-label="${esc(u('contents'))}"><div class="small muted" style="margin:0 0 6px 10px">${u('contents')} · ${Math.max(1, Math.round(words / 200))} ${u('readTime')}</div>
       <ol>${L.sections.map((s, j) => `<li><a href="#d-${d.id}-read-${j}" data-sec="${j}" class="${rd[j] ? 'read' : ''}">${j + 1}. ${esc(T(s.title))}</a></li>`).join('')}<li><a href="#d-${d.id}-read-${L.sections.length}" data-sec="${L.sections.length}">★ ${u('summary')}</a></li></ol></nav>
     <article class="chap">
+      ${(L.simple||[]).length ? `<aside class="simple"><h2>💡 ${u('plainIntro')}</h2>${L.simple.map(x => `<p>${H(x)}</p>`).join('')}</aside>` : ''}
       <p class="intro">${H(L.intro)}</p>
       ${L.sections.map((s, j) => `<section id="sec-${j}" data-j="${j}"><h2>${j + 1}. ${H(s.title)}</h2>${s.blocks.map(block).join('')}</section>`).join('')}
       <section id="sec-${L.sections.length}" class="sumbox"><h2>★ ${u('summary')}</h2><ul class="kp">${L.summary.map(x => `<li>${H(x)}</li>`).join('')}</ul></section>
@@ -1602,7 +1604,7 @@ async function mountMap(){
     else if (typeof o === 'object'){ if (typeof o.fr === 'string' && !Array.isArray(o)) out.push(T(o)); else for (const [k, v] of Object.entries(o)) if (k !== 'svg') strs(v, out); }
     return out; };
   function locate(L, ws){
-    const parts = [{j: -1, t: [T(L.title), T(L.intro)].join(' · ')}, ...L.sections.map((s, j) => ({j, t: strs(s).join(' · '), b: strs(s.blocks).join(' · ')})), {j: -2, t: strs(L.summary).join(' · ')}];
+    const parts = [{j: -1, t: [T(L.title), T(L.intro), ...(L.simple||[]).map(T)].join(' · ')}, ...L.sections.map((s, j) => ({j, t: strs(s).join(' · '), b: strs(s.blocks).join(' · ')})), {j: -2, t: strs(L.summary).join(' · ')}];
     let best = null, bs = 0;
     for (const p of parts){ const n = norm(p.t), hd = p.j >= 0 ? norm(T(L.sections[p.j].title)) : '';
       // all words present first; then a section whose heading names them; then the one that mentions them most
