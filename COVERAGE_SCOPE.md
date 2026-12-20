@@ -11,13 +11,14 @@ Two kinds of work:
 
 Status: ☐ not started · ☑ done
 
-## Plain-language introductions: 14 of 261 chapters
+## Plain-language introductions: 45 of 263 chapters
 
 | | Subject | Chapters | Done |
 |---|---|---|---|
 | ☑ | chimie | 13 | 13 |
-| ☑ | génétique (new) | 1 | 1 |
-| ☐ | biochimie | 54 | 0 |
+| ☑ | génétique (new) | 3 | 3 |
+| ☑ | biochimie, course documents | 29 | 29 |
+| ☐ | biochimie, book units | 25 | 0 |
 | ☐ | biocell | 30 | 0 |
 | ☐ | histologie, embryologie | 10 | 0 |
 | ☐ | anatomie | 29 | 0 |
@@ -30,8 +31,8 @@ Status: ☐ not started · ☑ done
 | | Batch | Chapter | Subject |
 |---|---|---|---|
 | ☑ | 1 | Génétique 1 — Hérédité mendélienne et arbres généalogiques (33 questions + 2 diagrams) | genetique (new subject) |
-| ☐ | 2 | Génétique 2 — Chromosomes, caryotype et anomalies chromosomiques | genetique |
-| ☐ | 2 | Génétique 3 — Génétique des populations (Hardy-Weinberg) et hérédité multifactorielle | genetique |
+| ☑ | 2 | Génétique 2 — Chromosomes, caryotype et anomalies chromosomiques (23 questions + 1 diagram) | genetique |
+| ☑ | 2 | Génétique 3 — Génétique des populations (Hardy-Weinberg) et hérédité multifactorielle (22 questions, 5 calculations with fresh numbers) | genetique |
 | ☐ | 3 | Microbiologie 1 — Bactériologie générale | microbio (new subject) |
 | ☐ | 3 | Microbiologie 2 — Virologie générale | microbio |
 | ☐ | 4 | Microbiologie 3 — Parasitologie et mycologie | microbio |

@@ -1,0 +1,2131 @@
+{
+ "id": "genetique-03-populations-et-multifactoriel",
+ "file": "Compléments LASO — Génétique 3 — Génétique des populations et hérédité multifactorielle",
+ "collection": "livres",
+ "book": {
+  "id": "laso",
+  "title": "Compléments LASO",
+  "n": 3
+ },
+ "subject": "genetique",
+ "kind": "livre",
+ "title": {
+  "fr": "Génétique 3 — Génétique des populations et hérédité multifactorielle",
+  "en": "Genetics 3 — Population genetics and multifactorial inheritance",
+  "de": "Genetik 3 — Populationsgenetik und multifaktorielle Vererbung"
+ },
+ "keypoints": [
+  {
+   "fr": "p + q = 1 ; on compte deux allèles par individu.",
+   "en": "p + q = 1; count two alleles per individual.",
+   "de": "p + q = 1; man zählt zwei Allele je Individuum."
+  },
+  {
+   "fr": "Hardy-Weinberg : p² (AA) + 2pq (Aa) + q² (aa) = 1.",
+   "en": "Hardy-Weinberg: p² (AA) + 2pq (Aa) + q² (aa) = 1.",
+   "de": "Hardy-Weinberg: p² (AA) + 2pq (Aa) + q² (aa) = 1."
+  },
+  {
+   "fr": "Cinq conditions : grande population, panmixie, pas de mutation, de sélection ni de migration.",
+   "en": "Five conditions: large population, panmixia, no mutation, selection or migration.",
+   "de": "Fünf Bedingungen: große Population, Panmixie, keine Mutation, Selektion oder Migration."
+  },
+  {
+   "fr": "Une génération d'unions au hasard suffit pour atteindre l'équilibre.",
+   "en": "One generation of random mating is enough to reach equilibrium.",
+   "de": "Eine Generation Zufallspaarung genügt, um das Gleichgewicht zu erreichen."
+  },
+  {
+   "fr": "Maladie AR : malades = q², porteurs ≈ 2q. Mucoviscidose : 1/2 500, q = 1/50, porteurs 1/25.",
+   "en": "AR disease: affected = q², carriers ≈ 2q. Cystic fibrosis: 1/2,500, q = 1/50, carriers 1/25.",
+   "de": "AR-Krankheit: Kranke = q², Träger ≈ 2q. Mukoviszidose: 1/2 500, q = 1/50, Träger 1/25."
+  },
+  {
+   "fr": "Lié à l'X récessif : hommes atteints = q, femmes atteintes = q², conductrices = 2pq.",
+   "en": "X-linked recessive: affected men = q, affected women = q², carriers = 2pq.",
+   "de": "X-chromosomal-rezessiv: betroffene Männer = q, betroffene Frauen = q², Konduktorinnen = 2pq."
+  },
+  {
+   "fr": "Consanguinité : plus d'homozygotes, fréquences alléliques inchangées.",
+   "en": "Consanguinity: more homozygotes, allele frequencies unchanged.",
+   "de": "Blutsverwandtschaft: mehr Homozygote, Allelfrequenzen unverändert."
+  },
+  {
+   "fr": "Dérive et effet fondateur : petites populations. Avantage de l'hétérozygote : drépanocytose et paludisme.",
+   "en": "Drift and founder effect: small populations. Heterozygote advantage: sickle cell disease and malaria.",
+   "de": "Drift und Gründereffekt: kleine Populationen. Heterozygotenvorteil: Sichelzellkrankheit und Malaria."
+  },
+  {
+   "fr": "Multifactoriel : plusieurs gènes + environnement, modèle à seuil, risque empirique.",
+   "en": "Multifactorial: several genes + environment, threshold model, empirical risk.",
+   "de": "Multifaktoriell: mehrere Gene + Umwelt, Schwellenwertmodell, empirisches Risiko."
+  },
+  {
+   "fr": "Risque multifactoriel plus élevé si plusieurs atteints, forme sévère, sexe le moins touché, parenté proche.",
+   "en": "Multifactorial risk higher with several affected, severe form, less affected sex, close relationship.",
+   "de": "Multifaktorielles Risiko höher bei mehreren Betroffenen, schwerer Form, seltener betroffenem Geschlecht, naher Verwandtschaft."
+  },
+  {
+   "fr": "Jumeaux : concordance monozygotes > dizygotes = gènes ; monozygotes < 100 % = environnement.",
+   "en": "Twins: monozygotic > dizygotic concordance = genes; monozygotic < 100 % = environment.",
+   "de": "Zwillinge: Konkordanz Eineiige > Zweieiige = Gene; Eineiige < 100 % = Umwelt."
+  }
+ ],
+ "lesson": {
+  "file": "Compléments LASO — Génétique 3 — Génétique des populations et hérédité multifactorielle",
+  "title": {
+   "fr": "Génétique 3 — Génétique des populations et hérédité multifactorielle",
+   "en": "Genetics 3 — Population genetics and multifactorial inheritance",
+   "de": "Genetik 3 — Populationsgenetik und multifaktorielle Vererbung"
+  },
+  "intro": {
+   "fr": "Ce chapitre passe de la famille à la population : fréquences alléliques, loi de Hardy-Weinberg et ses applications au calcul de la fréquence des porteurs, facteurs qui perturbent l'équilibre, puis hérédité multifactorielle et modèle à seuil. C'est un complément rédigé par LASO, sans document de cours correspondant.",
+   "en": "This chapter moves from the family to the population: allele frequencies, the Hardy-Weinberg law and its use to calculate carrier frequency, factors that disturb the equilibrium, then multifactorial inheritance and the threshold model. It is a supplement written by LASO, with no matching course document.",
+   "de": "Dieses Kapitel geht von der Familie zur Population: Allelfrequenzen, das Hardy-Weinberg-Gesetz und seine Anwendung zur Berechnung der Trägerhäufigkeit, Faktoren, die das Gleichgewicht stören, dann multifaktorielle Vererbung und Schwellenwertmodell. Es ist eine von LASO verfasste Ergänzung ohne entsprechendes Kursdokument."
+  },
+  "simple": [
+   {
+    "fr": "Imagine un immense sac de billes : chaque bille est un exemplaire d'un gène, et il y en a deux par habitant. La plupart sont blanches (version normale), quelques-unes sont rouges (version abîmée). Chaque enfant naît en tirant deux billes au hasard. Connaître la part de billes rouges suffit pour prévoir combien d'enfants tireront deux rouges (malades) ou une seule (porteurs sains).",
+    "en": "Picture a huge bag of marbles: each marble is one copy of a gene, two per inhabitant. Most are white (normal version), a few are red (faulty version). Each child is born by drawing two marbles at random. Knowing the share of red marbles is enough to predict how many children will draw two reds (affected) or just one (healthy carriers).",
+    "de": "Stell dir einen riesigen Sack Murmeln vor: Jede Murmel ist eine Kopie eines Gens, zwei je Einwohner. Die meisten sind weiß (normale Version), wenige rot (fehlerhafte Version). Jedes Kind entsteht, indem zwei Murmeln zufällig gezogen werden. Kennt man den Anteil roter Murmeln, kann man vorhersagen, wie viele Kinder zwei rote (krank) oder nur eine (gesunde Träger) ziehen."
+   },
+   {
+    "fr": "C'est la loi de Hardy-Weinberg. Elle montre une chose surprenante : pour une maladie rare, les porteurs sains sont bien plus nombreux que les malades.",
+    "en": "This is the Hardy-Weinberg law. It shows something surprising: for a rare disease, healthy carriers far outnumber affected people.",
+    "de": "Das ist das Hardy-Weinberg-Gesetz. Es zeigt etwas Überraschendes: Bei einer seltenen Krankheit gibt es weit mehr gesunde Träger als Kranke."
+   },
+   {
+    "fr": "La fin du chapitre traite des maladies courantes comme le diabète. Là, il n'y a pas une bille rouge mais des dizaines de petits facteurs, génétiques et de mode de vie, qui s'additionnent comme des gouttes dans un verre : la maladie n'apparaît que lorsque le verre déborde.",
+    "en": "The end of the chapter deals with common diseases such as diabetes. There, there is not one red marble but dozens of small factors, genetic and lifestyle, adding up like drops in a glass: disease appears only when the glass overflows.",
+    "de": "Das Ende des Kapitels behandelt häufige Krankheiten wie Diabetes. Dort gibt es nicht eine rote Murmel, sondern Dutzende kleiner Faktoren aus Genen und Lebensstil, die sich wie Tropfen in einem Glas addieren: Die Krankheit tritt erst auf, wenn das Glas überläuft."
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "fr": "Fréquences alléliques et génotypiques",
+     "en": "Allele and genotype frequencies",
+     "de": "Allel- und Genotypfrequenzen"
+    },
+    "blocks": [
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Ce chapitre est un complément rédigé par LASO à partir des connaissances classiques de première année (niveau PASS/LAS). Il ne vient d'aucun de tes documents de cours : si ton enseignant donne une définition ou un chiffre différent, c'est sa version qui compte à l'examen.",
+       "en": "This chapter is a supplement written by LASO from standard first-year knowledge (PASS/LAS level). It does not come from any of your course documents: if your teacher gives a different definition or figure, their version is the one that counts in the exam.",
+       "de": "Dieses Kapitel ist eine Ergänzung, die LASO aus dem Standardwissen des ersten Studienjahres (Niveau PASS/LAS) verfasst hat. Es stammt aus keinem deiner Kursdokumente: Wenn deine Lehrperson eine andere Definition oder Zahl nennt, zählt in der Prüfung ihre Fassung."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "La génétique des populations ne regarde plus une famille mais un groupe entier. Sa question : quelle est la fréquence d'un allèle dans la population, et combien de personnes sont porteuses ou malades ?",
+       "en": "Population genetics no longer looks at one family but at a whole group. Its question: how frequent is an allele in the population, and how many people are carriers or affected?",
+       "de": "Die Populationsgenetik betrachtet nicht mehr eine Familie, sondern eine ganze Gruppe. Ihre Frage: Wie häufig ist ein Allel in der Bevölkerung, und wie viele Menschen sind Träger oder krank?"
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour un gène à deux allèles A et a, on note p la fréquence de A et q la fréquence de a. Comme il n'y a que deux allèles, p + q = 1. La fréquence allélique se calcule en comptant les allèles : chaque individu en porte deux.",
+       "en": "For a gene with two alleles A and a, p is the frequency of A and q the frequency of a. As there are only two alleles, p + q = 1. The allele frequency is obtained by counting alleles: each individual carries two.",
+       "de": "Für ein Gen mit zwei Allelen A und a bezeichnet p die Häufigkeit von A und q die von a. Da es nur zwei Allele gibt, gilt p + q = 1. Die Allelfrequenz erhält man durch Zählen der Allele: Jedes Individuum trägt zwei."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "q = (2 × n(aa) + n(Aa)) / (2 × N)",
+      "where": [
+       {
+        "sym": "n(aa), n(Aa)",
+        "text": {
+         "fr": "nombre d'individus de chaque génotype",
+         "en": "number of individuals of each genotype",
+         "de": "Zahl der Individuen je Genotyp"
+        }
+       },
+       {
+        "sym": "N",
+        "text": {
+         "fr": "nombre total d'individus ; ils portent 2N allèles",
+         "en": "total number of individuals; they carry 2N alleles",
+         "de": "Gesamtzahl der Individuen; sie tragen 2N Allele"
+        }
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Génotype",
+        "en": "Genotype",
+        "de": "Genotyp"
+       },
+       {
+        "fr": "Effectif",
+        "en": "Number",
+        "de": "Anzahl"
+       },
+       {
+        "fr": "Allèles a portés",
+        "en": "a alleles carried",
+        "de": "Getragene a-Allele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "AA",
+         "en": "AA",
+         "de": "AA"
+        },
+        {
+         "fr": "640",
+         "en": "640",
+         "de": "640"
+        },
+        {
+         "fr": "0",
+         "en": "0",
+         "de": "0"
+        }
+       ],
+       [
+        {
+         "fr": "Aa",
+         "en": "Aa",
+         "de": "Aa"
+        },
+        {
+         "fr": "320",
+         "en": "320",
+         "de": "320"
+        },
+        {
+         "fr": "320",
+         "en": "320",
+         "de": "320"
+        }
+       ],
+       [
+        {
+         "fr": "aa",
+         "en": "aa",
+         "de": "aa"
+        },
+        {
+         "fr": "40",
+         "en": "40",
+         "de": "40"
+        },
+        {
+         "fr": "80",
+         "en": "80",
+         "de": "80"
+        }
+       ],
+       [
+        {
+         "fr": "Total",
+         "en": "Total",
+         "de": "Summe"
+        },
+        {
+         "fr": "1 000",
+         "en": "1 000",
+         "de": "1 000"
+        },
+        {
+         "fr": "400 sur 2 000 : q = 0,20 et p = 0,80",
+         "en": "400 out of 2,000: q = 0.20 and p = 0.80",
+         "de": "400 von 2 000: q = 0,20 und p = 0,80"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Ne confonds pas fréquence de l'allèle (q) et fréquence des malades (q² pour une maladie récessive). Dans l'exemple, q = 20 % mais seuls 4 % des individus sont aa.",
+       "en": "Do not confuse the allele frequency (q) with the frequency of affected people (q² for a recessive disease). In the example q = 20 % but only 4 % of individuals are aa.",
+       "de": "Verwechsle nicht die Allelfrequenz (q) mit der Häufigkeit der Kranken (q² bei einer rezessiven Krankheit). Im Beispiel ist q = 20 %, aber nur 4 % der Individuen sind aa."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La loi de Hardy-Weinberg",
+     "en": "The Hardy-Weinberg law",
+     "de": "Das Hardy-Weinberg-Gesetz"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Hardy et Weinberg ont montré en 1908 que, dans une population idéale, les fréquences des allèles ne changent pas d'une génération à l'autre, et que les fréquences des génotypes se déduisent directement de p et q. L'idée est celle de l'échiquier de croisement, appliquée à toute la population : on tire au hasard un allèle paternel et un allèle maternel.",
+       "en": "Hardy and Weinberg showed in 1908 that, in an ideal population, allele frequencies do not change from one generation to the next, and genotype frequencies follow directly from p and q. The idea is the Punnett square applied to the whole population: draw one paternal and one maternal allele at random.",
+       "de": "Hardy und Weinberg zeigten 1908, dass sich in einer idealen Population die Allelfrequenzen von Generation zu Generation nicht ändern und sich die Genotypfrequenzen direkt aus p und q ergeben. Die Idee ist das Kreuzungsschema, angewandt auf die ganze Population: Man zieht zufällig ein väterliches und ein mütterliches Allel."
+      }
+     },
+     {
+      "t": "formula",
+      "expr": "p² + 2pq + q² = 1",
+      "where": [
+       {
+        "sym": "p²",
+        "text": {
+         "fr": "fréquence des homozygotes AA",
+         "en": "frequency of AA homozygotes",
+         "de": "Häufigkeit der Homozygoten AA"
+        }
+       },
+       {
+        "sym": "2pq",
+        "text": {
+         "fr": "fréquence des hétérozygotes Aa",
+         "en": "frequency of Aa heterozygotes",
+         "de": "Häufigkeit der Heterozygoten Aa"
+        }
+       },
+       {
+        "sym": "q²",
+        "text": {
+         "fr": "fréquence des homozygotes aa",
+         "en": "frequency of aa homozygotes",
+         "de": "Häufigkeit der Homozygoten aa"
+        }
+       }
+      ]
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "L'échiquier de croisement à l'échelle de la population",
+       "en": "The Punnett square at population scale",
+       "de": "Das Kreuzungsschema auf Populationsebene"
+      },
+      "svg": "<svg viewBox=\"0 0 600 320\" xmlns=\"http://www.w3.org/2000/svg\"><text class=\"tm\" x=\"330\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" data-k=\"sp\"></text><text class=\"tm\" x=\"122\" y=\"175\" text-anchor=\"end\" font-size=\"12\" data-k=\"ov\"></text><rect class=\"f1\" x=\"200\" y=\"80\" width=\"180\" height=\"140\"/><rect class=\"f2\" x=\"380\" y=\"80\" width=\"80\" height=\"140\"/><rect class=\"f2\" x=\"200\" y=\"220\" width=\"180\" height=\"60\"/><rect class=\"f3\" x=\"380\" y=\"220\" width=\"80\" height=\"60\"/><rect class=\"s\" x=\"200\" y=\"80\" width=\"260\" height=\"200\" fill=\"none\" stroke-width=\"1.5\"/><text class=\"t\" x=\"290\" y=\"62\" text-anchor=\"middle\" font-size=\"16\">A (p)</text><text class=\"t\" x=\"420\" y=\"62\" text-anchor=\"middle\" font-size=\"16\">a (q)</text><text class=\"t\" x=\"165\" y=\"155\" text-anchor=\"middle\" font-size=\"16\">A (p)</text><text class=\"t\" x=\"165\" y=\"255\" text-anchor=\"middle\" font-size=\"16\">a (q)</text><text class=\"t\" x=\"290\" y=\"155\" text-anchor=\"middle\" font-size=\"18\">AA : p²</text><text class=\"t\" x=\"420\" y=\"155\" text-anchor=\"middle\" font-size=\"16\">Aa : pq</text><text class=\"t\" x=\"290\" y=\"256\" text-anchor=\"middle\" font-size=\"16\">Aa : pq</text><text class=\"t\" x=\"420\" y=\"256\" text-anchor=\"middle\" font-size=\"16\">aa : q²</text></svg>",
+      "labels": {
+       "sp": {
+        "fr": "Allèle du spermatozoïde",
+        "en": "Allele of the sperm",
+        "de": "Allel des Spermiums"
+       },
+       "ov": {
+        "fr": "Allèle de l'ovocyte",
+        "en": "Allele of the oocyte",
+        "de": "Allel der Eizelle"
+       }
+      },
+      "caption": {
+       "fr": "La surface de chaque case est la fréquence du génotype. Les deux cases Aa s'additionnent : 2pq.",
+       "en": "The area of each box is the genotype frequency. The two Aa boxes add up: 2pq.",
+       "de": "Die Fläche jedes Feldes ist die Genotypfrequenz. Die beiden Aa-Felder addieren sich: 2pq."
+      }
+     },
+     {
+      "t": "h",
+      "text": {
+       "fr": "Les cinq conditions de l'équilibre",
+       "en": "The five conditions for equilibrium",
+       "de": "Die fünf Bedingungen des Gleichgewichts"
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Population de très grande taille (pas de dérive)",
+        "en": "Very large population (no drift)",
+        "de": "Sehr große Population (keine Drift)"
+       },
+       {
+        "fr": "Unions au hasard, ou panmixie (pas de consanguinité ni de choix du conjoint selon ce gène)",
+        "en": "Random mating, or panmixia (no consanguinity and no choice of partner according to this gene)",
+        "de": "Zufallspaarung, Panmixie (keine Blutsverwandtschaft, keine Partnerwahl nach diesem Gen)"
+       },
+       {
+        "fr": "Pas de mutation nouvelle",
+        "en": "No new mutation",
+        "de": "Keine Neumutation"
+       },
+       {
+        "fr": "Pas de sélection : tous les génotypes se reproduisent aussi bien",
+        "en": "No selection: all genotypes reproduce equally well",
+        "de": "Keine Selektion: Alle Genotypen pflanzen sich gleich gut fort"
+       },
+       {
+        "fr": "Pas de migration",
+        "en": "No migration",
+        "de": "Keine Migration"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Deux conséquences à retenir. Les fréquences alléliques restent constantes de génération en génération. Et une seule génération d'unions au hasard suffit à atteindre les proportions p², 2pq, q².",
+       "en": "Two consequences to remember. Allele frequencies stay constant from generation to generation. And a single generation of random mating is enough to reach the proportions p², 2pq, q².",
+       "de": "Zwei Folgen zum Merken. Die Allelfrequenzen bleiben von Generation zu Generation konstant. Und eine einzige Generation Zufallspaarung genügt, um die Verhältnisse p², 2pq, q² zu erreichen."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Exemple : q = 1/50 (mucoviscidose en Europe)",
+       "en": "Example: q = 1/50 (cystic fibrosis in Europe)",
+       "de": "Beispiel: q = 1/50 (Mukoviszidose in Europa)"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "AA, non porteurs : p²",
+         "en": "AA, non-carriers: p²",
+         "de": "AA, Nichtträger: p²"
+        },
+        "value": 96.04,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "Aa, hétérozygotes sains : 2pq",
+         "en": "Aa, healthy heterozygotes: 2pq",
+         "de": "Aa, gesunde Heterozygote: 2pq"
+        },
+        "value": 3.92,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "aa, malades : q²",
+         "en": "aa, affected: q²",
+         "de": "aa, Kranke: q²"
+        },
+        "value": 0.04,
+        "unit": "%"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Applications aux maladies génétiques",
+     "en": "Applications to genetic diseases",
+     "de": "Anwendungen auf genetische Krankheiten"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "En pratique, on ne connaît pas p et q : on connaît la fréquence de la maladie à la naissance. La loi de Hardy-Weinberg permet de remonter de cette fréquence à celle de l'allèle, puis à celle des porteurs sains, que l'on ne peut pas compter directement.",
+       "en": "In practice p and q are unknown: what is known is how frequent the disease is at birth. The Hardy-Weinberg law lets you go back from that frequency to the allele frequency, then to that of healthy carriers, who cannot be counted directly.",
+       "de": "In der Praxis kennt man p und q nicht, sondern die Häufigkeit der Krankheit bei Geburt. Mit dem Hardy-Weinberg-Gesetz gelangt man von dieser Häufigkeit zur Allelfrequenz und dann zur Häufigkeit der gesunden Träger, die man nicht direkt zählen kann."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Maladie autosomique récessive : de la fréquence des malades à celle des porteurs",
+       "en": "Autosomal recessive disease: from the frequency of affected people to that of carriers",
+       "de": "Autosomal-rezessive Krankheit: von der Häufigkeit der Kranken zu der der Träger"
+      },
+      "steps": [
+       {
+        "fr": "Fréquence des malades = q². Mucoviscidose : 1/2 500",
+        "en": "Frequency of affected = q². Cystic fibrosis: 1/2,500",
+        "de": "Häufigkeit der Kranken = q². Mukoviszidose: 1/2 500"
+       },
+       {
+        "fr": "q = racine carrée de q² = 1/50",
+        "en": "q = square root of q² = 1/50",
+        "de": "q = Wurzel aus q² = 1/50"
+       },
+       {
+        "fr": "p = 1 − q = 49/50, proche de 1",
+        "en": "p = 1 − q = 49/50, close to 1",
+        "de": "p = 1 − q = 49/50, nahe 1"
+       },
+       {
+        "fr": "Hétérozygotes = 2pq, soit environ 2q = 1/25",
+        "en": "Heterozygotes = 2pq, about 2q = 1/25",
+        "de": "Heterozygote = 2pq, etwa 2q = 1/25"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Mode",
+        "en": "Pattern",
+        "de": "Erbgang"
+       },
+       {
+        "fr": "Fréquence des malades",
+        "en": "Frequency of affected",
+        "de": "Häufigkeit der Kranken"
+       },
+       {
+        "fr": "Fréquence des porteurs sains",
+        "en": "Frequency of healthy carriers",
+        "de": "Häufigkeit gesunder Träger"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Autosomique récessif",
+         "en": "Autosomal recessive",
+         "de": "Autosomal-rezessiv"
+        },
+        {
+         "fr": "q²",
+         "en": "q²",
+         "de": "q²"
+        },
+        {
+         "fr": "2pq, environ 2q si la maladie est rare",
+         "en": "2pq, about 2q if the disease is rare",
+         "de": "2pq, etwa 2q bei seltener Krankheit"
+        }
+       ],
+       [
+        {
+         "fr": "Autosomique dominant (allèle muté de fréquence p)",
+         "en": "Autosomal dominant (mutant allele of frequency p)",
+         "de": "Autosomal-dominant (mutiertes Allel mit Häufigkeit p)"
+        },
+        {
+         "fr": "2pq + p², environ 2p",
+         "en": "2pq + p², about 2p",
+         "de": "2pq + p², etwa 2p"
+        },
+        {
+         "fr": "Aucun (pénétrance complète)",
+         "en": "None (complete penetrance)",
+         "de": "Keine (vollständige Penetranz)"
+        }
+       ],
+       [
+        {
+         "fr": "Récessif lié à l'X, chez les hommes",
+         "en": "X-linked recessive, in men",
+         "de": "X-chromosomal-rezessiv, bei Männern"
+        },
+        {
+         "fr": "q",
+         "en": "q",
+         "de": "q"
+        },
+        {
+         "fr": "Aucun : l'homme est hémizygote",
+         "en": "None: men are hemizygous",
+         "de": "Keine: Der Mann ist hemizygot"
+        }
+       ],
+       [
+        {
+         "fr": "Récessif lié à l'X, chez les femmes",
+         "en": "X-linked recessive, in women",
+         "de": "X-chromosomal-rezessiv, bei Frauen"
+        },
+        {
+         "fr": "q²",
+         "en": "q²",
+         "de": "q²"
+        },
+        {
+         "fr": "2pq, environ 2q : conductrices",
+         "en": "2pq, about 2q: carriers",
+         "de": "2pq, etwa 2q: Konduktorinnen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Pour une maladie récessive rare, les porteurs sains sont bien plus nombreux que les malades : 1 personne sur 25 pour la mucoviscidose, contre 1 malade sur 2 500. L'essentiel des allèles mutés se cache chez les hétérozygotes.",
+       "en": "For a rare recessive disease, healthy carriers far outnumber affected people: 1 person in 25 for cystic fibrosis, against 1 affected in 2,500. Most mutant alleles are hidden in heterozygotes.",
+       "de": "Bei einer seltenen rezessiven Krankheit gibt es weit mehr gesunde Träger als Kranke: 1 von 25 Personen bei Mukoviszidose gegenüber 1 Krankem auf 2 500. Die meisten mutierten Allele verbergen sich in Heterozygoten."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "tip",
+      "text": {
+       "fr": "Pour une maladie liée à l'X, la fréquence des hommes atteints donne directement q. Daltonisme : environ 8 % des hommes, donc q = 0,08, et seulement q² = 0,64 % des femmes.",
+       "en": "For an X-linked disease, the frequency of affected men gives q directly. Colour blindness: about 8 % of men, so q = 0.08, and only q² = 0.64 % of women.",
+       "de": "Bei einer X-chromosomalen Krankheit ergibt die Häufigkeit betroffener Männer direkt q. Rot-Grün-Schwäche: etwa 8 % der Männer, also q = 0,08, und nur q² = 0,64 % der Frauen."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "L'approximation 2pq ≈ 2q ne vaut que si q est petit (maladie rare). Pour un allèle fréquent, calcule 2pq en entier.",
+       "en": "The approximation 2pq ≈ 2q holds only if q is small (rare disease). For a frequent allele, calculate 2pq in full.",
+       "de": "Die Näherung 2pq ≈ 2q gilt nur für kleines q (seltene Krankheit). Bei einem häufigen Allel muss 2pq vollständig berechnet werden."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Ce qui écarte une population de l'équilibre",
+     "en": "What moves a population away from equilibrium",
+     "de": "Was eine Population vom Gleichgewicht entfernt"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Aucune population réelle ne remplit parfaitement les cinq conditions. Chaque condition non respectée a un nom et un effet précis sur les fréquences.",
+       "en": "No real population fully meets the five conditions. Each unmet condition has a name and a precise effect on the frequencies.",
+       "de": "Keine reale Population erfüllt die fünf Bedingungen vollkommen. Jede verletzte Bedingung hat einen Namen und eine bestimmte Wirkung auf die Frequenzen."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Facteur",
+        "en": "Factor",
+        "de": "Faktor"
+       },
+       {
+        "fr": "Ce qui se passe",
+        "en": "What happens",
+        "de": "Was geschieht"
+       },
+       {
+        "fr": "Exemple",
+        "en": "Example",
+        "de": "Beispiel"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Consanguinité",
+         "en": "Consanguinity",
+         "de": "Blutsverwandtschaft"
+        },
+        {
+         "fr": "Plus d'homozygotes, moins d'hétérozygotes ; les fréquences alléliques ne changent pas",
+         "en": "More homozygotes, fewer heterozygotes; allele frequencies do not change",
+         "de": "Mehr Homozygote, weniger Heterozygote; die Allelfrequenzen ändern sich nicht"
+        },
+        {
+         "fr": "Maladies récessives rares plus fréquentes dans les unions entre apparentés",
+         "en": "Rare recessive diseases more frequent in unions between relatives",
+         "de": "Seltene rezessive Krankheiten häufiger bei Verwandtenehen"
+        }
+       ],
+       [
+        {
+         "fr": "Dérive génétique",
+         "en": "Genetic drift",
+         "de": "Gendrift"
+        },
+        {
+         "fr": "Dans une petite population, les fréquences varient au hasard d'une génération à l'autre",
+         "en": "In a small population, frequencies vary by chance from one generation to the next",
+         "de": "In einer kleinen Population schwanken die Frequenzen zufällig von Generation zu Generation"
+        },
+        {
+         "fr": "Populations isolées",
+         "en": "Isolated populations",
+         "de": "Isolierte Populationen"
+        }
+       ],
+       [
+        {
+         "fr": "Effet fondateur",
+         "en": "Founder effect",
+         "de": "Gründereffekt"
+        },
+        {
+         "fr": "Une population naît de quelques individus, dont les allèles rares deviennent fréquents",
+         "en": "A population arises from a few individuals, whose rare alleles become frequent",
+         "de": "Eine Population entsteht aus wenigen Individuen, deren seltene Allele häufig werden"
+        },
+        {
+         "fr": "Tyrosinémie au Saguenay-Lac-Saint-Jean (Québec)",
+         "en": "Tyrosinaemia in Saguenay-Lac-Saint-Jean (Quebec)",
+         "de": "Tyrosinämie in Saguenay-Lac-Saint-Jean (Québec)"
+        }
+       ],
+       [
+        {
+         "fr": "Sélection",
+         "en": "Selection",
+         "de": "Selektion"
+        },
+        {
+         "fr": "Un génotype se reproduit moins bien ou mieux que les autres",
+         "en": "One genotype reproduces less well or better than the others",
+         "de": "Ein Genotyp pflanzt sich schlechter oder besser fort als die anderen"
+        },
+        {
+         "fr": "Avantage de l'hétérozygote : le trait drépanocytaire protège du paludisme grave",
+         "en": "Heterozygote advantage: sickle cell trait protects against severe malaria",
+         "de": "Heterozygotenvorteil: Die Sichelzellanlage schützt vor schwerer Malaria"
+        }
+       ],
+       [
+        {
+         "fr": "Mutation",
+         "en": "Mutation",
+         "de": "Mutation"
+        },
+        {
+         "fr": "Apparition de nouveaux allèles, à un taux très faible",
+         "en": "New alleles appear, at a very low rate",
+         "de": "Neue Allele entstehen mit sehr geringer Rate"
+        },
+        {
+         "fr": "Compense les allèles éliminés par la sélection",
+         "en": "Offsets alleles removed by selection",
+         "de": "Gleicht durch Selektion entfernte Allele aus"
+        }
+       ],
+       [
+        {
+         "fr": "Migration",
+         "en": "Migration",
+         "de": "Migration"
+        },
+        {
+         "fr": "Apport d'allèles venus d'une autre population",
+         "en": "Alleles brought in from another population",
+         "de": "Zufuhr von Allelen aus einer anderen Population"
+        },
+        {
+         "fr": "Flux de gènes entre populations voisines",
+         "en": "Gene flow between neighbouring populations",
+         "de": "Genfluss zwischen Nachbarpopulationen"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "La consanguinité modifie les fréquences des génotypes, pas celles des allèles. Elle ne « crée » pas d'allèle malade : elle les rassemble chez un même individu.",
+       "en": "Consanguinity changes genotype frequencies, not allele frequencies. It does not 'create' disease alleles: it brings them together in one individual.",
+       "de": "Blutsverwandtschaft ändert die Genotypfrequenzen, nicht die Allelfrequenzen. Sie „erzeugt“ keine Krankheitsallele, sie führt sie in einem Individuum zusammen."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Pourquoi un allèle délétère reste-t-il fréquent ?",
+       "en": "Why does a harmful allele stay frequent?",
+       "de": "Warum bleibt ein schädliches Allel häufig?"
+      },
+      "root": {
+       "fr": "Allèle délétère fréquent",
+       "en": "Frequent harmful allele",
+       "de": "Häufiges schädliches Allel"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Avantage de l'hétérozygote",
+         "en": "Heterozygote advantage",
+         "de": "Heterozygotenvorteil"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Drépanocytose et paludisme",
+           "en": "Sickle cell disease and malaria",
+           "de": "Sichelzellkrankheit und Malaria"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Effet fondateur ou dérive",
+         "en": "Founder effect or drift",
+         "de": "Gründereffekt oder Drift"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Petite population isolée",
+           "en": "Small isolated population",
+           "de": "Kleine isolierte Population"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Mutations récurrentes",
+         "en": "Recurrent mutations",
+         "de": "Wiederkehrende Mutationen"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Gène de grande taille, comme celui de la dystrophine",
+           "en": "Large gene, such as the dystrophin gene",
+           "de": "Großes Gen wie das Dystrophin-Gen"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "L'hérédité multifactorielle",
+     "en": "Multifactorial inheritance",
+     "de": "Multifaktorielle Vererbung"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "La plupart des maladies fréquentes (diabète de type 2, hypertension, asthme, maladies coronariennes) et beaucoup de malformations isolées ne suivent aucun mode mendélien. Elles résultent de l'addition de nombreux gènes, chacun de faible effet, et de facteurs de l'environnement : on parle d'hérédité multifactorielle.",
+       "en": "Most common diseases (type 2 diabetes, hypertension, asthma, coronary disease) and many isolated malformations follow no Mendelian pattern. They result from the addition of many genes, each of small effect, and environmental factors: this is multifactorial inheritance.",
+       "de": "Die meisten häufigen Krankheiten (Typ-2-Diabetes, Hypertonie, Asthma, koronare Herzkrankheit) und viele isolierte Fehlbildungen folgen keinem Mendelschen Erbgang. Sie entstehen durch das Zusammenwirken vieler Gene mit jeweils kleinem Effekt und von Umweltfaktoren: multifaktorielle Vererbung."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Le modèle à seuil",
+       "en": "The threshold model",
+       "de": "Das Schwellenwertmodell"
+      },
+      "steps": [
+       {
+        "fr": "Chaque personne a une « susceptibilité », somme de ses gènes de prédisposition et de son environnement",
+        "en": "Each person has a 'liability', the sum of their predisposing genes and their environment",
+        "de": "Jede Person hat eine „Anfälligkeit“, die Summe ihrer prädisponierenden Gene und ihrer Umwelt"
+       },
+       {
+        "fr": "Dans la population, cette susceptibilité suit une courbe en cloche",
+        "en": "In the population this liability follows a bell curve",
+        "de": "In der Bevölkerung folgt diese Anfälligkeit einer Glockenkurve"
+       },
+       {
+        "fr": "La maladie apparaît seulement au-delà d'un seuil",
+        "en": "Disease appears only above a threshold",
+        "de": "Die Krankheit tritt erst oberhalb einer Schwelle auf"
+       },
+       {
+        "fr": "Les apparentés d'un malade partagent une partie de ses gènes : leur courbe est décalée vers le seuil",
+        "en": "A patient's relatives share part of their genes: their curve is shifted towards the threshold",
+        "de": "Verwandte eines Kranken teilen einen Teil seiner Gene: Ihre Kurve ist zur Schwelle verschoben"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Caractéristique",
+        "en": "Feature",
+        "de": "Merkmal"
+       },
+       {
+        "fr": "Hérédité mendélienne",
+        "en": "Mendelian inheritance",
+        "de": "Mendelsche Vererbung"
+       },
+       {
+        "fr": "Hérédité multifactorielle",
+        "en": "Multifactorial inheritance",
+        "de": "Multifaktorielle Vererbung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Nombre de gènes",
+         "en": "Number of genes",
+         "de": "Zahl der Gene"
+        },
+        {
+         "fr": "Un seul",
+         "en": "One",
+         "de": "Eines"
+        },
+        {
+         "fr": "Plusieurs, plus l'environnement",
+         "en": "Several, plus environment",
+         "de": "Mehrere, plus Umwelt"
+        }
+       ],
+       [
+        {
+         "fr": "Risque pour un apparenté",
+         "en": "Risk for a relative",
+         "de": "Risiko für Verwandte"
+        },
+        {
+         "fr": "Calculé : 1/2, 1/4…",
+         "en": "Calculated: 1/2, 1/4…",
+         "de": "Berechnet: 1/2, 1/4 …"
+        },
+        {
+         "fr": "Empirique : observé dans des séries de familles, souvent 2 à 5 % au premier degré",
+         "en": "Empirical: observed in family series, often 2 to 5 % for first-degree relatives",
+         "de": "Empirisch: in Familienserien beobachtet, oft 2 bis 5 % bei Verwandten ersten Grades"
+        }
+       ],
+       [
+        {
+         "fr": "Effet du nombre d'atteints dans la famille",
+         "en": "Effect of the number affected in the family",
+         "de": "Einfluss der Zahl der Betroffenen in der Familie"
+        },
+        {
+         "fr": "Aucun : le risque reste le même",
+         "en": "None: the risk stays the same",
+         "de": "Keiner: Das Risiko bleibt gleich"
+        },
+        {
+         "fr": "Le risque augmente",
+         "en": "The risk increases",
+         "de": "Das Risiko steigt"
+        }
+       ],
+       [
+        {
+         "fr": "Effet de la gravité chez le malade",
+         "en": "Effect of severity in the patient",
+         "de": "Einfluss des Schweregrads beim Kranken"
+        },
+        {
+         "fr": "Aucun",
+         "en": "None",
+         "de": "Keiner"
+        },
+        {
+         "fr": "Le risque augmente avec la gravité",
+         "en": "The risk increases with severity",
+         "de": "Das Risiko steigt mit dem Schweregrad"
+        }
+       ],
+       [
+        {
+         "fr": "Effet du degré de parenté",
+         "en": "Effect of degree of relationship",
+         "de": "Einfluss des Verwandtschaftsgrads"
+        },
+        {
+         "fr": "Divisé par 2 à chaque degré",
+         "en": "Halved at each degree",
+         "de": "Halbiert sich je Grad"
+        },
+        {
+         "fr": "Chute rapide : proche du risque général dès le 3e degré",
+         "en": "Falls quickly: close to the general risk from the 3rd degree",
+         "de": "Fällt rasch: ab dem 3. Grad nahe am Allgemeinrisiko"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les jumeaux servent à mesurer la part des gènes. Les monozygotes ont 100 % de leurs gènes en commun, les dizygotes 50 %, comme des frères et sœurs. La concordance est le pourcentage de paires où les deux jumeaux sont atteints. Si elle est nettement plus élevée chez les monozygotes, les gènes comptent ; si elle est inférieure à 100 % chez eux, l'environnement compte aussi.",
+       "en": "Twins are used to measure the share of genes. Monozygotic twins share 100 % of their genes, dizygotic twins 50 %, like ordinary siblings. Concordance is the percentage of pairs in which both twins are affected. If it is clearly higher in monozygotic twins, genes matter; if it is below 100 % in them, environment matters too.",
+       "de": "Zwillinge dienen dazu, den Anteil der Gene zu messen. Eineiige teilen 100 % ihrer Gene, zweieiige 50 %, wie gewöhnliche Geschwister. Die Konkordanz ist der Anteil der Paare, in denen beide Zwillinge betroffen sind. Ist sie bei Eineiigen deutlich höher, zählen die Gene; liegt sie bei ihnen unter 100 %, zählt auch die Umwelt."
+      }
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Gènes en commun selon le type de jumeaux",
+       "en": "Genes in common by type of twins",
+       "de": "Gemeinsame Gene je nach Zwillingstyp"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Jumeaux monozygotes",
+         "en": "Monozygotic twins",
+         "de": "Eineiige Zwillinge"
+        },
+        "value": 100,
+        "unit": "%"
+       },
+       {
+        "label": {
+         "fr": "Jumeaux dizygotes, frères et sœurs",
+         "en": "Dizygotic twins, siblings",
+         "de": "Zweieiige Zwillinge, Geschwister"
+        },
+        "value": 50,
+        "unit": "%"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "L'héritabilité est la part de la variation d'un caractère dans une population qui s'explique par les différences génétiques. Elle va de 0 à 1 et vaut pour une population et un environnement donnés : elle ne dit rien sur un individu.",
+       "en": "Heritability is the share of the variation of a trait in a population explained by genetic differences. It ranges from 0 to 1 and holds for a given population and environment: it says nothing about one individual.",
+       "de": "Die Heritabilität ist der Anteil der Variation eines Merkmals in einer Population, der durch genetische Unterschiede erklärt wird. Sie reicht von 0 bis 1 und gilt für eine bestimmte Population und Umwelt: Über ein Individuum sagt sie nichts."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Sténose du pylore : elle touche surtout les garçons. Le seuil est donc plus haut chez les filles, et une fille atteinte porte plus de gènes de prédisposition : ses apparentés ont un risque plus élevé que ceux d'un garçon atteint. Règle générale : le risque est plus grand quand le malade appartient au sexe le moins souvent touché.",
+       "en": "Pyloric stenosis mostly affects boys. The threshold is therefore higher in girls, and an affected girl carries more predisposing genes: her relatives have a higher risk than those of an affected boy. General rule: the risk is greater when the patient belongs to the less often affected sex.",
+       "de": "Die Pylorusstenose betrifft vor allem Jungen. Die Schwelle liegt bei Mädchen also höher, und ein betroffenes Mädchen trägt mehr prädisponierende Gene: Seine Verwandten haben ein höheres Risiko als die eines betroffenen Jungen. Allgemeine Regel: Das Risiko ist größer, wenn der Kranke zum seltener betroffenen Geschlecht gehört."
+      }
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "p + q = 1 ; on compte deux allèles par individu.",
+    "en": "p + q = 1; count two alleles per individual.",
+    "de": "p + q = 1; man zählt zwei Allele je Individuum."
+   },
+   {
+    "fr": "Hardy-Weinberg : p² (AA) + 2pq (Aa) + q² (aa) = 1.",
+    "en": "Hardy-Weinberg: p² (AA) + 2pq (Aa) + q² (aa) = 1.",
+    "de": "Hardy-Weinberg: p² (AA) + 2pq (Aa) + q² (aa) = 1."
+   },
+   {
+    "fr": "Cinq conditions : grande population, panmixie, pas de mutation, de sélection ni de migration.",
+    "en": "Five conditions: large population, panmixia, no mutation, selection or migration.",
+    "de": "Fünf Bedingungen: große Population, Panmixie, keine Mutation, Selektion oder Migration."
+   },
+   {
+    "fr": "Une génération d'unions au hasard suffit pour atteindre l'équilibre.",
+    "en": "One generation of random mating is enough to reach equilibrium.",
+    "de": "Eine Generation Zufallspaarung genügt, um das Gleichgewicht zu erreichen."
+   },
+   {
+    "fr": "Maladie AR : malades = q², porteurs ≈ 2q. Mucoviscidose : 1/2 500, q = 1/50, porteurs 1/25.",
+    "en": "AR disease: affected = q², carriers ≈ 2q. Cystic fibrosis: 1/2,500, q = 1/50, carriers 1/25.",
+    "de": "AR-Krankheit: Kranke = q², Träger ≈ 2q. Mukoviszidose: 1/2 500, q = 1/50, Träger 1/25."
+   },
+   {
+    "fr": "Lié à l'X récessif : hommes atteints = q, femmes atteintes = q², conductrices = 2pq.",
+    "en": "X-linked recessive: affected men = q, affected women = q², carriers = 2pq.",
+    "de": "X-chromosomal-rezessiv: betroffene Männer = q, betroffene Frauen = q², Konduktorinnen = 2pq."
+   },
+   {
+    "fr": "Consanguinité : plus d'homozygotes, fréquences alléliques inchangées.",
+    "en": "Consanguinity: more homozygotes, allele frequencies unchanged.",
+    "de": "Blutsverwandtschaft: mehr Homozygote, Allelfrequenzen unverändert."
+   },
+   {
+    "fr": "Dérive et effet fondateur : petites populations. Avantage de l'hétérozygote : drépanocytose et paludisme.",
+    "en": "Drift and founder effect: small populations. Heterozygote advantage: sickle cell disease and malaria.",
+    "de": "Drift und Gründereffekt: kleine Populationen. Heterozygotenvorteil: Sichelzellkrankheit und Malaria."
+   },
+   {
+    "fr": "Multifactoriel : plusieurs gènes + environnement, modèle à seuil, risque empirique.",
+    "en": "Multifactorial: several genes + environment, threshold model, empirical risk.",
+    "de": "Multifaktoriell: mehrere Gene + Umwelt, Schwellenwertmodell, empirisches Risiko."
+   },
+   {
+    "fr": "Risque multifactoriel plus élevé si plusieurs atteints, forme sévère, sexe le moins touché, parenté proche.",
+    "en": "Multifactorial risk higher with several affected, severe form, less affected sex, close relationship.",
+    "de": "Multifaktorielles Risiko höher bei mehreren Betroffenen, schwerer Form, seltener betroffenem Geschlecht, naher Verwandtschaft."
+   },
+   {
+    "fr": "Jumeaux : concordance monozygotes > dizygotes = gènes ; monozygotes < 100 % = environnement.",
+    "en": "Twins: monozygotic > dizygotic concordance = genes; monozygotic < 100 % = environment.",
+    "de": "Zwillinge: Konkordanz Eineiige > Zweieiige = Gene; Eineiige < 100 % = Umwelt."
+   }
+  ],
+  "errata": []
+ },
+ "items": [
+  {
+   "chapter": {
+    "fr": "Fréquences alléliques et génotypiques",
+    "en": "Allele and genotype frequencies",
+    "de": "Allel- und Genotypfrequenzen"
+   },
+   "type": "calc",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "On compte les allèles : un homozygote aa en porte deux, un hétérozygote un seul, et il y a deux allèles par personne. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Count alleles: an aa homozygote carries two, a heterozygote one, and there are two alleles per person. Answer derived from the chapter (written by LASO).",
+    "de": "Man zählt Allele: Ein Homozygoter aa trägt zwei, ein Heterozygoter eines, und jede Person hat zwei Allele. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans un échantillon de {N} personnes, on compte {aa} homozygotes aa et {Aa} hétérozygotes Aa ; les autres sont AA. Quelle est la fréquence q de l'allèle a ?",
+    "en": "In a sample of {N} people there are {aa} aa homozygotes and {Aa} Aa heterozygotes; the others are AA. What is the frequency q of allele a?",
+    "de": "In einer Stichprobe von {N} Personen gibt es {aa} Homozygote aa und {Aa} Heterozygote Aa; die übrigen sind AA. Wie groß ist die Frequenz q des Allels a?"
+   },
+   "steps": {
+    "fr": "q = (2 × {aa} + {Aa}) / (2 × {N}) = {=2*aa+Aa} / {=2*N} = {=(2*aa+Aa)/(2*N)|3}.",
+    "en": "q = (2 × {aa} + {Aa}) / (2 × {N}) = {=2*aa+Aa} / {=2*N} = {=(2*aa+Aa)/(2*N)|3}.",
+    "de": "q = (2 × {aa} + {Aa}) / (2 × {N}) = {=2*aa+Aa} / {=2*N} = {=(2*aa+Aa)/(2*N)|3}."
+   },
+   "answer": 0.2,
+   "unit": "",
+   "tol": 0.02,
+   "gen": {
+    "vars": {
+     "N": {
+      "v": 1000,
+      "min": 500,
+      "max": 2000,
+      "step": 500
+     },
+     "aa": {
+      "v": 40,
+      "min": 10,
+      "max": 60,
+      "step": 10
+     },
+     "Aa": {
+      "v": 320,
+      "min": 100,
+      "max": 360,
+      "step": 20
+     }
+    },
+    "expr": "(2*aa+Aa)/(2*N)"
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0001"
+  },
+  {
+   "chapter": {
+    "fr": "Fréquences alléliques et génotypiques",
+    "en": "Allele and genotype frequencies",
+    "de": "Allel- und Genotypfrequenzen"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Il n'y a que deux allèles possibles : leurs fréquences font 100 %. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "There are only two possible alleles: their frequencies add up to 100 %. Answer derived from the chapter (written by LASO).",
+    "de": "Es gibt nur zwei mögliche Allele: Ihre Frequenzen ergeben 100 %. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Pour un gène à deux allèles de fréquences p et q, p + q = 1.",
+    "en": "For a gene with two alleles of frequencies p and q, p + q = 1.",
+    "de": "Für ein Gen mit zwei Allelen der Frequenzen p und q gilt p + q = 1."
+   },
+   "answer": true,
+   "id": "genetique-03-populations-et-multifactoriel-0002"
+  },
+  {
+   "chapter": {
+    "fr": "Fréquences alléliques et génotypiques",
+    "en": "Allele and genotype frequencies",
+    "de": "Allel- und Genotypfrequenzen"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "On compte des allèles dans un cas, des personnes dans l'autre. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "You count alleles in one case, people in the other. Answer derived from the chapter (written by LASO).",
+    "de": "Im einen Fall zählt man Allele, im anderen Personen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Différence entre fréquence allélique et fréquence génotypique ?",
+    "en": "Difference between allele frequency and genotype frequency?",
+    "de": "Unterschied zwischen Allelfrequenz und Genotypfrequenz?"
+   },
+   "back": {
+    "fr": "Allélique : part d'un allèle parmi tous les allèles de la population (p, q). Génotypique : part des individus ayant un génotype donné (p², 2pq, q²).",
+    "en": "Allele: share of one allele among all alleles in the population (p, q). Genotype: share of individuals with a given genotype (p², 2pq, q²).",
+    "de": "Allel: Anteil eines Allels an allen Allelen der Population (p, q). Genotyp: Anteil der Individuen mit einem bestimmten Genotyp (p², 2pq, q²)."
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0003"
+  },
+  {
+   "chapter": {
+    "fr": "La loi de Hardy-Weinberg",
+    "en": "The Hardy-Weinberg law",
+    "de": "Das Hardy-Weinberg-Gesetz"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Cinq conditions : grande taille, panmixie, pas de mutation, pas de sélection, pas de migration. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Five conditions: large size, panmixia, no mutation, no selection, no migration. Answer derived from the chapter (written by LASO).",
+    "de": "Fünf Bedingungen: große Population, Panmixie, keine Mutation, keine Selektion, keine Migration. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quelles conditions sont nécessaires à l'équilibre de Hardy-Weinberg ?",
+    "en": "Which conditions are required for Hardy-Weinberg equilibrium?",
+    "de": "Welche Bedingungen sind für das Hardy-Weinberg-Gleichgewicht nötig?"
+   },
+   "options": [
+    {
+     "fr": "Population de grande taille",
+     "en": "Large population",
+     "de": "Große Population"
+    },
+    {
+     "fr": "Unions au hasard (panmixie)",
+     "en": "Random mating (panmixia)",
+     "de": "Zufallspaarung (Panmixie)"
+    },
+    {
+     "fr": "Absence de sélection",
+     "en": "No selection",
+     "de": "Keine Selektion"
+    },
+    {
+     "fr": "Allèles de même fréquence (p = q)",
+     "en": "Alleles of equal frequency (p = q)",
+     "de": "Allele gleicher Frequenz (p = q)"
+    },
+    {
+     "fr": "Absence de migration et de mutation",
+     "en": "No migration and no mutation",
+     "de": "Keine Migration und keine Mutation"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "why": [
+    {
+     "fr": "Sinon, dérive génétique.",
+     "en": "Otherwise, genetic drift.",
+     "de": "Sonst Gendrift."
+    },
+    {
+     "fr": "Sinon, excès d'homozygotes.",
+     "en": "Otherwise, excess of homozygotes.",
+     "de": "Sonst Überschuss an Homozygoten."
+    },
+    {
+     "fr": "Tous les génotypes se reproduisent aussi bien.",
+     "en": "All genotypes reproduce equally well.",
+     "de": "Alle Genotypen pflanzen sich gleich gut fort."
+    },
+    {
+     "fr": "La loi vaut quelles que soient p et q.",
+     "en": "The law holds whatever p and q are.",
+     "de": "Das Gesetz gilt für beliebige p und q."
+    },
+    {
+     "fr": "Rien n'ajoute ni ne retire d'allèles.",
+     "en": "Nothing adds or removes alleles.",
+     "de": "Nichts fügt Allele hinzu oder entfernt sie."
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0004"
+  },
+  {
+   "chapter": {
+    "fr": "La loi de Hardy-Weinberg",
+    "en": "The Hardy-Weinberg law",
+    "de": "Das Hardy-Weinberg-Gesetz"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "p² + 2pq + q² = 1 : c'est le carré de (p + q). Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "p² + 2pq + q² = 1: it is the square of (p + q). Answer derived from the chapter (written by LASO).",
+    "de": "p² + 2pq + q² = 1: das Quadrat von (p + q). Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque terme de la loi de Hardy-Weinberg à sa signification.",
+    "en": "Match each term of the Hardy-Weinberg law with its meaning.",
+    "de": "Ordne jedem Term des Hardy-Weinberg-Gesetzes seine Bedeutung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "p²",
+      "en": "p²",
+      "de": "p²"
+     },
+     "right": {
+      "fr": "Fréquence des homozygotes AA",
+      "en": "Frequency of AA homozygotes",
+      "de": "Häufigkeit der Homozygoten AA"
+     }
+    },
+    {
+     "left": {
+      "fr": "2pq",
+      "en": "2pq",
+      "de": "2pq"
+     },
+     "right": {
+      "fr": "Fréquence des hétérozygotes",
+      "en": "Frequency of heterozygotes",
+      "de": "Häufigkeit der Heterozygoten"
+     }
+    },
+    {
+     "left": {
+      "fr": "q²",
+      "en": "q²",
+      "de": "q²"
+     },
+     "right": {
+      "fr": "Fréquence des homozygotes aa",
+      "en": "Frequency of aa homozygotes",
+      "de": "Häufigkeit der Homozygoten aa"
+     }
+    },
+    {
+     "left": {
+      "fr": "q",
+      "en": "q",
+      "de": "q"
+     },
+     "right": {
+      "fr": "Fréquence de l'allèle a",
+      "en": "Frequency of allele a",
+      "de": "Frequenz des Allels a"
+     }
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0005"
+  },
+  {
+   "chapter": {
+    "fr": "La loi de Hardy-Weinberg",
+    "en": "The Hardy-Weinberg law",
+    "de": "Das Hardy-Weinberg-Gesetz"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Une seule génération d'unions au hasard suffit pour un gène autosomique. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "A single generation of random mating is enough for an autosomal gene. Answer derived from the chapter (written by LASO).",
+    "de": "Für ein autosomales Gen genügt eine einzige Generation Zufallspaarung. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Dans une population panmictique, il faut de nombreuses générations pour atteindre les proportions de Hardy-Weinberg.",
+    "en": "In a randomly mating population, many generations are needed to reach Hardy-Weinberg proportions.",
+    "de": "In einer panmiktischen Population braucht es viele Generationen, um die Hardy-Weinberg-Verhältnisse zu erreichen."
+   },
+   "answer": false,
+   "id": "genetique-03-populations-et-multifactoriel-0006"
+  },
+  {
+   "chapter": {
+    "fr": "La loi de Hardy-Weinberg",
+    "en": "The Hardy-Weinberg law",
+    "de": "Das Hardy-Weinberg-Gesetz"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Ici l'allèle est fréquent : il faut calculer 2pq en entier, sans l'approximation 2q. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Here the allele is frequent: 2pq must be calculated in full, without the 2q approximation. Answer derived from the chapter (written by LASO).",
+    "de": "Hier ist das Allel häufig: 2pq muss vollständig berechnet werden, ohne die Näherung 2q. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans une population à l'équilibre de Hardy-Weinberg, la fréquence de l'allèle a est q = {q}. Quel est le pourcentage d'hétérozygotes ?",
+    "en": "In a population in Hardy-Weinberg equilibrium, the frequency of allele a is q = {q}. What is the percentage of heterozygotes?",
+    "de": "In einer Population im Hardy-Weinberg-Gleichgewicht beträgt die Frequenz des Allels a q = {q}. Wie hoch ist der Anteil der Heterozygoten in Prozent?"
+   },
+   "steps": {
+    "fr": "p = 1 − {q} = {=1-q|2}. 2pq = 2 × {=1-q|2} × {q} = {=2*(1-q)*q|3}, soit {=200*(1-q)*q|1} %.",
+    "en": "p = 1 − {q} = {=1-q|2}. 2pq = 2 × {=1-q|2} × {q} = {=2*(1-q)*q|3}, i.e. {=200*(1-q)*q|1} %.",
+    "de": "p = 1 − {q} = {=1-q|2}. 2pq = 2 × {=1-q|2} × {q} = {=2*(1-q)*q|3}, also {=200*(1-q)*q|1} %."
+   },
+   "answer": 32,
+   "unit": "%",
+   "tol": 0.02,
+   "gen": {
+    "vars": {
+     "q": {
+      "v": 0.2,
+      "min": 0.1,
+      "max": 0.5,
+      "step": 0.1,
+      "dp": 1
+     }
+    },
+    "expr": "200*(1-q)*q"
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0007"
+  },
+  {
+   "chapter": {
+    "fr": "Applications aux maladies génétiques",
+    "en": "Applications to genetic diseases",
+    "de": "Anwendungen auf genetische Krankheiten"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un malade récessif est homozygote : il faut tirer deux fois l'allèle muté, q × q. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "A recessive patient is homozygous: the mutant allele must be drawn twice, q × q. Answer derived from the chapter (written by LASO).",
+    "de": "Ein rezessiv Kranker ist homozygot: Das mutierte Allel muss zweimal gezogen werden, q × q. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Dans une population à l'équilibre, l'allèle responsable d'une maladie autosomique récessive a une fréquence q = 1/{k}. La maladie touche 1 naissance sur N. Que vaut N ?",
+    "en": "In a population in equilibrium, the allele causing an autosomal recessive disease has a frequency q = 1/{k}. The disease affects 1 birth in N. What is N?",
+    "de": "In einer Population im Gleichgewicht hat das Allel einer autosomal-rezessiven Krankheit die Frequenz q = 1/{k}. Die Krankheit betrifft 1 von N Geburten. Wie groß ist N?"
+   },
+   "steps": {
+    "fr": "Malades = q² = (1/{k})² = 1/{=k^2}. Donc N = {=k^2}.",
+    "en": "Affected = q² = (1/{k})² = 1/{=k^2}. So N = {=k^2}.",
+    "de": "Kranke = q² = (1/{k})² = 1/{=k^2}. Also N = {=k^2}."
+   },
+   "answer": 2500,
+   "unit": "",
+   "tol": 0.01,
+   "gen": {
+    "vars": {
+     "k": {
+      "v": 50,
+      "min": 20,
+      "max": 100,
+      "step": 10
+     }
+    },
+    "expr": "k^2"
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0008"
+  },
+  {
+   "chapter": {
+    "fr": "Applications aux maladies génétiques",
+    "en": "Applications to genetic diseases",
+    "de": "Anwendungen auf genetische Krankheiten"
+   },
+   "type": "calc",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "On prend la racine carrée de la fréquence des malades pour obtenir q, puis on double. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Take the square root of the frequency of affected people to get q, then double it. Answer derived from the chapter (written by LASO).",
+    "de": "Man zieht die Wurzel aus der Häufigkeit der Kranken, um q zu erhalten, und verdoppelt dann. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Une maladie autosomique récessive touche 1 naissance sur {k} × {k}. En utilisant l'approximation 2pq ≈ 2q, 1 personne sur N est hétérozygote. Que vaut N ?",
+    "en": "An autosomal recessive disease affects 1 birth in {k} × {k}. Using the approximation 2pq ≈ 2q, 1 person in N is heterozygous. What is N?",
+    "de": "Eine autosomal-rezessive Krankheit betrifft 1 von {k} × {k} Geburten. Mit der Näherung 2pq ≈ 2q ist 1 von N Personen heterozygot. Wie groß ist N?"
+   },
+   "steps": {
+    "fr": "q = √(1/{=k^2}) = 1/{k}. Hétérozygotes ≈ 2q = 2/{k} = 1/{=k/2}. Donc N = {=k/2}.",
+    "en": "q = √(1/{=k^2}) = 1/{k}. Heterozygotes ≈ 2q = 2/{k} = 1/{=k/2}. So N = {=k/2}.",
+    "de": "q = √(1/{=k^2}) = 1/{k}. Heterozygote ≈ 2q = 2/{k} = 1/{=k/2}. Also N = {=k/2}."
+   },
+   "answer": 25,
+   "unit": "",
+   "tol": 0.02,
+   "gen": {
+    "vars": {
+     "k": {
+      "v": 50,
+      "min": 20,
+      "max": 100,
+      "step": 10
+     }
+    },
+    "expr": "k/2"
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0009"
+  },
+  {
+   "chapter": {
+    "fr": "Applications aux maladies génétiques",
+    "en": "Applications to genetic diseases",
+    "de": "Anwendungen auf genetische Krankheiten"
+   },
+   "type": "calc",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "L'homme n'a qu'un X : la fréquence des hommes atteints est directement q. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Men have only one X: the frequency of affected men is q directly. Answer derived from the chapter (written by LASO).",
+    "de": "Der Mann hat nur ein X: Die Häufigkeit betroffener Männer ist direkt q. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Une anomalie récessive liée à l'X touche {f} % des hommes. Dans une population à l'équilibre, quel pourcentage des femmes est conductrice (hétérozygote) ?",
+    "en": "An X-linked recessive anomaly affects {f} % of men. In a population in equilibrium, what percentage of women are carriers (heterozygous)?",
+    "de": "Eine X-chromosomal-rezessive Anomalie betrifft {f} % der Männer. Wie viel Prozent der Frauen sind in einer Population im Gleichgewicht Konduktorinnen (heterozygot)?"
+   },
+   "steps": {
+    "fr": "Chez l'homme, fréquence des atteints = q = {=f/100|2}. Conductrices = 2pq = 2 × {=1-f/100|2} × {=f/100|2} = {=2*(1-f/100)*f|2} %.",
+    "en": "In men, frequency of affected = q = {=f/100|2}. Carriers = 2pq = 2 × {=1-f/100|2} × {=f/100|2} = {=2*(1-f/100)*f|2} %.",
+    "de": "Bei Männern: Häufigkeit der Betroffenen = q = {=f/100|2}. Konduktorinnen = 2pq = 2 × {=1-f/100|2} × {=f/100|2} = {=2*(1-f/100)*f|2} %."
+   },
+   "answer": 14.72,
+   "unit": "%",
+   "tol": 0.02,
+   "gen": {
+    "vars": {
+     "f": {
+      "v": 8,
+      "min": 2,
+      "max": 10,
+      "step": 2
+     }
+    },
+    "expr": "2*(1-f/100)*f"
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0010"
+  },
+  {
+   "chapter": {
+    "fr": "Applications aux maladies génétiques",
+    "en": "Applications to genetic diseases",
+    "de": "Anwendungen auf genetische Krankheiten"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Malades q² = 1/2 500, allèle q = 1/50, porteurs 2q = 1/25. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Affected q² = 1/2,500, allele q = 1/50, carriers 2q = 1/25. Answer derived from the chapter (written by LASO).",
+    "de": "Kranke q² = 1/2 500, Allel q = 1/50, Träger 2q = 1/25. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "La mucoviscidose touche environ 1 naissance sur 2 500 en Europe. Quelles propositions sont exactes ?",
+    "en": "Cystic fibrosis affects about 1 birth in 2,500 in Europe. Which statements are correct?",
+    "de": "Mukoviszidose betrifft in Europa etwa 1 von 2 500 Geburten. Welche Aussagen sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "La fréquence de l'allèle muté est d'environ 1/50.",
+     "en": "The frequency of the mutant allele is about 1/50.",
+     "de": "Die Frequenz des mutierten Allels beträgt etwa 1/50."
+    },
+    {
+     "fr": "Environ 1 personne sur 25 est hétérozygote.",
+     "en": "About 1 person in 25 is heterozygous.",
+     "de": "Etwa 1 von 25 Personen ist heterozygot."
+    },
+    {
+     "fr": "Environ 1 personne sur 50 est hétérozygote.",
+     "en": "About 1 person in 50 is heterozygous.",
+     "de": "Etwa 1 von 50 Personen ist heterozygot."
+    },
+    {
+     "fr": "Les porteurs sains sont environ 100 fois plus nombreux que les malades.",
+     "en": "Healthy carriers are about 100 times more numerous than affected people.",
+     "de": "Gesunde Träger sind etwa 100-mal häufiger als Kranke."
+    },
+    {
+     "fr": "La fréquence de l'allèle muté est de 1/2 500.",
+     "en": "The frequency of the mutant allele is 1/2,500.",
+     "de": "Die Frequenz des mutierten Allels beträgt 1/2 500."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    3
+   ],
+   "why": [
+    {
+     "fr": "√(1/2 500) = 1/50.",
+     "en": "√(1/2,500) = 1/50.",
+     "de": "√(1/2 500) = 1/50."
+    },
+    {
+     "fr": "2q = 2/50.",
+     "en": "2q = 2/50.",
+     "de": "2q = 2/50."
+    },
+    {
+     "fr": "1/50 est la fréquence de l'allèle, pas celle des porteurs.",
+     "en": "1/50 is the allele frequency, not the carrier frequency.",
+     "de": "1/50 ist die Allelfrequenz, nicht die Trägerhäufigkeit."
+    },
+    {
+     "fr": "1/25 contre 1/2 500.",
+     "en": "1/25 against 1/2,500.",
+     "de": "1/25 gegenüber 1/2 500."
+    },
+    {
+     "fr": "1/2 500 est q², la fréquence des malades.",
+     "en": "1/2,500 is q², the frequency of affected people.",
+     "de": "1/2 500 ist q², die Häufigkeit der Kranken."
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0011"
+  },
+  {
+   "chapter": {
+    "fr": "Applications aux maladies génétiques",
+    "en": "Applications to genetic diseases",
+    "de": "Anwendungen auf genetische Krankheiten"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "q est la fréquence des hommes atteints ; chez les femmes, il faut deux X mutés : q². Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "q is the frequency of affected men; in women two mutant X are needed: q². Answer derived from the chapter (written by LASO).",
+    "de": "q ist die Häufigkeit betroffener Männer; bei Frauen braucht es zwei mutierte X: q². Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Pour une maladie récessive liée à l'X, la fréquence des femmes atteintes est égale à q.",
+    "en": "For an X-linked recessive disease, the frequency of affected women equals q.",
+    "de": "Bei einer X-chromosomal-rezessiven Krankheit ist die Häufigkeit betroffener Frauen gleich q."
+   },
+   "answer": false,
+   "id": "genetique-03-populations-et-multifactoriel-0012"
+  },
+  {
+   "chapter": {
+    "fr": "Ce qui écarte une population de l'équilibre",
+    "en": "What moves a population away from equilibrium",
+    "de": "Was eine Population vom Gleichgewicht entfernt"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque facteur correspond à une condition de Hardy-Weinberg non respectée. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Each factor corresponds to an unmet Hardy-Weinberg condition. Answer derived from the chapter (written by LASO).",
+    "de": "Jeder Faktor entspricht einer verletzten Hardy-Weinberg-Bedingung. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque facteur à son effet.",
+    "en": "Match each factor with its effect.",
+    "de": "Ordne jedem Faktor seine Wirkung zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Consanguinité",
+      "en": "Consanguinity",
+      "de": "Blutsverwandtschaft"
+     },
+     "right": {
+      "fr": "Excès d'homozygotes sans changer les fréquences alléliques",
+      "en": "Excess of homozygotes without changing allele frequencies",
+      "de": "Überschuss an Homozygoten ohne Änderung der Allelfrequenzen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Dérive génétique",
+      "en": "Genetic drift",
+      "de": "Gendrift"
+     },
+     "right": {
+      "fr": "Variations au hasard dans une petite population",
+      "en": "Chance variations in a small population",
+      "de": "Zufallsschwankungen in einer kleinen Population"
+     }
+    },
+    {
+     "left": {
+      "fr": "Effet fondateur",
+      "en": "Founder effect",
+      "de": "Gründereffekt"
+     },
+     "right": {
+      "fr": "Allèle rare devenu fréquent à partir de quelques ancêtres",
+      "en": "Rare allele made frequent from a few ancestors",
+      "de": "Seltenes Allel, das durch wenige Vorfahren häufig wurde"
+     }
+    },
+    {
+     "left": {
+      "fr": "Avantage de l'hétérozygote",
+      "en": "Heterozygote advantage",
+      "de": "Heterozygotenvorteil"
+     },
+     "right": {
+      "fr": "Maintien d'un allèle délétère par la sélection",
+      "en": "A harmful allele maintained by selection",
+      "de": "Erhalt eines schädlichen Allels durch Selektion"
+     }
+    },
+    {
+     "left": {
+      "fr": "Migration",
+      "en": "Migration",
+      "de": "Migration"
+     },
+     "right": {
+      "fr": "Apport d'allèles d'une autre population",
+      "en": "Alleles brought from another population",
+      "de": "Zufuhr von Allelen aus einer anderen Population"
+     }
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0013"
+  },
+  {
+   "chapter": {
+    "fr": "Ce qui écarte une population de l'équilibre",
+    "en": "What moves a population away from equilibrium",
+    "de": "Was eine Population vom Gleichgewicht entfernt"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est l'exemple type de l'avantage de l'hétérozygote, aussi appelé polymorphisme équilibré. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "This is the textbook example of heterozygote advantage, also called balanced polymorphism. Answer derived from the chapter (written by LASO).",
+    "de": "Das ist das Paradebeispiel des Heterozygotenvorteils, auch balancierter Polymorphismus genannt. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Pourquoi l'allèle de la drépanocytose reste-t-il fréquent dans les régions où sévit le paludisme ?",
+    "en": "Why does the sickle cell allele remain frequent in regions where malaria is present?",
+    "de": "Warum bleibt das Sichelzellallel in Malariagebieten häufig?"
+   },
+   "options": [
+    {
+     "fr": "Les hétérozygotes sont mieux protégés contre le paludisme grave.",
+     "en": "Heterozygotes are better protected against severe malaria.",
+     "de": "Heterozygote sind besser vor schwerer Malaria geschützt."
+    },
+    {
+     "fr": "Les homozygotes malades ont plus d'enfants.",
+     "en": "Affected homozygotes have more children.",
+     "de": "Kranke Homozygote haben mehr Kinder."
+    },
+    {
+     "fr": "Le paludisme provoque la mutation.",
+     "en": "Malaria causes the mutation.",
+     "de": "Malaria verursacht die Mutation."
+    },
+    {
+     "fr": "L'allèle est dominant.",
+     "en": "The allele is dominant.",
+     "de": "Das Allel ist dominant."
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Avantage sélectif de l'hétérozygote.",
+     "en": "Selective advantage of the heterozygote.",
+     "de": "Selektionsvorteil des Heterozygoten."
+    },
+    {
+     "fr": "Au contraire, ils sont désavantagés.",
+     "en": "On the contrary, they are at a disadvantage.",
+     "de": "Im Gegenteil, sie sind benachteiligt."
+    },
+    {
+     "fr": "Le paludisme sélectionne, il ne mute pas.",
+     "en": "Malaria selects, it does not mutate.",
+     "de": "Malaria selektiert, sie mutiert nicht."
+    },
+    {
+     "fr": "La maladie est récessive.",
+     "en": "The disease is recessive.",
+     "de": "Die Krankheit ist rezessiv."
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0014"
+  },
+  {
+   "chapter": {
+    "fr": "Ce qui écarte une population de l'équilibre",
+    "en": "What moves a population away from equilibrium",
+    "de": "Was eine Population vom Gleichgewicht entfernt"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Elle ne change pas les fréquences alléliques ; elle augmente la proportion d'homozygotes. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "It does not change allele frequencies; it increases the proportion of homozygotes. Answer derived from the chapter (written by LASO).",
+    "de": "Sie ändert die Allelfrequenzen nicht; sie erhöht den Anteil der Homozygoten. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "La consanguinité augmente la fréquence des allèles délétères dans une population.",
+    "en": "Consanguinity increases the frequency of harmful alleles in a population.",
+    "de": "Blutsverwandtschaft erhöht die Frequenz schädlicher Allele in einer Population."
+   },
+   "answer": false,
+   "id": "genetique-03-populations-et-multifactoriel-0015"
+  },
+  {
+   "chapter": {
+    "fr": "Ce qui écarte une population de l'équilibre",
+    "en": "What moves a population away from equilibrium",
+    "de": "Was eine Population vom Gleichgewicht entfernt"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est une forme particulière de dérive génétique. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "It is a particular form of genetic drift. Answer derived from the chapter (written by LASO).",
+    "de": "Es ist eine besondere Form der Gendrift. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Qu'est-ce qu'un effet fondateur ?",
+    "en": "What is a founder effect?",
+    "de": "Was ist ein Gründereffekt?"
+   },
+   "back": {
+    "fr": "Fréquence élevée d'un allèle rare dans une population issue d'un petit nombre d'ancêtres, dont l'un portait cet allèle.",
+    "en": "High frequency of a rare allele in a population descended from a small number of ancestors, one of whom carried it.",
+    "de": "Hohe Frequenz eines seltenen Allels in einer Population, die von wenigen Vorfahren abstammt, von denen einer es trug."
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0016"
+  },
+  {
+   "chapter": {
+    "fr": "L'hérédité multifactorielle",
+    "en": "Multifactorial inheritance",
+    "de": "Multifaktorielle Vererbung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Maladies fréquentes de l'adulte et malformations isolées : multifactorielles. Maladies rares à risque calculable : monogéniques. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Common adult diseases and isolated malformations: multifactorial. Rare diseases with calculable risk: monogenic. Answer derived from the chapter (written by LASO).",
+    "de": "Häufige Erwachsenenkrankheiten und isolierte Fehlbildungen: multifaktoriell. Seltene Krankheiten mit berechenbarem Risiko: monogen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Parmi ces affections, lesquelles relèvent d'une hérédité multifactorielle ?",
+    "en": "Which of these conditions are multifactorial?",
+    "de": "Welche dieser Erkrankungen sind multifaktoriell?"
+   },
+   "options": [
+    {
+     "fr": "Diabète de type 2",
+     "en": "Type 2 diabetes",
+     "de": "Typ-2-Diabetes"
+    },
+    {
+     "fr": "Hypertension artérielle",
+     "en": "Arterial hypertension",
+     "de": "Arterielle Hypertonie"
+    },
+    {
+     "fr": "Fente labiale isolée",
+     "en": "Isolated cleft lip",
+     "de": "Isolierte Lippenspalte"
+    },
+    {
+     "fr": "Mucoviscidose",
+     "en": "Cystic fibrosis",
+     "de": "Mukoviszidose"
+    },
+    {
+     "fr": "Maladie de Huntington",
+     "en": "Huntington disease",
+     "de": "Chorea Huntington"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Plusieurs gènes et mode de vie.",
+     "en": "Several genes and lifestyle.",
+     "de": "Mehrere Gene und Lebensstil."
+    },
+    {
+     "fr": "Plusieurs gènes et environnement.",
+     "en": "Several genes and environment.",
+     "de": "Mehrere Gene und Umwelt."
+    },
+    {
+     "fr": "Malformation à seuil.",
+     "en": "Threshold malformation.",
+     "de": "Schwellenwert-Fehlbildung."
+    },
+    {
+     "fr": "Monogénique, autosomique récessive.",
+     "en": "Monogenic, autosomal recessive.",
+     "de": "Monogen, autosomal-rezessiv."
+    },
+    {
+     "fr": "Monogénique, autosomique dominante.",
+     "en": "Monogenic, autosomal dominant.",
+     "de": "Monogen, autosomal-dominant."
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0017"
+  },
+  {
+   "chapter": {
+    "fr": "L'hérédité multifactorielle",
+    "en": "Multifactorial inheritance",
+    "de": "Multifaktorielle Vererbung"
+   },
+   "type": "qcm",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Contrairement au mendélien, le risque multifactoriel n'est pas fixe : il dépend du nombre d'atteints, de la gravité, du sexe et du degré de parenté. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Unlike Mendelian risk, multifactorial risk is not fixed: it depends on the number affected, severity, sex and degree of relationship. Answer derived from the chapter (written by LASO).",
+    "de": "Anders als das Mendelsche Risiko ist das multifaktorielle nicht fest: Es hängt von der Zahl der Betroffenen, dem Schweregrad, dem Geschlecht und dem Verwandtschaftsgrad ab. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Dans une maladie multifactorielle à seuil, le risque pour un apparenté augmente dans quelles situations ?",
+    "en": "In a multifactorial threshold disease, in which situations does the risk for a relative increase?",
+    "de": "In welchen Situationen steigt bei einer multifaktoriellen Schwellenwertkrankheit das Risiko für Verwandte?"
+   },
+   "options": [
+    {
+     "fr": "Plusieurs personnes sont atteintes dans la famille.",
+     "en": "Several people are affected in the family.",
+     "de": "Mehrere Personen in der Familie sind betroffen."
+    },
+    {
+     "fr": "La forme du malade est sévère.",
+     "en": "The patient's form is severe.",
+     "de": "Die Form des Kranken ist schwer."
+    },
+    {
+     "fr": "Le malade appartient au sexe le moins souvent touché.",
+     "en": "The patient belongs to the less often affected sex.",
+     "de": "Der Kranke gehört zum seltener betroffenen Geschlecht."
+    },
+    {
+     "fr": "L'apparenté est plus éloigné du malade.",
+     "en": "The relative is more distant from the patient.",
+     "de": "Der Verwandte ist weiter vom Kranken entfernt."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "La famille concentre des gènes de prédisposition.",
+     "en": "The family concentrates predisposing genes.",
+     "de": "Die Familie bündelt prädisponierende Gene."
+    },
+    {
+     "fr": "Susceptibilité plus élevée.",
+     "en": "Higher liability.",
+     "de": "Höhere Anfälligkeit."
+    },
+    {
+     "fr": "Il a dû franchir un seuil plus haut.",
+     "en": "They had to cross a higher threshold.",
+     "de": "Er musste eine höhere Schwelle überschreiten."
+    },
+    {
+     "fr": "Le risque chute vite avec l'éloignement.",
+     "en": "The risk falls quickly with distance.",
+     "de": "Das Risiko sinkt rasch mit der Entfernung."
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0018"
+  },
+  {
+   "chapter": {
+    "fr": "L'hérédité multifactorielle",
+    "en": "Multifactorial inheritance",
+    "de": "Multifaktorielle Vererbung"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Monozygotes > dizygotes : gènes. Monozygotes < 100 % : environnement. Les deux à la fois : multifactoriel. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Monozygotic > dizygotic: genes. Monozygotic < 100 %: environment. Both together: multifactorial. Answer derived from the chapter (written by LASO).",
+    "de": "Eineiige > Zweieiige: Gene. Eineiige < 100 %: Umwelt. Beides zusammen: multifaktoriell. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Pour une maladie, la concordance est de 40 % chez les jumeaux monozygotes et de 8 % chez les dizygotes. Que peut-on conclure ?",
+    "en": "For a disease, concordance is 40 % in monozygotic twins and 8 % in dizygotic twins. What can be concluded?",
+    "de": "Bei einer Krankheit beträgt die Konkordanz 40 % bei eineiigen und 8 % bei zweieiigen Zwillingen. Was folgt daraus?"
+   },
+   "options": [
+    {
+     "fr": "Des facteurs génétiques interviennent.",
+     "en": "Genetic factors are involved.",
+     "de": "Genetische Faktoren sind beteiligt."
+    },
+    {
+     "fr": "Des facteurs non génétiques interviennent.",
+     "en": "Non-genetic factors are involved.",
+     "de": "Nicht genetische Faktoren sind beteiligt."
+    },
+    {
+     "fr": "La maladie est monogénique à pénétrance complète.",
+     "en": "The disease is monogenic with complete penetrance.",
+     "de": "Die Krankheit ist monogen mit vollständiger Penetranz."
+    },
+    {
+     "fr": "La maladie est purement due à l'environnement.",
+     "en": "The disease is purely environmental.",
+     "de": "Die Krankheit ist rein umweltbedingt."
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "Concordance bien plus élevée chez les monozygotes.",
+     "en": "Concordance much higher in monozygotic twins.",
+     "de": "Konkordanz bei Eineiigen viel höher."
+    },
+    {
+     "fr": "Moins de 100 % chez des jumeaux génétiquement identiques.",
+     "en": "Less than 100 % in genetically identical twins.",
+     "de": "Weniger als 100 % bei genetisch identischen Zwillingen."
+    },
+    {
+     "fr": "La concordance des monozygotes serait alors de 100 %.",
+     "en": "Monozygotic concordance would then be 100 %.",
+     "de": "Die Konkordanz Eineiiger wäre dann 100 %."
+    },
+    {
+     "fr": "Les deux concordances seraient alors proches.",
+     "en": "Both concordances would then be similar.",
+     "de": "Beide Konkordanzen wären dann ähnlich."
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0019"
+  },
+  {
+   "chapter": {
+    "fr": "L'hérédité multifactorielle",
+    "en": "Multifactorial inheritance",
+    "de": "Multifaktorielle Vererbung"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "L'héritabilité décrit la variation dans une population donnée, jamais un individu. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Heritability describes variation within a given population, never an individual. Answer derived from the chapter (written by LASO).",
+    "de": "Die Heritabilität beschreibt die Variation in einer bestimmten Population, nie ein Individuum. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Une héritabilité de 0,8 signifie que 80 % de la maladie d'un patient est due à ses gènes.",
+    "en": "A heritability of 0.8 means that 80 % of a patient's disease is due to their genes.",
+    "de": "Eine Heritabilität von 0,8 bedeutet, dass 80 % der Krankheit eines Patienten auf seine Gene zurückgehen."
+   },
+   "answer": false,
+   "id": "genetique-03-populations-et-multifactoriel-0020"
+  },
+  {
+   "chapter": {
+    "fr": "L'hérédité multifactorielle",
+    "en": "Multifactorial inheritance",
+    "de": "Multifaktorielle Vererbung"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un caractère continu (la susceptibilité) donne un résultat en tout ou rien (malade ou non) grâce au seuil. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "A continuous trait (liability) gives an all-or-nothing outcome (affected or not) because of the threshold. Answer derived from the chapter (written by LASO).",
+    "de": "Ein kontinuierliches Merkmal (Anfälligkeit) ergibt durch die Schwelle ein Alles-oder-nichts-Ergebnis (krank oder nicht). Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Remets dans l'ordre le raisonnement du modèle à seuil.",
+    "en": "Put the reasoning of the threshold model in order.",
+    "de": "Bringe die Überlegung des Schwellenwertmodells in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Gènes de prédisposition et environnement s'additionnent en une susceptibilité",
+     "en": "Predisposing genes and environment add up to a liability",
+     "de": "Prädisponierende Gene und Umwelt addieren sich zu einer Anfälligkeit"
+    },
+    {
+     "fr": "La susceptibilité se répartit en cloche dans la population",
+     "en": "Liability is bell-shaped in the population",
+     "de": "Die Anfälligkeit ist in der Population glockenförmig verteilt"
+    },
+    {
+     "fr": "Au-delà d'un seuil, la maladie apparaît",
+     "en": "Above a threshold, disease appears",
+     "de": "Oberhalb einer Schwelle tritt die Krankheit auf"
+    },
+    {
+     "fr": "La courbe des apparentés d'un malade est décalée vers le seuil",
+     "en": "The curve of a patient's relatives is shifted towards the threshold",
+     "de": "Die Kurve der Verwandten eines Kranken ist zur Schwelle verschoben"
+    }
+   ],
+   "id": "genetique-03-populations-et-multifactoriel-0021"
+  },
+  {
+   "chapter": {
+    "fr": "L'hérédité multifactorielle",
+    "en": "Multifactorial inheritance",
+    "de": "Multifaktorielle Vererbung"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "On la compare entre monozygotes et dizygotes. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "It is compared between monozygotic and dizygotic twins. Answer derived from the chapter (written by LASO).",
+    "de": "Man vergleicht sie zwischen ein- und zweieiigen Zwillingen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Concordance chez les jumeaux : définition ?",
+    "en": "Concordance in twins: definition?",
+    "de": "Konkordanz bei Zwillingen: Definition?"
+   },
+   "back": {
+    "fr": "Pourcentage de paires de jumeaux dans lesquelles les deux sont atteints, parmi les paires où au moins un l'est.",
+    "en": "Percentage of twin pairs in which both are affected, among pairs in which at least one is.",
+    "de": "Anteil der Zwillingspaare, in denen beide betroffen sind, unter den Paaren mit mindestens einem Betroffenen."
+   },
+   "id": "genetique-03-populations-et-multifactoriel-0022"
+  }
+ ]
+}
