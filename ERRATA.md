@@ -1,6 +1,6 @@
 # Errata — errors found in the source documents
 
-**2032 problems** in total: **642** in **82 of the 83 course documents** and **1390** in **172 of the 180 reference-book chapters**.
+**2032 problems** in total: **642** in **82 of the 83 course documents** and **1390** in **172 of the 182 reference-book chapters**.
 
 In the app, each erratum appears at the place it occurs in the chapter (⚠ box), on the document's *Errata* tab and on the global *Errata* page. Drill questions follow the correct version; where a question keeps the source's wording, its explanation says so. Wrong answer keys were corrected.
 

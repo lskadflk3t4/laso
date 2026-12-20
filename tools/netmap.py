@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # four "lobes" (colour families) and the subjects in each, in drawing order around the brain
 LOBES = [
     ('sciences', ['chimie', 'physique', 'biostat']),
-    ('vivant', ['biochimie', 'biocell', 'genetique', 'histologie', 'embryologie']),
+    ('vivant', ['biochimie', 'biocell', 'genetique', 'microbio', 'histologie', 'embryologie']),
     ('corps', ['anatomie', 'physiologie']),
     ('societe', ['pharma', 'shs', 'methodo']),
 ]

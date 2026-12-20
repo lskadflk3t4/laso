@@ -1,0 +1,2626 @@
+{
+ "id": "microbio-02-virologie-generale",
+ "file": "Compléments LASO — Microbiologie 2 — Virologie générale",
+ "collection": "livres",
+ "book": {
+  "id": "laso",
+  "title": "Compléments LASO",
+  "n": 5
+ },
+ "subject": "microbio",
+ "kind": "livre",
+ "title": {
+  "fr": "Microbiologie 2 — Virologie générale",
+  "en": "Microbiology 2 — General virology",
+  "de": "Mikrobiologie 2 — Allgemeine Virologie"
+ },
+ "keypoints": [
+  {
+   "fr": "Virus : un seul acide nucléique, pas de ribosome, parasite intracellulaire obligatoire, multiplication par assemblage.",
+   "en": "Virus: one nucleic acid, no ribosomes, obligate intracellular parasite, multiplication by assembly.",
+   "de": "Virus: eine Nukleinsäure, keine Ribosomen, obligat intrazellulärer Parasit, Vermehrung durch Zusammenbau."
+  },
+  {
+   "fr": "Génome + capside = nucléocapside ; enveloppe lipidique facultative portant des glycoprotéines.",
+   "en": "Genome + capsid = nucleocapsid; optional lipid envelope carrying glycoproteins.",
+   "de": "Genom + Kapsid = Nukleokapsid; fakultative Lipidhülle mit Glykoproteinen."
+  },
+  {
+   "fr": "Enveloppé : fragile, contact rapproché, bourgeonnement. Nu : résistant, féco-oral, lyse.",
+   "en": "Enveloped: fragile, close contact, budding. Naked: resistant, faecal-oral, lysis.",
+   "de": "Behüllt: empfindlich, enger Kontakt, Knospung. Nackt: widerstandsfähig, fäkal-oral, Lyse."
+  },
+  {
+   "fr": "ARN + : sert d'ARN messager. ARN − : polymérase apportée dans le virion. Rétrovirus : transcriptase inverse et intégration.",
+   "en": "RNA +: acts as messenger RNA. RNA −: polymerase carried in the virion. Retrovirus: reverse transcriptase and integration.",
+   "de": "RNA +: dient als Boten-RNA. RNA −: Polymerase im Virion. Retrovirus: reverse Transkriptase und Integration."
+  },
+  {
+   "fr": "Cycle : attachement, pénétration, décapsidation, réplication, assemblage, libération.",
+   "en": "Cycle: attachment, entry, uncoating, replication, assembly, release.",
+   "de": "Zyklus: Anheftung, Eindringen, Uncoating, Replikation, Zusammenbau, Freisetzung."
+  },
+  {
+   "fr": "Le récepteur fixe le tropisme : VIH et CD4, grippe et acide sialique, SARS-CoV-2 et ACE2.",
+   "en": "The receptor sets the tropism: HIV and CD4, influenza and sialic acid, SARS-CoV-2 and ACE2.",
+   "de": "Der Rezeptor bestimmt den Tropismus: HIV und CD4, Influenza und Sialinsäure, SARS-CoV-2 und ACE2."
+  },
+  {
+   "fr": "VIH : transcriptase inverse, intégrase, protéase, dans cet ordre.",
+   "en": "HIV: reverse transcriptase, integrase, protease, in that order.",
+   "de": "HIV: reverse Transkriptase, Integrase, Protease, in dieser Reihenfolge."
+  },
+  {
+   "fr": "Infection aiguë, chronique, latente (herpès, zona) ou oncogène (papillomavirus, hépatites B et C).",
+   "en": "Acute, chronic, latent (herpes, shingles) or oncogenic infection (papillomavirus, hepatitis B and C).",
+   "de": "Akute, chronische, latente (Herpes, Gürtelrose) oder onkogene Infektion (Papillomavirus, Hepatitis B und C)."
+  },
+  {
+   "fr": "Diagnostic direct : PCR, antigène. Indirect : IgM récent, IgG ancien ou vacciné ; fenêtre sérologique.",
+   "en": "Direct diagnosis: PCR, antigen. Indirect: IgM recent, IgG old or vaccinated; window period.",
+   "de": "Direkter Nachweis: PCR, Antigen. Indirekt: IgM frisch, IgG alt oder geimpft; diagnostisches Fenster."
+  },
+  {
+   "fr": "Antibiotiques inefficaces. Antiviraux : aciclovir, antirétroviraux, oseltamivir. Vaccins vivants atténués, inactivés ou à ARN.",
+   "en": "Antibiotics ineffective. Antivirals: aciclovir, antiretrovirals, oseltamivir. Live attenuated, inactivated or RNA vaccines.",
+   "de": "Antibiotika unwirksam. Virostatika: Aciclovir, antiretrovirale Mittel, Oseltamivir. Attenuierte, inaktivierte oder RNA-Impfstoffe."
+  }
+ ],
+ "lesson": {
+  "file": "Compléments LASO — Microbiologie 2 — Virologie générale",
+  "title": {
+   "fr": "Microbiologie 2 — Virologie générale",
+   "en": "Microbiology 2 — General virology",
+   "de": "Mikrobiologie 2 — Allgemeine Virologie"
+  },
+  "intro": {
+   "fr": "Ce chapitre définit le virus et le distingue de la bactérie, décrit sa structure, les grandes familles de génomes, le cycle de multiplication avec l'exemple du VIH, les types d'infection, puis le diagnostic, les antiviraux et les vaccins. C'est un complément rédigé par LASO, sans document de cours correspondant.",
+   "en": "This chapter defines the virus and distinguishes it from the bacterium, describes its structure, the main families of genomes, the multiplication cycle with HIV as an example, the types of infection, then diagnosis, antivirals and vaccines. It is a supplement written by LASO, with no matching course document.",
+   "de": "Dieses Kapitel definiert das Virus und grenzt es vom Bakterium ab, beschreibt seinen Aufbau, die großen Genomfamilien, den Vermehrungszyklus am Beispiel von HIV, die Infektionsformen sowie Diagnostik, Virostatika und Impfstoffe. Es ist eine von LASO verfasste Ergänzung ohne entsprechendes Kursdokument."
+  },
+  "simple": [
+   {
+    "fr": "Un virus n'est pas vraiment vivant au sens habituel : c'est une clé USB dans une boîte. La clé contient un programme (son ADN ou son ARN), la boîte est faite de protéines. Seul, il ne fait rien. Il a besoin d'un ordinateur, une de tes cellules, pour être lu.",
+    "en": "A virus is not really alive in the usual sense: it is a USB stick in a box. The stick holds a program (its DNA or RNA), the box is made of proteins. Alone it does nothing. It needs a computer, one of your cells, to be read.",
+    "de": "Ein Virus ist im üblichen Sinn nicht wirklich lebendig: Es ist ein USB-Stick in einer Schachtel. Der Stick enthält ein Programm (seine DNA oder RNA), die Schachtel besteht aus Proteinen. Allein tut es nichts. Es braucht einen Computer, eine deiner Zellen, um gelesen zu werden."
+   },
+   {
+    "fr": "Une fois entré, le programme détourne la cellule : au lieu de faire son travail, elle se met à fabriquer des milliers de copies du virus, qui sortent infecter d'autres cellules. Chaque virus n'entre que dans les cellules qui ont la bonne serrure, ce qui explique que la grippe touche les voies respiratoires et le VIH certaines cellules de défense.",
+    "en": "Once inside, the program hijacks the cell: instead of doing its job it starts making thousands of copies of the virus, which leave to infect other cells. Each virus enters only cells with the right lock, which explains why influenza hits the airways and HIV certain defence cells.",
+    "de": "Einmal eingedrungen, kapert das Programm die Zelle: Statt ihre Arbeit zu tun, stellt sie Tausende Kopien des Virus her, die weitere Zellen infizieren. Jedes Virus gelangt nur in Zellen mit dem passenden Schloss; deshalb befällt die Grippe die Atemwege und HIV bestimmte Abwehrzellen."
+   },
+   {
+    "fr": "Comme le virus utilise notre propre machinerie, les antibiotiques n'ont aucune prise sur lui. On le combat avec des antiviraux qui bloquent ses rares outils personnels, et surtout avec des vaccins.",
+    "en": "As the virus uses our own machinery, antibiotics have no grip on it. It is fought with antivirals that block its few tools of its own, and above all with vaccines.",
+    "de": "Da das Virus unsere eigene Maschinerie nutzt, greifen Antibiotika bei ihm nicht. Man bekämpft es mit Virostatika, die seine wenigen eigenen Werkzeuge blockieren, und vor allem mit Impfstoffen."
+   }
+  ],
+  "sections": [
+   {
+    "title": {
+     "fr": "Qu'est-ce qu'un virus ?",
+     "en": "What is a virus?",
+     "de": "Was ist ein Virus?"
+    },
+    "blocks": [
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Ce chapitre est un complément rédigé par LASO à partir des connaissances classiques de première année (niveau PASS/LAS). Il ne vient d'aucun de tes documents de cours : si ton enseignant donne une définition ou un chiffre différent, c'est sa version qui compte à l'examen.",
+       "en": "This chapter is a supplement written by LASO from standard first-year knowledge (PASS/LAS level). It does not come from any of your course documents: if your teacher gives a different definition or figure, their version is the one that counts in the exam.",
+       "de": "Dieses Kapitel ist eine Ergänzung, die LASO aus dem Standardwissen des ersten Studienjahres (Niveau PASS/LAS) verfasst hat. Es stammt aus keinem deiner Kursdokumente: Wenn deine Lehrperson eine andere Definition oder Zahl nennt, zählt in der Prüfung ihre Fassung."
+      }
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Un virus n'est pas une cellule. C'est un paquet d'information génétique entouré de protéines, incapable de se multiplier seul. Il doit entrer dans une cellule vivante et détourner sa machinerie : c'est un parasite intracellulaire obligatoire.",
+       "en": "A virus is not a cell. It is a packet of genetic information surrounded by proteins, unable to multiply alone. It must enter a living cell and hijack its machinery: it is an obligate intracellular parasite.",
+       "de": "Ein Virus ist keine Zelle. Es ist ein Paket genetischer Information, umgeben von Proteinen, das sich nicht allein vermehren kann. Es muss in eine lebende Zelle eindringen und deren Maschinerie kapern: ein obligat intrazellulärer Parasit."
+      }
+     },
+     {
+      "t": "list",
+      "items": [
+       {
+        "fr": "Un seul type d'acide nucléique : ADN ou ARN, jamais les deux dans la particule.",
+        "en": "One type of nucleic acid only: DNA or RNA, never both in the particle.",
+        "de": "Nur eine Art Nukleinsäure: DNA oder RNA, nie beides im Partikel."
+       },
+       {
+        "fr": "Il se reproduit uniquement à partir de son génome, par assemblage de pièces fabriquées par la cellule, et non par division.",
+        "en": "It reproduces only from its genome, by assembly of parts made by the cell, not by division.",
+        "de": "Es vermehrt sich nur ausgehend von seinem Genom, durch Zusammenbau von Teilen, die die Zelle herstellt, nicht durch Teilung."
+       },
+       {
+        "fr": "Il n'a ni ribosome ni métabolisme producteur d'énergie.",
+        "en": "It has no ribosomes and no energy-producing metabolism.",
+        "de": "Es hat weder Ribosomen noch einen energieliefernden Stoffwechsel."
+       },
+       {
+        "fr": "C'est un parasite intracellulaire obligatoire.",
+        "en": "It is an obligate intracellular parasite.",
+        "de": "Es ist ein obligat intrazellulärer Parasit."
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Virus",
+        "en": "Virus",
+        "de": "Virus"
+       },
+       {
+        "fr": "Bactérie",
+        "en": "Bacterium",
+        "de": "Bakterium"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Taille",
+         "en": "Size",
+         "de": "Größe"
+        },
+        {
+         "fr": "20 à 300 nm : invisible au microscope optique",
+         "en": "20 to 300 nm: invisible under the light microscope",
+         "de": "20 bis 300 nm: im Lichtmikroskop unsichtbar"
+        },
+        {
+         "fr": "Environ 1 µm : visible au microscope optique",
+         "en": "About 1 µm: visible under the light microscope",
+         "de": "Etwa 1 µm: im Lichtmikroskop sichtbar"
+        }
+       ],
+       [
+        {
+         "fr": "Acides nucléiques",
+         "en": "Nucleic acids",
+         "de": "Nukleinsäuren"
+        },
+        {
+         "fr": "ADN ou ARN",
+         "en": "DNA or RNA",
+         "de": "DNA oder RNA"
+        },
+        {
+         "fr": "ADN et ARN",
+         "en": "DNA and RNA",
+         "de": "DNA und RNA"
+        }
+       ],
+       [
+        {
+         "fr": "Ribosomes",
+         "en": "Ribosomes",
+         "de": "Ribosomen"
+        },
+        {
+         "fr": "Aucun",
+         "en": "None",
+         "de": "Keine"
+        },
+        {
+         "fr": "70S",
+         "en": "70S",
+         "de": "70S"
+        }
+       ],
+       [
+        {
+         "fr": "Multiplication",
+         "en": "Multiplication",
+         "de": "Vermehrung"
+        },
+        {
+         "fr": "Par assemblage, dans une cellule hôte",
+         "en": "By assembly, inside a host cell",
+         "de": "Durch Zusammenbau, in einer Wirtszelle"
+        },
+        {
+         "fr": "Par scissiparité, souvent en milieu inerte",
+         "en": "By binary fission, often in an inert medium",
+         "de": "Durch Zweiteilung, oft auf unbelebtem Medium"
+        }
+       ],
+       [
+        {
+         "fr": "Antibiotiques",
+         "en": "Antibiotics",
+         "de": "Antibiotika"
+        },
+        {
+         "fr": "Inefficaces",
+         "en": "Ineffective",
+         "de": "Unwirksam"
+        },
+        {
+         "fr": "Efficaces",
+         "en": "Effective",
+         "de": "Wirksam"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "scale",
+      "title": {
+       "fr": "Tailles comparées",
+       "en": "Sizes compared",
+       "de": "Größenvergleich"
+      },
+      "items": [
+       {
+        "label": {
+         "fr": "Petit virus (poliovirus)",
+         "en": "Small virus (poliovirus)",
+         "de": "Kleines Virus (Poliovirus)"
+        },
+        "value": 30,
+        "unit": "nm"
+       },
+       {
+        "label": {
+         "fr": "Virus de la grippe, VIH",
+         "en": "Influenza virus, HIV",
+         "de": "Influenzavirus, HIV"
+        },
+        "value": 100,
+        "unit": "nm"
+       },
+       {
+        "label": {
+         "fr": "Bactérie",
+         "en": "Bacterium",
+         "de": "Bakterium"
+        },
+        "value": 1000,
+        "unit": "nm"
+       },
+       {
+        "label": {
+         "fr": "Globule rouge",
+         "en": "Red blood cell",
+         "de": "Erythrozyt"
+        },
+        "value": 7000,
+        "unit": "nm"
+       }
+      ],
+      "log": true
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "La particule virale complète, telle qu'elle circule hors de la cellule, s'appelle le virion.",
+       "en": "The complete viral particle, as it travels outside the cell, is called the virion.",
+       "de": "Das vollständige Viruspartikel, wie es außerhalb der Zelle vorkommt, heißt Virion."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "La structure d'un virus",
+     "en": "The structure of a virus",
+     "de": "Der Aufbau eines Virus"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Tout virus possède un génome et une coque de protéines qui le protège, la capside. L'ensemble forme la nucléocapside. La capside est faite de la répétition de quelques protéines identiques, ce qui économise de l'information génétique. Elle a deux formes principales : icosaédrique (un solide à 20 faces) ou hélicoïdale (un tube en spirale).",
+       "en": "Every virus has a genome and a protective protein shell, the capsid. Together they form the nucleocapsid. The capsid is built by repeating a few identical proteins, which saves genetic information. It has two main shapes: icosahedral (a 20-faced solid) or helical (a spiral tube).",
+       "de": "Jedes Virus besitzt ein Genom und eine schützende Proteinhülle, das Kapsid. Zusammen bilden sie das Nukleokapsid. Das Kapsid besteht aus der Wiederholung weniger gleicher Proteine, was genetische Information spart. Es hat zwei Hauptformen: ikosaedrisch (ein Körper mit 20 Flächen) oder helikal (eine spiralige Röhre)."
+      }
+     },
+     {
+      "t": "svg",
+      "title": {
+       "fr": "Virus nu et virus enveloppé",
+       "en": "Naked and enveloped virus",
+       "de": "Nacktes und behülltes Virus"
+      },
+      "svg": "<svg viewBox=\"0 0 600 300\" xmlns=\"http://www.w3.org/2000/svg\"><polygon class=\"f1\" points=\"140,70 200,105 200,175 140,210 80,175 80,105\"/><path class=\"s\" d=\"M115 125q25 -25 50 0q-25 25 -50 25q25 0 50 25\" stroke-width=\"2\"/><circle class=\"f2\" cx=\"440\" cy=\"140\" r=\"95\"/><polygon class=\"f1\" points=\"440,80 492,110 492,170 440,200 388,170 388,110\"/><path class=\"s\" d=\"M418 128q22 -22 44 0q-22 22 -44 22q22 0 44 22\" stroke-width=\"2\"/><path class=\"s\" d=\"M440 45V25M507 73L521 59M535 140H555M507 207L521 221M440 235V255M373 207L359 221M345 140H325M373 73L359 59\" stroke-width=\"3\"/><text class=\"t\" x=\"140\" y=\"32\" text-anchor=\"middle\" font-size=\"15\" data-k=\"nu\"></text><text class=\"t\" x=\"440\" y=\"16\" text-anchor=\"middle\" font-size=\"15\" data-k=\"env\"></text><line class=\"s\" x1=\"200\" y1=\"110\" x2=\"236\" y2=\"92\"/><text class=\"tm\" x=\"240\" y=\"90\" font-size=\"12\" data-k=\"cap\"></text><line class=\"s\" x1=\"140\" y1=\"168\" x2=\"140\" y2=\"232\"/><text class=\"tm\" x=\"140\" y=\"248\" text-anchor=\"middle\" font-size=\"12\" data-k=\"gen\"></text><line class=\"s\" x1=\"500\" y1=\"215\" x2=\"530\" y2=\"262\"/><text class=\"tm\" x=\"470\" y=\"282\" font-size=\"12\" data-k=\"enve\"></text><line class=\"s\" x1=\"362\" y1=\"218\" x2=\"318\" y2=\"262\"/><text class=\"tm\" x=\"300\" y=\"278\" text-anchor=\"middle\" font-size=\"12\" data-k=\"gp\"></text></svg>",
+      "labels": {
+       "nu": {
+        "fr": "Virus nu",
+        "en": "Naked virus",
+        "de": "Nacktes Virus"
+       },
+       "env": {
+        "fr": "Virus enveloppé",
+        "en": "Enveloped virus",
+        "de": "Behülltes Virus"
+       },
+       "cap": {
+        "fr": "Capside",
+        "en": "Capsid",
+        "de": "Kapsid"
+       },
+       "gen": {
+        "fr": "Génome (ADN ou ARN)",
+        "en": "Genome (DNA or RNA)",
+        "de": "Genom (DNA oder RNA)"
+       },
+       "enve": {
+        "fr": "Enveloppe lipidique",
+        "en": "Lipid envelope",
+        "de": "Lipidhülle"
+       },
+       "gp": {
+        "fr": "Glycoprotéines",
+        "en": "Glycoproteins",
+        "de": "Glykoproteine"
+       }
+      },
+      "caption": {
+       "fr": "Génome + capside = nucléocapside. L'enveloppe, quand elle existe, vient d'une membrane de la cellule infectée et porte des glycoprotéines virales.",
+       "en": "Genome + capsid = nucleocapsid. The envelope, when present, comes from a membrane of the infected cell and carries viral glycoproteins.",
+       "de": "Genom + Kapsid = Nukleokapsid. Die Hülle, sofern vorhanden, stammt von einer Membran der infizierten Zelle und trägt virale Glykoproteine."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Critère",
+        "en": "Criterion",
+        "de": "Kriterium"
+       },
+       {
+        "fr": "Virus nu",
+        "en": "Naked virus",
+        "de": "Nacktes Virus"
+       },
+       {
+        "fr": "Virus enveloppé",
+        "en": "Enveloped virus",
+        "de": "Behülltes Virus"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Couche externe",
+         "en": "Outer layer",
+         "de": "Äußere Schicht"
+        },
+        {
+         "fr": "Capside protéique",
+         "en": "Protein capsid",
+         "de": "Proteinkapsid"
+        },
+        {
+         "fr": "Enveloppe lipidique portant des glycoprotéines",
+         "en": "Lipid envelope carrying glycoproteins",
+         "de": "Lipidhülle mit Glykoproteinen"
+        }
+       ],
+       [
+        {
+         "fr": "Résistance dans le milieu extérieur",
+         "en": "Resistance in the environment",
+         "de": "Beständigkeit in der Umwelt"
+        },
+        {
+         "fr": "Résistant",
+         "en": "Resistant",
+         "de": "Widerstandsfähig"
+        },
+        {
+         "fr": "Fragile : détruit par l'alcool, les détergents, la dessiccation",
+         "en": "Fragile: destroyed by alcohol, detergents, drying",
+         "de": "Empfindlich: zerstört durch Alkohol, Detergenzien, Austrocknung"
+        }
+       ],
+       [
+        {
+         "fr": "Transmission typique",
+         "en": "Typical transmission",
+         "de": "Typische Übertragung"
+        },
+        {
+         "fr": "Féco-orale, eau, surfaces",
+         "en": "Faecal-oral, water, surfaces",
+         "de": "Fäkal-oral, Wasser, Oberflächen"
+        },
+        {
+         "fr": "Contact rapproché : respiratoire, sexuelle, sanguine",
+         "en": "Close contact: respiratory, sexual, blood",
+         "de": "Enger Kontakt: Atemwege, sexuell, Blut"
+        }
+       ],
+       [
+        {
+         "fr": "Sortie de la cellule",
+         "en": "Exit from the cell",
+         "de": "Austritt aus der Zelle"
+        },
+        {
+         "fr": "Lyse de la cellule",
+         "en": "Lysis of the cell",
+         "de": "Lyse der Zelle"
+        },
+        {
+         "fr": "Bourgeonnement",
+         "en": "Budding",
+         "de": "Knospung"
+        }
+       ],
+       [
+        {
+         "fr": "Exemples",
+         "en": "Examples",
+         "de": "Beispiele"
+        },
+        {
+         "fr": "Poliovirus, rotavirus, virus de l'hépatite A, papillomavirus, adénovirus",
+         "en": "Poliovirus, rotavirus, hepatitis A virus, papillomavirus, adenovirus",
+         "de": "Poliovirus, Rotavirus, Hepatitis-A-Virus, Papillomavirus, Adenovirus"
+        },
+        {
+         "fr": "VIH, grippe, herpès, hépatites B et C, coronavirus",
+         "en": "HIV, influenza, herpes, hepatitis B and C, coronavirus",
+         "de": "HIV, Influenza, Herpes, Hepatitis B und C, Coronavirus"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "L'enveloppe ne rend pas le virus plus solide, au contraire : c'est une fine pellicule de graisse. Sans elle, le virus enveloppé perd ses glycoprotéines d'attache et n'est plus infectieux. C'est pourquoi le savon et le gel hydroalcoolique sont si efficaces contre la grippe ou les coronavirus.",
+       "en": "The envelope does not make the virus tougher, quite the opposite: it is a thin film of fat. Without it the enveloped virus loses its attachment glycoproteins and is no longer infectious. That is why soap and alcohol gel are so effective against influenza or coronaviruses.",
+       "de": "Die Hülle macht das Virus nicht robuster, im Gegenteil: Sie ist ein dünner Fettfilm. Ohne sie verliert das behüllte Virus seine Anheftungsglykoproteine und ist nicht mehr infektiös. Deshalb wirken Seife und alkoholisches Händegel so gut gegen Influenza oder Coronaviren."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Classer les virus selon leur génome",
+     "en": "Classifying viruses by their genome",
+     "de": "Viren nach ihrem Genom einteilen"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Le génome d'un virus peut être de l'ADN ou de l'ARN, à simple ou double brin. Ce choix décide de tout le cycle, car la cellule ne sait faire qu'une chose : lire un ARN messager pour fabriquer des protéines. La question clé est donc : comment ce virus obtient-il ses ARN messagers ?",
+       "en": "A virus's genome can be DNA or RNA, single- or double-stranded. This decides the whole cycle, because the cell can do only one thing: read a messenger RNA to make proteins. The key question is therefore: how does this virus obtain its messenger RNAs?",
+       "de": "Das Genom eines Virus kann DNA oder RNA sein, einzel- oder doppelsträngig. Das bestimmt den ganzen Zyklus, denn die Zelle kann nur eines: eine Boten-RNA lesen, um Proteine herzustellen. Die Kernfrage lautet daher: Wie gelangt dieses Virus zu seinen Boten-RNAs?"
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Génome",
+        "en": "Genome",
+        "de": "Genom"
+       },
+       {
+        "fr": "Comment naît l'ARN messager",
+        "en": "How messenger RNA arises",
+        "de": "Wie die Boten-RNA entsteht"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "ADN double brin",
+         "en": "Double-stranded DNA",
+         "de": "Doppelsträngige DNA"
+        },
+        {
+         "fr": "Transcrit comme un gène cellulaire, le plus souvent dans le noyau",
+         "en": "Transcribed like a cellular gene, usually in the nucleus",
+         "de": "Wie ein Zellgen transkribiert, meist im Zellkern"
+        },
+        {
+         "fr": "Herpèsvirus, adénovirus, papillomavirus",
+         "en": "Herpesviruses, adenovirus, papillomavirus",
+         "de": "Herpesviren, Adenovirus, Papillomavirus"
+        }
+       ],
+       [
+        {
+         "fr": "ARN de polarité positive (ARN +)",
+         "en": "Positive-sense RNA (RNA +)",
+         "de": "RNA positiver Polarität (RNA +)"
+        },
+        {
+         "fr": "Le génome sert directement d'ARN messager",
+         "en": "The genome serves directly as messenger RNA",
+         "de": "Das Genom dient direkt als Boten-RNA"
+        },
+        {
+         "fr": "Poliovirus, virus de l'hépatite C, coronavirus",
+         "en": "Poliovirus, hepatitis C virus, coronavirus",
+         "de": "Poliovirus, Hepatitis-C-Virus, Coronavirus"
+        }
+       ],
+       [
+        {
+         "fr": "ARN de polarité négative (ARN −)",
+         "en": "Negative-sense RNA (RNA −)",
+         "de": "RNA negativer Polarität (RNA −)"
+        },
+        {
+         "fr": "Le génome doit d'abord être recopié en ARN + par une ARN polymérase apportée dans le virion",
+         "en": "The genome must first be copied into RNA + by an RNA polymerase carried in the virion",
+         "de": "Das Genom muss zuerst von einer im Virion mitgebrachten RNA-Polymerase in RNA + umgeschrieben werden"
+        },
+        {
+         "fr": "Grippe, rougeole, rage",
+         "en": "Influenza, measles, rabies",
+         "de": "Influenza, Masern, Tollwut"
+        }
+       ],
+       [
+        {
+         "fr": "Rétrovirus (ARN + avec passage par l'ADN)",
+         "en": "Retrovirus (RNA + via DNA)",
+         "de": "Retrovirus (RNA + über DNA)"
+        },
+        {
+         "fr": "La transcriptase inverse recopie l'ARN en ADN, qui s'intègre dans le génome de la cellule",
+         "en": "Reverse transcriptase copies RNA into DNA, which integrates into the cell's genome",
+         "de": "Die reverse Transkriptase schreibt RNA in DNA um, die sich ins Zellgenom integriert"
+        },
+        {
+         "fr": "VIH",
+         "en": "HIV",
+         "de": "HIV"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Les grandes familles de génomes viraux",
+       "en": "The main families of viral genomes",
+       "de": "Die großen Familien viraler Genome"
+      },
+      "root": {
+       "fr": "Génome viral",
+       "en": "Viral genome",
+       "de": "Virales Genom"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "ADN",
+         "en": "DNA",
+         "de": "DNA"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Herpèsvirus, papillomavirus",
+           "en": "Herpesviruses, papillomavirus",
+           "de": "Herpesviren, Papillomavirus"
+          }
+         },
+         {
+          "label": {
+           "fr": "Hépatite B (avec une étape de transcription inverse)",
+           "en": "Hepatitis B (with a reverse transcription step)",
+           "de": "Hepatitis B (mit einem Schritt reverser Transkription)"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "ARN",
+         "en": "RNA",
+         "de": "RNA"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "ARN + : poliovirus, hépatite C",
+           "en": "RNA +: poliovirus, hepatitis C",
+           "de": "RNA +: Poliovirus, Hepatitis C"
+          }
+         },
+         {
+          "label": {
+           "fr": "ARN − : grippe, rougeole",
+           "en": "RNA −: influenza, measles",
+           "de": "RNA −: Influenza, Masern"
+          }
+         },
+         {
+          "label": {
+           "fr": "Rétrovirus : VIH",
+           "en": "Retrovirus: HIV",
+           "de": "Retrovirus: HIV"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "Nos cellules n'ont pas d'enzyme capable de recopier de l'ARN en ARN, ni de l'ARN en ADN. Un virus à ARN doit donc coder sa propre polymérase : ARN polymérase ARN-dépendante pour la plupart, transcriptase inverse pour les rétrovirus. Ces enzymes font beaucoup d'erreurs, d'où la grande variabilité de ces virus.",
+       "en": "Our cells have no enzyme able to copy RNA into RNA, nor RNA into DNA. An RNA virus must therefore encode its own polymerase: RNA-dependent RNA polymerase for most, reverse transcriptase for retroviruses. These enzymes make many errors, hence the great variability of these viruses.",
+       "de": "Unsere Zellen besitzen kein Enzym, das RNA in RNA oder RNA in DNA umschreibt. Ein RNA-Virus muss daher seine eigene Polymerase codieren: RNA-abhängige RNA-Polymerase bei den meisten, reverse Transkriptase bei Retroviren. Diese Enzyme machen viele Fehler, daher die große Variabilität dieser Viren."
+      }
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "ARN + ne veut pas dire « double brin » : il signifie que le brin a le même sens qu'un ARN messager et peut être traduit tel quel.",
+       "en": "RNA + does not mean 'double-stranded': it means the strand has the same sense as a messenger RNA and can be translated as it is.",
+       "de": "RNA + bedeutet nicht „doppelsträngig“: Der Strang hat denselben Sinn wie eine Boten-RNA und kann unverändert translatiert werden."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Le cycle de multiplication",
+     "en": "The multiplication cycle",
+     "de": "Der Vermehrungszyklus"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Quel que soit le virus, la multiplication suit les mêmes grandes étapes. Elle commence par une rencontre très précise : une protéine de surface du virus reconnaît un récepteur à la surface de la cellule, comme une clé et sa serrure. Seules les cellules qui portent ce récepteur peuvent être infectées : c'est ce qui définit le tropisme du virus.",
+       "en": "Whatever the virus, multiplication follows the same main steps. It starts with a very precise meeting: a surface protein of the virus recognises a receptor on the cell surface, like a key and its lock. Only cells carrying this receptor can be infected: this defines the tropism of the virus.",
+       "de": "Bei jedem Virus folgt die Vermehrung denselben Hauptschritten. Sie beginnt mit einer sehr genauen Begegnung: Ein Oberflächenprotein des Virus erkennt einen Rezeptor auf der Zelloberfläche, wie Schlüssel und Schloss. Nur Zellen mit diesem Rezeptor können infiziert werden: Das bestimmt den Tropismus des Virus."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Les étapes du cycle viral",
+       "en": "Steps of the viral cycle",
+       "de": "Schritte des Viruszyklus"
+      },
+      "steps": [
+       {
+        "fr": "Attachement : le virus se fixe à son récepteur",
+        "en": "Attachment: the virus binds its receptor",
+        "de": "Anheftung: Das Virus bindet an seinen Rezeptor"
+       },
+       {
+        "fr": "Pénétration : fusion de l'enveloppe avec la membrane, ou endocytose",
+        "en": "Entry: fusion of the envelope with the membrane, or endocytosis",
+        "de": "Eindringen: Fusion der Hülle mit der Membran oder Endozytose"
+       },
+       {
+        "fr": "Décapsidation : le génome est libéré dans la cellule",
+        "en": "Uncoating: the genome is released into the cell",
+        "de": "Uncoating: Das Genom wird in der Zelle freigesetzt"
+       },
+       {
+        "fr": "Réplication du génome et synthèse des protéines virales par les ribosomes de la cellule",
+        "en": "Genome replication and synthesis of viral proteins by the cell's ribosomes",
+        "de": "Genomreplikation und Synthese viraler Proteine durch die Ribosomen der Zelle"
+       },
+       {
+        "fr": "Assemblage des nouvelles particules",
+        "en": "Assembly of new particles",
+        "de": "Zusammenbau neuer Partikel"
+       },
+       {
+        "fr": "Libération : bourgeonnement (virus enveloppés) ou lyse (virus nus)",
+        "en": "Release: budding (enveloped viruses) or lysis (naked viruses)",
+        "de": "Freisetzung: Knospung (behüllte Viren) oder Lyse (nackte Viren)"
+       }
+      ]
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Virus",
+        "en": "Virus",
+        "de": "Virus"
+       },
+       {
+        "fr": "Récepteur",
+        "en": "Receptor",
+        "de": "Rezeptor"
+       },
+       {
+        "fr": "Cellules infectées",
+        "en": "Cells infected",
+        "de": "Infizierte Zellen"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "VIH",
+         "en": "HIV",
+         "de": "HIV"
+        },
+        {
+         "fr": "CD4, avec un corécepteur CCR5 ou CXCR4",
+         "en": "CD4, with a co-receptor CCR5 or CXCR4",
+         "de": "CD4, mit einem Korezeptor CCR5 oder CXCR4"
+        },
+        {
+         "fr": "Lymphocytes T CD4, macrophages",
+         "en": "CD4 T lymphocytes, macrophages",
+         "de": "CD4-T-Lymphozyten, Makrophagen"
+        }
+       ],
+       [
+        {
+         "fr": "Grippe",
+         "en": "Influenza",
+         "de": "Influenza"
+        },
+        {
+         "fr": "Acide sialique, reconnu par l'hémagglutinine",
+         "en": "Sialic acid, recognised by haemagglutinin",
+         "de": "Sialinsäure, erkannt vom Hämagglutinin"
+        },
+        {
+         "fr": "Cellules de l'épithélium respiratoire",
+         "en": "Respiratory epithelial cells",
+         "de": "Zellen des Atemwegsepithels"
+        }
+       ],
+       [
+        {
+         "fr": "SARS-CoV-2",
+         "en": "SARS-CoV-2",
+         "de": "SARS-CoV-2"
+        },
+        {
+         "fr": "ACE2, reconnu par la protéine Spike",
+         "en": "ACE2, recognised by the Spike protein",
+         "de": "ACE2, erkannt vom Spike-Protein"
+        },
+        {
+         "fr": "Cellules respiratoires, entre autres",
+         "en": "Respiratory cells, among others",
+         "de": "Unter anderem Zellen der Atemwege"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Le cycle du VIH, un rétrovirus",
+       "en": "The cycle of HIV, a retrovirus",
+       "de": "Der Zyklus von HIV, einem Retrovirus"
+      },
+      "steps": [
+       {
+        "fr": "La gp120 se fixe au CD4 puis au corécepteur ; la gp41 fait fusionner les membranes",
+        "en": "gp120 binds CD4 then the co-receptor; gp41 fuses the membranes",
+        "de": "gp120 bindet an CD4 und dann an den Korezeptor; gp41 lässt die Membranen verschmelzen"
+       },
+       {
+        "fr": "La transcriptase inverse recopie l'ARN viral en ADN",
+        "en": "Reverse transcriptase copies the viral RNA into DNA",
+        "de": "Die reverse Transkriptase schreibt die virale RNA in DNA um"
+       },
+       {
+        "fr": "L'intégrase insère cet ADN dans un chromosome de la cellule : c'est le provirus",
+        "en": "Integrase inserts this DNA into a chromosome of the cell: the provirus",
+        "de": "Die Integrase baut diese DNA in ein Chromosom der Zelle ein: das Provirus"
+       },
+       {
+        "fr": "La cellule transcrit le provirus : ARN génomiques et ARN messagers viraux",
+        "en": "The cell transcribes the provirus: genomic RNAs and viral messenger RNAs",
+        "de": "Die Zelle transkribiert das Provirus: genomische RNAs und virale Boten-RNAs"
+       },
+       {
+        "fr": "Les particules bourgeonnent ; la protéase virale découpe les protéines et rend le virus infectieux",
+        "en": "Particles bud; the viral protease cleaves the proteins and makes the virus infectious",
+        "de": "Die Partikel knospen; die virale Protease spaltet die Proteine und macht das Virus infektiös"
+       }
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "exam",
+      "text": {
+       "fr": "Trois enzymes du VIH, trois cibles de médicaments : transcriptase inverse, intégrase, protéase. Les retenir dans l'ordre du cycle.",
+       "en": "Three HIV enzymes, three drug targets: reverse transcriptase, integrase, protease. Remember them in the order of the cycle.",
+       "de": "Drei HIV-Enzyme, drei Arzneimittelziele: reverse Transkriptase, Integrase, Protease. In der Reihenfolge des Zyklus merken."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Les types d'infection virale",
+     "en": "Types of viral infection",
+     "de": "Formen der Virusinfektion"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Une infection virale ne se termine pas toujours de la même façon. Tout dépend de l'équilibre entre le virus et les défenses, et de la capacité du virus à se cacher.",
+       "en": "A viral infection does not always end the same way. It all depends on the balance between the virus and the defences, and on the virus's ability to hide.",
+       "de": "Eine Virusinfektion endet nicht immer gleich. Alles hängt vom Gleichgewicht zwischen Virus und Abwehr ab und von der Fähigkeit des Virus, sich zu verstecken."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Type",
+        "en": "Type",
+        "de": "Form"
+       },
+       {
+        "fr": "Ce qui se passe",
+        "en": "What happens",
+        "de": "Was geschieht"
+       },
+       {
+        "fr": "Exemples",
+        "en": "Examples",
+        "de": "Beispiele"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Aiguë",
+         "en": "Acute",
+         "de": "Akut"
+        },
+        {
+         "fr": "Le virus se multiplie puis est éliminé en quelques jours ou semaines",
+         "en": "The virus multiplies then is cleared within days or weeks",
+         "de": "Das Virus vermehrt sich und wird in Tagen oder Wochen eliminiert"
+        },
+        {
+         "fr": "Grippe, rougeole, hépatite A",
+         "en": "Influenza, measles, hepatitis A",
+         "de": "Influenza, Masern, Hepatitis A"
+        }
+       ],
+       [
+        {
+         "fr": "Chronique (persistante)",
+         "en": "Chronic (persistent)",
+         "de": "Chronisch (persistierend)"
+        },
+        {
+         "fr": "Le virus continue de se multiplier pendant des années",
+         "en": "The virus keeps multiplying for years",
+         "de": "Das Virus vermehrt sich über Jahre weiter"
+        },
+        {
+         "fr": "Hépatites B et C, VIH",
+         "en": "Hepatitis B and C, HIV",
+         "de": "Hepatitis B und C, HIV"
+        }
+       ],
+       [
+        {
+         "fr": "Latente",
+         "en": "Latent",
+         "de": "Latent"
+        },
+        {
+         "fr": "Le génome viral reste silencieux dans certaines cellules, sans produire de virus, puis peut se réactiver",
+         "en": "The viral genome stays silent in certain cells, producing no virus, then may reactivate",
+         "de": "Das Virusgenom bleibt in bestimmten Zellen stumm, ohne Viren zu bilden, und kann reaktivieren"
+        },
+        {
+         "fr": "Herpès (bouton de fièvre), varicelle puis zona",
+         "en": "Herpes (cold sore), chickenpox then shingles",
+         "de": "Herpes (Lippenbläschen), Windpocken, später Gürtelrose"
+        }
+       ],
+       [
+        {
+         "fr": "Transformante (oncogène)",
+         "en": "Transforming (oncogenic)",
+         "de": "Transformierend (onkogen)"
+        },
+        {
+         "fr": "Le virus favorise un cancer",
+         "en": "The virus promotes cancer",
+         "de": "Das Virus begünstigt Krebs"
+        },
+        {
+         "fr": "Papillomavirus : cancer du col de l'utérus ; hépatites B et C : cancer du foie ; virus d'Epstein-Barr : certains lymphomes",
+         "en": "Papillomavirus: cervical cancer; hepatitis B and C: liver cancer; Epstein-Barr virus: some lymphomas",
+         "de": "Papillomavirus: Zervixkarzinom; Hepatitis B und C: Leberkrebs; Epstein-Barr-Virus: manche Lymphome"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Latent ne veut pas dire chronique. Dans l'infection chronique, on trouve du virus en permanence. Dans la latence, le virus ne se multiplie pas : il est caché, par exemple dans des neurones pour l'herpès.",
+       "en": "Latent does not mean chronic. In chronic infection, virus is found all the time. In latency the virus does not multiply: it is hidden, for example in neurons for herpes.",
+       "de": "Latent heißt nicht chronisch. Bei chronischer Infektion findet man ständig Virus. In der Latenz vermehrt sich das Virus nicht: Es ist versteckt, bei Herpes zum Beispiel in Neuronen."
+      }
+     },
+     {
+      "t": "flow",
+      "title": {
+       "fr": "Varicelle et zona : un même virus",
+       "en": "Chickenpox and shingles: one virus",
+       "de": "Windpocken und Gürtelrose: ein Virus"
+      },
+      "steps": [
+       {
+        "fr": "Première infection dans l'enfance : varicelle",
+        "en": "First infection in childhood: chickenpox",
+        "de": "Erstinfektion in der Kindheit: Windpocken"
+       },
+       {
+        "fr": "Le virus reste latent dans les ganglions nerveux sensitifs",
+        "en": "The virus stays latent in sensory nerve ganglia",
+        "de": "Das Virus bleibt latent in sensiblen Nervenganglien"
+       },
+       {
+        "fr": "Des années plus tard, baisse de l'immunité : réactivation",
+        "en": "Years later, immunity falls: reactivation",
+        "de": "Jahre später sinkt die Immunität: Reaktivierung"
+       },
+       {
+        "fr": "Zona : éruption douloureuse limitée au territoire d'un nerf",
+        "en": "Shingles: painful rash limited to the territory of one nerve",
+        "de": "Gürtelrose: schmerzhafter Ausschlag, begrenzt auf das Gebiet eines Nervs"
+       }
+      ]
+     },
+     {
+      "t": "p",
+      "text": {
+       "fr": "Les bactériophages sont des virus qui infectent les bactéries. Dans le cycle lytique, le phage se multiplie et fait éclater la bactérie. Dans le cycle lysogénique, son ADN s'intègre au chromosome bactérien et se transmet silencieusement aux bactéries filles, avant de se réveiller un jour.",
+       "en": "Bacteriophages are viruses that infect bacteria. In the lytic cycle the phage multiplies and bursts the bacterium. In the lysogenic cycle its DNA integrates into the bacterial chromosome and is passed silently to daughter bacteria, before waking up one day.",
+       "de": "Bakteriophagen sind Viren, die Bakterien infizieren. Im lytischen Zyklus vermehrt sich der Phage und lässt das Bakterium platzen. Im lysogenen Zyklus integriert sich seine DNA ins Bakterienchromosom und wird still an die Tochterbakterien weitergegeben, bis sie eines Tages erwacht."
+      }
+     }
+    ]
+   },
+   {
+    "title": {
+     "fr": "Diagnostic, antiviraux et vaccins",
+     "en": "Diagnosis, antivirals and vaccines",
+     "de": "Diagnostik, Virostatika und Impfstoffe"
+    },
+    "blocks": [
+     {
+      "t": "p",
+      "text": {
+       "fr": "Pour prouver une infection virale, on peut chercher le virus lui-même (diagnostic direct) ou la trace qu'il a laissée dans le système immunitaire, les anticorps (diagnostic indirect, ou sérologie).",
+       "en": "To prove a viral infection you can look for the virus itself (direct diagnosis) or for the trace it left in the immune system, antibodies (indirect diagnosis, or serology).",
+       "de": "Um eine Virusinfektion nachzuweisen, sucht man entweder das Virus selbst (direkter Nachweis) oder die Spur, die es im Immunsystem hinterlassen hat, die Antikörper (indirekter Nachweis, Serologie)."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Méthode",
+        "en": "Method",
+        "de": "Methode"
+       },
+       {
+        "fr": "Ce que l'on cherche",
+        "en": "What is looked for",
+        "de": "Was gesucht wird"
+       },
+       {
+        "fr": "Interprétation",
+        "en": "Interpretation",
+        "de": "Deutung"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "PCR (ou RT-PCR pour un virus à ARN)",
+         "en": "PCR (or RT-PCR for an RNA virus)",
+         "de": "PCR (oder RT-PCR bei RNA-Viren)"
+        },
+        {
+         "fr": "Le génome viral",
+         "en": "The viral genome",
+         "de": "Das Virusgenom"
+        },
+        {
+         "fr": "Virus présent ; la quantité s'appelle la charge virale",
+         "en": "Virus present; the amount is called the viral load",
+         "de": "Virus vorhanden; die Menge heißt Viruslast"
+        }
+       ],
+       [
+        {
+         "fr": "Recherche d'antigène",
+         "en": "Antigen detection",
+         "de": "Antigennachweis"
+        },
+        {
+         "fr": "Une protéine virale",
+         "en": "A viral protein",
+         "de": "Ein Virusprotein"
+        },
+        {
+         "fr": "Virus présent ; rapide mais moins sensible",
+         "en": "Virus present; quick but less sensitive",
+         "de": "Virus vorhanden; schnell, aber weniger empfindlich"
+        }
+       ],
+       [
+        {
+         "fr": "Sérologie : IgM",
+         "en": "Serology: IgM",
+         "de": "Serologie: IgM"
+        },
+        {
+         "fr": "Anticorps apparus en premier",
+         "en": "Antibodies that appear first",
+         "de": "Zuerst gebildete Antikörper"
+        },
+        {
+         "fr": "Infection récente",
+         "en": "Recent infection",
+         "de": "Frische Infektion"
+        }
+       ],
+       [
+        {
+         "fr": "Sérologie : IgG",
+         "en": "Serology: IgG",
+         "de": "Serologie: IgG"
+        },
+        {
+         "fr": "Anticorps durables",
+         "en": "Long-lasting antibodies",
+         "de": "Langlebige Antikörper"
+        },
+        {
+         "fr": "Infection ancienne ou vaccination : immunité",
+         "en": "Past infection or vaccination: immunity",
+         "de": "Zurückliegende Infektion oder Impfung: Immunität"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "trap",
+      "text": {
+       "fr": "Juste après la contamination, les anticorps ne sont pas encore là : la sérologie est négative alors que le sujet est infecté et contagieux. C'est la fenêtre sérologique. Seul le diagnostic direct est alors positif.",
+       "en": "Just after infection, antibodies are not there yet: serology is negative although the person is infected and contagious. This is the window period. Only direct diagnosis is positive then.",
+       "de": "Kurz nach der Ansteckung sind noch keine Antikörper da: Die Serologie ist negativ, obwohl die Person infiziert und ansteckend ist. Das ist das diagnostische Fenster. Nur der direkte Nachweis ist dann positiv."
+      }
+     },
+     {
+      "t": "table",
+      "head": [
+       {
+        "fr": "Médicament",
+        "en": "Drug",
+        "de": "Arzneistoff"
+       },
+       {
+        "fr": "Cible virale",
+        "en": "Viral target",
+        "de": "Virales Ziel"
+       },
+       {
+        "fr": "Virus",
+        "en": "Virus",
+        "de": "Virus"
+       }
+      ],
+      "rows": [
+       [
+        {
+         "fr": "Aciclovir",
+         "en": "Aciclovir",
+         "de": "Aciclovir"
+        },
+        {
+         "fr": "ADN polymérase virale, après activation par une kinase du virus",
+         "en": "Viral DNA polymerase, after activation by a viral kinase",
+         "de": "Virale DNA-Polymerase, nach Aktivierung durch eine virale Kinase"
+        },
+        {
+         "fr": "Herpès, varicelle-zona",
+         "en": "Herpes, varicella-zoster",
+         "de": "Herpes, Varizella-Zoster"
+        }
+       ],
+       [
+        {
+         "fr": "Inhibiteurs de la transcriptase inverse, de l'intégrase, de la protéase",
+         "en": "Reverse transcriptase, integrase and protease inhibitors",
+         "de": "Hemmer der reversen Transkriptase, der Integrase, der Protease"
+        },
+        {
+         "fr": "Les trois enzymes du VIH",
+         "en": "The three HIV enzymes",
+         "de": "Die drei HIV-Enzyme"
+        },
+        {
+         "fr": "VIH, en association",
+         "en": "HIV, in combination",
+         "de": "HIV, in Kombination"
+        }
+       ],
+       [
+        {
+         "fr": "Oseltamivir",
+         "en": "Oseltamivir",
+         "de": "Oseltamivir"
+        },
+        {
+         "fr": "Neuraminidase : bloque la sortie du virus",
+         "en": "Neuraminidase: blocks release of the virus",
+         "de": "Neuraminidase: blockiert die Freisetzung des Virus"
+        },
+        {
+         "fr": "Grippe",
+         "en": "Influenza",
+         "de": "Influenza"
+        }
+       ],
+       [
+        {
+         "fr": "Antiviraux à action directe",
+         "en": "Direct-acting antivirals",
+         "de": "Direkt wirkende Virostatika"
+        },
+        {
+         "fr": "Protéase et polymérase du virus",
+         "en": "Viral protease and polymerase",
+         "de": "Protease und Polymerase des Virus"
+        },
+        {
+         "fr": "Hépatite C, que l'on sait guérir",
+         "en": "Hepatitis C, which can be cured",
+         "de": "Hepatitis C, die heilbar ist"
+        }
+       ]
+      ]
+     },
+     {
+      "t": "callout",
+      "kind": "key",
+      "text": {
+       "fr": "L'aciclovir illustre la toxicité sélective : il n'est activé que dans les cellules infectées, car la première étape exige une enzyme du virus. Les cellules saines ne le transforment presque pas.",
+       "en": "Aciclovir illustrates selective toxicity: it is activated only in infected cells, because the first step needs a viral enzyme. Healthy cells hardly transform it.",
+       "de": "Aciclovir zeigt die selektive Toxizität: Es wird nur in infizierten Zellen aktiviert, weil der erste Schritt ein virales Enzym braucht. Gesunde Zellen wandeln es kaum um."
+      }
+     },
+     {
+      "t": "tree",
+      "title": {
+       "fr": "Les types de vaccins antiviraux",
+       "en": "Types of antiviral vaccines",
+       "de": "Arten antiviraler Impfstoffe"
+      },
+      "root": {
+       "fr": "Vaccin",
+       "en": "Vaccine",
+       "de": "Impfstoff"
+      },
+      "children": [
+       {
+        "label": {
+         "fr": "Vivant atténué",
+         "en": "Live attenuated",
+         "de": "Attenuierter Lebendimpfstoff"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Rougeole, oreillons, rubéole ; fièvre jaune",
+           "en": "Measles, mumps, rubella; yellow fever",
+           "de": "Masern, Mumps, Röteln; Gelbfieber"
+          }
+         },
+         {
+          "label": {
+           "fr": "Contre-indiqué en cas d'immunodépression et pendant la grossesse",
+           "en": "Contraindicated in immunodeficiency and pregnancy",
+           "de": "Kontraindiziert bei Immunschwäche und in der Schwangerschaft"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "Inactivé ou sous-unitaire",
+         "en": "Inactivated or subunit",
+         "de": "Inaktiviert oder Untereinheit"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Hépatite B (antigène HBs), papillomavirus, grippe injectable",
+           "en": "Hepatitis B (HBs antigen), papillomavirus, injectable influenza",
+           "de": "Hepatitis B (HBs-Antigen), Papillomavirus, Influenza-Injektion"
+          }
+         }
+        ]
+       },
+       {
+        "label": {
+         "fr": "À ARN messager",
+         "en": "Messenger RNA",
+         "de": "Boten-RNA"
+        },
+        "children": [
+         {
+          "label": {
+           "fr": "Covid-19 : nos cellules fabriquent la protéine Spike",
+           "en": "Covid-19: our cells make the Spike protein",
+           "de": "Covid-19: Unsere Zellen bilden das Spike-Protein"
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "summary": [
+   {
+    "fr": "Virus : un seul acide nucléique, pas de ribosome, parasite intracellulaire obligatoire, multiplication par assemblage.",
+    "en": "Virus: one nucleic acid, no ribosomes, obligate intracellular parasite, multiplication by assembly.",
+    "de": "Virus: eine Nukleinsäure, keine Ribosomen, obligat intrazellulärer Parasit, Vermehrung durch Zusammenbau."
+   },
+   {
+    "fr": "Génome + capside = nucléocapside ; enveloppe lipidique facultative portant des glycoprotéines.",
+    "en": "Genome + capsid = nucleocapsid; optional lipid envelope carrying glycoproteins.",
+    "de": "Genom + Kapsid = Nukleokapsid; fakultative Lipidhülle mit Glykoproteinen."
+   },
+   {
+    "fr": "Enveloppé : fragile, contact rapproché, bourgeonnement. Nu : résistant, féco-oral, lyse.",
+    "en": "Enveloped: fragile, close contact, budding. Naked: resistant, faecal-oral, lysis.",
+    "de": "Behüllt: empfindlich, enger Kontakt, Knospung. Nackt: widerstandsfähig, fäkal-oral, Lyse."
+   },
+   {
+    "fr": "ARN + : sert d'ARN messager. ARN − : polymérase apportée dans le virion. Rétrovirus : transcriptase inverse et intégration.",
+    "en": "RNA +: acts as messenger RNA. RNA −: polymerase carried in the virion. Retrovirus: reverse transcriptase and integration.",
+    "de": "RNA +: dient als Boten-RNA. RNA −: Polymerase im Virion. Retrovirus: reverse Transkriptase und Integration."
+   },
+   {
+    "fr": "Cycle : attachement, pénétration, décapsidation, réplication, assemblage, libération.",
+    "en": "Cycle: attachment, entry, uncoating, replication, assembly, release.",
+    "de": "Zyklus: Anheftung, Eindringen, Uncoating, Replikation, Zusammenbau, Freisetzung."
+   },
+   {
+    "fr": "Le récepteur fixe le tropisme : VIH et CD4, grippe et acide sialique, SARS-CoV-2 et ACE2.",
+    "en": "The receptor sets the tropism: HIV and CD4, influenza and sialic acid, SARS-CoV-2 and ACE2.",
+    "de": "Der Rezeptor bestimmt den Tropismus: HIV und CD4, Influenza und Sialinsäure, SARS-CoV-2 und ACE2."
+   },
+   {
+    "fr": "VIH : transcriptase inverse, intégrase, protéase, dans cet ordre.",
+    "en": "HIV: reverse transcriptase, integrase, protease, in that order.",
+    "de": "HIV: reverse Transkriptase, Integrase, Protease, in dieser Reihenfolge."
+   },
+   {
+    "fr": "Infection aiguë, chronique, latente (herpès, zona) ou oncogène (papillomavirus, hépatites B et C).",
+    "en": "Acute, chronic, latent (herpes, shingles) or oncogenic infection (papillomavirus, hepatitis B and C).",
+    "de": "Akute, chronische, latente (Herpes, Gürtelrose) oder onkogene Infektion (Papillomavirus, Hepatitis B und C)."
+   },
+   {
+    "fr": "Diagnostic direct : PCR, antigène. Indirect : IgM récent, IgG ancien ou vacciné ; fenêtre sérologique.",
+    "en": "Direct diagnosis: PCR, antigen. Indirect: IgM recent, IgG old or vaccinated; window period.",
+    "de": "Direkter Nachweis: PCR, Antigen. Indirekt: IgM frisch, IgG alt oder geimpft; diagnostisches Fenster."
+   },
+   {
+    "fr": "Antibiotiques inefficaces. Antiviraux : aciclovir, antirétroviraux, oseltamivir. Vaccins vivants atténués, inactivés ou à ARN.",
+    "en": "Antibiotics ineffective. Antivirals: aciclovir, antiretrovirals, oseltamivir. Live attenuated, inactivated or RNA vaccines.",
+    "de": "Antibiotika unwirksam. Virostatika: Aciclovir, antiretrovirale Mittel, Oseltamivir. Attenuierte, inaktivierte oder RNA-Impfstoffe."
+   }
+  ],
+  "errata": []
+ },
+ "items": [
+  {
+   "chapter": {
+    "fr": "Qu'est-ce qu'un virus ?",
+    "en": "What is a virus?",
+    "de": "Was ist ein Virus?"
+   },
+   "type": "qcm",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Quatre critères : un seul acide nucléique, reproduction à partir du génome, pas de ribosome, parasitisme obligatoire. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Four criteria: one nucleic acid, reproduction from the genome, no ribosomes, obligate parasitism. Answer derived from the chapter (written by LASO).",
+    "de": "Vier Kriterien: eine Nukleinsäure, Vermehrung ausgehend vom Genom, keine Ribosomen, obligater Parasitismus. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quelles propositions définissent un virus ?",
+    "en": "Which statements define a virus?",
+    "de": "Welche Aussagen definieren ein Virus?"
+   },
+   "options": [
+    {
+     "fr": "Il contient un seul type d'acide nucléique.",
+     "en": "It contains only one type of nucleic acid.",
+     "de": "Es enthält nur eine Art Nukleinsäure."
+    },
+    {
+     "fr": "C'est un parasite intracellulaire obligatoire.",
+     "en": "It is an obligate intracellular parasite.",
+     "de": "Es ist ein obligat intrazellulärer Parasit."
+    },
+    {
+     "fr": "Il se multiplie par scissiparité.",
+     "en": "It multiplies by binary fission.",
+     "de": "Es vermehrt sich durch Zweiteilung."
+    },
+    {
+     "fr": "Il possède ses propres ribosomes.",
+     "en": "It has its own ribosomes.",
+     "de": "Es besitzt eigene Ribosomen."
+    },
+    {
+     "fr": "Il est sensible aux antibiotiques.",
+     "en": "It is susceptible to antibiotics.",
+     "de": "Es ist empfindlich gegenüber Antibiotika."
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "ADN ou ARN.",
+     "en": "DNA or RNA.",
+     "de": "DNA oder RNA."
+    },
+    {
+     "fr": "Il dépend de la machinerie de la cellule.",
+     "en": "It depends on the cell's machinery.",
+     "de": "Es hängt von der Maschinerie der Zelle ab."
+    },
+    {
+     "fr": "Par assemblage de composants.",
+     "en": "By assembly of components.",
+     "de": "Durch Zusammenbau von Bauteilen."
+    },
+    {
+     "fr": "Il utilise ceux de la cellule.",
+     "en": "It uses those of the cell.",
+     "de": "Es nutzt die der Zelle."
+    },
+    {
+     "fr": "Aucune cible d'antibiotique.",
+     "en": "No antibiotic target.",
+     "de": "Kein Angriffspunkt für Antibiotika."
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0001"
+  },
+  {
+   "chapter": {
+    "fr": "Qu'est-ce qu'un virus ?",
+    "en": "What is a virus?",
+    "de": "Was ist ein Virus?"
+   },
+   "type": "tf",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "De 20 à 300 nm, ils nécessitent le microscope électronique. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "At 20 to 300 nm they require the electron microscope. Answer derived from the chapter (written by LASO).",
+    "de": "Mit 20 bis 300 nm brauchen sie das Elektronenmikroskop. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "La plupart des virus sont visibles au microscope optique.",
+    "en": "Most viruses are visible under the light microscope.",
+    "de": "Die meisten Viren sind im Lichtmikroskop sichtbar."
+   },
+   "answer": false,
+   "id": "microbio-02-virologie-generale-0002"
+  },
+  {
+   "chapter": {
+    "fr": "Qu'est-ce qu'un virus ?",
+    "en": "What is a virus?",
+    "de": "Was ist ein Virus?"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Génome + capside, avec ou sans enveloppe. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Genome + capsid, with or without envelope. Answer derived from the chapter (written by LASO).",
+    "de": "Genom + Kapsid, mit oder ohne Hülle. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Qu'est-ce qu'un virion ?",
+    "en": "What is a virion?",
+    "de": "Was ist ein Virion?"
+   },
+   "back": {
+    "fr": "La particule virale complète et infectieuse, telle qu'elle existe hors de la cellule.",
+    "en": "The complete, infectious viral particle as it exists outside the cell.",
+    "de": "Das vollständige, infektiöse Viruspartikel, wie es außerhalb der Zelle vorliegt."
+   },
+   "id": "microbio-02-virologie-generale-0003"
+  },
+  {
+   "chapter": {
+    "fr": "La structure d'un virus",
+    "en": "The structure of a virus",
+    "de": "Der Aufbau eines Virus"
+   },
+   "type": "match",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "Du centre vers l'extérieur : génome, capside, puis parfois enveloppe. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "From centre outwards: genome, capsid, then sometimes envelope. Answer derived from the chapter (written by LASO).",
+    "de": "Von innen nach außen: Genom, Kapsid, dann manchmal Hülle. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque terme à sa définition.",
+    "en": "Match each term with its definition.",
+    "de": "Ordne jedem Begriff seine Definition zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Capside",
+      "en": "Capsid",
+      "de": "Kapsid"
+     },
+     "right": {
+      "fr": "Coque protéique qui protège le génome",
+      "en": "Protein shell protecting the genome",
+      "de": "Proteinhülle, die das Genom schützt"
+     }
+    },
+    {
+     "left": {
+      "fr": "Nucléocapside",
+      "en": "Nucleocapsid",
+      "de": "Nukleokapsid"
+     },
+     "right": {
+      "fr": "Génome + capside",
+      "en": "Genome + capsid",
+      "de": "Genom + Kapsid"
+     }
+    },
+    {
+     "left": {
+      "fr": "Enveloppe",
+      "en": "Envelope",
+      "de": "Hülle"
+     },
+     "right": {
+      "fr": "Membrane lipidique d'origine cellulaire",
+      "en": "Lipid membrane of cellular origin",
+      "de": "Lipidmembran zellulären Ursprungs"
+     }
+    },
+    {
+     "left": {
+      "fr": "Glycoprotéines",
+      "en": "Glycoproteins",
+      "de": "Glykoproteine"
+     },
+     "right": {
+      "fr": "Protéines virales d'attachement portées par l'enveloppe",
+      "en": "Viral attachment proteins carried by the envelope",
+      "de": "Virale Anheftungsproteine in der Hülle"
+     }
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0004"
+  },
+  {
+   "chapter": {
+    "fr": "La structure d'un virus",
+    "en": "The structure of a virus",
+    "de": "Der Aufbau eines Virus"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Enveloppé = fragile = contact rapproché. Nu = résistant = eau, mains, surfaces. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Enveloped = fragile = close contact. Naked = resistant = water, hands, surfaces. Answer derived from the chapter (written by LASO).",
+    "de": "Behüllt = empfindlich = enger Kontakt. Nackt = widerstandsfähig = Wasser, Hände, Oberflächen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quelles propositions sont exactes à propos des virus enveloppés ?",
+    "en": "Which statements about enveloped viruses are correct?",
+    "de": "Welche Aussagen zu behüllten Viren sind richtig?"
+   },
+   "options": [
+    {
+     "fr": "Ils sont plus fragiles dans le milieu extérieur que les virus nus.",
+     "en": "They are more fragile in the environment than naked viruses.",
+     "de": "Sie sind in der Umwelt empfindlicher als nackte Viren."
+    },
+    {
+     "fr": "Ils sont détruits par les solutions hydroalcooliques.",
+     "en": "They are destroyed by alcohol hand rubs.",
+     "de": "Sie werden durch alkoholische Händedesinfektion zerstört."
+    },
+    {
+     "fr": "Ils sortent le plus souvent de la cellule par bourgeonnement.",
+     "en": "They usually leave the cell by budding.",
+     "de": "Sie verlassen die Zelle meist durch Knospung."
+    },
+    {
+     "fr": "Le poliovirus en fait partie.",
+     "en": "Poliovirus is one of them.",
+     "de": "Das Poliovirus gehört dazu."
+    },
+    {
+     "fr": "Leur transmission typique est féco-orale.",
+     "en": "Their typical transmission is faecal-oral.",
+     "de": "Ihre typische Übertragung ist fäkal-oral."
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "L'enveloppe lipidique est vite détruite.",
+     "en": "The lipid envelope is quickly destroyed.",
+     "de": "Die Lipidhülle wird schnell zerstört."
+    },
+    {
+     "fr": "L'alcool dissout les lipides.",
+     "en": "Alcohol dissolves lipids.",
+     "de": "Alkohol löst Lipide."
+    },
+    {
+     "fr": "Ils emportent un morceau de membrane.",
+     "en": "They take a piece of membrane with them.",
+     "de": "Sie nehmen ein Stück Membran mit."
+    },
+    {
+     "fr": "C'est un virus nu, résistant, à transmission féco-orale.",
+     "en": "It is a naked, resistant virus with faecal-oral transmission.",
+     "de": "Es ist ein nacktes, widerstandsfähiges Virus mit fäkal-oraler Übertragung."
+    },
+    {
+     "fr": "C'est celle des virus nus.",
+     "en": "That is typical of naked viruses.",
+     "de": "Das ist typisch für nackte Viren."
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0005"
+  },
+  {
+   "chapter": {
+    "fr": "La structure d'un virus",
+    "en": "The structure of a virus",
+    "de": "Der Aufbau eines Virus"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Chaque virus se retient par trois mots : nu ou enveloppé, ADN ou ARN, particularité. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Remember each virus by three words: naked or enveloped, DNA or RNA, special feature. Answer derived from the chapter (written by LASO).",
+    "de": "Jedes Virus merkt man sich mit drei Wörtern: nackt oder behüllt, DNA oder RNA, Besonderheit. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Classe chaque virus : nu ou enveloppé ?",
+    "en": "Classify each virus: naked or enveloped?",
+    "de": "Ordne jedes Virus ein: nackt oder behüllt?"
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Rotavirus",
+      "en": "Rotavirus",
+      "de": "Rotavirus"
+     },
+     "right": {
+      "fr": "Nu, gastro-entérite",
+      "en": "Naked, gastroenteritis",
+      "de": "Nackt, Gastroenteritis"
+     }
+    },
+    {
+     "left": {
+      "fr": "VIH",
+      "en": "HIV",
+      "de": "HIV"
+     },
+     "right": {
+      "fr": "Enveloppé, rétrovirus",
+      "en": "Enveloped, retrovirus",
+      "de": "Behüllt, Retrovirus"
+     }
+    },
+    {
+     "left": {
+      "fr": "Papillomavirus",
+      "en": "Papillomavirus",
+      "de": "Papillomavirus"
+     },
+     "right": {
+      "fr": "Nu, à ADN, oncogène",
+      "en": "Naked, DNA, oncogenic",
+      "de": "Nackt, DNA, onkogen"
+     }
+    },
+    {
+     "left": {
+      "fr": "Virus de la grippe",
+      "en": "Influenza virus",
+      "de": "Influenzavirus"
+     },
+     "right": {
+      "fr": "Enveloppé, à ARN −",
+      "en": "Enveloped, RNA −",
+      "de": "Behüllt, RNA −"
+     }
+    },
+    {
+     "left": {
+      "fr": "Herpèsvirus",
+      "en": "Herpesvirus",
+      "de": "Herpesvirus"
+     },
+     "right": {
+      "fr": "Enveloppé, à ADN, latent",
+      "en": "Enveloped, DNA, latent",
+      "de": "Behüllt, DNA, latent"
+     }
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0006"
+  },
+  {
+   "chapter": {
+    "fr": "Classer les virus selon leur génome",
+    "en": "Classifying viruses by their genome",
+    "de": "Viren nach ihrem Genom einteilen"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "ARN + = ARN messager prêt à l'emploi. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "RNA + = ready-to-use messenger RNA. Answer derived from the chapter (written by LASO).",
+    "de": "RNA + = gebrauchsfertige Boten-RNA. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Le génome d'un virus à ARN de polarité positive :",
+    "en": "The genome of a positive-sense RNA virus:",
+    "de": "Das Genom eines RNA-Virus positiver Polarität:"
+   },
+   "options": [
+    {
+     "fr": "peut être traduit directement par les ribosomes de la cellule.",
+     "en": "can be translated directly by the cell's ribosomes.",
+     "de": "kann direkt von den Ribosomen der Zelle translatiert werden."
+    },
+    {
+     "fr": "est obligatoirement à double brin.",
+     "en": "is necessarily double-stranded.",
+     "de": "ist zwingend doppelsträngig."
+    },
+    {
+     "fr": "nécessite une transcriptase inverse.",
+     "en": "requires a reverse transcriptase.",
+     "de": "benötigt eine reverse Transkriptase."
+    },
+    {
+     "fr": "est celui du virus de l'hépatite C.",
+     "en": "is that of hepatitis C virus.",
+     "de": "ist das des Hepatitis-C-Virus."
+    }
+   ],
+   "correct": [
+    0,
+    3
+   ],
+   "why": [
+    {
+     "fr": "Il a le sens d'un ARN messager.",
+     "en": "It has the sense of a messenger RNA.",
+     "de": "Es hat den Sinn einer Boten-RNA."
+    },
+    {
+     "fr": "La polarité concerne un simple brin.",
+     "en": "Polarity refers to a single strand.",
+     "de": "Die Polarität betrifft einen Einzelstrang."
+    },
+    {
+     "fr": "C'est le cas des rétrovirus seulement.",
+     "en": "That applies to retroviruses only.",
+     "de": "Das gilt nur für Retroviren."
+    },
+    {
+     "fr": "Comme le poliovirus et les coronavirus.",
+     "en": "Like poliovirus and coronaviruses.",
+     "de": "Wie Poliovirus und Coronaviren."
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0007"
+  },
+  {
+   "chapter": {
+    "fr": "Classer les virus selon leur génome",
+    "en": "Classifying viruses by their genome",
+    "de": "Viren nach ihrem Genom einteilen"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Son génome n'est pas lisible par les ribosomes et la cellule ne sait pas recopier de l'ARN en ARN. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Its genome cannot be read by ribosomes and the cell cannot copy RNA into RNA. Answer derived from the chapter (written by LASO).",
+    "de": "Sein Genom ist für Ribosomen nicht lesbar, und die Zelle kann RNA nicht in RNA umschreiben. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Un virus à ARN de polarité négative doit transporter sa propre ARN polymérase dans le virion.",
+    "en": "A negative-sense RNA virus must carry its own RNA polymerase in the virion.",
+    "de": "Ein RNA-Virus negativer Polarität muss seine eigene RNA-Polymerase im Virion mitführen."
+   },
+   "answer": true,
+   "id": "microbio-02-virologie-generale-0008"
+  },
+  {
+   "chapter": {
+    "fr": "Classer les virus selon leur génome",
+    "en": "Classifying viruses by their genome",
+    "de": "Viren nach ihrem Genom einteilen"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Quatre familles à connaître avec un exemple chacune. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Four families to know, each with an example. Answer derived from the chapter (written by LASO).",
+    "de": "Vier Familien, die man mit je einem Beispiel kennen sollte. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque virus à son type de génome.",
+    "en": "Match each virus with its type of genome.",
+    "de": "Ordne jedem Virus seinen Genomtyp zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Herpèsvirus",
+      "en": "Herpesvirus",
+      "de": "Herpesvirus"
+     },
+     "right": {
+      "fr": "ADN double brin",
+      "en": "Double-stranded DNA",
+      "de": "Doppelsträngige DNA"
+     }
+    },
+    {
+     "left": {
+      "fr": "Poliovirus",
+      "en": "Poliovirus",
+      "de": "Poliovirus"
+     },
+     "right": {
+      "fr": "ARN +",
+      "en": "RNA +",
+      "de": "RNA +"
+     }
+    },
+    {
+     "left": {
+      "fr": "Virus de la grippe",
+      "en": "Influenza virus",
+      "de": "Influenzavirus"
+     },
+     "right": {
+      "fr": "ARN −",
+      "en": "RNA −",
+      "de": "RNA −"
+     }
+    },
+    {
+     "left": {
+      "fr": "VIH",
+      "en": "HIV",
+      "de": "HIV"
+     },
+     "right": {
+      "fr": "ARN avec transcription inverse",
+      "en": "RNA with reverse transcription",
+      "de": "RNA mit reverser Transkription"
+     }
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0009"
+  },
+  {
+   "chapter": {
+    "fr": "Classer les virus selon leur génome",
+    "en": "Classifying viruses by their genome",
+    "de": "Viren nach ihrem Genom einteilen"
+   },
+   "type": "card",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "D'où le vaccin annuel contre la grippe et les résistances du VIH. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Hence the yearly influenza vaccine and HIV resistance. Answer derived from the chapter (written by LASO).",
+    "de": "Daher die jährliche Grippeimpfung und HIV-Resistenzen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Pourquoi les virus à ARN varient-ils autant ?",
+    "en": "Why do RNA viruses vary so much?",
+    "de": "Warum variieren RNA-Viren so stark?"
+   },
+   "back": {
+    "fr": "Leurs polymérases (ARN polymérase ARN-dépendante, transcriptase inverse) font beaucoup d'erreurs et ne les corrigent pas : chaque cycle produit des mutants.",
+    "en": "Their polymerases (RNA-dependent RNA polymerase, reverse transcriptase) make many errors and do not correct them: each cycle produces mutants.",
+    "de": "Ihre Polymerasen (RNA-abhängige RNA-Polymerase, reverse Transkriptase) machen viele Fehler und korrigieren sie nicht: Jeder Zyklus erzeugt Mutanten."
+   },
+   "id": "microbio-02-virologie-generale-0010"
+  },
+  {
+   "chapter": {
+    "fr": "Le cycle de multiplication",
+    "en": "The multiplication cycle",
+    "de": "Der Vermehrungszyklus"
+   },
+   "type": "order",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "S'accrocher, entrer, se déshabiller, se copier, s'assembler, sortir. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Attach, enter, uncoat, copy, assemble, leave. Answer derived from the chapter (written by LASO).",
+    "de": "Anheften, eindringen, enthüllen, kopieren, zusammenbauen, austreten. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Remets dans l'ordre les étapes du cycle viral.",
+    "en": "Put the steps of the viral cycle in order.",
+    "de": "Bringe die Schritte des Viruszyklus in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Attachement",
+     "en": "Attachment",
+     "de": "Anheftung"
+    },
+    {
+     "fr": "Pénétration",
+     "en": "Entry",
+     "de": "Eindringen"
+    },
+    {
+     "fr": "Décapsidation",
+     "en": "Uncoating",
+     "de": "Uncoating"
+    },
+    {
+     "fr": "Réplication et synthèse des protéines",
+     "en": "Replication and protein synthesis",
+     "de": "Replikation und Proteinsynthese"
+    },
+    {
+     "fr": "Assemblage",
+     "en": "Assembly",
+     "de": "Zusammenbau"
+    },
+    {
+     "fr": "Libération",
+     "en": "Release",
+     "de": "Freisetzung"
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0011"
+  },
+  {
+   "chapter": {
+    "fr": "Le cycle de multiplication",
+    "en": "The multiplication cycle",
+    "de": "Der Vermehrungszyklus"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Tropisme = quelles cellules le virus peut infecter = quelles cellules portent son récepteur. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Tropism = which cells the virus can infect = which cells carry its receptor. Answer derived from the chapter (written by LASO).",
+    "de": "Tropismus = welche Zellen das Virus infizieren kann = welche Zellen seinen Rezeptor tragen. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Qu'est-ce qui détermine le tropisme d'un virus ?",
+    "en": "What determines the tropism of a virus?",
+    "de": "Was bestimmt den Tropismus eines Virus?"
+   },
+   "options": [
+    {
+     "fr": "La présence de son récepteur à la surface de la cellule",
+     "en": "The presence of its receptor on the cell surface",
+     "de": "Das Vorhandensein seines Rezeptors auf der Zelloberfläche"
+    },
+    {
+     "fr": "La taille de la cellule",
+     "en": "The size of the cell",
+     "de": "Die Größe der Zelle"
+    },
+    {
+     "fr": "Le type d'acide nucléique du virus uniquement",
+     "en": "The virus's type of nucleic acid only",
+     "de": "Nur die Nukleinsäureart des Virus"
+    },
+    {
+     "fr": "La présence d'une capsule",
+     "en": "The presence of a capsule",
+     "de": "Das Vorhandensein einer Kapsel"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Sans récepteur, pas d'attachement.",
+     "en": "Without a receptor, no attachment.",
+     "de": "Ohne Rezeptor keine Anheftung."
+    },
+    {
+     "fr": "Sans rapport.",
+     "en": "Unrelated.",
+     "de": "Ohne Bezug."
+    },
+    {
+     "fr": "Il fixe la stratégie de réplication, pas la cellule cible.",
+     "en": "It sets the replication strategy, not the target cell.",
+     "de": "Sie bestimmt die Replikationsstrategie, nicht die Zielzelle."
+    },
+    {
+     "fr": "La capsule est une structure bactérienne.",
+     "en": "The capsule is a bacterial structure.",
+     "de": "Die Kapsel ist eine bakterielle Struktur."
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0012"
+  },
+  {
+   "chapter": {
+    "fr": "Le cycle de multiplication",
+    "en": "The multiplication cycle",
+    "de": "Der Vermehrungszyklus"
+   },
+   "type": "order",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les trois enzymes interviennent dans cet ordre : transcriptase inverse, intégrase, protéase. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The three enzymes act in this order: reverse transcriptase, integrase, protease. Answer derived from the chapter (written by LASO).",
+    "de": "Die drei Enzyme wirken in dieser Reihenfolge: reverse Transkriptase, Integrase, Protease. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Remets dans l'ordre le cycle du VIH.",
+    "en": "Put the HIV cycle in order.",
+    "de": "Bringe den HIV-Zyklus in die richtige Reihenfolge."
+   },
+   "steps": [
+    {
+     "fr": "Fixation de la gp120 au CD4 et au corécepteur",
+     "en": "Binding of gp120 to CD4 and the co-receptor",
+     "de": "Bindung von gp120 an CD4 und den Korezeptor"
+    },
+    {
+     "fr": "Fusion des membranes",
+     "en": "Membrane fusion",
+     "de": "Membranfusion"
+    },
+    {
+     "fr": "Transcription inverse de l'ARN en ADN",
+     "en": "Reverse transcription of RNA into DNA",
+     "de": "Reverse Transkription der RNA in DNA"
+    },
+    {
+     "fr": "Intégration de l'ADN proviral",
+     "en": "Integration of proviral DNA",
+     "de": "Integration der proviralen DNA"
+    },
+    {
+     "fr": "Transcription et traduction",
+     "en": "Transcription and translation",
+     "de": "Transkription und Translation"
+    },
+    {
+     "fr": "Bourgeonnement et maturation par la protéase",
+     "en": "Budding and maturation by the protease",
+     "de": "Knospung und Reifung durch die Protease"
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0013"
+  },
+  {
+   "chapter": {
+    "fr": "Le cycle de multiplication",
+    "en": "The multiplication cycle",
+    "de": "Der Vermehrungszyklus"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Le récepteur explique les cellules touchées, donc la maladie. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The receptor explains which cells are affected, and so the disease. Answer derived from the chapter (written by LASO).",
+    "de": "Der Rezeptor erklärt, welche Zellen betroffen sind, und damit die Krankheit. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque virus à son récepteur.",
+    "en": "Match each virus with its receptor.",
+    "de": "Ordne jedem Virus seinen Rezeptor zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "VIH",
+      "en": "HIV",
+      "de": "HIV"
+     },
+     "right": {
+      "fr": "CD4",
+      "en": "CD4",
+      "de": "CD4"
+     }
+    },
+    {
+     "left": {
+      "fr": "Virus de la grippe",
+      "en": "Influenza virus",
+      "de": "Influenzavirus"
+     },
+     "right": {
+      "fr": "Acide sialique",
+      "en": "Sialic acid",
+      "de": "Sialinsäure"
+     }
+    },
+    {
+     "left": {
+      "fr": "SARS-CoV-2",
+      "en": "SARS-CoV-2",
+      "de": "SARS-CoV-2"
+     },
+     "right": {
+      "fr": "ACE2",
+      "en": "ACE2",
+      "de": "ACE2"
+     }
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0014"
+  },
+  {
+   "chapter": {
+    "fr": "Le cycle de multiplication",
+    "en": "The multiplication cycle",
+    "de": "Der Vermehrungszyklus"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "C'est la transcriptase inverse. L'intégrase insère ensuite cet ADN dans le génome de la cellule. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "That is reverse transcriptase. Integrase then inserts this DNA into the cell's genome. Answer derived from the chapter (written by LASO).",
+    "de": "Das ist die reverse Transkriptase. Die Integrase baut diese DNA dann ins Zellgenom ein. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Chez le VIH, l'intégrase recopie l'ARN viral en ADN.",
+    "en": "In HIV, integrase copies the viral RNA into DNA.",
+    "de": "Bei HIV schreibt die Integrase die virale RNA in DNA um."
+   },
+   "answer": false,
+   "id": "microbio-02-virologie-generale-0015"
+  },
+  {
+   "chapter": {
+    "fr": "Les types d'infection virale",
+    "en": "Types of viral infection",
+    "de": "Formen der Virusinfektion"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Aiguë : éliminée. Chronique : virus toujours présent. Latente : virus caché. Oncogène : cancer. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Acute: cleared. Chronic: virus always present. Latent: virus hidden. Oncogenic: cancer. Answer derived from the chapter (written by LASO).",
+    "de": "Akut: eliminiert. Chronisch: Virus stets vorhanden. Latent: Virus versteckt. Onkogen: Krebs. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque type d'infection à son exemple.",
+    "en": "Match each type of infection with its example.",
+    "de": "Ordne jeder Infektionsform ihr Beispiel zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Aiguë",
+      "en": "Acute",
+      "de": "Akut"
+     },
+     "right": {
+      "fr": "Grippe",
+      "en": "Influenza",
+      "de": "Influenza"
+     }
+    },
+    {
+     "left": {
+      "fr": "Chronique",
+      "en": "Chronic",
+      "de": "Chronisch"
+     },
+     "right": {
+      "fr": "Hépatite C",
+      "en": "Hepatitis C",
+      "de": "Hepatitis C"
+     }
+    },
+    {
+     "left": {
+      "fr": "Latente",
+      "en": "Latent",
+      "de": "Latent"
+     },
+     "right": {
+      "fr": "Herpès",
+      "en": "Herpes",
+      "de": "Herpes"
+     }
+    },
+    {
+     "left": {
+      "fr": "Oncogène",
+      "en": "Oncogenic",
+      "de": "Onkogen"
+     },
+     "right": {
+      "fr": "Papillomavirus",
+      "en": "Papillomavirus",
+      "de": "Papillomavirus"
+     }
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0016"
+  },
+  {
+   "chapter": {
+    "fr": "Les types d'infection virale",
+    "en": "Types of viral infection",
+    "de": "Formen der Virusinfektion"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Deux de ces cancers sont évitables par un vaccin : papillomavirus et hépatite B. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Two of these cancers are preventable by vaccination: papillomavirus and hepatitis B. Answer derived from the chapter (written by LASO).",
+    "de": "Zwei dieser Krebsarten sind durch Impfung vermeidbar: Papillomavirus und Hepatitis B. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quels virus sont associés à des cancers ?",
+    "en": "Which viruses are associated with cancers?",
+    "de": "Welche Viren sind mit Krebs assoziiert?"
+   },
+   "options": [
+    {
+     "fr": "Papillomavirus",
+     "en": "Papillomavirus",
+     "de": "Papillomavirus"
+    },
+    {
+     "fr": "Virus de l'hépatite B",
+     "en": "Hepatitis B virus",
+     "de": "Hepatitis-B-Virus"
+    },
+    {
+     "fr": "Virus d'Epstein-Barr",
+     "en": "Epstein-Barr virus",
+     "de": "Epstein-Barr-Virus"
+    },
+    {
+     "fr": "Rotavirus",
+     "en": "Rotavirus",
+     "de": "Rotavirus"
+    },
+    {
+     "fr": "Virus de la grippe",
+     "en": "Influenza virus",
+     "de": "Influenzavirus"
+    }
+   ],
+   "correct": [
+    0,
+    1,
+    2
+   ],
+   "why": [
+    {
+     "fr": "Cancer du col de l'utérus.",
+     "en": "Cervical cancer.",
+     "de": "Zervixkarzinom."
+    },
+    {
+     "fr": "Cancer du foie.",
+     "en": "Liver cancer.",
+     "de": "Leberkrebs."
+    },
+    {
+     "fr": "Certains lymphomes.",
+     "en": "Some lymphomas.",
+     "de": "Manche Lymphome."
+    },
+    {
+     "fr": "Gastro-entérite aiguë.",
+     "en": "Acute gastroenteritis.",
+     "de": "Akute Gastroenteritis."
+    },
+    {
+     "fr": "Infection aiguë.",
+     "en": "Acute infection.",
+     "de": "Akute Infektion."
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0017"
+  },
+  {
+   "chapter": {
+    "fr": "Les types d'infection virale",
+    "en": "Types of viral infection",
+    "de": "Formen der Virusinfektion"
+   },
+   "type": "tf",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "En latence, le génome viral est silencieux dans les neurones : pas de production de virus. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "In latency the viral genome is silent in neurons: no virus is produced. Answer derived from the chapter (written by LASO).",
+    "de": "In der Latenz ist das Virusgenom in den Neuronen stumm: Es werden keine Viren gebildet. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Pendant la latence du virus de l'herpès, on trouve en permanence des particules virales infectieuses dans le sang.",
+    "en": "During herpes virus latency, infectious viral particles are permanently found in the blood.",
+    "de": "Während der Latenz des Herpesvirus finden sich ständig infektiöse Viruspartikel im Blut."
+   },
+   "answer": false,
+   "id": "microbio-02-virologie-generale-0018"
+  },
+  {
+   "chapter": {
+    "fr": "Les types d'infection virale",
+    "en": "Types of viral infection",
+    "de": "Formen der Virusinfektion"
+   },
+   "type": "card",
+   "level": 1,
+   "source": "gen",
+   "explain": {
+    "fr": "La lysogénie ressemble à la latence des virus humains. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Lysogeny resembles the latency of human viruses. Answer derived from the chapter (written by LASO).",
+    "de": "Die Lysogenie ähnelt der Latenz menschlicher Viren. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Cycle lytique ou lysogénique d'un bactériophage ?",
+    "en": "Lytic or lysogenic cycle of a bacteriophage?",
+    "de": "Lytischer oder lysogener Zyklus eines Bakteriophagen?"
+   },
+   "back": {
+    "fr": "Lytique : le phage se multiplie et fait éclater la bactérie. Lysogénique : son ADN s'intègre au chromosome bactérien et reste silencieux.",
+    "en": "Lytic: the phage multiplies and bursts the bacterium. Lysogenic: its DNA integrates into the bacterial chromosome and stays silent.",
+    "de": "Lytisch: Der Phage vermehrt sich und lässt das Bakterium platzen. Lysogen: Seine DNA integriert sich ins Bakterienchromosom und bleibt stumm."
+   },
+   "id": "microbio-02-virologie-generale-0019"
+  },
+  {
+   "chapter": {
+    "fr": "Diagnostic, antiviraux et vaccins",
+    "en": "Diagnosis, antivirals and vaccines",
+    "de": "Diagnostik, Virostatika und Impfstoffe"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "IgM = récent. IgG = ancien ou vacciné. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "IgM = recent. IgG = old or vaccinated. Answer derived from the chapter (written by LASO).",
+    "de": "IgM = frisch. IgG = alt oder geimpft. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Un patient a des IgM positives et des IgG négatives contre un virus. Quelle est l'interprétation la plus probable ?",
+    "en": "A patient has positive IgM and negative IgG against a virus. What is the most likely interpretation?",
+    "de": "Ein Patient hat positive IgM und negative IgG gegen ein Virus. Was ist die wahrscheinlichste Deutung?"
+   },
+   "options": [
+    {
+     "fr": "Infection récente",
+     "en": "Recent infection",
+     "de": "Frische Infektion"
+    },
+    {
+     "fr": "Infection ancienne guérie",
+     "en": "Old, cured infection",
+     "de": "Alte, ausgeheilte Infektion"
+    },
+    {
+     "fr": "Sujet vacciné",
+     "en": "Vaccinated person",
+     "de": "Geimpfte Person"
+    },
+    {
+     "fr": "Sujet jamais en contact avec le virus",
+     "en": "Person never in contact with the virus",
+     "de": "Person ohne jeden Kontakt mit dem Virus"
+    }
+   ],
+   "correct": [
+    0
+   ],
+   "why": [
+    {
+     "fr": "Les IgM apparaissent en premier.",
+     "en": "IgM appear first.",
+     "de": "IgM erscheinen zuerst."
+    },
+    {
+     "fr": "On aurait des IgG seules.",
+     "en": "There would be IgG alone.",
+     "de": "Dann gäbe es nur IgG."
+    },
+    {
+     "fr": "On aurait des IgG seules.",
+     "en": "There would be IgG alone.",
+     "de": "Dann gäbe es nur IgG."
+    },
+    {
+     "fr": "Les deux seraient négatives.",
+     "en": "Both would be negative.",
+     "de": "Beide wären negativ."
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0020"
+  },
+  {
+   "chapter": {
+    "fr": "Diagnostic, antiviraux et vaccins",
+    "en": "Diagnosis, antivirals and vaccines",
+    "de": "Diagnostik, Virostatika und Impfstoffe"
+   },
+   "type": "tf",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Le virus est déjà là, les anticorps pas encore. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "The virus is already there, the antibodies not yet. Answer derived from the chapter (written by LASO).",
+    "de": "Das Virus ist schon da, die Antikörper noch nicht. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "statement": {
+    "fr": "Pendant la fenêtre sérologique, une personne infectée peut avoir une sérologie négative et une PCR positive.",
+    "en": "During the window period, an infected person can have negative serology and a positive PCR.",
+    "de": "Im diagnostischen Fenster kann eine infizierte Person eine negative Serologie und eine positive PCR haben."
+   },
+   "answer": true,
+   "id": "microbio-02-virologie-generale-0021"
+  },
+  {
+   "chapter": {
+    "fr": "Diagnostic, antiviraux et vaccins",
+    "en": "Diagnosis, antivirals and vaccines",
+    "de": "Diagnostik, Virostatika und Impfstoffe"
+   },
+   "type": "match",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Un antiviral vise une enzyme propre au virus. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "An antiviral targets an enzyme specific to the virus. Answer derived from the chapter (written by LASO).",
+    "de": "Ein Virostatikum zielt auf ein virusspezifisches Enzym. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "prompt": {
+    "fr": "Associe chaque antiviral à sa cible.",
+    "en": "Match each antiviral with its target.",
+    "de": "Ordne jedem Virostatikum sein Ziel zu."
+   },
+   "pairs": [
+    {
+     "left": {
+      "fr": "Aciclovir",
+      "en": "Aciclovir",
+      "de": "Aciclovir"
+     },
+     "right": {
+      "fr": "ADN polymérase des herpèsvirus",
+      "en": "DNA polymerase of herpesviruses",
+      "de": "DNA-Polymerase der Herpesviren"
+     }
+    },
+    {
+     "left": {
+      "fr": "Oseltamivir",
+      "en": "Oseltamivir",
+      "de": "Oseltamivir"
+     },
+     "right": {
+      "fr": "Neuraminidase de la grippe",
+      "en": "Influenza neuraminidase",
+      "de": "Neuraminidase der Influenza"
+     }
+    },
+    {
+     "left": {
+      "fr": "Antirétroviraux",
+      "en": "Antiretrovirals",
+      "de": "Antiretrovirale Mittel"
+     },
+     "right": {
+      "fr": "Transcriptase inverse, intégrase, protéase",
+      "en": "Reverse transcriptase, integrase, protease",
+      "de": "Reverse Transkriptase, Integrase, Protease"
+     }
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0022"
+  },
+  {
+   "chapter": {
+    "fr": "Diagnostic, antiviraux et vaccins",
+    "en": "Diagnosis, antivirals and vaccines",
+    "de": "Diagnostik, Virostatika und Impfstoffe"
+   },
+   "type": "qcm",
+   "level": 2,
+   "source": "gen",
+   "explain": {
+    "fr": "Les vaccins vivants sont contre-indiqués chez la femme enceinte et l'immunodéprimé. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Live vaccines are contraindicated in pregnant women and immunocompromised people. Answer derived from the chapter (written by LASO).",
+    "de": "Lebendimpfstoffe sind bei Schwangeren und Immungeschwächten kontraindiziert. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "stem": {
+    "fr": "Quels vaccins sont des vaccins vivants atténués ?",
+    "en": "Which vaccines are live attenuated vaccines?",
+    "de": "Welche Impfstoffe sind attenuierte Lebendimpfstoffe?"
+   },
+   "options": [
+    {
+     "fr": "Rougeole-oreillons-rubéole",
+     "en": "Measles-mumps-rubella",
+     "de": "Masern-Mumps-Röteln"
+    },
+    {
+     "fr": "Fièvre jaune",
+     "en": "Yellow fever",
+     "de": "Gelbfieber"
+    },
+    {
+     "fr": "Hépatite B",
+     "en": "Hepatitis B",
+     "de": "Hepatitis B"
+    },
+    {
+     "fr": "Papillomavirus",
+     "en": "Papillomavirus",
+     "de": "Papillomavirus"
+    }
+   ],
+   "correct": [
+    0,
+    1
+   ],
+   "why": [
+    {
+     "fr": "Vivant atténué.",
+     "en": "Live attenuated.",
+     "de": "Attenuierter Lebendimpfstoff."
+    },
+    {
+     "fr": "Vivant atténué.",
+     "en": "Live attenuated.",
+     "de": "Attenuierter Lebendimpfstoff."
+    },
+    {
+     "fr": "Sous-unitaire : antigène HBs.",
+     "en": "Subunit: HBs antigen.",
+     "de": "Untereinheit: HBs-Antigen."
+    },
+    {
+     "fr": "Sous-unitaire : pseudo-particules sans génome.",
+     "en": "Subunit: virus-like particles without genome.",
+     "de": "Untereinheit: virusähnliche Partikel ohne Genom."
+    }
+   ],
+   "id": "microbio-02-virologie-generale-0023"
+  },
+  {
+   "chapter": {
+    "fr": "Diagnostic, antiviraux et vaccins",
+    "en": "Diagnosis, antivirals and vaccines",
+    "de": "Diagnostik, Virostatika und Impfstoffe"
+   },
+   "type": "card",
+   "level": 3,
+   "source": "gen",
+   "explain": {
+    "fr": "Exemple type de toxicité sélective. Réponse déduite du chapitre (rédigé par LASO).",
+    "en": "Textbook example of selective toxicity. Answer derived from the chapter (written by LASO).",
+    "de": "Paradebeispiel selektiver Toxizität. Antwort aus dem Kapitel abgeleitet (von LASO verfasst)."
+   },
+   "derived": true,
+   "front": {
+    "fr": "Pourquoi l'aciclovir est-il peu toxique pour les cellules saines ?",
+    "en": "Why is aciclovir of low toxicity for healthy cells?",
+    "de": "Warum ist Aciclovir für gesunde Zellen wenig toxisch?"
+   },
+   "back": {
+    "fr": "Il doit être phosphorylé par une kinase du virus pour devenir actif : il n'est donc activé que dans les cellules infectées.",
+    "en": "It must be phosphorylated by a viral kinase to become active: it is therefore activated only in infected cells.",
+    "de": "Es muss von einer viralen Kinase phosphoryliert werden, um aktiv zu werden: Es wird also nur in infizierten Zellen aktiviert."
+   },
+   "id": "microbio-02-virologie-generale-0024"
+  }
+ ]
+}

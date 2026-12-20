@@ -4,7 +4,7 @@ import json, sys, collections, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import calcgen
 
-SUBJECTS = {"chimie", "physique", "biostat", "biochimie", "biocell", "genetique", "anatomie", "histologie", "embryologie", "physiologie", "pharma", "shs", "methodo"}
+SUBJECTS = {"chimie", "physique", "biostat", "biochimie", "biocell", "genetique", "microbio", "anatomie", "histologie", "embryologie", "physiologie", "pharma", "shs", "methodo"}
 KINDS = {"fiche", "diapo", "poly-cours", "qcm", "exercices", "ed", "mindmap", "schema", "livre"}
 TYPES = {"qcm", "tf", "card", "order", "calc", "match"}
 LANGS = ("fr", "en", "de")

@@ -102,6 +102,7 @@ const SUBJ = [
   ['biochimie',{fr:"Biochimie",en:"Biochemistry",de:"Biochemie"}],
   ['biocell',{fr:"Biologie cellulaire",en:"Cell biology",de:"Zellbiologie"}],
   ['genetique',{fr:"Génétique",en:"Genetics",de:"Genetik"}],
+  ['microbio',{fr:"Microbiologie",en:"Microbiology",de:"Mikrobiologie"}],
   ['histologie',{fr:"Histologie",en:"Histology",de:"Histologie"}],
   ['embryologie',{fr:"Embryologie",en:"Embryology",de:"Embryologie"}],
   ['anatomie',{fr:"Anatomie",en:"Anatomy",de:"Anatomie"}],
