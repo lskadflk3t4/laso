@@ -15,7 +15,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  mixed:"Révision mixte",mixedD:"20 questions au hasard dans toutes les matières",errors:"Mes erreurs",errorsD:"Refaire ce que tu as raté",
  exam:"Examen blanc",examD:"QCM chronométrés, notés sur 20",new:"Jamais vues",newD:"20 questions que tu n'as jamais faites",
  errata:"Errata des supports",errataD:"Toutes les erreurs repérées dans tes polys et corrigés",
- search:"Chercher une notion (ex. : glycolyse, Kant, épithélium)…",subjects:"Matières",myProg:"Mon programme",myProgD:"Les matières de ton année, dans l'ordre du programme.",otherSubj:"Autres matières",library:"Bibliothèque complète",
+ search:"Chercher une notion (ex. : glycolyse, Kant, épithélium)…",subjects:"Matières",myProg:"Mon programme",allSubj:"Toutes les matières",scopeD:"Questions tirées de :",progSel:"Mon programme",allSel:"Tout",myProgD:"Les matières de ton année, dans l'ordre du programme.",otherSubj:"Autres matières",library:"Bibliothèque complète",
  plainIntro:"En clair, pour commencer",manual:"Manuel",drill:"Drill",essentials:"L'essentiel",contents:"Sommaire",summary:"À retenir",readTime:"min de lecture",
  noLesson:"Le chapitre de manuel de ce document arrive bientôt. En attendant : l'essentiel et le drill.",
  prev:"Chapitre précédent",nextc:"Chapitre suivant",drillDoc:"S'entraîner sur ce document",
@@ -43,7 +43,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  mixed:"Mixed review",mixedD:"20 random questions across all subjects",errors:"My mistakes",errorsD:"Redo what you got wrong",
  exam:"Mock exam",examD:"Timed MCQs, marked out of 20",new:"Never seen",newD:"20 questions you haven't done yet",
  errata:"Course errata",errataD:"Every error found in your course files and answer keys",
- search:"Search a concept (e.g. glycolysis, Kant, epithelium)…",subjects:"Subjects",myProg:"My programme",myProgD:"The subjects of your year, in programme order.",otherSubj:"Other subjects",library:"Full library",
+ search:"Search a concept (e.g. glycolysis, Kant, epithelium)…",subjects:"Subjects",myProg:"My programme",allSubj:"All subjects",scopeD:"Questions drawn from:",progSel:"My programme",allSel:"All",myProgD:"The subjects of your year, in programme order.",otherSubj:"Other subjects",library:"Full library",
  plainIntro:"In plain words, to start",manual:"Textbook",drill:"Drill",essentials:"Key points",contents:"Contents",summary:"Remember",readTime:"min read",
  noLesson:"The textbook chapter for this document is coming soon. Meanwhile: key points and drill.",
  prev:"Previous chapter",nextc:"Next chapter",drillDoc:"Practise this document",
@@ -71,7 +71,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  mixed:"Gemischte Wiederholung",mixedD:"20 zufällige Fragen aus allen Fächern",errors:"Meine Fehler",errorsD:"Falsch Beantwortetes wiederholen",
  exam:"Probeklausur",examD:"MC-Fragen auf Zeit, Note von 20",new:"Noch nie gesehen",newD:"20 Fragen, die du noch nicht gemacht hast",
  errata:"Errata der Unterlagen",errataD:"Alle Fehler in deinen Skripten und Lösungen",
- search:"Begriff suchen (z. B. Glykolyse, Kant, Epithel)…",subjects:"Fächer",myProg:"Mein Studienprogramm",myProgD:"Die Fächer deines Jahrgangs, in der Reihenfolge des Programms.",otherSubj:"Weitere Fächer",library:"Gesamte Bibliothek",
+ search:"Begriff suchen (z. B. Glykolyse, Kant, Epithel)…",subjects:"Fächer",myProg:"Mein Studienprogramm",allSubj:"Alle Fächer",scopeD:"Fragen aus:",progSel:"Mein Programm",allSel:"Alle",myProgD:"Die Fächer deines Jahrgangs, in der Reihenfolge des Programms.",otherSubj:"Weitere Fächer",library:"Gesamte Bibliothek",
  plainIntro:"Einfach erklärt, zum Einstieg",manual:"Lehrbuch",drill:"Drill",essentials:"Das Wichtigste",contents:"Inhalt",summary:"Merke",readTime:"Min. Lesezeit",
  noLesson:"Das Lehrbuchkapitel zu diesem Dokument folgt bald. Bis dahin: das Wichtigste und der Drill.",
  prev:"Vorheriges Kapitel",nextc:"Nächstes Kapitel",drillDoc:"Dieses Dokument üben",
@@ -114,6 +114,9 @@ const SUBJ = [
 const SUBN = Object.fromEntries(SUBJ);
 /* the subjects of the student's own year, shown first on the home page, in this order */
 const PROG = ['chimie','physique','biochimie','biocell','histologie','embryologie','anatomie','physiologie','pharma'];
+/* practice scope: 'prog' (default) keeps mixed practice, new questions and exams to PROG; 'all' uses every subject */
+const progOnly = () => store.get('l3.scope', 'prog') !== 'all';
+const inScope = s => !progOnly() || PROG.includes(s);
 
 /* ---------- state ---------- */
 const S = {
@@ -246,6 +249,7 @@ function showHome(){
   </section>
   <section class="sec prog"><h2>${u('myProg')}</h2><p class="muted" style="margin:-6px 0 12px">${esc(u('myProgD'))}</p><div class="subj">${progCards}</div></section>
   ${mapHTML()}
+  <div class="field scope"><span>${esc(u('scopeD'))}</span><div class="seg">${[['prog', u('myProg')], ['all', u('allSubj')]].map(([k, l]) => `<button data-scope="${k}" class="${(k === 'prog') === progOnly() ? 'on' : ''}">${esc(l)}</button>`).join('')}</div></div>
   <div class="modes">
     <button class="mode main" data-mode="mixed"><strong>${u('mixed')}</strong><span>${u('mixedD')}</span></button>
     <button class="mode due" data-mode="due"><strong>${esc(xu('due'))} · ${nDue}</strong><span>${esc(nDue ? xu('dueD') : xu('dueNone'))}</span></button>
@@ -282,12 +286,13 @@ async function homeClick(e){
   if (b.dataset.yes){ S.prog = {}; S.read = {}; saveProg(); store.set('l3.read.v1', {}); return showHome(); }
   if (b.dataset.no) return showHome();
   if (b.id === 'bsave') return exportProgress();
+  if (b.dataset.scope){ store.set('l3.scope', b.dataset.scope); return showHome(); }
   const m = b.dataset.mode; if (!m) return;
   if (m === 'due'){ const ids = dueIds(); if (!ids.length) return toast(xu('dueNone')); await withLoading(loadAll);
     return startDrill(ids.map(id => S.byId.get(id)).filter(Boolean).slice(0, 30), {title: xu('due'), back: 'home'}); }
   if (m === 'errors' || m === 'exam' || m === 'errata') return go(m);
   await withLoading(loadAll);
-  let pool = [...S.byId.values()].filter(it => !it.dup);
+  let pool = [...S.byId.values()].filter(it => !it.dup && inScope(S.cat.docs[it.fi].subject));
   if (m === 'new') pool = pool.filter(it => !S.prog[it.id]);
   startDrill(shuffle(pool).slice(0, 20), {title: u(m), back: 'home'});
 }
@@ -706,7 +711,8 @@ async function showErrors(){
 }
 function showExamSetup(){
   S.view = showExamSetup; scrollTo(0, 0);
-  const chosen = new Set(store.get('l3.examSubs', S.cat.subjects).filter(s => S.cat.subjects.includes(s)));
+  const examSubs = [...PROG.filter(s => S.cat.subjects.includes(s)), ...S.cat.subjects.filter(s => !PROG.includes(s))];
+  const chosen = new Set(store.get('l3.examSubs2', S.cat.subjects.filter(inScope)).filter(s => S.cat.subjects.includes(s)));
   const cols = new Set(store.get('l3.examCols', ['cours', 'livres']));
   let n = store.get('l3.examN', 30), pace = store.get('l3.examPace', 'comfort'), withCalc = store.get('l3.examCalc', false);
   if (!(pace in EXAM_PACE)) pace = 'comfort';
@@ -719,8 +725,8 @@ function showExamSetup(){
   const paint = () => {
     app.innerHTML = `<div class="crumb"><button data-h="home">${u('home')}</button></div><h1>${u('exam')}</h1><p class="muted">${eu('marking')}</p>
     <div class="row" style="margin-top:14px"><button class="btn p" id="efull" title="${esc(eu('fullD'))}">⏱ ${eu('full')}</button><span class="small muted">${eu('fullD')}</span></div>
-    <div class="field" style="margin-top:16px"><span>${eu('official')}</span><div class="chips">${OFFICIAL.filter(o => o.parts.some(([ss]) => ss.some(x => S.cat.subjects.includes(x)))).map(o => `<button class="chip" data-off="${o.k}">${esc(T(o.l))} · ${o.parts.reduce((a, [, k]) => a + k, 0)} · ${o.min} min</button>`).join('')}</div><span class="small muted">${eu('officialD')}</span></div>
-    <div class="field" style="margin-top:16px"><span>${u('examSet')}</span><div class="chips">${S.cat.subjects.map(s => `<button class="chip ${chosen.has(s) ? 'on' : ''}" data-s="${s}">${esc(T(SUBN[s]))}</button>`).join('')}</div></div>
+    <div class="field" style="margin-top:16px"><span>${eu('official')}</span><div class="chips">${OFFICIAL.filter(o => o.parts.some(([ss]) => ss.some(x => S.cat.subjects.includes(x) && inScope(x)))).map(o => `<button class="chip" data-off="${o.k}">${esc(T(o.l))} · ${o.parts.reduce((a, [, k]) => a + k, 0)} · ${o.min} min</button>`).join('')}</div><span class="small muted">${eu('officialD')}</span></div>
+    <div class="field" style="margin-top:16px"><span>${u('examSet')}</span><div class="chips"><button class="chip" data-sel="prog">✓ ${esc(u('progSel'))}</button><button class="chip" data-sel="all">✓ ${esc(u('allSel'))}</button></div><div class="chips" style="margin-top:8px">${examSubs.map(s => `<button class="chip ${chosen.has(s) ? 'on' : ''}" data-s="${s}" style="${PROG.includes(s) ? 'border-color:var(--pen)' : ''}">${esc(T(SUBN[s]))}</button>`).join('')}</div></div>
     ${(S.cat.books || []).length ? `<div class="field" style="margin-top:16px"><span>${u('collection')}</span><div class="chips">${[['cours', u('courses')], ['livres', u('books')]].map(([k, l]) => `<button class="chip ${cols.has(k) ? 'on' : ''}" data-c="${k}">${esc(l)}</button>`).join('')}</div></div>` : ''}
     <div class="field" style="margin-top:16px"><span>${u('examN')}</span><div class="seg">${[15, 30, 50, 80].map(k => `<button data-n="${k}" class="${n === k ? 'on' : ''}">${k}</button>`).join('')}</div></div>
     <div class="field" style="margin-top:16px"><span>${eu('pace')}</span><div class="seg">${[['real', eu('paceReal')], ['comfort', eu('paceComfort')], ['free', eu('paceFree')]].map(([k, l]) => `<button data-p="${k}" class="${pace === k ? 'on' : ''}">${esc(l)}</button>`).join('')}</div>
@@ -735,14 +741,14 @@ function showExamSetup(){
   };
   const launch = async off => {
     if (!off && !chosen.size) return;
-    store.set('l3.examSubs', [...chosen]); store.set('l3.examN', n); store.set('l3.examCols', [...cols]); store.set('l3.examPace', pace); store.set('l3.examCalc', withCalc);
+    store.set('l3.examSubs2', [...chosen]); store.set('l3.examN', n); store.set('l3.examCols', [...cols]); store.set('l3.examPace', pace); store.set('l3.examCalc', withCalc);
     await withLoading(loadAll);
     const pick = off ? examPick(off.parts, cols, withCalc, off.calc || .1) : examPick([[[...chosen], n]], cols, withCalc, .1);
     if (!pick.length) return toast(u('noRes'));
     startDrill(pick, {title: off ? `${u('exam')} · ${T(off.l)}` : u('exam'), back: 'exam', exam: true, secs: off ? off.min * 60 : Math.round(pick.length * EXAM_PACE[pace])});
   };
   paint();
-  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } if (b.dataset.p){ pace = b.dataset.p; paint(); } if (b.dataset.off){ const o = OFFICIAL.find(x => x.k === b.dataset.off); if (o) launch(o); } if (b.dataset.c){ cols.has(b.dataset.c) ? cols.delete(b.dataset.c) : cols.add(b.dataset.c); paint(); } };
+  app.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.h) go('home'); if (b.dataset.s){ chosen.has(b.dataset.s) ? chosen.delete(b.dataset.s) : chosen.add(b.dataset.s); paint(); } if (b.dataset.sel){ chosen.clear(); (b.dataset.sel === 'prog' ? PROG : S.cat.subjects).filter(s => S.cat.subjects.includes(s)).forEach(s => chosen.add(s)); paint(); } if (b.dataset.n){ n = +b.dataset.n; paint(); } if (b.dataset.p){ pace = b.dataset.p; paint(); } if (b.dataset.off){ const o = OFFICIAL.find(x => x.k === b.dataset.off); if (o) launch(o); } if (b.dataset.c){ cols.has(b.dataset.c) ? cols.delete(b.dataset.c) : cols.add(b.dataset.c); paint(); } };
 }
 // Share the questions equally between the chosen subjects (round robin, so a small subject's leftover goes to the others).
 // Within a subject, past-paper/poly questions come first. The paper is grouped by subject, like the real exam.
@@ -1212,7 +1218,7 @@ addEventListener('popstate', () => { if (D.active && location.hash !== '#drill')
 /* ---------- progress backup (file) ---------- */
 function exportProgress(){
   const data = {app: 'laso', v: 1, saved: new Date().toISOString(), prog: S.prog, read: S.read,
-    prefs: {lang: S.lang, fr2: S.fr2, theme: store.get('l3.theme', 'auto'), examSubs: store.get('l3.examSubs', null), examN: store.get('l3.examN', null), examCols: store.get('l3.examCols', null)}, exams: store.get('l3.exams.v1', [])};
+    prefs: {lang: S.lang, fr2: S.fr2, theme: store.get('l3.theme', 'auto'), examSubs: store.get('l3.examSubs2', null), scope: store.get('l3.scope', 'prog'), examN: store.get('l3.examN', null), examCols: store.get('l3.examCols', null)}, exams: store.get('l3.exams.v1', [])};
   const url = URL.createObjectURL(new Blob([JSON.stringify(data)], {type: 'application/json'}));
   const a = document.createElement('a'); a.href = url; a.download = `laso-progression-${new Date().toISOString().slice(0, 10)}.json`;
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 2000);
