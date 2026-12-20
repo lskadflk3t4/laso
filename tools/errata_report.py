@@ -4,9 +4,9 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 cat = json.loads((ROOT / 'data/catalog.json').read_text())
 err = json.loads((ROOT / 'data/errata.json').read_text())
 KIND = {'error': 'Factual error', 'imprecise': 'Imprecise', 'inconsistency': 'Inconsistency', 'key': 'Wrong answer key'}
-SUBN = {'chimie': 'Chimie', 'physique': 'Physique', 'biostat': 'Biostatistiques', 'biochimie': 'Biochimie',
+SUBN = {'chimie': 'Chimie', 'physique': 'Biophysique', 'biostat': 'Biostatistiques', 'biochimie': 'Biochimie',
         'biocell': 'Biologie cellulaire', 'genetique': 'Génétique', 'microbio': 'Microbiologie', 'histologie': 'Histologie', 'embryologie': 'Embryologie', 'anatomie': 'Anatomie',
-        'physiologie': 'Physiologie', 'pharma': 'Sciences du médicament', 'shs': 'Éthique, SHS & santé publique', 'methodo': 'Méthodologie'}
+        'physiologie': 'Physiologie', 'pharma': 'Pharmacologie & initiation au médicament', 'shs': 'Éthique, SHS & santé publique', 'methodo': 'Méthodologie'}
 books = {b['id']: b['title'] for b in cat.get('books', [])}
 by = collections.defaultdict(list)
 for e in err: by[e['fi']].append(e)

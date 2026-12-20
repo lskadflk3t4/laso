@@ -204,7 +204,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | Stéréochimie, Exercice 2, Q4 D | Imprecise | « La double liaison C1=C2 de la phénylalanine est de configuration Z » (vrai). | C1=C2 est une liaison du cycle benzénique : Z/E ne s’emploie pas pour les liaisons aromatiques (délocalisées). |
 | Thermodynamique, Exercice 2, Q4 C | Inconsistency | ΔrG°(1) = −79 778 kJ·mol⁻¹ (sujet) ; 79 778 dans la correction. | Le signe diffère entre sujet et correction ; l’oubli de conversion donne +79 778. L’item reste faux. |
 
-## Physique
+## Biophysique
 
 ### Fiche 1 : Structure de la matière et rayonnements
 *Source: `Fiche 1 Structure de la matière et rayonnements.md` · 5 errata*
@@ -991,7 +991,7 @@ Each entry gives **where** the problem is, **what the source says**, and **what 
 | §IV.1 (œsophage) | Imprecise | L’œsophage est un conduit musculaire nu (pas de séreuse). | Vrai pour les portions cervicale et thoracique ; la courte portion abdominale est en partie recouverte de péritoine. |
 | QCM 2E (correction) | Imprecise | L’étage sous-mésocolique comprend … le côlon sigmoïde et le rectum. | Le rectum est pelvien (sous-péritonéal) et n’appartient pas à l’étage sous-mésocolique de la cavité abdominale ; la clé (item faux) reste juste. |
 
-## Sciences du médicament
+## Pharmacologie & initiation au médicament
 
 ### Histoire du médicament (ICM, fiche 1)
 *Source: `Fiche 1 - Histoire du médicament.md` · 8 errata*

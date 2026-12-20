@@ -15,7 +15,7 @@ fr:{tag:"Tes cours de L3-LAS en manuel illustré + drills : QCM, vrai/faux, cart
  mixed:"Révision mixte",mixedD:"20 questions au hasard dans toutes les matières",errors:"Mes erreurs",errorsD:"Refaire ce que tu as raté",
  exam:"Examen blanc",examD:"QCM chronométrés, notés sur 20",new:"Jamais vues",newD:"20 questions que tu n'as jamais faites",
  errata:"Errata des supports",errataD:"Toutes les erreurs repérées dans tes polys et corrigés",
- search:"Chercher une notion (ex. : glycolyse, Kant, épithélium)…",subjects:"Matières",library:"Bibliothèque complète",
+ search:"Chercher une notion (ex. : glycolyse, Kant, épithélium)…",subjects:"Matières",myProg:"Mon programme",myProgD:"Les matières de ton année, dans l'ordre du programme.",otherSubj:"Autres matières",library:"Bibliothèque complète",
  plainIntro:"En clair, pour commencer",manual:"Manuel",drill:"Drill",essentials:"L'essentiel",contents:"Sommaire",summary:"À retenir",readTime:"min de lecture",
  noLesson:"Le chapitre de manuel de ce document arrive bientôt. En attendant : l'essentiel et le drill.",
  prev:"Chapitre précédent",nextc:"Chapitre suivant",drillDoc:"S'entraîner sur ce document",
@@ -43,7 +43,7 @@ en:{tag:"Your L3-LAS courses as an illustrated textbook + drills: MCQs, true/fal
  mixed:"Mixed review",mixedD:"20 random questions across all subjects",errors:"My mistakes",errorsD:"Redo what you got wrong",
  exam:"Mock exam",examD:"Timed MCQs, marked out of 20",new:"Never seen",newD:"20 questions you haven't done yet",
  errata:"Course errata",errataD:"Every error found in your course files and answer keys",
- search:"Search a concept (e.g. glycolysis, Kant, epithelium)…",subjects:"Subjects",library:"Full library",
+ search:"Search a concept (e.g. glycolysis, Kant, epithelium)…",subjects:"Subjects",myProg:"My programme",myProgD:"The subjects of your year, in programme order.",otherSubj:"Other subjects",library:"Full library",
  plainIntro:"In plain words, to start",manual:"Textbook",drill:"Drill",essentials:"Key points",contents:"Contents",summary:"Remember",readTime:"min read",
  noLesson:"The textbook chapter for this document is coming soon. Meanwhile: key points and drill.",
  prev:"Previous chapter",nextc:"Next chapter",drillDoc:"Practise this document",
@@ -71,7 +71,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
  mixed:"Gemischte Wiederholung",mixedD:"20 zufällige Fragen aus allen Fächern",errors:"Meine Fehler",errorsD:"Falsch Beantwortetes wiederholen",
  exam:"Probeklausur",examD:"MC-Fragen auf Zeit, Note von 20",new:"Noch nie gesehen",newD:"20 Fragen, die du noch nicht gemacht hast",
  errata:"Errata der Unterlagen",errataD:"Alle Fehler in deinen Skripten und Lösungen",
- search:"Begriff suchen (z. B. Glykolyse, Kant, Epithel)…",subjects:"Fächer",library:"Gesamte Bibliothek",
+ search:"Begriff suchen (z. B. Glykolyse, Kant, Epithel)…",subjects:"Fächer",myProg:"Mein Studienprogramm",myProgD:"Die Fächer deines Jahrgangs, in der Reihenfolge des Programms.",otherSubj:"Weitere Fächer",library:"Gesamte Bibliothek",
  plainIntro:"Einfach erklärt, zum Einstieg",manual:"Lehrbuch",drill:"Drill",essentials:"Das Wichtigste",contents:"Inhalt",summary:"Merke",readTime:"Min. Lesezeit",
  noLesson:"Das Lehrbuchkapitel zu diesem Dokument folgt bald. Bis dahin: das Wichtigste und der Drill.",
  prev:"Vorheriges Kapitel",nextc:"Nächstes Kapitel",drillDoc:"Dieses Dokument üben",
@@ -97,7 +97,7 @@ de:{tag:"Deine L3-LAS-Kurse als illustriertes Lehrbuch + Drills: MC-Fragen, Rich
 };
 const SUBJ = [
   ['chimie',{fr:"Chimie",en:"Chemistry",de:"Chemie"}],
-  ['physique',{fr:"Physique",en:"Physics",de:"Physik"}],
+  ['physique',{fr:"Biophysique",en:"Biophysics",de:"Biophysik"}],
   ['biostat',{fr:"Biostatistiques",en:"Biostatistics",de:"Biostatistik"}],
   ['biochimie',{fr:"Biochimie",en:"Biochemistry",de:"Biochemie"}],
   ['biocell',{fr:"Biologie cellulaire",en:"Cell biology",de:"Zellbiologie"}],
@@ -107,11 +107,13 @@ const SUBJ = [
   ['embryologie',{fr:"Embryologie",en:"Embryology",de:"Embryologie"}],
   ['anatomie',{fr:"Anatomie",en:"Anatomy",de:"Anatomie"}],
   ['physiologie',{fr:"Physiologie",en:"Physiology",de:"Physiologie"}],
-  ['pharma',{fr:"Sciences du médicament",en:"Drug sciences",de:"Arzneimittelwissenschaft"}],
+  ['pharma',{fr:"Pharmacologie & initiation au médicament",en:"Pharmacology & introduction to medicines",de:"Pharmakologie & Einführung ins Arzneimittel"}],
   ['shs',{fr:"Éthique, SHS & santé publique",en:"Ethics, humanities & public health",de:"Ethik, Humanwiss. & Public Health"}],
   ['methodo',{fr:"Méthodologie",en:"Study methods",de:"Lernmethodik"}]
 ];
 const SUBN = Object.fromEntries(SUBJ);
+/* the subjects of the student's own year, shown first on the home page, in this order */
+const PROG = ['chimie','physique','biochimie','biocell','histologie','embryologie','anatomie','physiologie','pharma'];
 
 /* ---------- state ---------- */
 const S = {
@@ -219,12 +221,15 @@ const docsOfBook = id => S.cat.docs.filter(d => isBook(d) && d.book.id === id);
 function showHome(){
   S.view = showHome; scrollTo(0, 0);
   const t = totals();
-  const subjCards = S.cat.subjects.map(s => {
+  const inProg = s => PROG.includes(s);
+  const progSubj = PROG.filter(s => S.cat.subjects.includes(s)), otherSubj = S.cat.subjects.filter(s => !inProg(s));
+  const subjCard = s => {
     const ds = S.cat.docs.filter(d => d.subject === s), n = ds.reduce((a, d) => a + d.n, 0), m = ds.reduce((a, d) => a + docMastery(d) * d.n, 0) / (n || 1);
     const ch = ds.filter(d => d.lesson).length;
     return `<button class="fileln" data-sub="${s}"><span class="t">${esc(T(SUBN[s]))}</span><span class="pct">${pct(m)}</span><span class="s">${ds.length} ${u('docs')} · ${ch} ${u('chapters')} · ${n} ${u('items')}</span><span class="meter"><i style="width:${pct(m)}"></i></span></button>`;
-  }).join('');
-  const lib = S.cat.subjects.filter(s => docsOf(s).length).map(s => `<div class="libgroup"><h3>${esc(T(SUBN[s]))}</h3><div class="listcol">${docsOf(s).map(docLine).join('')}</div></div>`).join('');
+  };
+  const progCards = progSubj.map(subjCard).join(''), otherCards = otherSubj.map(subjCard).join('');
+  const lib = [...progSubj, ...otherSubj].filter(s => docsOf(s).length).map(s => `<div class="libgroup"><h3>${esc(T(SUBN[s]))}</h3><div class="listcol">${docsOf(s).map(docLine).join('')}</div></div>`).join('');
   const bookLib = (S.cat.books || []).map(b => { const ds = docsOfBook(b.id); if (!ds.length) return '';
     const n = ds.reduce((a, d) => a + d.n, 0), m = ds.reduce((a, d) => a + docMastery(d) * d.n, 0) / (n || 1);
     return `<details class="bookbox"><summary><span class="t">${esc(b.title)}</span><span class="pct">${ds.length} ${u('chaptersOf')} · ${n} ${u('items')} · ${pct(m)}</span></summary><div class="listcol">${ds.map(docLine).join('')}</div></details>`; }).join('');
@@ -239,6 +244,7 @@ function showHome(){
       <div class="stat"><b>${t.done ? pct(t.ok / t.done) : '–'}</b><span>${u('acc')}</span></div>
     </div>
   </section>
+  <section class="sec prog"><h2>${u('myProg')}</h2><p class="muted" style="margin:-6px 0 12px">${esc(u('myProgD'))}</p><div class="subj">${progCards}</div></section>
   ${mapHTML()}
   <div class="modes">
     <button class="mode main" data-mode="mixed"><strong>${u('mixed')}</strong><span>${u('mixedD')}</span></button>
@@ -250,7 +256,7 @@ function showHome(){
   </div>
   <form class="searchbox" id="sf"><input type="search" id="q" placeholder="${esc(u('search'))}" aria-label="${esc(u('search'))}"><button class="btn p" aria-label="search">⌕</button></form>
   <div id="sres"></div>
-  <section class="sec"><h2>${u('subjects')}</h2><div class="subj">${subjCards}</div></section>
+  ${otherCards ? `<section class="sec"><h2>${u('otherSubj')}</h2><div class="subj">${otherCards}</div></section>` : ''}
   ${bookLib ? `<section class="sec"><h2>${u('books')}</h2><p class="muted" style="margin:-6px 0 12px">${esc(u('booksD'))}</p>${bookLib}</section>` : ''}
   <section class="sec"><h2>${u('library')} · ${u('courses')}</h2>${lib}</section>
   <section class="sec packs" id="packs"></section>
