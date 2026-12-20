@@ -11,7 +11,7 @@ Two kinds of work:
 
 Status: ☐ not started · ☑ done
 
-## Plain-language introductions: 279 of 279 chapters
+## Plain-language introductions: 280 of 280 chapters
 
 | | Subject | Chapters | Done |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Status: ☐ not started · ☑ done
 | ☑ | physique | 42 | 42 |
 | ☑ | biostatistiques, complement chapters | 2 | 2 |
 | ☑ | physiologie | 51 | 51 |
-| ☑ | pharma, shs, méthodo, biostat | 35 | 35 |
+| ☑ | pharma, shs, méthodo, biostat | 36 | 36 |
 
 ## Complement chapters
 
@@ -51,7 +51,7 @@ Status: ☐ not started · ☑ done
 | ☑ | 9 | Pharmacie — galénique et voies d'administration | pharma |
 | ☑ | 10 | Pharmacie — toxicologie ; pharmacognosie | pharma |
 | ☐ | 11 | Lecture critique d'article et essais cliniques | biostat / shs |
-| ☐ | 11 | Anglais médical : vocabulaire de base | methodo |
+| ☑ | 11 | Vocabulaire médical de base : FR, EN, DE, latin (28 questions) | methodo |
 
 ## App and drill features
 
